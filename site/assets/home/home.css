@@ -240,3 +240,12 @@ footer h4{margin:0;font-size:12px;color:#ffccb6}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .wrap.wide.pad{padding:38px 0 36px}
 main>section:nth-of-type(4) .pad{padding:36px 0 40px}
+
+/* Equal side margins for everything below the hero (header and hero keep their own) */
+@media(min-width:861px){
+  main>section:not(.hero):not(.m-hero) .wrap,footer .wrap{width:min(1248px,88%)}
+}
+@media(min-width:861px) and (max-width:1400px){
+  .social{flex-wrap:nowrap;gap:0;justify-content:space-between}
+  .social a{width:auto}
+}
