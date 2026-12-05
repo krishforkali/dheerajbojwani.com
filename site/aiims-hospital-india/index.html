@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>AIIMS Hospital India </title>
+<meta charset="utf-8"/>
+<link rel="stylesheet" href="css/style.css"/>
+ <link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/aiims-hospital-india/">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>   
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+ <script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="AIIMS Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Hospital Infrastructure   </h2>
+  <ul>  
+  <li>Cardio-Thoracic Sciences Centre</li>
+  <li>Nuerosciences Centre</li>
+  <li>Dr. R. P. Centre for Opthalmic Sciences</li>
+  <li>Dr. B.R.A. Institute-Rotary Cancer Hospital</li>
+  <li>De-Adiction Centre</li>
+  <li>Jai-Prakash Narayan Apex Trauma Centre</li>
+  
+  </ul>
+</div>
+<!-- ends here -->
+<div class="header">
+<div class="innerheader">
+<div class="logo">
+<a href="/aiims-hospital-india/"><img src="images/Aiims-hospital-logo.png"/></a>
+</div>
+<div class="contact">
+<img src="images/contact-forerunner.png"/>
+</div>
+</div>
+</div>
+<!-- mainbody -->
+<div class="mainbody">
+<div class="innermainbody">
+<div class="banner">
+<img src="images/aiims-hospital-building.png" width="780" height="300">
+</div>
+<div class="article">
+<img src="images/image-1.png" class="articlimg"><h3>AIIMS' contribution in the fields of medical education, research and specialized treatment is widely acknowledged. The main object of the institute is to demonstrate high-standard of medical education, training of personnel and to conduct experiments and research in various disciplines of medical sciences.</h3>
+<h3>All-India Institute of Medical Sciences was established as an institution of national importance by an Act of Parliament with the objects to develop patterns of teaching in Undergraduate and Post-graduate Medical Education in all its branches so as to demonstrate a high standard of Medical Education in India; to bring together in one place educational facilities of the highest order for the training of personnel in all important branches of health activity; and to attain self-sufficiency in Post-graduate Medical Education. </h3>
+<h3>The Institute has comprehensive facilities for teaching, research and patient-care. As provided in the Act, AIIMS conducts teaching programs in medical and para-medical courses both at undergraduate and postgraduate levels and awards its own degrees. Teaching and research are conducted in 42 disciplines. In the field of medical research AIIMS is the lead, having more than 600 research publications by its faculty and researchers in a year. AIIMS also runs a College of Nursing and trains students for B.Sc.(Hons.) Nursing post-certificate) degrees.</h3>
+<h3>Twenty-five clinical departments including four super specialty centers manage practically all types of disease conditions with support from pre- and Para-clinical departments. However, burn cases, dog-bite cases and patients suffering from infectious diseases are not entertained in the AIIMS Hospital. AIIMS also manages a 60-beded hospital in the Comprehensive Rural Health Centre at Ballabgarh in Haryana and provides health cover to about 2.5 lakh population through the Centre for Community Medicine.</h3>
+<h2>LOCATION</h2>
+<h3>AIIMS Main Hospital is located at Ansari Nagar, in front of Safdarjung Hospital at the crossing of Ring Road and Aurobindo Marg. Main entrance is on Aurobindo Marg.</h3>
+<h2>NUMBER OF BEDS, DOCTORS, NURSES ETC.</h2>
+<h3>The hospital has a total of 1766 beds (incl. newly constructed Emergency & Private wards)
+There are 1323 doctors (incl. Faculty members, Sr. and Jr. Residents) And 1810 Nurses.</h3>
+<h2>Out Patient Services</h2>
+<h3><strong>Super Speciality Services:-</strong> following Centres provide these services-</h3>
+<ul>
+<li><h3>Cardio Thoracic and Neuro Sciences Centre.</h3></li>
+<li><h3>Dr. Rajendra Prasad Centre for Ophthalmic Sciences.</h3></li>
+<li><h3>Dr. B.R. Ambedkar Institute Rotary Cancer Hospital.</h3></li>
+<li><h3>National Drugs Dependency Treatment Centre, Ghaziabad.</h3></li>
+ 
+
+</ul>
+<h3>Many facilities are provided at OPD level e.g. ECG, Plaster, Injection and Immunization Room,    Contraception and MTP Services, Minor Surgical Intervention, Physiotherapy, Bronchoscopy,      Endoscopy etc.</h3>
+<h3>Medical fitness / Medical examination and other such certificates are issued after paying the requisite     fees. For this purpose contact the central registration office, ground floor OPD.</h3>
+<h3>The decision to admit a patient rests with the treating doctor. The patient will be admitted only if a vacant bed is available. But, in case of emergency, out of turn admission may be done.</h3>
+<h3>Wheel chairs, patient trolleys etc. are available free of charge at the entrance of OPD.</h3>
+<h3>OPDs have waiting hall with chairs, STD booth, TVs, lifts, ramp for Ortho OPD, public utilities like     drinking water & toilets etc. at each floor.</h3>
+<h3>You should park your vehicle in the paid parking only otherwise it is likely to be towed away.</h3>
+<h3>To meet day-to-day needs of patients, there is canteen and grocery shop in front of the private ward     block; medical stores, book shops, general store and STD booths in the subway nearby.</h3>
+<h2>OUT PATIENT & EMERGENCY FACILITIES</h2>
+<h3>All in-patients receive treatment by team of Resident Doctors and Nurses, available round the clock, under the supervision and guidance of Faculty Members of AIIMS.</h3>
+<ul>
+<li><h3>Hospital Attendants are available in different wards to help in patient care and related activities.</h3></li>
+<li><h3>All the wards are fully equipped with modern gadgets & equipments e.g. ventilators, monitors, defibrillators, nebulisers; central O2 & suction supply etc. to provide top quality medical care.</h3></li>
+<li><h3>Indoor services have central air conditioning, hot and cold water, toilets, portable X-ray machines, ECG  services - (2nd floor, C2 ward), Generator back up, emergency lights, internal telephone, chairs for attendants etc.</h3></li>
+<li><h3>Waste disposal is done as per the established rules (Biomedical waste management and handling rules, 1998) and utmost care is taken to keep the premises neat and clean.</h3></li>
+<li><h3>Every inpatient is provided with two attendant passes. </h3></li>
+<li><h3>Visitors are allowed only during notified visiting hours i.e. 4:00 p.m. to 6:00 p.m.</h3></li>
+<li><h3>Special Investigations like USG, CT, MRI etc. are changed as per the rates approved by Government and revised from time to time.</h3></li>
+<li><h3>For very poor patients, on recommendation of treating Doctor, the hospital charges may be waived off by Med. Supdt./ his nominee and costly drugs/surgical items may be provided by the hospital. Financial assistance is also available through Prime Minister's Relief Fund, NIAF and other such funds. You may contact Medical Social Service Dept. & Welfare Officer in this regard.</h3></li>
+<li><h3>Bed linen is changed at the time of admission, thereafter on every alternate day and also whenever required.</h3></li>
+<li><h3>Food is served three times a day. Also, Tea is provided in the morning. </h3></li>
+<li><h3>Facilities provided in private ward - Each room has - attached toilets & bath room, T.V. with cable connection, Refrigerator, A.C., sofas, bed for attendant, chairs and table, geyser, emergency light, phone with incoming facility etc.</h3></li>
+<li><h3>Destitute unattended patients are provided with attendants from hospital, drugs & surgical items are provided from hospital and all hospital charges are waived. Medical Social Service Officers help in location and calling the relatives/family members of unattended/unknown patients Destitute patients are relocated to some destitute home after discharge from hospital.</h3></li>
+<li><h3>Short Admissions requiring stay for less than 24 hours are done for minor illness/some investigations/Interventions. At present the admission charges for this are Rs. 60/-</h3></li>
+<li><h3>Day care facility is available for certain types of operations. e.g. laproscopic surgery; day care chemotherapy; blood transfusion, dialysis, endoscopies and similar interventions.</h3></li>
+<li><h3>Operation Theratres  The institute has fully equipped modern Operation Theatres, where all kinds of major and minor surgeries are performed using the latest techniques and technology. For routine surgeries, the respective departments maintain waiting list. Patients are called and operated upon as per the waiting list. But, in case of emergencies/urgencies, the out of turn surgeries are also performed, at the discretion at the treating doctors. The patient should get is Pre-Anaesthetic check up done in PAC Room on 5th floor OPD Block during afternoon before getting admitted for operation and follow the instructions given by the treating Doctors.</h3></li>
+<li><h3>ICUs The hospital has fully equipped Main ICU at 8th Floor, AB wing to provide expert ICU care. There are ICUs/HDUs in few wards of main hospital and CTVS ICU & NS ICU in CN Centre. Patients requiring urgent ICU care are admitted to ICUs at the discretion of treating Doctors.</h3></li>
+<li><h3>Laboratory Services<br/>
+Emergency Lab - 24 hours, throughout the year, for all emergency investigations.<br/>
+Routine Lab - Sample Collection Timings:-  <br/>   
+Weeks Days  - 8:30 a.m. to 10:30 a.m.<br/>
+Saturday       -  8:30 a.m. to 10:00 a.m.<br/>
+All type of routine and special investigations incl. Biochemical, microbiological, pathology, immunology and genetic studies are done at AIIMS.</h3></li>
+<li><h3>Blood Bank:-  AIIMS has a licensed modern, state of the art Blood Bank that functions 24 hours a day and provides facilities for blood donation, storage, issue of blood and its components. Strict precautions are taken and testing is done to prevent any borne infection. If your patient requires blood transfusions, then you are requested to arrange healthy blood donors for donating blood in order to reduce shortage of blood.</h3></li>
+<li><h3>Miscellaneous Facilities<br/>
+Ambulance facility is available to transfer patients to other hospitals or meet any exigency/disaster situation. If required, patients' attendants may stay in Raj Gharia Dharamshala / Sureka Vishram Sadan after paying the prevailing charges situated near the East Campus of AIIMS. Free battery operated vans (Parikrama Sewa) are available for transporting patients and attendants with in the campus.</h3></li>
+ 
+
+</ul>
+
+
+</div>
+</div>
+</div>
+<!-- ends here main body-->
+<div class="footer"></div>
+</body>
+</html>

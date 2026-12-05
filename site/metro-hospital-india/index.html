@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Metro Hospital India</title>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="stylesheet" href="css/mobile.css"/>
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.1"/>
+
+<link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/metro-hospital-india/">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+
+ 
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+    
+    
+    
+<script type="text/javascript">
+function  validateFormMobile()
+{
+var a=document.forms["enquiryformMobile"]["name"].value;
+var b=document.forms["enquiryformMobile"]["email"].value;
+var c=document.forms["enquiryformMobile"]["phoneNo"].value;
+var d=document.forms["enquiryformMobile"]["country"].value;
+var e=document.forms["enquiryformMobile"]["enquiry"].value;
+ 
+
+if(a=="" || a==null)
+{
+alert("Name Can Not Be Blank");
+document.enquiryformMobile.name.focus();
+return false;
+}
+if(b=="" || b==null)
+{
+alert("Email Address Can Not Be Blank");
+document.enquiryformMobile.email.focus();
+return false;
+}
+else
+{
+var b=document.forms["enquiryformMobile"]["email"].value;
+var atpos=b.indexOf("@");
+var dotpos=b.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+  {
+  alert("Not a valid e-mail address");
+  document.enquiryformMobile.email.focus();
+  return false;
+  }
+}
+if(c=="" || c==null)
+{
+alert("Phone No Can Not Be Blank");
+document.enquiryformMobile.phoneNo.focus();
+return false;
+}
+if(d==-1 || d==null)
+{
+alert("Please Select  a Country");
+document.enquiryformMobile.country.focus();
+return false;
+}
+if(e=="" || e==null)
+{
+alert("Enquiry Can Not Be Blank");
+document.enquiryformMobile.enquiry.focus();
+return false;
+} 
+}
+</script>
+     
+    
+    
+    
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Metro Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name" /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email" /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo" /></div>
+<div class="field">
+<label>Country</label>
+<select name="country" class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<!--
+<div class="rightabsolutemodule">
+<h2>Our Group Hospitals </h2>
+<div class="rightinnerboxmodule">
+ <img src="images/image-2.png" alt="">
+</div> 
+<div class="list">
+<ul>
+<li>Metro Heart Institute
+RLKC Hospital, Pandav Nagar, New Delhi.
+</li>
+<li>Metro Hospital & Research Institute, Vadodara, Gujarat</li>
+<li>Metro Hospitals & Heart Institute (Multispecialty Wing), Sector-11, Noida</li>
+<li>Metro Hospital & Cancer Institute, Preet Vihar, Delhi</li>
+<li>RLKC Hospital Metro Heart Institute, NARAINA
+</li>
+<li>Metro Hospital & Heart Institute, Haridwar, Uttarkhand
+</li>
+<li>Metro Hospital & Heart Institue, rewari, Haryana
+</li>
+ 
+</ul>
+</div>
+</div>
+-->
+<!-- ends here -->
+<div class="wrapper">
+<div class="innerwrapper">
+<div class="logo">
+<img src="images/Metro-group-of-hospital-logo.png" alt="Metro Group of hospital india logo"/>
+</div>
+<div class="contactNo">
+<img src="/metro-hospital-india/images/phone-healthcare.png" alt="contact no"/>
+</div>
+<div class="menu"></div>
+<div class="banner">
+<img src="images/metro-hospital.png" alt="metro hospital"/>
+</div>
+    
+ <div class="mobileform">
+<h2>Quick Enquiry </h2>
+<form name="enquiryformMobile" action="thank-contact.php" method="post" onsubmit="return validateFormMobile()">
+<input type="hidden" name="hospitalname" value="Metro Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name" class="inputfield">
+</div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email">
+</div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo">
+</div>
+<div class="field">
+<label>Country</label>
+<select name="country" class="selectbox">
+				  <option value="-1">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option> Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				  <option>Trinidad and Tobago</option>
+				  <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				   <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				   <option>Zimbabve</option>
+				  </select>
+</div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea>
+</div>
+ 
+ 
+<div class="button">
+<input type="submit" name="submit" value="Submit">
+<input type="reset" name="reset" value="Reset">
+</div>
+</form>
+</div>   
+    
+    
+    
+    
+    
+    
+<div class="component">
+<div class="innercomponent">
+<h1>Chairman's <font color="#24A8BF">Message</font></h1>
+<img src="images/chairman's photo.png" class="componentimg"/>
+<h3>India's large and diverse population warrants an efficient health care infrastructure that should be accessible to all strata's of society. Good quality health care should not be a privilege of the elite only. Since we set up Metro Hospitals in 1997, my vision and endeavor has been to bring state-of-the-art health care to the masses of India. In order to achieve this, we at Metro Group of Hospitals, are committed to providing advanced medical care at a minimum possible cost. Our focus has always been on the patients of the lower and middle sections of society, patients who are rejected by the large corporate hospitals, patients who cannot afford expensive medical care and patients who deserve empathy. I believe that medicine is a noble profession and sick must not be rejected on monetary grounds.</h3>
+</div>
+</div>
+<div class="content">
+<div class="innercontent">
+<img src="images/image-1.png" class="innercontenimg" alt=""/><h3>Metro Hospitals is committed to providing world class health care services at the most affordable cost, irrespective of the literate or illiterate, cost, creed or social status and beliefs followed by one and all, with complete dedication alike. Our vision is to achieve excellence in Medicare through our hard work and humane touch.</h3>
+<h3>Our immediate agenda is to set up more such dedicated centres for providing wholesome treatment to the patients all over the country. We are committed to continually serve humanity at every needful hour with our state of the art facilities and world's best professionals. Motivated by the immense faith that our patients have put in us, we stand by our principles and policies and will pursue the same with full dedication in future as well.</h3>
+<h2>Our Specialities</h2>
+<h3><strong>Metro Center for Respiratory diseases</strong><br/>
+ Metro Center for Respiratory Diseases is a unit of Metro Group of Hospitals & Heart Institute, which are already recognized centers of excellence in India, providing international standards of patient care at most affordable cost. Keeping in mind the commitment to provide super specialty care in non cardiac areas too, Dr. Purshotarn Lal, Chairman Metro Group of Hospitals established this 35 bed centrally air conditioned respiratory unit with most advanced facilities for diagnosis as well as treatment of respiratory & allied diseases under Chairmanship of renowned Dr. Deepak Talwar, Senior Consultant in Pulmonary, Sleep & Critical Care, the country's first DM in Pulmonary Medicine & fellow American Collage of Chest Physicians with vast experience of handling respiratory & critical care cases for more than 20 years in India and abroad. Success of this unit in Noida led to development of branches of this at Faridabad, Delhi & Merritt.
+</h3>
+<h2>OUT PATIENT & EMERGENCY FACILITIES</h2>
+<h3><strong>OUT DOOR SERVICES</strong><br/>
+The center provide out-door patient care services daily including Sundays from morning till evening. Patient education and counseling is done by experts and qualified staff. Breathe Easy, Sleep Disorders, Asthma & Allergy and Pulmonary Rehabilitation Clinics are a regular feature. Patient is completely investigated and managed in a single visit to facilitate management of respiratory cases which come to this visit from ani over North India. 
+
+</h3>
+<h2>DAY CARE SERVICES</h2>
+<h3>Day Care facilities are extended at nominal cost to patients requiring short term diagnostic or treatment stay. Nebulization, Chemotherapy and minor procedures like pleural aspirations are done here. Patients are observed and stabilized by specialized staff with monitoring facilities.</h3>
+<h2>DIAGNOSTIC FACILITIES</h2>
+<h3><strong>PULMONARY FUNCTIONS LAB</strong><br/>
+Pulmonary function test lab is equipped with Morgan's Transflow , System and besides routine Spirometry, Lung Volumes and Diffusion Studies, Cardio- Pulmonary Exercise Testing as well as Pre-operative evaluations are being done routinely. 
+</h3>
+<h3><strong>SLEEP LAB</strong><br/>
+First Sleep Lab of Noida & East Delhi is doing Polysomnographies both for Diagnostic as well as Titration purposes, Patients with Obstructive Sleep Apnoea, Obesity-Hypo ventilation Syndrome, disorders of excessive snoring & day time sleepiness and other sleep related diseases are studied here.
+</h3>
+<h3><strong>BRONCHOSCOPY LAB</strong><br/>
+Video Bronchoscopy Lab is equipped with advanced Fujinon (6.3mm) video bronchoscope and used for both diagnostic as well as therapeutic purposes. Diagnosis & Management of non resolving radiological shadows, unexplained respiratory symptoms, foreign body inhalation, hemoptysis and tracheal diseases are managed here.
+</h3>
+<h2>PREVENTIVE FACILITIES</h2>
+<h3><strong>RESIPORATORY VACCINATIONS</strong><br/>
+All preventive respiratory vaccines are given wherever needed along with Dietary & Environmental Control advice, counseling & educative sessions in preventing respiratory illnesses.
+</h3>
+<h3><strong>PULMONARY REHABILITATION</strong><br/>
+Pulmonary rehabilitation unit offers multi modality approach to help chronic respiratory cripples live independently. It also offers graduated respiratory muscle training to advanced COPD and respiratory failure patients. Yoga and meditation sessions are given on regular basis.
+</h3>
+<h2>INTENSIVE CARE FACILITIES</h2>
+<h3><strong>RESPIRATORY INTENSIVE CARE SERVICES</strong><br/>
+Respiratory Intensive Care Unit is an advanced critical care unit providing invasive as well as non-invasive ventilation with non- invasive as well as invasive monitoring (CVP,PAP,PAWP and intra arterial BP). Unit is equipped, with BIPAP's CPAP's, Seimen's 300 and 900C ventilators and HP monitors. Expert Staff & Doctors look after patients round the clock.
+</h3>
+<h2>HIGH DEPENDENCY SERVICES</h2>
+<h3>Four-bed High Dependency Unit is for step down care of RICU patients and non- invasive ventilated case. Unit 15 equipped with monitoring and other facilities to look after recovering RICU patients.</h3>
+<h2>INTERVENTIONAL FACILITIES</h2>
+<h3><strong>PULMONARY INTERVENTIONAL SERVICES</strong><br/>
+All pulmonary interventions- bronchoscopic & non-bronchoscopic are done e.g. endobronchial balloon temponade for hemoptysis, electro cautery, bronchial artery embolization, bronchoplasty, bronchial stenting and intrapleural small bore catheter based interventions. Also medical pleuroscopy and throacoscopy for treatment of empyema, malignant effusion, BP fistulas and US guided drainage procedure of chest are done in the unit routinely. There is dedicated portable USG machine in RICU.
+</h3>
+<h3><strong>SUPPORTIVE FACILITIES</strong><br/>
+Excellent laboratory, Biochmemistry, Pathology, Immunology, Microbiology, and Blood Bank Services are available round the clock. Expert specialties in other medical fields are also available.
+</h3>
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- footer here -->
+<div class="footer">
+
+</div>
+<!-- ends footer -->
+</body>
+</html>

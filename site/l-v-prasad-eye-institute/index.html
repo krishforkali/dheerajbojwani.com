@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+<meta charset="utf-8"/>
+<title>L V Prasad Institute</title>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/l-v-prasad-eye-institute/">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>    
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="L V Prasad Eye Institute">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Infrastructure Facilities</h2>
+<div class="rightinnerboxmodule">
+ <img src="images/image-1.png" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-2.png" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-3.png" alt="">
+</div> 
+  <div class="rightinnerboxmodule1">
+ <img src="images/image-4.png" alt="">
+</div>  <div class="rightinnerboxmodule1">
+ <img src="images/image-5.png" alt="">
+</div> 
+</div>
+<!-- ends here -->
+<div class="header">
+<div class="innerheader">
+<div class="logo">
+<a href="/l-v-prasad-eye-institute/"><img src="images/L-V-Prasad-Eye-Institute-logo.png" alt="L V Prasad Eye Institute"/></a>
+</div>
+<div class="centerlogo">
+<img src="images/nabh-certified.png" alt="nabh certified"   class="centerimage"/><br/>
+<p>Our Hyderabad and Bhubaneswar campuses are NABH accredited</p>
+</div>
+<div class="contact">
+<img src="images/contact-forerunner-healthcare.png" alt="contact no"/>
+</div>
+</div>
+</div>
+<!-- ends here header -->
+<!-- menu here -->
+<div class="menu"></div>
+<!-- ends here menu -->
+<!-- mainbody here -->
+<div class="mainbody">
+<div class="innermainbody">
+<div class="banner">
+<img src="images/l-v-prasad-eye-institute-banner.png" alt="l-v-prasad-eye-institute-banner"/>
+</div>
+<!-- component here -->
+<div class="component">
+<div class="FL">
+<h2>EYE CARE EXCELLENCE</h2>
+<ul>
+<li>Cornea and Anterior Segment </li>
+<li>LASIK and Refractive Laser Surgery </li>
+<li>Cataract </li>
+<li>Uveitis</li>
+<li>Glaucoma</li>
+<li>Retina</li>
+<li>Ophthalmic Plastic Surgery</li>
+<li>Orbit and Ocular Oncology</li>
+<li>Strabismus (Squint) and </li>
+<li>Neuro-Ophthalmology</li>
+<li>Contact Lens</li>
+<li>Aesthetic Facial Plastic Surgery  </li>
+<li>Cosmetic Dermatology
+ </li>
+ 
+
+</ul>
+</div>
+<div class="FR">
+<div class="top-content">
+<h1>WELCOME TO L V PRASAD EYE INSTITUTE</h1>
+<img src="images/doted line.png"/>
+</div>
+<h3>L V Prasad Eye Institute is a world-class eye hospital, research, and training centre located in Hyderabad, India. Its mission is to provide excellent and equitable eye care to all in a caring and compassionate manner. </h3>
+<h3>The Institute's six areas of focus are comprehensive patient care, sight enhancement and low vision rehabilitation, community eye health, clinical research, education and training programmes, and product development.</h3>
+<h2>Profile</h2>
+<h3>L V Prasad Eye Institute is a comprehensive eye health facility located in Hyderabad, India. Founded in October 1986 by eminent ophthalmologist Dr Gullapalli N Rao, the Institute has evolved into a world class organization, with six main areas of focus: comprehensive patient care, clinical research, sight enhancement and rehabilitation, community eye health, education, and product development.</h3>
+<h3>From the beginning our focus has been on extending equitable and efficient eye care to the underprivileged. The Institute's charter aims at providing 50 percent of its surgical services free of cost to the economically disadvantaged. In collaboration with the World Health Organization (WHO) and the International Agency for the Prevention of Blindness (IAPB), we have designed and implemented many innovative community eye health programs. Each day, 200</h3>
+<h3>people who cannot afford eye care, receive care from some of the best eye health professionals, while hundreds more benefit from LVPEI's rural affiliates and satellite clinics in urban slums. The cornerstone of progress in medical science is research and LVPEI collaborates with premier institutions globally in this area. Our research program takes pride in putting cutting edge technology, like stem cell transplantation, to clinical application. We have also developed innovative applications of lasers to treat corneal and retinal diseases, while evolving unconventional approaches to glaucoma treatment and conducting frontline research into the molecular genetic basis of eye diseases.</h3>
+<h2>IMPORTANT MILESTONES</h2>
+<ul>
+<li><h3>1996 First exclusive Children's Eye Care Centre in the developing world.</h3></li>
+<li><h3>1999 Exclusive facility for supporters; Retinopathy of prematurity screening in neo-natal units.</h3></li>
+<li><h3>2000 Ocular Oncology Service; Bausch & Lomb School of Optometry at Kismatpur Campus outside Hyderabad.</h3></li>
+<li><h3>2001 Photo-dynamic Therapy for Age-related Macular Degeneration; WHO - IAPB program for Pediatric Ophthalmology training. 2002 Clinical realisation of the stem cell research; Ocular Prosthesis Service.</h3></li>
+<li><h3>2003 Started the Children's Eye Cancer Centre; LVPEI's approach to sustainable eye care in developing countries adopted as a model by WHO 2004 Recognized as an advanced tertiary care centre operating at all levels of eye health care - primary, secondary, tertiary. Clinical Care Services.</h3></li>
+ 
+</ul>
+<h3>LVPEI provides treatment and management of all eye diseases under various subspecialties, while also offering a complete range of services through specialised clinics. We have an exclusive clinic for visually impaired children, including newborns and infants, and a full-fledged oncology service.</h3>
+<h3>All our clinical services work closely with the research departments so that practice keeps pace with the latest scientific knowledge. We take pride in putting cutting edge technology, like stem cell transplantation, to clinical application. We have developed innovative applications of lasers to treat corneal and retinal diseases, evolved unconventional approaches to glaucoma treatment and conducted frontline research into the molecular genetic basis of eye diseases.</h3>
+<h3>The hospital is entirely self-sufficient - all essential diagnostics can be conducted in-house. A biomedical team ensures that the equipment is kept in perfect working order at all times.</h3>
+<h2>FACILITIES AVAILABLE FOR</h2>
+<ul>
+<li><h3>Children's Eye Care</h3></li>
+<li><h3>Cornea and Anterior Segment</h3></li>
+<li><h3>LASIK</h3></li>
+<li><h3>Cataract</h3></li>
+<li><h3>Contact Lens</h3></li>
+<li><h3>Glaucoma</h3></li>
+<li><h3>Ophthalmic Plastic Surgery, Orbit and Ocular Oncology</h3></li>
+<li><h3>Retina</h3></li>
+<li><h3>Strabismus (Squint) & Neuro Ophthalmology</h3></li>
+<li><h3>Uveitis</h3></li>
+ 
+
+</ul>
+<h2>LVPEI's International Appeal</h2>
+<h3>L V Prasad Eye Institute (LVPEI) is synonymous with quality eye care in India and across the world. To a great extent this is due to a unique combination of world class medical talent, state-of-the-art medical equipment, excellent patient care services and the exceptional ambience of the Institute. According to one Harvard health management scholar, "LVPEI embodies excellence, efficiency and equity". Indeed, this is the only eye Institute in the world that provides the most comprehensive coverage of all eye care services. LVPEI's partnerships with Bausch and Lomb, Carl-Zeiss and other frontline global corporations - combined with our consultants' global exposure and training - have enabled us to offer our patients cutting-edge medical techniques and technologies. Our formidable research constantly feeds back into clinical application - making us a much sought after research and training institute the world over. In fact, the Institute trains a significant number of international students every year. Almost two decades of excellent eye care service delivery has placed us on par with leading eye research institutes in the world. We offer the best of both worlds - high-end services at affordable costs.</h3>
+<h3>Our clinical services cover the entire gamut of eye care from initial examination to treatment aCnd management of complex problems. In addition to regular treatment and surgical procedures, we also have proven expertise in the highly sophisticated areas of:</h3>
+<ul>
+<li><h3>Cataract surgery with phacoemulsification and IOL implantation,</h3></li>
+<li><h3>Corneal transplantation,</h3></li>
+<li><h3>Laser refractive surgery - LASIK, PRK, etc.,</h3></li>
+<li><h3>Microsurgery of the retina and vitreous,</h3></li>
+<li><h3>Photodynamic therapy for Age-related Macular Degeneration (AMD),</h3></li>
+<li><h3>Diabetic retinopathy,</h3></li>
+<li><h3>Glaucoma treatment,</h3></li>
+<li><h3>Eye plastic surgery,</h3></li>
+<li><h3>Tumors of eye and orbit,</h3></li>
+<li><h3>Inflammatory disorder and infections of the eye, and</h3></li>
+<li><h3>Children's eye problems - through a dedicated centre, which is the only one of its kind outside 
+USA.</h3></li>
+ 
+
+</ul>
+</div>
+</div>
+<!-- ends here component -->
+</div></div>
+<!-- ends here mainbody -->
+<!-- footer here -->
+<div class="footer"></div>
+
+<!-- footer ends here -->
+</body>
+</html>

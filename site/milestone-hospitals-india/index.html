@@ -1,0 +1,855 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+
+<head>
+
+<title>Milestone Hospital India</title>
+
+<meta charset="utf-8"/>
+
+<link rel="stylesheet" href="css/style.css"/>
+
+<script type="text/javascript" src="jquery.min.js"></script>
+
+<script src="stickynote.js"></script>
+
+
+
+<script>
+
+var mysticky2=new stickynote({
+
+	content:{divid:'stickynote2', source:'inline'},
+
+	pos:['left', 'bottom'],
+
+	showfrequency:'always'  //<--no comma following last setting!
+
+})
+
+</script> 
+
+ <script type="text/javascript">
+
+ 
+
+function validateForm()
+
+{
+
+ 
+
+	
+
+	if (document.formname.name.value=="")
+
+    {
+
+		alert("Name Cannot Be Blank.");
+
+		document.formname.name.focus();
+
+		return false;
+
+	}
+
+	
+
+	if (document.formname.email.value=="")
+
+    {
+
+		alert("E-mail Address Cannot Be Blank.");
+
+		document.formname.email.focus();
+
+		return false;
+
+	}
+
+	
+
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+
+	   {
+
+	   }
+
+		
+
+       else
+
+	   {
+
+		  alert("Invalid E-mail Address! Please re-enter.");
+
+		  document.formname.email.focus();
+
+		  return (false);
+
+   	   }
+
+	
+
+	if (document.formname.phoneNo.value=="")
+
+    {
+
+		alert("Phone No Cannot Be Blank.");
+
+		document.formname.phoneNo.focus();
+
+		return false;
+
+	}
+
+	
+
+ 
+
+	
+
+	   if( document.formname.country.value == "-1" )
+
+   {
+
+     alert( "Please Select Your Country!" );
+
+     return false;
+
+   }
+
+   
+
+	
+
+	if (document.formname.enquiry.value=="")
+
+    {
+
+		alert("Enquiry Cannot Be Blank.");
+
+		document.formname.enquiry.focus();
+
+		return false;
+
+	}
+
+
+
+ 
+
+}
+
+</script>
+<link rel="canonical" href="<!--#include virtual="includes/desktop-link.php" -->/milestone-hospitals-india/">
+</head>
+
+<body>
+
+<!-- left fixed -->
+
+<div id="stickynote2" class="stickynote1">
+
+<div class="leftfixed">
+
+<div class="innerleftform">
+
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+
+<input type="hidden" name="hospitalname" value=" Milestone Hospitals India">
+
+<div class="field">
+
+<label>Name</label>
+
+<input type="text" name="name"  /></div>
+
+<div class="field">
+
+<label>Email Address</label>
+
+<input type="text" name="email"   /></div>
+
+<div class="field">
+
+<label>Phone No</label>
+
+<input type="text" name="phoneNo"   /></div>
+
+<div class="field">
+
+<label>Country</label>
+
+<select name="country"    class="selectbox">
+
+				  <option value="-1" selected="selected">Select Country</option>
+
+				  <option>Afghanistan</option>
+
+				  <option>Aland islands</option>
+
+				  <option>Albania</option>
+
+				  <option>Algeria</option>
+
+				  <option>Americal samon</option>
+
+				  <option>Andorra</option>
+
+				  <option>Angola</option>
+
+				  <option>Anguilla</option>
+
+				  <option>Antarctica</option>
+
+				  <option>Antigua and Barbuda</option>
+
+				  <option> Argentina</option>
+
+				  <option>Armenia</option>
+
+				  <option>Aruba</option>
+
+				  <option>Australia</option>
+
+				  <option>Autria</option>
+
+				  <option>Azerbaja</option>
+
+				  <option>Bahamas</option>
+
+				  <option>Behrain</option>
+
+				  <option>Bangladesh</option>
+
+				  <option>Barbados</option>
+
+				  <option>Baraus</option>
+
+				  <option>Belgium</option>
+
+				  <option>Belize</option>
+
+				  <option>Benin</option>
+
+				  <option>Bermuda</option>
+
+				  <option>Bhutan</option>
+
+				  <option>Bolivia</option>
+
+				  <option>Bostwana</option>
+
+				  <option>Bouvet island</option>
+
+				  <option>Brazil</option>
+
+				  <option>British indian Ocean Territory</option>
+
+				  <option>Brunei</option>
+
+				  <option>Bulgaria</option>
+
+				  <option>Burkina Faso</option>
+
+				  <option>Burundi</option>
+
+				  <option>Cambodia</option>
+
+				  <option>cameroon</option>
+
+				  <option>canada</option>
+
+				  <option>cape varde</option>
+
+				  <option>Cayman Islands</option>
+
+				  <option>chad</option>
+
+				  <option>chile</option>
+
+				  <option>Chine</option>
+
+                  <option>Chrismas island</option>
+
+ 				  <option>cocos islands</option>
+
+                  <option>Colombia</option>	
+
+                  <option>Comoros</option>
+
+				  <option>congo</option>
+
+				  <option>cook islands</option>
+
+				  <option>costa Rica</option>
+
+				  <option>Croatia</option>
+
+				  <option>cuba</option>
+
+				  <option>Cyprus</option>
+
+				  <option>Czech Republic</option>
+
+				  <option>Denmark</option>
+
+				  <option>Djubouti</option>
+
+				  <option>Dominica</option>
+
+				  <option>Dominican Reblic</option>
+
+				  <option>Ecuador</option>
+
+				  <option>Egypt</option>
+
+				  <option>EI Salvador</option>
+
+				  <option>Eritrea</option>
+
+				  <option>Estonia</option>
+
+				  <option> Ethiopia</option>
+
+				  <option>Falkland Islands</option>
+
+				  <option>faroe islands</option>
+
+				  <option>fiji</option>
+
+				  <option>Finland</option>
+
+				  <option>france</option>
+
+				  <option>Frech Guiana</option>
+
+				  <option>French polynesia</option>
+
+				  <option>Gabon</option>
+
+				  <option>Gambia</option>
+
+				  <option>Georgia</option>
+
+				  <option>Germany</option>
+
+				  <option>Ghana</option>
+
+				  <option>Gibraltar</option>
+
+				  <option>Brunei</option>
+
+				  <option>Greece</option>
+
+				  <option>Greenland</option>
+
+				  <option>Grenada</option>
+
+				  <option>Guadelpupe</option>
+
+				  <option>Guam</option>
+
+				  <option>Guatemale</option>
+
+				  <option>Gurnsey</option>
+
+				  <option>Guine</option>
+
+				  <option>Guyana</option>
+
+				  <option>Haiti</option>
+
+				  <option>Honduras</option>
+
+				  <option>Hong KOng</option>
+
+				  <option>Hungery</option>
+
+				  <option>iceland</option>
+
+				  <option>Brunei</option>
+
+				  <option>India</option>
+
+				  <option>Brunei</option>
+
+				  <option> Indonesia</option>
+
+				  <option>Iran</option>
+
+				  <option>iraq</option>
+
+				  <option>Ireland</option>
+
+				  <option>Isle of man</option>
+
+				  <option>Israel</option>
+
+				  <option>Itly</option>
+
+				  <option>Jamaica</option>
+
+				  <option>Japan</option>
+
+				  <option>Jersey</option>
+
+				  <option>Jordan</option>
+
+				  <option>Kazakhstan</option>
+
+				  <option>Kenya</option>
+
+				  <option>Kiribati</option>
+
+				  <option>Kuwait</option>
+
+				  <option>Kyrgyzstab</option>
+
+				  <option>Laos</option>
+
+				  <option>Latvia</option>
+
+				  <option>lebanon</option>
+
+				  <option>lesotho</option>
+
+				  <option>Liberia</option>
+
+				  <option>Libya</option>
+
+				  <option>Liechtenstein</option>
+
+				  <option>Lithuania</option>
+
+				  <option>Luxembourg</option>
+
+				  <option>Lithuania</option>
+
+				  <option>Macao</option>
+
+				  <option>macedonia</option>
+
+				  <option>Madagascar </option>
+
+				  <option>Malawi</option>
+
+				  <option>Malaysia</option>
+
+				  <option>Mali</option>
+
+				  <option>Malta</option>
+
+				  <option>Marshali Islands</option>
+
+				  <option>Martinique</option>
+
+				  <option>Mauritania</option>
+
+				  <option>Mautitius</option>
+
+				  <option>Mayotte</option>
+
+				  <option>Maxica</option>
+
+				  <option>Micronesia</option>
+
+				  <option>Moldova</option>
+
+				  <option>Monaco</option>
+
+				  <option>Mongolia</option>
+
+				  <option>Montenegro</option>
+
+				  <option>Montserrat</option>
+
+				  <option>Morocco</option>
+
+				  <option>Mozambique</option>
+
+				  <option>Myanmar</option>
+
+				  <option>Nambia</option>
+
+				  <option>Naura</option>
+
+				  <option>Nepal</option>
+
+			      <option>Netherlands</option>
+
+				  <option>Netherlands Antilies</option>
+
+			      <option>New Caledonia</option>
+
+				  <option>New zealand</option>
+
+			      <option>Nicargua</option>
+
+				  <option>Niger</option>
+
+				  <option>Nigeria</option>
+
+				  <option>Niue</option>
+
+				  <option>Norfolk Island</option>
+
+				  <option>Northern Mariana  Islands</option>
+
+				  <option>North Koria</option>
+
+				  <option> Norway</option>
+
+			      <option>omen</option>
+
+			      <option>Pakistan</option>
+
+			      <option>Palau</option>
+
+				  <option>Palestinia Territories </option>
+
+				  <option>Panama</option>
+
+				  <option>Palau</option>
+
+				  <option>Peru</option>
+
+				  <option>Philipines</option>
+
+			       <option>Pitcairn</option>
+
+				   <option>Poland</option>
+
+				    <option>Portugal</option>
+
+				  <option>Puerto Rice</option>
+
+				  <option>Qatar</option>
+
+				  <option>Reunion</option>
+
+				  <option>Romania</option>
+
+				  <option>Russia</option>
+
+				  <option>Rwanda</option>
+
+			      <option>Saint Helena</option>
+
+				   <option>Saint kitts and Nevis</option>
+
+				   <option>Saint Lucia</option>
+
+				   <option>Samoa</option>
+
+				  <option>San Marino</option>
+
+				  <option>Sao Tome and Principole</option>
+
+				  <option>Saudi Arabia</option>
+
+				   <option>Senegal</option>
+
+				   <option>Serbia</option>
+
+				   <option>Serbia and Montenegro</option>
+
+				   <option>Senegal</option>
+
+				   <option>Serbia</option>
+
+				    <option>Seychelles</option>
+
+				  <option>Sierra Leone</option>
+
+				  <option>Singapore</option>
+
+				  <option>Slovakia</option>
+
+				  <option>Slovenia</option>
+
+				  <option>Solomon Islands</option>
+
+				  <option>Somalia</option>
+
+				  <option>Sauth Africa</option>
+
+				  <option>South Georgia</option>
+
+				  <option>South Koria</option>
+
+				  <option>Spain</option>
+
+				  <option>Sri Lanka</option>
+
+				  <option>Sudan</option>
+
+				  <option>Suriname</option>
+
+				  <option>Svalbard and Jan  Mayan</option>
+
+				  <option>Swaziland</option>
+
+				  <option>Sweden</option>
+
+				  <option>Switzerland</option>
+
+				  <option>Syria</option>
+
+				  <option>Taiwan</option>
+
+				  <option>Tajikistan</option>
+
+				  <option>Tenzania</option>
+
+				  <option>Thailand</option>
+
+				  <option>Timor-testo</option>
+
+			      <option>Togo</option>
+
+				  <option>Tokelau</option>
+
+				  <option>Tonga</option>
+
+				   <option>Trinidad and Tobago</option>
+
+				   <option>Togo</option>
+
+				    <option>Tokelau</option>
+
+				  <option>Tunisia</option>
+
+				  <option>Turkey</option>
+
+				  <option>Turkmenistan</option>
+
+				  <option>Turks and caicos islands</option>
+
+				  <option>Tovalu</option>
+
+				  <option>Uganda</option>
+
+                  <option>Ukria</option>	
+
+      			  <option>United arab Emirates</option> 
+
+                  <option>United kingdom</option>				  
+
+				  <option>United state</option>
+
+			      <option>Uruguay</option>
+
+				  <option>Uzekistan</option>
+
+				  <option>vanuatu</option>
+
+				  <option>Vatican city</option>
+
+				  <option>Venezuela</option>
+
+				  <option>vietnam</option>
+
+				  <option>virgin islands, British</option>
+
+				  <option>Virgin islands, USA</option>
+
+				  <option>Western sahara</option>
+
+				  <option>yemen</option>
+
+				  <option>zambia</option>
+
+				  <option>Zimbabve</option>
+
+				  </select></div>
+
+<div class="field">
+
+<label>Enquiry</label>
+
+<textarea name="enquiry"></textarea></div>
+
+ 
+
+<div class="submitbuttn">
+
+<input type="submit" name="submit" value="Submit"/>
+
+<input type="reset" name="reset" value="Reset"/>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ends leftfixed -->
+
+
+
+<!-- right module here -->
+
+<div class="rightabsolutemodule">
+
+<h2>Centre of Excellence</h2>
+
+  <p>Heart</p>
+
+   <p class="one">Spine</p>
+
+  <p>Orthopedic</p>
+
+    <p class="one">Cancer Care</p>
+
+   <p>Gastroenterology</p>
+
+       <p class="one">Neurosciences</p>
+
+	<p>Transplants</p>   
+
+	 <p class="one">Bariatric Surgery</p>
+
+	 <p>Nephrology</p>   
+
+	  <p class="one">Pediatrics Surgery</p>
+
+</div>
+
+<!-- ends here -->
+
+<div class="header">
+
+<div class="innerheader">
+
+<div class="logo">
+
+<h1>Milestone Hospital</h1>
+
+</div>
+
+<div class="contact">
+
+<img src="images/contact-forerunner-healthcare.png" />
+
+</div>
+
+</div>
+
+</div>
+
+<!-- menu here -->
+
+<div class="menu">
+
+</div>
+
+<!-- ends here menu -->
+
+<div class="mainbody">
+
+<div class="innermainbody">
+
+<div class="banner">
+
+<img src="images/milestone-hospital-images.png" width="780" height="406">
+
+</div>
+
+<div class="component">
+
+<div class="bgcontentcolumn"></div>
+
+<div class="contentimg">
+
+<img src="images/banner.png"/>
+
+</div>
+
+<div class="articlecontent">
+
+<h3>Milestone Hospital offers a level of service that has resulted in recognition on local, national and international levels. The hospital and the medical staff members have earned not only praise, but also the respect of our peers and the referrals of thousands of managed care professionals, physician networks, healthcare personnel and individual patients.</h3>
+
+<h3>Below you will find many of the honors and examples of leadership, which have contributed to our excellent reputation.</h3>
+
+<h2>Innovations</h2>
+
+<ul>
+
+<li><h3>Milestone Hospital are the National Center for Coordinating Pediatric Nephrology Studies.</h3></li>
+
+<li><h3>Milestone Hospital is the only non university-affiliated hospital for the Pediatric Oncology Group (studies on rare tumors).</h3></li>
+
+<li><h3>Milestone Hospital has one of the top craniofacial programs in the world; more than 15,000 procedures have been performed on children and adults from every state and 75 countries.</h3></li>
+
+<li><h3>Medical City Women's Services specialize in high-risk pregnancies and deliveries.</h3></li>
+
+<li><h3>The Heart Transplant Program is one of the busiest and most successful such programs in North Texas.</h3></li>
+
+<li><h3>Medical City is the only hospital in North Texas to offer adult and pediatric stem cell transplantation.</h3></li>
+
+<li><h3>Medical City was the first hospital in the southwest United States to perform open heart bypass surgery using robotic technology.</h3></li>
+
+<li><h3>Medical City hosted the first worldwide live Internet broadcast of a beating heart surgery with opportunities for audience participation.</h3></li>
+
+<li><h3>Medical City is the only hospital in North Texas to offer 24/7 onsite childcare for employees through the Children's Choice Learning Centers.</h3></li>
+
+<li><h3>The Emergency Services Clinical Decision Unit (CDU) is recognized by the National Health Care Advisory Board as Best Practice for Observation Medicine.</h3></li>
+
+
+
+
+
+</ul>
+
+<h2></h2>
+
+<ul>
+
+<li><h3>General Hospital and later upgraded to specialist hospital by the government of East Central State.</h3></li>
+
+<li><h3>The first ever successful open heart surgery in black Africa. Since then, open heart surgery had become a routine in the hospital and UNTH is now recognized as a centre of excellence for cardiothoracic medicine.</h3></li>
+
+<li><h3>The UNTH introduced and still runs a successful staff welfare scheme which has impacted tremendously on the lives of staff of the hospital especially in the areas of mortgage, car loans, personal loans etc. Other teaching hospitals come to understudy this scheme for possible implementation in their hospitals</h3></li>
+
+<li><h3>The University of Nigeria Teaching Hospital was also designated the World Health Organization Centre for Innovation in Medical Education.</h3></li>
+
+<li><h3>The hospital has currently built a radiotherapy complex fot the management and treatment of cancer and related diseases. This complex is expected to take off very soon.
+
+The hospital is a centre for Bio - Medical Engineering for training of appropriate Cadres of medical staff on optimal functionality and maintenance of equipment.
+
+UNTH in conjunction with smile train runs a free cleft surgery clinic</h3></li>
+
+ 
+
+
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- footer here -->
+
+<div class="footer"></div>
+
+<!-- ends here footer -->
+
+</body>
+
+</html>

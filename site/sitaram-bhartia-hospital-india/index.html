@@ -1,0 +1,453 @@
+ <!DOCTYPE html>
+ <html lang="eng">
+ <head>
+ <title>Sitaram Bhartia Institute of Science and Research</title>
+ <meta charset="utf-8"/>
+ <link rel="stylesheet" type="text/css" href="css/style.css"/>
+<link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/sitaram-bhartia-hospital-india/">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>
+ <script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+ </head>
+ <body>
+ <!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Sitaram Bhartia Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+ 
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Infrastructure Facilities </h2>
+   <div class="rightbox1">
+   <img src="images/image-1.png" class="boximg"/>
+   
+  </div>
+  <div class="rightbox1">
+   <img src="images/image-2.png" class="boximg"/>
+   
+  </div>
+  <div class="rightbox1">
+   <img src="images/image-3.png" class="boximg"/>
+    
+  </div>
+   
+ 
+   
+</div>
+<!-- ends here -->
+ <div class="wrapper">
+ <div class="innerwrapper">
+ <div class="header">
+ <div class="logo">
+ <img src="images/Sitaram-Bhartia-Institute-of-Science-and-Research.png" alt=""/>
+ </div>
+ <div class="contact">
+ <img src="/sitaram-bhartia-hospital-india/images/contact-healthcare.png" alt="contact no"/>
+ </div>
+ <div class="banner">
+ <img src="images/banner-image.png" width="780" height="355" alt="banner"/>
+ </div>
+ <div class="component">
+ <h1>Sitaram Bhartia Institute of Science and Research</h1>
+ <img src="images/home-page-image.png" alt="" class="componentimg"/>
+ <h3>Sitaram Bhartia Institute of Science and Research is a paradigm - a human institution put together, being constantly improved and honed into maturity by a team of professionals committed to excellence in health care. From its roots in epidemiological research, today Sitaram Bhartia functions as a multi-specialty hospital and research center.</h3>
+ <h3>The facility offers 70 beds, Operation theatres, ICU, NICU and other essential services. It provides care in wide range of medical specialties and offers superior diagnostic and inpatient facilities. Ethical, reliable, supportive and effective care is some of the words that are used to describe treatment at Sitaram Bhartia Institute of Science and Research. Eminent professors and other senior doctors from various disciplines make up the faculty and serve as role models for the second generation of doctors in the organization.</h3>
+ <h2>International Patients  </h2>
+ <h3>Treatment outside your country and away from home can be a real physical challenge and an emotionally stressful experience for both you and your loved ones. At Sitaram Bhartia Institute of Science and Research, New Delhi we understand this concern; and that is why we have established a dedicated competent international patient care team. The patient care team at Sitaram Bhartia Institute of Science and Research ensures that every international patient's visit is comfortable, pleasant and hassle-free. The International center takes care of minutest details, to make you feel at home, because we know if you feel better, you will heal better.</h3>
+ <h3>We take pride for offering multidisciplinary medical care and service excellence, which is achieved through an ideal blend of medical brilliance, personalized care and research, which focus on developing quality improvement interventions. Qualified Doctors, our trained nurses, allied health and paramedics, backed by our state of the art facilities and equipment, are made available to provide you with the best quality patient care.</h3>
+ <h2>Services </h2>
+ <ul>
+ <li><h3>Appointment Scheduling</h3></li>
+ <li><h3>Doctor's consultation</h3></li>
+ <li><h3>Exclusive helpdesk and dedicated relationship manager</h3></li>
+ <li><h3>Inpatient admission at the hospital</h3></li>
+ <li><h3>24 x 7 pharmacy</h3></li>
+ <li><h3>24 x 7 nursing care</h3></li>
+ <li><h3>Private nursing services</h3></li>
+ <li><h3>24 x 7 attendant service</h3></li>
+ <li><h3>24 x 7 food service (special dietary arrangement)</h3></li>
+  <li><h3>In-house laundry</h3></li>
+ <li><h3>Internet facility</h3></li>
+  <li><h3>Local, long distance, international telephone facility</h3></li>
+ <li><h3>Television with choice of global channels</h3></li>
+  <li><h3>Global newspapers</h3></li>
+ <li><h3>Feedback of patient's progress communicated to home country through email</h3></li>
+ <li><h3>ATM, banking facilities, foreign exchange</h3></li>
+ 
+ 
+ </ul>
+ </div>
+ <!-- column here for bottom -->
+ <div class="column">
+ <div class="FL">
+ <img src="images/image-5.png" alt=""/>
+ </div>
+ <div class="FR">
+ <div class="box"><p>Diabetes & Endocrinology</p></div>
+ <div class="box"><p>Ear, Nose and Throat</p></div> 
+ <div class="box"><p>Gastroenterology</p></div> <br/>
+ <div class="box"><p>General Medicine</p></div><br/>
+ <div class="box"><p>General Surgery </p></div> 
+ <div class="box"><p>Obstetrcs / Gynaecology</p></div><br/>
+  <div class="box"><p>Ophthalmology</p></div><br/>
+ <div class="box"><p>Orthopaedics </p></div> 
+ <div class="box"><p>Paediatrics</p></div><br/>
+   <div class="box"><p>Phsiotherapy</p></div><br/>
+ <div class="box"><p>Psychiatry / Psychology </p></div> 
+ <div class="box"><p>Urology</p></div><br/>
+ 
+ </div>
+ </div>
+ <!-- ends here column -->
+ </div>
+ </div>
+ </div>
+ <div class="footer">
+ 
+ </div>
+ </body>
+ </html>

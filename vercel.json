@@ -1,0 +1,16 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
+  ],
+  "redirects": [
+    { "source": "/blog", "destination": "https://www.dheerajbojwani.com/blog/", "permanent": false },
+    { "source": "/blog/:path*", "destination": "https://www.dheerajbojwani.com/blog/:path*", "permanent": false }
+  ]
+}

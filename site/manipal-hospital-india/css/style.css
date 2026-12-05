@@ -1,0 +1,338 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+color:#042E7A;
+font-family:arial;
+font-size:14px;
+background:url(../images/background.png) repeat-x;
+line-height:1.5em;
+}
+.wrapper
+{
+width:780px;
+margin:0 auto;
+}
+.innerwrapper
+{
+float:left;
+width:780px;
+height:auto;
+background:none;
+}
+.header
+{
+width:780px;
+height:76px;
+background:#042E7A;
+float:left;
+}
+.logo
+{
+float:left;
+margin-top:10px; 
+}
+.contact
+{
+float:right;
+margin-right:20px;
+margin-top:22px;
+}
+ 
+.banner
+{
+margin-top:80px;
+float:left;
+width:780px;
+height:344px;
+text-align:center;
+ 
+}
+.banner1
+{
+margin-top:20px;
+float:left;
+width:780px;
+height:344px;
+text-align:center;
+ 
+}
+.component
+{
+float:left;
+width:780px;
+height:auto;
+background:#E8E8EA;
+}
+.box1
+{
+float:left;
+width:780px;
+height:63px;
+} 
+.module
+{
+margin-top:12px;
+float:left;
+width:193px;
+height:126px;
+}
+.module1
+{
+margin-top:12px;
+float:left;
+width:193px;
+height:126px;
+margin-left:2px;
+}
+.module2
+{
+margin-top:12px;
+float:left;
+width:193px;
+height:126px;
+margin-left:2px;
+}
+.module3
+{
+margin-top:12px;
+float:left;
+width:193px;
+height:126px;
+margin-left:2px;
+}
+.content
+{
+ 
+float:left;
+width:760px;
+height:auto;
+margin-left:10px;
+}
+.content table.datatable ul li
+{
+ margin-top:5px;
+ margin-bottom:5px;
+}
+.content  ul
+{
+margin-left:20px;
+}
+.content  ul li h3
+{
+margin-top:5px;
+margin-bottom:5px;
+}
+.content h2
+{
+font-weight:normal;
+font-size:18px;
+margin-top:10px;
+margin-bottom:10px;
+}
+.content h3
+{
+text-align:justify;
+font-size:14px;
+margin-top:12px;
+margin-bottom:12px;
+font-weight:normal;
+}
+.footer{
+width:100%;
+height:40px;
+background:#042E7A;
+float:left;
+}
+
+
+/* left enquiry form css here */
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:155px;
+width:200px;
+height:auto;
+background:#E8E8EA;
+border:3px solid #E8E8EA;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#930C2A;
+border-bottom:1px solid #f042E7A;
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#007D9E;
+font-size:14px;
+width:200px;
+height:24px;
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+}
+.leftfixed form .field label
+{
+color:#042E7A;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #042E7A;
+background:none;
+color:#042E7A;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #042E7A;
+background:none;
+color:#042E7A;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#042E7A;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #042E7A;
+color:#0F3AB2;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#0F3AB2;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#042E7A;
+color:#fff;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#042E7A;
+color:#fff;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#042E7A;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+/* right absolute here */
+.rightabsolutemodule
+{
+float:left;
+width:200px;
+height:auto;
+position:absolute;
+top:155px;
+right:20px;
+background:none;
+border:1px solid #fff; 
+padding-bottom:15px;
+}
+.rightabsolutemodule h2
+{
+width:200px;
+text-align:center;
+background:#930B2A;
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+border:none; 
+border-bottom:none;
+height:24px;
+}
+
+.rightinnerboxmodule
+{
+margin-top:5px;
+float:left;
+width:200px;
+height:132px;
+text-align:center;
+}
+.rightinnerboxmodule1
+{
+margin-top:5px;
+float:left;
+width:200px;
+height:132px;
+text-align:center;
+}
+.thank-contact
+{
+margin-top:70px;
+height:60px;
+float:left;
+width:770px;
+margin-left: 0px;
+border:1px solid #fff;
+}
+.thank-contact p
+{
+text-align:center;
+font-size:20px;
+margin-top:20px;
+color:#fff;
+}

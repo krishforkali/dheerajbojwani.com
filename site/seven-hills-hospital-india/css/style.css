@@ -1,0 +1,299 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+line-height:1.5em;
+color:#02BACB;
+font-family:arial;
+font-size:14px;
+background:#fff;
+}
+.header
+{
+float:left;
+width:100%;
+height:auto;
+border-top:20px solid #077580;
+}
+.innerheader
+{
+width:780px;
+margin:0 auto;
+}
+.logo
+{
+float:left;
+margin-top:10px;
+}
+.thank-contact
+{
+float:right;
+margin-top:40px;
+margin-right:20px;
+}
+.mainbody
+{
+float:left;
+width:100%;
+height:auto;
+background:url(../images/bg.png) #F0FBFE center center repeat-x ;
+}
+.innermainbody
+{
+width:780px;
+margin:0 auto;
+}
+.component-here
+{
+float:left;
+width:780px;
+height:auto;
+border:3px solid #C7ECF6;
+background:#fff;
+}
+.banner
+{
+float:left;
+width:780px;
+height:324px;
+}
+.module
+{
+float:left;
+width:108px;
+height:133px;
+margin-top:8px;
+}
+.module1
+{
+margin-left:4px;
+float:left;
+width:108px;
+height:133px;
+margin-top:8px;
+}
+.component-column
+{
+float:left;
+width:780px;
+height:auto;
+}
+ 
+.FL
+{
+float:left;
+width:540px;
+height:auto;
+margin-left:10px;
+margin-right:10px;
+border-right:1px solid #02BACB;
+padding-right:10px;
+}
+.FL h2
+{
+font-weight:normal;
+font-size:18px;
+margin-top:10px;
+margin-bottom:10px;
+}
+.FL h3
+{
+font-weight:normal;
+font-size:14px;
+ text-align:justify;
+margin-bottom:10px;
+}
+.FR
+{
+float:left;
+width:200px;
+height:auto;
+}
+.footer
+{
+float:left;
+width:100%;
+height:20px;
+background:#077580;
+}
+
+
+/* left enquiry form css here */
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:160px;
+width:200px;
+height:auto;
+background:#1FB1BF;
+border:1px solid #1FB1BF;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#1FB1BF;
+border-bottom:1px solid #fff;
+ 
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#007D9E;
+font-size:14px;
+width:200px;
+height:24px;
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+}
+.leftfixed form .field label
+{
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#1FB1BF;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #fff;
+color:#1FB1BF;
+background:#fff;
+font-weight:bold;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#fff;
+border:none;
+color:#1FB1BF;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#fff;
+color:#1FB1BF;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#fff;
+color:#1FB1BF;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#fff;
+border:none;
+color:#1FB1BF;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+img
+{
+border:none;
+}
+
+/* right absolute here */
+.rightabsolutemodule
+{
+z-index:999;
+float:left;
+width:180px;
+height:auto;
+position:absolute;
+top:160px;
+right:20px;
+padding-bottom:5px;
+ border:1px solid #49BED9;
+ background:#49BED9;
+}
+.rightabsolutemodule h2
+{
+width:180px;
+text-align:center;
+background:#2285A2;
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ 
+ 
+height:24px;
+}
+ 
+.rightbox1 img.boximg
+{
+float:left;
+ 
+}
+ .rightbox1
+ {
+ margin-top:3px;
+ margin-bottom:2px;
+ float:left;
+ width:200px;
+ height:auto;
+ }
+  

@@ -1,0 +1,324 @@
+ *{
+ margin:0px;
+ padding:0px;
+ }
+ body
+ {
+ line-height:1.5em;
+ color:#007CC2;
+ font-family:arial;
+ font-size:14px;
+ background:url(../images/sal-hospital-background.png) repeat-x;
+ }
+ .wrapper
+ {
+ width:780px;
+ margin:0 auto;
+ }
+ .innerwrapper
+ {
+ float:left;
+ width:780px;
+ height:auto;
+ 
+ }
+ .header
+ {
+ float:left;
+ width:780px;
+ height:auto;
+ }
+ .logo
+ {
+ float:left;
+ margin-top:10px;
+ width:142px;
+ height:87px;
+ }
+ .headerimg
+ {
+  margin-top:13px;
+ float:left;
+ width:241px;
+ height:88px;
+ }
+ .contactNo
+ {
+ margin-top:25px;
+ float:right;
+ margin-right:20px;
+ }
+ .menu
+ {
+ 
+ 
+ float:left;
+ width:780px;
+ height:30px;
+ }
+  .menu p
+  {
+  margin-top:5px;
+  text-align:right;
+  color:#fff;
+  font-size:18px;
+  }
+  .banner
+  {
+  float:left;
+  width:780px;
+  height:362px;
+  }
+  .mainbody
+  {
+  padding-top:1px;
+ 
+  float:left;
+  width:780px;
+  height:auto;
+  background:#fff;
+  }
+  .component
+  {
+  float:left;
+  width:780px;
+ 
+  height:auto;
+  }
+  .component h1
+  {
+  padding-top:5px;
+  padding-bottom:5px;
+ font-weight:normal;
+ font-size:22px;
+ 
+     background: -webkit-gradient(linear, left top, right top, from(#EDFBD7), to(#EDFBD7));
+
+  /* Safari 5.1, Chrome 10+ */
+  background: -webkit-linear-gradient(left, #E0EECB, #E0EECB);
+
+  /* Firefox 3.6+ */
+  background: -moz-linear-gradient(left, #E0EECB, #E0EECB);
+
+  /* IE 10 */
+  background: -ms-linear-gradient(left, #E0EECB, #E0EECB);
+
+  /* Opera 11.10+ */
+  background: -o-linear-gradient(left, #E0EECB, #E0EECB);
+  }
+  .innercomponent
+  {
+  float:left;
+  width:760px;
+  margin-left:10px;
+  margin-top:10px;
+  height:auto;
+  }
+  .innercomponent img.innercontentimg
+  {
+  float:left;
+  margin-bottom:25px;
+  margin-right:5px;
+  }
+   .innercomponent h3
+   {
+   font-weight:normal;
+   margin-bottom:10px;
+   text-align:justify;
+   font-size:14px;
+   }
+   .footer
+   {
+   float:left;
+   width:100%;
+   height:25px;
+   background:#007CC2;
+   }
+   
+/* left enquiry form css here */
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:132px;
+width:200px;
+height:auto;
+background:#87C32A;
+border:1px solid #fff;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#007CC2;
+border-bottom:1px solid #007CC2;
+ 
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#007D9E;
+font-size:14px;
+width:200px;
+height:24px;
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+}
+.leftfixed form .field label
+{
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#87C32A;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #fff;
+color:#87C32A;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#007CC2;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#007CC2;
+color:#fff;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#007CC2;
+color:#fff;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#007CC2;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+/* right absolute here */
+.rightabsolutemodule
+{
+float:left;
+width:200px;
+height:auto;
+position:absolute;
+top:132px;
+right:20px;
+padding-bottom:5px;
+background:none;
+ 
+}
+.rightabsolutemodule h2
+{
+width:200px;
+text-align:center;
+background:#007CC2;
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ border:1px solid #fff;
+ 
+height:24px;
+}
+ 
+.rightbox1 img.boximg
+{
+float:left;
+ 
+}
+ .rightbox1
+ {
+ margin-top:5px;
+ margin-bottom:2px;
+ margin-left:1px;
+ float:left;
+ width:180px;
+ height:auto;
+ }
+ .thank-contact
+ {
+ float:left;
+ width:760px;
+ height:60px;
+ margin-top:10px;
+ margin-bottom:10px;
+ border:1px solid #ccc;
+ margin-left:10px;
+ text-align:center;
+ }
+  .thank-contact p
+  {
+  font-size:20px;
+  margin-top:20px;
+  
+  }

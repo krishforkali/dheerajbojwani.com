@@ -1,0 +1,298 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+font-family:Georgia;
+color:#376BB2;
+font-size:14px;
+background:#fff;
+line-height:1.5em;
+}
+.header
+{
+float:left;
+width:100%;
+height:auto;
+background:#fff;
+}
+.innerheader
+{
+width:780px;
+margin:0 auto;
+}
+.logo
+{
+float:left;
+margin-top:20px;
+}
+.contactNo
+{
+float:right;
+margin-top:30px;
+}
+/* main body */
+.mainbody{
+width:100%;
+height:auto;
+background:url(../images/background-image.png)  repeat;
+float:left;
+ 
+border-bottom:8px solid #D70D12;
+
+}
+.innermainbody
+{
+width:780px;
+margin:0 auto;
+}
+.banner
+{
+float:left;
+width:780px;
+height:325px;
+margin-top:0px;
+}
+.component
+{
+float:left;
+width:100%;
+height:auto;
+background:#BECFFF;
+}
+.innercomponent
+{
+width:780px;
+margin:0 auto;
+}
+.FL
+{
+float:left;
+width:512px;
+height:auto;
+margin-left:15px;
+margin-top:10px;
+}
+.FL h3 
+{
+font-size:15px;
+font-weight:normal;
+margin-top:10px;
+margin-bottom:10px;
+text-align:justify;
+}
+.FL h2
+{
+font-size:18px;
+margin-top:10px;
+margin-bottom:10px;
+font-weight:normal;
+}
+.FR
+{
+float:right;
+width:235px;
+height:auto;
+}
+.FRmoduleone
+{
+float:right;
+width:235px;
+height:114px;
+}
+.content
+{
+float:left;
+width:780px;
+height:auto;
+background:#fff;
+}
+
+/* left enquiry form css here */
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:112px;
+width:200px;
+height:auto;
+background:#FFFFFF;
+border:3px solid #FFFFFF;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#ED1C22;
+border-bottom:1px solid #fff;
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#007D9E;
+font-size:14px;
+width:200px;
+height:24px;
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+}
+.leftfixed form .field label
+{
+color:#0F3AB2;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #0F3AB2;
+background:none;
+color:#0F3AB2;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #0F3AB2;
+background:none;
+color:#0F3AB2;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#0F3AB2;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #0F3AB2;
+color:#0F3AB2;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#0F3AB2;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#0F3AB2;
+color:#fff;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#0F3AB2;
+color:#fff;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#0F3AB2;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+/* right absolute here */
+.rightabsolutemodule
+{
+float:left;
+width:190px;
+height:auto;
+position:absolute;
+top:112px;
+right:20px;
+background:none;
+ 
+padding-bottom:15px;
+}
+.rightabsolutemodule h2
+{
+width:200px;
+text-align:center;
+background:#ED1C22;
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+border:1px solid #ffffff; 
+height:24px;
+}
+
+.rightinnerboxmodule
+{
+margin-top:5px;
+float:left;
+width:200px;
+height:132px;
+text-align:center;
+ 
+}
+.rightinnerboxmodule1
+{
+margin-top:5px;
+float:left;
+width:200px;
+height:132px;
+text-align:center;
+}
+.thank-contact
+{
+float:left;
+width:512px;
+height:60px;
+border:1px solid #ccc;
+margin-bottom:10px;
+box-shadow:1px 1px 5px 1px #ccc;
+}
+.thank-contact p
+{
+margin-top:20px;
+text-align:center;
+font-size:20px;
+}

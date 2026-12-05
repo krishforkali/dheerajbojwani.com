@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Primus Hospital India</title>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,minimal-ui">
+    
+<link rel="stylesheet" type="text/css" href="css/style1.css"/>
+<link rel="stylesheet" type="text/css" href="css/mobile.css"/>
+<link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/primus-hospital-india/">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+<script type="text/javascript">
+function validateForm(){
+var a=document.forms["quiryform"]["name"].value;
+var b=document.forms["quiryform"]["email"].value;
+var c=document.forms["quiryform"]["phoneNo"].value;
+var d=document.forms["quiryform"]["enquiry"].value;
+ 
+if(a=="" || a==null)
+{
+alert("Name Can not Be Blank");
+document.quiryform.name.focus();
+return false;
+}
+
+if(b=="" || b==null)
+{
+alert("Email Address Can not be Blank");
+return false;
+}
+else
+{
+var atpos=b.indexOf("@");
+var dotpos=b.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+  {
+  alert("Invalid E-mail Address Please Re-Enter");
+  document.quiryform.email.focus();
+  return false;
+  }
+  }
+  if(c=="" || c==null)
+{
+alert("Phone No Can not Be Blank");
+document.quiryform.phoneNo.focus();
+return false;
+}
+  if(d=="" || d==null)
+{
+alert("Enquiry Can not Be Blank");
+document.quiryform.enquiry.focus();
+return false;
+}
+ 
+}
+</script>
+    
+ <script type="text/javascript">
+function validateFormMobile(){
+var a=document.forms["enquiryformMobile"]["name"].value;
+var b=document.forms["enquiryformMobile"]["email"].value;
+var c=document.forms["enquiryformMobile"]["phoneNo"].value;
+var d=document.forms["enquiryformMobile"]["enquiry"].value;
+ 
+if(a=="" || a==null)
+{
+alert("Name Can not Be Blank");
+document.enquiryformMobile.name.focus();
+return false;
+}
+
+if(b=="" || b==null)
+{
+alert("Email Address Can not be Blank");
+return false;
+}
+else
+{
+var atpos=b.indexOf("@");
+var dotpos=b.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+  {
+  alert("Invalid E-mail Address Please Re-Enter");
+  document.enquiryformMobile.email.focus();
+  return false;
+  }
+  }
+  if(c=="" || c==null)
+{
+alert("Phone No Can not Be Blank");
+document.enquiryformMobile.phoneNo.focus();
+return false;
+}
+  if(d=="" || d==null)
+{
+alert("Enquiry Can not Be Blank");
+document.enquiryformMobile.enquiry.focus();
+return false;
+}
+ 
+}
+</script>    
+      
+  
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="quiryform" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Primus Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="select">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Hospital Infrastructure </h2>
+ <ul>
+
+ <li>Bone and Joint </li>
+ <li>Neurosciences</li>
+ <li>General Surgery </li>
+ <li>Gynacology</li>
+ <li>ENT and Cochlear Implant</li>
+ <li>Cardiac Sciences</li>
+ <li>Physiotherapy </li>
+ <li>Internal Medicine</li>
+ <li>Radiology</li>
+ <li>Pathology</li>
+ 
+<li>Dental Sciences</li>
+<li>Eye Surgery</li>
+ 
+
+ </ul> 
+</div>
+<!-- ends here -->
+<div class="header">
+<div class="innerheader">
+<div class="logo">
+<a href="/primus-hospital-india/"><img src="images/primus hospital logo.png" alt="Primus Hospital Logo"/></a>
+</div>
+<!--
+<div class="contactNo">
+<img src="/primus-hospital-india/images/call-db-healthcare.png" alt="contact Health Care "/>
+</div>
+-->
+</div>
+</div>
+<!-- menu here -->
+<!--<div class="menu"></div>-->
+ <div class="contactNo">
+<img src="/primus-hospital-india/images/call-db-healthcare.png" alt="contact Health Care ">
+</div>   
+<!-- ends here menu -->
+<div class="mainbody">
+<div class="innermainbody">
+<div class="maincontent">
+<div class="banner">
+<img src="images/primus-superspeciality-hospital.png" alt="primus-superspeciality-hospital" class="responsive" />
+</div>
+<div class="bannerbottomModule">
+<div class="user">
+<img src="images/orthopedic-surgery.png" alt="Orthopedic Surgery Hospital"/>
+</div>
+<div class="user1">
+<img src="images/reproduction.png" />
+</div>
+<div class="user1">
+<img src="images/neuro.png" />
+</div>
+<div class="user1">
+<img src="images/bairatric.png" />
+</div>
+<div class="user1">
+<img src="images/ent.png" />
+</div>
+<div class="user1">
+<img src="images/gastrolerntology.png" />
+</div>
+<div class="user2">
+<img src="images/spine.png" />
+</div>
+</div>
+<div class="content">
+    
+    <div class="mobiledoctorsform"><h2>Quick Enquiry</h2><div class="innerFL"><form name="enquiryformMobile" action="thank-contact.php" method="post" onsubmit="return validateFormMobile()"> <input type="hidden" name="sergeonname" value="Dr. Arvind Jaiswal"><div class="field"> <input type="text" name="name" placeholder="Name"></div><div class="field"> <input type="text" name="email" placeholder="Email Address"></div><div class="field"> <select name="gender"><option>Select Gender</option><option>Male</option><option>Female</option> </select></div><div class="field"> <input type="text" name="age" placeholder="Age" id="age" onkeyup="isInteger(this.value)"></div><div class="field"> <input type="text" name="phoneNo" placeholder="Phone No"></div><div class="field"> <select name="country" class="selectbox"><option value="select">Select Country</option><option>Afghanistan</option><option>Aland islands</option><option>Albania</option><option>Algeria</option><option>Americal samon</option><option>Andorra</option><option>Angola</option><option>Anguilla</option><option>Antarctica</option><option>Antigua and Barbuda</option><option> Argentina</option><option>Armenia</option><option>Aruba</option><option>Australia</option><option>Autria</option><option>Azerbaja</option><option>Bahamas</option><option>Behrain</option><option>Bangladesh</option><option>Barbados</option><option>Baraus</option><option>Belgium</option><option>Belize</option><option>Benin</option><option>Bermuda</option><option>Bhutan</option><option>Bolivia</option><option>Bostwana</option><option>Bouvet island</option><option>Brazil</option><option>British indian Ocean Territory</option><option>Brunei</option><option>Bulgaria</option><option>Burkina Faso</option><option>Burundi</option><option>Cambodia</option><option>cameroon</option><option>canada</option><option>cape varde</option><option>Cayman Islands</option><option>chad</option><option>chile</option><option>Chine</option><option>Chrismas island</option><option>cocos islands</option><option>Colombia</option><option>Comoros</option><option>congo</option><option>cook islands</option><option>costa Rica</option><option>Croatia</option><option>cuba</option><option>Cyprus</option><option>Czech Republic</option><option>Denmark</option><option>Djubouti</option><option>Dominica</option><option>Dominican Reblic</option><option>Ecuador</option><option>Egypt</option><option>EI Salvador</option><option>Eritrea</option><option>Estonia</option><option> Ethiopia</option><option>Falkland Islands</option><option>faroe islands</option><option>fiji</option><option>Finland</option><option>france</option><option>Frech Guiana</option><option>French polynesia</option><option>Gabon</option><option>Gambia</option><option>Georgia</option><option>Germany</option><option>Ghana</option><option>Gibraltar</option><option>Brunei</option><option>Greece</option><option>Greenland</option><option>Grenada</option><option>Guadelpupe</option><option>Guam</option><option>Guatemale</option><option>Gurnsey</option><option>Guine</option><option>Guyana</option><option>Haiti</option><option>Honduras</option><option>Hong KOng</option><option>Hungery</option><option>iceland</option><option>Brunei</option><option>India</option><option>Brunei</option><option> Indonesia</option><option>Iran</option><option>iraq</option><option>Ireland</option><option>Isle of man</option><option>Israel</option><option>Itly</option><option>Jamaica</option><option>Japan</option><option>Jersey</option><option>Jordan</option><option>Kazakhstan</option><option>Kenya</option><option>Kiribati</option><option>Kuwait</option><option>Kyrgyzstab</option><option>Laos</option><option>Latvia</option><option>lebanon</option><option>lesotho</option><option>Liberia</option><option>Libya</option><option>Liechtenstein</option><option>Lithuania</option><option> Luxembourg</option><option>Lithuania</option><option>Macao</option><option>macedonia</option><option>Madagascar</option><option>Malawi</option><option>Malaysia</option><option>Mali</option><option>Malta</option><option>Marshali Islands</option><option>Martinique</option><option>Mauritania</option><option>Mautitius</option><option>Mayotte</option><option>Maxica</option><option>Micronesia</option><option>Moldova</option><option>Monaco</option><option>Mongolia</option><option>Montenegro</option><option>Montserrat</option><option>Morocco</option><option>Mozambique</option><option>Myanmar</option><option>Nambia</option><option>Naura</option><option>Nepal</option><option>Netherlands</option><option>Netherlands Antilies</option><option>New Caledonia</option><option>New zealand</option><option>Nicargua</option><option>Niger</option><option>Nigeria</option><option>Niue</option><option>Norfolk Island</option><option>Northern Mariana Islands</option><option>North Koria</option><option> Norway</option><option>omen</option><option>Pakistan</option><option>Palau</option><option>Palestinia Territories</option><option>Panama</option><option>Palau</option><option>Peru</option><option>Philipines</option><option>Pitcairn</option><option>Poland</option><option>Portugal</option><option>Puerto Rice</option><option>Qatar</option><option>Reunion</option><option>Romania</option><option>Russia</option><option>Rwanda</option><option>Saint Helena</option><option>Saint kitts and Nevis</option><option>Saint Lucia</option><option>Samoa</option><option>San Marino</option><option>Sao Tome and Principole</option><option>Saudi Arabia</option><option>Senegal</option><option>Serbia</option><option>Serbia and Montenegro</option><option>Senegal</option><option>Serbia</option><option>Seychelles</option><option>Sierra Leone</option><option>Singapore</option><option>Slovakia</option><option>Slovenia</option><option>Solomon Islands</option><option>Somalia</option><option>Sauth Africa</option><option>South Georgia</option><option>South Koria</option><option>Spain</option><option>Sri Lanka</option><option>Sudan</option><option>Suriname</option><option>Svalbard and Jan Mayan</option><option>Swaziland</option><option>Sweden</option><option>Switzerland</option><option>Syria</option><option>Taiwan</option><option>Tajikistan</option><option>Tenzania</option><option>Thailand</option><option>Timor-testo</option><option>Togo</option><option>Tokelau</option><option>Tonga</option><option>Trinidad and Tobago</option><option>Togo</option><option>Tokelau</option><option>Tunisia</option><option>Turkey</option><option>Turkmenistan</option><option>Turks and caicos islands</option><option>Tovalu</option><option>Uganda</option><option>Ukria</option><option>United arab Emirates</option><option>United kingdom</option><option>United state</option><option>Uruguay</option><option>Uzekistan</option><option>vanuatu</option><option>Vatican city</option><option>Venezuela</option><option>vietnam</option><option>virgin islands, British</option><option>Virgin islands, USA</option><option>Western sahara</option><option>yemen</option><option>zambia</option><option>Zimbabve</option> </select></div><div class="field"><textarea name="enquiry" placeholder="Enquiry"></textarea></div><div class="button"> <input type="submit" name="submit" value="Submit"> <input type="reset" name="reset" value="Reset"></div></form></div></div>
+    
+    
+    
+<div class="FL">
+<h2>&nbsp;&nbsp;Chairperson Message</h2>
+<img src="images/chairperson.png" class="FLimagecontent"/>
+<h3>Patients come to Primus Super Speciality Hospital expecting the best that medicine has to offer.Patients and their families call Primus Super Speciality Hospital a place of caring,confidence and hope.It gives me a great pleasure and immense sense of satisfaction.</h3>
+
+</div>
+<!-- right module here -->
+<div class="FR">
+<h2>&nbsp;&nbsp;Vision & Mission</h2>
+<ol>
+<li>To establish a network of World Class Centres in Healthcare by providing State of the Art facility and creation of ethical, compassionate patient care through professional excellence</li>
+<li>Our primary measure of success will be delivering a benchmark quality of medical Services.</li>
+<li>Our Organization will be run by responsive, caring and efficient people with a never- ending focus on service and medical excellence.</li>
+ 
+
+</ol>
+</div>
+<!-- ends here right module -->
+<div class="COntent">
+<h3>Primus Super Speciality Hospital is a state of the art multispecialty hospital conveniently located in the heart of India's capital, New Delhi.</h3>
+<h3>Primus Super Speciality Hospital has been designed and constructed using the most advanced medical technology, available in the world. The hospital is located in serene diplomatic area of Chanakyapuri. The infrastructure of the hospital and the quiet environment are conducive to faster recovery, health and well being.</h3>
+<h3>Having Capacity of 150 beds, with prominent surgeons from across the globe excellent infrastructure and state of art advanced technology, Primus Super Specialty Hospital has set new benchmarks in Medical care. We strive to become the best place for treatment of all Medical problems.</h3>
+<h3>The trust and hope patients place in primus hospital says a lot about the people of primus hospital. It also says a lot about the expectations we need to live up to each time a patient comes through our doors. Primus staff members continuously work to improve the quality of our care, improve our systems, and improve the service we provide. The outstanding staff at primus hospital has been and continues to be the hallmark for this organization. We stand by the motto of health to all and are committed towards every social cause and upliftment of our country.</h3>
+<h2>Infrastructure at Primus </h2>
+<h3>The hospital complies with international guidelines and follows the International Patient Service Protocols. The infection control norms will ensure the highest standards of healthcare and patient safety. Our aim is to bring the best of orthopedic practices worldwide to India and deliver them in an open, warm and patient centric atmosphere.</h3>
+<ul>
+<li><h3>Modular seamless operation theatres</h3></li>
+<li><h3>Image guidance surgery</h3></li>
+<li><h3>MRI 1.5 Tesla</h3></li>
+<li><h3>CT 64 Slice</h3></li>
+<li><h3>Bone densitometry</h3></li>
+<li><h3>Bone Bank</h3></li>
+<li><h3>Blood Bank</h3></li>
+<li><h3>VIP suits</h3></li>
+ 
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- footer here -->
+<div class="footer">
+
+</div>
+<!-- ends here footer -->
+</body>
+</html>

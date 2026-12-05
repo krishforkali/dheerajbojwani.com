@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Ruby Hospital India</title>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="stylesheet" type="text/css" href="css/style.css"/>
+<link rel="stylesheet" type="text/css" href="css/mobile.css"/>
+<link rel="canonical" href="https://www.dheerajbojwani.com/ruby-hospital-india/">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>    
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+<!-- Mobile form validation -->
+<script type="text/javascript">
+
+function validateFormMobile()
+
+{
+
+var a=document.forms["enquiryformMobile"]["name"].value;
+
+var b=document.forms["enquiryformMobile"]["email"].value;
+
+
+
+var d=document.forms["enquiryformMobile"]["phoneNo"].value;
+
+var e=document.forms["enquiryformMobile"]["enquiry"].value;
+
+if(a=="" || a==null)
+
+{
+
+alert("Name Can Not Be Blank");
+
+ document.enquiryformMobile.name.focus();
+
+return false;
+
+}
+
+ if(b=="" || b==null)
+
+ {
+
+ alert("Email Address Can Not Be Blank");
+
+ document.enquiryformMobile.email.focus();
+
+ return false;
+
+ }
+
+ else
+
+ {
+
+var atpos=b.indexOf("@");
+
+var dotpos=b.lastIndexOf(".");
+
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+
+  {
+
+  alert("Not a valid e-mail address");
+
+  return false;
+
+ }
+
+ }
+
+
+
+if(d=="" || d==null)
+
+{
+
+alert("Phone No Can Not Be Blank");
+
+document.enquiryformMobile.phoneNo.focus();
+
+return false;
+
+}
+
+ if( document.enquiryformMobile.country.value == "-1" )
+
+   {
+
+ alert( "Please Select Your Country!" );
+
+ return false;
+
+   }    
+
+if(e=="" || e==null)
+
+{
+
+alert("Enquiry Can Not Be Blank");
+
+document.enquiryformMobile.enquiry.focus();
+
+return false;
+
+}
+
+}
+</script>
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Ruby Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Super Specialities </h2>
+   
+  <div class="rightbox1">
+   <img src="images/image-2.png" class="boximg"/>
+   
+  </div>
+  <div class="rightbox1">
+   <img src="images/image-3.png" class="boximg"/>
+    
+  </div>
+  <div class="rightbox1">
+   <img src="images/image-4.png" class="boximg"/>
+   
+  </div>
+  <div class="rightbox1">
+   <img src="images/image-5.png" class="boximg"/>
+   
+  </div>
+   
+</div>
+<!-- ends here -->
+<div class="wrapper">
+<div class="innerwrapper">
+<div class="header">
+<div class="logo">
+<a href="/ruby-hospital-india/"><img src="images/ruby-hospital-logo.png" /></a>
+</div>
+<div class="contactNo">
+<img src="https://www.dheerajbojwani.com/ruby-hospital-india/images/contact-db-healthcare.png"/>
+</div>
+</div>
+<div class="menu"></div>
+<div class="banner">
+<img src="images/ruby-hospital-building.png"/>
+</div>
+
+<div class="mobileform">
+<h2>Quick Enquiry</h2>
+<form name="enquiryformMobile" action="thank-contact.php" method="post" onSubmit="return validateFormMobile()">
+<input type="hidden" name="hospitalname" value="Ruby Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+
+</div>
+</form>
+</div>
+<div class="bannerbehind">
+<div class="module">
+<img src="images/pioneer-in-healthcare.png"/>
+<div class="innermoduleone">
+<p>Ruby Hall, Leader and Pioneer in health care has many prestigious firsts to its credit. With its excellence and expertise, Ruby Hall has undertaken numerous path breaking initiatives and has ushered in an era of innovation and world class care.</p>
+</div>
+</div>
+
+<div class="module">
+<img src="images/awards-and-recognisation.png"/>
+<div class="innermoduleone">
+<p>Premium organizations and publications in India have recognized and honored Ruby Hall for its excellence in health care, administration, energy saving and overall performance. These awards are but milestones in our long march of humanity</p>
+</div>
+</div>
+<div class="module">
+<img src="images/take-a-tour.png"/>
+<div class="innermoduleone">
+<p>Ruby Hall is renowned for its state-of-the-art facilities and excellent infrastructure. Have a glimpse of its ultra modern facilities, infrastructure and services through video and images. Go ahead, get acquainted with the unique features of Ruby Hall.</p>
+</div>
+</div>
+<div class="module">
+<img src="images/testimonials.png"/>
+<div class="innermoduleone">
+<p>What our patients and associates say about us speaks volumes. It is their trust that keeps us going and we are ceaselessly striving to be worthy of their trust.</p>
+</div>
+</div>
+</div>
+<!-- main content here -->
+<div class="content">
+<img src="images/image-1.png" class="contentimg"/>
+<h3>Ruby Hall Clinic occupies a prominent place among the medical institutions in India as a multi specialty hospital dedicated to the diagnosis, treatment and research related to various diseases. It is a 535-bed hospital facility with a staff of 150 consultants, 500 panel doctors and 1400 paramedical staff. </h3>
+<h3>Ruby Hall Clinic has state of the art facilities in Cardiology, Cardiac Surgery, Neurology, Nuclear Science Center, Diagnostic Center, Intensive Care Units, a Blood Bank and Cancer Unit.
+Established in 1959 by Dr. K B Grant, Ruby Hall Clinic started modestly but has now grown to a mammoth facility. Since it's commissioning in 1959, it has established itself as one of India's most advanced hospitals comparable to the best in the world.</h3>
+<h3>In 1966 Ruby Hall Clinic was converted from a private institution owned by Dr. Grant to a Public Charitable Trust - Poona Medical Foundation. It was later converted to the Grant Medical Foundation in 2000, of which Dr. Grant is the Chairman and Managing Trustee.</h3>
+<h3>All modern facilities and sophisticated medical equipment are available with the objective of providing comprehensive healthcare under one roof. The hospital is manned by highly trained, dynamic and accomplished team of medical and para-medical professionals, and other healthcare professionals.</h3>
+<h3>Ruby Hall Clinic is recognized by both the Central and State Governments as also by most of the major Government undertakings and large industries for treatment of their employees and families. Ruby Hall Clinic is recognized by the University of Poona as a teaching institution for Post Graduate Medical Courses. The hospital is also recognized for DGO , DCH and DA courses by the College of Physicians and Surgeons, Bombay. It has also been recognized from time to time by the Indian Council of Medical Research for important research projects.
+</h3>
+<h3>Ruby Hall Clinic extends free and concessional treatment to the economically weaker sections of society. At present, a large number of deserving patients from the economically backward strata of society are treated free of charge and at concessional rates.</h3>
+<h2>Vision </h2>
+<h3>To enhance individual patient care through timely and relevant healthcare and to meet the healthcare needs of the needy patients in and around Pune. </h3>
+<h2>Mission </h2>
+<h3>In keeping with our social commitment we render free and concessional treatment to the less privileged.</h3>
+<h2>Facilities </h2>
+<h3>Various facilities available in Ruby Hall Clinic -</h3>
+<ul>
+<li><h3>Diagnostic Facilities</h3></li>
+<li><h3>Therapeutic Facilities</h3></li>
+<li><h3>ANC Classes</h3></li>
+<li><h3>Medical Social Work Department</h3></li>
+<li><h3>Public Relations Department for patient guidance and information, counselling and grievance handling.</h3></li>
+ 
+</ul>
+<h2>Diagnostic Facilities </h2>
+<ul>
+<li><h3>Cardiac</h3>
+<ul>
+<li><h3>Computerised Cardiac Catherisation Department with all the latest technology for Angiographies</h3></li>
+<li><h3>Electrophysiological Studies and RF Ablation</h3></li>
+<li><h3>Fully Computerised Coronary Angiography System</h3></li>
+<li><h3>Holter Monitoring</h3></li>
+<li><h3>Stress Test</h3></li>
+<li><h3>Trans-Esophageal Echocardiography (TEE)</h3></li>
+</ul>
+</li>
+<li><h3>Gastro</h3>
+<ul>
+<li><h3>All Video Endoscopic Procedures</h3></li>
+<li><h3>ERCP</h3></li>
+ 
+</ul>
+</li>
+<li><h3>Imaging</h3>
+<ul>
+<li><h3>Colour Doppler and 2-D Echocardiography</h3></li>
+<li><h3>DSA</h3></li>
+<li><h3>Latest Colour Doppler Machines</h3></li>
+<li><h3>Magnetic Resonance Imaging</h3></li>
+<li><h3>Peripheral Colour Doppler Studies</h3></li>
+<li><h3>Spiral CT scan</h3></li>
+<li><h3>Ultrasonography</h3></li>
+<li><h3>X-Ray machines with image intensifiers</h3></li>
+ 
+
+</ul>
+</li>
+<li><h3>Bronchoscopy</h3></li>
+<li><h3>Computerised laboratory for all routine and sophisticated tests including Blood Gas Analysis</h3></li>
+<li><h3>Fully equipped Histopathology & Microbiology Department</h3></li>
+<li><h3>Gamma Camera for Nuclear Imaging</h3></li>
+<li><h3>Nuclear Scanning</h3></li>
+<li><h3>PFT</h3></li>
+<li><h3>Radio Immuno Assay Laboratory</h3></li>
+<li><h3>Uroflowmetry</h3></li>
+<li><h3>Well equipped computerized laboratory</h3></li>
+ 
+
+</ul>
+<h2>Therapeutic Facilities </h2>
+<ul>
+<li><h3>Cardiac</h3>
+<li><h3>Coronary Angioplasty</h3></li>
+<li><h3>Coronary Artery Stent Implantation</h3></li>
+<li><h3>Intensive Coronary Care Unit</h3></li>
+<li><h3>Rotablato</h3></li>
+<li><h3>Urology</h3></li>
+<li><h3>Kidney Transplantation</h3></li>
+<li><h3>Litho-tripsy</h3></li>
+<li><h3>Accident and Trauma Care</h3></li>
+<li><h3>Accupressure Clinic</h3></li>
+<li><h3>Anaesthesiology</h3></li>
+<li><h3>Button Hole Surgery for Gall Bladder removal</h3></li>
+<li><h3>Blood Bank</h3></li>
+<li><h3>Cancer Center with facilities for Radiotherapy, Surgical Oncology and Chemotherapy</h3></li>
+<li><h3>Cardiac Center</h3></li>
+<li><h3>Chest Medicine</h3></li>
+<li><h3>Corneal Transplants with Eye Bank facility</h3></li>
+<li><h3>Day Care Center</h3></li>
+<li><h3>Dental Center with laboratory and facilities for Maxillo Facial Surgery and Dental Implants</h3></li>
+<li><h3>Dermatology</h3></li>
+<li><h3>Eleven well equipped Operation Theatres including separate Operation Theatres for cardiac and neurosurgery</h3></li>
+<li><h3>Endocrinology and Diabetology</h3></li>
+<li><h3>ENT Department</h3></li>
+<li><h3>Gynaecology and Obstetrics Department with labour rooms</h3></li>
+<li><h3>I.C.U. / C.C.U. / P.I.C.U. / N.I.C.U.</h3></li>
+<li><h3>Intensive Care Unit for trauma and other cases</h3></li>
+<li><h3>Lithotripsy and Urology including Nd : YAG Surgical Laser</h3></li>
+<li><h3>Mobile 'C' Arm Units</h3></li>
+<li><h3>Neonatalogy for highly specialized infant care and Neonatal Surgery</h3></li>
+<li><h3>Neurology and Neurosurgery</h3></li>
+<li><h3>Ophthalmic Laser & Automated Perimetry</h3></li>
+<li><h3>Ophthalmology with facilities for radial keratotomy</h3></li>
+<li><h3>Orthopaedic Department</h3></li>
+<li><h3>Orthopaedics, Rheumatology and Physiotherapy</h3></li>
+<li><h3>Paediatric Intensive Care Unit</h3></li>
+<li><h3>Paediatrics , Paediatric Surgery and Paediatric Urology</h3></li>
+<li><h3>Physiotherapy</h3></li>
+<li><h3>Post Operative Recovery Room for Cardiac, Renal and Neurosurgical cases</h3></li>
+<li><h3>Psychiatry</h3></li>
+<li><h3>Radiation Synovectomy</h3></li>
+<li><h3>Reconstructive Plastic Surgery</h3></li>
+<li><h3>Renal Dialysis Unit</h3></li>
+<li><h3>Respiratory Care Unit for patients needing acute respiratory care facilities</h3></li>
+<li><h3>Speech Therapy with a Child Guidance Clinic</h3></li>
+<li><h3>Vascular Surgery</h3></li>
+<li><h3>Video-endoscopic Surgery</h3></li>
+ 
+
+</ul>
+</div>
+<!-- ends here main content-->
+</div>
+</div>
+<!-- footer here -->
+<div class="footer">
+
+</div>
+<!-- ends here footer -->
+</body>
+</html>

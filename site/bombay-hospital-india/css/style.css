@@ -1,0 +1,509 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+font-size:14px;
+color:#626161;
+line-height:1.5em;
+background:#fff;
+font-family:arial;
+}
+.header
+{
+width:100%;
+height:45px;
+background:#16C8C8;
+border-bottom:4px solid #D01A27;
+}
+.wrapper
+{
+width:100%;
+height:auto;
+ 
+}
+.innerwrapper
+{
+width:780px;
+margin:0 auto;
+}
+.header1
+{
+margin:-35px 0 0 0;
+float:left;
+width:780px;
+height:109px;
+ box-shadow: 6px 0 4px -4px #ccc , -0px 0 4px -4px #ccc; 
+-moz-box-shadow: 6px 0 4px -4px #ccc, -0px 0 4px -4px #ccc; 
+-webkit-box-shadow: 6px 0 4px -4px #ccc, -0px 0 4px -4px #ccc;
+
+}
+.inneheader1
+{
+float:left;
+width:780px;
+height:103px;
+background:url(../images/13.png)
+}
+.logo
+{
+float:left;
+width:490px;
+height:103px;
+margin-top:20px;
+box-shadow: 0px 0 4px -4px #ccc , -5px 0 4px -4px #ccc; 
+-moz-box-shadow: 0px 0 4px -4px #ccc, -5px 0 4px -4px #ccc; 
+-webkit-box-shadow:0px 0 4px -4px #ccc, -5px 0 4px -4px #ccc; 
+}
+.innerlogo
+{
+margin-left:25px;
+}
+.maincontent
+{
+margin:-10px 0 0 0 ;
+float:left;
+width:780px;
+height:auto;
+box-shadow: 6px 0 4px -4px #ccc , -6px 0 4px -4px #ccc; 
+-moz-box-shadow: 6px 0 4px -4px #ccc, -6px 0 4px -4px #ccc; 
+-webkit-box-shadow: 6px 0 4px -4px #ccc, -6px 0 4px -4px #ccc;
+padding-bottom:10px;
+}
+.FL
+{
+margin-top:40px;
+float:left;
+width:160px;
+height:auto;
+margin-left:10px;
+ 
+}
+.centerfor
+{
+float:left;
+background:url(../images/bombay-hospital-centre-for.png) no-repeat;
+width:189px;
+height:67px;
+position:absolute;
+margin-right:-20px;
+z-index:9999;
+ 
+}
+.centerfor h3
+{
+font-size:22px;
+color:#fff;
+padding-left:35px;
+padding-top:20px;
+font-weight:normal;
+}
+.img1
+{
+margin-top:65px;
+float:left;
+width:76px;
+height:87px;
+background:url(../images/heart-centre.png) no-repeat;
+
+}
+.img1:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+height:87px;
+padding-top:30px; 
+cursor:pointer;
+}
+.img2:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+height:87px;
+padding-top:30px; 
+cursor:pointer;
+}
+.img3:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+height:87px;
+padding-top:30px; 
+cursor:pointer;
+}
+.img4:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+height:87px;
+padding-top:30px; 
+cursor:pointer;
+}
+.img5:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+ 
+padding-top:30px; 
+cursor:pointer;
+}
+.img6:hover .text
+{
+opacity:0.6; 
+text-align:center;
+color:#000000;
+font-size:14px;
+width:76px;
+ 
+padding-top:30px; 
+cursor:pointer;
+}
+.text
+{
+width:50px;
+height:27px;
+background:#FFF;
+opacity:0;
+}
+.img2
+{
+margin-left:3px;
+margin-top:65px;
+float:left;
+width:76px;
+height:87px;
+background:url(../images/brain-centre.png) no-repeat;
+}
+
+.img3
+{
+  margin-top:5px;
+float:left;
+width:76px;
+height:87px;
+background:url(../images/weight-loss-surgery.png) no-repeat;
+}
+.img4
+{
+margin-top:5px;
+ margin-left:3px; 
+float:left;
+width:76px;
+height:87px;
+background:url(../images/joint-replacement-centre.png) no-repeat;
+}
+.img5
+{
+margin-top:5px;
+ 
+float:left;
+width:76px;
+height:87px;
+background:url(../images/liver-transplant-surgery.png) no-repeat;
+}
+.img6
+{
+margin-top:5px;
+margin-left:3px; 
+float:left;
+width:76px;
+height:87px;
+background:url(../images/genral-checkup.png) no-repeat;
+}
+/* FR here */
+.FR
+{
+margin-top:40px;
+float:left;
+width:600px;
+height:auto;
+margin-right:10px;
+}
+.component
+{
+margin-top:10px;
+margin-left:2px;
+float:left;
+width:760px;
+height:auto;
+}
+.leftmodule
+{
+float:left;
+width:188px;
+height:342px;
+background:url(../images/facilities.png) no-repeat;
+border-right:1px dashed #16C8C8;
+ 
+padding-left:12px;
+margin-right:5px; 
+}
+.leftmodule h2
+{
+line-height:1.2em; 
+font-size:16px;
+color:#fff;
+text-align:center;
+
+}
+.leftmodule ul 
+{
+list-style:square;
+color:#fff;
+ 
+}
+.leftmodule ul  li
+{
+color:#fff;
+padding-top:0px;
+}
+.content
+{
+margin-top:10px;
+float:left;
+width:548px;
+height:auto;
+margin-left:5px;
+}
+.content ol, ul
+{
+margin-left:20px;
+}
+.content h1
+{
+font-size:22px;
+font-weight:normal;
+color:#16C8C8;
+margin-bottom:5px;
+}
+.content h2
+{
+margin-top:8px;
+font-size:17px;
+ 
+color:#16C8C8;
+margin-bottom:8px;
+}
+.content h3
+{
+font-weight:normal;
+text-align:justify;
+padding-top:5px;
+padding-bottom:5px;
+}
+ 
+
+ /* fixed */
+ .Fixed
+ {
+  background:url(../images/award-background-1.png)no-repeat;
+ float:left;
+ width:200px;
+ height:auto;
+ position:absolute;
+ right:20px;
+ bottom:0px;
+ top:60px;
+ }
+ .Fixed h2
+ {
+padding-top:10px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ }
+ .anotherefixed
+ {
+ 
+ float:left;
+ width:200px;
+ height:auto;
+ position:absolute;
+ right:20px;
+ bottom:0px;
+ top:300px;
+ 
+border:3px solid #fff;
+ }
+ .anotherefixed h3
+ {
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ width:200px;
+height:24px;
+background:#D01A27;
+ }
+ /* left fixed here -*/
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:115px;
+width:200px;
+height:auto;
+background:#16C8C8;
+border:3px solid #fff;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#D01A27;
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#00394D;
+font-size:14px;
+width:200px;
+height:24px;
+ 
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+ 
+}
+.leftfixed form .field label
+{
+color:#fff;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:2px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:2px solid #fff;
+background:none;
+color:#fff;
+}
+.leftfixed form .field select option
+{
+background:#16C8C8;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:none;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#D01A27;
+border:none;
+color:#fff;
+cursor:pointer;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#D01A27;
+color:#fff;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#D01A27;
+color:#fff;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#D01A27;
+border:none;
+color:#fff;
+cursor:pointer;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+.contact
+{
+float:left;
+margin-top:42px;
+margin-left:50px;
+
+}
+.footer
+{
+
+float:left;
+width:100%;
+height:40px;
+background:#D01A27;
+}
+.thank-contact
+{
+margin-top:40px;
+float:left;
+width:760px;
+margin-left:10px;
+height:40px;
+border:2px solid #ccc;
+border-radius:8px;
+}
+.thank-contact p
+{
+text-align:center;
+font-size:20px;
+padding-top:10px;
+ 
+}

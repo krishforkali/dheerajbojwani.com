@@ -1,0 +1,556 @@
+.mobiledoctors,.mobiledoctorsform,.mobileform,{display:none}
+@media only screen and (max-width:640px){
+
+.doctorsimail a:link{word-break:break-word}
+
+.rightabsolutemodule {
+    
+    display: none;
+}
+
+.upperfooter{
+    width: 100%;
+}
+.component h2 {
+    font-weight: normal;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.anotherfooter{
+    width: 100%;
+    height: auto;
+}
+
+
+.container {
+
+    width: 100%;
+}
+.content h3 {
+    text-align: justify;
+    font-weight: normal;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #201f1f;
+}
+.content img{
+    float: none;
+    border: 2px solid #ddd;
+}
+.mainheader{
+    width: 100%;
+    height: auto;
+}
+.inner-header{
+    width: 100%;
+    height: auto;
+    float: none;
+}
+.bannercontent{
+    width: 100%;
+    height: auto;
+    float: none;
+    padding-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+.modulebox {
+    width: 100%;
+    height: auto;
+    float: right;
+    text-align: center;
+}
+.modulebox1 {
+    width: 100%;
+    height: auto;
+    float: right;
+    text-align: center;
+}
+.modulebox2 {
+    width: 100%;
+    height: auto;
+    float: right;
+    text-align: center;
+}
+.modulebox3 {
+    width: 100%;
+    height: auto;
+    float: right;
+    text-align: center;
+}
+
+.bottomcontent{
+        width: 100%;
+    }
+
+.FL img{
+    
+    float: none;
+    text-align: center;
+}
+
+.cnt {
+    width: 100%;
+}
+
+.FR{
+    float: left;
+    margin-left: 12px;
+}
+
+
+ 
+
+.FL {
+
+    margin-top: 8px; 
+    float: left;
+    width: 96%;
+    height: auto;
+    margin-right: 10px;
+    border-right: 1px solid #6F6F73;
+    padding-right: 3px;
+    margin-bottom: 10px;
+    margin-top: 8px;
+    margin-left: 10px;
+}
+
+.logotext{
+	width: 99%;
+	height: auto;
+	float: none;
+}
+
+.logotext img{
+	width: 100%;
+	height: auto;
+	float: none;
+}
+
+.mainbody {
+	width: 99%;
+	height: auto;
+	float: none;
+
+}
+body {
+ background: none;
+
+}
+
+.FRbanner {
+	width: 100%;
+	height: auto;
+	float: none;
+}
+.FRbanner img{
+	width: 96%;
+	height: auto;
+	float: none;
+}
+
+
+
+
+
+.box {
+    float: none;
+    width: auto;
+    height: auto;
+   
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    float: none;
+    text-align: center;
+    margin-left: 60px;
+}
+.box1 img {
+    width: 100%;
+    height: auto;
+    float: none;
+    text-align: center;
+    margin-left: 60px;
+}
+.box2 img {
+    width: 100%;
+    height: auto;
+    float: none;
+    text-align: center;
+    margin-left: 60px;
+}
+.box3 img {
+    width: 100%;
+    height: auto;
+    float: none;
+    text-align: center;
+    margin-left: 60px;
+}
+
+.module {
+    margin-top: 0px;
+    float: none;
+    height: auto;
+    width: 245px;
+} 
+.module1 {
+    margin-top: 0px;
+    float: none;
+    height: auto;
+    width: 245px;
+} 
+.content img {
+    float: none;
+    border: 2px solid #ddd;
+    width: 60%;
+    height: auto;
+    margin-top:2px;
+
+    /* display: block; */
+}
+
+.content img.contentimg {
+    float: none;
+
+}
+
+.content {
+    float: left;
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    text-align: center;
+}
+.content h2 {
+    float: left;
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+}
+.content table {
+    width: 100%;
+    
+}
+
+
+
+.wrapper {
+    width: 92%;
+    margin: 0 auto;
+    height: auto;
+    background: none;
+}
+.innerwrapper{width:auto; height: auto;float: none;}
+.component h1 { color: #90a650;
+	font-size: 16px;
+	 text-align: center;
+	background: #BB2B23;
+    color: #ffffff;}
+/*.column{width:auto;height: 265px;background: url(../images/specialities-background.png) no-repeat;display:none;}*/
+.leftfixed {
+   
+    display: none;
+}
+
+.anotherefixed {
+    float: left;
+    width: 200px;
+    height: 562px;
+    position: absolute;
+    right: 20px;
+    bottom: 0px;
+    top: 135px;
+    background: #028D7A;
+    border: 3px solid #028D7A;
+    display: none;
+}
+.header
+    {width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+    
+    }
+
+ 
+.innerheader {
+	width: auto;
+    height: auto;
+    margin: 0;
+    text-align: center;
+    float: none;
+}
+.logo
+{
+	width: 100%;
+    height: auto;
+    margin: 2px;
+    float: none;
+    text-align: center;
+}
+.logo img
+{
+	width: 100%;
+    height: auto;
+    margin: 0 auto;
+    float: none;
+}
+
+.Uppercontent{
+   width: 100%;
+   height: auto;
+   padding-bottom: 20px;
+}
+.maincontent
+{
+   width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+
+}
+.innermainbody
+{
+	width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    float: none;
+    margin:0 auto;
+}
+.modulebox {
+    width: 100%;
+    height: auto;
+    float: right;
+    text-align: center;
+    margin-top: 3px;
+}
+.footer {
+    float: left;
+    width: 100%;
+    height: auto;
+    height: 20px;
+    background: #2A631E;
+}
+
+.moduleone {
+    width: 100%;
+    height: auto;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    float: none;
+    margin:0 auto;
+    
+}
+
+.innermaincontent{
+    width: 100%;
+    height: auto;
+    margin-left: 0 auto;
+}
+
+.bannermodule img
+{
+	width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+
+}
+.bannermodule {
+    width: 100%;
+    height: auto;
+    margin: 1px;
+    float: none;
+    
+}
+.FL h1 {
+    font-size: 20px;
+    color: #710A1D;
+    font-weight: bold;
+}
+.wrapperbody{
+    width: 98%;
+    height: auto;
+    float: none;
+    margin: 0px;
+}
+
+body{
+    width: 100%;
+    height: auto;
+    float: none;
+    background: #D4F6A3 url(../images/privat-hospital-background.png) repeat-x;
+}
+
+.innerwrapperbody{
+    width: 100%;
+    margin: 0;
+    float: none;
+    height: auto;
+    }
+/*.module
+{
+ 	width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+
+}*/
+.module
+{
+    width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+    text-align: center;
+    margin-top: 10px;
+
+}
+.Uppercontent p{
+    color: #f55f16;
+}
+
+.component
+{
+	width: 100%;
+    height: auto;
+    margin: 0;	
+    float: none;
+    /*background: none;*/
+    margin-left: 0px;
+
+    
+}
+.component h3 {
+    font-weight: normal;
+    text-align: justify;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    
+}
+
+.contact{
+    width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+    text-align: center;
+    display: inline-block;
+}
+.mobiledoctorsform {
+    display: block;
+    width: 99%;
+    height: auto;
+    background: #f55f16;
+    border: 2px solid #464596;
+    float: none;
+    line-height: 3em;
+    
+}
+.submitbuttn input[type="reset"] {
+    width: 60px;
+    height: 22px;
+    background: #255e1a;
+    border: none;
+    color: #FFF;
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+.FR {
+    margin-top: 8px;
+    float: left;
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+.mobiledoctorsform h2 {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 16.8px;
+    color: #ffffff;
+    background: #255e1a;
+    text-align: center;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+.anotherefixed {
+    float: center;
+    width: 200px;
+    height: 562px;
+    position: absolute;
+    right: 20px;
+    bottom: 0px;
+    top: 135px;
+    background: #0F3AB2;
+    border: 3px solid #028D7A;
+}
+.submitbuttn input[type="submit"] {
+    width: 60px;
+    height: 22px;
+    background: #255e1a;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    margin-left: 20px;
+}
+	.mobiledoctorsform  h3{text-align:center;color:#fff;padding-top:5px;height:22px}
+	.mobiledoctorsform  form{padding-top:5px;margin-left:5px;padding-bottom:5px} form .field{min-height:35px}
+	.mobiledoctorsform  form .field label{color:#1463ac;font-size:15px}
+	.mobiledoctorsform  form .field input[type=text]{width:96%;height:25px;border:2px solid #fff;background:0 0;color:#0D219C}
+	.mobiledoctorsform  form .field textarea{width:98%;height:70px;border:none;background:#fff;color:#F59E16}
+	.mobiledoctorsform  form .field select{width: 98%; 
+	height: 25px;
+    border: 2px solid #ffffff;
+    background: 0 0;
+    color: #1463ac;
+    font-size: 14px;
+    text-align: center;}
+	.mobiledoctorsform  form .field select option{background:#f55f16;color:#fff}
+	.mobiledoctorsform .button{margin-top:5px;margin-left:0;text-align:center}
+	.mobiledoctorsform .button input[type=submit]{width:60px;height:25px;border:none;background:#fff;color:#980b03;font-weight:700;cursor:pointer;margin-right:3px}
+	.mobiledoctorsform .button input[type=submit]:hover{color:#042E7A;font-weight:700}
+	.mobiledoctorsform .button input[type=reset]:hover{color:#042E7A;font-weight:700}
+	.mobiledoctorsform .button input[type=reset]{width:60px;height:25px;border:none;background:#fff;color:#980b03;font-weight:700;cursor:pointer}
+	.submitbuttn {
+    margin-top: 40px;
+    margin-left: 0px;
+    text-align: center;
+}
+
+}
+@media only screen and (max-width:480px){}
+/*desktop code start*/
+@media only screen and (min-width:640px){
+	.mobiledoctorsform{display: none; }
+    /*.anotherefixed {display: none;}*/
+}	 
+
+/*desktop code end*/

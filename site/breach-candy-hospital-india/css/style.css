@@ -1,0 +1,313 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+color:#0F5E9E;
+font-family:arial;
+font-size:14px;
+background:#fff;
+line-height:1.5em;
+}
+.upperheader
+{
+float:left;
+width:100%;
+height:121px;
+background:url(../images/header-image.png) center right repeat;
+}
+.inneruppperheader
+{
+margin:0 auto;
+width:780px;
+}
+.logo
+{
+float:left;
+width:333px;
+height:121px;
+margin-left:10px;
+}
+.contact
+{
+float:right;
+width:200px;
+height:65px;
+margin-right:20px;
+margin-top:28px;
+}
+.maincontent
+{
+width:100%;
+height:auto;
+float:left;
+margin-top:15px;
+
+}
+.innermaincontent
+{
+margin:0 auto;
+width:780px;
+
+}
+.component
+{
+border:2px solid #DAE1DA;
+box-shadow:1px 1px 20px 1px #DAE1DA;
+-webkit-box-shadow:1px 1px 20px 1px #DAE1DA;
+width:780px;
+height:auto;
+float:left;
+background:url(../images/middle-background.png) no-repeat;
+}
+.banner
+{
+float:left;
+width:780px;
+height:357px;
+}
+.maincontentfor
+{
+margin-top:10px;
+float:left;
+width:760px;
+margin-left:10px;
+height:auto;
+}
+.img
+{
+float:left;
+width:200px;
+height:126px;
+}
+.imgrightcontent
+{
+float:left;
+width:550px; 
+margin-left:10px;
+margin-top:20px;
+border-bottom:2px solid #B5BAB4;
+padding-bottom:35px;
+}
+.imgrightcontent h1
+{
+color:#D72A8C;
+font-size:24px;
+line-height:1.3em;
+margin-left:10px;
+font-family:pristina;
+}
+.imgrightcontent p
+{
+padding-top:5px;
+height:0px;
+float:right;
+margin-right:10px;
+color:#D72A8C;
+font-size:20px;
+font-weight:bold;
+font-family:pristina;
+}
+.contenthere ul
+{
+list-style-type:square;
+margin-left:15px;
+}
+.contenthere h2
+{
+font-size:18px;
+font-weight:normal;
+margin-top:15px;
+margin-bottom:15px;
+}
+.contenthere
+{
+float:left;
+width:760px;
+height:auto;
+}
+.contenthere h3
+{
+font-weight:normal;
+text-align:justify;
+font-size:14px;
+margin-top:10px;
+margin-bottom:10px;
+}
+ 
+ 
+.anotherefixed
+ {
+ 
+ float:left;
+ width:194px;
+ height:598px;
+ position:absolute;
+ right:20px;
+ bottom:0px;
+ top:130px;
+background:none;
+border:3px solid #fff;
+ }
+ .anotherefixed h3
+ {
+padding-top:3px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ width:194px;
+height:24px;
+background:#1767A8;
+ }
+ 
+ 
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:130px;
+width:200px;
+height:auto;
+background:#FFB326;
+border:3px solid #fff;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#1767A8;
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#00394D;
+font-size:14px;
+width:200px;
+height:24px;
+ 
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+ 
+}
+.leftfixed form .field label
+{
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#0F5D9D;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#0F5D9D;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #fff;
+color:#0F5D9D;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#fff;
+border:none;
+color:#0F5D9D;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#fff;
+color:#0F5D9D;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#fff;
+color:#0F5D9D;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#fff;
+border:none;
+color:#0F5D9D;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+.footer
+{
+float:left;
+width:100%;
+height:30px;
+background:#20558A;
+}
+.thank-contact
+{
+float:left;
+width:750px;
+height:60px;
+ 
+} 
+.thank-contact p
+{
+text-align:center;
+padding-top:20px;
+font-size:20px;
+}

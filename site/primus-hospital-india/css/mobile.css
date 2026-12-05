@@ -1,0 +1,12 @@
+.mobiledoctors,.mobiledoctorsform,.mobileform{display:none}@media only screen and (max-width:640px){.doctorsimail a:link{word-break:break-word}
+.responsive img {width: 100%; height: auto;}
+.leftfixed {
+    position: fixed;
+    left: 20px;
+    top: 135px;
+    width: 200px;
+    height: auto;
+    border: 3px solid #F9C572;
+    display: none;
+}
+.mobiledoctorsform{display:block;width:98%;height:auto;background:#F59E16;border:2px solid #F9C572;float:none;margin-left:1%}.mobiledoctorsform h2{padding-top:5px;padding-bottom:5px;font-size:16.8px;color:#6A5638;background:#F9C572;text-align:center}.mobiledoctorsform .innerFL{width:100%;height:auto;background:#F59E16}.mobiledoctorsform .innerFL h3{text-align:center;color:#fff;padding-top:5px;height:22px}.mobiledoctorsform .innerFL form{padding-top:5px;margin-left:5px;padding-bottom:5px}.innerFL form .field{min-height:35px}.mobiledoctorsform .innerFL form .field label{color:#0D219C;font-size:15px}.mobiledoctorsform .innerFL form .field input[type=text]{width:98%;height:25px;border:1px solid #fff;background:0 0;color:#0D219C}.mobiledoctorsform .innerFL form .field textarea{width:98%;height:70px;border:none;background:#fff;color:#F59E16}.mobiledoctorsform .innerFL form .field select{width:98%;height:25px;border:1px solid #fff;background:0 0;color:#fff;font-size:14px}.mobiledoctorsform .innerFL form .field select option{background:#F59E16;color:#fff}.mobiledoctorsform .button{margin-top:5px;margin-left:0;text-align:center}.mobiledoctorsform .button input[type=submit]{width:60px;height:25px;border:none;background:#fff;color:#F59E16;font-weight:700;cursor:pointer;margin-right:3px}.mobiledoctorsform .button input[type=submit]:hover{color:#0D219C;font-weight:700}.mobiledoctorsform .button input[type=reset]:hover{color:#F59E16;font-weight:700}.mobiledoctorsform .button input[type=reset]{width:60px;height:25px;border:none;background:#fff;color:#F59E16;font-weight:700;cursor:pointer}}

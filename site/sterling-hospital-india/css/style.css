@@ -1,0 +1,381 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+line-height:1.5em;
+color:#626462;
+font-family:arial;
+background:#fff;
+font-size:14px;
+}
+.header
+{
+float:left;
+width:100%;
+height:auto;
+background:#ECECEE;
+}
+.innerheader
+{
+width:780px;
+margin:0 auto;
+}
+.logoheader
+{
+float:left;
+width:780px;
+height:auto;
+background:#fff;
+}
+.logo
+{
+float:left;
+margin-top:10px;
+margin-left:10px;
+}
+.headerimg
+{
+float:left;
+margin-top:10px;
+margin-left:80px;
+}
+.contact
+{
+float:right;
+margin-right:20px;
+margin-top:20px;
+}
+.menu
+{
+margin-top:5px;
+float:left;
+width:780px;
+height:20px;
+background:#00AFDD;
+}
+.banner
+{
+float:left;
+width:780px;
+height:317px;
+}
+.bannercolumn
+{
+float:left;
+width:750px;
+height:auto;
+margin-left:22px;
+}
+.box ,.box1 
+{
+margin-top:2px;
+float:left;
+width:80px;
+height:79px;
+}
+.box2 
+{
+margin-top:6px;
+float:left;
+width:80px;
+height:77px;
+margin-left:2px;
+}
+.box3
+{
+margin-top:4px;
+float:left;
+width:80px;
+height:77px;
+margin-left:2px;
+} 
+.box4
+{
+margin-left:2px;
+margin-top:4px;
+float:left;
+width:80px;
+height:77px;
+} 
+.box5
+{
+margin-left:2px;
+margin-top:4px;
+float:left;
+width:80px;
+height:77px;
+} 
+.box6
+{
+margin-left:2px;
+margin-top:4px;
+float:left;
+width:80px;
+height:77px;
+} 
+.box7,.box8
+{
+margin-left:2px;
+margin-top:4px;
+float:left;
+width:80px;
+height:77px;
+} 
+
+.mainbodyfor
+{
+width:100%;
+height:auto;
+background:#6DB045;
+float:left;
+}
+.innermainbodyfor
+{
+width:780px;
+margin:0 auto;
+}
+.component
+{
+float:left;
+width:780px;
+height:auto;
+background:#fff;
+}
+.innercomponent
+{
+float:left;
+width:780px;
+height:auto;
+text-align:center;
+}
+.article
+{
+float:left;
+width:745px;
+margin-left:15px;
+}
+.article h3
+{
+font-weight:normal;
+font-size:14px;
+text-align:justify;
+margin-top:10px;
+margin-bottom:10px;
+}
+.article ul
+{
+margin-left:20px;
+}
+.article h2
+{
+font-size:16px;
+}
+.footer
+{
+background:#00AFDD;
+float:left;
+width:780px;
+height:20px;
+}
+
+/* left enquiry form css here */
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:130px;
+width:200px;
+height:auto;
+background:#6AB13F;
+border:1px solid #6AB13F;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#277F1E;
+border-bottom:1px solid #277F1E;
+ 
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#007D9E;
+font-size:14px;
+width:200px;
+height:24px;
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+}
+.leftfixed form .field label
+{
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:1px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select option
+{
+background:#277F1E;
+color:#fff;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:1px solid #fff;
+color:#fff;
+background:#6AB13F;
+font-weight:bold;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#277F1E;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#277F1E;
+color:#fff;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#277F1E;
+color:#fff;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#277F1E;
+border:none;
+color:#fff;
+cursor:pointer;
+font-weight:bold;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+img
+{
+border:none;
+}
+
+/* right absolute here */
+.rightabsolutemodule
+{
+z-index:999;
+float:left;
+width:200px;
+height:auto;
+position:absolute;
+top:130px;
+right:20px;
+padding-bottom:5px;
+ border:1px solid #fff;
+ background:none;
+}
+.rightabsolutemodule h2
+{
+width:200px;
+text-align:center;
+background:#277F1E;
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ 
+ 
+height:24px;
+}
+ 
+.rightbox1 img.boximg
+{
+float:left;
+ 
+}
+ .rightbox1
+ {
+ margin-top:3px;
+ margin-bottom:2px;
+ 
+ float:left;
+ width:200px;
+ height:auto;
+ }
+ .leftimgabsolute
+ {
+ position:absolute;
+ background:url(../images/07.jpg) no-repeat;
+ top:218px;
+ border-bottom:20px solid #277F1E;
+ bottom:0px;
+ width:282px;
+ height:280px;
+ }
+ .rightimgabsolute
+ {
+ float:left;
+ position:absolute;
+ background:url(../images/08.jpg) no-repeat;
+ top:218px;
+ border-bottom:20px solid #277F1E;
+ bottom:0px;
+ width:282px;
+ height:280px;
+ right:0px;
+ }

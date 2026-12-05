@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Manipal Hospital India</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.1">
+<meta http-equiv="X--UA-Compatible" content="IE=edge, chrome=1">     
+<link rel="stylesheet" href="css/style.css" media="screen"/>
+<link rel="stylesheet" href="css/mobile.css" media="screen"/>
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+ 
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+<link rel="canonical" href="https://www.dheerajbojwani.com/manipal-hospital-india/">
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Manipal Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Hospital Infrastructure </h2>
+<div class="rightinnerboxmodule">
+ <img src="images/image-1.png" width="200" height="135" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-2.png" width="200" height="135" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-3.png" width="200" height="135" alt="">
+</div> 
+  <div class="rightinnerboxmodule1">
+ <img src="images/image-4.png" width="200" height="135" alt="">
+</div>   
+</div>
+<!-- ends here -->
+<div class="wrapper">
+<div class="innerwrapper">
+<div class="header">
+<div class="logo">
+<a href="/manipal-hospital-india/"><img src="images/manipal-hospital.png" alt="logo"/></a>
+</div>
+<div class="contact">
+<img src="/manipal-hospital-india/images/phone-healthcare.png" alt="Contact No"/>
+</div>
+</div>
+<!-- main body -->
+ 
+<div class="banner">
+<img src="images/manipal-hospital-building.png"    alt="Manipal Hospital India"/>
+</div>
+<div class="component">
+ 
+<div class="box1">
+<img src="images/services.png" alt="Services"/>
+</div>
+<div class="module">
+<img src="images/women-and-child-care.png" alt="Women and child care"/>
+</div>
+<div class="module1">
+<img src="images/eye-care.png" alt="eye care"/>
+</div>
+<div class="module2">
+<img src="images/heart-care.png" alt="Heart Care"/>
+</div>
+<div class="module3">
+<img src="images/robotic-surgery.png" alt="Robotic surgery"/>
+</div>
+<div class="content">
+<h3>Manipal HospitaL BANGALORE , India's first hospital to be ISO 9001:2000 certified for Clinical, Nursing, Diagnostics and Allied Areas. The hospital has been declared winner of the prestigious Golden Peacock National Quality Award 2005 in the service category.</h3>
+<h3>Manipal Hospital, situated on Airport Road, Bangalore is a landmark destination for quality and affordable healthcare. The 600 bed centrally air-conditioned hospital is the first tertiary care multi superspeciality referral centre in Karnataka.
+</h3>
+<h3>It is India's first hospital to be ISO 9001:2000 certified for Clinical, Nursing, Diagnostics and Allied Areas. The hospital has been declared winner of the prestigious Golden Peacock National Quality Award 2005 in the service category.</h3>
+<h3>With a team of some of the best doctors in the world, an attentive staff, state-of-the-art equipment, the hospital provides specialized medical services at affordable costs in over 40 specialties.</h3>
+<h2>Centers of Excellence </h2>
+<ul>
+<li><h3>Manipal Heart Foundation</h3></li>
+<li><h3>Manipal Institute of Neurological Disorders</h3></li>
+<li><h3>Manipal Institute of Nephrology & Urology</h3></li>
+<li><h3>Manipal Comprehensive Cancer Centre</h3></li>
+<li><h3>Manipal Andrology & Reproductive Services</h3></li>
+<li><h3>Manipal Institute of Dental Sciences</h3></li>
+<li><h3>Manipal Institute of Liver and Digestive  Diseases</h3></li>
+<li><h3>Manipal Institute of Sports and Exercise Medicine</h3></li>
+ 
+</ul>
+<h2>Departments</h2>
+<table width="560" class="datatable" cellspacing="0" border="0" cellpadding="0">
+<ul>
+
+<tr>
+<td>
+<li> Accident & Emergency </li>
+</td>
+<td>
+<li> Neurology </li>
+</td>
+</tr>
+<tr>
+<td><li> Anaesthesiology </li></td>
+<td><li> Nuclear Medicine </li></td>
+</tr>
+<tr>
+<td><li>Cardiology</li></td>
+<td><li>Obstetrics & Gynaecology</li></td>
+</tr>
+<tr>
+<td><li>Critical Care Medicine</li></td>
+<td><li>Ophthalmology</li></td>
+</tr>
+<tr>
+<td><li>Dermatology</li></td>
+<td><li>Orthopaedics</li></td>
+</tr>
+<tr>
+<td><li>Diabetes & Endocrinology</li></td>
+<td><li>Paediatric Endocrinology</li></td>
+</tr>
+<tr>
+<td><li>Dietetics</li></td>
+<td><li>Paediatric Surgery</li></td>
+</tr>
+<tr>
+<td><li>ENT</li></td>
+<td><li>Paediatrics</li></td>
+</tr>
+<tr>
+<td><li>Fetal Medicine</li></td>
+<td><li>Physical Medicine & Rehabilitation</li></td>
+</tr>
+<tr>
+<td><li>Gastroenterology</li></td>
+<td><li>Plastic Surgery</li></td>
+</tr>
+<tr>
+<td><li>General Surgery</li></td>
+<td><li>Psychiatry</li></td>
+</tr>
+<tr>
+<td><li>Genetics</li></td>
+<td><li>Radiation Oncology</li></td>
+</tr>
+<tr>
+<td><li>Internal Medicine</li></td>
+<td><li>Radiology</li></td>
+</tr>
+<tr>
+<td><li>Laboratory Services</li></td>
+<td><li>Respiratory Medicine</li></td>
+</tr>
+<tr>
+<td><li>Manipal Andrology & Reproductive Services </li></td>
+<td><li>Rheumatology</li></td>
+</tr>
+<tr>
+<td><li>Manipal Health Check </li></td>
+<td><li>Sports & Exercise medicine</li></td>
+</tr>
+<tr>
+<td><li>Manipal Institute of Dental Science </li></td>
+<td><li>Stem Cell</li></td>
+</tr>
+<tr>
+<td><li>Medical Oncology & Haematology </li></td>
+<td><li>Surgical Gastroenterology</li></td>
+</tr>
+<tr>
+<td><li>Minimally Invasive Surgery </li></td>
+<td><li>Surgical Oncology</li></td>
+</tr>
+<tr>
+<td><li>Nephrology </li></td>
+<td><li>Transfusion Services (Blood Bank)</li></td>
+</tr>
+<tr>
+<td><li>Neuro Surgery </li></td>
+<td><li>Urology</li></td>
+</tr>
+<tr>
+<td> </td>
+<td><li>Vascular surgery</li></td>
+</tr>
+</ul>
+</table>
+<h2>Facilities</h2>
+<ul>
+<li><h3>600-bed strength</h3></li>
+<li><h3>Over 275 consultants</h3></li>
+<li><h3>Over 1700 well-trained support staff</h3></li>
+<li><h3>Over 43 specialties</h3></li>
+<li><h3>Intensive Care Units</h3></li>
+<li><h3>- Medical ICU</h3></li>
+<li><h3> - Intermediate Care ICU</h3></li>
+<li><h3>- Neuro Surgical ICU</h3></li>
+<li><h3>- Paediatric ICU</h3></li>
+<li><h3>- Neonatal ICU</h3></li>
+<li><h3> - Cardiac ICU</h3></li>
+<li><h3>Multi-Speciality Services Under One Roof</h3></li>
+<li><h3>24 X 7 Hi tech Ambulance Services</h3></li>
+<li><h3>24 X 7 Hi tech NABL Accredited Diagnostic Services</h3></li>
+<li><h3>24 X 7 Pharmacy - Free Home Delivery within 5 km Radius</h3></li>
+<li><h3>24 X 7 Blood Bank</h3></li>
+<li><h3>Telemedicine</h3></li>
+<li><h3>Valet Parking Services to Accommodate over 250 Vehicles</h3></li>
+<li><h3>Out Patient Consultations on Sundays & Holidays</h3></li>
+<li><h3>Evening Out Patient Consultations</h3></li>
+<li><h3>Comprehensive Health Check Facility</h3></li>
+
+</ul>
+<h2>Awards</h2>
+<ul>
+<li><h3>First Indian multi-superspeciality hospital to attain ISO 9001:2000 certification for all comprehensive protocols including Clinical, Nursing, Diagnostics and Allied services.</h3></li>
+<li><h3>Golden Peacock National Quality Award, 2005, the first ever hospital in the country to be bestowed such a recognition.</h3></li>
+<li><h3>The Hospital based clinical laboratory is the first to get the NABL accreditation.</h3></li>
+
+</ul>
+<br/>
+</div>
+</div> 
+<!-- ends here main body--> 
+</div>
+</div>
+<!-- footer -->
+<div class="footer"></div>
+<!-- ends here footer -->
+</body>
+</html>

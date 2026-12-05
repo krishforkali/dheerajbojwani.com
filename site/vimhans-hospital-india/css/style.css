@@ -1,0 +1,286 @@
+*{
+margin:0px;
+padding:0px;
+}
+body
+{
+color:#00358B;
+font-size:14px;
+font-family:arial;
+background:#fff;
+line-height:1.5em;
+}
+.header
+{
+width:100%;
+height:100px;
+float:left;
+background:#fff;
+}
+.innerheader
+{
+margin:0 auto;
+width:780px;
+}
+.logo
+{
+margin-top:5px;
+float:left;
+width:517px;
+height:88px;
+}
+.contact
+{
+margin-top:20px;
+float:right;
+width:200px;
+height:65px;
+margin-right:20px;
+}
+.mainmenu
+{
+float:left;
+width:100%;
+height:30px;
+background:#028D7A;
+}
+.mainbody
+{
+float:left;
+width:100%;
+height:auto;
+background:#E5E5E5;
+}
+.innermainbody
+{
+margin:0 auto;
+width:780px;
+}
+.maincontent{
+ 
+float:left;
+box-shadow: 6px 0 4px -4px #ccc , -6px 0 4px -4px #ccc; 
+-moz-box-shadow: 6px 0 4px -4px #ccc, -6px 0 4px -4px #ccc; 
+-webkit-box-shadow: 6px 0 4px -4px #ccc, -6px 0 4px -4px #ccc;
+width:780px;
+height:auto; 
+background:#fff;
+}
+.module
+{
+margin-top:15px;
+float:left;
+width:760px;
+margin-left:10px;
+height:auto;
+}
+.banner
+{
+float:left;
+width:760px;
+height:auto;
+}
+.component
+{
+float:left;
+width:760px;
+height:auto;
+margin-top:5px;
+padding-bottom:10px;
+}
+.component img.componentImg
+{
+float:left;
+margin-right:5px;
+ 
+}
+.component h3
+{
+font-weight:normal;
+text-align:justify;
+font-size:14px;
+}
+.component h2
+{
+font-size:16px;
+margin-top:8px;
+margin-bottom:8px;
+}
+.footer
+{
+float:left;
+background:#00358B;
+width:100%;
+height:30px;
+}
+/* quick enquiry form css here */
+/* left fixed here -*/
+.leftfixed
+{
+position:fixed;
+left:20px;
+top:135px;
+width:200px;
+height:auto;
+background:#028D7A;
+border:3px solid #028D7A;
+}
+.leftfixed h2.leftformheading
+{
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+width:200px;
+height:24px;
+background:#00358B;
+}
+.leftfixed h3
+{
+padding-top:5px;
+text-align:center;
+color:#00394D;
+font-size:14px;
+width:200px;
+height:24px;
+ 
+}
+.leftfixed form
+{
+margin-top:5px;
+margin-left:8px;
+margin-bottom:5px;
+}
+.leftfixed form .field
+{
+height:55px;
+ 
+}
+.leftfixed form .field label
+{
+color:#fff;
+}
+.leftfixed form .field input[type="text"]
+{
+width:180px;
+height:25px;
+border:2px solid #fff;
+background:none;
+color:#fff;
+font-weight:bold;
+}
+.leftfixed form .field select
+{
+width:180px;
+height:25px;
+border:2px solid #fff;
+background:none;
+color:#fff;
+}
+.leftfixed form .field select option
+{
+background:#16C8C8;
+}
+.leftfixed form .field textarea
+{
+width:180px;
+height:70px;
+border:none;
+background:#fff;
+}
+.submitbuttn
+{
+margin-top:45px;
+margin-left:25px;
+}
+.submitbuttn input[type="submit"]
+{
+width:60px;
+height:22px;
+background:#FFFFFF;
+border:none;
+color:#00358B;
+cursor:pointer;
+margin-right:5px;
+}
+.submitbuttn input[type="submit"]:hover
+{
+background:#fff;
+color:#00358B;
+}
+.submitbuttn input[type="reset"]:hover
+{
+background:#ffffff;
+color:#00358B;
+}
+.submitbuttn input[type="reset"]
+{
+width:60px;
+height:22px;
+background:#ffffff;
+border:none;
+color:#00358B;
+cursor:pointer;
+}
+.closebutton
+{
+color:#fff;
+float:right;
+margin-right:5px;
+
+}
+a.remove
+{
+color:#fff;
+font-size:14px;
+}
+a.bottom
+{
+margin-bottom:10px;
+font-size:14px;
+}
+/* right absolute css here */
+
+ .anotherefixed
+ {
+ 
+ float:left;
+ width:200px;
+ height:562px;
+ position:absolute;
+ right:20px;
+ bottom:0px;
+ top:135px;
+ background:#028D7A;
+ border:3px solid #028D7A;
+ 
+ }
+ .anotherefixed h3
+ {
+padding-top:5px;
+text-align:center;
+color:#fff;
+font-size:16px;
+ width:200px;
+height:24px;
+background:#00358B;
+ }
+ /* ends here */
+ .thank-contact
+ {
+ float:left;
+ width:760px;
+ margin-left:0px;
+ margin-bottom:15px;
+ height:60px;
+ border:1px solid #028D7A;
+ box-shadow:1px 1px 10px 1px #028D7A;
+ -webkit-box-shadow:1px 1px 10px 1px #028D7A;
+ -moz-box-shadow:1px 1px 10px 1px #028D7A;
+ }
+  .thank-contact p
+  {
+  text-align:center;
+  font-size:18px;
+  padding-top:20px;
+  }

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Lakeshore Hospital India</title>
+<link rel="stylesheet" type="text/css" href="css/style.css"/>
+<link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/lakeshore-hospital-india/">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>    
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+
+<script type="text/javascript">
+ 
+function validateForm()
+{
+ 
+	
+	if (document.formname.name.value=="")
+    {
+		alert("Name Cannot Be Blank.");
+		document.formname.name.focus();
+		return false;
+	}
+	
+	if (document.formname.email.value=="")
+    {
+		alert("E-mail Address Cannot Be Blank.");
+		document.formname.email.focus();
+		return false;
+	}
+	
+	 if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(document.formname.email.value))
+	   {
+	   }
+		
+       else
+	   {
+		  alert("Invalid E-mail Address! Please re-enter.");
+		  document.formname.email.focus();
+		  return (false);
+   	   }
+	
+	if (document.formname.phoneNo.value=="")
+    {
+		alert("Phone No Cannot Be Blank.");
+		document.formname.phoneNo.focus();
+		return false;
+	}
+	
+ 
+	
+	   if( document.formname.country.value == "-1" )
+   {
+     alert( "Please Select Your Country!" );
+     return false;
+   }
+   
+	
+	if (document.formname.enquiry.value=="")
+    {
+		alert("Enquiry Cannot Be Blank.");
+		document.formname.enquiry.focus();
+		return false;
+	}
+
+ 
+}
+</script>
+</head>
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="formname" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Lakeshore Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="-1" selected="selected">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Hospital Infrastructure </h2>
+<div class="rightinnerboxmodule">
+ <img src="images/image-1.png" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-2.png" alt="">
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-3.png" alt="">
+</div> 
+  <div class="rightinnerboxmodule1">
+ <img src="images/image-4.png" alt="">
+</div>   
+</div>
+<!-- ends here -->
+<div class="header">
+<div class="innerheader">
+<div class="logo">
+<a href="/lakeshore-hospital-india/"><img src="images/lakeshore-hospital-logo.png" alt="Lakeshore Hospital India"/></a>
+</div>
+<div class="contactNo">
+<img src="/lakeshore-hospital-india/images/contact-db-healthcare.png" alt="contact No"/>
+</div>
+</div>
+</div>
+<!-- ends here header -->
+<div class="mainbody">
+<div class="innermainbody">
+<div class="banner">
+<img src="images/lakeshore-hospital.png" width="780" alt="lakeshore-hospital"/>
+</div>
+</div>
+</div>
+<!-- ends here component -->
+<div class="component">
+<div class="innercomponent">
+<div class="content">
+<div class="FL">
+<h3>Lakeshore Hospital at Kochi embodies the concept of a world-class hospital. Defining qualities of a world-class hospital are professional expertise and technology of international standards, streamlined efficiency of service, courteous personal attention and meticulous cleanliness. </h3>
+<h2>Professional expertise</h2>
+<h3>Patients' appraisal of a hospital is based primarily on the professional expertise offered. Keenly aware of this, Lakeshore Hospital has drawn the best professional skills from key sources across India and around the world.</h3>
+<h2>High technology</h2>
+<h3>Over the last half century, medical science has progressed at amazing speed. Transforming changes have been effected in diagnostic and therapeutic technology. Lakeshore Hospital is in step with international progress in healthcare technology.</h3>
+<h2>Courtesy, Efficiency</h2>
+<h3>A culture of pleasing courtesy and brisk efficiency has been inculcated in the entire staff of the hospital. Every patient receives warm and personal attention.</h3>
+<h2>Research</h2>
+<h3>Lakeshore Hospital fosters a culture of scientific inquiry and research among its various specialty departments. Special research attention is paid to diseases endemic to Kerala.</h3>
+<h2>Training, Postgraduate courses</h2>
+<h3>Doctors from centers in India and abroad receive training in advanced endoscopic procedures at the Lakeshore Hospital. There are programmed courses designed to prepare postgraduate students for National Board Examinations.</h3>
+<h2>Cleanliness</h2>
+<h3>A clean hospital is a safer place for patients and a better place to work! The first thing that strikes anyone on entering Lakeshore Hospital is the spotless cleanliness everywhere. Meticulous cleaning is done in every part of the hospital, under the close supervision of a professional housekeeping staff.</h3>
+<h2>Moderate costs</h2>
+<h3>Cost of care at the Lakeshore is kept moderate in order to ensure that the benefits of modern healthcare reach all strata of society. </h3>
+<h2>Facilities</h2>
+<h3>Lakeshore Hospital has a unique distinction to have air, water and surface ambulance services. These rare combinations of facilities have placed the hospital in Limca Book of Records 2004. The helipad at the top of the building will serve to bring patients in critical stages from the airport. Water ambulance service is specially planned to cater to the small islands in and around Kochi.</h3>
+<h3>The hospital has an ultramodern 350-seater auditorium with facilities for live demonstration of operations and advanced endoscopic and interventional radiology procedures from various operation theaters and endoscopic suits.</h3>
+<h3>Other facilities for the patients and relatives include round the clock services like Pharmacy, Laboratory, Radiology & Imaging, Gift & Stationary Shop, Travel Assistance Desk, Business Center, Hospital Library, Internet Cafe etc. The food court will offer menu of choice of various countries and is designed to cater even to patients from abroad.</h3>
+<h2>Ambulance</h2>
+<h3>Lakeshore Ambulance is equipped for modern lifesaving emergency care. On an emergency call, the ambulance quickly reaches the patient's home or the site of accident and trained staff initiates lifesaving treatment without loss of precious time. Concerned specialties at the hospital are alerted in advance to ensure immediate attention on the patient's arrival at the hospital.</h3>
+<h2>Library</h2>
+<h3>Lakeshore medical research foundation library, care to keep essential books and documents. Present collections include all super speciality subject and basic subject. Internet facility is also provided in the library. Library is planning to subscribe more than 80 journals both Indian and foreign origin.</h3>
+<h3>Classified sequence of arrangement using DDC is followed in the library. Collection and service of the library support the teaching, research and clinical services of the hospital.</h3>
+<h2>Foreigners Cell</h2>
+<h3>This cell guides the foreign patients. We have many patients from overseas. Apart from treatment, foreigners are given information regarding sightseeing, tourist destination, ticket etc. The following are the major countries from where patients arrive.</h3>
+<table align="center" width="512" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>USA</td>
+<td>Australia</td>
+<td>Britain</td>
+</tr>
+<tr>
+<td>Canada</td>
+<td>Sweden</td>
+<td>Italy</td>
+</tr>
+<tr>
+<td>France</td>
+<td>Finland</td>
+<td>Malaysia</td>
+</tr>
+<tr>
+<td>Mauritius</td>
+<td>Netherlands</td>
+<td>UAE</td>
+</tr>
+<tr>
+<td>Oman</td>
+<td>Bahrain</td>
+<td>Saudi Arabia</td>
+</tr>
+<tr>
+<td>Qatar</td>
+<td>Kuwait</td>
+<td>Chile</td>
+</tr>
+<tr>
+<td>Tanzania</td>
+<td>Tunisia</td>
+<td>Libya</td>
+</tr>
+<tr>
+<td>Kenya</td>
+<td>Dutch</td>
+<td>Bangladesh</td>
+</tr>
+<tr>
+<td>Maldives</td>
+<td> </td>
+<td>Japan</td>
+</tr>
+</table>
+<br/>
+</div>
+<div class="FR">
+<div class="FRmoduleone">
+<img src="images/heart-centre.png" alt="heart centre"/>
+</div>
+<div class="FRmoduleone">
+<img src="images/achievements.png" alt="achievements"/>
+</div>
+<div class="FRmoduleone">
+<img src="images/heart-patient-care.png" alt="heart-patient-care"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

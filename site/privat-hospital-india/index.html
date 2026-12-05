@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+<title>Privat Hospital India</title>
+<meta charset="utf-8"/>
+<link rel="stylesheet" href="css/style.css" media="screen"/>
+ <link rel="stylesheet" href="css/mobile.css" media="screen"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1.1"/>	 
+
+  <link rel="canonical" href="<!--#include virtual="../includes/desktop-link.php" -->/privat-hospital-india/">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-28692928-1"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'UA-28692928-1');
+</script>  
+<script type="text/javascript" src="jquery.min.js"></script>
+<script src="stickynote.js"></script>
+<script>
+var mysticky2=new stickynote({
+	content:{divid:'stickynote2', source:'inline'},
+	pos:['left', 'bottom'],
+	showfrequency:'always'  //<--no comma following last setting!
+})
+</script> 
+    
+<script type="text/javascript">
+function validateFormMobile(){
+var a=document.forms["formname"]["name"].value;
+var b=document.forms["formname"]["email"].value;
+var c=document.forms["formname"]["phoneNo"].value;
+ var e=document.forms["formname"]["country"].value;
+var d=document.forms["formname"]["enquiry"].value;
+ 
+if(a=="" || a==null)
+{
+alert("Name Can not Be Blank");
+document.formname.name.focus();
+return false;
+}
+
+if(b=="" || b==null)
+{
+alert("Email Address Can not be Blank");
+return false;
+}
+else
+{
+var atpos=b.indexOf("@");
+var dotpos=b.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+  {
+  alert("Invalid E-mail Address Please Re-Enter");
+  document.formname.email.focus();
+  return false;
+  }
+  }
+if(c=="" || c==null || c.length < 10 || c.length > 15 || isNaN(c))
+{
+alert("Phone No. is not valid, Please Enter 10 to 15 Digit Phone No.");
+document.formname.phoneNo.focus();
+return false;
+}
+   if(e== "-1" )
+{
+alert("Please select country");
+document.formname.enquiry.focus();
+return false;
+}   
+    
+  if(d=="" || d==null)
+{
+alert("Enquiry Can not Be Blank");
+document.formname.enquiry.focus();
+return false;
+}
+ 
+}
+</script>      
+    
+    
+    
+<script type="text/javascript">
+function validateForm(){
+var a=document.forms["quiryform"]["name"].value;
+var b=document.forms["quiryform"]["email"].value;
+var c=document.forms["quiryform"]["phoneNo"].value;
+var d=document.forms["quiryform"]["enquiry"].value;
+ 
+if(a=="" || a==null)
+{
+alert("Name Can not Be Blank");
+document.quiryform.name.focus();
+return false;
+}
+
+if(b=="" || b==null)
+{
+alert("Email Address Can not be Blank");
+return false;
+}
+else
+{
+var atpos=b.indexOf("@");
+var dotpos=b.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=b.length)
+  {
+  alert("Invalid E-mail Address Please Re-Enter");
+  document.quiryform.email.focus();
+  return false;
+  }
+  }
+  if(c=="" || c==null)
+{
+alert("Phone No Can not Be Blank");
+document.quiryform.phoneNo.focus();
+return false;
+}
+  if(d=="" || d==null)
+{
+alert("Enquiry Can not Be Blank");
+document.quiryform.enquiry.focus();
+return false;
+}
+ 
+}
+</script>
+</head> 
+<body>
+<!-- left fixed -->
+<div id="stickynote2" class="stickynote1">
+<div class="leftfixed">
+<div class="innerleftform">
+<h2 class="leftformheading">Quick Enquiry <a href="#" onClick="mysticky2.showhidenote('hide');return false" class="remove"><b class="closebutton">[X]</b></a></h2>
+
+<form name="quiryform" action="thank-contact.php" method="post"   onsubmit="return validateForm()">
+<input type="hidden" name="hospitalname" value="Privat Hospital India">
+<div class="field">
+<label>Name</label>
+<input type="text" name="name"  /></div>
+<div class="field">
+<label>Email Address</label>
+<input type="text" name="email"   /></div>
+<div class="field">
+<label>Phone No</label>
+<input type="text" name="phoneNo"   /></div>
+<div class="field">
+<label>Country</label>
+<select name="country"    class="selectbox">
+				  <option value="select">Select Country</option>
+				  <option>Afghanistan</option>
+				  <option>Aland islands</option>
+				  <option>Albania</option>
+				  <option>Algeria</option>
+				  <option>Americal samon</option>
+				  <option>Andorra</option>
+				  <option>Angola</option>
+				  <option>Anguilla</option>
+				  <option>Antarctica</option>
+				  <option>Antigua and Barbuda</option>
+				  <option> Argentina</option>
+				  <option>Armenia</option>
+				  <option>Aruba</option>
+				  <option>Australia</option>
+				  <option>Autria</option>
+				  <option>Azerbaja</option>
+				  <option>Bahamas</option>
+				  <option>Behrain</option>
+				  <option>Bangladesh</option>
+				  <option>Barbados</option>
+				  <option>Baraus</option>
+				  <option>Belgium</option>
+				  <option>Belize</option>
+				  <option>Benin</option>
+				  <option>Bermuda</option>
+				  <option>Bhutan</option>
+				  <option>Bolivia</option>
+				  <option>Bostwana</option>
+				  <option>Bouvet island</option>
+				  <option>Brazil</option>
+				  <option>British indian Ocean Territory</option>
+				  <option>Brunei</option>
+				  <option>Bulgaria</option>
+				  <option>Burkina Faso</option>
+				  <option>Burundi</option>
+				  <option>Cambodia</option>
+				  <option>cameroon</option>
+				  <option>canada</option>
+				  <option>cape varde</option>
+				  <option>Cayman Islands</option>
+				  <option>chad</option>
+				  <option>chile</option>
+				  <option>Chine</option>
+                  <option>Chrismas island</option>
+ 				  <option>cocos islands</option>
+                  <option>Colombia</option>	
+                  <option>Comoros</option>
+				  <option>congo</option>
+				  <option>cook islands</option>
+				  <option>costa Rica</option>
+				  <option>Croatia</option>
+				  <option>cuba</option>
+				  <option>Cyprus</option>
+				  <option>Czech Republic</option>
+				  <option>Denmark</option>
+				  <option>Djubouti</option>
+				  <option>Dominica</option>
+				  <option>Dominican Reblic</option>
+				  <option>Ecuador</option>
+				  <option>Egypt</option>
+				  <option>EI Salvador</option>
+				  <option>Eritrea</option>
+				  <option>Estonia</option>
+				  <option> Ethiopia</option>
+				  <option>Falkland Islands</option>
+				  <option>faroe islands</option>
+				  <option>fiji</option>
+				  <option>Finland</option>
+				  <option>france</option>
+				  <option>Frech Guiana</option>
+				  <option>French polynesia</option>
+				  <option>Gabon</option>
+				  <option>Gambia</option>
+				  <option>Georgia</option>
+				  <option>Germany</option>
+				  <option>Ghana</option>
+				  <option>Gibraltar</option>
+				  <option>Brunei</option>
+				  <option>Greece</option>
+				  <option>Greenland</option>
+				  <option>Grenada</option>
+				  <option>Guadelpupe</option>
+				  <option>Guam</option>
+				  <option>Guatemale</option>
+				  <option>Gurnsey</option>
+				  <option>Guine</option>
+				  <option>Guyana</option>
+				  <option>Haiti</option>
+				  <option>Honduras</option>
+				  <option>Hong KOng</option>
+				  <option>Hungery</option>
+				  <option>iceland</option>
+				  <option>Brunei</option>
+				  <option>India</option>
+				  <option>Brunei</option>
+				  <option> Indonesia</option>
+				  <option>Iran</option>
+				  <option>iraq</option>
+				  <option>Ireland</option>
+				  <option>Isle of man</option>
+				  <option>Israel</option>
+				  <option>Itly</option>
+				  <option>Jamaica</option>
+				  <option>Japan</option>
+				  <option>Jersey</option>
+				  <option>Jordan</option>
+				  <option>Kazakhstan</option>
+				  <option>Kenya</option>
+				  <option>Kiribati</option>
+				  <option>Kuwait</option>
+				  <option>Kyrgyzstab</option>
+				  <option>Laos</option>
+				  <option>Latvia</option>
+				  <option>lebanon</option>
+				  <option>lesotho</option>
+				  <option>Liberia</option>
+				  <option>Libya</option>
+				  <option>Liechtenstein</option>
+				  <option>Lithuania</option>
+				  <option>Luxembourg</option>
+				  <option>Lithuania</option>
+				  <option>Macao</option>
+				  <option>macedonia</option>
+				  <option>Madagascar </option>
+				  <option>Malawi</option>
+				  <option>Malaysia</option>
+				  <option>Mali</option>
+				  <option>Malta</option>
+				  <option>Marshali Islands</option>
+				  <option>Martinique</option>
+				  <option>Mauritania</option>
+				  <option>Mautitius</option>
+				  <option>Mayotte</option>
+				  <option>Maxica</option>
+				  <option>Micronesia</option>
+				  <option>Moldova</option>
+				  <option>Monaco</option>
+				  <option>Mongolia</option>
+				  <option>Montenegro</option>
+				  <option>Montserrat</option>
+				  <option>Morocco</option>
+				  <option>Mozambique</option>
+				  <option>Myanmar</option>
+				  <option>Nambia</option>
+				  <option>Naura</option>
+				  <option>Nepal</option>
+			      <option>Netherlands</option>
+				  <option>Netherlands Antilies</option>
+			      <option>New Caledonia</option>
+				  <option>New zealand</option>
+			      <option>Nicargua</option>
+				  <option>Niger</option>
+				  <option>Nigeria</option>
+				  <option>Niue</option>
+				  <option>Norfolk Island</option>
+				  <option>Northern Mariana  Islands</option>
+				  <option>North Koria</option>
+				  <option> Norway</option>
+			      <option>omen</option>
+			      <option>Pakistan</option>
+			      <option>Palau</option>
+				  <option>Palestinia Territories </option>
+				  <option>Panama</option>
+				  <option>Palau</option>
+				  <option>Peru</option>
+				  <option>Philipines</option>
+			       <option>Pitcairn</option>
+				   <option>Poland</option>
+				    <option>Portugal</option>
+				  <option>Puerto Rice</option>
+				  <option>Qatar</option>
+				  <option>Reunion</option>
+				  <option>Romania</option>
+				  <option>Russia</option>
+				  <option>Rwanda</option>
+			      <option>Saint Helena</option>
+				   <option>Saint kitts and Nevis</option>
+				   <option>Saint Lucia</option>
+				   <option>Samoa</option>
+				  <option>San Marino</option>
+				  <option>Sao Tome and Principole</option>
+				  <option>Saudi Arabia</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				   <option>Serbia and Montenegro</option>
+				   <option>Senegal</option>
+				   <option>Serbia</option>
+				    <option>Seychelles</option>
+				  <option>Sierra Leone</option>
+				  <option>Singapore</option>
+				  <option>Slovakia</option>
+				  <option>Slovenia</option>
+				  <option>Solomon Islands</option>
+				  <option>Somalia</option>
+				  <option>Sauth Africa</option>
+				  <option>South Georgia</option>
+				  <option>South Koria</option>
+				  <option>Spain</option>
+				  <option>Sri Lanka</option>
+				  <option>Sudan</option>
+				  <option>Suriname</option>
+				  <option>Svalbard and Jan  Mayan</option>
+				  <option>Swaziland</option>
+				  <option>Sweden</option>
+				  <option>Switzerland</option>
+				  <option>Syria</option>
+				  <option>Taiwan</option>
+				  <option>Tajikistan</option>
+				  <option>Tenzania</option>
+				  <option>Thailand</option>
+				  <option>Timor-testo</option>
+			      <option>Togo</option>
+				  <option>Tokelau</option>
+				  <option>Tonga</option>
+				   <option>Trinidad and Tobago</option>
+				   <option>Togo</option>
+				    <option>Tokelau</option>
+				  <option>Tunisia</option>
+				  <option>Turkey</option>
+				  <option>Turkmenistan</option>
+				  <option>Turks and caicos islands</option>
+				  <option>Tovalu</option>
+				  <option>Uganda</option>
+                  <option>Ukria</option>	
+      			  <option>United arab Emirates</option> 
+                  <option>United kingdom</option>				  
+				  <option>United state</option>
+			      <option>Uruguay</option>
+				  <option>Uzekistan</option>
+				  <option>vanuatu</option>
+				  <option>Vatican city</option>
+				  <option>Venezuela</option>
+				  <option>vietnam</option>
+				  <option>virgin islands, British</option>
+				  <option>Virgin islands, USA</option>
+				  <option>Western sahara</option>
+				  <option>yemen</option>
+				  <option>zambia</option>
+				  <option>Zimbabve</option>
+				  </select></div>
+<div class="field">
+<label>Enquiry</label>
+<textarea name="enquiry"></textarea></div>
+ 
+<div class="submitbuttn">
+<input type="submit" name="submit" value="Submit"/>
+<input type="reset" name="reset" value="Reset"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- ends leftfixed -->
+<!-- right module here -->
+<div class="rightabsolutemodule">
+<h2>Hospital Infrastructure </h2>
+<div class="rightinnerboxmodule">
+ <img src="images/image-1.png" width="200" height="135" alt="">
+ <p>Pediatric Care</p>
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-2.png" width="200" height="135" alt="">
+  <p>Gynecology</p>
+</div> 
+ <div class="rightinnerboxmodule1">
+ <img src="images/image-3.png" width="200" height="135" alt="">
+   <p>Dentistry</p>
+</div> 
+  <div class="rightinnerboxmodule1">
+ <img src="images/image-4.png" width="200" height="135" alt="">
+   <p>Nephrology</p>
+</div>   
+</div>
+<!-- ends here -->
+<div class="wrapper">
+<div class="container">
+<div class="header">
+<div class="logo">
+<a href="/privat-hospital-india/"><img src="images/privat-hospital.png" alt="privat hospital"/></a>
+</div>
+<div class="contact">
+<img src="images/contact-forerunner-healthcare.png" alt=""/>
+</div>
+</div>
+<div class="Uppercontent">
+<p><i>20 years of excellence in Healthcare delivery Privat Hospital and the privat Healthcare Group Continues to deliver qualitative <br/>
+Healthcare services in india and Abroad.</i>
+</p>
+</div>
+<div class="banner">
+<img src="images/private-hospital-building.png"/>
+</div>
+<div class="bannercontent">
+<h1>Privat has a experienced team of best Pediatrician in Gurgaon, Best Gynecologist, Best Dentists.</h1>
+
+</div>
+    <div class="mobiledoctorsform">
+									<h2 class="leftformheading">Quick Enquiry  </h2>
+									<form name="formname" action="thank-contact.php" method="post" onsubmit="return validateFormMobile()">
+										<input type="hidden" name="hospitalname" value="Prince Aly Khan Hospital India">
+											<div class="field">
+												<input type="text" name="name" placeholder="Name">
+											</div>
+											<div class="field">
+												<input type="text" name="email" placeholder="Email Address">
+											</div>
+											<div class="field">
+												<input type="text" name="phoneNo" placeholder="Phone No">
+											</div>
+											<div class="field">
+												<select name="country" class="selectbox">
+													<option value="-1" selected="selected">Select Country</option>
+													<option>Afghanistan</option>
+													<option>Aland islands</option>
+													<option>Albania</option>
+													<option>Algeria</option>
+													<option>Americal samon</option>
+													<option>Andorra</option>
+													<option>Angola</option>
+													<option>Anguilla</option>
+													<option>Antarctica</option>
+													<option>Antigua and Barbuda</option>
+													<option> Argentina</option>
+													<option>Armenia</option>
+													<option>Aruba</option>
+													<option>Australia</option>
+													<option>Autria</option>
+													<option>Azerbaja</option>
+													<option>Bahamas</option>
+													<option>Behrain</option>
+													<option>Bangladesh</option>
+													<option>Barbados</option>
+													<option>Baraus</option>
+													<option>Belgium</option>
+													<option>Belize</option>
+													<option>Benin</option>
+													<option>Bermuda</option>
+													<option>Bhutan</option>
+													<option>Bolivia</option>
+													<option>Bostwana</option>
+													<option>Bouvet island</option>
+													<option>Brazil</option>
+													<option>British indian Ocean Territory</option>
+													<option>Brunei</option>
+													<option>Bulgaria</option>
+													<option>Burkina Faso</option>
+													<option>Burundi</option>
+													<option>Cambodia</option>
+													<option>cameroon</option>
+													<option>canada</option>
+													<option>cape varde</option>
+													<option>Cayman Islands</option>
+													<option>chad</option>
+													<option>chile</option>
+													<option>Chine</option>
+													<option>Chrismas island</option>
+													<option>cocos islands</option>
+													<option>Colombia</option>
+													<option>Comoros</option>
+													<option>congo</option>
+													<option>cook islands</option>
+													<option>costa Rica</option>
+													<option>Croatia</option>
+													<option>cuba</option>
+													<option>Cyprus</option>
+													<option>Czech Republic</option>
+													<option>Denmark</option>
+													<option>Djubouti</option>
+													<option>Dominica</option>
+													<option>Dominican Reblic</option>
+													<option>Ecuador</option>
+													<option>Egypt</option>
+													<option>EI Salvador</option>
+													<option>Eritrea</option>
+													<option>Estonia</option>
+													<option> Ethiopia</option>
+													<option>Falkland Islands</option>
+													<option>faroe islands</option>
+													<option>fiji</option>
+													<option>Finland</option>
+													<option>france</option>
+													<option>Frech Guiana</option>
+													<option>French polynesia</option>
+													<option>Gabon</option>
+													<option>Gambia</option>
+													<option>Georgia</option>
+													<option>Germany</option>
+													<option>Ghana</option>
+													<option>Gibraltar</option>
+													<option>Brunei</option>
+													<option>Greece</option>
+													<option>Greenland</option>
+													<option>Grenada</option>
+													<option>Guadelpupe</option>
+													<option>Guam</option>
+													<option>Guatemale</option>
+													<option>Gurnsey</option>
+													<option>Guine</option>
+													<option>Guyana</option>
+													<option>Haiti</option>
+													<option>Honduras</option>
+													<option>Hong KOng</option>
+													<option>Hungery</option>
+													<option>iceland</option>
+													<option>Brunei</option>
+													<option>India</option>
+													<option>Brunei</option>
+													<option> Indonesia</option>
+													<option>Iran</option>
+													<option>iraq</option>
+													<option>Ireland</option>
+													<option>Isle of man</option>
+													<option>Israel</option>
+													<option>Itly</option>
+													<option>Jamaica</option>
+													<option>Japan</option>
+													<option>Jersey</option>
+													<option>Jordan</option>
+													<option>Kazakhstan</option>
+													<option>Kenya</option>
+													<option>Kiribati</option>
+													<option>Kuwait</option>
+													<option>Kyrgyzstab</option>
+													<option>Laos</option>
+													<option>Latvia</option>
+													<option>lebanon</option>
+													<option>lesotho</option>
+													<option>Liberia</option>
+													<option>Libya</option>
+													<option>Liechtenstein</option>
+													<option>Lithuania</option>
+													<option>Luxembourg</option>
+													<option>Lithuania</option>
+													<option>Macao</option>
+													<option>macedonia</option>
+													<option>Madagascar </option>
+													<option>Malawi</option>
+													<option>Malaysia</option>
+													<option>Mali</option>
+													<option>Malta</option>
+													<option>Marshali Islands</option>
+													<option>Martinique</option>
+													<option>Mauritania</option>
+													<option>Mautitius</option>
+													<option>Mayotte</option>
+													<option>Maxica</option>
+													<option>Micronesia</option>
+													<option>Moldova</option>
+													<option>Monaco</option>
+													<option>Mongolia</option>
+													<option>Montenegro</option>
+													<option>Montserrat</option>
+													<option>Morocco</option>
+													<option>Mozambique</option>
+													<option>Myanmar</option>
+													<option>Nambia</option>
+													<option>Naura</option>
+													<option>Nepal</option>
+													<option>Netherlands</option>
+													<option>Netherlands Antilies</option>
+													<option>New Caledonia</option>
+													<option>New zealand</option>
+													<option>Nicargua</option>
+													<option>Niger</option>
+													<option>Nigeria</option>
+													<option>Niue</option>
+													<option>Norfolk Island</option>
+													<option>Northern Mariana  Islands</option>
+													<option>North Koria</option>
+													<option> Norway</option>
+													<option>omen</option>
+													<option>Pakistan</option>
+													<option>Palau</option>
+													<option>Palestinia Territories </option>
+													<option>Panama</option>
+													<option>Palau</option>
+													<option>Peru</option>
+													<option>Philipines</option>
+													<option>Pitcairn</option>
+													<option>Poland</option>
+													<option>Portugal</option>
+													<option>Puerto Rice</option>
+													<option>Qatar</option>
+													<option>Reunion</option>
+													<option>Romania</option>
+													<option>Russia</option>
+													<option>Rwanda</option>
+													<option>Saint Helena</option>
+													<option>Saint kitts and Nevis</option>
+													<option>Saint Lucia</option>
+													<option>Samoa</option>
+													<option>San Marino</option>
+													<option>Sao Tome and Principole</option>
+													<option>Saudi Arabia</option>
+													<option>Senegal</option>
+													<option>Serbia</option>
+													<option>Serbia and Montenegro</option>
+													<option>Senegal</option>
+													<option>Serbia</option>
+													<option>Seychelles</option>
+													<option>Sierra Leone</option>
+													<option>Singapore</option>
+													<option>Slovakia</option>
+													<option>Slovenia</option>
+													<option>Solomon Islands</option>
+													<option>Somalia</option>
+													<option>Sauth Africa</option>
+													<option>South Georgia</option>
+													<option>South Koria</option>
+													<option>Spain</option>
+													<option>Sri Lanka</option>
+													<option>Sudan</option>
+													<option>Suriname</option>
+													<option>Svalbard and Jan  Mayan</option>
+													<option>Swaziland</option>
+													<option>Sweden</option>
+													<option>Switzerland</option>
+													<option>Syria</option>
+													<option>Taiwan</option>
+													<option>Tajikistan</option>
+													<option>Tenzania</option>
+													<option>Thailand</option>
+													<option>Timor-testo</option>
+													<option>Togo</option>
+													<option>Tokelau</option>
+													<option>Tonga</option>
+													<option>Trinidad and Tobago</option>
+													<option>Togo</option>
+													<option>Tokelau</option>
+													<option>Tunisia</option>
+													<option>Turkey</option>
+													<option>Turkmenistan</option>
+													<option>Turks and caicos islands</option>
+													<option>Tovalu</option>
+													<option>Uganda</option>
+													<option>Ukria</option>
+													<option>United arab Emirates</option>
+													<option>United kingdom</option>
+													<option>United state</option>
+													<option>Uruguay</option>
+													<option>Uzekistan</option>
+													<option>vanuatu</option>
+													<option>Vatican city</option>
+													<option>Venezuela</option>
+													<option>vietnam</option>
+													<option>virgin islands, British</option>
+													<option>Virgin islands, USA</option>
+													<option>Western sahara</option>
+													<option>yemen</option>
+													<option>zambia</option>
+													<option>Zimbabve</option>
+												</select>
+											</div>
+											<div class="field">
+												<textarea name="enquiry" placeholder="Enquiry"></textarea>
+											</div>
+											<div class="submitbuttn">
+												<input type="submit" name="submit" value="Submit">&nbsp;
+												<input type="reset" name="reset" value="Reset">
+											</div>
+										</form>
+									</div>
+    
+    
+    
+<div class="modulebox">
+<div class="moduleone">
+<img src="images/image-1.png" width="190" height="96"/>
+</div>
+<div class="moduleone">
+<img src="images/image-2.png" width="190" height="96"/>
+</div>
+<div class="moduleone">
+<img src="images/image-3.png" width="190" height="96"/>
+</div>
+<div class="moduleone">
+<img src="images/image-4.png" width="190" height="96"/>
+</div>
+
+</div>
+<div class="content">
+<h3>Privat Hospital is a 75 bed multi-specialty modern health care facility, which attempts to make the experience of a hospital stress free under the circumstances of illness or injuries. The hospital is on the M.G. Road just off the Delhi - Jaipur national Highway No.8 in Gurgaon. It is within a 15 min drive from the International Airport and about 35 min drive from the Diplomatic Enclave.</h3>
+<h3>It was started by Dr. Kalyan S Sachdev in 1995 and has since grown in stature and reputation.</h3>
+<h2>Hospital Infrastructure</h2>
+<h3>Architectural design is unique with patient friendly plan and layout. It is surrounded by well maintained lawns and gardens providing an aesthetic and soothing touch of nature within its boundaries. A roof top lawn on the first floor has camouflaged portals for natural lighting of OPD and reception. Parking area within the boundary ensures an ease of parking for patients and other visitors.</h3>
+<h3>The hospital operates under a high standard of Hygiene and Medical Care. It is clean, spacious and well lit. The corridors and patient rooms have also plenty of sunlight. The diagnosis and treatment of the patients is carried out by highly qualified Senior Physicians assisted by team of doctors and paramedical staff. </h3>
+<h2>Specialties at Privat Hospital</h2>
+<ul>
+<li><h3>General Medicine</h3></li>
+<li><h3>Internal Medicine</h3></li>
+<li><h3>Cardiology</h3></li>
+<li><h3>Nephrology</h3></li>
+<li><h3>Gastroenterology</h3></li>
+<li><h3>Paediatrics and Neonatology</h3></li>
+<li><h3>Gynaecology & Obstetrics</h3></li>
+<li><h3>Orthopaedics & Traumatology</h3></li>
+<li><h3>Arthroscopic Surgery</h3></li>
+<li><h3>Radiology and Imaging services</h3></li>
+<li><h3>Psychiatry</h3></li>
+<li><h3>Neurology</h3></li>
+<li><h3>Dermatoloty</h3></li>
+<li><h3>Ophthalmology</h3></li>
+<li><h3>Dentistry</h3></li>
+<li><h3>Miocrobiology & Pathology</h3></li>
+<li><h3>Laboratory Medicine</h3></li>
+<li><h3>General Surgery</h3></li>
+<li><h3>GI Surgery</h3></li>
+<li><h3>Minimal Invasive Surgery</h3></li>
+<li><h3>Endoscopic Surgery</h3></li>
+<li><h3>Plastic and Reconstructive Surgery</h3></li>
+<li><h3>Aesthetic Surgery</h3></li>
+<li><h3>Paediatric Surgery</h3></li>
+<li><h3>Neurosurgery</h3></li>
+<li><h3>ENT</h3></li>
+<li><h3>Urology</h3></li>
+
+
+</ul>
+<h2>Facilities Offered by Privat Hospital</h2>
+<ul>
+<li><h3>OPD</h3></li>
+<li><h3>IPD /ICU</h3></li>
+<li><h3>Casualty</h3></li>
+<li><h3>Ambulance</h3></li>
+<li><h3>Diagnostic Services</h3></li>
+<li><h3>O.T. / Labour Room </h3></li>
+<li><h3>Physiotherapy</h3></li>
+<li><h3>Kidney Dialysis</h3></li>
+<li><h3>Pharmacy</h3></li>
+<li><h3>Kitchen & Catering Services</h3></li>
+<li><h3>Tele Medicine services</h3></li>
+ 
+
+</ul>
+</div>
+</div>
+</div>
+<div class="footer"></div>
+</body>
