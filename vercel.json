@@ -11,6 +11,6 @@
   ],
   "redirects": [
     { "source": "/blog", "destination": "https://www.dheerajbojwani.com/blog/", "permanent": false },
-    { "source": "/blog/:path*", "destination": "https://www.dheerajbojwani.com/blog/:path*", "permanent": false }
+    { "source": "/blog/((?!assets/).+)", "destination": "https://www.dheerajbojwani.com/blog/$1", "permanent": false }
   ]
 }
