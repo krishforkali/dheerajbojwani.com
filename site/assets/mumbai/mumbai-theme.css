@@ -1,0 +1,46 @@
+/* Neurosurgeons in Mumbai in the navy / ice grey / golden theme.
+   Loaded after mumbai.css and ../home/theme.css. */
+main h3,.m-price .m-amount b,.m-who b{font-family:"Segoe UI",Inter,Arial,sans-serif}
+.m-intro .eyebrow{color:var(--teal)}
+
+.m-btn{border-radius:6px}
+.m-btn.line{border-color:#5c7a95}
+
+.m-frame{border-color:var(--gold);border-width:4px;border-radius:12px}
+.m-frame img{border-radius:6px}
+
+#Surgeons .m-intro,.m-tour .m-intro{border-bottom:3px solid var(--gold)}
+.m-doc,.m-hosp{border-color:var(--line);border-top:4px solid var(--gold);border-radius:10px}
+.m-docTop span{background:var(--blush);border-radius:6px}
+
+.m-price{background:var(--gold)}
+.m-price p,.m-price .eyebrow{color:var(--teal)}
+.m-price .m-btn{background:var(--teal);border-color:var(--teal);color:#fff}
+.m-price .m-btn.line,.m-price .m-btn.white{background:#fff;border-color:#fff;color:var(--teal)}
+
+.m-band{background:var(--blush);border-left:5px solid var(--gold);border-radius:8px}
+.m-patient img{border:5px solid var(--gold);border-radius:10px}
+.m-patient .m-stars,.m-steps b{color:#8a6a00}
+.m-steps li{border-color:var(--line);border-top:4px solid var(--gold);border-radius:10px}
+.m-collage{background:var(--gold);border-radius:12px}
+.m-collage img{border-radius:8px}
+
+.m-author{border-color:var(--line);border-radius:8px}
+.m-mission{background:var(--blush);border-left:5px solid var(--gold);border-radius:8px}
+.m-video{border-color:var(--line);border-bottom:5px solid var(--gold);border-radius:10px}
+.m-video span{color:var(--teal)}
+.m-rel a{border-color:var(--line);border-bottom:4px solid var(--gold);border-radius:8px}
+
+/* navy sections */
+main .m-navy{background:var(--teal);color:#fff}
+.m-navy .m-intro,.m-navy .m-intro h2,.m-navy .m-intro .eyebrow,.m-navy .m-quote h2,.m-navy .m-patient h3,.m-navy .m-patient .eyebrow{color:#fff}
+.m-navy .m-quote p,.m-navy .m-patient p{color:#dbe6f1}
+.m-navy .m-patient .m-stars{color:var(--gold)}
+.m-navy .m-quote a:not(.m-btn){color:var(--gold)}
+
+footer .m-cols h4,.m-end a{color:var(--gold)}
+.m-cols,footer .m-cols{border-color:#35597a}
+footer.m-foot .g-more{margin:0;padding-top:20px}
+.m-navy .m-rel a{color:var(--teal)}
+@media(min-width:861px){main .m-hero .wrap{width:min(1248px,88%)}}
+.m-heroText h1{font-size:clamp(32px,3.5vw,50px);line-height:1.2}
