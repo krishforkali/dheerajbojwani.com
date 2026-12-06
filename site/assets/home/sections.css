@@ -235,3 +235,59 @@
   linear-gradient(90deg,rgba(18,59,93,.22),rgba(18,59,93,0)) left top/100% 2px no-repeat,
   linear-gradient(90deg,rgba(18,59,93,.16),rgba(18,59,93,0)) left bottom/80% 2px no-repeat}
 @media(max-width:640px){.x-title h2::before,.x-title h2::after{flex-basis:34px}}
+
+/* ---- mock1 mobile polish ---- */
+@media(max-width:640px){
+  .x-wrap{width:calc(100% - 32px)}
+  .x-sec{padding:28px 0 32px}
+  .x-trust{font-size:16px;padding:14px 16px}
+  .x-title{margin-bottom:18px}
+  .x-title h2{font-size:21px;gap:10px}
+  .x-title h2::before,.x-title h2::after{flex-basis:22px}
+  .x-title p{font-size:14px}
+  .x-steps{gap:12px}
+  .x-steps li{padding:12px 14px 14px}
+  .x-stepHead{padding-bottom:9px;margin-bottom:9px}
+  .x-stepHead b{width:32px;height:32px;font-size:17px}
+  .x-steps h3{font-size:15px}
+  .x-steps p{font-size:13.5px}
+  .x-doc img{aspect-ratio:1}
+  .x-doc .x-cap{font-size:12.5px}
+  /* cost table: one card per procedure */
+  .x-tableBox{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible}
+  .x-cost,.x-cost tbody{display:block}
+  .x-cost thead{display:none}
+  .x-cost tbody tr{display:grid;grid-template-columns:1fr 1fr 1fr;background:#fff!important;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 3px 10px rgba(18,59,93,.06)}
+  .x-cost tbody tr+tr{margin-top:10px}
+  .x-cost tbody tr+tr>*{border-top:0}
+  .x-cost tbody th{grid-column:1/-1;background:var(--ice);font-weight:600;font-size:15px;padding:10px 14px}
+  .x-cost td,.x-cost td.in{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 12px;font-size:15px;background:#fff!important;border-left:0}
+  .x-cost td+td{border-left:1px solid var(--line)}
+  .x-cost td::before{content:attr(data-l);font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cap)}
+  .x-cost td.in{background:var(--ltyellow)!important;font-size:18px}
+  .x-cost td.in::before{color:var(--navy)}
+  .x-note{font-size:13px}
+  .x-feature{min-height:210px}
+  .x-play{width:58px;height:58px}
+  .x-play svg{width:32px;height:32px}
+  .x-home .x-overlay .x-name{font-size:16px}
+  .x-name i{width:28px;height:28px}
+  .x-pair a{padding:12px}
+  .x-badges li{padding:11px 12px}
+  .x-why li{padding:16px 16px 18px}
+  .x-about{padding:12px 16px}
+  .x-services li{min-height:110px;font-size:13.5px}
+  .x-services i{width:48px;height:48px}
+  .x-services svg{width:28px;height:28px}
+  .x-blog a{font-size:14px}
+}
+@media(max-width:340px){
+  .x-docs{grid-template-columns:1fr}
+  .x-doc img{aspect-ratio:5/4}
+}
+.x-steps,.x-docs{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1180px){.x-steps h3{white-space:normal}}
+@media(max-width:960px){.x-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.x-steps{grid-template-columns:1fr}.x-docs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:641px) and (max-width:960px){.x-docs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:340px){.x-docs{grid-template-columns:1fr}}

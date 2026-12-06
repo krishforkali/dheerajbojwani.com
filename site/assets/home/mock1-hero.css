@@ -156,3 +156,107 @@
   .h-card h2{font-weight:700}
   .h-card li::before{content:"";font-size:0;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.500 12.500l4.300 4.300L18.500 8' fill='none' stroke='%23123b5d' stroke-width='3.400' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/66% no-repeat}
 }
+
+/* ---- mock1 mobile and tablet polish (2026-12-06) ---- */
+@media(min-width:600px) and (max-width:860px){
+  .h-actions{flex-wrap:nowrap}
+  .h-btn{width:auto;flex:1}
+  .h-photo{display:grid;grid-template-columns:1.45fr 1fr;gap:16px;align-items:stretch}
+  .h-photo>img{aspect-ratio:auto;height:100%;min-height:300px;object-position:12% 50%;border-radius:18px}
+  .h-card{margin-top:0;padding:20px 14px}
+  .h-plus{width:54px;height:54px}
+  .h-card h2{font-size:22px;margin-top:10px}
+  .h-card li{font-size:14px;gap:9px}
+  .h-card li::before{width:20px;height:20px;background-size:66%}
+}
+@media(max-width:599px){
+  .h-head .strip .wrap{line-height:30px}
+  .h-head .h-tags{display:none}
+  .h-head .strip .tel{padding-right:12px}
+  .h-contact{gap:12px;font-size:11.5px}
+  .h-head .top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 0 12px}
+  .h-head .logo{order:0;flex:1}
+  .h-head .logo img{max-width:200px;height:auto}
+  .h-head .burger{order:1;margin-left:auto}
+  .h-head .lang{order:2;width:118px}
+  .h-head .quote{order:3;flex:1;width:auto}
+  .h-head .search{order:4;width:100%}
+  .h-hero{padding:22px 0 18px}
+  .h-text h1{font-size:30px;margin-bottom:12px}
+  .h-sub{font-size:15px;margin-bottom:18px}
+  .h-btn{min-height:48px;font-size:16px}
+  .h-photo>img{aspect-ratio:4/3;object-position:22% 50%;border-radius:16px}
+  .h-card{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;margin-top:12px;padding:16px 16px 18px;text-align:left}
+  .h-plus{grid-row:1;width:46px;height:46px}
+  .h-card h2{margin:0;font-size:20px;text-align:left}
+  .h-card h2 br{display:none}
+  .h-card ul{grid-column:1/-1;margin-top:12px;padding-top:12px}
+  .h-card li{font-size:14.5px;line-height:22px}
+  .h-card li+li{margin-top:8px}
+  .h-card li::before{width:21px;height:21px}
+  .h-stats li>svg{width:26px;height:26px}
+}
+@media(max-width:599px){.h-head .strip .h-tags{display:none}.h-head .strip .wrap{justify-content:center}}
+@media(max-width:400px){.h-contact{font-size:10.5px;gap:10px}.h-head .strip a{white-space:nowrap}.h-head .strip .tel{padding-right:10px}.h-head .strip svg{width:13px;height:13px}}
+@media(max-width:340px){.h-head .lang{width:104px}.h-head .quote{font-size:13px;padding:0 8px}.h-head .logo img{max-width:170px}.h-contact a:last-child{display:none}.h-head .strip .tel{border:0;padding:0}}
+@media(max-width:599px){
+  footer .social{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 6px;justify-items:center}
+  footer .social a{width:auto;align-items:center;text-align:center}
+  footer .bottom{gap:10px 18px}
+  footer .bottom a+a::before{display:none}
+}
+
+/* ---- phone/tablet hero v2: clean photo crop, card overlapping the photo ---- */
+.h-photo>img.h-mob{display:none}
+@media(max-width:860px){
+  .h-photo>img:first-child{display:none}
+  .h-photo>img.h-mob{display:block;width:100%;height:auto;aspect-ratio:552/496;object-fit:cover;object-position:50% 40%;border-radius:18px;box-shadow:0 10px 26px rgba(18,59,93,.16)}
+  .h-text h1{letter-spacing:-.01em}
+  .h-card h2{letter-spacing:0}
+}
+@media(min-width:600px) and (max-width:860px){
+  .h-photo>img.h-mob{height:100%;aspect-ratio:auto;min-height:300px}
+}
+@media(max-width:599px){
+  .h-hero{padding:24px 0 26px}
+  .h-eye{margin-bottom:12px}
+  .h-text h1{font-size:31px;line-height:1.15}
+  .h-sub{line-height:1.6}
+  .h-actions{gap:10px}
+  .h-photo{margin-top:22px}
+  .h-photo>img.h-mob{aspect-ratio:1.05;border-radius:20px}
+  .h-card{position:relative;z-index:2;margin:-58px 14px 0;padding:16px 16px 20px;border-radius:14px;box-shadow:0 10px 26px rgba(18,59,93,.18)}
+  .h-card::after{height:5px;left:22%;border-radius:6px 0 14px 0}
+  .h-card h2{font-size:19px;line-height:1.25}
+  .h-card li{font-size:14px}
+}
+@media(max-width:599px){.h-card{left:auto;top:auto;bottom:auto;right:auto;width:auto}}
+
+/* ---- phone/tablet: photo as the background of the hero text ---- */
+@media(max-width:860px){
+  .h-hero{background:linear-gradient(180deg,rgba(13,37,62,.78) 0%,rgba(13,37,62,.6) 45%,rgba(13,37,62,.86) 100%),url(hero-mobile.jpg) 62% 35%/cover no-repeat;padding:34px 0 28px}
+  .h-photo>img,.h-photo>img.h-mob{display:none}
+  .h-eye{color:#fff}
+  .h-text h1{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .h-text h1 em{color:var(--gold)}
+  .h-sub{color:#e8eef5}
+  .h-btn.out{background:rgba(255,255,255,.08);border-color:#fff;color:#fff}
+  .h-btn.out svg{color:#fff}
+  .h-photo{display:block;margin-top:24px}
+  .h-card{position:relative;left:auto;top:auto;bottom:auto;right:auto;width:auto;margin:0}
+}
+@media(min-width:600px) and (max-width:860px){
+  .h-hero{padding:48px 0 36px}
+  .h-text h1{font-size:44px}
+  .h-sub{font-size:17px;max-width:600px}
+  .h-photo{width:calc(100% - 40px)}
+  .h-card{display:grid;grid-template-columns:auto 1fr 1.2fr;column-gap:18px;align-items:center;padding:18px 22px;text-align:left}
+  .h-card h2{margin:0;text-align:left;font-size:21px}
+  .h-card h2 br{display:inline}
+  .h-card ul{width:auto;margin:0;padding:0 0 0 18px;border-top:0;border-left:1px solid var(--line)}
+}
+@media(max-width:599px){
+  .h-hero{background-position:58% 30%}
+  .h-photo{margin-top:22px}
+  .h-card{margin:0}
+}
