@@ -58,3 +58,11 @@
 @media(max-width:1100px){
   .h-head .quote{display:none}
 }
+
+/* ---- Very narrow phones: strip stacks, language shows flag only ---- */
+@media(max-width:339px){
+  .h-head .strip .h-contact{flex-direction:column;align-items:center;gap:0}
+  .h-head .strip .tel{border-right:0;padding-right:0}
+  .h-head .lang{min-width:0}
+  .h-head .lang summary span{display:none}
+}
