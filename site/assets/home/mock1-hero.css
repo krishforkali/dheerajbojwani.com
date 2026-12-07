@@ -510,3 +510,23 @@ footer .brand .who .reach a{line-height:1.6}
   .h-stats b{font-size:2.2vw;line-height:1.1;font-weight:800;color:#123b5d}
   .h-stats span{font-size:1.38vw;font-weight:400;color:#123b5d}
 }
+
+/* Desktop menu bar: light blue background (>=1101px) */
+@media(min-width:1101px){
+  .h-head nav{background:#E4EFF8;color:#123b5d;border-bottom:1px solid #cfdeec}
+  .h-head nav>ul>li>a{color:#123b5d}
+  .h-head nav>ul>li.active>a{border-bottom-color:var(--gold)}
+  .h-head nav .chev{filter:brightness(0) opacity(.75)}
+  .h-head nav>ul>li:hover>a{background:rgba(18,59,93,.06)}
+}
+
+/* footer: 5 columns per row (desktop) */
+@media(min-width:961px){footer .dir{grid-template-columns:repeat(5,minmax(0,1fr));gap:34px 28px}}
+
+/* footer social: icon-only, always one line */
+footer .brand .social{display:flex!important;flex-wrap:nowrap!important;gap:10px;align-items:center}
+footer .brand .social a{display:grid;place-items:center;width:40px;height:40px;min-width:0;flex:none;border-radius:50%;color:#fff;background:rgba(255,255,255,.08);border:1.5px solid rgba(245,197,24,.55);transition:background .15s,color .15s,transform .15s}
+footer .brand .social a:hover{background:var(--gold);color:#123b5d;transform:translateY(-2px)}
+footer .brand .social svg{width:20px;height:20px}
+@media(max-width:1060px){footer .brand .social{justify-content:flex-start}}
+@media(max-width:600px){footer .brand .social{justify-content:space-between;gap:4px;width:100%}footer .brand .social a{flex:1 1 0;width:auto;max-width:44px;height:auto;aspect-ratio:1}footer .brand .social svg{width:50%;height:50%}}

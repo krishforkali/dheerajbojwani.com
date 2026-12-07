@@ -21,9 +21,9 @@
 
 
   /* drawer: white, full width, accordion rows */
-  .h-head nav{background:#fff;color:#123b5d}
+  .h-head nav{background:#E4EFF8;color:#123b5d}
   .h-head nav>ul{width:100%;margin:0;padding:0 16px 20px;flex-direction:column}
-  .h-head nav>ul>li>a{height:48px;padding:0 12px;gap:12px;justify-content:space-between;font-size:14px;font-weight:500;border-bottom:1px solid #dee6ed;border-radius:0}
+  .h-head nav>ul>li>a{height:48px;padding:0 12px;gap:12px;justify-content:space-between;font-size:14px;font-weight:500;border-bottom:1px solid #c9d9e8;border-radius:0}
   .h-head nav>ul>li.active>a{background:#123b5d;color:#fff;font-weight:600;border-radius:8px;border-bottom-color:transparent}
   .h-head nav>ul>li.active>a .chev,.h-head nav>ul>li:nth-last-child(-n+2)>a .chev{display:none}
   .h-head nav>ul>li.active>ul,.h-head nav>ul>li:nth-last-child(-n+2)>ul{display:none!important}
@@ -66,3 +66,7 @@
   .h-head .lang{min-width:0}
   .h-head .lang summary span{display:none}
 }
+
+/* Menu button turns into a close (X) while the menu is open */
+body.menu .h-head .burger{font-size:0;color:#123b5d;border-color:#123b5d}
+body.menu .h-head .burger::before{content:"\2715";font-size:20px;line-height:1;font-weight:600}
