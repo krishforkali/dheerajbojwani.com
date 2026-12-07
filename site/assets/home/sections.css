@@ -399,3 +399,8 @@
   .x-title h2{font-size:20px}
   .x-title h2::before,.x-title h2::after{display:none}
 }
+
+/* Sections that use the ice background (How It Works, Success Stories, Travel Support): a slightly deeper shade */
+.x-home .x-sec.ice,
+.x-home .x-sec:has(.x-support){background:#E4EFF8}
+.x-home .x-sec:has(.x-why){background:#fff}
