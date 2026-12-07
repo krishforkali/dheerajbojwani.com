@@ -1,0 +1,22 @@
+/* Floating buttons: contact + WhatsApp circles stacked on the left, back-to-top on the right. Hidden until the page is scrolled. */
+:root{--fl-base:96px;--fl-gap:64px}
+.fl-btn{position:fixed;bottom:calc(var(--fl-base) + env(safe-area-inset-bottom));z-index:40;display:grid;place-items:center;width:52px;height:52px;border:0;padding:0;border-radius:50%;cursor:pointer;box-shadow:0 6px 18px rgba(18,59,93,.28);opacity:0;visibility:hidden;transform:translateY(14px) scale(.9);transition:opacity .2s,transform .2s,visibility 0s .2s}
+.fl-btn.show{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+.fl-btn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fl-btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.fl-btn:focus-visible{outline:3px solid #f5c518;outline-offset:3px}
+.fl-contact{left:max(20px,env(safe-area-inset-left));bottom:calc(var(--fl-base) + var(--fl-gap) + env(safe-area-inset-bottom));background:#f5c518;color:#123b5d}
+.fl-wa{left:max(20px,env(safe-area-inset-left));background:#25d366;color:#fff}
+.fl-wa svg{fill:currentColor;stroke:none;width:28px;height:28px}
+.fl-top{right:max(20px,env(safe-area-inset-right));background:#123b5d;color:#fff}
+@media(max-width:599px){
+  :root{--fl-base:84px;--fl-gap:58px}
+  .fl-btn{width:46px;height:46px}
+  .fl-contact{left:max(14px,env(safe-area-inset-left))}
+  .fl-wa{left:max(14px,env(safe-area-inset-left))}
+  .fl-top{right:max(14px,env(safe-area-inset-right))}
+  .fl-btn svg{width:22px;height:22px}
+  .fl-wa svg{width:26px;height:26px}
+}
+@media print{.fl-btn{display:none}}
+@media(prefers-reduced-motion:reduce){.fl-btn{transition:none}}

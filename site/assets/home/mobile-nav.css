@@ -1,0 +1,60 @@
+/* Phones (<600px): top strip (phone | email) and the Figma "Mobile navigation · open" drawer. The header row keeps the original mock1 design. */
+@media(max-width:599px){
+  /* assistance bar: one centred row - phone | email (tagline hidden on phones) */
+  .h-head .strip{font-size:12px;font-weight:500}
+  .h-head .strip .wrap{width:calc(100% - 32px);flex-direction:column;justify-content:center;align-items:center;flex-wrap:nowrap;height:auto;padding:6px 0;gap:2px;line-height:24px}
+  .h-head .strip .h-tags{display:none}
+  .h-head .strip .h-contact{display:flex;justify-content:center;width:100%}
+  .h-head .strip .h-contact{gap:16px;font-size:12px}
+  .h-head .strip .h-contact a{display:flex;align-items:center;gap:8px;font-size:12px;white-space:nowrap}
+  .h-head .strip .h-contact svg{display:block;width:15px;height:15px}
+  .h-head .strip .tel{border:0;border-right:1px solid #5c7a95;padding:0 16px 0 0}
+
+  /* header rows: logo | language | menu, then full-width quote, then search */
+  .h-head .wrap.top{flex-wrap:wrap}
+  .h-head .logo{order:0;flex:1 1 0;min-width:0}
+  .h-head .logo img{width:100%;max-width:170px;height:auto}
+  .h-head .lang{order:1;flex:none;margin-left:auto}
+  .h-head .burger{order:2;flex:none;margin-left:0}
+  .h-head .quote{order:3;flex:1 1 100%;width:100%}
+  .h-head .search{order:4;flex:1 1 100%;width:100%}
+
+
+  /* drawer: white, full width, accordion rows */
+  .h-head nav{background:#fff;color:#123b5d}
+  .h-head nav>ul{width:100%;margin:0;padding:0 16px 20px;flex-direction:column}
+  .h-head nav>ul>li>a{height:48px;padding:0 12px;gap:12px;justify-content:space-between;font-size:14px;font-weight:500;border-bottom:1px solid #dee6ed;border-radius:0}
+  .h-head nav>ul>li.active>a{background:#123b5d;color:#fff;font-weight:600;border-radius:8px;border-bottom-color:transparent}
+  .h-head nav>ul>li.active>a .chev,.h-head nav>ul>li:nth-last-child(-n+2)>a .chev{display:none}
+  .h-head nav>ul>li.active>ul,.h-head nav>ul>li:nth-last-child(-n+2)>ul{display:none!important}
+  .h-head nav .chev{width:24px;height:24px;object-fit:none;object-position:-9999px 0;background:#123b5d;-webkit-mask:url(chevron.svg) center/16px no-repeat;mask:url(chevron.svg) center/16px no-repeat}
+  .h-head nav li.open>a .chev{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 15 6-6 6 6'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 15 6-6 6 6'/%3E%3C/svg%3E");-webkit-mask-size:24px;mask-size:24px}
+  .h-head nav li ul,.h-head nav li:hover>ul,.h-head nav li:focus-within>ul{display:none;padding:0 0 6px 12px}
+  .h-head nav li.open>ul{display:block}
+  .h-head nav li ul a{color:#123b5d;padding:10px 12px;font-size:14px}
+  .h-head nav li ul a:hover{background:#f0f5fa}
+}
+@media(max-width:359px){
+  .h-head .strip .h-contact{gap:10px}
+  .h-head .strip .h-contact a{font-size:10.5px;gap:5px}
+  .h-head .strip .h-contact svg{width:12px;height:12px}
+  .h-head .strip .tel{padding-right:10px}
+}
+
+/* Language switcher: box fits its content, chevron stays inside, dropdown stays on screen (all widths where the menu button shows) */
+@media(max-width:1100px){
+  .h-head .lang{width:auto;min-width:118px;flex:none}
+  .h-head .lang summary{gap:8px;padding:0 12px;white-space:nowrap}
+  .h-head .lang summary img:first-child{width:24px;height:17px;flex:none}
+  .h-head .lang summary img:last-child{width:16px;margin-left:0;flex:none}
+  .h-head .lang div{left:auto;right:0;width:max-content;min-width:100%;max-width:calc(100vw - 24px);z-index:60}
+}
+@media(max-width:359px){
+  .h-head .lang{min-width:0}
+  .h-head .lang summary{gap:6px;padding:0 8px;font-size:13px}
+}
+
+/* Responsive header (menu button showing, <=1100px): no "Get Free Quote" button */
+@media(max-width:1100px){
+  .h-head .quote{display:none}
+}
