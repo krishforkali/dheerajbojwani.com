@@ -92,20 +92,18 @@ footer .legal{background:#0a2338}
 .n-chips button.on b{background:#f5c518;color:#123b5d}
 .n-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .n-cards li[hidden]{display:none}
-.n-cards a{position:relative;display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:22px 20px 20px;border-radius:14px;background:#fff;border:1px solid #dde5ee;box-shadow:0 4px 14px rgba(18,59,93,.06);color:#123b5d;text-decoration:none;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
-.n-cards a::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:#f5c518;transform:scaleX(0);transform-origin:left;transition:transform .25s}
-.n-cards a:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,59,93,.14);border-color:#c5d6e7}
-.n-cards a:hover::before{transform:scaleX(1)}
+.n-cards a{position:relative;display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:22px 20px 20px;border-radius:14px;background:#fff;border:1px solid #dde5ee;box-shadow:0 4px 14px rgba(18,59,93,.06);color:#123b5d;text-decoration:none;overflow:hidden;}
+.n-cards a::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#f5c518 0,#ffe27a 50%,#f5c518 100%) 0 0/200% 100%;animation:nBar 3.5s linear infinite}
+@keyframes nBar{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.n-cards a::before{animation:none}}
 .n-cardTop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
-.n-ci{display:grid;place-items:center;width:54px;height:54px;flex:none;border-radius:50%;background:#E4EFF8;color:#123b5d;box-shadow:inset 0 0 0 1.5px #cfdeec;transition:background .2s,color .2s}
+.n-ci{display:grid;place-items:center;width:54px;height:54px;flex:none;border-radius:50%;background:#123b5d;color:#f5c518}
 .n-ci svg{width:32px;height:32px}
-.n-cards a:hover .n-ci{background:#123b5d;color:#f5c518;box-shadow:inset 0 0 0 1.5px #123b5d}
 .n-tag{font-size:11.5px;font-weight:600;letter-spacing:.02em;color:#5a6f84;background:#f1f5fa;border-radius:99px;padding:4px 9px;text-align:right}
 .n-cards h3{margin:0 0 8px;font-size:18px;line-height:1.25;font-weight:700;color:#123b5d}
 .n-cards p{margin:0 0 16px;font-size:14.5px;line-height:1.55;color:#4a5b6c;flex:1}
 .n-more{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#123b5d}
 .n-more svg{width:16px;height:16px;transition:transform .2s}
-.n-cards a:hover .n-more svg{transform:translateX(4px)}
 
 /* CTA band */
 .n-cta{position:relative;overflow:hidden;padding:48px 0;color:#fff;background:radial-gradient(40% 120% at 100% 0,rgba(245,197,24,.18),transparent 70%),linear-gradient(110deg,#0c2b47,#123b5d 60%,#184a74)}
@@ -121,13 +119,15 @@ footer .legal{background:#0a2338}
 .n-back a{color:#123b5d;font-weight:700;text-decoration:none}
 .n-back a:hover{text-decoration:underline}
 
+@media(min-width:961px){.x-home .n-lead{max-width:none;white-space:nowrap}}
+.n-ticks{display:none}
 /* responsive */
 @media(min-width:961px) and (max-width:1180px){.n-heroGrid{grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:40px}.n-figure{position:absolute;left:34%;top:0;bottom:0;margin:-32px 0 -36px;opacity:.5}.n-human{width:300px}}
 @media(max-width:1100px){.n-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:960px){
   .n-hero{padding:36px 0 40px}
   .n-heroGrid{grid-template-columns:minmax(0,1fr);gap:18px}
-  .n-figure{position:absolute;order:0;right:-24px;top:-8px;bottom:auto;left:auto;margin:0;height:auto;width:auto;opacity:.45;align-items:flex-start;overflow:visible;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+  .n-figure{position:absolute;order:0;right:-80px;top:-8px;bottom:auto;left:auto;margin:0;height:auto;width:auto;opacity:.45;align-items:flex-start;overflow:visible;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
   .n-human{width:300px}
   .n-panel{order:3}
   .n-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
