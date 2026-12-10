@@ -1115,3 +1115,10 @@ footer .legal{background:#0a2338}
 .pt-page.pt-b .n-grp.open .n-grpBar{padding:12px 14px;border-left:4px solid #F5C518}
 .pt-page.pt-b .n-grp.open{margin-bottom:26px}
 }
+/* pt-open (Professionals + Hospitals): category box stays, every card row open by default, no arrow, dots + swipe hint */
+@media(max-width:599px){
+.pt-page.pt-open .n-chev{display:none}
+.pt-page.pt-open .n-grpHead{cursor:default}
+.pt-page.pt-open .n-grpHead p{max-width:62%}
+.pt-page.pt-open .n-grp.open{margin-bottom:28px}
+}

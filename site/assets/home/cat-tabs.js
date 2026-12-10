@@ -10,7 +10,7 @@
   var groups = [].slice.call(list.querySelectorAll('.n-grp'));
   var mq = window.matchMedia('(max-width:599px)');
   function mob() { return mq.matches; }
-  var allOpen = document.body.classList.contains('pt-b'); /* version B: every category open by default, no collapse */
+  var allOpen = document.body.classList.contains('pt-b') || document.body.classList.contains('pt-open'); /* version B: every category open by default, no collapse */
 
   /* dropdown picker (kept for pages/widths that still show it) */
   var pk = document.getElementById('pick'), pb = document.getElementById('pickBtn'), pl = document.getElementById('pickList');
