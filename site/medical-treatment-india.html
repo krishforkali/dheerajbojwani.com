@@ -135,10 +135,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){op(false);p
 document.querySelectorAll('.n-grpHead').forEach(function(h){h.addEventListener('click',function(){if(!window.matchMedia('(max-width:599px)').matches||tb())return;var g=h.parentNode;f(g.classList.contains('open')?'all':g.getAttribute('data-g'))})});
 document.querySelectorAll('.n-backAll button').forEach(function(b){b.addEventListener('click',function(){f('all')})});
 function f(v,p){list.setAttribute('data-v',v);pl.querySelectorAll('li').forEach(function(li){var on=li.getAttribute('data-f')===v;li.classList.toggle('on',on);li.setAttribute('aria-selected',on);if(on)pb.innerHTML=li.innerHTML});chips.forEach(function(b){var on=b.getAttribute('data-f')===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
-list.querySelectorAll('li').forEach(function(li){li.hidden=!(v==='all'||li.getAttribute('data-c')===v)});var mob=window.matchMedia('(max-width:599px)').matches;list.querySelectorAll('.n-grp').forEach(function(g){var m=g.getAttribute('data-g')===v;g.classList.toggle('open',m);g.hidden=tb()?!m:!(v==='all'||m||(mob&&!p))});if(tb()){var on=box.querySelector('button.on');if(on)box.scrollTo({left:on.offsetLeft-(box.clientWidth-on.offsetWidth)/2,behavior:p===2?'auto':'smooth'})}}
+list.querySelectorAll('li').forEach(function(li){li.hidden=!(v==='all'||li.getAttribute('data-c')===v)});var mob=window.matchMedia('(max-width:599px)').matches;list.querySelectorAll('.n-grp').forEach(function(g){var m=g.getAttribute('data-g')===v;g.classList.toggle('open',tb()?(v==='all'||m):m);g.hidden=tb()?!(v==='all'||m):!(v==='all'||m||(mob&&!p))});if(tb()){var on=box.querySelector('button.on');if(on)box.scrollTo({left:on.offsetLeft-(box.clientWidth-on.offsetWidth)/2,behavior:p===2?'auto':'smooth'})}}
 chips.forEach(function(b){b.addEventListener('click',function(){f(b.getAttribute('data-f'))})});
 document.querySelectorAll('.n-tiles a').forEach(function(a){a.addEventListener('click',function(){f(a.getAttribute('data-f'))})});
-function sync(){if(tb()&&list.getAttribute('data-v')==='all')f('surg',2);else if(!tb())f(list.getAttribute('data-v'),1)}sync();if(mq.addEventListener)mq.addEventListener('change',sync);else mq.addListener(sync);})();
+function sync(){f(list.getAttribute('data-v'),1)}sync();if(mq.addEventListener)mq.addEventListener('change',sync);else mq.addListener(sync);})();
 </script>
 </body>
 </html>
