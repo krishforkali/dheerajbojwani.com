@@ -37,7 +37,7 @@ if (/(^|\.)dheerajbojwani\.com$/.test(location.hostname)) {
 }
 </script>
 </head>
-<body class="n-page m-page p-page h-page">
+<body class="n-page m-page p-page h-page pt-page">
 <header class="h-head">
   <div class="strip"><div class="wrap"><p class="h-tags"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></svg><span>International Patient Assistance</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.500h10a2 2 0 0 1 2 2V13a2 2 0 0 1-2 2H9l-4 3.500V5.500a2 2 0 0 1 0-2z"/><path d="m8 9 2 2 4-4"/></svg>Medical Second Opinions</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 7.500v9M7.500 12h9"/></svg>Treatment in India</span></p><p class="h-contact"><a class="tel" href="tel:+919860755000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5 9 8.500 7 10.5c1.300 2.800 3.700 5.200 6.500 6.500l2-2 5 2.500-1 3.500c-9 1-18-8-17-17z" fill="currentColor"/></svg>+91-9860755000</a><a href="mailto:contact@dheerajbojwani.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.500 9 7 9-7"/></svg>contact@dheerajbojwani.com</a></p></div></div>
   <div class="wrap top">
@@ -106,20 +106,6 @@ document.querySelectorAll('footer .dir>div>h4').forEach(function(h){var d=h.pare
 function t(){if(!matchMedia('(max-width:599px)').matches)return;var o=d.classList.toggle('open');h.setAttribute('aria-expanded',o)}
 h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
 </script>
-<script>
-(function(){var list=document.getElementById('condList'),chips=document.querySelectorAll('.n-chips button');
-var pk=document.getElementById('pick'),pb=document.getElementById('pickBtn'),pl=document.getElementById('pickList');
-function op(o){pl.hidden=!o;pb.setAttribute('aria-expanded',o);pk.classList.toggle('open',o)}
-pb.addEventListener('click',function(){op(pl.hidden)});
-pl.addEventListener('click',function(e){var li=e.target.closest('li');if(li){f(li.getAttribute('data-f'),1);op(false);pb.focus()}});
-document.addEventListener('click',function(e){if(!pk.contains(e.target))op(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){op(false);pb.focus()}});
-document.querySelectorAll('.n-grpHead').forEach(function(h){h.addEventListener('click',function(){if(!window.matchMedia('(max-width:599px)').matches)return;var g=h.parentNode;f(g.classList.contains('open')?'all':g.getAttribute('data-g'))})});
-document.querySelectorAll('.n-backAll button').forEach(function(b){b.addEventListener('click',function(){f('all')})});
-function f(v,p){list.setAttribute('data-v',v);pl.querySelectorAll('li').forEach(function(li){var on=li.getAttribute('data-f')===v;li.classList.toggle('on',on);li.setAttribute('aria-selected',on);if(on)pb.innerHTML=li.innerHTML});chips.forEach(function(b){var on=b.getAttribute('data-f')===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
-list.querySelectorAll('li').forEach(function(li){li.hidden=!(v==='all'||li.getAttribute('data-c')===v)});var mob=window.matchMedia('(max-width:599px)').matches;list.querySelectorAll('.n-grp').forEach(function(g){var m=g.getAttribute('data-g')===v;g.classList.toggle('open',m);g.hidden=!(v==='all'||m||(mob&&!p))})}
-chips.forEach(function(b){b.addEventListener('click',function(){f(b.getAttribute('data-f'))})});
-document.querySelectorAll('.n-tiles a').forEach(function(a){a.addEventListener('click',function(){f(a.getAttribute('data-f'))})});})();
-</script>
+<script src="assets/home/cat-tabs.js"></script>
 </body>
 </html>

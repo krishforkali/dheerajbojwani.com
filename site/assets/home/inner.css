@@ -1067,3 +1067,34 @@ footer .legal{background:#0a2338}
 }
 @media(max-width:599px){.pt-page.m-page .n-grp .n-cards h3{flex:none}}
 @media(max-width:599px){.pt-page .n-grpBar span{white-space:normal;flex:1;line-height:1.25}.pt-page .n-grpBar small{flex:none}}
+
+/* ===== pt-page v2 (Professionals + Hospitals): box stays, opens into a swipe row with dots ===== */
+.n-swipe{display:none}
+@media(max-width:599px){
+.pt-page .n-grpBar{display:none!important}
+.pt-page .n-grp.open .n-grpHead{display:block;margin-bottom:14px}
+.pt-page .n-grpHead{cursor:pointer}
+.pt-page .n-chev{top:14px;right:14px;transform:none;width:44px;height:44px}
+.pt-page .n-chev svg{width:20px;height:20px;transform:none;transition:transform .25s}
+.pt-page .n-grp.open .n-chev svg{transform:rotate(-90deg)}
+.pt-page .n-grpArt{right:10px}
+.pt-page .n-grpHead{padding-right:18px}
+.pt-page .n-grpHead p{max-width:58%}
+.pt-page .n-grp.open{margin-bottom:22px}
+.pt-page .n-grp.open .n-swipe{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 0}
+.pt-page .n-dots{display:flex;gap:7px;padding-left:4px}
+.pt-page .n-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#c9d6e3;cursor:pointer;transition:background .2s,transform .2s}
+.pt-page .n-dots button.on{background:#F5C518;transform:scale(1.25)}
+.pt-page .n-hint{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:#E7F0F7;color:#123b5d;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(18,59,93,.08)}
+.pt-page .n-hint svg{width:18px;height:18px;flex:none}
+.pt-page .n-hint svg+svg{width:15px;height:15px}
+.pt-page.m-page .n-grp .n-cards li{flex:0 0 44%}
+.pt-page.m-page .n-grp .n-ci{border-radius:14px}
+/* hospitals: photo thumbnails fill the top of each card */
+.pt-page.h-page.m-page .n-grp .n-cardTop{display:block;width:100%}
+.pt-page.h-page.m-page .n-grp .n-ci{width:100%;height:92px;border-radius:10px;overflow:hidden;box-shadow:none}
+.pt-page.h-page.m-page .n-grp .n-ci img{width:100%;height:100%;object-fit:cover}
+.pt-page.h-page.m-page .n-grp .n-cards a{grid-template-columns:none}
+.pt-page.h-page.m-page .n-grp .n-cards p{flex:1}
+}
+@media(max-width:380px){.pt-page.m-page .n-grp .n-cards li{flex-basis:46%}.pt-page .n-hint{padding:7px 11px;font-size:12px}}
