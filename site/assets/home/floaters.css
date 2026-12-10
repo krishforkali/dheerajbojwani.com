@@ -1,5 +1,5 @@
 /* Floating buttons: contact + WhatsApp circles stacked on the left, back-to-top on the right. Hidden until the page is scrolled. */
-:root{--fl-base:96px;--fl-gap:64px}
+:root{--fl-base:28px;--fl-gap:64px}
 .fl-btn{position:fixed;bottom:calc(var(--fl-base) + env(safe-area-inset-bottom));z-index:40;display:grid;place-items:center;width:52px;height:52px;border:0;padding:0;border-radius:50%;cursor:pointer;box-shadow:0 6px 18px rgba(18,59,93,.28);opacity:0;visibility:hidden;transform:translateY(14px) scale(.9);transition:opacity .2s,transform .2s,visibility 0s .2s}
 .fl-btn.show{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
 .fl-btn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -10,7 +10,7 @@
 .fl-wa svg{fill:currentColor;stroke:none;width:28px;height:28px}
 .fl-top{right:max(20px,env(safe-area-inset-right));background:#123b5d;color:#fff}
 @media(max-width:599px){
-  :root{--fl-base:84px;--fl-gap:58px}
+  :root{--fl-base:18px;--fl-gap:56px}
   .fl-btn{width:46px;height:46px}
   .fl-contact{left:max(14px,env(safe-area-inset-left))}
   .fl-wa{left:max(14px,env(safe-area-inset-left))}
