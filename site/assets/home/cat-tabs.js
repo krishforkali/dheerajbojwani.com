@@ -42,6 +42,20 @@
     ds.forEach(function (d, j) { d.addEventListener('click', function () { ul.scrollTo({ left: j * step(), behavior: 'smooth' }); }); });
   });
 
+  /* version B (body.pt-b): slim bar with name, count and close button replaces the box */
+  groups.forEach(function (g) {
+    var h = g.querySelector('.n-grpHead h3'), n = g.querySelector('.n-grpHead b'), ul = g.querySelector('.n-cards');
+    if (!h || !ul) return;
+    var d = document.createElement('div');
+    d.className = 'n-grpBar';
+    d.innerHTML = '<span></span><small></small><button type="button">&times;</button>';
+    d.querySelector('span').textContent = h.textContent;
+    d.querySelector('small').textContent = n ? n.textContent.trim() : '';
+    d.querySelector('button').setAttribute('aria-label', 'Close ' + h.textContent);
+    d.querySelector('button').addEventListener('click', function () { if (list.getAttribute('data-v') !== 'all') f('all'); else setOpen(g, false); });
+    g.insertBefore(d, ul);
+  });
+
   function setOpen(g, o) {
     g.classList.toggle('open', o);
     var c = g.querySelector('.n-chev');

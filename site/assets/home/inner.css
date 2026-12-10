@@ -1098,3 +1098,13 @@ footer .legal{background:#0a2338}
 .pt-page.h-page.m-page .n-grp .n-cards p{flex:1}
 }
 @media(max-width:380px){.pt-page.m-page .n-grp .n-cards li{flex-basis:46%}.pt-page .n-hint{padding:7px 11px;font-size:12px}}
+/* version B (Professionals): box is replaced by a slim bar + slide-in card row, no dots */
+@media(max-width:599px){
+.pt-page.pt-b .n-grp.open .n-grpHead{display:none}
+.pt-page.pt-b .n-grp.open .n-grpBar{display:flex!important;align-items:center;gap:8px;margin:0 0 10px;padding:10px 8px 10px 14px;border-radius:12px;background:#E7F0F7;animation:ptIn .3s ease}
+.pt-page.pt-b .n-grp.open .n-swipe{display:none}
+.pt-page.pt-b .n-chev{top:50%;transform:translateY(-50%);width:40px;height:40px}
+.pt-page.pt-b .n-grpHead{padding-right:64px}
+.pt-page.pt-b .n-grpArt{right:54px}
+.pt-page.pt-b.m-page .n-grp .n-cards li{flex-basis:46%}
+}
