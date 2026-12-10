@@ -957,3 +957,40 @@ footer .legal{background:#0a2338}
   .cv-story .cv-quote{padding:20px}
 }
 .m-page.p-page .cv-hero .n-heroGrid{padding:36px 0}
+
+/* ===== Brand tints (pal): Medical Treatments + Medical Professionals =====
+   Navy #123B5D | Light Blue 1 #B8D1E5 | Light Blue 2 #E7F0F7
+   Gold #F5C518 | Light Yellow 1 #F9DD72 | Light Yellow 2 #FFF3C4 */
+.pal{--lb1:#B8D1E5;--lb2:#E7F0F7;--ly1:#F9DD72;--ly2:#FFF3C4}
+/* buttons: gold primary, Light Yellow 1 hover; Light Blue 1 secondary */
+.pal .n-btn.gold:hover,.pal .h-head .quote:hover{background:var(--ly1)}
+.pal .n-btn.ghost{background:var(--lb1);border-color:var(--lb1);color:#123b5d}
+.pal .n-btn.ghost:hover{background:var(--lb2);border-color:var(--lb2)}
+.pal .n-back a{display:inline-flex;align-items:center;padding:9px 16px;border-radius:9px;background:var(--lb1);color:#123b5d;font-weight:700;text-decoration:none}
+.pal .n-back a:hover{background:var(--ly1)}
+/* filter tabs: Light Blue 2 inactive, Light Blue 1 selected, Light Yellow 1 hover */
+.pal .n-chips button{background:var(--lb2);border-color:var(--lb2)}
+.pal .n-chips button b{background:#fff}
+.pal .n-chips button:hover{background:var(--ly1);border-color:var(--ly1)}
+.pal .n-chips button.on{background:var(--lb1);border-color:var(--lb1);color:#123b5d}
+.pal .n-chips button.on b{background:#123b5d;color:#fff}
+/* mobile specialty picker */
+.pal .n-pick button{background:var(--lb2);border-color:var(--lb1)}
+.pal .n-pick i,.pal .n-pick li i{background:#fff}
+.pal .n-pick li:hover{background:var(--lb2)}
+.pal .n-pick li.on{background:var(--lb1)}
+/* group panels: Light Blue 2 info boxes, Light Yellow 2 count label */
+.pal.m-page .n-grpHead{background:var(--lb2);box-shadow:inset 0 0 0 1px var(--lb1)}
+.pal.m-page .n-grpHead b{background:var(--ly2);box-shadow:inset 0 0 0 1px var(--ly1)}
+.pal.m-page .n-grp{border-bottom-color:var(--lb2)}
+/* cards: Light Blue 2 icon tiles, Light Blue 1 highlight on hover */
+.pal.m-page .n-ci{background:var(--lb2);box-shadow:inset 0 0 0 1.5px var(--lb1)}
+.pal .n-cards a{border-color:var(--lb2)}
+.pal .n-cards a:hover{border-color:var(--lb1);box-shadow:0 14px 30px rgba(18,59,93,.12)}
+.pal.m-page .n-cards a:hover .n-ci{background:var(--ly2);box-shadow:inset 0 0 0 1.5px var(--ly1)}
+.pal .n-cards a:hover .n-more{text-decoration:underline;text-decoration-color:var(--ly1);text-decoration-thickness:3px;text-underline-offset:4px}
+/* section background + video cards */
+.pal .n-vids{background:var(--lb2)}
+.pal .n-vidList a{border-color:var(--lb1)}
+.pal .n-vidList a:hover{border-color:var(--ly1)}
+.pal .n-chips button.on{box-shadow:inset 0 0 0 1.5px #123b5d}
