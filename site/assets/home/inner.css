@@ -957,3 +957,29 @@ footer .legal{background:#0a2338}
   .cv-story .cv-quote{padding:20px}
 }
 .m-page.p-page .cv-hero .n-heroGrid{padding:36px 0}
+
+/* Chennai cervical page: simplified */
+.cv-vid{grid-template-columns:1fr;max-width:760px;margin:18px auto 0}
+.cv-hgrid{grid-template-columns:1fr;gap:14px}
+.cv-hos{flex-direction:row}
+.cv-hph{flex:none;width:230px;aspect-ratio:auto}
+.cv-hin{padding:14px 18px 16px;gap:8px}
+.cv-hin h3{font-size:18px}.cv-hin>p{font-size:14.5px;line-height:1.6}
+.cv-acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:auto}
+.cv-wa{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:9px;background:#1fa855;color:#fff;font-size:14px;font-weight:700;text-decoration:none}
+.cv-wa svg{width:16px;height:16px;flex:none}
+.cv-wa:hover{background:#178a45}
+.cv-dgrid .cv-acts{padding-top:2px}
+.cv-story .cv-quote{padding:18px 22px;max-width:980px}
+.cv-quote p{font-size:14.5px;line-height:1.65;font-style:normal;margin-bottom:8px}
+.cv-quote h3{font-size:18px}
+.cv-cards{gap:14px}.cv-card{padding:18px 20px}.cv-card p{font-size:14.5px;line-height:1.65}
+@media(max-width:700px){.cv-hos{flex-direction:column}.cv-hph{width:100%;aspect-ratio:16/7}}
+.cv-hph{position:relative;align-self:stretch;width:210px;min-height:150px}
+.cv-hph img{position:absolute;inset:0}
+.cv-hin{justify-content:center}
+.cv-acts{margin-top:4px}
+.cv-page .n-lead{max-width:100%}
+@media(max-width:700px){.cv-hph{width:100%;aspect-ratio:16/7;min-height:0}}
+.cv-page .cv-wa,.cv-page .cv-wa:hover{color:#fff}
+.cv-page .n-lead{max-width:100%;width:auto;white-space:normal;text-align:left}
