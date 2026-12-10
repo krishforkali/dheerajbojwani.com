@@ -513,7 +513,7 @@ footer .brand .who .reach a{line-height:1.6}
 
 /* Desktop menu bar: light blue background (>=1101px) */
 @media(min-width:1101px){
-  .h-head nav{background:#E4EFF8;color:#123b5d;border-bottom:1px solid #cfdeec}
+  .h-head nav{background:#E7F0F7;color:#123b5d;border-bottom:1px solid #cfdeec}
   .h-head nav>ul>li>a{color:#123b5d}
   .h-head nav>ul>li.active>a{border-bottom-color:var(--gold)}
   .h-head nav .chev{filter:brightness(0) opacity(.75)}
