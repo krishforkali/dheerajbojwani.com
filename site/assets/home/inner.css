@@ -1120,3 +1120,13 @@ footer .legal{background:#0a2338}
 .pt-page.pt-open .n-grpHead p{max-width:62%}
 .pt-page.pt-open .n-grp.open{margin-bottom:28px}
 }
+/* Hospitals only: each city box + its card slider + dots/hint wrapped in one panel */
+@media(max-width:599px){
+.pt-page.pt-open .n-grp{background:#fff;border:1px solid #B8D1E5;border-radius:20px;padding:12px 12px 14px;box-shadow:0 6px 20px rgba(18,59,93,.08);overflow:hidden}
+.pt-page.pt-open .n-grp.open{margin-bottom:20px}
+.pt-page.pt-open .n-grp.open .n-grpHead{margin-bottom:12px}
+.pt-page.pt-open.m-page .n-grp.open .n-cards{margin:0 -12px;padding:4px 12px 12px;scroll-padding:0 12px}
+.pt-page.pt-open .n-grp.open .n-swipe{margin:0;padding:0 2px}
+.pt-page.pt-open .n-hint{background:#E7F0F7}
+}
+@media(max-width:599px){.pt-page.pt-open.m-page .n-grp .n-more{white-space:nowrap;font-size:12.5px;gap:4px;padding:8px 4px}}
