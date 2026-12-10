@@ -1038,3 +1038,32 @@ footer .legal{background:#0a2338}
 .pt-page .n-grpHead{padding-right:64px}
 .pt-page .n-grpArt{right:54px}
 }
+/* pt-page: tapped box is replaced in place by a card row that slides in from the right */
+.n-grpBar{display:none}
+@keyframes ptIn{from{transform:translateX(60px);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:599px){
+.pt-page .n-grp.open{margin-bottom:16px}
+.pt-page .n-grp.open .n-grpBar{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:10px 8px 10px 14px;border-radius:12px;background:#E7F0F7;animation:ptIn .3s ease}
+.pt-page .n-grpBar span{font-weight:800;font-size:16px;color:#123b5d}
+.pt-page .n-grpBar small{flex:1;font-size:12.5px;font-weight:700;color:#8a6a00}
+.pt-page .n-grpBar button{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:#fff;color:#123b5d;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(18,59,93,.15)}
+.pt-page.m-page .n-grp.open .n-cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:4px 16px 14px;scroll-padding:0 16px;animation:ptIn .4s cubic-bezier(.2,.8,.2,1)}
+.pt-page.m-page .n-grp .n-cards::-webkit-scrollbar{display:none}
+.pt-page.m-page .n-grp .n-cards li{flex:0 0 46%;scroll-snap-align:start}
+.pt-page.m-page .n-grp .n-cards a{display:flex;flex-direction:column;padding:14px 12px 12px}
+.pt-page.m-page .n-grp .n-cards a::after{display:none}
+.pt-page.m-page .n-grp .n-cardTop{margin:0 0 10px}
+.pt-page.m-page .n-grp .n-ci{width:48px;height:48px;border-radius:12px}
+.pt-page.m-page .n-grp .n-ci svg{width:28px;height:28px}
+.pt-page.m-page .n-grp .n-cards h3{font-size:15.5px;margin:0 0 6px}
+.pt-page.m-page .n-grp .n-cards p{flex:1;font-size:12.5px;line-height:1.45;margin:0 0 10px}
+.pt-page.m-page .n-grp .n-more{align-self:stretch;justify-content:center;padding:8px 6px;border-radius:9px;background:#B8D1E5;font-size:13px}
+}
+@media(max-width:599px){
+.pt-page.m-page .n-grp .n-cards h3{min-height:0;align-self:auto}
+.pt-page.m-page .n-grp .n-cards p{margin-top:0;align-self:auto}
+.pt-page .n-grpBar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pt-page .n-grpBar small{white-space:nowrap}
+}
+@media(max-width:599px){.pt-page.m-page .n-grp .n-cards h3{flex:none}}
+@media(max-width:599px){.pt-page .n-grpBar span{white-space:normal;flex:1;line-height:1.25}.pt-page .n-grpBar small{flex:none}}
