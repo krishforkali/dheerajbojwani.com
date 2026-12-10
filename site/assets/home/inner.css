@@ -1108,3 +1108,10 @@ footer .legal{background:#0a2338}
 .pt-page.pt-b .n-grpArt{right:54px}
 .pt-page.pt-b.m-page .n-grp .n-cards li{flex-basis:46%}
 }
+/* version B (Professionals) v2: every category open by default with dots + swipe hint, no collapse arrow */
+@media(max-width:599px){
+.pt-page.pt-b .n-grp.open .n-swipe{display:flex}
+.pt-page.pt-b .n-grpBar button,.pt-page.pt-b .n-chev{display:none}
+.pt-page.pt-b .n-grp.open .n-grpBar{padding:12px 14px;border-left:4px solid #F5C518}
+.pt-page.pt-b .n-grp.open{margin-bottom:26px}
+}

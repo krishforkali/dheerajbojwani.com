@@ -10,6 +10,7 @@
   var groups = [].slice.call(list.querySelectorAll('.n-grp'));
   var mq = window.matchMedia('(max-width:599px)');
   function mob() { return mq.matches; }
+  var allOpen = document.body.classList.contains('pt-b'); /* version B: every category open by default, no collapse */
 
   /* dropdown picker (kept for pages/widths that still show it) */
   var pk = document.getElementById('pick'), pb = document.getElementById('pickBtn'), pl = document.getElementById('pickList');
@@ -71,7 +72,7 @@
     groups.forEach(function (g) {
       var m = g.getAttribute('data-g') === v;
       g.hidden = !(v === 'all' || m);
-      if (mob()) setOpen(g, v !== 'all' && m); else g.classList.toggle('open', m);
+      if (mob()) setOpen(g, allOpen ? !g.hidden : (v !== 'all' && m)); else g.classList.toggle('open', m);
     });
     if (mob() && box) {
       var on = box.querySelector('button.on');
@@ -84,7 +85,7 @@
   /* tapping a category box (or its arrow) opens / closes it in place on phones */
   list.querySelectorAll('.n-grpHead').forEach(function (h) {
     h.addEventListener('click', function () {
-      if (!mob()) return;
+      if (!mob() || allOpen) return;
       var g = h.parentNode, open = !g.classList.contains('open');
       if (!open && list.getAttribute('data-v') !== 'all') { f('all'); return; }
       setOpen(g, open);
