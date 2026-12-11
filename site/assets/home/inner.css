@@ -1217,3 +1217,23 @@ body.pt-open.h-page .hx-list svg{width:15px;height:15px}
 body.pt-open.h-page .hx-list em{font-size:12.5px;line-height:1.35}
 body.pt-open.h-page .hx-list b{display:inline;font-size:13.5px;white-space:normal}
 body.pt-open.h-page .hx-chips span:nth-child(n+4){display:none}
+/* Hospitals cards v3: same content, compact */
+body.pt-open.h-page .n-grp .n-cards a.hx{padding-bottom:12px;border-radius:14px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop{margin-bottom:10px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-ci{aspect-ratio:2.15/1}
+body.pt-open.h-page .hx-tag{top:10px;left:8px;padding:4px 9px;font-size:10.5px}
+body.pt-open.h-page .n-grp .n-cards a.hx h3{margin:0 12px 4px;font-size:15.5px;line-height:1.25}
+body.pt-open.h-page .n-grp .n-cards a.hx .hx-desc{margin:0 12px 9px;font-size:12px;line-height:1.42;min-height:2.84em}
+body.pt-open.h-page .hx-list{gap:5px;margin:0 12px 9px;padding-top:9px}
+body.pt-open.h-page .hx-list>span{gap:7px}
+body.pt-open.h-page .hx-list i{width:22px;height:22px;border-radius:7px}
+body.pt-open.h-page .hx-list svg{width:13px;height:13px}
+body.pt-open.h-page .hx-list em{font-size:12px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.pt-open.h-page .hx-list b{font-size:12.5px}
+body.pt-open.h-page .hx-chips{gap:5px;margin:0 12px 10px;max-height:22px;overflow:hidden}
+body.pt-open.h-page .hx-chips span{padding:3px 9px;font-size:10.5px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-more{margin:auto 12px 0;padding:7px 8px;border-radius:9px;font-size:13px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop::after{height:35%}
+@media(max-width:599px){body.pt-open.h-page .n-grp .n-cards a.hx h3{font-size:15.5px}}
+@media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 24px)/3)/4.3)}}
+@media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 12px)/2)/4.3)}}
