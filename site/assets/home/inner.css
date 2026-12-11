@@ -1162,3 +1162,17 @@ footer .legal{background:#123b5d}
 .pt-page.pt-open.h-page.m-page .n-grp .n-cardTop{display:block;width:100%}
 .pt-page.pt-open.h-page.m-page .n-grp .n-ci{width:100%;height:auto;aspect-ratio:2/1;border-radius:12px;overflow:hidden;box-shadow:none}
 .pt-page.pt-open.h-page.m-page .n-grp .n-ci img{width:100%;height:100%;object-fit:cover}
+/* Hospitals desktop: arrows on the left/right edges of the card row, dots at its top right */
+@media(min-width:600px){
+.pt-page.pt-open .n-rail{position:relative;min-width:0;container-type:inline-size}
+.pt-page.pt-open .n-rail .n-swipe{position:absolute;inset:0;display:block;margin:0;pointer-events:none}
+.pt-page.pt-open .n-rail .n-swipe.n-noscroll{display:none}
+.pt-page.pt-open .n-rail .n-dots{position:absolute;top:-22px;right:6px;padding:0;pointer-events:auto}
+.pt-page.pt-open .n-rail .n-arws{position:static}
+.pt-page.pt-open .n-rail .n-arws button{position:absolute;z-index:2;top:40%;top:calc(24px + ((100cqw - 24px)/3 - 36px)/4);transform:translateY(-50%);width:44px;height:44px;pointer-events:auto;box-shadow:0 6px 16px rgba(18,59,93,.22)}
+.pt-page.pt-open .n-rail .n-arws button:first-child{left:-16px}
+.pt-page.pt-open .n-rail .n-arws button:last-child{right:-16px}
+.pt-page.pt-open .n-rail .n-arws button:disabled{opacity:0;pointer-events:none}
+}
+@media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(24px + ((100cqw - 12px)/2 - 36px)/4)}}
+@media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button:disabled{opacity:.5;pointer-events:none;box-shadow:0 3px 8px rgba(18,59,93,.12)}}

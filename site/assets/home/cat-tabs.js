@@ -50,6 +50,12 @@
       ar.className = 'n-arws';
       ar.innerHTML = '<button type="button" aria-label="Previous hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" aria-label="Next hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>';
       bar.appendChild(ar);
+      /* wrap the row so the arrows can sit on its sides and the dots above it (desktop) */
+      var rail = document.createElement('div');
+      rail.className = 'n-rail';
+      ul.parentNode.insertBefore(rail, ul);
+      rail.appendChild(ul);
+      rail.appendChild(bar);
       pv = ar.children[0]; nx = ar.children[1];
       pv.addEventListener('click', function () { ul.scrollBy({ left: -step(), behavior: 'smooth' }); });
       nx.addEventListener('click', function () { ul.scrollBy({ left: step(), behavior: 'smooth' }); });
@@ -72,7 +78,7 @@
     d.querySelector('small').textContent = n ? n.textContent.trim() : '';
     d.querySelector('button').setAttribute('aria-label', 'Close ' + h.textContent);
     d.querySelector('button').addEventListener('click', function () { if (list.getAttribute('data-v') !== 'all') f('all'); else setOpen(g, false); });
-    g.insertBefore(d, ul);
+    g.insertBefore(d, ul.parentNode === g ? ul : ul.parentNode);
   });
 
   function setOpen(g, o) {
