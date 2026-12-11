@@ -1237,3 +1237,19 @@ body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop::after{height:35%}
 @media(max-width:599px){body.pt-open.h-page .n-grp .n-cards a.hx h3{font-size:15.5px}}
 @media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 24px)/3)/4.3)}}
 @media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 12px)/2)/4.3)}}
+/* Hospitals cards v4: name on the photo, 3 facts, chips + View on one footer line */
+body.pt-open.h-page .n-grp .n-cards a.hx{padding-bottom:12px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop{margin-bottom:10px}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-ci{aspect-ratio:1.9/1}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop::after{height:62%;background:linear-gradient(180deg,rgba(18,59,93,0) 0,rgba(18,59,93,.55) 45%,rgba(18,59,93,.92) 100%)}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop h3{position:absolute;z-index:1;left:0;right:0;bottom:0;margin:0;padding:0 12px 10px;font-size:15.5px;line-height:1.22;font-weight:800;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.35);min-height:0;flex:none}
+body.pt-open.h-page .n-grp .n-cards a.hx .hx-desc{margin:0 12px 8px;font-size:12px;line-height:1.42;min-height:2.84em}
+body.pt-open.h-page .hx-list{gap:5px;margin:0 12px 10px;padding-top:8px}
+body.pt-open.h-page .hx-list>span:nth-child(n+4){display:none}
+body.pt-open.h-page .hx-foot{display:flex;align-items:center;gap:8px;margin:auto 12px 0}
+body.pt-open.h-page .hx-foot .hx-chips{flex:1;min-width:0;margin:0;max-height:21px}
+body.pt-open.h-page .n-grp .n-cards a.hx .hx-foot .n-more{flex:none;margin:0;padding:5px 10px 5px 12px;border-radius:99px;background:#123b5d;color:#fff;font-size:12px;gap:4px}
+body.pt-open.h-page .n-grp .n-cards a.hx .hx-foot .n-more svg{width:14px;height:14px}
+body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C518;color:#123b5d}
+@media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 24px)/3)/3.8)}}
+@media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 12px)/2)/3.8)}}
