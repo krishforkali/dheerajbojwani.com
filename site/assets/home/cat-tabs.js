@@ -35,11 +35,29 @@
     ul.parentNode.insertBefore(bar, ul.nextSibling);
     var ds = [].slice.call(bar.querySelectorAll('.n-dots button'));
     function step() { var li = ul.querySelector('li:not([hidden])'); return li ? li.offsetWidth + 12 : 1; }
-    ul.addEventListener('scroll', function () {
-      var k = Math.round(ul.scrollLeft / step());
-      if (ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 4) k = n - 1;
-      ds.forEach(function (d, j) { d.classList.toggle('on', j === k); });
-    }, { passive: true });
+    /* only as many dots as there are scroll positions (3 cards per view on desktop, 1 on phones) */
+    function pages() { var max = ul.scrollWidth - ul.clientWidth; return max <= 4 ? 1 : Math.min(n, Math.ceil(max / step() - 0.05) + 1); }
+    function upd() {
+      var p = pages(), k = Math.round(ul.scrollLeft / step());
+      if (ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 4) k = p - 1;
+      ds.forEach(function (d, j) { d.hidden = j >= p; d.classList.toggle('on', j === Math.min(k, p - 1)); });
+      bar.classList.toggle('n-noscroll', p < 2);
+      if (pv) { pv.disabled = ul.scrollLeft <= 4; nx.disabled = ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 4; }
+    }
+    var pv = null, nx = null;
+    if (document.body.classList.contains('pt-open')) {
+      var ar = document.createElement('span');
+      ar.className = 'n-arws';
+      ar.innerHTML = '<button type="button" aria-label="Previous hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" aria-label="Next hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>';
+      bar.appendChild(ar);
+      pv = ar.children[0]; nx = ar.children[1];
+      pv.addEventListener('click', function () { ul.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      nx.addEventListener('click', function () { ul.scrollBy({ left: step(), behavior: 'smooth' }); });
+    }
+    ul.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    window.addEventListener('load', upd);
+    g.n_upd = upd;
     ds.forEach(function (d, j) { d.addEventListener('click', function () { ul.scrollTo({ left: j * step(), behavior: 'smooth' }); }); });
   });
 
@@ -62,6 +80,7 @@
     var c = g.querySelector('.n-chev');
     if (c) c.setAttribute('aria-expanded', o);
     if (o) { var ul = g.querySelector('.n-cards'); if (ul) ul.scrollLeft = 0; }
+    if (g.n_upd) setTimeout(g.n_upd, 0);
   }
 
   function f(v) {
@@ -73,6 +92,7 @@
       var m = g.getAttribute('data-g') === v;
       g.hidden = !(v === 'all' || m);
       if (mob()) setOpen(g, allOpen ? !g.hidden : (v !== 'all' && m)); else g.classList.toggle('open', m);
+      if (g.n_upd) setTimeout(g.n_upd, 0);
     });
     if (mob() && box) {
       var on = box.querySelector('button.on');

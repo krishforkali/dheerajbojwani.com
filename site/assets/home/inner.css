@@ -1130,3 +1130,31 @@ footer .legal{background:#123b5d}
 .pt-page.pt-open .n-hint{background:#E7F0F7}
 }
 @media(max-width:599px){.pt-page.pt-open.m-page .n-grp .n-more{white-space:nowrap;font-size:12.5px;gap:4px;padding:8px 4px}}
+/* Hospitals only: one card per view on phones, 3 per view on desktop, then slide (dots + arrows) */
+@media(max-width:599px){
+.pt-page.pt-open.m-page .n-grp .n-cards li{flex:0 0 84%}
+.pt-page.pt-open.h-page.m-page .n-grp .n-ci{height:150px}
+.pt-page.pt-open .n-arws{display:none}
+.pt-page.pt-open .n-swipe.n-noscroll{display:none!important}
+}
+@media(min-width:600px){
+.pt-page.pt-open.m-page .n-grp .n-cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;margin:0;align-items:stretch}
+.pt-page.pt-open.m-page .n-grp .n-cards::-webkit-scrollbar{display:none}
+.pt-page.pt-open.m-page .n-grp .n-cards li{flex:0 0 calc((100% - 24px)/3);min-width:0;scroll-snap-align:start}
+.pt-page.pt-open.m-page .n-grp .n-cards li[hidden]{display:none}
+.pt-page.pt-open .n-grp .n-cards li>a{height:100%}
+.pt-page.pt-open .n-swipe{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:-4px}
+.pt-page.pt-open .n-swipe.n-noscroll{display:none}
+.pt-page.pt-open .n-dots{display:flex;gap:8px;padding-left:4px}
+.pt-page.pt-open .n-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#B8D1E5;cursor:pointer;transition:background .2s,transform .2s}
+.pt-page.pt-open .n-dots button.on{background:#F5C518;transform:scale(1.25)}
+.pt-page.pt-open .n-hint{display:none}
+.pt-page.pt-open .n-arws{display:flex;gap:8px}
+.pt-page.pt-open .n-arws button{display:grid;place-items:center;width:40px;height:40px;border:1px solid #B8D1E5;border-radius:50%;background:#fff;color:#123b5d;cursor:pointer;box-shadow:0 3px 10px rgba(18,59,93,.10);transition:background .2s,opacity .2s}
+.pt-page.pt-open .n-arws button:hover{background:#F9DD72;border-color:#F9DD72}
+.pt-page.pt-open .n-arws button:disabled{opacity:.4;cursor:default;background:#fff;border-color:#B8D1E5}
+.pt-page.pt-open .n-arws svg{width:18px;height:18px}
+}
+@media(min-width:600px) and (max-width:899px){.pt-page.pt-open.m-page .n-grp .n-cards li{flex-basis:calc((100% - 12px)/2)}}
+@media(min-width:1101px){.pt-page.pt-open .n-swipe{grid-column:2}}
+@media(min-width:1101px){.pt-page.pt-open .n-grp[data-g="mum"] .n-cards h3{font-size:17px}.pt-page.pt-open .n-grp[data-g="mum"] .n-more{font-size:14px;white-space:normal;justify-content:normal}}
