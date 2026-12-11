@@ -1188,15 +1188,6 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .n-ci img{transform:scale(1.06)}
 body.pt-open.h-page .n-grp .n-cards a.hx .n-cardTop::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(18,59,93,0),rgba(18,59,93,.35));pointer-events:none}
 body.pt-open.h-page .hx-tag{position:absolute;z-index:1;left:10px;top:12px;padding:5px 10px;border-radius:99px;background:rgba(18,59,93,.88);color:#fff;font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.18);backdrop-filter:blur(4px)}
 body.pt-open.h-page .n-grp .n-cards a.hx h3{margin:0 14px 10px;font-size:16.5px;line-height:1.28;font-weight:800;color:#123b5d;min-height:2.56em;flex:none}
-body.pt-open.h-page .hx-facts{display:flex;margin:0 14px 10px;border-radius:12px;background:#E7F0F7;overflow:hidden}
-body.pt-open.h-page .hx-facts span{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px 8px;text-align:center}
-body.pt-open.h-page .hx-facts span+span{border-left:1px solid #B8D1E5}
-body.pt-open.h-page .hx-facts b{font-size:17px;line-height:1.1;font-weight:800;color:#123b5d;letter-spacing:-.01em}
-body.pt-open.h-page .hx-facts small{font-size:10.5px;line-height:1.25;font-weight:600;color:#64748b}
-body.pt-open.h-page .hx-facts span:first-child b{color:#123b5d}
-body.pt-open.h-page .hx-facts span:first-child{background:#FFF3C4}
-body.pt-open.h-page .n-grp .n-cards a.hx .hx-spec{display:flex;gap:7px;align-items:flex-start;flex:1;margin:0 14px 12px;font-size:12.5px;line-height:1.45;color:#334155}
-body.pt-open.h-page .hx-spec svg{flex:none;width:15px;height:15px;margin-top:1px;padding:2px;border-radius:50%;background:#F5C518;color:#123b5d}
 body.pt-open.h-page .n-grp .n-cards a.hx .n-more{align-self:stretch;justify-content:center;margin:0 14px;padding:9px 8px;border-radius:10px;background:#B8D1E5;color:#123b5d;font-size:13.5px;white-space:nowrap;transition:background .2s}
 body.pt-open.h-page .n-grp .n-cards a.hx:hover .n-more{background:#F9DD72}
 body.pt-open.h-page .n-grp .n-cards a.hx:hover .n-more svg{transform:translateX(3px)}
@@ -1205,6 +1196,24 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .n-more svg{transform:translateX(
 @media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button{top:40%;top:calc(4px + ((100cqw - 24px)/3)*9/32)}}
 @media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 12px)/2)*9/32)}}
 body.pt-open.h-page .n-grp .n-cards a.hx{align-items:stretch}
-body.pt-open.h-page .hx-facts{align-self:stretch}
-body.pt-open.h-page .hx-facts span{justify-content:flex-start}
 @media(min-width:600px) and (max-width:1100px){.pt-page.pt-open .n-rail{margin-top:20px}}
+/* Hospitals cards v2: description, icon fact list (2 columns), specialty chips */
+body.pt-open.h-page .n-grp .n-cards a.hx h3{margin:0 14px 6px;min-height:0}
+body.pt-open.h-page .n-grp .n-cards a.hx .hx-desc{margin:0 14px 12px;font-size:12.5px;line-height:1.5;color:#64748b;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3em;flex:none}
+body.pt-open.h-page .hx-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 10px;margin:0 14px 12px;padding:12px 0 0;border-top:1px dashed #B8D1E5}
+body.pt-open.h-page .hx-list>span{display:flex;align-items:center;gap:8px;min-width:0}
+body.pt-open.h-page .hx-list i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#E7F0F7;color:#123b5d}
+body.pt-open.h-page .hx-list>span:first-child i{background:#FFF3C4}
+body.pt-open.h-page .hx-list svg{width:16px;height:16px}
+body.pt-open.h-page .hx-list em{font-style:normal;font-size:11.5px;line-height:1.3;color:#334155;min-width:0}
+body.pt-open.h-page .hx-list b{display:block;font-size:14px;line-height:1.15;font-weight:800;color:#123b5d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.pt-open.h-page .hx-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 14px 14px}
+body.pt-open.h-page .hx-chips span{padding:4px 10px;border-radius:99px;background:#fff;border:1px solid #B8D1E5;color:#123b5d;font-size:11px;font-weight:700;line-height:1.3}
+body.pt-open.h-page .n-grp .n-cards a.hx .n-more{margin-top:auto}
+body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-chips span{border-color:#F9DD72;background:#FFF3C4}
+body.pt-open.h-page .hx-list{grid-template-columns:1fr;gap:7px}
+body.pt-open.h-page .hx-list i{width:26px;height:26px;border-radius:8px}
+body.pt-open.h-page .hx-list svg{width:15px;height:15px}
+body.pt-open.h-page .hx-list em{font-size:12.5px;line-height:1.35}
+body.pt-open.h-page .hx-list b{display:inline;font-size:13.5px;white-space:normal}
+body.pt-open.h-page .hx-chips span:nth-child(n+4){display:none}
