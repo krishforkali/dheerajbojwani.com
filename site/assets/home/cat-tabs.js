@@ -48,7 +48,7 @@
     if (document.body.classList.contains('pt-open')) {
       var ar = document.createElement('span');
       ar.className = 'n-arws';
-      ar.innerHTML = '<button type="button" aria-label="Previous hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" aria-label="Next hospitals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>';
+      ar.innerHTML = '<button type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>';
       bar.appendChild(ar);
       /* wrap the row so the arrows can sit on its sides and the dots above it (desktop) */
       var rail = document.createElement('div');

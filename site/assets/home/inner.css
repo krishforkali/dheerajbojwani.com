@@ -1253,3 +1253,4 @@ body.pt-open.h-page .n-grp .n-cards a.hx .hx-foot .n-more svg{width:14px;height:
 body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C518;color:#123b5d}
 @media(min-width:600px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 24px)/3)/3.8)}}
 @media(min-width:600px) and (max-width:899px){.pt-page.pt-open .n-rail .n-arws button{top:calc(4px + ((100cqw - 12px)/2)/3.8)}}
+@media(min-width:600px){.pt-page.pt-open:not(.h-page) .n-rail .n-arws button{top:50%}}
