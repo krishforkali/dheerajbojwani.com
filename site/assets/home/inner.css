@@ -1937,3 +1937,36 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-vWide{align-items:start}
 .sf-vMedia{margin-top:0}
 .sf-vMedia .sf-vTags{margin-top:16px}
+/* ===== Patient stories v2: navy feature panel ===== */
+.sf-sp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start;padding:34px;border-radius:26px;color:#E7F0F7;background:radial-gradient(700px 320px at 100% 0%,rgba(184,209,229,.18),transparent 60%),#123b5d;border-top:5px solid var(--gd);box-shadow:0 24px 54px rgba(18,59,93,.28)}
+.sf-spFrame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0c2a43;box-shadow:0 0 0 4px rgba(255,255,255,.12),0 18px 36px rgba(4,18,32,.45)}
+.sf-spFrame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sf-spTags{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sf-spTags li{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:13px;font-weight:700;color:#fff}
+.sf-spTags svg{width:15px;height:15px;color:var(--gd)}
+.sf-spTxt{position:relative}
+.sf-spQ{width:40px;height:30px;color:var(--gd);margin-bottom:10px}
+.sf-spPull{margin:0 0 20px;font-size:clamp(20px,1.9vw,25px);line-height:1.4;font-weight:800;color:#fff;letter-spacing:-.01em}
+.sf-spWho{display:flex;align-items:center;gap:14px;margin-bottom:16px;padding:12px 16px 12px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.sf-spWho img{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid var(--gd)}
+.sf-spWho div{flex:1;display:flex;flex-direction:column;gap:1px;min-width:0}
+.sf-spWho b{font-size:16.5px;color:#fff}
+.sf-spWho div span{font-size:13px;color:var(--lb1)}
+.sf-spWho .sf-stars{flex:none;font-size:14px;color:var(--gd)}
+.sf-spTxt>p:not(.sf-spBtns){margin:0 0 12px;font-size:14.5px;line-height:1.75;color:#d5e3ef}
+.sf-spBtns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:20px 0 0}
+.sf-spAll{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14.5px;color:#fff;text-decoration:none;border-bottom:2px solid var(--gd);padding-bottom:2px}
+.sf-spAll svg{width:17px;height:17px;transition:transform .15s}
+.sf-spAll:hover svg{transform:translateX(3px)}
+.sf-spAll:focus-visible{outline:3px solid var(--gd);outline-offset:4px}
+@media(max-width:959px){.sf-sp{grid-template-columns:1fr;gap:26px;padding:24px}}
+@media(max-width:599px){.sf-sp{padding:18px 16px 22px;border-radius:20px}.sf-spWho{flex-wrap:wrap}.sf-spWho .sf-stars{flex-basis:100%;padding-left:70px;margin-top:-6px}.sf-spBtns .n-btn{flex:1 1 100%;justify-content:center}}
+.sf-spHelp{display:grid;grid-template-columns:1fr auto;gap:12px 16px;align-items:center;margin-top:22px;padding:18px 20px;border-radius:16px;background:rgba(245,197,24,.1);border:1px solid rgba(245,197,24,.35)}
+.sf-spHelp div{display:flex;flex-direction:column;gap:3px}
+.sf-spHelp b{font-size:16px;color:#fff}
+.sf-spHelp div span{font-size:13.5px;line-height:1.5;color:var(--lb2)}
+.sf-spHelp .n-btn{justify-content:center;white-space:nowrap}
+.sf-spTel{grid-column:1/-1;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--gd);text-decoration:none}
+.sf-spTel svg{width:17px;height:17px}
+.sf-spTel:hover{color:#fff}
+@media(max-width:599px){.sf-spHelp{grid-template-columns:1fr}}
