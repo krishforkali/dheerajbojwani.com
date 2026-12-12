@@ -2004,3 +2004,6 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-cityGrid li{font-size:12.5px;line-height:1.2}
 }
 @media(min-width:960px){.sf-why>div:first-child>p:last-child{margin-bottom:0}}
+/* country flags before each name */
+.sf-flags li{display:inline-flex;align-items:center;gap:8px}
+.sf-flags img{display:block;width:22px;height:auto;max-height:16px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px rgba(18,59,93,.18)}
