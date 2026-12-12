@@ -1984,3 +1984,12 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-spWho .sf-stars{color:#e0aa00}
 .sf-spTxt>p:not(.sf-spBtns){color:var(--tx)}
 .sf-spAll{color:var(--nv)}
+/* cities box: landmark icon per city, card as tall as the text beside it */
+@media(min-width:960px){.sf-why{align-items:stretch}.sf-why aside{grid-template-rows:1fr}.sf-why .sf-chipBox{display:flex;flex-direction:column}}
+.sf-cityGrid{list-style:none;margin:0;padding:0;flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;align-content:space-between}
+.sf-cityGrid li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 6px 10px;border-radius:14px;background:#fff;border:1px solid var(--lb1);font-size:14px;font-weight:800;color:var(--nv);text-align:center;transition:transform .15s,box-shadow .15s}
+.sf-cityGrid li:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(18,59,93,.12)}
+.sf-cityGrid img{display:block;width:88px;height:88px;border-radius:50%}
+@media(max-width:959px){.sf-cityGrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:599px){.sf-cityGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px}.sf-cityGrid img{width:72px;height:72px}.sf-cityGrid li{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.sf-cityGrid li{transition:none}}
