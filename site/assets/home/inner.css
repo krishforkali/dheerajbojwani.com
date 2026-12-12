@@ -1600,14 +1600,11 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-h3Badge a:hover svg{transform:translateX(3px)}
 .sf-h3Badge a:focus-visible,.sf-h3Eye:focus-visible,.sf-h3Wa:focus-visible{outline:3px solid #F5C518;outline-offset:3px;border-radius:6px}
 /* breadcrumb lines up with the page content on the spinal page */
-.sf-page .n-crumb ol.n-wrap{width:auto;max-width:1180px;padding:12px 24px;box-sizing:border-box}
-.sf-page .n-crumb li[aria-current]{color:#334155;font-weight:600}
 @media(max-width:959px){
 .sf-h3Grid{grid-template-columns:1fr;gap:28px}
 .sf-h3Media{max-width:560px;aspect-ratio:4/3}
 }
 @media(max-width:599px){
-.sf-page .n-crumb ol.n-wrap{padding:10px 16px}
 .sf-hero3{padding:28px 0 32px}
 .sf-hero3 h1{font-size:30px}
 .sf-h3Sub{font-size:15px;margin-bottom:18px}
@@ -1757,13 +1754,6 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 @media(prefers-reduced-motion:reduce){.ps-card,.ps-pBtn,.ps-play img,.ps-cMore svg,.ps-backs a svg{transition:none}.ps-photo{transform:none}}
 
 /* ===== Spinal fusion hero v4 (sfx): built from the supplied mockup ===== */
-.sfx-page .n-crumb{background:#123b5d;border-bottom:1px solid rgba(255,255,255,.1);font-size:12.5px}
-.sfx-page .n-crumb ol.n-wrap{width:auto;max-width:1224px;padding:7px 24px;box-sizing:border-box;color:#a6bbd0}
-.sfx-page .n-crumb a,.sfx-page .n-crumb li:first-child svg{color:#a6bbd0;font-weight:400}
-.sfx-page .n-crumb a:hover{color:#fff}
-.sfx-page .n-crumb li+li::before{color:#7f96ad;margin:0 14px}
-.sfx-page .n-crumb li[aria-current]{color:#a6bbd0;font-weight:400}
-.sfx-page .n-crumb li:first-child svg{display:none}
 .sfx-hero{position:relative;overflow:hidden;background:radial-gradient(1000px 460px at 85% 0%,rgba(184,209,229,.16),transparent 60%),#123b5d;color:#fff;font-family:Inter,"Segoe UI",Arial,sans-serif;padding:54px 0 52px}
 .sfx-bg{position:absolute;inset:0;pointer-events:none}
 .sfx-photo{position:absolute;top:0;right:0;width:29%;height:230px;background:url(sfx-consult.webp) 62% 30%/cover no-repeat;opacity:.9}
@@ -1844,8 +1834,6 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sfx-net{right:-200px}
 }
 @media(max-width:599px){
-.sfx-page .n-crumb ol.n-wrap{padding:8px 16px}
-.sfx-page .n-crumb li+li::before{margin:0 8px}
 .sfx-w{padding:0 16px}
 .sfx-hero{padding:30px 0 34px}
 .sfx-photo{display:none}
@@ -1901,4 +1889,18 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sfx-feat svg{width:16px;height:16px}
 .sfx-cta{margin-top:14px;min-height:40px;padding:8px 12px;font-size:14px;line-height:19px}
 .sfx-note{margin-top:10px;font-size:11px;line-height:15px}
+}
+
+/* spinal + story pages: footer about half the height */
+.sf-page footer .dirLow{margin-top:16px;padding:14px 0 16px}
+.sf-page footer .dir{gap:14px 24px;margin-top:8px}
+.sf-page footer .dir>div{font-size:12.5px;line-height:1.25}
+.sf-page footer .dir a{padding:2px 0}
+.sf-page footer h4{font-size:11px;padding-bottom:6px;margin-bottom:4px}
+.sf-page footer .legal{padding:0}
+.sf-page footer .legal p{margin:0;padding:5px 0;font-size:11px;line-height:1.4}
+@media(max-width:599px){
+.sf-page footer .dirLow{margin-top:0;padding:0 0 4px}
+.sf-page footer .dir h4{padding:9px 0;font-size:11px}
+.sf-page footer .dir a{padding:5px 0}
 }
