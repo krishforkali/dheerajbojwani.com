@@ -2022,3 +2022,10 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-table td.sf-sg{font-size:13.5px}
 @media(min-width:600px){.sf-table th,.sf-table td{padding-left:10px;padding-right:10px}.sf-table th:first-child,.sf-table tbody th{padding-left:16px}.sf-table td.sf-sg{min-width:96px}}
 @media(max-width:599px){.sf-table tr{grid-template-columns:repeat(4,1fr) 1.25fr}.sf-table td{padding:10px 3px;font-size:12px}.sf-table td.sf-in{font-size:15px}.sf-table td::before{font-size:9px;letter-spacing:.03em}}
+/* keep-reading boxes: compact, five links each */
+.sf-links{gap:12px}
+.sf-links>div{padding:14px 16px;border-radius:14px}
+.sf-links h3{margin:0 0 8px;font-size:14.5px;line-height:1.25}
+.sf-links h3 svg{width:24px;height:24px;padding:4px}
+.sf-links ul{gap:5px}
+.sf-links a{font-size:13px;line-height:1.35;display:block}
