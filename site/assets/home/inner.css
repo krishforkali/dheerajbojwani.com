@@ -2022,3 +2022,28 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-table td.sf-sg{font-size:13.5px}
 @media(min-width:600px){.sf-table th,.sf-table td{padding-left:10px;padding-right:10px}.sf-table th:first-child,.sf-table tbody th{padding-left:16px}.sf-table td.sf-sg{min-width:96px}}
 @media(max-width:599px){.sf-table tr{grid-template-columns:repeat(4,1fr) 1.25fr}.sf-table td{padding:10px 3px;font-size:12px}.sf-table td.sf-in{font-size:15px}.sf-table td::before{font-size:9px;letter-spacing:.03em}}
+
+/* overview enquiry form (replaces the three award cards) */
+.sf-enq{align-self:start;position:sticky;top:76px;display:block;padding:18px;border-radius:18px;background:#fff;border:1px solid var(--lb1);box-shadow:0 14px 34px rgba(18,59,93,.12)}
+.sf-enq form{display:grid;gap:10px}
+.sf-enq .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sf-enq input,.sf-enq select,.sf-enq textarea{width:100%;box-sizing:border-box;height:44px;padding:0 14px;border:1px solid var(--lb1);border-radius:12px;background:#F5F9FC;color:var(--nv);font:500 14px/1.2 Inter,"Segoe UI",Arial,sans-serif;outline:0;transition:border-color .15s,box-shadow .15s}
+.sf-enq textarea{height:auto;min-height:84px;padding:12px 14px;resize:vertical;line-height:1.4}
+.sf-enq select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;background:#F5F9FC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23123B5D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center}
+.sf-enq input::placeholder,.sf-enq textarea::placeholder{color:#64748B;opacity:1}
+.sf-enq input:focus,.sf-enq select:focus,.sf-enq textarea:focus{border-color:var(--nv);box-shadow:0 0 0 3px rgba(18,59,93,.12)}
+.sfe-r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sfe-r3{display:grid;grid-template-columns:84px 1fr;gap:10px}
+.sfe-r3 input[name=code]{text-align:center;padding:0 6px}
+.sfe-cap{display:flex;justify-content:center;max-width:100%;overflow:hidden}
+.sfe-cap>div{transform-origin:center top}
+.sfe-go{display:flex;align-items:center;justify-content:center;gap:10px;height:48px;border:0;border-radius:12px;background:linear-gradient(180deg,var(--ly1),#FFE066);color:var(--nv);font:700 15px/1 Inter,"Segoe UI",Arial,sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(245,197,24,.3);transition:transform .15s,box-shadow .15s}
+.sfe-go svg{width:18px;height:18px}
+.sfe-go:hover{transform:translateY(-1px);box-shadow:0 12px 24px rgba(245,197,24,.42)}
+.sfe-go:disabled{opacity:.7;cursor:wait;transform:none}
+.sfe-msg{margin:0;font-size:13px;line-height:1.45;text-align:center}
+.sfe-msg:empty{display:none}
+.sfe-msg.ok{color:#0b7a46;font-weight:600}.sfe-msg.err{color:#B42318;font-weight:600}
+@media(max-width:959px){.sf-enq{position:static}}
+@media(max-width:380px){.sfe-cap>div{transform:scale(.9)}.sfe-r2{gap:8px}}
+@media(max-width:430px){.sf-enq select{font-size:13px;padding-left:10px;padding-right:26px;background-position:right 8px center}.sf-enq input{padding:0 10px}}
