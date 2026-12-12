@@ -1913,3 +1913,10 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-pkgs{align-content:stretch;grid-auto-rows:1fr}
 .sf-pkg{display:flex;flex-direction:column;justify-content:center}
 }
+/* procedure types: diagram on every card */
+.sf-diaBox{margin:-4px -4px 14px;padding:8px;border-radius:12px;background:#fff;border:1px solid var(--lb1)}
+.sf-dia{display:block;width:100%;height:auto}
+.sf-typeGrid article{display:flex;flex-direction:column}
+.sf-types{scroll-margin-top:70px}
+.sf-diaBox{margin-left:-4px;margin-right:-4px}
+.sf-diaBox figcaption{margin:2px 4px 2px;font-size:12.5px;line-height:1.35;font-weight:700;color:var(--sl);text-align:center}
