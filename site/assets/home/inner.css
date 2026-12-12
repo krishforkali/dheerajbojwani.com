@@ -2077,3 +2077,10 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .ps-hero .sf-h3Btns{margin:0}
 .ps-photo{width:min(100%,300px);padding:12px 12px 14px}.ps-photo img{max-width:276px}
 @media(max-width:599px){.ps-hero{padding:20px 0 22px}.ps-hero h1{font-size:24px}}
+.ps-video figcaption{flex-direction:row;align-items:center;justify-content:space-between;gap:12px}
+.ps-cap{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ps-rate{margin:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:none}
+.ps-stars{font-size:17px;line-height:1;letter-spacing:2px;color:#e0aa00}
+.ps-rate small{font-size:12px;font-weight:700;color:#64748B}
+@media(max-width:430px){.ps-video figcaption{flex-wrap:wrap}.ps-rate{align-items:flex-start}}
+.ps-video figcaption .ps-stars{font-size:17px;color:#e0aa00}
