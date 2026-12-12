@@ -2010,3 +2010,8 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 /* cities box: brand gradient */
 .sf-why .sf-chipBox{background:linear-gradient(160deg,#E7F0F7 0%,#d3e3f0 55%,#B8D1E5 100%);border:1px solid #B8D1E5;box-shadow:0 12px 28px rgba(18,59,93,.1)}
 .sf-cityGrid li{box-shadow:0 4px 10px rgba(18,59,93,.07)}
+/* section menu icons */
+.sf-nav a{display:inline-flex;align-items:center;gap:8px}
+.sf-nav a svg{flex:none;width:18px;height:18px;color:#64748B;transition:color .15s}
+.sf-nav a:hover svg,.sf-nav a.on svg{color:#c99a00}
+@media(max-width:599px){.sf-nav a{gap:6px}.sf-nav a svg{width:16px;height:16px}}
