@@ -2068,3 +2068,12 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-intl .sf-h h2 span{display:block}
 .sf-intl .sf-h{margin-bottom:24px}
 .sf-recTxt{columns:1;max-width:none}.sf-recTxt .sf-p{margin:0}
+/* patient story heroes: shorter (details list removed) */
+.ps-hero{padding:26px 0 28px}
+.ps-hGrid{gap:40px}
+.ps-hero h1{font-size:clamp(26px,2.5vw,34px);line-height:1.15;margin-bottom:10px}
+.ps-hero .sf-h3Eye{margin-bottom:10px}
+.ps-hero .sf-h3Sub{margin-bottom:16px;font-size:15.5px;line-height:1.55}
+.ps-hero .sf-h3Btns{margin:0}
+.ps-photo{width:min(100%,300px);padding:12px 12px 14px}.ps-photo img{max-width:276px}
+@media(max-width:599px){.ps-hero{padding:20px 0 22px}.ps-hero h1{font-size:24px}}
