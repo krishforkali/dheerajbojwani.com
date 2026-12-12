@@ -1970,3 +1970,17 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-spTel svg{width:17px;height:17px}
 .sf-spTel:hover{color:#fff}
 @media(max-width:599px){.sf-spHelp{grid-template-columns:1fr}}
+/* patient stories: white version */
+.sf-sty{background:#fff}
+.sf-sp{background:#fff;color:var(--tx);border:1px solid var(--lb1);border-top:5px solid var(--gd);box-shadow:0 18px 44px rgba(18,59,93,.12)}
+.sf-spFrame{box-shadow:0 0 0 4px var(--lb2),0 16px 32px rgba(18,59,93,.2)}
+.sf-spTags li{background:var(--lb2);border-color:var(--lb1);color:var(--nv)}
+.sf-spTags svg{color:var(--nv)}
+.sf-spQ{color:var(--gd)}
+.sf-spPull{color:var(--nv)}
+.sf-spWho{background:var(--lb2);border-color:var(--lb1)}
+.sf-spWho b{color:var(--nv)}
+.sf-spWho div span{color:var(--sl)}
+.sf-spWho .sf-stars{color:#e0aa00}
+.sf-spTxt>p:not(.sf-spBtns){color:var(--tx)}
+.sf-spAll{color:var(--nv)}
