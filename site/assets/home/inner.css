@@ -2084,3 +2084,22 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .ps-rate small{font-size:12px;font-weight:700;color:#64748B}
 @media(max-width:430px){.ps-video figcaption{flex-wrap:wrap}.ps-rate{align-items:flex-start}}
 .ps-video figcaption .ps-stars{font-size:17px;color:#e0aa00}
+/* patient feedback rating chip */
+.ps-video figcaption{flex-direction:row;align-items:center;justify-content:space-between;gap:12px}
+.ps-rate{margin:0;display:flex;align-items:center;gap:10px;flex:none;padding:8px 12px 8px 10px;border-radius:14px;background:linear-gradient(180deg,#FFF8DA,var(--ly2));border:1px solid var(--ly1);box-shadow:0 4px 12px rgba(245,197,24,.22)}
+.ps-rStars{display:flex;gap:2px;color:#E0A800}
+.ps-rStars svg{width:16px;height:16px;filter:drop-shadow(0 1px 0 rgba(122,86,0,.25))}
+.ps-rTxt{display:flex;flex-direction:column;gap:1px;padding-left:10px;border-left:1px solid rgba(18,59,93,.18)}
+.ps-video figcaption .ps-rTxt b,.ps-photo .ps-rTxt b{font-size:16px;line-height:1.1;font-weight:800;color:var(--nv)}
+.ps-rTxt small{font-size:11px;line-height:1.2;font-weight:700;letter-spacing:.02em;color:#6B5200}
+.ps-photo .ps-rate{margin:12px 0 0;align-self:flex-start;width:max-content;max-width:100%}
+.ps-photo figcaption{display:block}
+@media(max-width:520px){.ps-video figcaption{flex-wrap:wrap}.ps-rate{padding:7px 10px 7px 9px}.ps-rStars svg{width:15px;height:15px}}
+/* rating chip: win over the caption rules */
+figcaption .ps-rate{display:inline-flex;flex-direction:row;align-items:center;gap:10px;position:static}
+figcaption .ps-rate .ps-rStars{display:flex;flex-direction:row;gap:2px;font-size:0;color:#E0A800}
+figcaption .ps-rate .ps-rStars svg{position:static;width:16px;height:16px;flex:none;color:#E0A800}
+figcaption .ps-rate .ps-rTxt{display:flex;flex-direction:column;gap:1px;font-size:11px;color:#6B5200}
+figcaption .ps-rate .ps-rTxt b{font-size:16px;line-height:1.1;color:#123B5D}
+figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
+.ps-photo figcaption .ps-rate{margin-top:12px}
