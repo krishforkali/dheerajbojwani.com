@@ -2029,3 +2029,23 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-links h3 svg{width:24px;height:24px;padding:4px}
 .sf-links ul{gap:5px}
 .sf-links a{font-size:13px;line-height:1.35;display:block}
+/* spinal hero: about half the height (desktop and phone) */
+.sfx-hero{padding:24px 0 26px}
+.sfx-grid{gap:48px;align-items:center}
+.sfx-hero h1{margin-top:10px;max-width:none;font-size:34px;line-height:38px}
+.sfx-gold{margin-top:6px;font-size:18px;line-height:24px}
+.sfx-lead,.sfx-list,.sfx-csub{display:none}
+.sfx-btns{margin-top:16px}
+.sfx-small{margin-top:10px}
+.sfx-proof{margin-top:16px;padding-top:12px}
+.sfx-card{padding:22px 22px 14px}
+.sfx-card h2{margin-top:10px;font-size:20px;line-height:26px}
+.sfx-price{padding:10px 0 12px}
+.sfx-price b{font-size:26px;line-height:30px}
+.sfx-feat{padding-top:12px;row-gap:9px}
+.sfx-feat li:nth-child(n+5){display:none}
+.sfx-cta{margin-top:14px}
+.sfx-note{margin-top:10px}
+.sfx-photo{height:150px}
+@media(max-width:959px){.sfx-grid{gap:20px}}
+@media(max-width:599px){.sfx-hero h1{font-size:26px;line-height:30px}.sfx-gold{font-size:15px;line-height:20px}.sfx-hero{padding:18px 0 20px}.sfx-card{padding:16px 14px 12px}}
