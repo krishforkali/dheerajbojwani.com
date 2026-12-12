@@ -1904,3 +1904,12 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-page footer .dir h4{padding:9px 0;font-size:11px}
 .sf-page footer .dir a{padding:5px 0}
 }
+/* spinal cost section: table card and the three info cards start and end at the same level */
+@media(min-width:961px){
+.sf-costGrid{align-items:stretch}
+.sf-tableWrap{display:flex;flex-direction:column;overflow:hidden}
+.sf-table{flex:1 1 auto}
+.sf-pkgs{grid-template-rows:repeat(3,auto)}
+.sf-pkgs{align-content:stretch;grid-auto-rows:1fr}
+.sf-pkg{display:flex;flex-direction:column;justify-content:center}
+}
