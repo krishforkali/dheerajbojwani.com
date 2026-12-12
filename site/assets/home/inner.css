@@ -1920,3 +1920,17 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-types{scroll-margin-top:70px}
 .sf-diaBox{margin-left:-4px;margin-right:-4px}
 .sf-diaBox figcaption{margin:2px 4px 2px;font-size:12.5px;line-height:1.35;font-weight:700;color:var(--sl);text-align:center}
+/* patient stories: Jerome card on top, Peter as a wide card (video left, details right) */
+.sf-stories{grid-template-columns:1fr;gap:22px}
+.sf-vWide{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:center;padding:26px}
+.sf-vMedia .sf-frame{margin:0;border-radius:16px;box-shadow:0 14px 30px rgba(18,59,93,.18);border:4px solid var(--nv)}
+.sf-vHead{display:flex;align-items:center;gap:16px;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--lb2)}
+.sf-vHead img{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--gd);box-shadow:0 0 0 4px var(--lb2)}
+.sf-vHead h3{margin:0;font-size:19px}
+.sf-vHead .sf-vsub{margin:2px 0 4px}
+.sf-vInfo>p:not(.sf-vsub){margin:0 0 10px;font-size:14.5px;line-height:1.7;color:var(--tx)}
+.sf-vTags{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sf-vTags li{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--lb2);font-size:13px;font-weight:700;color:var(--nv)}
+.sf-vTags svg{width:15px;height:15px}
+@media(max-width:959px){.sf-vWide{grid-template-columns:1fr;gap:18px;padding:18px}}
+@media(max-width:599px){.sf-vHead img{width:64px;height:64px}.sf-vHead h3{font-size:17px}}
