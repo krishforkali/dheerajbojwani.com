@@ -2058,3 +2058,4 @@ body.pt-open.h-page .n-grp .n-cards a.hx:hover .hx-foot .n-more{background:#F5C5
 .sf-flags{display:grid;grid-template-columns:repeat(5,max-content);justify-content:space-between;gap:10px 8px}
 .sf-flags li{padding:7px 10px;font-size:13px;white-space:nowrap}
 @media(max-width:599px){.sf-flags{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch}}
+.sfe-h{margin:0 0 12px;font-size:19px;line-height:1.25;font-weight:800;color:var(--nv)}
