@@ -2119,3 +2119,7 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 .ps-halftone .ps-hTxt{position:relative;z-index:1}
 .ps-halftone h1,.ps-halftone .sf-h3Sub{text-shadow:0 1px 14px rgba(18,59,93,.9)}
 @media(max-width:768px){.ps-halftone::before{opacity:.4;-webkit-mask-image:radial-gradient(ellipse 78% 72% at 50% 50%,rgba(0,0,0,.02) 0,rgba(0,0,0,.12) 55%,rgba(0,0,0,.85) 100%);mask-image:radial-gradient(ellipse 78% 72% at 50% 50%,rgba(0,0,0,.02) 0,rgba(0,0,0,.12) 55%,rgba(0,0,0,.85) 100%)}}
+
+/* Hayder hero: same dot texture, faded more (softer dots, wider calm centre) */
+.ps-ht-soft::before{opacity:.6;-webkit-mask-image:radial-gradient(ellipse 60% 78% at 50% 50%,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 52%,rgba(0,0,0,.8) 92%,rgba(0,0,0,.9) 100%);mask-image:radial-gradient(ellipse 60% 78% at 50% 50%,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 52%,rgba(0,0,0,.8) 92%,rgba(0,0,0,.9) 100%)}
+@media(max-width:768px){.ps-ht-soft::before{opacity:.32}}
