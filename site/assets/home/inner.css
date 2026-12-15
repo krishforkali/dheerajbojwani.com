@@ -2416,3 +2416,9 @@ url(hero-bone-b.webp) right -20px top 14px/auto 30% no-repeat}.sf-h3Media.sf-h3P
 .sf-hero3L .sf-h3Media.sf-h3Doc img{border-radius:16px;border:2px solid #F5C518;box-sizing:border-box;object-fit:contain;background:#123B5D}
 /* spinal fusion hero: no side bone drawings */
 .sf-hero3L::after{display:none!important}
+/* spinal fusion hero: framed blueprint panel (double gold frame, glow, light ray, faint grid) */
+.sf-hero3L .sf-h3Media.sf-h3Doc{border:2px solid #F5C518;border-radius:20px;box-shadow:0 0 28px rgba(245,197,24,.25),inset 0 0 40px rgba(4,18,32,.5);
+background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transparent 82%),linear-gradient(rgba(184,209,229,.06) 1px,transparent 1px) 0 0/30px 30px,linear-gradient(90deg,rgba(184,209,229,.06) 1px,transparent 1px) 0 0/30px 30px,radial-gradient(circle at 50% 50%,#17476f,#0e3050 75%)}
+.sf-hero3L .sf-h3Doc::before{inset:10px -10px -10px 10px;border:2px solid rgba(245,197,24,.6);border-radius:20px}
+.sf-hero3L .sf-h3Media.sf-h3Doc::after{display:block;content:"";position:absolute;inset:11px;border:1px solid rgba(245,197,24,.7);border-radius:12px;pointer-events:none}
+.sf-hero3L .sf-h3Media.sf-h3Doc img{border:0;background:none;border-radius:18px;padding:3%;box-sizing:border-box;filter:drop-shadow(0 0 7px rgba(245,197,24,.45)) brightness(1.12)}
