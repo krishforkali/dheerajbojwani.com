@@ -2130,3 +2130,5 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-how article>.sf-hImg{width:120%}
 .sf-how article>.sf-hImg svg{width:calc(100%/1.2)}
 .sf-how article>.sf-hImg{background:linear-gradient(200deg,#F1F7FB 25%,#D9E7F3)}
+.sf-condList li{gap:12px}
+.sf-condList svg{width:32px;height:32px;padding:6px;border-radius:9px;stroke-width:1.7}
