@@ -2466,3 +2466,10 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 @media(max-width:599px){.sf-hero3::after{display:none}}
 /* key takeaways: no box, flush with the text above */
 .sf-take{padding:0;border:0;border-radius:0;background:none;box-shadow:none;margin-top:26px}
+/* key takeaways: same type as the paragraph above, plain and natural */
+.sf-take h3{font-size:16px;line-height:1.75;margin:0 0 6px;gap:0}
+.sf-take h3 svg{display:none}
+.sf-take ul{gap:6px}
+.sf-take li{font-size:16px;line-height:1.75;gap:12px}
+.sf-take li svg{width:18px;height:18px;padding:0;margin-top:5px;background:none;color:#F5C518;stroke-width:2.6}
+@media(max-width:1099px){.sf-take h3,.sf-take li{font-size:15px}}
