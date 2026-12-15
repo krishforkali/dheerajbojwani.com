@@ -2127,3 +2127,7 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 /* heading + intro now close the story, after the letter */
 .ps-letter .ps-endHead{margin:30px 0 8px;padding-top:26px;border-top:1px solid #B8D1E5}
 .ps-letter .ps-mediaRow{margin-bottom:22px}
+
+/* story pages: whole page on the same light-blue as the journey section */
+.ps-page main,.ps-page .ps-story,.ps-page .ps-moreS,.ps-page .n-crumb{background:var(--lb2)}
+.ps-page .ps-jour.sf-tint{background:var(--lb2)}
