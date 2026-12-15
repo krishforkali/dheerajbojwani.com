@@ -2270,3 +2270,24 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 .sf-tint .sf-typeGrid.sf-type2 article{background:#fff;border:1px solid var(--lb1)}
 .sf-whyFlow .sf-cityGrid+.sf-p{margin-top:14px}
 @media(max-width:599px){.sf-prepC .sf-figW{max-width:240px;margin-inline:auto}}
+
+/* ===== Laparoscopic Spine Surgery page ===== */
+.sf-lpWhy{margin-top:32px}
+.sf-lpWhy .sf-p+.sf-p,.sf-lpRec .sf-p+.sf-p{margin-top:12px}
+.sf-lpCand{margin-top:48px}
+.sf-lpCand .sf-figW{order:2}
+@media(min-width:900px){.sf-lpCand{grid-template-columns:1fr 300px}}
+.sf-lpProc{display:grid;gap:16px;margin-top:6px}
+.sf-lpProc article{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px;border-radius:18px;background:#fff;border:1px solid var(--lb1);border-left:4px solid var(--gd);box-shadow:0 8px 22px rgba(18,59,93,.06)}
+.sf-lpProc b{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:var(--nv);color:var(--gd);font-size:22px;font-weight:800}
+.sf-lpProc h3{margin:4px 0 8px;font-size:19px;font-weight:800;color:var(--nv)}
+.sf-lpProc p{margin:0;font-size:15px;line-height:1.75;color:var(--tx)}
+.sf-lpPost,.sf-lpRec{margin-top:28px}
+.sf-lpTable{max-width:820px;margin:0 auto}
+.sf-ben5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sf-lpWhyFig{max-width:280px;margin:20px 0 0}
+@media(max-width:1099px){.sf-ben5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:899px){.sf-ben5{grid-template-columns:repeat(2,minmax(0,1fr))}.sf-lpCand .sf-figW{order:0}}
+@media(max-width:599px){.sf-lpProc article{grid-template-columns:1fr;gap:12px;padding:18px}.sf-lpProc b{width:46px;height:46px;font-size:18px}.sf-ben5{grid-template-columns:1fr 1fr}.sf-lpTable .sf-table tr{grid-template-columns:1fr 1.25fr}.sf-lpWhyFig{margin-inline:auto}}
+#countries .sf-intl{margin-top:0;padding-top:0;border-top:0}
+@media(max-width:899px){.sf-ben5 article:last-child:nth-child(odd){grid-column:1/-1}}
