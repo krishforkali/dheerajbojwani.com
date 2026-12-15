@@ -2123,3 +2123,7 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 /* Hayder hero: same dot texture, faded more (softer dots, wider calm centre) */
 .ps-ht-soft::before{opacity:.6;-webkit-mask-image:radial-gradient(ellipse 60% 78% at 50% 50%,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 52%,rgba(0,0,0,.8) 92%,rgba(0,0,0,.9) 100%);mask-image:radial-gradient(ellipse 60% 78% at 50% 50%,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 52%,rgba(0,0,0,.8) 92%,rgba(0,0,0,.9) 100%)}
 @media(max-width:768px){.ps-ht-soft::before{opacity:.32}}
+
+/* heading + intro now close the story, after the letter */
+.ps-letter .ps-endHead{margin:30px 0 8px;padding-top:26px;border-top:1px solid #B8D1E5}
+.ps-letter .ps-mediaRow{margin-bottom:22px}
