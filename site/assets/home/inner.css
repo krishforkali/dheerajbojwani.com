@@ -2174,3 +2174,16 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 @media(min-width:960px){.sf-spTags li{padding:7px 8px;font-size:12px;gap:4px}.sf-spTags{gap:5px}}
 /* phones: step guide in a tidy 3 + 2 layout */
 @media(max-width:599px){.sf-steps ol{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 6px}.sf-steps li{flex:0 0 calc((100% - 12px)/3);min-width:0;font-size:12.5px}.sf-steps li::before{display:none}.sf-stepsHead{margin-bottom:2px}}
+/* phones: step guide with arrows showing the flow 1 > 2 > 3, then 4 > 5 */
+@media(max-width:599px){
+.sf-steps ol{position:relative;gap:18px 6px;padding-bottom:2px}
+.sf-steps li{min-height:76px}
+.sf-steps li::before{display:block;content:"";position:absolute;top:17px;left:calc(-50% + 21px);width:calc(100% - 46px);height:0;border-top:2px solid rgba(184,209,229,.55);z-index:0}
+.sf-steps li::after{content:"";position:absolute;top:12px;left:calc(50% - 27px);border-left:8px solid #F5C518;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.sf-steps li:nth-child(1)::before,.sf-steps li:nth-child(1)::after,.sf-steps li:nth-child(4)::before,.sf-steps li:nth-child(4)::after{display:none}
+.sf-steps li:nth-child(4) b::after{content:"";position:absolute;left:50%;top:-12px;margin-left:-6px;border-top:8px solid #F5C518;border-left:6px solid transparent;border-right:6px solid transparent}
+.sf-steps ol::after{content:"";position:absolute;left:0;top:0;width:100%;height:112px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 112' preserveAspectRatio='none'%3E%3Cpath d='M89.5 18H97.5V84H33.3V88' fill='none' stroke='%23B8D1E5' stroke-opacity='.6' stroke-width='2' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%}
+}
+/* conditions list: smaller on phones */
+.sf-condList svg{width:28px;height:28px;padding:5px}
+@media(max-width:599px){.sf-condList{gap:8px}.sf-condList li{padding:8px 12px;gap:10px;font-size:13.5px}.sf-condList svg{width:26px;height:26px;padding:4.5px}}
