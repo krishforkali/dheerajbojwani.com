@@ -2260,3 +2260,13 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 .sf-whyFlow aside .sf-chipBox .sf-p+.sf-p{margin-top:12px}
 .sf-recTxt .sf-p+.sf-p{margin-top:12px}
 .sf-awards i{background:var(--gd);color:var(--nv)}
+/* disc replacement page */
+.sf-cand6 li:nth-child(n+4){grid-column:span 2}
+.sf-typeGrid.sf-type2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sf-drTwo{margin-top:28px}
+.sf-spKick{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sl)}
+@media(max-width:899px){.sf-cand6 li:nth-child(n+4){grid-column:auto}}
+@media(max-width:599px){.sf-typeGrid.sf-type2{grid-template-columns:1fr}}
+.sf-tint .sf-typeGrid.sf-type2 article{background:#fff;border:1px solid var(--lb1)}
+.sf-whyFlow .sf-cityGrid+.sf-p{margin-top:14px}
+@media(max-width:599px){.sf-prepC .sf-figW{max-width:240px;margin-inline:auto}}
