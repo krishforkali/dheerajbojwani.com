@@ -2121,3 +2121,12 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-how article p{margin-bottom:18px}
 .sf-hImg{display:flex;align-items:flex-end;background:#E7F0F7}
 .sf-hImg svg{flex:none}
+/* how-we-help cards: quarter-circle illustration behind the text in the bottom-left corner */
+.sf-how article{position:relative;display:block;padding-bottom:calc(46.7% + 16px);overflow:hidden;isolation:isolate}
+.sf-how article>*{position:relative;z-index:1}
+.sf-how article>.sf-hImg{position:absolute;z-index:0;left:0;bottom:0;width:100%;aspect-ratio:1/1;margin:0;display:flex;align-items:flex-end;background:linear-gradient(200deg,#F3F8FC 30%,#E7F0F7);border-radius:0 100% 0 0;overflow:hidden;pointer-events:none}
+.sf-how article>.sf-hImg svg{width:100%;height:auto;flex:none}
+.sf-how article p{margin-bottom:0}
+.sf-how article>.sf-hImg{width:120%}
+.sf-how article>.sf-hImg svg{width:calc(100%/1.2)}
+.sf-how article>.sf-hImg{background:linear-gradient(200deg,#F1F7FB 25%,#D9E7F3)}
