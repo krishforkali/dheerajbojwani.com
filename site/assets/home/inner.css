@@ -2435,3 +2435,4 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 .sf-typeGrid article .sf-timg{margin:-22px -18px 16px;aspect-ratio:454/388;background:#F8F2E6;border-bottom:1px solid var(--lb1)}
 .sf-typeGrid article .sf-timg img{display:block;width:100%;height:100%;object-fit:contain}
 .sf-typeGrid article{background:#fff;border:1px solid var(--lb1);box-shadow:0 8px 22px rgba(18,59,93,.06)}
+.sf-type2 article .sf-timg{aspect-ratio:1100/832;background:#F9FAF4}
