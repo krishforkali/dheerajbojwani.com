@@ -2195,3 +2195,22 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-sw2{top:87px;left:calc(-100% - 9px);width:calc(200% + 7px);height:0;border-top:2px solid rgba(184,209,229,.55)}
 .sf-sw3{top:86px;left:calc(-100% - 15px);width:0;height:0;border-top:9px solid #F5C518;border-left:6px solid transparent;border-right:6px solid transparent}
 }
+/* Healthicons (same icon set as medical-treatment-india.html) */
+.hi{flex:none;fill:currentColor}
+.sf-condList svg.hi{width:32px;height:32px;padding:4px;border-radius:9px;background:var(--ly2);color:var(--nv)}
+/* "More on spine surgery in India" boxes: blue gradient top, icon on every link, tidy on phones */
+.sf-links>div{background:linear-gradient(180deg,#D5E5F2 0,#EAF2F9 62px,#fff 130px);overflow:hidden}
+.sf-links h3{padding-bottom:12px;margin-bottom:10px;border-bottom:1px solid rgba(18,59,93,.1)}
+.sf-links ul{gap:2px}
+.sf-links a{display:flex;align-items:center;gap:10px;padding:7px 8px;margin:0 -8px;border-radius:10px;font-size:14px;line-height:1.35;text-decoration:none}
+.sf-links a:hover{background:var(--lb2);color:var(--nv);text-decoration:none}
+.sf-li{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--ly2);color:var(--nv)}
+.sf-li svg{width:22px;height:22px}
+@media(max-width:599px){
+.sf-links{gap:12px}
+.sf-links>div{padding:16px 14px}
+.sf-links h3{font-size:15px}
+.sf-links a{padding:8px 6px;margin:0 -6px;font-size:13.5px;min-height:44px;gap:11px}
+.sf-links li+li{border-top:1px solid rgba(18,59,93,.07)}
+.sf-li{width:30px;height:30px}.sf-li svg{width:20px;height:20px}
+}
