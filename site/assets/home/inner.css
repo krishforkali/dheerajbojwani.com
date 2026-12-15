@@ -2431,3 +2431,7 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 .sf-ben article .sf-cimg{margin:-26px -26px 20px;height:300px;padding:10px;background:#F2F2EC;border-bottom:1px solid var(--lb1);border-radius:14px 14px 0 0;overflow:hidden}
 .sf-ben article .sf-cimg img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:599px){.sf-ben article .sf-cimg{height:260px}}
+/* spine surgery types: illustration on top of each card */
+.sf-typeGrid article .sf-timg{margin:-22px -18px 16px;aspect-ratio:454/388;background:#F8F2E6;border-bottom:1px solid var(--lb1)}
+.sf-typeGrid article .sf-timg img{display:block;width:100%;height:100%;object-fit:contain}
+.sf-typeGrid article{background:#fff;border:1px solid var(--lb1);box-shadow:0 8px 22px rgba(18,59,93,.06)}
