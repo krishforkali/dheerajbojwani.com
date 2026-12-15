@@ -2131,3 +2131,44 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 /* story pages: whole page on the same light-blue as the journey section */
 .ps-page main,.ps-page .ps-story,.ps-page .ps-moreS,.ps-page .n-crumb{background:var(--lb2)}
 .ps-page .ps-jour.sf-tint{background:var(--lb2)}
+
+/* ===== spine procedure pages (cervical, spine, disc replacement...) - blocks beyond the spinal fusion page ===== */
+.sf-h3Scan img{object-view-box:inset(6px 6px 6px 6px);object-fit:cover}
+.sf-what{grid-template-columns:260px 1fr}
+.sf-figW{padding:14px}
+.sf-figW img{display:block;width:100%;height:auto;border-radius:12px}
+.sf-whyCs{margin-top:44px}
+.sf-condC{margin-top:48px}
+.sf-ben3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sf-ben3 article{display:flex;flex-direction:column}
+.sf-prepC{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start}
+.sf-prepC .sf-fig{position:sticky;top:120px}
+.sf-procC{margin-top:48px}
+.sf-procC .sf-two{margin:6px 0 18px}
+.sf-procC .sf-ticks b{color:var(--nv)}
+.sf-hospC{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.sf-hospC .sf-chipBox{display:flex;flex-direction:column}
+.sf-rankBox{padding:22px 24px;border-radius:18px;background:#fff;border:1px solid var(--lb1);border-top:4px solid var(--gd);box-shadow:0 10px 26px rgba(18,59,93,.07)}
+.sf-rankBox h3{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:17px;line-height:1.3;font-weight:800;color:var(--nv)}
+.sf-rankBox h3 svg.hi{width:32px;height:32px;flex:none;padding:5px;border-radius:10px;background:var(--lb2);color:var(--nv)}
+.sf-rankBox .sf-p{margin:0 0 14px}
+.sf-rank{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:8px}
+.sf-rank li{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:12px;background:var(--lb2);font-size:14.5px;line-height:1.35;font-weight:700;color:var(--nv)}
+.sf-rank b{display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;background:var(--nv);color:var(--gd);font-size:13px;font-weight:800}
+.sf-rankCta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 0;padding-top:16px;border-top:1px dashed var(--lb1);font-size:14.5px;font-weight:700;color:var(--nv)}
+.sf-rankDoc{margin-top:26px}
+.sf-rankDoc .sf-rank{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(5,auto)}
+.sf-sp2{margin-top:26px}
+.sf-spPhoto img{display:block;width:100%;max-width:280px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 14px 32px rgba(18,59,93,.16)}
+.sf-spPhoto .sf-spTags{justify-content:center}
+.sf-spAv{display:grid;place-items:center;width:56px;height:56px;flex:none;border-radius:50%;background:var(--nv);color:var(--gd);font-weight:800;font-size:18px;box-shadow:0 0 0 3px var(--gd)}
+.sf-whyList{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.sf-whyList li{display:flex;flex-direction:column;gap:12px;padding:20px 18px;border-radius:16px;background:#fff;border:1px solid var(--lb1);border-top:4px solid var(--gd);font-size:14.5px;line-height:1.55;font-weight:600;color:var(--nv);box-shadow:0 8px 22px rgba(18,59,93,.06)}
+.sf-whyList li svg{width:30px;height:30px;padding:6px;border-radius:50%;background:var(--ly2);color:var(--nv)}
+.sf-facts{margin-top:30px}
+@media(max-width:1099px){.sf-whyList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:959px){.sf-ben3,.sf-hospC,.sf-prepC{grid-template-columns:1fr}.sf-prepC .sf-fig{position:static;justify-self:center;width:min(100%,380px)}.sf-what{grid-template-columns:1fr}.sf-what .sf-figW{width:min(100%,260px)}}
+@media(max-width:599px){.sf-whyList{grid-template-columns:1fr}.sf-whyList li{flex-direction:row;align-items:flex-start;padding:14px}.sf-whyList li svg{flex:none}.sf-rankDoc .sf-rank{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none}.sf-rankBox{padding:18px 16px}.sf-rankCta .n-btn{width:100%;justify-content:center}}
+.sf-hospC .sf-cityGrid{grid-template-rows:none;align-content:start}
+.sf-hospC .sf-cityGrid img{width:min(100%,104px);height:auto;aspect-ratio:1/1;object-fit:cover}
+@media(max-width:599px){.sf-spPhoto img{max-width:190px;margin-top:20px}}
