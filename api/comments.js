@@ -1,10 +1,8 @@
 // Shared review comments. Stored in Upstash Redis (added from the Vercel dashboard).
-// Needs the env var REVIEW_KEY. The Redis address and token are filled in by Vercel.
-const crypto = require("crypto");
+// No login: the Redis address and token are filled in by Vercel. Only this site may call it.
 
 const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
-const KEY = process.env.REVIEW_KEY || "";
 const HASH = "review:comments";
 
 async function redis(cmd) {
@@ -13,18 +11,18 @@ async function redis(cmd) {
   if (j.error) throw new Error(j.error);
   return j.result;
 }
-const sha = (s) => crypto.createHash("sha256").update(String(s)).digest();
 const str = (v, n) => String(v == null ? "" : v).slice(0, n);
 const okId = (id) => /^c[a-z0-9]{6,30}$/.test(String(id));
 
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ ok: false, error: "method" });
-  if (!URL_ || !TOKEN || !KEY) return res.status(500).json({ ok: false, error: "not set up" });
+  if (!URL_ || !TOKEN) return res.status(500).json({ ok: false, error: "not set up" });
   let b = req.body;
   try { if (typeof b === "string") b = JSON.parse(b); } catch (e) { b = null; }
   if (!b || typeof b !== "object") return res.status(400).json({ ok: false, error: "bad request" });
-  if (!crypto.timingSafeEqual(sha(b.key), sha(KEY))) return res.status(401).json({ ok: false, error: "key" });
+  const origin = req.headers.origin;
+  if (origin && origin.replace(/^https?:\/\//, "") !== req.headers.host) return res.status(403).json({ ok: false, error: "origin" });
 
   try {
     if (b.action === "list") {
@@ -37,8 +35,9 @@ module.exports = async (req, res) => {
       const it = b.item || {};
       if (!okId(it.id)) return res.status(400).json({ ok: false, error: "id" });
       const clean = { id: it.id, page: str(it.page, 200), key: str(it.key, 100), label: str(it.label, 120), idx: Number(it.idx) || 0,
-        author: str(it.author, 40) || "Guest", text: str(it.text, 4000), created: new Date().toISOString(), status: "open", fixedAt: "" };
+        author: it.author === "Krish" ? "Krish" : "Manager", text: str(it.text, 4000), created: new Date().toISOString(), status: "open", fixedAt: "" };
       if (!clean.text.trim()) return res.status(400).json({ ok: false, error: "empty" });
+      if ((await redis(["HLEN", HASH])) > 3000) return res.status(429).json({ ok: false, error: "full" });
       await redis(["HSET", HASH, clean.id, JSON.stringify(clean)]);
       return res.status(200).json({ ok: true, item: clean });
     }

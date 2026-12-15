@@ -71,7 +71,7 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
 <div class="hint" id="hint"><b>Comment mode:</b> move over the page, click any section and write a comment. Switch to Browse to use the page's own links.</div>
 <div class="wrap">
   <div class="stage" id="stage"><iframe id="fr" title="Page being reviewed"></iframe></div>
-  <aside class="side"><h2>Comments on this page</h2><div class="sub"><span id="cnt"></span><label><input type="checkbox" id="only"> Open only</label></div><p id="warn" class="warn" hidden></p><ul id="list"></ul></aside>
+  <aside class="side"><h2>Comments on this page</h2><div id="idn" style="padding:8px 14px;border-bottom:1px solid var(--lb1)"></div><div class="sub"><span id="cnt"></span><label><input type="checkbox" id="only"> Open only</label></div><p id="warn" class="warn" hidden></p><ul id="list"></ul></aside>
 </div>
 <div id="tip" hidden></div>
 <div id="pop" hidden role="dialog" aria-label="Comment on section">
@@ -85,8 +85,9 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
   var P = new URLSearchParams(location.search);
   var file = P.get("p") || "";
   if (!/^[A-Za-z0-9_\-\/\.]+$/.test(file) || file.indexOf("..") !== -1 || file.charAt(0) === "/") { document.body.innerHTML = "<p style='padding:20px'>No page selected.</p>"; return; }
-  var S = window.ReviewStore;
   var $ = function (id) { return document.getElementById(id); };
+  var S = window.ReviewStore;
+  S.mount($("idn"));
   var fr = $("fr"), stage = $("stage"), tip = $("tip"), pop = $("pop");
   var mode = "comment", hl = null, cands = [], cur = null, onlyOpen = false;
   $("live").href = file;

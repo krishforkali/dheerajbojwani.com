@@ -123,6 +123,7 @@ select.btn{padding:9px 12px}
     <label class="btn chk"><input type="checkbox" id="only"> Only pages with open comments</label>
     <a class="btn" href="for-krish.csv" download>Download CSV</a>
   </div>
+  <div id="idn" style="margin-top:8px"></div>
   <p class="howto" id="prog"></p>
   <p class="status" id="status" aria-live="polite">Showing all 21 pages</p>
 </div>
@@ -249,6 +250,7 @@ select.btn{padding:9px 12px}
 
 (function(){
   var S=window.ReviewStore;
+  S.mount(document.getElementById("idn"));
   var items=[].slice.call(document.querySelectorAll(".item"));
   var prog=document.getElementById("prog"),only=document.getElementById("only");
   function pid(li){return li.querySelector(".rev").dataset.id}
