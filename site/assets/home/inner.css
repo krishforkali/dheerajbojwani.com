@@ -2214,3 +2214,6 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-links li+li{border-top:1px solid rgba(18,59,93,.07)}
 .sf-li{width:30px;height:30px}.sf-li svg{width:20px;height:20px}
 }
+.sf-risk li{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 6px}
+.sf-risk li svg.hi{width:26px;height:26px;padding:3px;border-radius:50%;background:#fff;color:var(--nv)}
+.sf-risk li svg.hi{width:32px;height:32px;padding:3px}.sf-risk li{padding:4px 14px 4px 5px}
