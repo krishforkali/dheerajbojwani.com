@@ -2130,3 +2130,7 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-how article>.sf-hImg{width:120%}
 .sf-how article>.sf-hImg svg{width:calc(100%/1.2)}
 .sf-how article>.sf-hImg{background:linear-gradient(200deg,#F1F7FB 25%,#D9E7F3)}
+/* original card size: illustration sits in the background behind the text */
+.sf-how article{padding:20px 18px}
+.sf-how article>.sf-hImg svg{opacity:.5}
+.sf-how article>.sf-hImg svg{opacity:.2}
