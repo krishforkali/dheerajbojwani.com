@@ -2410,3 +2410,7 @@ url(hero-bone-b.webp) right -20px top 14px/auto 30% no-repeat}.sf-h3Media.sf-h3P
 .sf-hero3L .sf-h3Doc::before{display:none}
 .sf-hero3L .sf-h3Doc img{border-radius:0;object-fit:contain}
 .sf-hero3L .sf-h3Media.sf-h3Doc img{box-shadow:none;border:0}
+/* spinal fusion hero: double gold border (outline + offset frame) around the transparent blueprint */
+.sf-hero3L .sf-h3Media.sf-h3Doc{border-radius:16px}
+.sf-hero3L .sf-h3Doc::before{display:block;inset:10px -10px -10px 10px;border:2px solid rgba(245,197,24,.75);border-radius:16px;background:none;filter:none}
+.sf-hero3L .sf-h3Media.sf-h3Doc img{border-radius:16px;border:2px solid #F5C518;box-sizing:border-box;object-fit:contain;background:#123B5D}
