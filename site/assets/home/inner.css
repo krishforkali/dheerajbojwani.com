@@ -2405,3 +2405,8 @@ url(hero-bone-b.webp) right -20px top 14px/auto 30% no-repeat}.sf-h3Media.sf-h3P
 @media(max-width:767px){.sf-hero3::after{background-image:url(hero-bone-b.webp);background-repeat:no-repeat;background-size:auto 17%;background-position:right 8px top 10px}}
 /* spinal fusion hero: no corner brackets */
 @media(min-width:768px){.sf-hero3L::after{background-image:url(hero-bone-b.webp),url(hero-bone-a.webp);background-repeat:no-repeat;background-size:auto 40%,auto 36%;background-position:right 28px top 28px,left 34px bottom 30px}}
+/* spinal fusion hero: transparent blueprint floats on the navy, no box or frame */
+.sf-hero3L .sf-h3Media.sf-h3Doc{background:none;box-shadow:none;border-radius:0}
+.sf-hero3L .sf-h3Doc::before{display:none}
+.sf-hero3L .sf-h3Doc img{border-radius:0;object-fit:contain}
+.sf-hero3L .sf-h3Media.sf-h3Doc img{box-shadow:none;border:0}
