@@ -2373,3 +2373,5 @@ url(hero-bone-b.webp) right -20px top 14px/auto 30% no-repeat}.sf-h3Media.sf-h3P
 .sf-hero3::before{display:none}
 .sf-hero3::after{background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 40%,auto 36%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 28px top 28px,left 34px bottom 30px}
 @media(max-width:959px){.sf-hero3::after{background-size:32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,auto 22%;background-position:left 12px top 12px,left 12px top 12px,right 12px top 12px,right 12px top 12px,left 12px bottom 12px,left 12px bottom 12px,right 12px bottom 12px,right 12px bottom 12px,right 18px top 22px}}
+/* hero: plain Deep Navy only */
+.sf-hero3{background:#123B5D}
