@@ -2291,3 +2291,5 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 @media(max-width:599px){.sf-lpProc article{grid-template-columns:1fr;gap:12px;padding:18px}.sf-lpProc b{width:46px;height:46px;font-size:18px}.sf-ben5{grid-template-columns:1fr 1fr}.sf-lpTable .sf-table tr{grid-template-columns:1fr 1.25fr}.sf-lpWhyFig{margin-inline:auto}}
 #countries .sf-intl{margin-top:0;padding-top:0;border-top:0}
 @media(max-width:899px){.sf-ben5 article:last-child:nth-child(odd){grid-column:1/-1}}
+/* shorter hero on desktop */
+@media(min-width:960px){.sf-hero3{padding:28px 0 30px}.sf-h3Media{aspect-ratio:3/2}.sf-h3Media img{object-position:50% 45%}}
