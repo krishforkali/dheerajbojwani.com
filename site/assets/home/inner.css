@@ -2110,3 +2110,14 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-h3Media::after{inset:14px;border-radius:20px}
 @media(max-width:599px){.sf-h3Media{padding:10px;border-radius:22px}.sf-h3Media img,.sf-h3Media::after{border-radius:14px}.sf-h3Media::after{inset:10px}}
 @media(max-width:959px){.sf-hero3:not(.ps-hero)::before{mask-image:linear-gradient(90deg,transparent 62%,#000 96%)}}
+/* how-we-help cards: illustration at the bottom of each card */
+.sf-how article{display:flex;flex-direction:column}
+.sf-hImg{margin:18px -18px -20px;padding-top:0;border-radius:0 0 15px 15px;overflow:hidden;margin-top:auto;line-height:0}
+.sf-how article p{margin-bottom:18px}
+.sf-hImg svg{display:block;width:100%;height:auto}
+.sf-how article{padding-bottom:0;overflow:hidden}
+.sf-hImg{margin:18px -18px 0}
+.sf-hImg{margin-top:auto}
+.sf-how article p{margin-bottom:18px}
+.sf-hImg{display:flex;align-items:flex-end;background:#E7F0F7}
+.sf-hImg svg{flex:none}
