@@ -55,7 +55,7 @@ walk("dist");
 
 // The links page and CSV show preview addresses. site/ keeps the main-server ones.
 const preview = process.env.PREVIEW_URL || "https://dheerajbojwanicom.vercel.app";
-for (const name of ["all-live-links.html", "all-live-links.csv"]) {
+for (const name of ["all-live-links.html", "for-krish.html", "all-live-links.csv"]) {
   const file = path.join("dist", name);
   let text = fs.readFileSync(file, "utf8").replace(/https:\/\/www\.dheerajbojwani\.com\//g, preview + "/");
   // walk() already made the hrefs relative; show the full preview address there too
