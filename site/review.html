@@ -43,6 +43,16 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
 #tip{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;background:var(--navy);color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;pointer-events:none;z-index:9}
 #tip[hidden]{display:none}
 @media (max-width:820px){aside.side{display:none}.stage.phone iframe{border-width:8px}}
+.sub{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--lb1);font-size:13px;color:var(--mut)}
+.sub label{cursor:pointer;color:var(--navy);font-weight:600}
+.warn{margin:8px;padding:8px 10px;border-radius:10px;background:var(--ly2);color:var(--navy);font-size:12.5px}
+.warn[hidden]{display:none}
+#list li .tk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+#list li .tk input{margin-top:3px;width:16px;height:16px;accent-color:var(--navy)}
+#list li .mt{display:block;font-size:12px;color:var(--mut);margin:2px 0 0 24px}
+#list li p{margin-left:24px}
+#list li button{margin-left:0}
+#list li.done{opacity:.6}#list li.done b,#list li.done p{text-decoration:line-through}
 </style>
 </head>
 <body>
@@ -61,27 +71,24 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
 <div class="hint" id="hint"><b>Comment mode:</b> move over the page, click any section and write a comment. Switch to Browse to use the page's own links.</div>
 <div class="wrap">
   <div class="stage" id="stage"><iframe id="fr" title="Page being reviewed"></iframe></div>
-  <aside class="side"><h2>Comments on this page</h2><ul id="list"></ul></aside>
+  <aside class="side"><h2>Comments on this page</h2><div class="sub"><span id="cnt"></span><label><input type="checkbox" id="only"> Open only</label></div><p id="warn" class="warn" hidden></p><ul id="list"></ul></aside>
 </div>
 <div id="tip" hidden></div>
 <div id="pop" hidden role="dialog" aria-label="Comment on section">
   <h3 id="ph"></h3>
   <textarea id="pt" rows="4" placeholder="What should change here?"></textarea>
-  <div class="r"><button type="button" class="go" id="ps">Save</button><button type="button" id="pc">Cancel</button><button type="button" id="pd">Delete</button></div>
+  <div class="r"><button type="button" class="go" id="ps">Save</button><button type="button" id="pc">Cancel</button></div>
 </div>
+<script src="review-store.js"></script>
 <script>
 (function () {
   var P = new URLSearchParams(location.search);
   var file = P.get("p") || "";
   if (!/^[A-Za-z0-9_\-\/\.]+$/.test(file) || file.indexOf("..") !== -1 || file.charAt(0) === "/") { document.body.innerHTML = "<p style='padding:20px'>No page selected.</p>"; return; }
-  var KEY = "redesign-review-sections-v1";
-  var all = {};
-  try { all = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
-  function mine() { return all[file] || (all[file] = {}); }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (e) {} }
+  var S = window.ReviewStore;
   var $ = function (id) { return document.getElementById(id); };
   var fr = $("fr"), stage = $("stage"), tip = $("tip"), pop = $("pop");
-  var mode = "comment", cur = null, hl = null, cands = [];
+  var mode = "comment", hl = null, cands = [], cur = null, onlyOpen = false;
   $("live").href = file;
   fr.src = file;
 
@@ -114,7 +121,6 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
     return t.length > 70 ? t.slice(0, 67) + "..." : t;
   }
   function keyOf(el, i) { return (el.id || el.tagName.toLowerCase()) + "#" + i; }
-
   function collect(doc) {
     var out = [];
     function push(el) { if (el && out.indexOf(el) === -1 && !/^(SCRIPT|STYLE|LINK|NOSCRIPT)$/.test(el.tagName)) out.push(el); }
@@ -129,21 +135,23 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
     [].forEach.call(doc.querySelectorAll("body > footer"), push);
     return out.filter(function (el) { return el.offsetHeight > 30; });
   }
-  function sectionAt(t) {
-    for (var i = 0; i < cands.length; i++) if (cands[i] === t || cands[i].contains(t)) return i;
-    return -1;
-  }
+  function sectionAt(t) { for (var i = 0; i < cands.length; i++) if (cands[i] === t || cands[i].contains(t)) return i; return -1; }
   function clearHl() { if (hl) { hl.classList.remove("__rv-hl"); hl = null; } }
   function mark() {
-    cands.forEach(function (el, i) { el.classList.toggle("__rv-has", !!mine()[keyOf(el, i)]); });
+    var list = S.items(file);
+    cands.forEach(function (el, i) {
+      var k = keyOf(el, i), mine = list.filter(function (c) { return c.key === k; });
+      el.classList.toggle("__rv-has", mine.some(function (c) { return c.status !== "fixed"; }));
+      el.classList.toggle("__rv-done", mine.length > 0 && mine.every(function (c) { return c.status === "fixed"; }));
+    });
   }
 
   fr.addEventListener("load", function () {
-    var doc, win;
-    try { doc = fr.contentDocument; win = fr.contentWindow; doc.body; } catch (e) { return; }
+    var doc;
+    try { doc = fr.contentDocument; doc.body; } catch (e) { return; }
     try { $("ttl").textContent = doc.title || file; document.title = "Review: " + (doc.title || file); } catch (e) {}
     var st = doc.createElement("style");
-    st.textContent = ".__rv-hl{outline:4px solid #F5C518!important;outline-offset:-4px;cursor:pointer!important}.__rv-has{outline:3px dashed #123B5D!important;outline-offset:-3px}.__rv-has.__rv-hl{outline:4px solid #F5C518!important}";
+    st.textContent = ".__rv-hl{outline:4px solid #F5C518!important;outline-offset:-4px;cursor:pointer!important}.__rv-has{outline:3px dashed #123B5D!important;outline-offset:-3px}.__rv-done{outline:3px dotted #64748B!important;outline-offset:-3px}.__rv-has.__rv-hl,.__rv-done.__rv-hl{outline:4px solid #F5C518!important}";
     doc.head.appendChild(st);
     cands = collect(doc);
     mark(); render();
@@ -160,44 +168,60 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
       if (mode !== "comment") return;
       e.preventDefault(); e.stopPropagation();
       var i = sectionAt(e.target);
-      if (i >= 0) openPop(i);
+      if (i >= 0) openPop(i, null);
     }, true);
     doc.addEventListener("submit", function (e) { if (mode === "comment") e.preventDefault(); }, true);
   });
 
-  function openPop(i) {
+  function openPop(i, id) {
     var el = cands[i];
-    cur = { i: i, k: keyOf(el, i), l: label(el, i) };
-    $("ph").textContent = "Comment on: " + cur.l;
-    $("pt").value = (mine()[cur.k] || {}).c || "";
-    $("pd").style.display = mine()[cur.k] ? "" : "none";
+    cur = { i: i, k: keyOf(el, i), l: label(el, i), id: id };
+    var ex = id ? S.items(file).filter(function (c) { return c.id === id; })[0] : null;
+    $("ph").textContent = (ex ? "Edit comment on: " : "Comment on: ") + cur.l;
+    $("pt").value = ex ? ex.text : "";
     pop.hidden = false; $("pt").focus();
   }
   function closePop() { pop.hidden = true; cur = null; }
   $("ps").onclick = function () {
     if (!cur) return;
     var v = $("pt").value.trim();
-    if (v) mine()[cur.k] = { l: cur.l, c: v, i: cur.i }; else delete mine()[cur.k];
-    save(); mark(); render(); closePop();
+    if (v) { if (cur.id) S.edit(cur.id, v); else S.add({ page: file, key: cur.k, label: cur.l, idx: cur.i, text: v }); }
+    closePop();
   };
-  $("pd").onclick = function () { if (cur) { delete mine()[cur.k]; save(); mark(); render(); closePop(); } };
   $("pc").onclick = closePop;
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) closePop(); });
+  $("only").onchange = function () { onlyOpen = this.checked; render(); };
 
   function render() {
-    var ul = $("list"), m = mine(), keys = Object.keys(m).sort(function (a, b) { return m[a].i - m[b].i; });
+    var ul = $("list"), all = S.items(file), n = S.counts(all);
+    $("cnt").textContent = n.open + " open, " + n.fixed + " fixed";
+    $("warn").textContent = S.problem(); $("warn").hidden = !S.problem();
+    var items = all.filter(function (c) { return !onlyOpen || c.status !== "fixed"; })
+      .sort(function (a, b) { return (a.idx - b.idx) || (a.created < b.created ? -1 : 1); });
     ul.innerHTML = "";
-    if (!keys.length) { ul.innerHTML = "<li class='none' style='border:0;background:none'>No section comments yet. Click a section on the page to add one.</li>"; return; }
-    keys.forEach(function (k) {
-      var li = document.createElement("li"), b = document.createElement("b"), p = document.createElement("p");
-      b.textContent = m[k].l; p.textContent = m[k].c;
+    if (!items.length) { var e = document.createElement("li"); e.className = "none"; e.textContent = all.length ? "No open comments." : "No comments yet. Click a section on the page to add one."; ul.appendChild(e); return; }
+    items.forEach(function (c) {
+      var li = document.createElement("li"); if (c.status === "fixed") li.className = "done";
+      var top = document.createElement("label"); top.className = "tk";
+      var cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = c.status === "fixed";
+      cb.setAttribute("aria-label", "Mark as fixed");
+      cb.onchange = function () { S.setStatus(c.id, cb.checked ? "fixed" : "open"); };
+      var b = document.createElement("b"); b.textContent = c.label;
+      top.appendChild(cb); top.appendChild(b);
+      var meta = document.createElement("span"); meta.className = "mt"; meta.textContent = c.author + " \u00b7 " + S.when(c.created) + (c.status === "fixed" ? " \u00b7 fixed " + S.when(c.fixedAt) : "");
+      var p = document.createElement("p"); p.textContent = c.text;
       var go = document.createElement("button"); go.type = "button"; go.textContent = "Go to section";
-      go.onclick = function () { var el = cands[m[k].i]; if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
+      go.onclick = function () { var el = cands[c.idx]; if (el && keyOf(el, c.idx) === c.key) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
       var ed = document.createElement("button"); ed.type = "button"; ed.textContent = "Edit";
-      ed.onclick = function () { if (cands[m[k].i]) openPop(m[k].i); };
-      li.appendChild(b); li.appendChild(p); li.appendChild(go); li.appendChild(ed); ul.appendChild(li);
+      ed.onclick = function () { var el = cands[c.idx]; if (el) openPop(c.idx, c.id); };
+      var dl = document.createElement("button"); dl.type = "button"; dl.textContent = "Delete";
+      dl.onclick = function () { if (confirm("Delete this comment?")) S.del(c.id); };
+      li.appendChild(top); li.appendChild(meta); li.appendChild(p); li.appendChild(go); li.appendChild(ed); li.appendChild(dl);
+      ul.appendChild(li);
     });
   }
+  S.on(function () { mark(); render(); });
+  render();
 })();
 </script>
 </body>
