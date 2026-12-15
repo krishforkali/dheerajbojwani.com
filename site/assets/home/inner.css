@@ -2084,3 +2084,11 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#123b5d}
 .sf-plan{background:linear-gradient(180deg,#b8d1e5 0,#e7f0f7 70px,#fff 170px);border:1px solid var(--lb1)}
 .sf-plan h3{padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid rgba(18,59,93,.1)}
 .sf-ben i{width:52px;height:52px}.sf-ben i svg.hi{width:34px;height:34px}
+
+/* story pages: centred hero, text first then the video / photo card, all above "In his own words" */
+.ps-hGrid{grid-template-columns:1fr;gap:28px;justify-items:center;text-align:center}
+.ps-hTxt{max-width:760px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+.ps-hero .sf-h3Sub{margin-left:auto;margin-right:auto}
+.ps-hero .sf-h3Btns{justify-content:center}
+.ps-video{width:100%;max-width:620px;margin:0 auto;text-align:left}
+.ps-photo{justify-self:center;margin:0 auto;transform:none;text-align:left}
