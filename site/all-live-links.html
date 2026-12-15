@@ -281,7 +281,7 @@ select.btn{padding:9px 12px}
         var cb=document.createElement("input");cb.type="checkbox";cb.checked=c.status==="fixed";cb.setAttribute("aria-label","Mark as fixed");
         cb.onchange=function(){S.setStatus(c.id,cb.checked?"fixed":"open")};
         var b=document.createElement("b");b.textContent=c.label;lb.appendChild(cb);lb.appendChild(b);
-        var m=document.createElement("span");m.className="mt";m.textContent=c.author+" · "+S.when(c.created);
+        var m=document.createElement("span");m.className="mt";m.textContent=(c.view?(c.view==="desktop"?"Desktop":"Phone"+({m12:" \u00b7 Galaxy M12",s:" \u00b7 iPhone 14",p:" \u00b7 Pixel 7"}[c.view.split(":")[1]]||""))+" \u00b7 ":"")+c.author+" \u00b7 "+S.when(c.created);
         var p=document.createElement("p");p.textContent=c.text;
         var d=document.createElement("button");d.type="button";d.className="x";d.textContent="Delete";
         d.onclick=function(){if(confirm("Delete this comment?"))S.del(c.id)};

@@ -6,144 +6,213 @@
 <title>Page review</title>
 <meta name="robots" content="noindex, nofollow">
 <style>
-:root{--navy:#123B5D;--gold:#F5C518;--lb1:#B8D1E5;--lb2:#E7F0F7;--ly2:#FFF3C4;--ink:#334155;--mut:#64748B}
+:root{--k0:#0b0b0c;--k1:#161618;--k2:#1f1f22;--k3:#2b2b30;--k4:#3a3a40;--g1:#8b8b93;--g2:#b4b4bb;--w:#f4f4f5}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;color:var(--ink);background:var(--lb2);display:flex;flex-direction:column}
-.bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 14px;background:var(--navy);color:#fff}
-.bar h1{margin:0;font-size:15px;font-weight:600;flex:1 1 220px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.seg{display:inline-flex;border:2px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
-.seg button{font:inherit;font-weight:600;font-size:13px;padding:6px 14px;border:0;background:transparent;color:#fff;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
-.bar a,.bar .b{font:inherit;font-weight:600;font-size:13px;padding:7px 14px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;text-decoration:none;cursor:pointer}
-.bar a:hover,.bar .b:hover{border-color:var(--gold)}
-.hint{padding:7px 14px;background:var(--ly2);color:var(--navy);font-size:13px;border-bottom:1px solid var(--lb1)}
-.hint b{font-weight:700}
-.wrap{flex:1;min-height:0;position:relative;display:flex}
-.stage{flex:1;min-width:0;overflow:auto;display:flex;justify-content:center;align-items:flex-start}
+html,body{height:100%;margin:0;overflow:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;color:var(--w);background:#e4e4e7}
+button,select{font:inherit}
+
+/* stage: the page itself */
+.stage{position:fixed;inset:0;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}
 .dev,.bez,.scr{display:block;width:100%;height:100%;position:relative}
 .stage iframe{border:0;background:#fff;width:100%;height:100%;display:block}
-.sb,.nb,.spk,.lbl,.btnl,.btnr{display:none}
-.stage.phone{background:var(--lb1);padding:16px 10px}
-.stage.phone .dev{width:auto;height:auto;flex:none}
-.stage.phone .bez{position:absolute;left:0;top:0;transform-origin:0 0;background:#14181f;border-radius:38px;padding:44px 14px 44px;box-shadow:0 12px 34px rgba(18,59,93,.35),inset 0 0 0 3px #2a303b}
-.stage.phone .scr{background:#000;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.stage.phone .sb{display:flex;flex:none;height:26px;align-items:center;justify-content:space-between;padding:0 12px;background:#000;color:#fff;font:600 12px system-ui,sans-serif;position:relative}
+.sb,.nb,.spk,.lbl,.btnr{display:none}
+.stage.phone{background:#e4e4e7;padding:18px 10px 0}
+.stage.phone .dev{flex:none}
+.stage.phone .bez{position:absolute;left:0;top:0;transform-origin:0 0;background:#111113;border-radius:40px;padding:34px 12px;box-shadow:0 14px 40px rgba(0,0,0,.35),inset 0 0 0 3px #2b2b30}
+.stage.phone .scr{background:#000;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.stage.phone .sb{display:flex;flex:none;height:26px;align-items:center;justify-content:space-between;padding:0 14px;background:#000;color:#fff;font:600 12px system-ui,sans-serif;position:relative}
 .stage.phone .sb .ic{display:flex;gap:6px;align-items:center;font-weight:500}
 .stage.phone .sb .bt{display:inline-block;width:20px;height:10px;border:1.5px solid #fff;border-radius:3px;position:relative}
-.stage.phone .sb .bt::after{content:"";position:absolute;left:1px;top:1px;bottom:1px;right:1px;background:#fff;border-radius:1px}
-.stage.phone iframe{flex:none;width:100%}
+.stage.phone .sb .bt::after{content:"";position:absolute;inset:1px;background:#fff;border-radius:1px}
+.stage.phone iframe{flex:none}
 .stage.phone .nb{display:flex;flex:none;height:26px;align-items:center;justify-content:space-around;background:#000}
 .stage.phone .nb i{display:block}
-.stage.phone .nb .b1{width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:9px solid #cfd6df}
-.stage.phone .nb .b2{width:11px;height:11px;border:2px solid #cfd6df;border-radius:50%}
-.stage.phone .nb .b3{width:11px;height:11px;border:2px solid #cfd6df;border-radius:2px}
-.stage.phone .scr.n-pill .nb{justify-content:center}.stage.phone .scr.n-pill .nb i{display:none}
-.stage.phone .scr.n-pill .nb::after{content:"";width:120px;height:4px;border-radius:3px;background:#e5e7eb}
-.stage.phone .sb::after{content:"";position:absolute;left:50%;top:5px;transform:translateX(-50%);background:#000}
-.stage.phone .n-drop .sb::after{width:14px;height:12px;border-radius:0 0 8px 8px;top:0;box-shadow:0 0 0 2px #14181f}
+.stage.phone .nb .b1{width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:9px solid #d4d4d8}
+.stage.phone .nb .b2{width:11px;height:11px;border:2px solid #d4d4d8;border-radius:50%}
+.stage.phone .nb .b3{width:11px;height:11px;border:2px solid #d4d4d8;border-radius:2px}
+.stage.phone .n-pill .nb{justify-content:center}.stage.phone .n-pill .nb i{display:none}
+.stage.phone .n-pill .nb::after{content:"";width:120px;height:4px;border-radius:3px;background:#e4e4e7}
+.stage.phone .sb::after{content:"";position:absolute;left:50%;transform:translateX(-50%);background:#000}
+.stage.phone .n-drop .sb::after{width:14px;height:12px;border-radius:0 0 8px 8px;top:0;box-shadow:0 0 0 2px #111113}
 .stage.phone .n-pill .sb::after{width:78px;height:20px;border-radius:12px;top:3px}
 .stage.phone .n-hole .sb::after{width:10px;height:10px;border-radius:50%;top:8px}
-.stage.phone .spk{display:block;position:absolute;left:50%;top:18px;width:60px;height:6px;border-radius:4px;background:#2a303b;transform:translateX(-50%)}
-.stage.phone .n-pill~.x{display:none}
-.stage.phone .btnr{display:block;position:absolute;right:-4px;top:150px;width:4px;height:60px;border-radius:0 3px 3px 0;background:#2a303b}
-.stage.phone .lbl{display:block;position:absolute;left:0;right:0;text-align:center;color:var(--navy);font-weight:600;font-size:13px}
-.bar select{font:inherit;font-weight:600;font-size:13px;padding:6px 10px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:var(--navy);color:#fff}
-.bar select[hidden]{display:none}
-.bar .cb{position:relative}.bar .cb em{font-style:normal;margin-left:6px;background:var(--gold);color:var(--navy);border-radius:999px;padding:0 8px;font-size:12px}
-aside.side{position:absolute;right:0;top:0;bottom:0;width:min(330px,100%);z-index:8;background:#fff;border-left:1px solid var(--lb1);display:flex;flex-direction:column;min-height:0;transform:translateX(105%);transition:transform .2s;box-shadow:-10px 0 30px rgba(18,59,93,.2)}
-aside.side.open{transform:none}
-@media (prefers-reduced-motion:reduce){aside.side{transition:none}}
-aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border-bottom:1px solid var(--lb1)}
-#list{list-style:none;margin:0;padding:8px;overflow:auto;flex:1}
-#list li{border:1px solid var(--lb1);border-radius:10px;padding:8px 10px;margin-bottom:8px;background:var(--lb2)}
-#list li b{display:block;color:var(--navy);font-size:13px}
-#list li p{margin:4px 0 0;white-space:pre-wrap;word-break:break-word}
-#list li button{font:inherit;font-size:12px;margin-top:6px;margin-right:6px;padding:3px 10px;border-radius:999px;border:1px solid var(--lb1);background:#fff;color:var(--navy);cursor:pointer}
-.none{padding:14px;color:var(--mut)}
-#pop{position:fixed;right:20px;bottom:20px;width:340px;max-width:calc(100vw - 24px);background:#fff;border:2px solid var(--navy);border-radius:14px;padding:14px;box-shadow:0 12px 34px rgba(18,59,93,.35);z-index:10}
-#pop[hidden]{display:none}
-#pop h3{margin:0 0 8px;font-size:14px;color:var(--navy)}
-#pop textarea{width:100%;font:inherit;padding:8px 10px;border:2px solid var(--lb1);border-radius:10px;background:var(--lb2);color:var(--ink);resize:vertical}
-#pop textarea:focus{outline:none;border-color:var(--navy);background:#fff}
-#pop .r{display:flex;gap:8px;margin-top:10px}
-#pop button{font:inherit;font-weight:600;font-size:13px;padding:7px 16px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
-#pop button.go{background:var(--navy);color:#fff}
-#tip{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;background:var(--navy);color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;pointer-events:none;z-index:9}
-#tip[hidden]{display:none}
-.sub{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--lb1);font-size:13px;color:var(--mut)}
-.sub label{cursor:pointer;color:var(--navy);font-weight:600}
-.warn{margin:8px;padding:8px 10px;border-radius:10px;background:var(--ly2);color:var(--navy);font-size:12.5px}
+.stage.phone .spk{display:block;position:absolute;left:50%;top:14px;width:56px;height:6px;border-radius:4px;background:#2b2b30;transform:translateX(-50%)}
+.stage.phone .btnr{display:block;position:absolute;right:-4px;top:140px;width:4px;height:60px;border-radius:0 3px 3px 0;background:#2b2b30}
+.stage.phone .lbl{display:block;position:absolute;left:0;right:0;text-align:center;color:#3f3f46;font-weight:600;font-size:12.5px}
+
+/* control panel on the right */
+.rail{position:fixed;top:16px;right:16px;width:216px;z-index:20;transition:transform .22s ease,right .22s ease}
+.rail.hide{transform:translateX(calc(100% + 16px))}
+body.dopen .rail{right:366px}
+.tog{position:absolute;left:-34px;top:14px;width:34px;height:46px;border:0;border-radius:10px 0 0 10px;background:var(--k1);color:var(--w);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:-6px 6px 18px rgba(0,0,0,.25)}
+.tog svg{transition:transform .22s}
+.rail.hide .tog svg{transform:rotate(180deg)}
+.rp{background:var(--k1);border:1px solid var(--k3);border-radius:14px 0 14px 14px;padding:12px;display:flex;flex-direction:column;gap:10px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.rt{font-weight:600;font-size:13px;line-height:1.35;color:var(--w);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gl{display:block;font-size:11.5px;color:var(--g1);margin:0 0 5px}
+.seg{display:flex;background:var(--k2);border:1px solid var(--k3);border-radius:10px;padding:3px;gap:3px}
+.seg button{flex:1;padding:6px 0;border:0;border-radius:7px;background:transparent;color:var(--g2);font-weight:600;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--w);color:var(--k0)}
+.rail select{width:100%;margin-top:6px;padding:6px 8px;border-radius:8px;border:1px solid var(--k3);background:var(--k2);color:var(--w)}
+.rail select[hidden]{display:none}
+.rb{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:8px 10px;border-radius:10px;border:1px solid var(--k3);background:var(--k2);color:var(--w);font-weight:600;text-decoration:none;cursor:pointer}
+.rb:hover,.seg button:hover{border-color:var(--k4)}
+.rb em{font-style:normal;background:var(--w);color:var(--k0);border-radius:999px;padding:0 8px;font-size:12px}
+.rb.sm{font-weight:500;color:var(--g2)}
+#idn.rv-id{display:block;font-size:12px;color:var(--g1)}
+#idn.rv-id > span{display:block}
+#idn.rv-id .rv-s{display:flex;color:var(--g2);margin-bottom:5px}
+#idn.rv-id .rv-s.on i{background:#22c55e}#idn.rv-id .rv-s.off i{background:#ef4444}#idn.rv-id .rv-s i{background:var(--g1)}
+#idn.rv-id .rv-b{display:flex;margin-top:5px;background:var(--k2);border:1px solid var(--k3);border-radius:10px;padding:3px;gap:3px}
+#idn.rv-id .rv-b button{flex:1;padding:6px 0;border:0;border-radius:7px;background:transparent;color:var(--g2)}
+#idn.rv-id .rv-b button[aria-pressed=true]{background:var(--w);color:var(--k0)}
+
+/* comments drawer */
+.side{position:fixed;right:0;top:0;bottom:0;width:min(350px,100vw);z-index:21;background:var(--k1);border-left:1px solid var(--k3);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .22s ease;box-shadow:-14px 0 34px rgba(0,0,0,.3)}
+body.dopen .side{transform:none}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:14px;border-bottom:1px solid var(--k3)}
+.sh h2{margin:0;font-size:14px}
+.x{width:30px;height:30px;border-radius:8px;border:1px solid var(--k3);background:var(--k2);color:var(--w);cursor:pointer;font-size:16px;line-height:1}
+.sub{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-bottom:1px solid var(--k3);color:var(--g1)}
+.sub label{cursor:pointer;color:var(--g2);font-weight:600;display:flex;gap:6px;align-items:center}
+.sub input,#list input{accent-color:#e4e4e7}
+.warn{margin:10px 14px 0;padding:8px 10px;border-radius:10px;background:#3b1d1d;color:#fecaca}
 .warn[hidden]{display:none}
-#list li .tk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
-#list li .tk input{margin-top:3px;width:16px;height:16px;accent-color:var(--navy)}
-#list li .mt{display:block;font-size:12px;color:var(--mut);margin:2px 0 0 24px}
-#list li p{margin-left:24px}
-#list li button{margin-left:0}
-#list li.done{opacity:.6}#list li.done b,#list li.done p{text-decoration:line-through}
+#list{list-style:none;margin:0;padding:10px;overflow:auto;flex:1}
+#list li{border:1px solid var(--k3);border-radius:12px;padding:10px;margin-bottom:8px;background:var(--k2)}
+#list li.flash{border-color:var(--w)}
+#list .tk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+#list .tk input{margin-top:2px;width:16px;height:16px;flex:none}
+#list .n{flex:none;width:20px;height:20px;border-radius:50%;background:var(--w);color:var(--k0);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+#list li.done .n{background:var(--k4);color:var(--g2)}
+#list b{font-size:12.5px;line-height:1.35;color:var(--w)}
+#list .mt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11.5px;color:var(--g1);margin:6px 0 0 52px}
+#list .vw{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border-radius:999px;border:1px solid var(--k4);color:var(--g2)}
+#list .vw.ph{background:var(--w);color:var(--k0);border-color:var(--w)}
+#list p{margin:6px 0 0 52px;white-space:pre-wrap;word-break:break-word;color:#e4e4e7;line-height:1.45}
+#list .ac{margin:8px 0 0 52px;display:flex;gap:6px;flex-wrap:wrap}
+#list .ac button{font-size:11.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--k4);background:transparent;color:var(--g2);cursor:pointer}
+#list .ac button:hover{color:var(--w);border-color:var(--g1)}
+#list li.done b,#list li.done p{text-decoration:line-through;color:var(--g1)}
+#list li.done{opacity:.7}
+.none{padding:12px 6px;color:var(--g1)}
+
+/* comment box */
+#pop{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);width:380px;max-width:calc(100vw - 24px);background:var(--k1);border:1px solid var(--k4);border-radius:14px;padding:14px;box-shadow:0 18px 44px rgba(0,0,0,.45);z-index:30}
+#pop[hidden]{display:none}
+#pop h3{margin:0 0 8px;font-size:13px;color:var(--g2);font-weight:600}
+.tg{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+.tg label{display:flex;gap:8px;align-items:flex-start;padding:7px 9px;border-radius:9px;border:1px solid var(--k3);background:var(--k2);cursor:pointer;color:#e4e4e7;line-height:1.35}
+.tg input{accent-color:#e4e4e7;margin-top:2px}
+.tg[hidden]{display:none}
+#pt{width:100%;padding:9px 10px;border:1px solid var(--k4);border-radius:10px;background:var(--k2);color:var(--w);font:inherit;font-size:13.5px;resize:vertical}
+#pt:focus{outline:none;border-color:var(--g2)}
+#pop .r{display:flex;gap:8px;margin-top:10px;align-items:center}
+#pop .r span{margin-left:auto;color:var(--g1);font-size:11.5px}
+#pop button{padding:7px 16px;border-radius:999px;border:1px solid var(--k4);background:transparent;color:var(--w);font-weight:600;cursor:pointer}
+#pop button.go{background:var(--w);color:var(--k0);border-color:var(--w)}
+#tip,#toast{position:fixed;left:50%;transform:translateX(-50%);background:var(--k1);color:var(--w);padding:7px 14px;border-radius:999px;font-size:12.5px;pointer-events:none;z-index:25;border:1px solid var(--k3);box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 40px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tip{bottom:14px}#toast{top:16px;transition:opacity .4s}
+#tip[hidden],#toast[hidden]{display:none}
+:focus-visible{outline:2px solid #e4e4e7;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.rail,.side,.tog svg{transition:none}}
 </style>
 </head>
 <body>
-<div class="bar">
-  <h1 id="ttl">Page review</h1>
-  <div class="seg" role="group" aria-label="View">
-    <button type="button" id="vd" aria-pressed="true">Desktop</button>
-    <button type="button" id="vp" aria-pressed="false">Phone</button>
+<div class="stage" id="stage"><div class="dev" id="dev"><div class="bez" id="bez"><span class="spk"></span><span class="btnr"></span><div class="scr" id="scr"><div class="sb"><span>12:42</span><span class="ic"><span>100%</span><span class="bt"></span></span></div><iframe id="fr" title="Page being reviewed"></iframe><div class="nb"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div></div></div><div class="lbl" id="lbl"></div></div></div>
+
+<div class="rail" id="rail">
+  <button type="button" class="tog" id="tog" aria-label="Hide controls" aria-expanded="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="rp">
+    <div class="rt" id="ttl">Page review</div>
+    <div><span class="gl">View</span>
+      <div class="seg" role="group" aria-label="View"><button type="button" id="vd" aria-pressed="true">Desktop</button><button type="button" id="vp" aria-pressed="false">Phone</button></div>
+      <select id="dsel" aria-label="Phone model" hidden><option value="m12">Samsung Galaxy M12</option><option value="s">Apple iPhone 14</option><option value="p">Google Pixel 7</option></select>
+    </div>
+    <div><span class="gl">Mode</span>
+      <div class="seg" role="group" aria-label="Mode"><button type="button" id="mc" aria-pressed="true">Comment</button><button type="button" id="mb" aria-pressed="false">Browse</button></div>
+    </div>
+    <button type="button" class="rb" id="cbtn">Comments <em id="cbn">0</em></button>
+    <div id="idn"></div>
+    <a class="rb sm" id="live" href="#" target="_blank" rel="noopener">Open live page</a>
+    <a class="rb sm" href="all-live-links.html" target="_blank" rel="noopener">All pages</a>
   </div>
-  <div class="seg" role="group" aria-label="Mode">
-    <button type="button" id="mc" aria-pressed="true">Comment</button>
-    <button type="button" id="mb" aria-pressed="false">Browse</button>
-  </div>
-  <select id="dsel" aria-label="Phone model" hidden><option value="m12">Galaxy M12</option><option value="s">iPhone 14</option><option value="p">Pixel 7</option></select>
-  <button type="button" class="b cb" id="cbtn">Comments<em id="cbn">0</em></button>
-  <a id="live" href="#" target="_blank" rel="noopener">Open live page</a>
 </div>
-<div class="hint" id="hint"><b>Comment mode:</b> move over the page, click any section and write a comment. Switch to Browse to use the page's own links.</div>
-<div class="wrap">
-  <div class="stage" id="stage"><div class="dev" id="dev"><div class="bez" id="bez"><span class="spk"></span><span class="btnr"></span><div class="scr" id="scr"><div class="sb"><span>12:42</span><span class="ic"><span>100%</span><span class="bt"></span></span></div><iframe id="fr" title="Page being reviewed"></iframe><div class="nb"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div></div></div><div class="lbl" id="lbl"></div></div></div>
-  <aside class="side" id="side"><h2>Comments on this page</h2><div id="idn" style="padding:8px 14px;border-bottom:1px solid var(--lb1)"></div><div class="sub"><span id="cnt"></span><label><input type="checkbox" id="only"> Open only</label></div><p id="warn" class="warn" hidden></p><ul id="list"></ul></aside>
-</div>
+
+<aside class="side" id="side" aria-label="Comments">
+  <div class="sh"><h2>Comments</h2><button type="button" class="x" id="sx" aria-label="Close comments">&times;</button></div>
+  <div class="sub"><span id="cnt"></span><label><input type="checkbox" id="only"> Open only</label></div>
+  <p id="warn" class="warn" hidden></p>
+  <ul id="list"></ul>
+</aside>
+
 <div id="tip" hidden></div>
-<div id="pop" hidden role="dialog" aria-label="Comment on section">
+<div id="toast" hidden></div>
+<div id="pop" hidden role="dialog" aria-label="Write a comment">
   <h3 id="ph"></h3>
+  <div class="tg" id="tg">
+    <label><input type="radio" name="tgt" value="el" checked> <span id="tel"></span></label>
+    <label><input type="radio" name="tgt" value="sec"> <span id="tsec"></span></label>
+  </div>
   <textarea id="pt" rows="4" placeholder="What should change here?"></textarea>
-  <div class="r"><button type="button" class="go" id="ps">Save</button><button type="button" id="pc">Cancel</button></div>
+  <div class="r"><button type="button" class="go" id="ps">Save</button><button type="button" id="pc">Cancel</button><span id="pas"></span></div>
 </div>
+
 <script src="review-store.js"></script>
 <script>
 (function () {
   var P = new URLSearchParams(location.search);
   var file = P.get("p") || "";
-  if (!/^[A-Za-z0-9_\-\/\.]+$/.test(file) || file.indexOf("..") !== -1 || file.charAt(0) === "/") { document.body.innerHTML = "<p style='padding:20px'>No page selected.</p>"; return; }
+  if (!/^[A-Za-z0-9_\-\/\.]+$/.test(file) || file.indexOf("..") !== -1 || file.charAt(0) === "/") { document.body.innerHTML = "<p style='padding:20px;color:#111'>No page selected.</p>"; return; }
   var $ = function (id) { return document.getElementById(id); };
   var S = window.ReviewStore;
   S.mount($("idn"));
   var fr = $("fr"), stage = $("stage"), tip = $("tip"), pop = $("pop");
-  var mode = "comment", hl = null, cands = [], cur = null, onlyOpen = false;
+  var doc = null, mode = "comment", cands = [], cur = null, onlyOpen = false, ov = null, pins = null;
   $("live").href = file;
   fr.src = file;
 
-  var DEV = { m12: { n: "Samsung Galaxy M12 (720 x 1600)", w: 360, h: 712, c: "n-drop" }, s: { n: "Apple iPhone 14 (1170 x 2532)", w: 390, h: 760, c: "n-pill" }, p: { n: "Google Pixel 7 (1080 x 2400)", w: 412, h: 790, c: "n-hole" } };
+  /* ---------- panel ---------- */
+  function setRail(open) {
+    $("rail").classList.toggle("hide", !open);
+    $("tog").setAttribute("aria-expanded", String(open));
+    $("tog").setAttribute("aria-label", open ? "Hide controls" : "Show controls");
+    try { localStorage.setItem("redesign-review-rail", open ? "1" : "0"); } catch (e) {}
+  }
+  var railOpen = true;
+  try { railOpen = localStorage.getItem("redesign-review-rail") !== "0"; } catch (e) {}
+  setRail(railOpen);
+  $("tog").onclick = function () { setRail($("rail").classList.contains("hide")); };
+  function setDrawer(open) { document.body.classList.toggle("dopen", open); }
+  $("cbtn").onclick = function () { setDrawer(!document.body.classList.contains("dopen")); };
+  $("sx").onclick = function () { setDrawer(false); };
+  var toastT;
+  function toast(t) { var el = $("toast"); el.textContent = t; el.hidden = false; el.style.opacity = "1"; clearTimeout(toastT); toastT = setTimeout(function () { el.style.opacity = "0"; setTimeout(function () { el.hidden = true; }, 400); }, 4200); }
+
+  /* ---------- devices ---------- */
+  var DEV = { m12: { n: "Samsung Galaxy M12 (720 x 1600)", s: "Galaxy M12", w: 360, h: 712, c: "n-drop" }, s: { n: "Apple iPhone 14 (1170 x 2532)", s: "iPhone 14", w: 390, h: 760, c: "n-pill" }, p: { n: "Google Pixel 7 (1080 x 2400)", s: "Pixel 7", w: 412, h: 790, c: "n-hole" } };
   var view = "desktop", dkey = "m12";
   try { var sv = localStorage.getItem("redesign-review-dev"); if (sv && DEV[sv]) dkey = sv; } catch (e) {}
   if (P.get("d") && DEV[P.get("d")]) dkey = P.get("d");
+  function viewTag() { return view === "phone" ? "phone:" + dkey : "desktop"; }
+  function viewName(t) { if (!t) return ""; if (t === "desktop") return "Desktop"; var d = DEV[t.split(":")[1]]; return "Phone" + (d ? " \u00b7 " + d.s : ""); }
   function layout() {
     var dev = $("dev"), bez = $("bez"), scr = $("scr"), lbl = $("lbl");
-    if (view !== "phone") { dev.style.cssText = ""; bez.style.cssText = ""; scr.className = "scr"; fr.style.height = ""; fr.style.width = ""; return; }
+    if (view !== "phone") { dev.style.cssText = ""; bez.style.cssText = ""; scr.className = "scr"; fr.style.height = ""; fr.style.width = ""; docView(); return; }
     var d = DEV[dkey];
     scr.className = "scr " + d.c;
     fr.style.width = d.w + "px"; fr.style.height = d.h + "px";
-    var fw = d.w + 28, fh = d.h + 52 + 88 + 0;
-    var availH = stage.clientHeight - 32 - 26, availW = stage.clientWidth - 20;
-    var k = Math.min(1, availH / fh, availW / fw);
+    var fw = d.w + 24, fh = d.h + 52 + 68;
+    var k = Math.min(1, (innerHeight - 18 - 30) / fh, (innerWidth - 20) / fw);
     bez.style.width = fw + "px"; bez.style.height = fh + "px"; bez.style.transform = "scale(" + k + ")";
     dev.style.width = Math.round(fw * k) + "px"; dev.style.height = Math.round(fh * k + 26) + "px";
-    lbl.textContent = d.n; lbl.style.top = Math.round(fh * k + 6) + "px";
+    lbl.textContent = d.n; lbl.style.top = Math.round(fh * k + 7) + "px";
+    docView();
   }
   window.addEventListener("resize", layout);
   $("dsel").value = dkey;
   $("dsel").onchange = function () { dkey = this.value; try { localStorage.setItem("redesign-review-dev", dkey); } catch (e) {} layout(); };
-  $("cbtn").onclick = function () { $("side").classList.toggle("open"); };
   function setView(v) {
     view = v; $("dsel").hidden = v !== "phone";
     stage.classList.toggle("phone", v === "phone");
@@ -156,126 +225,230 @@ aside.side h2{margin:0;padding:12px 14px;font-size:14px;color:var(--navy);border
     mode = m;
     $("mc").setAttribute("aria-pressed", String(m === "comment"));
     $("mb").setAttribute("aria-pressed", String(m === "browse"));
-    $("hint").innerHTML = m === "comment"
-      ? "<b>Comment mode:</b> move over the page, click any section and write a comment. Switch to Browse to use the page's own links."
-      : "<b>Browse mode:</b> the page works normally. Switch to Comment to leave a comment on a section.";
-    if (m !== "comment") { clearHl(); tip.hidden = true; }
+    hideOv(); tip.hidden = true;
+    toast(m === "comment" ? "Comment mode: click any text, image, button or section to comment" : "Browse mode: links and menus work normally");
   }
   $("vd").onclick = function () { setView("desktop"); };
   $("vp").onclick = function () { setView("phone"); };
   $("mc").onclick = function () { setMode("comment"); };
   $("mb").onclick = function () { setMode("browse"); };
-  if (P.get("v") === "phone") setView("phone"); else layout();
+  setView(P.get("v") === "phone" ? "phone" : "desktop");
 
-  function label(el, i) {
+  /* ---------- sections and elements ---------- */
+  function secLabel(el, i) {
     var h = el.querySelector("h1,h2,h3");
     var t = h ? h.textContent.replace(/\s+/g, " ").trim() : "";
     if (!t) t = el.getAttribute("aria-label") || (el.id ? el.id.replace(/[-_]/g, " ") : "");
-    if (!t) t = el.tagName.toLowerCase() === "header" ? "Header" : el.tagName.toLowerCase() === "footer" ? "Footer" : el.tagName.toLowerCase() === "nav" ? "Navigation" : "Section " + (i + 1);
-    return t.length > 70 ? t.slice(0, 67) + "..." : t;
+    var tg = el.tagName.toLowerCase();
+    if (!t) t = tg === "header" ? "Header" : tg === "footer" ? "Footer" : tg === "nav" ? "Navigation" : "Section " + (i + 1);
+    return t.length > 60 ? t.slice(0, 57) + "..." : t;
   }
   function keyOf(el, i) { return (el.id || el.tagName.toLowerCase()) + "#" + i; }
-  function collect(doc) {
+  function collect(d) {
     var out = [];
-    function push(el) { if (el && out.indexOf(el) === -1 && !/^(SCRIPT|STYLE|LINK|NOSCRIPT)$/.test(el.tagName)) out.push(el); }
-    [].forEach.call(doc.querySelectorAll("body > header, body > nav"), push);
-    var m = doc.querySelector("main");
-    var kids = m ? [].slice.call(m.children) : [].slice.call(doc.body.children);
-    if (kids.length <= 2) {
-      var big = kids.filter(function (k) { return k.children.length >= 3; })[0];
-      if (big) kids = [].slice.call(big.children);
-    }
+    function push(el) { if (el && out.indexOf(el) === -1 && !/^(SCRIPT|STYLE|LINK|NOSCRIPT)$/.test(el.tagName) && !/^__rv/.test(el.id || "")) out.push(el); }
+    [].forEach.call(d.querySelectorAll("body > header, body > nav"), push);
+    var m = d.querySelector("main");
+    var kids = m ? [].slice.call(m.children) : [].slice.call(d.body.children);
+    if (kids.length <= 2) { var big = kids.filter(function (k) { return k.children.length >= 3; })[0]; if (big) kids = [].slice.call(big.children); }
     kids.forEach(push);
-    [].forEach.call(doc.querySelectorAll("body > footer"), push);
-    return out.filter(function (el) { return el.offsetHeight > 30; });
+    [].forEach.call(d.querySelectorAll("body > footer"), push);
+    return out;
   }
-  function sectionAt(t) { for (var i = 0; i < cands.length; i++) if (cands[i] === t || cands[i].contains(t)) return i; return -1; }
-  function clearHl() { if (hl) { hl.classList.remove("__rv-hl"); hl = null; } }
-  function mark() {
-    var list = S.items(file);
-    cands.forEach(function (el, i) {
-      var k = keyOf(el, i), mine = list.filter(function (c) { return c.key === k; });
-      el.classList.toggle("__rv-has", mine.some(function (c) { return c.status !== "fixed"; }));
-      el.classList.toggle("__rv-done", mine.length > 0 && mine.every(function (c) { return c.status === "fixed"; }));
-    });
+  function secOf(t) { for (var i = 0; i < cands.length; i++) if (cands[i] === t || cands[i].contains(t)) return i; return -1; }
+  function pick(t) {
+    if (!t || !t.closest) return null;
+    return t.closest("a,button") || t.closest("img,picture,video,figure") ||
+      t.closest("svg,h1,h2,h3,h4,h5,h6,p,li,td,th,dt,dd,blockquote,label,input,select,textarea,summary,table") || t;
+  }
+  function describe(el) {
+    var tg = el.tagName.toLowerCase();
+    var txt = (el.getAttribute("alt") || el.getAttribute("aria-label") || el.textContent || "").replace(/\s+/g, " ").trim();
+    if (!txt && el.querySelector) { var im = el.querySelector("img[alt]"); if (im) txt = im.getAttribute("alt"); }
+    var kind = /^h[1-6]$/.test(tg) ? "Heading" : tg === "a" ? "Link" : tg === "button" ? "Button" : /^(img|picture|video|figure)$/.test(tg) ? "Image" : tg === "svg" ? "Icon" :
+      /^(p|li|td|th|dt|dd|blockquote|span|strong|em|b|small)$/.test(tg) ? "Text" : /^(input|select|textarea|label)$/.test(tg) ? "Form field" : tg === "table" ? "Table" : "Block";
+    if (txt.length > 42) txt = txt.slice(0, 40) + "...";
+    return kind + (txt ? " \u201c" + txt + "\u201d" : "");
+  }
+  function pathOf(sec, el) {
+    var p = [];
+    while (el && el !== sec && el.parentElement) { var par = el.parentElement; p.unshift([].indexOf.call(par.children, el)); el = par; }
+    return el === sec ? p.join(".") : "";
+  }
+  function secByKey(c) {
+    var i = c.idx;
+    if (cands[i] && keyOf(cands[i], i) === c.key) return i;
+    var id = String(c.key || "").split("#")[0];
+    for (var j = 0; j < cands.length; j++) if (cands[j].id && cands[j].id === id) return j;
+    return -1;
+  }
+  function resolve(c) {
+    var i = secByKey(c); if (i < 0) return null;
+    var el = cands[i];
+    if (c.path) { var parts = c.path.split("."); for (var k = 0; k < parts.length && el; k++) el = el.children[+parts[k]]; }
+    return el || cands[i];
   }
 
+  /* ---------- overlay, pins, phone scrollbars inside the page ---------- */
+  function docView() {
+    if (!doc) return;
+    doc.documentElement.classList.toggle("__rv-nosb", view === "phone");
+    setTimeout(placePins, 60);
+  }
+  function showOv(el) {
+    if (!ov || !el) return;
+    var r = el.getBoundingClientRect(), w = doc.defaultView;
+    ov.style.cssText = "display:block;left:" + (r.left + w.scrollX) + "px;top:" + (r.top + w.scrollY) + "px;width:" + r.width + "px;height:" + r.height + "px";
+  }
+  function hideOv() { if (ov) ov.style.display = "none"; }
+  function ordered() {
+    return S.items(file).sort(function (a, b) { return (a.idx - b.idx) || (a.created < b.created ? -1 : 1); });
+  }
+  function placePins() {
+    if (!pins || !doc) return;
+    var w = doc.defaultView, maxX = doc.documentElement.clientWidth - 26;
+    pins.innerHTML = "";
+    ordered().forEach(function (c, n) {
+      var el = resolve(c); if (!el) return;
+      var r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+      var p = doc.createElement("div");
+      p.className = "__rv-pin" + (c.status === "fixed" ? " __rv-fx" : "") + (c.view && c.view !== "desktop" ? " __rv-ph" : "");
+      p.textContent = n + 1; p.setAttribute("data-id", c.id);
+      p.title = c.author + (c.view ? " \u00b7 " + viewName(c.view) : "") + ": " + c.text.slice(0, 80);
+      p.style.left = Math.max(2, Math.min(maxX, r.right + w.scrollX - 14)) + "px";
+      p.style.top = Math.max(2, r.top + w.scrollY - 10) + "px";
+      pins.appendChild(p);
+    });
+  }
+  setInterval(function () { if (!document.hidden) placePins(); }, 1500);
+
   fr.addEventListener("load", function () {
-    var doc;
-    try { doc = fr.contentDocument; doc.body; } catch (e) { return; }
+    try { doc = fr.contentDocument; doc.body; } catch (e) { doc = null; return; }
     try { $("ttl").textContent = doc.title || file; document.title = "Review: " + (doc.title || file); } catch (e) {}
     var st = doc.createElement("style");
-    st.textContent = ".__rv-hl{outline:4px solid #F5C518!important;outline-offset:-4px;cursor:pointer!important}.__rv-has{outline:3px dashed #123B5D!important;outline-offset:-3px}.__rv-done{outline:3px dotted #64748B!important;outline-offset:-3px}.__rv-has.__rv-hl,.__rv-done.__rv-hl{outline:4px solid #F5C518!important}";
+    st.textContent =
+      "html.__rv-nosb,html.__rv-nosb body{scrollbar-width:none!important}" +
+      "html.__rv-nosb::-webkit-scrollbar,html.__rv-nosb body::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}" +
+      "#__rv-ov{position:absolute;display:none;pointer-events:none;z-index:2147483646;border:2px solid #111;box-shadow:0 0 0 2px #fff,inset 0 0 0 1px rgba(255,255,255,.85);background:rgba(17,17,17,.06);border-radius:4px}" +
+      "#__rv-pins{position:absolute;left:0;top:0;width:0;height:0;z-index:2147483647}" +
+      ".__rv-pin{position:absolute;min-width:24px;height:24px;padding:0 6px;border-radius:12px 12px 12px 3px;background:#111;color:#fff;border:2px solid #fff;font:700 12px/20px system-ui,sans-serif;text-align:center;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.35)}" +
+      ".__rv-pin.__rv-ph{background:#fff;color:#111;border-color:#111}" +
+      ".__rv-pin.__rv-fx{background:#9ca3af;color:#fff;border-color:#fff;opacity:.85}";
     doc.head.appendChild(st);
+    ov = doc.createElement("div"); ov.id = "__rv-ov"; doc.documentElement.appendChild(ov);
+    pins = doc.createElement("div"); pins.id = "__rv-pins"; doc.documentElement.appendChild(pins);
     cands = collect(doc);
-    mark(); render();
+    docView(); render();
+    try { doc.defaultView.addEventListener("resize", placePins); } catch (e) {}
     doc.addEventListener("mousemove", function (e) {
-      if (mode !== "comment") return;
-      var i = sectionAt(e.target);
-      clearHl();
-      if (i < 0) { tip.hidden = true; return; }
-      hl = cands[i]; hl.classList.add("__rv-hl");
-      tip.textContent = "Click to comment: " + label(hl, i); tip.hidden = false;
+      if (mode !== "comment" || (e.target.closest && e.target.closest(".__rv-pin"))) { hideOv(); tip.hidden = true; return; }
+      var i = secOf(e.target);
+      if (i < 0) { hideOv(); tip.hidden = true; return; }
+      var el = pick(e.target); if (!cands[i].contains(el)) el = cands[i];
+      showOv(el);
+      tip.textContent = "Click to comment: " + (el === cands[i] ? "Section \u201c" + secLabel(el, i) + "\u201d" : describe(el)); tip.hidden = false;
     }, true);
-    doc.addEventListener("mouseleave", function () { clearHl(); tip.hidden = true; });
+    doc.addEventListener("mouseleave", function () { hideOv(); tip.hidden = true; });
     doc.addEventListener("click", function (e) {
+      var pin = e.target.closest && e.target.closest(".__rv-pin");
+      if (pin) { e.preventDefault(); e.stopPropagation(); setDrawer(true); focusItem(pin.getAttribute("data-id")); return; }
       if (mode !== "comment") return;
       e.preventDefault(); e.stopPropagation();
-      var i = sectionAt(e.target);
-      if (i >= 0) openPop(i, null);
+      var i = secOf(e.target); if (i < 0) return;
+      var el = pick(e.target); if (!cands[i].contains(el)) el = cands[i];
+      openNew(i, el);
     }, true);
     doc.addEventListener("submit", function (e) { if (mode === "comment") e.preventDefault(); }, true);
   });
 
-  function openPop(i, id) {
-    var el = cands[i];
-    cur = { i: i, k: keyOf(el, i), l: label(el, i), id: id };
-    var ex = id ? S.items(file).filter(function (c) { return c.id === id; })[0] : null;
-    $("ph").textContent = (ex ? "Edit comment on: " : "Comment on: ") + cur.l + " (as " + S.name() + ")";
-    $("pt").value = ex ? ex.text : "";
+  /* ---------- comment box ---------- */
+  function openNew(i, el) {
+    var sec = cands[i], sl = secLabel(sec, i), whole = el === sec;
+    cur = { i: i, el: el, sec: sec, sl: sl, id: null };
+    $("ph").textContent = "New comment";
+    $("tel").textContent = whole ? "Section \u201c" + sl + "\u201d" : describe(el) + " in \u201c" + sl + "\u201d";
+    $("tsec").textContent = "The whole section \u201c" + sl + "\u201d";
+    $("tg").hidden = whole;
+    document.querySelector("input[name=tgt][value=el]").checked = true;
+    $("pt").value = "";
+    $("pas").textContent = "as " + S.name() + " \u00b7 " + viewName(viewTag());
+    pop.hidden = false; $("pt").focus();
+  }
+  function openEdit(c) {
+    cur = { id: c.id };
+    $("ph").textContent = "Edit comment: " + c.label;
+    $("tg").hidden = true;
+    $("pt").value = c.text;
+    $("pas").textContent = "";
     pop.hidden = false; $("pt").focus();
   }
   function closePop() { pop.hidden = true; cur = null; }
   $("ps").onclick = function () {
     if (!cur) return;
     var v = $("pt").value.trim();
-    if (v) { if (cur.id) S.edit(cur.id, v); else S.add({ page: file, key: cur.k, label: cur.l, idx: cur.i, text: v }); }
+    if (!v) { $("pt").focus(); return; }
+    if (cur.id) S.edit(cur.id, v);
+    else {
+      var useSec = cur.el === cur.sec || document.querySelector("input[name=tgt]:checked").value === "sec";
+      var label = useSec ? "Section \u201c" + cur.sl + "\u201d" : describe(cur.el) + " in \u201c" + cur.sl + "\u201d";
+      S.add({ page: file, key: keyOf(cur.sec, cur.i), label: label.slice(0, 118), idx: cur.i, path: useSec ? "" : pathOf(cur.sec, cur.el), view: viewTag(), text: v });
+      toast("Comment saved");
+    }
     closePop();
   };
   $("pc").onclick = closePop;
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) closePop(); });
+  $("pt").addEventListener("keydown", function (e) { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) $("ps").click(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (!pop.hidden) closePop(); else setDrawer(false); } });
   $("only").onchange = function () { onlyOpen = this.checked; render(); };
 
+  /* ---------- list ---------- */
+  function goTo(c) {
+    var want = c.view || viewTag();
+    var go = function () { var el = resolve(c); if (!el) return; el.scrollIntoView({ behavior: "smooth", block: "center" }); setTimeout(function () { showOv(el); setTimeout(hideOv, 1600); }, 450); };
+    if (want !== viewTag()) {
+      if (want.indexOf("phone") === 0) { var dk = want.split(":")[1]; if (DEV[dk]) { dkey = dk; $("dsel").value = dk; } setView("phone"); }
+      else setView("desktop");
+      setTimeout(go, 350);
+    } else go();
+  }
+  function focusItem(id) {
+    var li = document.querySelector('#list li[data-id="' + id + '"]');
+    if (!li) { onlyOpen = false; $("only").checked = false; render(); li = document.querySelector('#list li[data-id="' + id + '"]'); }
+    if (!li) return;
+    li.scrollIntoView({ block: "center" }); li.classList.add("flash"); setTimeout(function () { li.classList.remove("flash"); }, 1500);
+  }
   function render() {
-    var ul = $("list"), all = S.items(file), n = S.counts(all);
-    $("cnt").textContent = n.open + " open, " + n.fixed + " fixed"; $("cbn").textContent = n.open;
+    var ul = $("list"), all = ordered(), n = S.counts(all);
+    $("cnt").textContent = n.open + " open \u00b7 " + n.fixed + " fixed"; $("cbn").textContent = n.open;
     $("warn").textContent = S.problem(); $("warn").hidden = !S.problem();
-    var items = all.filter(function (c) { return !onlyOpen || c.status !== "fixed"; })
-      .sort(function (a, b) { return (a.idx - b.idx) || (a.created < b.created ? -1 : 1); });
     ul.innerHTML = "";
-    if (!items.length) { var e = document.createElement("li"); e.className = "none"; e.textContent = all.length ? "No open comments." : "No comments yet. Click a section on the page to add one."; ul.appendChild(e); return; }
-    items.forEach(function (c) {
-      var li = document.createElement("li"); if (c.status === "fixed") li.className = "done";
+    var shown = 0;
+    all.forEach(function (c, k) {
+      if (onlyOpen && c.status === "fixed") return;
+      shown++;
+      var li = document.createElement("li"); li.setAttribute("data-id", c.id); if (c.status === "fixed") li.className = "done";
       var top = document.createElement("label"); top.className = "tk";
-      var cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = c.status === "fixed";
-      cb.setAttribute("aria-label", "Mark as fixed");
+      var cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = c.status === "fixed"; cb.setAttribute("aria-label", "Mark as fixed");
       cb.onchange = function () { S.setStatus(c.id, cb.checked ? "fixed" : "open"); };
+      var num = document.createElement("span"); num.className = "n"; num.textContent = k + 1;
       var b = document.createElement("b"); b.textContent = c.label;
-      top.appendChild(cb); top.appendChild(b);
-      var meta = document.createElement("span"); meta.className = "mt"; meta.textContent = c.author + " \u00b7 " + S.when(c.created) + (c.status === "fixed" ? " \u00b7 fixed " + S.when(c.fixedAt) : "");
+      top.appendChild(cb); top.appendChild(num); top.appendChild(b);
+      var meta = document.createElement("div"); meta.className = "mt";
+      if (c.view) { var vw = document.createElement("span"); vw.className = "vw" + (c.view !== "desktop" ? " ph" : ""); vw.textContent = viewName(c.view); meta.appendChild(vw); }
+      var who = document.createElement("span"); who.textContent = c.author + " \u00b7 " + S.when(c.created) + (c.status === "fixed" ? " \u00b7 fixed " + S.when(c.fixedAt) : ""); meta.appendChild(who);
       var p = document.createElement("p"); p.textContent = c.text;
-      var go = document.createElement("button"); go.type = "button"; go.textContent = "Go to section";
-      go.onclick = function () { var el = cands[c.idx]; if (el && keyOf(el, c.idx) === c.key) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
-      var ed = document.createElement("button"); ed.type = "button"; ed.textContent = "Edit";
-      ed.onclick = function () { var el = cands[c.idx]; if (el) openPop(c.idx, c.id); };
-      var dl = document.createElement("button"); dl.type = "button"; dl.textContent = "Delete";
-      dl.onclick = function () { if (confirm("Delete this comment?")) S.del(c.id); };
-      li.appendChild(top); li.appendChild(meta); li.appendChild(p); li.appendChild(go); li.appendChild(ed); li.appendChild(dl);
+      var ac = document.createElement("div"); ac.className = "ac";
+      [["Show on page", function () { goTo(c); }], ["Edit", function () { openEdit(c); }], ["Delete", function () { if (confirm("Delete this comment?")) S.del(c.id); }]].forEach(function (x) {
+        var bt = document.createElement("button"); bt.type = "button"; bt.textContent = x[0]; bt.onclick = x[1]; ac.appendChild(bt);
+      });
+      li.appendChild(top); li.appendChild(meta); li.appendChild(p); li.appendChild(ac);
       ul.appendChild(li);
     });
+    if (!shown) { var e = document.createElement("li"); e.className = "none"; e.style.cssText = "border:0;background:none"; e.textContent = all.length ? "No open comments." : "No comments yet. Click any part of the page to add one."; ul.appendChild(e); }
   }
-  S.on(function () { mark(); render(); });
+  S.on(function () { render(); placePins(); });
   render();
+  toast("Comment mode: click any text, image, button or section to comment");
 })();
 </script>
 </body>

@@ -34,7 +34,7 @@ module.exports = async (req, res) => {
     if (b.action === "add") {
       const it = b.item || {};
       if (!okId(it.id)) return res.status(400).json({ ok: false, error: "id" });
-      const clean = { id: it.id, page: str(it.page, 200), key: str(it.key, 100), label: str(it.label, 120), idx: Number(it.idx) || 0,
+      const clean = { id: it.id, page: str(it.page, 200), key: str(it.key, 100), label: str(it.label, 120), idx: Number(it.idx) || 0, path: /^[0-9.]{0,300}$/.test(String(it.path || "")) ? String(it.path || "") : "", view: /^(desktop|phone:[a-z0-9]{1,10})$/.test(String(it.view || "")) ? String(it.view) : "",
         author: it.author === "Krish" ? "Krish" : "Manager", text: str(it.text, 4000), created: new Date().toISOString(), status: "open", fixedAt: "" };
       if (!clean.text.trim()) return res.status(400).json({ ok: false, error: "empty" });
       if ((await redis(["HLEN", HASH])) > 3000) return res.status(429).json({ ok: false, error: "full" });

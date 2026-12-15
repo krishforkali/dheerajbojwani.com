@@ -52,7 +52,7 @@
       return call("list", {}).then(function (j) { cache = j.items || []; S.error = null; S.ok = true; emit(); }).catch(fail);
     },
     add: function (c) {
-      var item = { id: uid(), page: c.page, key: c.key, label: c.label, idx: c.idx || 0, author: S.name(), text: c.text, created: new Date().toISOString(), status: "open", fixedAt: "" };
+      var item = { id: uid(), page: c.page, key: c.key, label: c.label, idx: c.idx || 0, path: c.path || "", view: c.view || "", author: S.name(), text: c.text, created: new Date().toISOString(), status: "open", fixedAt: "" };
       cache.push(item); emit();
       if (!API) { writeLocal(); return Promise.resolve(item); }
       return call("add", { item: item }).then(function () { return item; }, function (e) { cache = cache.filter(function (x) { return x !== item; }); fail(e); });
