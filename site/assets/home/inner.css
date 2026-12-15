@@ -2217,3 +2217,9 @@ figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .sf-risk li{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 6px}
 .sf-risk li svg.hi{width:26px;height:26px;padding:3px;border-radius:50%;background:#fff;color:var(--nv)}
 .sf-risk li svg.hi{width:32px;height:32px;padding:3px}.sf-risk li{padding:4px 14px 4px 5px}
+/* same blue-gradient top as the link boxes */
+.sf-why .sf-chipBox,.sf-chipBox{background:linear-gradient(180deg,#D5E5F2 0,#EAF2F9 62px,#fff 150px);border:1px solid var(--lb1);box-shadow:none}
+.sf-chipBox h3{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid rgba(18,59,93,.1)}
+.sf-chipBox .sf-cityGrid li{border:1px solid var(--lb2);box-shadow:0 4px 12px rgba(18,59,93,.07)}
+.sf-plan{background:linear-gradient(180deg,#D5E5F2 0,#EAF2F9 70px,#fff 170px);border:1px solid var(--lb1)}
+.sf-plan h3{padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid rgba(18,59,93,.1)}
