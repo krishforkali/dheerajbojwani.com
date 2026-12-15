@@ -2103,3 +2103,10 @@ figcaption .ps-rate .ps-rTxt{display:flex;flex-direction:column;gap:1px;font-siz
 figcaption .ps-rate .ps-rTxt b{font-size:16px;line-height:1.1;color:#123B5D}
 figcaption .ps-rate .ps-rTxt small{font-size:11px;color:#6B5200}
 .ps-photo figcaption .ps-rate{margin-top:12px}
+/* spinal hero: transparent glass frame around the photo, bolder dots on the right */
+.sf-hero3:not(.ps-hero)::before{background-image:radial-gradient(rgba(255,255,255,.34) 1.6px,transparent 2px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 28%,#000 78%)}
+.sf-h3Media{box-sizing:border-box;padding:14px;border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.4);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 24px 50px rgba(4,18,32,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.sf-h3Media img{border-radius:20px;box-shadow:0 10px 26px rgba(4,18,32,.4)}
+.sf-h3Media::after{inset:14px;border-radius:20px}
+@media(max-width:599px){.sf-h3Media{padding:10px;border-radius:22px}.sf-h3Media img,.sf-h3Media::after{border-radius:14px}.sf-h3Media::after{inset:10px}}
+@media(max-width:959px){.sf-hero3:not(.ps-hero)::before{mask-image:linear-gradient(90deg,transparent 62%,#000 96%)}}
