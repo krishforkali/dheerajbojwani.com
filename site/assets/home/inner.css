@@ -2406,3 +2406,22 @@ url(hero-bone-b.webp) right -20px top 14px/auto 30% no-repeat}.sf-h3Media.sf-h3P
 .sf-dcB svg{width:3.6cqw;height:3.6cqw;flex:none;margin-right:-.8cqw}
 .sf-dcB b{margin:0 .6cqw}
 @media(min-width:960px){.sf-hero3L .sf-h3Media.sf-h3Doc{margin-right:100px}}
+/* spinal fusion hero: refinement pass (one frame, one bone, calmer type) */
+.sf-hero3.sf-hero3L{border-bottom-width:3px}
+.sf-hero3L .sf-h3Txt h1{font-weight:700;letter-spacing:-.01em;line-height:1.1}
+.sf-hero3L .sf-h3Sub{max-width:540px;color:rgba(255,255,255,.78);font-size:17px;line-height:1.65}
+.sf-hero3L .n-btn.gold{box-shadow:0 8px 24px rgba(245,197,24,.25);padding-inline:26px}
+.sf-hero3L .sf-h3Wa{border-color:rgba(255,255,255,.3)}
+.sf-hero3L .sf-h3Wa:hover{background:rgba(255,255,255,.08)}
+.sf-hero3L .sf-h3Btns{gap:16px;margin-bottom:28px}
+.sf-hero3L .sf-h3Ticks{margin-top:4px;opacity:.85;gap:8px 0}
+.sf-hero3L .sf-h3Ticks li{font-size:14px;padding:0 18px;border-left:1px solid rgba(255,255,255,.22)}
+.sf-hero3L .sf-h3Ticks li:first-child{padding-left:0;border-left:0}
+.sf-hero3L::after{background-image:url(hero-bone-b.webp)!important;background-repeat:no-repeat!important;background-size:auto 46%!important;background-position:right 24px top 24px!important}
+@media(max-width:767px){.sf-hero3L::after{background-size:auto 17%!important;background-position:right 8px top 10px!important}.sf-hero3L .sf-h3Ticks li{padding:0 12px}}
+.sf-hero3L .sf-h3Doc::before{border-radius:16px}
+.sf-hero3L .sf-dc{box-shadow:0 16px 40px rgba(0,0,0,.25)}
+.sf-hero3L .sf-dcB{left:-2.5cqw;width:74cqw}
+@media(min-width:960px){.sf-hero3L .sf-h3Grid{gap:64px}}
+@media(max-width:959px){.sf-hero3L .sf-dcB{left:1.8%;width:71cqw}}
+@media(max-width:599px){.sf-hero3L .sf-h3Ticks li:nth-child(3){padding-left:0;border-left:0}}
