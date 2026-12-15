@@ -2427,3 +2427,7 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 @media(max-width:767px){.sf-hero3L::after{background-size:70% auto,50% auto,28px 28px,28px 28px!important;opacity:.5}}
 /* cervical hero: corner brackets pushed back toward the edges */
 @media(min-width:768px){.sf-hero3.sf-hbk::after{background-position:left 8px top 8px,left 8px top 8px,right 8px top 8px,right 8px top 8px,left 8px bottom 8px,left 8px bottom 8px,right 8px bottom 8px,right 8px bottom 8px,right 28px top 28px,left 34px bottom 30px}}
+/* condition cards with an illustration on top */
+.sf-ben article .sf-cimg{margin:-26px -26px 20px;height:300px;padding:10px;background:#F2F2EC;border-bottom:1px solid var(--lb1);border-radius:14px 14px 0 0;overflow:hidden}
+.sf-ben article .sf-cimg img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:599px){.sf-ben article .sf-cimg{height:260px}}
