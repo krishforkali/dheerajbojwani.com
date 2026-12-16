@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Uche",
+  "first_name": "Uche",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Shoulder Surgery",
+  "category": "joint",
+  "h1_em": "Delhi in India.",
+  "hero_lead": "Faced with urgent shoulder trauma and no health insurance, Mr. Uche travelled from Nigeria to Delhi alongside his brother and completed low-cost orthopedic care during a four-day stay.",
+  "pull_quote": "I had got the best kind of medical support during my shoulder surgery at Delhi in India from Dheeraj Bojwani Consultants",
+  "own_words": "best kind of medical support",
+  "own_words_hl": "medical support",
+  "journey_hl": "Uche’s Delhi stay",
+  "steps": [
+    {"t": "Shoulder Trauma & X-Rays", "d": "After shoulder trauma, X-rays showed Uche needed urgent surgery, though he lacked health insurance."},
+    {"t": "Physician’s Advice", "d": "His local Nigerian physician urged him to go to India and connected him with Dheeraj Bojwani Consultants."},
+    {"t": "Quick Visa & Booking", "d": "Dr. Bojwani arranged a fast medical visa and a budget-friendly shoulder procedure in Delhi."},
+    {"t": "Orthopedic Surgery in Delhi", "d": "Travelling with his brother, who had hip replacement, Uche received high-grade orthopedic care."},
+    {"t": "Confident Recovery", "d": "After a smooth four-day stay, Uche felt confident in his shoulder recovery and praised Dr. Bojwani."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Stay", "value": "4 days with his brother"}
+  ],
+  "cta_treatment": "shoulder surgery"
+}

@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Bob Perona",
+  "first_name": "Bob",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Laser Spine Surgery",
+  "category": "spine",
+  "h1_em": "Hospitals of Mumbai",
+  "hero_lead": "Recommended by a coordinator who had gone through spine treatment in India himself, Bob Perona travelled from the United States to Mumbai for laser spine surgery and saw his pain vanish.",
+  "pull_quote": "After getting my Laser Spine Surgery in India the pain vanished as if it was never there!!",
+  "own_words": "the pain vanished",
+  "own_words_hl": "vanished",
+  "journey_hl": "Bob’s Mumbai recovery",
+  "steps": [
+    {"t": "Researching Spine Care", "d": "Unsure what to expect abroad, Bob Perona researched options thoroughly from the United States."},
+    {"t": "Speaking with Coordinators", "d": "A helpful coordinator who had faced spine issues himself guided Bob through Dheeraj Bojwani’s process."},
+    {"t": "Direct Call with the Surgeon", "d": "Bob spoke directly with his Mumbai spine surgeon to review his condition in detail beforehand."},
+    {"t": "Laser Spine Surgery in Mumbai", "d": "At a renowned Mumbai hospital, attentive doctors and nurses cared for him in spotless quarters."},
+    {"t": "Pain Completely Gone", "d": "Right after surgery, his spinal pain vanished completely, leaving deep gratitude for the care team."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India · 4.9/5 rating"},
+    {"label": "Hospital", "value": "Renowned Spine Hospital, Mumbai"}
+  ],
+  "sign": {"closing": "Warm Regards", "name": "Mr. Bob Perona", "place": "USA"},
+  "cta_treatment": "laser spine surgery"
+}

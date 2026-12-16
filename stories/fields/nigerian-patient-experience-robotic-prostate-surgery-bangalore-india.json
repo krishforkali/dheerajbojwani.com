@@ -1,0 +1,27 @@
+{
+  "patient": "Sidney",
+  "first_name": "Sidney",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Robotic Prostate Surgery",
+  "category": "cancer",
+  "h1_em": "Bangalore, India",
+  "hero_lead": "Seeking prompt prostate cancer treatment without waiting lists, Sidney travelled from Nigeria to India for robotic prostate surgery and praised his seasoned surgeon and hospital staff.",
+  "photo_quote": "The surgeon who performed my Robotic Prostate Surgery in India was a true gentleman and had immense of experience in his field.",
+  "pull_quote": "What impressed me was their hospitality, they are truly professionals.",
+  "own_words": "helped me to walk free",
+  "own_words_hl": "walk free",
+  "journey_hl": "Sidney’s India stay",
+  "steps": [
+    {"t": "Searching Robotic Options", "d": "Sidney researched robotic prostate surgery online and found clear, affordable packages in India."},
+    {"t": "Tailored Surgical Plan", "d": "Discussing his case with Dheeraj Bojwani Group yielded attractive options with zero waiting list."},
+    {"t": "Organized Arrival", "d": "On landing in India, every hospital and logistical step went smoothly as planned."},
+    {"t": "Robotic Prostate Surgery", "d": "An experienced surgeon completed the robotic procedure in a clean, courteous hospital setting."},
+    {"t": "Grateful Recovery", "d": "Impressed by genuine hospitality and professionalism, Sidney happily recommends India to loved ones."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Bangalore, India"},
+    {"label": "Hospital", "value": "Robotic Cancer Center, India"}
+  ],
+  "cta_treatment": "robotic prostate surgery"
+}

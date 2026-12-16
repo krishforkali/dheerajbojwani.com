@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Ibrahim Abba",
+  "first_name": "Ibrahim",
+  "country": "Cameroon",
+  "pronoun": "his",
+  "treatment": "Prostate Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "Delhi in India",
+  "hero_lead": "Unable to find an experienced cancer surgeon in Cameroon or afford western hospital fees, Mr. Ibrahim Abba travelled to Delhi for prostate cancer surgery and enjoys good health today.",
+  "pull_quote": "Dr. Dheeraj Bojwani studied my medical case and he was very kind and to call me for 3 days continuously telling me the best profiles of reputed cancer surgeons in India.",
+  "own_words": "now I am enjoying good health",
+  "own_words_hl": "good health",
+  "journey_hl": "Ibrahim’s Delhi recovery",
+  "steps": [
+    {"t": "Seeking a Cancer Specialist", "d": "With no local oncology surgeon available in Cameroon and steep western costs, Ibrahim looked to India."},
+    {"t": "Three Days of Surgeon Guidance", "d": "Dr. Bojwani reviewed his case and phoned across three days to walk through top surgeon profiles."},
+    {"t": "Selecting a Delhi Surgeon", "d": "Ibrahim chose his preferred cancer specialist and confirmed an early medical appointment in Delhi."},
+    {"t": "Prostate Cancer Surgery", "d": "Doctors and hospital staff delivered attentive oncology surgery and structured rehabilitation support."},
+    {"t": "Enjoying Good Health", "d": "Recovering well after surgery, Mr. Ibrahim Abba returned home enjoying renewed health and savings."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Guidance", "value": "3-day surgeon profile review"}
+  ],
+  "cta_treatment": "prostate cancer surgery"
+}

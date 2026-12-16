@@ -1,0 +1,27 @@
+{
+  "patient": "Abdulla Sulemani",
+  "first_name": "Abdulla",
+  "country": "Sudan",
+  "pronoun": "his",
+  "treatment": "Gamma Knife Brain Tumor Surgery",
+  "category": "neuro",
+  "h1_em": "Surgery in India",
+  "hero_lead": "When a sudden blackout in Sudan revealed a 5 cm brain tumor, Abdulla Sulemani and his partner Ana travelled to India for a 20-minute awake Gamma Knife session with Dr. Arun Saroha.",
+  "photo_quote": "The whole procedure just took about 20 minutes.",
+  "pull_quote": "The sincerity of Dr. Arun, his staff and the best support of Dheeraj Bojwani- a Medical Service provider gave us the life we are living today.",
+  "own_words": "the life we are living today",
+  "own_words_hl": "living today",
+  "journey_hl": "Abdulla’s Gamma Knife care",
+  "steps": [
+    {"t": "Sudden Collapse in Sudan", "d": "After fainting mid-conversation, CT and MRI scans uncovered a life-threatening 5 cm brain tumor."},
+    {"t": "Choosing Non-Invasive Care", "d": "A Dheeraj Bojwani coordinator responded in four days with options; they selected Dr. Arun Saroha."},
+    {"t": "Thorough Pre-Op Consultation", "d": "Dr. Saroha reviewed his scans transparently and explained how Gamma Knife spares healthy brain cells."},
+    {"t": "20-Minute Awake Procedure", "d": "Without general anesthesia, Abdulla underwent Gamma Knife radiosurgery in 20 minutes and walked soon after."},
+    {"t": "New Life Together", "d": "Discharged after one day of observation, Abdulla and Ana married back home and cherish every day."}
+  ],
+  "glance": [
+    {"label": "Surgeon", "value": "Dr. Arun Saroha"},
+    {"label": "Procedure", "value": "20-min Gamma Knife · 5 cm tumor"}
+  ],
+  "cta_treatment": "gamma knife surgery"
+}

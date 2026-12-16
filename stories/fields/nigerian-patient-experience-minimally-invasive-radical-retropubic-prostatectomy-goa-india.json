@@ -1,0 +1,27 @@
+{
+  "patient": "Dr. Nwogu",
+  "first_name": "Dr. Nwogu",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Minimally Invasive Radical Prostatectomy",
+  "category": "cancer",
+  "h1_em": "Goa, India",
+  "hero_lead": "Diagnosed with prostate cancer after biopsy in Nigeria, Dr. Nwogu travelled to Goa for nerve-sparing minimally invasive radical prostatectomy and returned to normal life quickly.",
+  "photo_quote": "He made me comfortable by his approach and smile and assured me the positive outcome of the Minimally Invasive Prostatectomy.",
+  "pull_quote": "Within two days after my Minimally Invasive Prostatectomy in Goa I returned to Nigeria",
+  "own_words": "returning to my normal life",
+  "own_words_hl": "normal life",
+  "journey_hl": "Nwogu’s Goa care",
+  "steps": [
+    {"t": "Biopsy Confirms Cancer", "d": "Frequent urination and blood led to tests and a biopsy confirming prostate cancer in Nigeria."},
+    {"t": "Choosing Goa Packages", "d": "After comparing Asian options online, Dr. Nwogu discussed his reports with Dheeraj Bojwani Group."},
+    {"t": "Reassured by the Surgeon", "d": "Met at Goa airport, he met his cancer surgeon whose warm smile assured a positive outcome."},
+    {"t": "Minimally Invasive Surgery", "d": "Surgeons completed the prostatectomy under anesthesia in a procedure lasting under four hours."},
+    {"t": "Back Home in Two Days", "d": "Discharged to fly back within two days, Dr. Nwogu followed post-op advice and resumed normal life."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Goa, India"},
+    {"label": "Return", "value": "Flew home after 2 days"}
+  ],
+  "cta_treatment": "radical prostatectomy"
+}

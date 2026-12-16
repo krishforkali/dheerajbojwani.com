@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Michael Nigro",
+  "first_name": "Michael",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Gastric Bypass Surgery",
+  "category": "obesity",
+  "h1_em": "paramount hospitals",
+  "hero_lead": "Planning weight loss surgery for months without knowing where to start, Mr. Michael Nigro had his medical reports reviewed by senior obesity surgeons in India and completed gastric bypass smoothly.",
+  "pull_quote": "I am extremely satisfied with the results I have got.",
+  "own_words": "feeling great after the surgery",
+  "own_words_hl": "after the surgery",
+  "journey_hl": "Michael’s India care",
+  "steps": [
+    {"t": "Months of Planning", "d": "Michael spent three months planning surgery before hearing about Dheeraj Bojwani Group."},
+    {"t": "Senior Surgeon Review", "d": "Coordinators replied immediately, shared his reports with senior obesity surgeons, and confirmed his candidacy."},
+    {"t": "Visa & Travel Arranged", "d": "The team assisted with selecting his hospital and surgeon while managing visa and flight logistics."},
+    {"t": "Gastric Bypass Surgery", "d": "Friendly staff and a peaceful hospital setting supported a smooth operation and early recovery."},
+    {"t": "Great Post-Op Results", "d": "Extremely satisfied with his care, Michael felt great after surgery and confident in his weight loss goals."}
+  ],
+  "glance": [
+    {"label": "Procedure", "value": "Gastric bypass surgery"},
+    {"label": "Hospital", "value": "Leading Bariatric Hospital, India"}
+  ],
+  "sign": {"closing": "Regards", "name": "Mr. Michael Nigro", "place": "USA"},
+  "cta_treatment": "gastric bypass surgery"
+}

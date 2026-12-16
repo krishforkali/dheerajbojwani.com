@@ -1,0 +1,26 @@
+{
+  "patient": "Robinson",
+  "first_name": "His Mother",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Ovarian Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "Surgery in India",
+  "hero_lead": "After two years of temporary treatments in Nigeria, Robinson brought his mother to India for ovarian cancer surgery with Dr. Dheeraj Bojwani Consultants and saw her regain pain-free energy.",
+  "pull_quote": "And after the ovarian cancer surgery she was feeling more energetic and she never experienced any kind of discomfort due to the pain.",
+  "own_words": "she was feeling more energetic",
+  "own_words_hl": "more energetic",
+  "journey_hl": "his mother’s care",
+  "steps": [
+    {"t": "Two Years of Temporary Relief", "d": "Robinson’s mother endured two years of ovarian cancer treatments in Nigeria with only temporary help."},
+    {"t": "Referred by a Friend", "d": "A friend who had been treated through Dr. Dheeraj Bojwani Consultants urged Robinson to reach out."},
+    {"t": "Visa Invite Within Days", "d": "After submitting reports online, he discussed options with Dr. Bojwani and flew in a week later."},
+    {"t": "Ovarian Cancer Surgery", "d": "His mother received attentive surgical care inside a comfortable, helpful hospital environment."},
+    {"t": "Pain-Free & Energetic", "d": "Relieved of cancer pain and discomfort, she felt far more energetic and recovered smoothly."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his mother"},
+    {"label": "Timeline", "value": "Flew to India within 1 week"}
+  ],
+  "cta_treatment": "ovarian cancer surgery"
+}

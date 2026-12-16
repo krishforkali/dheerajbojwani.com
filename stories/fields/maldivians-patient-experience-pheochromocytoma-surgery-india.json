@@ -1,0 +1,27 @@
+{
+  "patient": "Mrs. Aisha",
+  "first_name": "Aisha",
+  "country": "Maldives",
+  "pronoun": "her",
+  "treatment": "Pheochromocytoma Surgery",
+  "category": "general",
+  "h1_em": "Delhi, India",
+  "hero_lead": "Troubled by hypertension, diabetes, headaches, and nausea from an adrenal neuroendocrine tumor, Mrs. Aisha travelled from the Maldives to Delhi and felt normal again after surgery.",
+  "photo_quote": "Pheochromocytoma Surgery at Delhi in India through Dheeraj Bojwani Consultants gave a new life to me.",
+  "pull_quote": "Now I feel normal again after a long period.",
+  "own_words": "Now I feel normal again",
+  "own_words_hl": "normal again",
+  "journey_hl": "Aisha’s Delhi recovery",
+  "steps": [
+    {"t": "Adrenal Tumor Symptoms", "d": "High blood pressure, headaches, vomiting, and diabetes signaled a neuroendocrine adrenal tumor."},
+    {"t": "Reaching Out from Maldives", "d": "After reading about Dr. Bojwani in an article, Mrs. Aisha sent her reports for a budget and plan."},
+    {"t": "Swift Visa & Consultation", "d": "Following quick visa help and clear cost estimates, she met her Indian surgeon in Delhi."},
+    {"t": "Hospital Care in Delhi", "d": "Impressed by the large hospital team and regular calls from Dr. Bojwani every three hours, she healed well."},
+    {"t": "Feeling Normal Again", "d": "With her tumor-related symptoms gone, Aisha returned to the Maldives healthy and deeply grateful."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Support", "value": "Check-in calls every 3 hours"}
+  ],
+  "cta_treatment": "pheochromocytoma surgery"
+}

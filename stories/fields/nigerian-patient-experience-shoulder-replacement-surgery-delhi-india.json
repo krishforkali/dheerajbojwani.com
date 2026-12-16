@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Ucche",
+  "first_name": "Ucche",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Shoulder Replacement Surgery",
+  "category": "joint",
+  "h1_em": "Delhi, India",
+  "hero_lead": "Unable to recover from a longstanding shoulder fracture in Nigeria, Ucche obtained a medical visa within seven days and travelled to Delhi for affordable shoulder replacement surgery.",
+  "photo_quote": "the best kind of surgery facilities was provided to me for my shoulder replacement procedure.",
+  "pull_quote": "now the shoulder fracture had healed up and I had got relief from shoulder pain",
+  "own_words": "got relief from shoulder pain",
+  "own_words_hl": "shoulder pain",
+  "journey_hl": "Ucche’s Delhi care",
+  "steps": [
+    {"t": "Unresolved Shoulder Fracture", "d": "A stubborn shoulder fracture failed to heal locally due to limited orthopedic infrastructure."},
+    {"t": "Affordable Delhi Quote", "d": "Dr. Dheeraj Bojwani provided an affordable price quote with abroad-trained Delhi surgeons."},
+    {"t": "Visa Approved in 7 Days", "d": "His medical visa arrived within seven days, backed by end-to-end support from the team."},
+    {"t": "Shoulder Replacement in Delhi", "d": "At a reputed Delhi hospital, he underwent surgery followed by three days of pain-relief care."},
+    {"t": "Fracture Healed, Pain Gone", "d": "Amazed by the outcome, Ucche returned home relieved of chronic shoulder pain."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Visa Speed", "value": "Approved within 7 days"}
+  ],
+  "cta_treatment": "shoulder replacement surgery"
+}

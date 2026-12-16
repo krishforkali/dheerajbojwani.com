@@ -1,0 +1,27 @@
+{
+  "patient": "Mrs. Gloria Ambe Aneguwyu",
+  "first_name": "Gloria",
+  "country": "Nigeria",
+  "pronoun": "her",
+  "treatment": "Brain Tumor Keyhole Surgery",
+  "category": "neuro",
+  "h1_em": "Treat Brain Tumour",
+  "hero_lead": "Facing headaches, vision loss, and balance trouble from a brain tumor with no neurosurgical specialist nearby in Nigeria, Mrs. Gloria Ambe Aneguwyu travelled to India with her husband for safe surgery.",
+  "photo_quote": "The on-duty nurses and the caretakers were sympathetic and consoled him with good hopes at every point.",
+  "pull_quote": "Mrs. Gloria was cheerful and mollified when she got discharged.",
+  "own_words": "good news of prosperous surgery",
+  "own_words_hl": "prosperous surgery",
+  "journey_hl": "Gloria’s brain surgery",
+  "steps": [
+    {"t": "Escalating Neurological Signs", "d": "Headaches, nausea, numbness, vision issues, and poor balance led to finding brain swelling."},
+    {"t": "Husband’s Search Online", "d": "Lacking a specialist locally, her husband read reviews of Dheeraj Bojwani Consultants and emailed."},
+    {"t": "Flights, Driver & Workup", "d": "Consultants booked flights and private car transport while doctors ran blood, heart, and lung tests."},
+    {"t": "Careful Surgical Preparation", "d": "After reviewing reports and adjusting pre-op medicine for a week, her team completed surgery safely."},
+    {"t": "Cheerful Discharge", "d": "Guided through post-op precautions over two inpatient days, Gloria was discharged cheerful and relieved."}
+  ],
+  "glance": [
+    {"label": "Rating & Origin", "value": "4.9/5 rating · Nigeria"},
+    {"label": "Post-Op Stay", "value": "2 days with discharge guidance"}
+  ],
+  "cta_treatment": "brain tumor surgery"
+}

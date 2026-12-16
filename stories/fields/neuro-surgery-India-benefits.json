@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Zang",
+  "first_name": "Zang",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Brain Haematoma Neurosurgery",
+  "category": "neuro",
+  "h1_em": "It benefits",
+  "hero_lead": "Guided by a family friend, Mr. Zang travelled from Nigeria to India for affordable brain haematoma neurosurgery and praised his attentive surgeons and five-star hospital care.",
+  "pull_quote": "They were very responsive; they answered all my questions patiently and encouraged me throughout my treatment.",
+  "own_words": "encouraged me throughout my treatment",
+  "own_words_hl": "my treatment",
+  "journey_hl": "Zang’s neurosurgery stay",
+  "steps": [
+    {"t": "Word from a Family Friend", "d": "A family friend recommended Dr. Dheeraj Bojwani Group, whose site testimonials reassured Mr. Zang."},
+    {"t": "24-Hour Executive Response", "d": "After emailing his enquiry, Zang received a helpful phone response within 24 hours."},
+    {"t": "Affordable Western Standards", "d": "Compared with prohibitive western neurosurgery costs, India offered equal facilities within reach."},
+    {"t": "Hospitality & Surgery", "d": "Experienced neurosurgeons answered every question patiently inside a hospital with hotel-like warmth."},
+    {"t": "Pleasant Recovery", "d": "Encouraged throughout treatment, Zang returned home grateful for smooth, affordable neurosurgery care."}
+  ],
+  "glance": [
+    {"label": "Procedure", "value": "Brain haematoma neurosurgery"},
+    {"label": "Response", "value": "Callback within 24 hours"}
+  ],
+  "cta_treatment": "neurosurgery"
+}

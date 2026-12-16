@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Peter",
+  "first_name": "Peter",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Cancer Diagnostic Tests",
+  "category": "cancer",
+  "h1_em": "Chennai, India",
+  "hero_lead": "Encouraged by his cousin’s successful diagnosis in Chennai the year before, Mr. Peter travelled from Nigeria to consult leading Chennai oncologists for comprehensive cancer testing.",
+  "photo_quote": "The Oncologists in Chennai, India who did my cancer tests were highly experienced.",
+  "pull_quote": "After getting treatment under Oncologists in Chennai, India, I am feeling rejuvenated.",
+  "own_words": "I am feeling rejuvenated",
+  "own_words_hl": "rejuvenated",
+  "journey_hl": "Peter’s Chennai visit",
+  "steps": [
+    {"t": "Inspired by His Cousin", "d": "Hearing how his cousin received accurate cancer care in Chennai the previous year guided Peter’s choice."},
+    {"t": "Planning with Coordinators", "d": "Dheeraj Bojwani Group arranged his appointments and travel smoothly according to his wishes."},
+    {"t": "Warm Chennai Reception", "d": "A welcoming driver met Peter on arrival and even showed him local tourist sights on his final day."},
+    {"t": "Tests with Oncologists", "d": "Experienced Chennai oncologists understood an international patient’s worries and treated him gently."},
+    {"t": "Feeling Rejuvenated", "d": "Impressed by their compassion and professionalism, Peter felt rejuvenated after completing care."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Chennai, India"},
+    {"label": "Referral", "value": "Followed cousin’s Chennai visit"}
+  ],
+  "cta_treatment": "cancer testing"
+}

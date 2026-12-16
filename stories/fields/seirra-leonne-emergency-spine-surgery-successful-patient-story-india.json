@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Usman Conteh",
+  "first_name": "Usman",
+  "country": "Sierra Leone",
+  "pronoun": "his",
+  "treatment": "Emergency Spine Surgery",
+  "category": "spine",
+  "h1_em": "Effective Spine Surgery",
+  "hero_lead": "Critically injured in a major accident and mostly unconscious in a Sierra Leone ICU, Mr. Usman Conteh was air-evacuated to Saifee Hospital Mumbai where Dr. Arvind Kulkarni led a 6.5-hour rescue surgery.",
+  "pull_quote": "Presently, he is fit and tells everybody with pride about the treatment and services he received at Dheeraj Bojwani Consultants",
+  "own_words": "he is fit and tells everybody with pride",
+  "own_words_hl": "with pride",
+  "journey_hl": "Usman’s emergency rescue",
+  "steps": [
+    {"t": "Critical Accident ICU", "d": "A severe accident left Mr. Usman Conteh mostly unconscious in Sierra Leone without advanced surgical tools."},
+    {"t": "Urgent Mumbai Coordination", "d": "Local doctors alerted Dheeraj Bojwani Consultants, who engaged Dr. Arvind Kulkarni at Saifee Hospital."},
+    {"t": "Medically Escorted Flight", "d": "Usman and his family were flown urgently to Mumbai with in-flight medical care straight into ICU."},
+    {"t": "6.5-Hour Spine Operation", "d": "Dr. Kulkarni’s team operated for 6.5 tense hours and emerged with news of a successful stabilization."},
+    {"t": "Fit & Proud Recovery", "d": "Overwhelmed with tears of relief on waking, Usman is now fit and deeply grateful for his life."}
+  ],
+  "glance": [
+    {"label": "Hospital", "value": "Saifee Hospital, Mumbai"},
+    {"label": "Surgeon", "value": "Dr. Arvind Kulkarni · 6.5-hr surgery"}
+  ],
+  "cta_treatment": "emergency spine surgery"
+}

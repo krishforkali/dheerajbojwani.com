@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Nichoe",
+  "first_name": "His Father",
+  "country": "Kenya",
+  "pronoun": "his",
+  "treatment": "Congenital Heart Surgery",
+  "category": "heart",
+  "h1_em": "Efficient Surgeons",
+  "hero_lead": "Encouraged by a Kenyan friend who had undergone surgery in India, Mr. Nichoe accompanied his father to India for congenital heart aortic valve replacement at an affordable cost.",
+  "pull_quote": "My father is feeling much better after getting his Congenital Heart Disease Treatment in India.",
+  "own_words": "feeling much better",
+  "own_words_hl": "much better",
+  "journey_hl": "his father’s care",
+  "steps": [
+    {"t": "Friend’s Recommendation", "d": "A Kenyan friend who recovered in India pointed Nichoe and his father to Dheeraj Bojwani Group."},
+    {"t": "Expert Tele-Consultation", "d": "Responsive coordinators arranged a tele-consultation with Indian cardiac specialists before travel."},
+    {"t": "Accompanying His Father", "d": "Arriving together in India, father and son found seamless travel and accommodation arrangements."},
+    {"t": "Heart Surgery in India", "d": "Well-trained cardiologists and empathetic nurses eased every apprehension during treatment."},
+    {"t": "Steady Recovery", "d": "Feeling much better after cardiac care, his father and Nichoe shared heartfelt thanks."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his father"},
+    {"label": "Procedure", "value": "Aortic valve replacement"}
+  ],
+  "cta_treatment": "congenital heart treatment"
+}

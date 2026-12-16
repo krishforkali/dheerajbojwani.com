@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Kevin",
+  "first_name": "Kevin",
+  "country": "Mauritius",
+  "pronoun": "his",
+  "treatment": "Salivary Gland Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "Hyderabad, India",
+  "hero_lead": "Facing facial pain and swelling that disrupted work and eating, Mr. Kevin travelled from Mauritius to India for affordable outpatient salivary gland cancer surgery and swift healing.",
+  "photo_quote": "the experience and dexterity of the Indian surgeons was amazing.",
+  "pull_quote": "They provided me the best kind of medical treatment which helped me to heal in a very less time.",
+  "own_words": "heal in a very less time",
+  "own_words_hl": "less time",
+  "journey_hl": "Kevin’s recovery in India",
+  "steps": [
+    {"t": "Painful Facial Swelling", "d": "Salivary gland cancer caused facial pain and swelling that interfered with eating and daily work."},
+    {"t": "High Local Surgery Costs", "d": "Local surgical fees proved unreasonable in Mauritius, prompting Kevin to contact Dr. Dheeraj Bojwani."},
+    {"t": "Outpatient Hospital Plan", "d": "Dr. Bojwani arranged affordable outpatient cancer care in India with clear coordination."},
+    {"t": "Round-the-Clock Support", "d": "Impressed by India’s modern equipment, Kevin had a health associate checking on him 24 hours a day."},
+    {"t": "Rapid Relief & Healing", "d": "With facial pain and swelling cured, Kevin healed quickly and returned to Mauritius grateful."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Hyderabad, India"},
+    {"label": "Support", "value": "24-hour associate assistance"}
+  ],
+  "cta_treatment": "salivary gland cancer surgery"
+}

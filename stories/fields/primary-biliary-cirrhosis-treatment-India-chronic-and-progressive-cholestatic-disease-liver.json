@@ -1,0 +1,26 @@
+{
+  "patient": "Mrs. Lolo Amadi",
+  "first_name": "Her Husband",
+  "country": "Nigeria",
+  "pronoun": "her",
+  "treatment": "Primary Biliary Cirrhosis Treatment",
+  "category": "liver",
+  "h1_em": "disease of the liver",
+  "hero_lead": "When severe itching, dark urine, and biopsy tests diagnosed primary biliary cirrhosis in Nigeria, Mrs. Lolo Amadi brought her husband to India for liver care and returned home within a week.",
+  "pull_quote": "indeed, the onus to this triumph goes to our medical consultant- Dr.Dheeraj Bojwani Group who helped him regain his troubless life back to normal.",
+  "own_words": "within a week we were back to Nigeria",
+  "own_words_hl": "back to Nigeria",
+  "journey_hl": "her husband’s liver care",
+  "steps": [
+    {"t": "Liver Biopsy Diagnosis", "d": "Severe itching and abnormal liver tests led to a Nigerian biopsy confirming primary biliary cirrhosis."},
+    {"t": "Researching India Options", "d": "Advised to look abroad by their local physician, Mrs. Amadi found Dheeraj Bojwani Group online."},
+    {"t": "Doctor Panel Review", "d": "Executives gathered his medical reports, consulted leading liver specialists, and detailed the treatment plan."},
+    {"t": "Targeted Liver Treatment", "d": "Arriving together in India, they met an approachable specialist who eased their worries and guided medication."},
+    {"t": "Home Within One Week", "d": "Discharged smoothly with dietary and exercise guidance, the couple returned to Nigeria within a week."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for her husband"},
+    {"label": "Stay", "value": "Returned home within 1 week"}
+  ],
+  "cta_treatment": "liver cirrhosis treatment"
+}

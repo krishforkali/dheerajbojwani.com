@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Peter Igwe",
+  "first_name": "His Son",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Meningomyelocoele Surgery",
+  "category": "neuro",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Born with a spinal cord opening in his lower back, Mr. Peter Igwe’s six-year-old son travelled from Nigeria to India for meningomyelocoele surgery and returned to normal childhood.",
+  "pull_quote": "after the surgery I am very happy to see my child normal and was able to save good money on m son’s treatment in India.",
+  "own_words": "making my child normal",
+  "own_words_hl": "child normal",
+  "journey_hl": "his son’s surgery",
+  "steps": [
+    {"t": "Born with Spinal Defect", "d": "Peter’s son was born with a meningomyelocoele where spinal tissue protruded at his lower back."},
+    {"t": "Waiting Until Age Six", "d": "Told surgery was costly and limited locally, he searched at age six and found Dr. Dheeraj Bojwani."},
+    {"t": "Quick Guidance & Quote", "d": "Dr. Bojwani phoned back promptly to explain the procedure, recovery timeline, and treatment cost."},
+    {"t": "Meningomyelocoele Surgery", "d": "Skilled doctors operated with high-standard care while attentive hospital nurses looked after the boy."},
+    {"t": "Healthy & Touring India", "d": "Delighted to see his child normal, Peter, his wife, and his son toured India before flying home."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his 6-year-old son"},
+    {"label": "Hospital", "value": "Pediatric Neurosurgery Center, India"}
+  ],
+  "cta_treatment": "meningomyelocoele surgery"
+}

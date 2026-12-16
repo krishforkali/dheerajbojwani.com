@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Lawrence",
+  "first_name": "Lawrence",
+  "country": "UK",
+  "pronoun": "his",
+  "treatment": "Obstructive Azoospermia Surgery",
+  "category": "fertility",
+  "h1_em": "with low cost",
+  "hero_lead": "Encouraged by online testimonials of international patients, Mr. Lawrence travelled from the UK to India for obstructive azoospermia surgery and enjoyed sightseeing alongside attentive care.",
+  "pull_quote": "My stay in India has been fantastic, apart from my surgery; I also got the opportunity to visit some good places in India.",
+  "own_words": "My stay in India has been fantastic",
+  "own_words_hl": "been fantastic",
+  "journey_hl": "Lawrence’s India care",
+  "steps": [
+    {"t": "Researching Patient Stories", "d": "Online research and past patient testimonials gave Mr. Lawrence confidence to choose India."},
+    {"t": "Choosing Dheeraj Bojwani Group", "d": "He arranged his obstructive azoospermia surgery through the group’s coordinators from the UK."},
+    {"t": "Personal Pickup & Hotel", "d": "On landing, an executive welcomed him at the airport and escorted him to his hotel and hospital."},
+    {"t": "Obstructive Azoospermia Care", "d": "A seasoned surgeon performed his procedure while the team looked after safety and daily needs."},
+    {"t": "Sightseeing & Recommendation", "d": "Pleased with both his surgery and local sightseeing, Lawrence strongly recommends India."}
+  ],
+  "glance": [
+    {"label": "Hospital", "value": "Fertility Surgery Center, India"},
+    {"label": "Origin", "value": "United Kingdom"}
+  ],
+  "cta_treatment": "obstructive azoospermia surgery"
+}
