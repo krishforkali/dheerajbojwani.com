@@ -808,3 +808,17 @@ html body .ps-signQ p{flex-direction:column;align-items:flex-start;gap:2px}
 html body .ps-signQ p b::after{content:none}
 @media(max-width:520px){html body .ps-signQ{gap:16px;align-items:flex-start}html body .ps-signQ>img{width:84px;height:84px}}
 html body .ps-signQ h2 span{font-style:normal;font-size:inherit}
+
+/* In his own words v2: rounded-square photo, balanced two columns */
+html body .ps-signQ{display:flex;align-items:center;gap:36px;margin:8px 0 0;padding:0;border:0}
+html body .ps-signQ>img{width:152px;height:152px;flex:none;border:0;border-radius:22px;object-fit:cover;box-shadow:0 10px 26px rgba(18,59,93,.16)}
+html body .ps-signQ .ps-signT{flex:1;min-width:0}
+html body .ps-signQ h2{margin:0 0 16px;font-size:clamp(24px,2.3vw,32px);line-height:1.22;white-space:normal}
+html body .ps-signQ h2 span{font-style:normal;font-size:inherit;color:#F9DD72}
+html body .ps-signQ p{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0;text-align:left}
+html body .ps-signQ p span{font-size:15px;font-style:italic;color:#64748B}
+html body .ps-signQ p b{font-size:19px;line-height:1.2;color:#123B5D}
+html body .ps-signQ p b::after{content:none}
+@media(max-width:900px){html body .ps-signQ{gap:26px}html body .ps-signQ>img{width:124px;height:124px;border-radius:20px}}
+@media(max-width:560px){html body .ps-signQ{flex-direction:column;align-items:flex-start;gap:18px}html body .ps-signQ>img{width:120px;height:120px}html body .ps-signQ h2{font-size:24px}}
+html body .ps-signQ h2 span{white-space:nowrap}
