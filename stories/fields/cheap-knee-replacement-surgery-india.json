@@ -1,0 +1,49 @@
+{
+ "patient": "Knee Replacement Patient",
+ "first_name": "Our Patient",
+ "country": "International",
+ "pronoun": "their",
+ "treatment": "Knee Replacement Surgery",
+ "category": "joint",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Initially nervous about traveling abroad for major knee replacement surgery, this patient received one-to-one nursing and walked unaided right after leaving the ICU. Read their reflection.",
+ "photo_quote": "The operation has been a complete success and from the time of leaving the i.c.u. I’ve not stopped walking completely unaided",
+ "pull_quote": "The friendliness from everyone from consultant to ancillary workers was amazing.",
+ "own_words": "The operation has been a complete success",
+ "own_words_hl": "a complete success",
+ "journey_hl": "Walking Unaided Again",
+ "steps": [
+  {
+   "t": "Initial Trepidation",
+   "d": "They felt nervous before traveling abroad for major knee replacement surgery."
+  },
+  {
+   "t": "First-Class Organization",
+   "d": "From travel planning to English-speaking doctors, everything ran smoothly."
+  },
+  {
+   "t": "One-to-One Nursing",
+   "d": "Dedicated one-to-one nursing care focused completely on their comfort."
+  },
+  {
+   "t": "Walking Unaided Post-ICU",
+   "d": "Since leaving the ICU, they have walked completely unaided with new freedom."
+  },
+  {
+   "t": "Direct Post-Op Contact",
+   "d": "Dr. Bojwani shared his personal phone number to follow their progress at home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in India"
+  }
+ ],
+ "cta_treatment": "Knee Replacement Surgery",
+ "sign": {
+  "closing": "Thank You",
+  "name": "Knee Replacement Patient",
+  "place": "International"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Lew Heskewich",
+ "first_name": "Lew",
+ "country": "Canada",
+ "pronoun": "his",
+ "treatment": "Disc Replacement Surgery",
+ "category": "spine",
+ "h1_em": "surgeons and physicians",
+ "hero_lead": "Mr. Lew Heskewich from Calgary, Canada suffered severe neck pain and shooting arm pain before traveling to India for disc replacement surgery. Watch his video and read about his recovery.",
+ "pull_quote": "My surgery was performed successfully and ever since then, I am not experiencing any pain at all",
+ "own_words": "I am not experiencing any pain at all",
+ "own_words_hl": "any pain at all",
+ "journey_hl": "Relief From Neck and Arm Pain",
+ "steps": [
+  {
+   "t": "Neck and Arm Nerve Pain",
+   "d": "Severe neck pain and shooting arm pain led his doctor to advise disc replacement."
+  },
+  {
+   "t": "Sent MRI and X-Rays",
+   "d": "Senior spine surgeons reviewed his MRI and X-rays and confirmed candidacy."
+  },
+  {
+   "t": "Chose India for Cost",
+   "d": "He selected India for equal surgical quality at a much lower cost than home."
+  },
+  {
+   "t": "Comfortable Hospital Room",
+   "d": "Expert surgeons operated, and his cozy hospital room felt like a top hotel."
+  },
+  {
+   "t": "Pain-Free After Surgery",
+   "d": "Since his successful disc replacement, he has experienced no pain at all."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "Senior spine surgeons in India"
+  }
+ ],
+ "cta_treatment": "Disc Replacement Surgery"
+}

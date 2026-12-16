@@ -1,0 +1,44 @@
+{
+ "patient": "Rick Keefe",
+ "first_name": "Rick",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Laparoscopic Hernia Surgery",
+ "category": "general",
+ "h1_em": "Patient in India",
+ "hero_lead": "Rick Keefe from the USA underwent minimally invasive laparoscopic hernia surgery in India. Read why the hospital infrastructure, skilled surgeons, and follow-up exceeded his expectations.",
+ "photo_quote": "All of the medical attention I received has exceeded my expectations.",
+ "pull_quote": "Surgeons in India are not only the skillful but instilled a lot of confidence in me.",
+ "own_words": "The hospital was the most modern that I had ever seen",
+ "own_words_hl": "had ever seen",
+ "journey_hl": "Smooth Hernia Recovery",
+ "steps": [
+  {
+   "t": "Planned Medical Trip",
+   "d": "Dheeraj Bojwani Group coordinated and managed every step of his trip to India."
+  },
+  {
+   "t": "Modern Hospital Facilities",
+   "d": "He was treated at a modern hospital with top-quality infrastructure."
+  },
+  {
+   "t": "Minimally Invasive Surgery",
+   "d": "Skillful surgeons performed his laparoscopic hernia surgery with confidence."
+  },
+  {
+   "t": "Attentive Follow-Up",
+   "d": "Dr. Bojwani followed up on his health afterward, leaving him thoroughly satisfied."
+  },
+  {
+   "t": "Doing Just Fine",
+   "d": "He is doing fine and says he would return to India without a second thought."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A modern multi-specialty hospital in India"
+  }
+ ],
+ "cta_treatment": "Laparoscopic Hernia Surgery"
+}

@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Esther",
+ "first_name": "Esther",
+ "country": "Uganda",
+ "pronoun": "her",
+ "treatment": "Radical Mastectomy Surgery",
+ "category": "cancer",
+ "h1_em": "in Mumbai, India",
+ "hero_lead": "Mrs. Esther from Uganda experienced breast pain and swelling and lacked adequate local facilities. Read how her radical mastectomy in Mumbai led to recovery within a week.",
+ "photo_quote": "I am lucky that I got help in time and today I am free from dreaded breast cancer.",
+ "pull_quote": "The staff of the hospital took wonderful care of me and it was really a fabulous trip to India.",
+ "own_words": "today I am free from dreaded breast cancer",
+ "own_words_hl": "dreaded breast cancer",
+ "journey_hl": "Freedom From Breast Cancer",
+ "steps": [
+  {
+   "t": "Breast Pain and Swelling",
+   "d": "She experienced breast swelling, pain, and tenderness with few local options."
+  },
+  {
+   "t": "Contacted Dr. Bojwani",
+   "d": "She inquired online, and Dr. Bojwani connected her with a Mumbai surgeon."
+  },
+  {
+   "t": "Warm Airport Welcome",
+   "d": "Assured of costs and recovery time, she was warmly welcomed at the airport."
+  },
+  {
+   "t": "Mastectomy in Mumbai",
+   "d": "Skilled surgeons and caring staff treated her at an advanced Mumbai hospital."
+  },
+  {
+   "t": "Cancer-Free Recovery",
+   "d": "She began recovering within a week and is now free from breast cancer."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Radical Mastectomy Surgery"
+}

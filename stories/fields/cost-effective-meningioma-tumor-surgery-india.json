@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Margaret Calimlin",
+ "first_name": "Margaret",
+ "country": "Zambia",
+ "pronoun": "her",
+ "treatment": "Meningioma Tumor Surgery",
+ "category": "neuro",
+ "h1_em": "Patient in India",
+ "hero_lead": "Mrs. Margaret Calimlin from Zambia had arm weakness, constant headaches, and hearing trouble from a meningioma tumor. Read how a 30-minute callback led to her recovery in India.",
+ "photo_quote": "The medical staff of the hospital was very caring and took great care of me.",
+ "pull_quote": "The hospital in which I was operated was very elegant, the rooms were very clean and there were all the amenities which a patient can need at any point of time.",
+ "own_words": "Within a half an hour I got a call from them",
+ "own_words_hl": "a call from them",
+ "journey_hl": "Meningioma Recovery",
+ "steps": [
+  {
+   "t": "Tumor Symptoms",
+   "d": "Arm weakness, headaches, and hearing loss left her needing help with daily work."
+  },
+  {
+   "t": "Read an Article",
+   "d": "At a friend’s home, she read about affordable brain tumor surgery in India."
+  },
+  {
+   "t": "30-Minute Callback",
+   "d": "Within 30 minutes of emailing, our team called with quotes and travel plans."
+  },
+  {
+   "t": "Clean, Caring Hospital",
+   "d": "In India, caring hospital staff and a dedicated coordinator guided her stay."
+  },
+  {
+   "t": "Successful Recovery",
+   "d": "She recovered well from her meningioma surgery and thanks the entire team."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading neurosurgery hospital in India"
+  }
+ ],
+ "cta_treatment": "Meningioma Tumor Surgery"
+}

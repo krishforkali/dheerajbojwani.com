@@ -1,0 +1,44 @@
+{
+ "patient": "Seth Rivera",
+ "first_name": "Seth",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Knee Replacement Surgery",
+ "category": "joint",
+ "h1_em": "Patient in India",
+ "hero_lead": "Seth Rivera returned from knee operations in India with remarkable progress noted by his UK physiotherapists within weeks. Read how he now walks ten times farther without pain.",
+ "photo_quote": "My progress since my return has been remarkable",
+ "pull_quote": "I am able to walk about 10 times further than I could before the operations and is only limited by tiredness not by any pain.",
+ "own_words": "walk about 10 times further than I could before",
+ "own_words_hl": "I could before",
+ "journey_hl": "Walking Ten Times Farther",
+ "steps": [
+  {
+   "t": "Knee Operations in India",
+   "d": "He underwent knee replacement operations arranged by Dr. Dheeraj Bojwani’s team."
+  },
+  {
+   "t": "Physiotherapy Grounding",
+   "d": "Hospital physiotherapists gave him a strong foundation to restore muscle strength."
+  },
+  {
+   "t": "Returned Home for Rehab",
+   "d": "His GP arranged local physiotherapy starting about a week after his return."
+  },
+  {
+   "t": "Ahead of Expectations",
+   "d": "Physiotherapists noted his knee motion and strength progressed faster than peers."
+  },
+  {
+   "t": "Pain-Free Distance",
+   "d": "He now walks about ten times farther than before, without any knee pain."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in India"
+  }
+ ],
+ "cta_treatment": "Knee Replacement Surgery"
+}

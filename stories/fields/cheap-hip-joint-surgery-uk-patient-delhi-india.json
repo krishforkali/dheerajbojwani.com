@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Joseph",
+ "first_name": "Joseph",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Hip Joint Surgery",
+ "category": "joint",
+ "h1_em": "in Delhi, India",
+ "hero_lead": "Mr. Joseph from the UK had terrible hip pain that kept him from walking a few yards or sleeping at night. Read how his hip joint surgery in Delhi restored pain-free walking.",
+ "photo_quote": "Before the surgery I was having terrible pain in my hip but after the operation when I got up I didn’t have any pain and was feeling so comfortable.",
+ "pull_quote": "I wanted to walk more and more because now I don’t have any pain in my hip.",
+ "own_words": "I didn’t have any pain and was feeling so comfortable",
+ "own_words_hl": "feeling so comfortable",
+ "journey_hl": "Pain-Free Sightseeing in Delhi",
+ "steps": [
+  {
+   "t": "Unable to Walk or Stand",
+   "d": "Severe hip pain disrupted his sleep and stopped him from walking even a few yards."
+  },
+  {
+   "t": "High Cost at Home",
+   "d": "Hip joint surgery at home was unaffordable, so a friend told him about India."
+  },
+  {
+   "t": "Trusted a Friend’s Tip",
+   "d": "His friend’s father had successful hip surgery in Delhi through our team."
+  },
+  {
+   "t": "Hip Surgery in Delhi",
+   "d": "Waking after hip joint surgery in Delhi, his hip pain was gone."
+  },
+  {
+   "t": "Walked Delhi Landmarks",
+   "d": "Comfortable and pain-free, he walked around Qutub Minar, Humayun’s Tomb, and gardens."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Hip Joint Surgery"
+}

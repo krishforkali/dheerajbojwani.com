@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Musa",
+ "first_name": "Musa",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Spine Surgery",
+ "category": "spine",
+ "h1_em": "in Bangalore, India",
+ "hero_lead": "Mr. Musa from Nigeria struggled with back pain that disrupted his work and sleep, while local care was unaffordable. Read about his spine surgery in Bangalore.",
+ "photo_quote": "I was feeling so comfortable after the surgery and I am able to work more than before",
+ "pull_quote": "The hospital in which I was admitted was so elegant and clean, the rooms were very clean",
+ "own_words": "happy to get the good times of my life back",
+ "own_words_hl": "of my life back",
+ "journey_hl": "Spine Recovery in Bangalore",
+ "steps": [
+  {
+   "t": "Painful Sleepless Nights",
+   "d": "Back pain kept him from sitting, standing long, working, or sleeping at night."
+  },
+  {
+   "t": "Friend Suggested India",
+   "d": "A close friend told him about affordable spine care, so he inquired online."
+  },
+  {
+   "t": "Reassured Before Surgery",
+   "d": "Fearful at first, helpful doctors and staff reassured him before his operation."
+  },
+  {
+   "t": "Clean Bangalore Hospital",
+   "d": "He was treated in a clean, welcoming hospital in Bangalore."
+  },
+  {
+   "t": "Working More Than Before",
+   "d": "Comfortable after surgery, he works more than before and his family is thrilled."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading spine hospital in Bangalore, India"
+  }
+ ],
+ "cta_treatment": "Spine Surgery"
+}

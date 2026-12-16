@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. King Amadi",
+ "first_name": "King Amadi",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Chronic Kidney Disease Treatment",
+ "category": "kidney",
+ "h1_em": "treatment for Nigeria",
+ "hero_lead": "Mr. King Amadi from Nigeria suffered fluid retention, high blood pressure, and fatigue from chronic kidney disease with no local solution. Watch his video and read about his care in Delhi.",
+ "pull_quote": "He shared his plan for my treatment, and assured me with better outcome.",
+ "own_words": "as I am fit and fine",
+ "own_words_hl": "fit and fine",
+ "journey_hl": "Kidney Health Restored",
+ "steps": [
+  {
+   "t": "Worsening Kidney Symptoms",
+   "d": "Swelling, high blood pressure, nausea, and urinary issues led to a kidney diagnosis."
+  },
+  {
+   "t": "No Local Solution",
+   "d": "Finding no solution in Nigeria, he researched kidney treatment options abroad."
+  },
+  {
+   "t": "Panel Review by Phone",
+   "d": "After reviewing his reports with specialists, Dr. Bojwani explained the treatment plan."
+  },
+  {
+   "t": "Arrived in Delhi With Wife",
+   "d": "Picked up at Delhi Airport, he met his doctor and began targeted kidney therapy."
+  },
+  {
+   "t": "Fit and Fine",
+   "d": "Following his doctor’s instructions afterward, he feels fit and fine."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading kidney hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Chronic Kidney Disease Treatment"
+}

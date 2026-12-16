@@ -1,0 +1,44 @@
+{
+ "patient": "Simon Dix",
+ "first_name": "Simon",
+ "country": "Tanzania",
+ "pronoun": "his",
+ "treatment": "Pineal Gland Tumour Surgery",
+ "category": "neuro",
+ "h1_em": "Patient in India",
+ "hero_lead": "Simon Dix from Tanzania suffered constant headaches, vomiting, and poor concentration from a pineal gland tumor while lacking local neurosurgery options. Read about his recovery in India.",
+ "photo_quote": "There in India I was given the best surgery care at a medically advanced Indian surgery hospital.",
+ "pull_quote": "After my surgery I am feeling so comfortable and now I don’t have any headache and sensation of vomiting, now I am able to concentrate properly",
+ "own_words": "I don’t have any headache and sensation of vomiting",
+ "own_words_hl": "sensation of vomiting",
+ "journey_hl": "Relief From Brain Tumor Symptoms",
+ "steps": [
+  {
+   "t": "Pineal Tumor Diagnosis",
+   "d": "Constant headaches, vomiting, and poor focus led to a pineal gland tumor diagnosis."
+  },
+  {
+   "t": "Lacked Local Neurosurgery",
+   "d": "Without adequate surgical infrastructure in Tanzania, he looked abroad."
+  },
+  {
+   "t": "Appointment in a Week",
+   "d": "Dr. Bojwani shared his case with an Indian brain surgeon and booked within a week."
+  },
+  {
+   "t": "Advanced Brain Surgery",
+   "d": "A brain surgery specialist operated in a clean, advanced hospital in India."
+  },
+  {
+   "t": "Headaches and Nausea Gone",
+   "d": "Free of headaches and vomiting, he can concentrate clearly again."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "An advanced neurosurgery hospital in India"
+  }
+ ],
+ "cta_treatment": "Pineal Gland Tumour Surgery"
+}

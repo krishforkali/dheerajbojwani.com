@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Kamru Ali",
+ "first_name": "Kamru",
+ "country": "Uganda",
+ "pronoun": "his",
+ "treatment": "Complex Spine Surgery",
+ "category": "spine",
+ "h1_em": "relief from Backpain",
+ "hero_lead": "Mr. Kamru Ali from Uganda followed a friend’s advice to explore complex spine surgery in Mumbai. Watch his video and read how caring hospital staff helped put him back on his feet.",
+ "pull_quote": "The care I received far exceeded my expectations.",
+ "own_words": "The care I received far exceeded my expectations",
+ "own_words_hl": "my expectations",
+ "journey_hl": "Back on His Feet in Mumbai",
+ "steps": [
+  {
+   "t": "Friend’s Recommendation",
+   "d": "A friend who had surgery in India praised the low cost and quality care."
+  },
+  {
+   "t": "Immediate Follow-Up Call",
+   "d": "After submitting his query online, our team called back immediately."
+  },
+  {
+   "t": "Booked Mumbai Hospital",
+   "d": "They arranged his complex spine treatment at an affiliated Mumbai hospital."
+  },
+  {
+   "t": "Kind, Skilled Care",
+   "d": "Trained hospital professionals showed genuine kindness throughout his stay."
+  },
+  {
+   "t": "Back on His Feet",
+   "d": "The care exceeded expectations, putting him back on his feet again."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading spine hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Complex Spine Surgery"
+}

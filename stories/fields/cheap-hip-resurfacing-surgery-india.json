@@ -1,0 +1,44 @@
+{
+ "patient": "A US Patient",
+ "first_name": "Our US Patient",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Birmingham Hip Resurfacing Surgery",
+ "category": "joint",
+ "h1_em": "Surgery in India",
+ "hero_lead": "A 59-year-old skier from the USA faced a $25,000–$35,000 hip replacement quote and being told to give up snow skiing. Read how Birmingham hip resurfacing in India kept him active.",
+ "photo_quote": "Yesterday I went for a 2 mile walk with cane with no ill effects.",
+ "pull_quote": "I will start snow skiing after a month as advised by doctor.",
+ "own_words": "These people are kind, attentive",
+ "own_words_hl": "kind, attentive",
+ "journey_hl": "Back to Skiing",
+ "steps": [
+  {
+   "t": "Bone-on-Bone Hip",
+   "d": "A US surgeon quoted $25,000–$35,000 and advised giving up snow skiing."
+  },
+  {
+   "t": "Researched Hip Resurfacing",
+   "d": "He searched for Birmingham Hip Resurfacing at a fifth of US costs."
+  },
+  {
+   "t": "Contacted Dr. Bojwani",
+   "d": "He contacted Dr. Dheeraj Bojwani and received a positive, helpful reply."
+  },
+  {
+   "t": "Right Hip BHR Surgery",
+   "d": "He traveled to India and underwent Birmingham hip resurfacing on his right hip."
+  },
+  {
+   "t": "Two-Mile Walk and Skiing",
+   "d": "He walked two miles with a cane and was cleared to resume skiing in a month."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Birmingham Hip Resurfacing (BHR) in India"
+  }
+ ],
+ "cta_treatment": "Hip Resurfacing Surgery"
+}
