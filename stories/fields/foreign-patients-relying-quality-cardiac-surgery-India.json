@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Chunga",
+ "first_name": "Chunga",
+ "country": "Zambia",
+ "pronoun": "his",
+ "treatment": "Heart Valve Replacement Surgery",
+ "category": "heart",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Mr. Chunga from Zambia chose India for cardiac surgery on a friend’s advice when local facilities fell short. Watch his video and read how compassionate nurses helped him recover quickly.",
+ "pull_quote": "The nurses and the hospital staff were exceptionally good.",
+ "own_words": "I recovered quickly after my Cardiac Surgery in India",
+ "own_words_hl": "Surgery in India",
+ "journey_hl": "Quick Cardiac Recovery",
+ "steps": [
+  {
+   "t": "Friend’s Referral",
+   "d": "With limited cardiac facilities in Zambia, a friend recommended our team."
+  },
+  {
+   "t": "Immediate Response",
+   "d": "He sent an inquiry and was impressed by the immediate, warm response."
+  },
+  {
+   "t": "Hotel-Like Hospital",
+   "d": "He was amazed by the modern facilities and luxurious hospital comfort."
+  },
+  {
+   "t": "Dedicated Cardiac Team",
+   "d": "Compassionate nurses and skilled cardiologists performed his heart surgery."
+  },
+  {
+   "t": "Quick Recovery",
+   "d": "Warm care helped him recover quickly on a journey he will always cherish."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "Skilled team of Indian cardiologists and nurses"
+  }
+ ],
+ "cta_treatment": "Cardiac Surgery"
+}

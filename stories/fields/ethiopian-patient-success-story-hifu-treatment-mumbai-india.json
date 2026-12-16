@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Kaleb",
+ "first_name": "Kaleb",
+ "country": "Ethiopia",
+ "pronoun": "his",
+ "treatment": "HIFU Prostate Cancer Treatment",
+ "category": "cancer",
+ "h1_em": "in Mumbai, India",
+ "hero_lead": "Mr. Kaleb from Ethiopia was diagnosed with prostate cancer and advised by his doctor to seek non-surgical HIFU treatment in India. Read how he flew home the next day and worked within a week.",
+ "photo_quote": "I flew home the day after the HIFU procedure, and I was back at work in a week with no pain, no surgery, no radiation, no hormones, and no down-time.",
+ "pull_quote": "After my HIFU treatment in India, my progress seemed going steady, each week I saw improvement.",
+ "own_words": "I was back at work in a week with no pain",
+ "own_words_hl": "with no pain",
+ "journey_hl": "Non-Surgical Cancer Recovery",
+ "steps": [
+  {
+   "t": "Prostate Cancer Diagnosis",
+   "d": "His local doctor diagnosed prostate cancer and recommended HIFU in India."
+  },
+  {
+   "t": "Shared Medical Records",
+   "d": "He called Dheeraj Bojwani Group, reviewed HIFU details, and sent his records."
+  },
+  {
+   "t": "Visa and Stay in Mumbai",
+   "d": "Our team arranged his medical visa, hotel stay, and hospital pickup."
+  },
+  {
+   "t": "Hours-Long HIFU Session",
+   "d": "He completed HIFU without open surgery and returned to his hotel in hours."
+  },
+  {
+   "t": "Back at Work in One Week",
+   "d": "Flying home the next day, he saw steady improvement and returned to work quickly."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer center in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "HIFU Treatment"
+}

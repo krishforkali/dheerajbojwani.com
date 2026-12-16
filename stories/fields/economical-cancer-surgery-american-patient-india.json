@@ -1,0 +1,44 @@
+{
+ "patient": "Manfred Dietrich",
+ "first_name": "Manfred",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Colon Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Patient in India",
+ "hero_lead": "Manfred Dietrich from Alaska had no health insurance when a colonoscopy confirmed colon cancer. Read how a friend at church referred him to India for minimally invasive laparoscopic surgery.",
+ "photo_quote": "After I underwent the procedure, I was able to start walking around the hospital the next day.",
+ "pull_quote": "The doctors and staff all spoke English and were very caring.",
+ "own_words": "able to start walking around the hospital the next day",
+ "own_words_hl": "the next day",
+ "journey_hl": "Minimally Invasive Cancer Care",
+ "steps": [
+  {
+   "t": "Uninsured Cancer Diagnosis",
+   "d": "CT and colonoscopy confirmed colon cancer while he had no health insurance."
+  },
+  {
+   "t": "Church Friend’s Referral",
+   "d": "A friend at church told him and his wife about our team’s cancer care in India."
+  },
+  {
+   "t": "Flew From Alaska",
+   "d": "Our staff arranged travel from Alaska and a specialist evaluation giving 90% hope."
+  },
+  {
+   "t": "Laparoscopic Colon Surgery",
+   "d": "With his family’s support, he chose minimally invasive laparoscopic colon removal."
+  },
+  {
+   "t": "Walking the Next Day",
+   "d": "He walked around the hospital the very next day under caring English-speaking staff."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Laparoscopic minimally invasive colon surgery in India"
+  }
+ ],
+ "cta_treatment": "Colon Cancer Surgery"
+}

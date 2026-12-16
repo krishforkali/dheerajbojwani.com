@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Simon Ugwu",
+ "first_name": "Simon",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Throat Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Patient in India",
+ "hero_lead": "Mr. Simon Ugwu from Nigeria could barely swallow, speak, or breathe properly when diagnosed with throat cancer, and local fees were unaffordable. Read about his surgery and recovery in India.",
+ "photo_quote": "The doctors and the Indian medical staff of the hospital was very caring, they gave me full attention until my recovery.",
+ "pull_quote": "My family and friends are also very happy to see me health and in high spirits.",
+ "own_words": "they gave me full attention until my recovery",
+ "own_words_hl": "until my recovery",
+ "journey_hl": "Recovery From Throat Cancer",
+ "steps": [
+  {
+   "t": "Throat Cancer Diagnosis",
+   "d": "Trouble swallowing, breathing, and speaking led to a throat cancer diagnosis."
+  },
+  {
+   "t": "Friend Suggested India",
+   "d": "Unable to afford local fees, a friend told him about economical care in India."
+  },
+  {
+   "t": "Built Trust by Phone",
+   "d": "Phone calls with Dr. Dheeraj Bojwani gave him confidence to proceed."
+  },
+  {
+   "t": "Visa, Hotel, and Specialist",
+   "d": "Our team arranged his visa, hotel lodging, and an early cancer specialist visit."
+  },
+  {
+   "t": "In High Spirits",
+   "d": "Attentive staff supported his recovery, delighting his family and friends."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "Experienced cancer specialist and hospital staff in India"
+  }
+ ],
+ "cta_treatment": "Throat Cancer Surgery"
+}

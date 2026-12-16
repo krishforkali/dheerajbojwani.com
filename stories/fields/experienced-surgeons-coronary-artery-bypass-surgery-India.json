@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Olaolu",
+ "first_name": "His Father",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Coronary Artery Bypass Surgery",
+ "category": "heart",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Mr. Olaolu from Nigeria brought his father to India for coronary artery bypass surgery when local facilities could not treat his long-standing heart disease. Watch his video and read about his father’s recovery.",
+ "pull_quote": "After the surgery m father was feeling like living a new life again, he had no pains, no trouble, and better experience of the Indian medication.",
+ "own_words": "During the stay my father improved so well",
+ "own_words_hl": "improved so well",
+ "journey_hl": "a New Lease on Life",
+ "steps": [
+  {
+   "t": "Chronic Heart Disease",
+   "d": "His father had heart disease for years with no adequate local cure in Nigeria."
+  },
+  {
+   "t": "Detailed Email Guidance",
+   "d": "Our representative answered every email and explained the bypass procedure."
+  },
+  {
+   "t": "Travel and Lodging Handled",
+   "d": "Our team arranged travel and lodging so he never had to worry about logistics."
+  },
+  {
+   "t": "Bypass by Skilled Surgeons",
+   "d": "Experienced heart surgeons operated, with personal physicians guiding diet and care."
+  },
+  {
+   "t": "Living a New Life",
+   "d": "Pain-free after surgery, his father improved more than he had in years."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his father"
+  }
+ ],
+ "cta_treatment": "Coronary Artery Bypass Surgery"
+}

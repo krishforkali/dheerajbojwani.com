@@ -1,0 +1,44 @@
+{
+ "patient": "Miss Tina Wonogas",
+ "first_name": "Tina",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Gastric Bypass Weight Loss Surgery",
+ "category": "obesity",
+ "h1_em": "Patient in India",
+ "hero_lead": "Miss Tina Wonogas from the USA was hesitant at first to travel to India for gastric bypass surgery in Mumbai, but Dr. Bojwani answered every question. Read about her hospital care and outcome.",
+ "photo_quote": "My outcome was wonderful and much better than my best expectation.",
+ "pull_quote": "He came to meet me at the Hospital and checked out all the services being provided to me.",
+ "own_words": "much better than my best expectation",
+ "own_words_hl": "best expectation",
+ "journey_hl": "Weight Loss Care in Mumbai",
+ "steps": [
+  {
+   "t": "Hesitant at First",
+   "d": "She had many questions before deciding to travel from the USA to Mumbai."
+  },
+  {
+   "t": "Every Query Answered",
+   "d": "Dr. Dheeraj Bojwani answered all her questions and helped plan her surgery."
+  },
+  {
+   "t": "Hospital Visit on Arrival",
+   "d": "Overwhelmed after the long flight, Dr. Bojwani visited her at the hospital."
+  },
+  {
+   "t": "Delightful Nursing Staff",
+   "d": "Nurses and domestic staff made her stay comfortable and happy throughout."
+  },
+  {
+   "t": "Exceeded Expectations",
+   "d": "Her outcome exceeded expectations, and she plans to recommend our team."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading bariatric center in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Gastric Bypass Surgery"
+}

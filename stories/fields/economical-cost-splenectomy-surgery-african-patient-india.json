@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Ugo Peter",
+ "first_name": "Ugo",
+ "country": "Africa",
+ "pronoun": "his",
+ "treatment": "Splenectomy Surgery",
+ "category": "general",
+ "h1_em": "Patient in India",
+ "hero_lead": "Mr. Ugo Peter from Africa suffered severe abdominal and shoulder pain from an enlarged spleen while lacking skilled local surgeons. Read about his comfortable splenectomy stay in India.",
+ "photo_quote": "The hands of the doctors who operated on me were so skilled that anyone can blindly have faith in them",
+ "pull_quote": "The medical treatment hospital in India abounded in the latest patient care facilities and my medical stay was very comfortable there.",
+ "own_words": "my medical stay was very comfortable there",
+ "own_words_hl": "comfortable there",
+ "journey_hl": "a Smooth Splenectomy",
+ "steps": [
+  {
+   "t": "Enlarged Spleen Pain",
+   "d": "Severe pain in his abdomen and shoulder disrupted eating and sleep."
+  },
+  {
+   "t": "Lacked Local Specialists",
+   "d": "His local city lacked skilled specialists and facilities for a splenectomy."
+  },
+  {
+   "t": "Called Dr. Bojwani",
+   "d": "After reading a press release online, he called Dr. Bojwani about his budget."
+  },
+  {
+   "t": "Visa and Gastro Surgeon",
+   "d": "Our staff arranged his visa and booked a reputed Indian gastro surgeon."
+  },
+  {
+   "t": "Comfortable Recovery",
+   "d": "Caring staff eased his pre-op fears, and his spleen outcome delighted him."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "Reputed Indian gastroenterology surgeon and hospital staff"
+  }
+ ],
+ "cta_treatment": "Splenectomy Surgery"
+}

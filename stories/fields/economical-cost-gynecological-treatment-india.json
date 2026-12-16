@@ -1,0 +1,44 @@
+{
+ "patient": "Emily",
+ "first_name": "Emily",
+ "country": "International",
+ "pronoun": "her",
+ "treatment": "Gynecological Treatment",
+ "category": "gynae",
+ "h1_em": "Treatment in India",
+ "hero_lead": "Emily learned about Dheeraj Bojwani Group from a friend and combined her gynecological treatment in India with a relaxing travel package. Read about her hospital care and savings.",
+ "photo_quote": "The health problem that I was facing is cured completely.",
+ "pull_quote": "The nursing staff was excellent and compassionate.",
+ "own_words": "is cured completely",
+ "own_words_hl": "cured completely",
+ "journey_hl": "Complete Gynecological Recovery",
+ "steps": [
+  {
+   "t": "Friend’s Referral",
+   "d": "A friend recommended Dheeraj Bojwani Group for her gynecological treatment."
+  },
+  {
+   "t": "Tailored Care Plan",
+   "d": "Everything was coordinated smoothly according to her schedule and preferences."
+  },
+  {
+   "t": "Modern Hospital Amenities",
+   "d": "Her hospital offered modern technology, great food, and English-speaking nurses."
+  },
+  {
+   "t": "Problem Cured Completely",
+   "d": "Skilled gynecologists treated her condition completely."
+  },
+  {
+   "t": "Holiday and Savings",
+   "d": "She enjoyed a recreational package in India while still saving significantly."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading gynecology hospital in India"
+  }
+ ],
+ "cta_treatment": "Gynecological Treatment"
+}
