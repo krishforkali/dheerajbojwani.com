@@ -777,3 +777,10 @@ html body .ps-allRow{justify-content:flex-end;margin-top:6px}
 @media(max-width:900px){html body .ps-track>.ps-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:640px){html body .ps-track{padding:8px 6px 46px;margin:-8px -6px -30px;scroll-padding-left:6px}html body .ps-track>.ps-card{flex-basis:100%}html body .ps-sctl button{width:40px;height:40px;top:26%}html body .ps-sprev{left:2px}html body .ps-snext{right:2px}html body .ps-allRow{justify-content:center}}
 html body .sf-cta{border-top:0}
+
+/* golden WhatsApp icon beside the CTA phone icon */
+html body .sf-phones li a.sf-wg{display:inline-flex;flex:none;color:#F5C518;line-height:0}
+html body .sf-phones li a.sf-wg svg{display:block;width:20px;height:20px;color:#F5C518}
+html body .sf-phones li a.sf-wg:hover{color:#fff}
+html body .sf-phones li a.sf-wg:hover svg{color:#fff}
+@media(max-width:599px){html body .sf-phones li:has(.sf-wg) span{flex:1 1 calc(100% - 34px);padding-left:0;margin-bottom:0}html body .sf-phones li:has(.sf-wg){align-items:center}}
