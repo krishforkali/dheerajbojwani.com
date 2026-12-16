@@ -731,3 +731,11 @@
 html body .ps-photo{border-top-color:#123B5D}
 html body .ps-sign img{border:0}
 html body .ps-ask{border-top:0}
+
+/* read more / show less for long chip lists */
+.sf-fold>ul{position:relative;max-height:172px;overflow:hidden}
+.sf-fold:not(.open)>ul::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,rgba(231,240,247,0),#E7F0F7 85%);pointer-events:none}
+.sf-fold.open>ul{max-height:none}
+.sf-foldBtn{display:block;margin:14px auto 0;padding:11px 26px;border:0;border-radius:99px;background:#123B5D;color:#fff;font-weight:700;font-size:14.5px;font-family:inherit;cursor:pointer;box-shadow:0 8px 18px rgba(18,59,93,.22)}
+.sf-foldBtn:hover{background:#1B5382}
+@media(max-width:599px){.sf-fold>ul{max-height:150px}}
