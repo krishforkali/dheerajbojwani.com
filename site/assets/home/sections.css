@@ -742,3 +742,18 @@ html body .ps-ask{border-top:0}
 
 /* smaller play button on phones */
 @media(max-width:640px){html body .ps-pBtn{width:44px;height:44px;margin:-22px 0 0 -22px;box-shadow:0 0 0 5px rgba(245,197,24,.25)}html body .ps-pBtn svg{width:18px;height:18px;margin-left:3px}}
+
+/* More patient stories: slider (3 on desktop, 1 on mobile) */
+html body .ps-moreC{display:block;text-align:center;margin-bottom:26px}
+html body .ps-moreC .sf-h{margin:0}
+html body .ps-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 4px 26px;margin:-6px -4px -10px;overscroll-behavior-x:contain}
+html body .ps-track::-webkit-scrollbar{display:none}
+html body .ps-track>.ps-card{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;min-width:0;box-sizing:border-box;display:flex}
+html body .ps-card img{object-position:center 22%}
+html body .ps-sctl{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
+html body .ps-sctl button{width:44px;height:44px;border-radius:50%;border:0;background:#123B5D;color:#F5C518;font:400 28px/1 Georgia,serif;padding:0 0 4px;cursor:pointer;box-shadow:0 8px 18px rgba(18,59,93,.25)}
+html body .ps-sctl button:disabled{opacity:.35;cursor:default;box-shadow:none}
+html body .ps-scount{min-width:92px;text-align:center;font-size:14px;font-weight:700;color:#123B5D}
+html body .ps-allRow{margin:26px 0 0;text-align:center}
+@media(max-width:900px){html body .ps-track>.ps-card{flex-basis:calc((100% - 22px)/2)}}
+@media(max-width:640px){html body .ps-track{gap:14px}html body .ps-track>.ps-card{flex-basis:100%}}
