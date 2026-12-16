@@ -739,3 +739,6 @@ html body .ps-ask{border-top:0}
 .sf-foldBtn{display:block;margin:14px auto 0;padding:11px 26px;border:0;border-radius:99px;background:#123B5D;color:#fff;font-weight:700;font-size:14.5px;font-family:inherit;cursor:pointer;box-shadow:0 8px 18px rgba(18,59,93,.22)}
 .sf-foldBtn:hover{background:#1B5382}
 @media(max-width:599px){.sf-fold>ul{max-height:150px}}
+
+/* smaller play button on phones */
+@media(max-width:640px){html body .ps-pBtn{width:44px;height:44px;margin:-22px 0 0 -22px;box-shadow:0 0 0 5px rgba(245,197,24,.25)}html body .ps-pBtn svg{width:18px;height:18px;margin-left:3px}}
