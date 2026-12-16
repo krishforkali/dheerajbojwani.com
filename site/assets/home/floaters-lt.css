@@ -4,8 +4,8 @@
 .fl-btn.show{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
 .fl-btn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .fl-btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
-.fl-btn:focus-visible{outline:3px solid #FADD6B;outline-offset:3px}
-.fl-contact{left:max(20px,env(safe-area-inset-left));bottom:calc(var(--fl-base) + var(--fl-gap) + env(safe-area-inset-bottom));background:#FADD6B;color:#123b5d}
+.fl-btn:focus-visible{outline:3px solid #F9DD72;outline-offset:3px}
+.fl-contact{left:max(20px,env(safe-area-inset-left));bottom:calc(var(--fl-base) + var(--fl-gap) + env(safe-area-inset-bottom));background:#F9DD72;color:#123b5d}
 .fl-wa{left:max(20px,env(safe-area-inset-left));background:#5FE394;color:#fff}
 .fl-wa svg{fill:currentColor;stroke:none;width:28px;height:28px}
 .fl-top{right:max(20px,env(safe-area-inset-right));background:#123b5d;color:#fff}

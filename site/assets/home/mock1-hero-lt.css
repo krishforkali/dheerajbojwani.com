@@ -505,7 +505,7 @@ footer .brand .who .reach a{line-height:1.6}
   .h-stats ul{width:87.4%;margin:0 auto;height:4.87vw;border-radius:99vw;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(244,248,252,.88));border:1px solid rgba(255,255,255,.9);box-shadow:0 .9vw 2.6vw rgba(18,59,93,.13);align-items:center}
   .h-stats li{padding:0;gap:1.3vw;justify-content:center}
   .h-stats li+li{background:linear-gradient(rgba(18,59,93,.35),rgba(18,59,93,.35)) left center/1px 56% no-repeat}
-  .h-stats li>svg{width:2.6vw;height:2.6vw;color:#FADD6B;stroke-width:1.5}
+  .h-stats li>svg{width:2.6vw;height:2.6vw;color:#F9DD72;stroke-width:1.5}
   .h-stats p{display:flex;align-items:baseline;gap:.7vw}
   .h-stats b{font-size:2.2vw;line-height:1.1;font-weight:800;color:#123b5d}
   .h-stats span{font-size:1.38vw;font-weight:400;color:#123b5d}

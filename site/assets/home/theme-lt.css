@@ -1,6 +1,6 @@
 /* Homepage colour theme: white 55%, navy 25%, ice grey 12%, golden yellow 8%.
    Loaded after home.css, on the homepage only. */
-:root{--teal:#123b5d;--teal-dark:#123b5d;--muted:#334155;--peach:#ffffff;--blush:#fff3c4;--coral:#FADD6B;--line:#e7f0f7;--gold:#FADD6B}
+:root{--teal:#123b5d;--teal-dark:#123b5d;--muted:#334155;--peach:#ffffff;--blush:#fff3c4;--coral:#F9DD72;--line:#e7f0f7;--gold:#F9DD72}
 body,body input,body button,h1,h2,h3,.note,.care ol li,.story figcaption b{font-family:"Segoe UI",Inter,Arial,sans-serif}
 .g-wrap{width:min(1248px,88%);margin:0 auto}
 
