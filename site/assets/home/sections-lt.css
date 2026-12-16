@@ -790,3 +790,11 @@ html body .sf-phones li a.sf-wg:hover svg{color:#fff}
 html body .ps-all{background:#123B5D;border-color:#123B5D;color:#fff;box-shadow:0 8px 18px rgba(18,59,93,.22)}
 html body .ps-all:hover{background:#1B5382;border-color:#1B5382;color:#fff}
 html body.ps-page .n-crumb{background:#fff;border-bottom:1px solid #E7F0F7}
+
+/* signature on one line: Yours' faithfully  William Brown, Canada */
+html body .ps-sign p{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:15px}
+html body .ps-sign p b{font-size:18px}
+html body .ps-sign p b::after{content:","}
+html body .ps-sign p span{font-size:15px}
+html body .ps-endHead h2{white-space:nowrap}
+@media(max-width:700px){html body .ps-endHead h2{white-space:normal}}
