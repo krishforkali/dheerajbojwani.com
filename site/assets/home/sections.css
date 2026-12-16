@@ -798,3 +798,13 @@ html body .ps-sign p b::after{content:","}
 html body .ps-sign p span{font-size:15px}
 html body .ps-endHead h2{white-space:nowrap}
 @media(max-width:700px){html body .ps-endHead h2{white-space:normal}}
+
+/* "In his own words": photo left, quote + sign-off right */
+html body .ps-signQ{display:flex;align-items:center;gap:28px;margin-top:6px;padding-top:0;border-top:0}
+html body .ps-signQ>img{width:120px;height:120px;flex:none;border-radius:50%;object-fit:cover}
+html body .ps-signQ .ps-signT{min-width:0}
+html body .ps-signQ h2{margin:0 0 12px;white-space:normal}
+html body .ps-signQ p{flex-direction:column;align-items:flex-start;gap:2px}
+html body .ps-signQ p b::after{content:none}
+@media(max-width:520px){html body .ps-signQ{gap:16px;align-items:flex-start}html body .ps-signQ>img{width:84px;height:84px}}
+html body .ps-signQ h2 span{font-style:normal;font-size:inherit}
