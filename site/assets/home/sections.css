@@ -777,3 +777,8 @@ html body .ps-allRow{justify-content:flex-end;margin-top:6px}
 @media(max-width:900px){html body .ps-track>.ps-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:640px){html body .ps-track{padding:8px 6px 46px;margin:-8px -6px -30px;scroll-padding-left:6px}html body .ps-track>.ps-card{flex-basis:100%}html body .ps-sctl button{width:40px;height:40px;top:26%}html body .ps-sprev{left:2px}html body .ps-snext{right:2px}html body .ps-allRow{justify-content:center}}
 html body .sf-cta{border-top:0}
+
+/* WhatsApp icon beside CTA phone numbers */
+html body .sf-phones a.sf-wi{display:inline-grid;place-items:center;width:26px;height:26px;margin-left:8px;border-radius:50%;background:#25D366;color:#fff;vertical-align:middle;flex:none}
+html body .sf-phones a.sf-wi:hover{color:#fff;transform:scale(1.1)}
+html body .sf-phones li a.sf-wi svg{display:block;width:15px;height:15px;color:#fff}
