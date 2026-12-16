@@ -822,3 +822,8 @@ html body .ps-signQ p b::after{content:none}
 @media(max-width:900px){html body .ps-signQ{gap:26px}html body .ps-signQ>img{width:124px;height:124px;border-radius:20px}}
 @media(max-width:560px){html body .ps-signQ{flex-direction:column;align-items:flex-start;gap:18px}html body .ps-signQ>img{width:120px;height:120px}html body .ps-signQ h2{font-size:24px}}
 html body .ps-signQ h2 span{white-space:nowrap}
+
+/* "See All / Back to" link moved out of the story card, under it on the right */
+html body .ps-mGrid>.ps-backs{margin:-22px 0 0;text-align:right}
+@media(min-width:960px){html body .ps-mGrid>.ps-letter{grid-column:1;grid-row:1}html body .ps-mGrid>.ps-side{grid-column:2;grid-row:1/span 2}html body .ps-mGrid>.ps-backs{grid-column:1;grid-row:2}}
+@media(min-width:960px){html body .ps-mGrid:has(>.ps-backs){grid-template-rows:auto 1fr}}
