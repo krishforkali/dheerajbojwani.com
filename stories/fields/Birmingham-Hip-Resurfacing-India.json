@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Joseph",
+ "first_name": "Joseph",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Hip Resurfacing Surgery",
+ "category": "joint",
+ "h1_em": "patient from UK",
+ "hero_lead": "Mr. Joseph from the UK faced a year-long wait for bilateral hip resurfacing. Watch his video and read how he had both hips treated in Mumbai and walked pain-free by day twelve.",
+ "pull_quote": "After the first surgery, my first thought was there is no pain.",
+ "own_words": "Today is day twelve and I am walking without pain",
+ "own_words_hl": "walking without pain",
+ "journey_hl": "Walking Without Pain",
+ "steps": [
+  {
+   "t": "Long UK Wait Lists",
+   "d": "After waiting 18 months, he was told surgery on both hips would take another year."
+  },
+  {
+   "t": "Found Our Website",
+   "d": "After researching hip resurfacing, he read our patient testimonials online."
+  },
+  {
+   "t": "Flew Within Three Weeks",
+   "d": "He contacted Dr. Bojwani and flew with his wife to Mumbai within three weeks."
+  },
+  {
+   "t": "Bilateral Hip Surgery",
+   "d": "He had his first hip resurfaced, then the second hip six days later."
+  },
+  {
+   "t": "Walking Pain-Free",
+   "d": "By day twelve after surgery, he was walking without pain."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Hip Resurfacing Surgery"
+}

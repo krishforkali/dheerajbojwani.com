@@ -1,0 +1,43 @@
+{
+ "patient": "Mrs. Bushra Khan",
+ "first_name": "Bushra",
+ "country": "Pakistan",
+ "pronoun": "her",
+ "treatment": "Sarcoma Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Mrs. Bushra Khan from Pakistan was told she might lose part of her leg due to sarcoma cancer. Watch her video and read how limb-saving surgery was arranged in India.",
+ "pull_quote": "And I was happy to know that there was no need to remove the leg.",
+ "own_words": "They took perfect care of me",
+ "own_words_hl": "care of me",
+ "journey_hl": "Limb-Saving Cancer Care",
+ "steps": [
+  {
+   "t": "Sarcoma in Her Leg",
+   "d": "Leg sarcoma left her unable to move normally, and local doctors advised amputation."
+  },
+  {
+   "t": "Son Looked Abroad",
+   "d": "Unwilling to lose her leg, her son searched abroad and found our team in India."
+  },
+  {
+   "t": "Fast Reply and Good News",
+   "d": "After sending her reports, Dr. Bojwani confirmed her leg did not need to be removed."
+  },
+  {
+   "t": "Surgery in India",
+   "d": "She completed formalities and received sarcoma surgery in a nice hospital."
+  },
+  {
+   "t": "Caring Follow-Up",
+   "d": "She is very happy with the treatment, hospital staff, and follow-up care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer hospital in India"
+  }
+ ],
+ "cta_treatment": "Sarcoma Cancer Surgery"
+}

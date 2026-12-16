@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Angel Ramos",
+ "first_name": "Angel",
+ "country": "Hong Kong",
+ "pronoun": "his",
+ "treatment": "Gastric Sleeve Surgery",
+ "category": "obesity",
+ "h1_em": "patient from Hong Kong",
+ "hero_lead": "Mr. Angel Ramos from Hong Kong wanted a gastric sleeve procedure without high local costs and delays. Watch his video and read about his surgery in Mumbai, India.",
+ "pull_quote": "The hospital was very nice and beautiful and with a beautiful view outside the window of my room.",
+ "own_words": "They took care of me perfectly in the hospital",
+ "own_words_hl": "in the hospital",
+ "journey_hl": "Gastric Sleeve in Mumbai",
+ "steps": [
+  {
+   "t": "Price and Waiting",
+   "d": "High costs and long waits kept him from getting gastric sleeve surgery at home."
+  },
+  {
+   "t": "Looked Abroad",
+   "d": "He searched online for alternatives and contacted Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Surgeon Selection",
+   "d": "He asked about the surgeon first and discussed his surgery with Dr. Bojwani."
+  },
+  {
+   "t": "Arrangements Completed",
+   "d": "After finishing formalities, his surgery in Mumbai was arranged smoothly."
+  },
+  {
+   "t": "Caring Hospital Stay",
+   "d": "Caring staff looked after him in a nice hospital, and he is very happy."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading bariatric hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Gastric Sleeve Surgery"
+}

@@ -1,0 +1,43 @@
+{
+ "patient": "Karen Williams",
+ "first_name": "Karen",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Laparoscopic Gastric Bypass Surgery",
+ "category": "obesity",
+ "h1_em": "patient from England.",
+ "hero_lead": "Karen Williams from the UK faced NHS wait lists and high private fees for gastric bypass. Watch her video and read how her surgery in Mumbai was arranged.",
+ "pull_quote": "I am very happy with the result of the surgery.",
+ "own_words": "They took care of me perfectly",
+ "own_words_hl": "me perfectly",
+ "journey_hl": "Gastric Bypass in Mumbai",
+ "steps": [
+  {
+   "t": "NHS Waiting Lists",
+   "d": "Long NHS wait lists and costly private care kept her from surgery in the UK."
+  },
+  {
+   "t": "Found Our Website",
+   "d": "She searched online for affordable services and found Dr. Bojwani’s website."
+  },
+  {
+   "t": "Fast Replies and Call",
+   "d": "After quick replies and sending details, she discussed options with Dr. Bojwani."
+  },
+  {
+   "t": "Surgery in Mumbai",
+   "d": "She completed formalities and underwent gastric bypass in a nice hospital in Mumbai."
+  },
+  {
+   "t": "Caring Staff and Result",
+   "d": "Caring staff took great care of her, and she is very happy with the result."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading bariatric hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Laparoscopic Gastric Bypass Surgery"
+}

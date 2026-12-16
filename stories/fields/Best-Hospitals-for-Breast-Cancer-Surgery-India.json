@@ -1,0 +1,43 @@
+{
+ "patient": "Mrs. Agha",
+ "first_name": "Mrs. Agha",
+ "country": "Pakistan",
+ "pronoun": "her",
+ "treatment": "Breast Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "cancer surgery in India.",
+ "hero_lead": "Mrs. Agha from Pakistan was diagnosed with breast cancer and sought advanced care abroad. Read how her son and husband arranged her breast cancer surgery in India.",
+ "pull_quote": "I was just wondering that Indians are the most helping people I have ever met in my whole life.",
+ "own_words": "The surgeon was very nice and caring",
+ "own_words_hl": "nice and caring",
+ "journey_hl": "Expert Cancer Care",
+ "steps": [
+  {
+   "t": "Breast Cancer Diagnosis",
+   "d": "Tests after noticing a lump and pain confirmed she had breast cancer."
+  },
+  {
+   "t": "Son Searched Online",
+   "d": "Seeking stronger medical facilities abroad, her son found our team online."
+  },
+  {
+   "t": "Shared Reports",
+   "d": "She sent her reports, got a fast reply, and spoke with Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Met at the Airport",
+   "d": "A coordinator met the family on arrival and took them straight to the hospital."
+  },
+  {
+   "t": "Caring Cancer Team",
+   "d": "Helpful staff and a caring surgeon made her comfortable during treatment."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer hospital in India"
+  }
+ ],
+ "cta_treatment": "Breast Cancer Surgery"
+}

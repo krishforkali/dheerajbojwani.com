@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Peter",
+ "first_name": "Peter",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Laminectomy Surgery",
+ "category": "spine",
+ "h1_em": "procedure- A Testimonial",
+ "hero_lead": "Mr. Peter from Nigeria brought his aunt to India for urgent laminectomy surgery when modern techniques were unavailable at home. Watch his video and read how visa and care went.",
+ "pull_quote": "In fact the results have exceeded our expectations.",
+ "own_words": "the results have exceeded our expectations",
+ "own_words_hl": "exceeded our expectations",
+ "journey_hl": "Urgent Spine Care",
+ "steps": [
+  {
+   "t": "Urgent Spine Need",
+   "d": "His aunt’s condition was worsening, and modern spine techniques were unavailable locally."
+  },
+  {
+   "t": "A Friend Suggested India",
+   "d": "A friend told them about affordable, high-quality medical care in India."
+  },
+  {
+   "t": "Read Nigerian Stories",
+   "d": "They found Dheeraj Bojwani Group online and read testimonials from Nigerian patients."
+  },
+  {
+   "t": "Visa and Surgeon Arranged",
+   "d": "Our team shared surgeon profiles, picked a hospital, and helped get an urgent visa."
+  },
+  {
+   "t": "Exceeded Expectations",
+   "d": "Travel and surgery went smoothly, with results exceeding the family’s expectations."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his aunt"
+  }
+ ],
+ "cta_treatment": "Laminectomy Procedure"
+}

@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Raymond",
+ "first_name": "Raymond",
+ "country": "Hong Kong",
+ "pronoun": "his",
+ "treatment": "Weight Loss Surgery",
+ "category": "obesity",
+ "h1_em": "from Hong Kong.",
+ "hero_lead": "Mr. Raymond from Hong Kong had tried every diet without lasting success before coming to India for weight loss surgery. Watch his video and read how he feels afterward.",
+ "pull_quote": "Now, after my surgery is done I am feeling more energetic and young.",
+ "own_words": "I am feeling more energetic and young",
+ "own_words_hl": "energetic and young",
+ "journey_hl": "Renewed Energy",
+ "steps": [
+  {
+   "t": "Lifelong Weight Struggle",
+   "d": "He had tried nearly every diet, losing and regaining weight many times."
+  },
+  {
+   "t": "Chose Surgery Abroad",
+   "d": "Ready for lasting change, he contacted Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Treatment Arranged",
+   "d": "Our team arranged his weight loss surgery and hospital stay in India."
+  },
+  {
+   "t": "Quality Facilities",
+   "d": "He received top medical facilities and attentive care throughout treatment."
+  },
+  {
+   "t": "More Energetic",
+   "d": "After surgery he feels younger, more energetic, and free from endless dieting."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading bariatric hospital in India"
+  }
+ ],
+ "cta_treatment": "Weight Loss Surgery"
+}

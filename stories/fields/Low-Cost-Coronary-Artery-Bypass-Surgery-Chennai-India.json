@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Zaheer Mohammed",
+ "first_name": "Zaheer",
+ "country": "Pakistan",
+ "pronoun": "his",
+ "treatment": "Coronary Artery Bypass Surgery",
+ "category": "heart",
+ "h1_em": "in Chennai, India",
+ "hero_lead": "Mr. Zaheer Mohammed from Pakistan had a coronary artery blockage causing severe chest pain while local services were halted. Read about his bypass surgery in Chennai.",
+ "photo_quote": "I didn’t have any pain in my chest and all the problems had been solved.",
+ "pull_quote": "I was able to do all of my work once again without any stress.",
+ "own_words": "The health care facilities in India were of genuine quality",
+ "own_words_hl": "genuine quality",
+ "journey_hl": "a Pain-Free Heart",
+ "steps": [
+  {
+   "t": "Chest Pain and Blockage",
+   "d": "A coronary blockage caused burning chest pain and sleepless nights."
+  },
+  {
+   "t": "Heard From a Relative",
+   "d": "A relative who recovered in India told him about Dr. Dheeraj Bojwani’s services."
+  },
+  {
+   "t": "Booked Appointment",
+   "d": "After calling our team, Dr. Bojwani arranged an appointment in two days."
+  },
+  {
+   "t": "Bypass in Chennai",
+   "d": "A reputed cardiac surgeon performed his coronary bypass surgery in India."
+  },
+  {
+   "t": "Back to Work",
+   "d": "His chest pain disappeared, and after 8–10 days of rest he worked stress-free."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cardiac hospital in Chennai, India"
+  }
+ ],
+ "cta_treatment": "Coronary Artery Bypass Surgery"
+}

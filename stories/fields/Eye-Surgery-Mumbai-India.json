@@ -1,0 +1,43 @@
+{
+ "patient": "Annette",
+ "first_name": "Annette",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Eye Surgery",
+ "category": "eye",
+ "h1_em": "patient from UK.",
+ "hero_lead": "Annette from the UK faced long waiting lists for eye surgery at home. Watch her video and read how her eye surgery in Mumbai, India was arranged at a world-class hospital.",
+ "pull_quote": "I am very happy with the treatment I got for my eye surgery in Mumbai India.",
+ "own_words": "a world-class hospital with the state of the art technology",
+ "own_words_hl": "state of the art technology",
+ "journey_hl": "Eye Care in Mumbai",
+ "steps": [
+  {
+   "t": "Long UK Wait Lists",
+   "d": "Long waiting lists kept her from getting eye surgery in the UK."
+  },
+  {
+   "t": "Searched Abroad",
+   "d": "She searched online for an alternative and found Dr. Dheeraj Bojwani in Mumbai."
+  },
+  {
+   "t": "Detailed Answers",
+   "d": "She sent a query and received fast, detailed replies to all her questions."
+  },
+  {
+   "t": "Modern Hospital",
+   "d": "Her eye surgery took place in a hospital in Mumbai with modern technology."
+  },
+  {
+   "t": "Happy With Care",
+   "d": "She is very happy with the medical facilities and treatment she received."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading eye hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Eye Surgery"
+}

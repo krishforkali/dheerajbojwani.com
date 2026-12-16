@@ -1,0 +1,43 @@
+{
+ "patient": "Mrs. Mary Emegwa",
+ "first_name": "Mary",
+ "country": "Uganda",
+ "pronoun": "her",
+ "treatment": "Knee Replacement Surgery",
+ "category": "joint",
+ "h1_em": "patient from Uganda.",
+ "hero_lead": "Mrs. Mary Emegwa from Uganda needed knee replacement surgery that was unavailable locally and unaffordable in the UK or US. Watch her video and read how her daughter arranged care in India.",
+ "pull_quote": "Now after my surgery, I am very happy with the result of my knee replacement surgery in India.",
+ "own_words": "They took care of me perfectly in the hospital",
+ "own_words_hl": "in the hospital",
+ "journey_hl": "Successful Knee Replacement",
+ "steps": [
+  {
+   "t": "Limited Local Care",
+   "d": "Suitable orthopedic facilities were lacking at home, and Western costs were too high."
+  },
+  {
+   "t": "Daughter Searched Abroad",
+   "d": "Her daughter researched online and contacted Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Fast Reply and Opinion",
+   "d": "After a fast reply, she sent details for a surgeon’s opinion and spoke with Dr. Bojwani."
+  },
+  {
+   "t": "Calm, Helpful Surgeon",
+   "d": "Met on arrival, her surgeon explained everything beforehand and eased her fears."
+  },
+  {
+   "t": "Happy With Result",
+   "d": "Caring staff looked after her well, and she is very happy with the outcome."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in India"
+  }
+ ],
+ "cta_treatment": "Knee Replacement Surgery"
+}

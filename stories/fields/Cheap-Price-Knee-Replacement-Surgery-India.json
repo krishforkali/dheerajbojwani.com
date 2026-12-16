@@ -1,0 +1,43 @@
+{
+ "patient": "Ofomata",
+ "first_name": "Ofomata",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Knee Replacement Surgery",
+ "category": "joint",
+ "h1_em": "patient from Nigeria",
+ "hero_lead": "Ofomata from Nigeria researched affordable knee replacement surgery in Delhi and read past patient stories. Watch his video and read about his hospital stay and outcome.",
+ "pull_quote": "Now I am going home very much satisfied with the treatment I received for my Surgery in India.",
+ "own_words": "I was taken care perfectly in the hospital",
+ "own_words_hl": "in the hospital",
+ "journey_hl": "Knee Care in Delhi",
+ "steps": [
+  {
+   "t": "Researched Online",
+   "d": "He searched online for affordable knee replacement surgery in Delhi."
+  },
+  {
+   "t": "Read Patient Stories",
+   "d": "He found Dr. Dheeraj Bojwani’s website and read testimonials from past patients."
+  },
+  {
+   "t": "Rapid Response",
+   "d": "He contacted Dr. Bojwani, got a rapid response, and completed formalities."
+  },
+  {
+   "t": "Surgery in Delhi",
+   "d": "His knee replacement was arranged in a nice hospital with caring staff."
+  },
+  {
+   "t": "Satisfied Return Home",
+   "d": "Very happy with the result, he returned home satisfied with his care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading orthopedic hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Knee Replacement Surgery"
+}

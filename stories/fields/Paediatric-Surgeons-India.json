@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Hussain",
+ "first_name": "Hussain",
+ "country": "Maldives",
+ "pronoun": "his",
+ "treatment": "Heart Hole Surgery",
+ "category": "heart",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Mr. Hussain was shattered to learn he had a hole in his heart and could not find adequate facilities locally. Watch his video and read how his heart surgery in India was arranged.",
+ "pull_quote": "I am very happy with the treatment I got for my surgery in the best heart surgery hospital in India.",
+ "own_words": "I was happy to see the rapid responses",
+ "own_words_hl": "the rapid responses",
+ "journey_hl": "Successful Heart Surgery",
+ "steps": [
+  {
+   "t": "Heart Diagnosis",
+   "d": "Learning he had a hole in his heart left him and his wife deeply worried."
+  },
+  {
+   "t": "Searched Locally First",
+   "d": "They looked for surgeons at home, but could not find adequate medical facilities."
+  },
+  {
+   "t": "Found Our Website",
+   "d": "Searching abroad for quality heart care, he found Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Rapid Responses",
+   "d": "He sent a query online, got rapid replies, and had his surgery arranged in India."
+  },
+  {
+   "t": "Happy With Heart Care",
+   "d": "He is very happy with the treatment and support received at the heart hospital."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading heart hospital in India"
+  }
+ ],
+ "cta_treatment": "Heart Surgery"
+}
