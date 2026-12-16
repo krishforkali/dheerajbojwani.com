@@ -1,0 +1,44 @@
+{
+ "patient": "Andrea Jenkins",
+ "first_name": "Andrea",
+ "country": "Australia",
+ "pronoun": "her",
+ "treatment": "Health Checkup & Appendix Surgery",
+ "category": "general",
+ "h1_em": "Checkup in India",
+ "hero_lead": "Andrea Jenkins from Australia came to India for a comprehensive health checkup, where thorough tests led to an urgent appendix operation. Read about her hospital care and nursing support.",
+ "photo_quote": "All procedures were carried out with care and kindness.",
+ "pull_quote": "The service on every level has exceeded my expectations.",
+ "own_words": "cannot believe the level of care",
+ "own_words_hl": "level of care",
+ "journey_hl": "Thorough Medical Care",
+ "steps": [
+  {
+   "t": "Thorough Health Tests",
+   "d": "Nurses explained every step as she went from department to department for tests."
+  },
+  {
+   "t": "Appendix Finding",
+   "d": "On Tuesday evening, a frank surgeon advised removing her appendix the next day."
+  },
+  {
+   "t": "Specialized Follow-Up Tests",
+   "d": "When a small issue appeared, staff ran specialized tests so nothing was left to chance."
+  },
+  {
+   "t": "Kind Surgical Team",
+   "d": "Before surgery on Wednesday, staff even said a prayer for her comfort."
+  },
+  {
+   "t": "Exceeded Expectations",
+   "d": "Attentive nurses and customized meals made every level of care exceed expectations."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A multi-specialty hospital in India"
+  }
+ ],
+ "cta_treatment": "Health Checkup"
+}

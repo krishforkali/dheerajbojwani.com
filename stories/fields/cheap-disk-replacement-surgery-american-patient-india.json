@@ -1,0 +1,44 @@
+{
+ "patient": "Ian Perry",
+ "first_name": "Ian",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Disk Replacement Surgery",
+ "category": "spine",
+ "h1_em": "Patient in India",
+ "hero_lead": "Ian Perry from the USA had severe back pain that disrupted his sleep before undergoing disc replacement at Apollo Hospital in India. Read how he feels active and rested again.",
+ "photo_quote": "The pain which I had in my back is no more I feel so comfortable and active.",
+ "pull_quote": "The staff of the hospital was very caring and helpful and they took perfect care of me.",
+ "own_words": "they took perfect care of me",
+ "own_words_hl": "care of me",
+ "journey_hl": "Restful Sleep and Activity",
+ "steps": [
+  {
+   "t": "Back Pain and Poor Sleep",
+   "d": "Spine pain felt like a heavy weight on his back and kept him awake at night."
+  },
+  {
+   "t": "Linked to Apollo Hospital",
+   "d": "Dr. Dheeraj Bojwani Consultants connected him with Apollo Hospital in India."
+  },
+  {
+   "t": "Disk Replacement Surgery",
+   "d": "He traveled to India and underwent disc replacement at Apollo Hospital."
+  },
+  {
+   "t": "Caring Hospital Staff",
+   "d": "Helpful, caring hospital staff looked after every detail of his stay."
+  },
+  {
+   "t": "Pain-Free and Active",
+   "d": "With his back pain gone, he sleeps well and lives an active life."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Apollo Hospital, India"
+  }
+ ],
+ "cta_treatment": "Disk Replacement Surgery"
+}

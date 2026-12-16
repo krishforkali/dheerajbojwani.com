@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Saleema",
+ "first_name": "Saleema",
+ "country": "Bangladesh",
+ "pronoun": "her",
+ "treatment": "Breast Abscess Surgery",
+ "category": "general",
+ "h1_em": "in Delhi, India",
+ "hero_lead": "Mrs. Saleema from Bangladesh suffered painful breast swelling and abscess when feeding her baby and could not find affordable surgery locally. Read about her treatment in Delhi.",
+ "photo_quote": "I am very thankful to Indian doctors who cured me with their expertise.",
+ "pull_quote": "I don’t have any health problems like before and now I can plan one more baby with such relief and peace in my mind.",
+ "own_words": "today I am so happy with the results",
+ "own_words_hl": "with the results",
+ "journey_hl": "Relief and Peace of Mind",
+ "steps": [
+  {
+   "t": "Painful Breast Abscess",
+   "d": "Swelling and infection caused severe pain, especially when feeding her baby."
+  },
+  {
+   "t": "Affordable Care Needed",
+   "d": "Unable to find affordable local surgery, she contacted Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Confidence From Replies",
+   "d": "Dr. Bojwani’s thoughtful correspondence convinced her to book surgery in Delhi."
+  },
+  {
+   "t": "Surgery in Delhi",
+   "d": "Western-trained doctors at a well-equipped Delhi hospital performed her procedure."
+  },
+  {
+   "t": "Full Peace of Mind",
+   "d": "Cured and pain-free, she is relieved and feels ready to plan another child."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading surgical hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Breast Abscess Surgery"
+}

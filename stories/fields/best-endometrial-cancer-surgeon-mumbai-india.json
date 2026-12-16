@@ -1,0 +1,44 @@
+{
+ "patient": "Ms. Alisa",
+ "first_name": "Alisa",
+ "country": "Canada",
+ "pronoun": "her",
+ "treatment": "Endometrial Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "in Mumbai, India",
+ "hero_lead": "Ms. Alisa from Canada suffered severe pelvic pain and heavy periods before traveling to Mumbai for endometrial cancer surgery. Read about her surgeon, hospital care, and recovery.",
+ "photo_quote": "My recovery become possible because of care provided by Dr. Bojwani and due to the skilled hands of the doctor who operated on me.",
+ "pull_quote": "The hospital was very affordable it was equipped with the latest technologies and had all the amenities.",
+ "own_words": "now I am feeling very comfortable",
+ "own_words_hl": "very comfortable",
+ "journey_hl": "Cancer Recovery in Mumbai",
+ "steps": [
+  {
+   "t": "Severe Pelvic Pain",
+   "d": "Heavy periods and severe pelvic pain made daily life very difficult."
+  },
+  {
+   "t": "Read About Our Team",
+   "d": "Articles on our services in Canada led her to contact Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Reviewed Surgeon Profile",
+   "d": "Dr. Bojwani discussed her case and shared the profile of a Mumbai cancer surgeon."
+  },
+  {
+   "t": "Surgery in Mumbai",
+   "d": "A patient coordinator guided her through surgery at an equipped, affordable hospital."
+  },
+  {
+   "t": "Pain-Free and Sightseeing",
+   "d": "Free from pelvic pain, she enjoyed visiting top spots around Mumbai after surgery."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Endometrial Cancer Surgery"
+}

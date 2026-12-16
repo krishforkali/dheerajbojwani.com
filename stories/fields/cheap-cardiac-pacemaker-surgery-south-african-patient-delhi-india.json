@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Palesa",
+ "first_name": "Mrs. Palesa",
+ "country": "South Africa",
+ "pronoun": "her",
+ "treatment": "Cardiac Pacemaker Surgery",
+ "category": "heart",
+ "h1_em": "in Delhi, India",
+ "hero_lead": "Mrs. Palesa from South Africa searched online for heart care and traveled to Delhi for a cardiac pacemaker procedure. Read about her quick recovery and hospital experience.",
+ "photo_quote": "After my surgery now I feel my heart to be functioning in a normal condition.",
+ "pull_quote": "There were all the amenities available which a patient may need at any point of time.",
+ "own_words": "I didn’t have any pain in my body during the surgery",
+ "own_words_hl": "during the surgery",
+ "journey_hl": "Normal Heart Function",
+ "steps": [
+  {
+   "t": "Heart Rhythm Trouble",
+   "d": "Frightening heartbeat problems made daily life difficult in South Africa."
+  },
+  {
+   "t": "Contacted Dr. Bojwani",
+   "d": "Online research led her to Dr. Dheeraj Bojwani’s consultancy in India."
+  },
+  {
+   "t": "Prompt Doctor Review",
+   "d": "Experienced cardiac doctors responded quickly and planned her surgery in Delhi."
+  },
+  {
+   "t": "Modern Delhi Hospital",
+   "d": "Operated on with modern technology, she felt no pain during the procedure."
+  },
+  {
+   "t": "Normal Heart Function",
+   "d": "With a short post-op stay, her heart is back to functioning normally."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cardiac hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Cardiac Pacemaker Surgery"
+}

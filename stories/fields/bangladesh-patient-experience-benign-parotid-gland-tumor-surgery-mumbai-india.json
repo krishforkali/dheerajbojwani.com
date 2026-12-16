@@ -1,0 +1,43 @@
+{
+ "patient": "Mrs. Daula",
+ "first_name": "Mrs. Daula’s Son",
+ "country": "Bangladesh",
+ "pronoun": "her",
+ "treatment": "Benign Parotid Gland Tumor Surgery",
+ "category": "cancer",
+ "h1_em": "in Mumbai, India",
+ "hero_lead": "Mrs. Daula from Bangladesh brought her son to Lilavati Hospital in Mumbai for benign parotid salivary gland tumor surgery. Watch her video and read about his smooth recovery.",
+ "pull_quote": "My son is fine now and doing well, and doctor told us not to worry as medications will heal the incision soon.",
+ "own_words": "My son is fine now and doing well",
+ "own_words_hl": "and doing well",
+ "journey_hl": "Her Son’s Recovery",
+ "steps": [
+  {
+   "t": "Frightening Tumor",
+   "d": "Her son was seriously ill with a benign parotid salivary gland tumor."
+  },
+  {
+   "t": "Consulted Our Team",
+   "d": "She reached out to Dheeraj Bojwani Group to arrange treatment in Mumbai."
+  },
+  {
+   "t": "Private Hospital Suite",
+   "d": "At Lilavati Hospital in Mumbai, they stayed in a clean, well-stocked private room."
+  },
+  {
+   "t": "Successful Tumor Removal",
+   "d": "Surgeons removed the tumor under general anesthesia with careful post-op nursing."
+  },
+  {
+   "t": "Recovering Well",
+   "d": "After drain and stitch removal, her son recovered well and is leading a healthy life."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Lilavati Hospital, Mumbai (for her son)"
+  }
+ ],
+ "cta_treatment": "Parotid Gland Tumor Surgery"
+}

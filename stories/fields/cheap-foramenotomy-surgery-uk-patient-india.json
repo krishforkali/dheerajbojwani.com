@@ -1,0 +1,49 @@
+{
+ "patient": "A UK Patient",
+ "first_name": "A UK Patient",
+ "country": "UK",
+ "pronoun": "their",
+ "treatment": "Laminotomy & Foramenotomy Surgery",
+ "category": "spine",
+ "h1_em": "Patient in India",
+ "hero_lead": "Facing an 18-month wait for spine surgery in the UK, this patient flew to India for laminotomy and foramenotomy within 19 days of first contact. Read about their hospital stay and physiotherapy.",
+ "photo_quote": "I have immensely enjoyed my stay; the surgery was performed with instant success & all kindness and care shown by the staff & nursing team.",
+ "pull_quote": "Physiotherapy won my confidence and eventually had me walking unaided before discharge.",
+ "own_words": "walking unaided before discharge",
+ "own_words_hl": "before discharge",
+ "journey_hl": "Walking Tall Again",
+ "steps": [
+  {
+   "t": "18-Month UK Wait",
+   "d": "Facing 13–16 weeks for a consult and 18 months for surgery, they looked abroad."
+  },
+  {
+   "t": "Surgery in 19 Days",
+   "d": "Just 19 days after first contact, they underwent surgery in India."
+  },
+  {
+   "t": "Instant Pain Relief",
+   "d": "Laminotomy and foramenotomy succeeded, leaving them pain-free right away."
+  },
+  {
+   "t": "Walking Unaided",
+   "d": "Supportive physiotherapy helped them walk unaided before hospital discharge."
+  },
+  {
+   "t": "Clean Hotel Recovery",
+   "d": "A clean hotel, thoughtful dietician, and kind staff completed their recovery."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Laminotomy and foramenotomy in India"
+  }
+ ],
+ "cta_treatment": "Foramenotomy Surgery",
+ "sign": {
+  "closing": "Thank You",
+  "name": "A UK Patient",
+  "place": "UK"
+ }
+}

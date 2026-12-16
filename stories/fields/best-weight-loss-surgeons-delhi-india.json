@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Angel",
+ "first_name": "Angel",
+ "country": "Hong Kong",
+ "pronoun": "his",
+ "treatment": "Weight Loss Surgery",
+ "category": "obesity",
+ "h1_em": "in Delhi, India",
+ "hero_lead": "Mr. Angel from Hong Kong faced long waiting lists and high medical fees after medications and exercise failed to control his weight. Read about his surgery in Delhi.",
+ "photo_quote": "The surgeon was very nice and helping.",
+ "pull_quote": "I am very happy with the treatment I got for my surgery with the best weight loss surgeon in Delhi India .",
+ "own_words": "The hospital was very nice and beautiful",
+ "own_words_hl": "and beautiful",
+ "journey_hl": "Weight Loss Care in Delhi",
+ "steps": [
+  {
+   "t": "Tried Diet and Medicines",
+   "d": "Medications and exercises did not help, so his GP suggested weight loss surgery."
+  },
+  {
+   "t": "Wait Lists at Home",
+   "d": "Long waiting lists and high charges kept him from having surgery in Hong Kong."
+  },
+  {
+   "t": "A Friend Suggested India",
+   "d": "A close friend told him about medical tourism in India, and he compared providers."
+  },
+  {
+   "t": "Rapid Quote From Delhi",
+   "d": "Rapid responses and reasonable quotes led him to book with Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Helpful Delhi Team",
+   "d": "In Delhi, a helpful surgeon and caring staff made him very happy with his care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading bariatric hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Weight Loss Surgery"
+}

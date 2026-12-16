@@ -1,0 +1,44 @@
+{
+ "patient": "Ms. Judy",
+ "first_name": "Judy",
+ "country": "Kenya",
+ "pronoun": "her",
+ "treatment": "Dental Implants Surgery",
+ "category": "dental",
+ "h1_em": "in Goa, India",
+ "hero_lead": "Ms. Judy from Kenya suffered dental pain that disrupted eating and sleeping, while local fees were too high. Read how a friend’s referral led her to India for dental implants.",
+ "photo_quote": "Now after the surgery I have reprieved from the terrible pain I had.",
+ "pull_quote": "I am now able to eat tasty and good food and am having a sound sleep at night.",
+ "own_words": "am having a sound sleep at night",
+ "own_words_hl": "sleep at night",
+ "journey_hl": "Pain-Free Eating and Sleep",
+ "steps": [
+  {
+   "t": "Pain Eating and Sleeping",
+   "d": "Dental pain made eating and sleeping difficult, and local fees were shocking."
+  },
+  {
+   "t": "Friend’s Recommendation",
+   "d": "A friend whose wife had spine surgery in India recommended our team."
+  },
+  {
+   "t": "Encouraging Quotes",
+   "d": "She inquired online and was pleased by the affordable dental implant quotes."
+  },
+  {
+   "t": "Dental Implants in India",
+   "d": "She traveled to India and underwent dental implant surgery with top care."
+  },
+  {
+   "t": "Eating and Sleeping Well",
+   "d": "Free from terrible pain, she now enjoys tasty food and sleeps soundly."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading dental clinic in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Dental Implants Surgery"
+}

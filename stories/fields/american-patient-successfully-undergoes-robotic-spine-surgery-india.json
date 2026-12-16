@@ -1,0 +1,44 @@
+{
+ "patient": "Daniel Jones",
+ "first_name": "Daniel",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Robotic Spine Surgery",
+ "category": "spine",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Daniel Jones, 37, from the USA suffered from a herniated spine disc and sought robotic spine surgery for higher accuracy. Read how Dr. S K Rajan treated him at Artemis Hospital Gurgaon.",
+ "photo_quote": "The surgery was a success, and Daniel experienced immediate relief from the pain and discomfort that had plagued him for so long.",
+ "pull_quote": "He noticed a significant improvement in his quality of life, with the pain and limitations greatly reduced.",
+ "own_words": "Daniel experienced immediate relief",
+ "own_words_hl": "immediate relief",
+ "journey_hl": "Robotic Spine Relief",
+ "steps": [
+  {
+   "t": "Herniated Disc Pain",
+   "d": "Debilitating herniated disc pain led him to research robotic spine surgery."
+  },
+  {
+   "t": "Consulted Dr. S K Rajan",
+   "d": "A case manager shared his imaging with Dr. S K Rajan, who recommended robotic surgery."
+  },
+  {
+   "t": "Pre-Op Tests in Gurgaon",
+   "d": "At Artemis Hospital Gurgaon, he completed blood work, MRI scans, and evaluations."
+  },
+  {
+   "t": "3D Robotic Procedure",
+   "d": "Dr. Rajan used 3D robotic guidance to remove the herniated disc portion."
+  },
+  {
+   "t": "Immediate Pain Relief",
+   "d": "He felt immediate relief and resumed normal activities back in the USA."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Artemis Hospital, Gurgaon (Dr. S K Rajan)"
+  }
+ ],
+ "cta_treatment": "Robotic Spine Surgery"
+}

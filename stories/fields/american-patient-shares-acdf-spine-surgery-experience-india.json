@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Susan Miller",
+ "first_name": "Susan",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "ACDF Spine Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Susan Miller, a 40-year-old marketing professional from Chicago, faced months of waiting and high costs for ACDF surgery. Read how she regained pain-free mobility in India.",
+ "photo_quote": "To her absolute amazement, the crushing nerve pain was completely gone.",
+ "pull_quote": "Today, Susan is back in Chicago, completely pain-free, with full mobility restored.",
+ "own_words": "the crushing nerve pain was completely gone",
+ "own_words_hl": "completely gone",
+ "journey_hl": "Pain-Free Mobility",
+ "steps": [
+  {
+   "t": "Radiating Neck Pain",
+   "d": "An MRI showed severe cervical disc degeneration requiring ACDF spine surgery."
+  },
+  {
+   "t": "US Costs and Delays",
+   "d": "Astronomical costs and a months-long wait led her to research India."
+  },
+  {
+   "t": "24-Hour Case Review",
+   "d": "A case manager replied within 24 hours and shared transparent surgical estimates."
+  },
+  {
+   "t": "Precision ACDF Surgery",
+   "d": "An internationally trained spine surgeon removed the damaged disc and stabilized it."
+  },
+  {
+   "t": "Back in Chicago Pain-Free",
+   "d": "Her nerve pain vanished on waking, and she returned home with full mobility."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Anterior Cervical Discectomy and Fusion (ACDF) in India"
+  }
+ ],
+ "cta_treatment": "ACDF Spine Surgery"
+}

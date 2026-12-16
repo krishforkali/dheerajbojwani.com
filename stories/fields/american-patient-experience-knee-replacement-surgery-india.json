@@ -1,0 +1,44 @@
+{
+ "patient": "Willams",
+ "first_name": "Willams",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Knee Replacement Surgery",
+ "category": "joint",
+ "h1_em": "Surgery in India",
+ "hero_lead": "After waiting two years for knee surgery, Willams was referred to Dr. Dheeraj Bojwani at age 54 for an Oxinium total knee replacement. Read how quickly he walked without support.",
+ "photo_quote": "To be relieved of the pain has enormously improved my life.",
+ "pull_quote": "Since then I have returned to full activity and is essentially unrestricted.",
+ "own_words": "walking comfortably without any support or sticks",
+ "own_words_hl": "support or sticks",
+ "journey_hl": "Unrestricted Mobility",
+ "steps": [
+  {
+   "t": "Two-Year Wait",
+   "d": "Osteoarthritis in both knees limited his work during a two-year wait for surgery."
+  },
+  {
+   "t": "Referred to Dr. Bojwani",
+   "d": "His family physician referred him to Dr. Dheeraj Bojwani in India."
+  },
+  {
+   "t": "Oxinium Knee Implant",
+   "d": "Because he was 54, Dr. Bojwani arranged a durable cemented Oxinium knee implant."
+  },
+  {
+   "t": "Walking on Day Two",
+   "d": "He walked on the second post-op day and was discharged after one week."
+  },
+  {
+   "t": "Full Activity Returned",
+   "d": "Six weeks later he had 0–125 degree motion, no pain, and returned to full activity."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Cemented Oxinium total knee replacement in India"
+  }
+ ],
+ "cta_treatment": "Knee Replacement Surgery"
+}

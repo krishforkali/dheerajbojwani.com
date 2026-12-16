@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Ernest Parson",
+ "first_name": "Ernest",
+ "country": "Canada",
+ "pronoun": "his",
+ "treatment": "Spine Surgery",
+ "category": "spine",
+ "h1_em": "Expert Spine Surgeon",
+ "hero_lead": "Mr. Ernest Parson from Canada was mostly bedbound after a trekking back injury until his attendant Jacob contacted our team. Watch his video and read about his 5-hour surgery at Saifee Hospital.",
+ "pull_quote": "It was a long surgery of 5 hours but when the doctors announced afterwards that it was a complete success with no complications involved, Mr. Ernest was really beaming with happiness even in that hospital bed.",
+ "own_words": "it was a complete success with no complications",
+ "own_words_hl": "with no complications",
+ "journey_hl": "Active Life Again",
+ "steps": [
+  {
+   "t": "Trekking Back Injury",
+   "d": "A trekking injury left him largely bedbound despite over a year of therapies."
+  },
+  {
+   "t": "Connected to Saifee Hospital",
+   "d": "Jacob contacted our team, who connected them with Saifee Hospital in Mumbai."
+  },
+  {
+   "t": "Pre-Op Risk Assessment",
+   "d": "After reviewing his reports in India, Dr. Arvind Kulkarni ran pre-surgery tests."
+  },
+  {
+   "t": "Five-Hour Spine Surgery",
+   "d": "Dr. Kulkarni completed the five-hour spine operation with no complications."
+  },
+  {
+   "t": "Back to Active Days",
+   "d": "With clear recovery guidance, Ernest returned to active outdoor life again."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Saifee Hospital, Mumbai (Dr. Arvind Kulkarni)"
+  }
+ ],
+ "cta_treatment": "Spine Surgery"
+}

@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. John",
+ "first_name": "John",
+ "country": "Kenya",
+ "pronoun": "his",
+ "treatment": "Rectal Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "in Delhi, India",
+ "hero_lead": "Mr. John from Kenya was stunned to learn he had rectal cancer and could not find a suitable surgeon locally. Read about his surgery and recovery in Delhi, India.",
+ "photo_quote": "I got complete care and a comfortable surgical hospitalization during my Rectal Cancer Surgery at Delhi in India.",
+ "pull_quote": "After my surgery I am feeling very comfortable and I don’t have any rectal problems.",
+ "own_words": "the staff was really very caring",
+ "own_words_hl": "very caring",
+ "journey_hl": "Relief From Rectal Cancer",
+ "steps": [
+  {
+   "t": "Painful Symptoms",
+   "d": "Weight loss, vomiting, constipation, and blood in stool led him to seek a checkup."
+  },
+  {
+   "t": "Rectal Cancer Diagnosis",
+   "d": "A local doctor diagnosed rectal cancer, and he struggled to find a surgeon nearby."
+  },
+  {
+   "t": "Referred to Our Team",
+   "d": "An online consultant referred him to Dr. Dheeraj Bojwani’s website."
+  },
+  {
+   "t": "Surgery in Delhi",
+   "d": "He underwent surgery at a reputed cancer hospital in Delhi with caring staff."
+  },
+  {
+   "t": "Symptom-Free Recovery",
+   "d": "His symptoms are gone, and he is grateful for the post-surgery care he received."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer surgery hospital in Delhi, India"
+  }
+ ],
+ "cta_treatment": "Rectal Cancer Surgery"
+}

@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Ibako",
+ "first_name": "His Sister",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Cardiomyopathy Pacemaker Surgery",
+ "category": "heart",
+ "h1_em": "Surgery in Kolkata",
+ "hero_lead": "Mr. Ibako from Nigeria brought his sister to Kolkata after her cardiologist advised a pacemaker for cardiomyopathy. Read how her procedure and two-day hospital stay went.",
+ "photo_quote": "After Cardiomyopathy surgery in Kolkata my sister was completely alright.",
+ "pull_quote": "Everyone from the doctors, the nurses the hospital staff everyone played a very important role in giving my sister’s health back again",
+ "own_words": "my sister was completely alright",
+ "own_words_hl": "completely alright",
+ "journey_hl": "Restored Heart Health",
+ "steps": [
+  {
+   "t": "Cardiomyopathy Diagnosis",
+   "d": "Breathlessness and fatigue led a Nigerian cardiologist to advise a pacemaker."
+  },
+  {
+   "t": "Referred to India",
+   "d": "Her doctor suggested Dheeraj Bojwani Group, who arranged everything in Kolkata."
+  },
+  {
+   "t": "Specialist Checkup",
+   "d": "On arrival in Kolkata, a cardiac specialist confirmed the pacemaker plan."
+  },
+  {
+   "t": "Two-Hour Implant",
+   "d": "The next day, she received a pacemaker under local anesthesia in two hours."
+  },
+  {
+   "t": "Discharged After Two Days",
+   "d": "Observed for two days, she recovered fully and returned home healthy."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his sister in Kolkata"
+  }
+ ],
+ "cta_treatment": "Cardiomyopathy Surgery"
+}

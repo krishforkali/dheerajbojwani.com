@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Monique",
+ "first_name": "Monique",
+ "country": "South Africa",
+ "pronoun": "her",
+ "treatment": "Hepatocellular Carcinoma Surgery",
+ "category": "cancer",
+ "h1_em": "in Mumbai, India",
+ "hero_lead": "Mrs. Monique from South Africa faced high local surgical costs after being diagnosed with hepatocellular carcinoma. Read about her 24/7 care and recovery in Mumbai, India.",
+ "photo_quote": "I am feeling so comfortable after the surgery and my family is also overjoyed.",
+ "pull_quote": "The medical hospital at Mumbai had the best staff of trained doctors and nurses all of them were quite friendly and fluent at spoken English.",
+ "own_words": "I have got the best possible results",
+ "own_words_hl": "possible results",
+ "journey_hl": "Liver Cancer Recovery",
+ "steps": [
+  {
+   "t": "Carcinoma Diagnosis",
+   "d": "Abdominal pain, fever, and weight loss led to a hepatocellular carcinoma diagnosis."
+  },
+  {
+   "t": "High Costs at Home",
+   "d": "Top surgeons in South Africa were very costly, so she contacted Dr. Bojwani."
+  },
+  {
+   "t": "Quick Admission in Mumbai",
+   "d": "Our medical team arranged quick hospitalization with a liver cancer surgeon."
+  },
+  {
+   "t": "24/7 English-Speaking Care",
+   "d": "Friendly, fluent English-speaking doctors and nurses cared for her around the clock."
+  },
+  {
+   "t": "Symptoms Resolved",
+   "d": "Her symptoms disappeared, she saved significantly, and her family is overjoyed."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cancer hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Hepatocellular Carcinoma Surgery"
+}

@@ -1,0 +1,44 @@
+{
+ "patient": "Ms. Lucy",
+ "first_name": "Lucy",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Atrial Myxoma Surgery",
+ "category": "heart",
+ "h1_em": "in Chennai, India",
+ "hero_lead": "Ms. Lucy from Nigeria discovered a large left atrial tumor during a routine exam and could not find local surgical care. Read how her atrial myxoma surgery in Chennai restored her health.",
+ "photo_quote": "To get my Atrial Myxoma Surgery in Chennai-India proved heaven to me.",
+ "pull_quote": "After couple of weeks I returned to my normal daily activities.",
+ "own_words": "I still feel blessed to be amongst the living",
+ "own_words_hl": "amongst the living",
+ "journey_hl": "Heart Tumor Recovery",
+ "steps": [
+  {
+   "t": "Unexpected Diagnosis",
+   "d": "After fatigue and breathlessness, an echocardiogram revealed a left atrial tumor."
+  },
+  {
+   "t": "Friends Suggested India",
+   "d": "Unable to get surgery in Nigeria, friends encouraged her to try India."
+  },
+  {
+   "t": "Opinion Within Two Days",
+   "d": "After sending her reports, she got doctor opinions and chose Chennai."
+  },
+  {
+   "t": "Tumor Removed in Chennai",
+   "d": "Three days after arrival, cardiac surgeons removed the benign egg-sized mass."
+  },
+  {
+   "t": "Back to Normal Life",
+   "d": "Discharged after five days, she returned to daily activities within two weeks."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cardiac hospital in Chennai, India"
+  }
+ ],
+ "cta_treatment": "Atrial Myxoma Surgery"
+}

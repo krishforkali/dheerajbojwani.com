@@ -1,0 +1,43 @@
+{
+ "patient": "Mr. Jeff Nwaeke",
+ "first_name": "His Father",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Prostate Carcinoma Surgery",
+ "category": "cancer",
+ "h1_em": "after the surgery",
+ "hero_lead": "Mr. Jeff Nwaeke from Nigeria arranged minimally invasive prostate cancer surgery in India for his 57-year-old father. Watch his video and read how quickly his father recovered without pain.",
+ "pull_quote": "Since surgery, my father had clearer urine and his mood and comfort have been excellent.",
+ "own_words": "his mood and comfort have been excellent",
+ "own_words_hl": "have been excellent",
+ "journey_hl": "a Pain-Free Recovery",
+ "steps": [
+  {
+   "t": "Prostate Biopsy Finding",
+   "d": "After his father’s PSA rose to 4.2, a biopsy confirmed prostate carcinoma."
+  },
+  {
+   "t": "Colleague’s Experience",
+   "d": "A colleague who had quick, painless prostate surgery in India inspired him."
+  },
+  {
+   "t": "Booked After Calling",
+   "d": "Speaking with our executive convinced Jeff, and he booked flights right away."
+  },
+  {
+   "t": "Minimally Invasive Surgery",
+   "d": "Experienced cancer surgeons operated with minimal blood loss and no pain."
+  },
+  {
+   "t": "Up and Walking Hours Later",
+   "d": "His father had strong energy hours after surgery and clearer urine afterward."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his father"
+  }
+ ],
+ "cta_treatment": "Prostate Carcinoma Surgery"
+}
