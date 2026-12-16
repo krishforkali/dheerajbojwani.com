@@ -757,3 +757,9 @@ html body .ps-scount{min-width:92px;text-align:center;font-size:14px;font-weight
 html body .ps-allRow{margin:26px 0 0;text-align:center}
 @media(max-width:900px){html body .ps-track>.ps-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:640px){html body .ps-track{gap:14px}html body .ps-track>.ps-card{flex-basis:100%}}
+html body .ps-allRow{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+html body .ps-ico{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;box-shadow:0 8px 18px rgba(18,59,93,.2);transition:transform .15s}
+html body .ps-ico:hover{transform:translateY(-2px) scale(1.05)}
+html body .ps-ico svg{width:24px;height:24px}
+html body .ps-icoWa{background:#25D366}
+html body .ps-icoTel{background:#123B5D;color:#F5C518}
