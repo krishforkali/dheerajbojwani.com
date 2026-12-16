@@ -798,4 +798,3 @@ html body .ps-sign p b::after{content:","}
 html body .ps-sign p span{font-size:15px}
 html body .ps-endHead h2{white-space:nowrap}
 @media(max-width:700px){html body .ps-endHead h2{white-space:normal}}
-html body .ps-endHead .ps-sign{margin:0 0 18px;padding-top:0;border-top:0}
