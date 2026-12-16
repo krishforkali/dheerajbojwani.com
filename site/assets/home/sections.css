@@ -763,3 +763,17 @@ html body .ps-ico:hover{transform:translateY(-2px) scale(1.05)}
 html body .ps-ico svg{width:24px;height:24px}
 html body .ps-icoWa{background:#25D366}
 html body .ps-icoTel{background:#123B5D;color:#F5C518}
+
+/* story slider v2: arrows at the card edges, no clipped shadow, See all at bottom right */
+html body .ps-slider{position:relative}
+html body .ps-track{padding:8px 22px 46px;margin:-8px -22px -30px;scroll-padding-left:22px}
+html body .ps-track>.ps-card{flex-basis:calc((100% - 44px)/3)}
+html body .ps-sctl{display:contents}
+html body .ps-scount{display:none}
+html body .ps-sctl button{position:absolute;top:36%;z-index:3;width:46px;height:46px;margin:0;box-shadow:0 8px 20px rgba(18,59,93,.35)}
+html body .ps-sprev{left:-23px}
+html body .ps-snext{right:-23px}
+html body .ps-allRow{justify-content:flex-end;margin-top:6px}
+@media(max-width:900px){html body .ps-track>.ps-card{flex-basis:calc((100% - 22px)/2)}}
+@media(max-width:640px){html body .ps-track{padding:8px 6px 46px;margin:-8px -6px -30px;scroll-padding-left:6px}html body .ps-track>.ps-card{flex-basis:100%}html body .ps-sctl button{width:40px;height:40px;top:26%}html body .ps-sprev{left:2px}html body .ps-snext{right:2px}html body .ps-allRow{justify-content:center}}
+html body .sf-cta{border-top:0}
