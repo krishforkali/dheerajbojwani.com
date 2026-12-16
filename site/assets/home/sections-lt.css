@@ -830,3 +830,5 @@ html body .ps-mGrid>.ps-backs{margin:-22px 0 0;text-align:right}
 html body .ps-endLead{margin-top:24px;padding-top:0;border-top:0}
 html body .ps-letter .ps-endLead{margin-top:24px;padding-top:0;border-top:0}
 @media(max-width:560px){html body .ps-signQ{flex-direction:row;align-items:center;gap:16px}html body .ps-signQ>img{width:96px;height:96px;border-radius:18px}html body .ps-signQ h2{font-size:20px;margin-bottom:10px}html body .ps-signQ p span{font-size:13.5px}html body .ps-signQ p b{font-size:16.5px}}
+@media(min-width:961px){html body .ps-signQ{gap:32px}html body .ps-signQ>img{width:140px;height:140px}html body .ps-signQ h2{white-space:nowrap;font-size:clamp(20px,1.75vw,25px)}}
+@media(min-width:961px) and (max-width:1099px){html body .ps-signQ h2{white-space:normal;font-size:24px}}
