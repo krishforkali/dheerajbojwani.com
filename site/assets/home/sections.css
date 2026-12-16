@@ -785,3 +785,7 @@ html body .sf-phones li a.sf-wg:hover{color:#fff}
 html body .sf-phones li a.sf-wg:hover svg{color:#fff}
 @media(max-width:599px){html body .sf-phones li:has(.sf-wg) span{flex:1 1 calc(100% - 34px);padding-left:0;margin-bottom:0}html body .sf-phones li:has(.sf-wg){align-items:center}}
 @media(max-width:599px){html body .sf-phones li>svg{display:block;flex:none;width:18px;height:18px;color:#F5C518}html body .sf-phones li:has(.sf-wg) span{flex:1 1 calc(100% - 64px)}}
+
+/* See all patient testimonials: solid navy button */
+html body .ps-all{background:#123B5D;border-color:#123B5D;color:#fff;box-shadow:0 8px 18px rgba(18,59,93,.22)}
+html body .ps-all:hover{background:#1B5382;border-color:#1B5382;color:#fff}
