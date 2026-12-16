@@ -1,0 +1,27 @@
+{
+  "patient": "Adele",
+  "first_name": "Adele",
+  "country": "Germany",
+  "pronoun": "his",
+  "treatment": "Aortic Regurgitation Surgery",
+  "category": "heart",
+  "h1_em": "Goa in India",
+  "hero_lead": "Uninsured when severe chest pain and fatigue struck, Adele travelled from Germany to Goa in India on his doctor’s advice for affordable aortic regurgitation surgery.",
+  "photo_quote": "Thank you very much for giving me new life!",
+  "pull_quote": "I was feeling very confident and nice after my Aortic regurgitation surgery at Goa in India.",
+  "own_words": "Thank you very much for giving me new life",
+  "own_words_hl": "new life",
+  "journey_hl": "Adele’s heart journey",
+  "steps": [
+    {"t": "Sudden Chest Pain", "d": "Waking with severe chest pain and weakness, Adele received shocking heart test results at home."},
+    {"t": "Finding an Uninsured Path", "d": "With surgery costs out of reach locally, his family doctor advised him to travel to Goa, India."},
+    {"t": "Speaking with Past Patients", "d": "He contacted Dheeraj Bojwani Consultants, spoke with former patients, and got clear answers from Dr. Bojwani."},
+    {"t": "Heart Surgery in Goa", "d": "Adele underwent aortic regurgitation surgery at a fraction of Western prices with modern hospital care."},
+    {"t": "A New Lease on Life", "d": "Feeling confident and well after surgery, he praised the surgeon, staff, and consultancy team."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Goa, India"},
+    {"label": "Hospital", "value": "Cardiac Surgery Hospital, Goa"}
+  ],
+  "cta_treatment": "aortic regurgitation surgery"
+}

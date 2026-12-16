@@ -1,0 +1,28 @@
+{
+  "patient": "Mrs. Idris",
+  "first_name": "Idris",
+  "country": "Ethiopia",
+  "pronoun": "her",
+  "treatment": "Pancreatic Cyst Surgery",
+  "category": "general",
+  "h1_em": "Patient in India",
+  "hero_lead": "Kept awake at night by severe back and abdominal pain from a pancreatic cyst, Mrs. Idris travelled from Ethiopia to India for affordable surgery and returned to active, pain-free living.",
+  "photo_quote": "After my Pancreatic Cyst Surgery in India I am feeling very comfortable and active and my back is also not paining.",
+  "pull_quote": "The medical staff of the Indian surgery hospital was really wonderful and took great care of me.",
+  "own_words": "feeling very comfortable and active",
+  "own_words_hl": "comfortable and active",
+  "journey_hl": "Idris’s recovery in India",
+  "steps": [
+    {"t": "Sleepless Back Pain", "d": "Abdominal pain, weakness, and severe nighttime back pain led to a pancreatic cyst diagnosis."},
+    {"t": "Finding an Affordable Option", "d": "Unable to afford western fees, she heard about India’s care and emailed Dheeraj Bojwani Consultants."},
+    {"t": "Fast Enquiry & Travel", "d": "A swift, reassuring response helped her finalize her surgical plan and fly to India."},
+    {"t": "Pancreatic Cyst Surgery", "d": "A skilled surgeon operated in a clean, airy hospital where nurses looked after every need."},
+    {"t": "Daily Visits & Pain Relief", "d": "Consultants checked on her daily, and Mrs. Idris left active, comfortable, and free of back pain."}
+  ],
+  "glance": [
+    {"label": "Hospital", "value": "Specialty Surgical Hospital, India"},
+    {"label": "Support", "value": "Daily consultant check-ins"}
+  ],
+  "sign": {"closing": "Thank You", "name": "Mrs. Idris", "place": "Ethiopia"},
+  "cta_treatment": "pancreatic cyst surgery"
+}

@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Okino Moses",
+  "first_name": "Okino Moses",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Spinal Stenosis Surgery",
+  "category": "spine",
+  "h1_em": "Mumbai, India",
+  "hero_lead": "Unable to work due to severe back pain and discouraged by high fees and long waits at home, Mr. Okino Moses travelled from Nigeria to Mumbai for spinal stenosis surgery.",
+  "photo_quote": "the medical staff of the hospital in which I was admitted was very caring.",
+  "pull_quote": "after I went there and had my surgery done I was really satisfied with the results",
+  "own_words": "really satisfied with the results",
+  "own_words_hl": "the results",
+  "journey_hl": "Okino’s Mumbai care",
+  "steps": [
+    {"t": "Debilitating Back Pain", "d": "Severe back pain stopped Mr. Okino Moses from working while local fees and wait times felt daunting."},
+    {"t": "Direct Call from Dr. Bojwani", "d": "After sending an online query, Dr. Bojwani phoned him to explain spinal stenosis care and costs."},
+    {"t": "Prompt Mumbai Reception", "d": "Upon landing in India, a relations officer greeted him and escorted him straight to the hospital."},
+    {"t": "Spinal Stenosis Surgery", "d": "Despite pre-op worries, caring hospital staff and skilled doctors delivered dependable surgical care."},
+    {"t": "Satisfied Outcome", "d": "Relieved by his outcome in Mumbai, Okino happily recommends Dr. Bojwani to others seeking surgery."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Support", "value": "Airport pick-up & hospital care"}
+  ],
+  "cta_treatment": "spinal stenosis surgery"
+}

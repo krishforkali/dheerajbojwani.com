@@ -1,0 +1,28 @@
+{
+  "patient": "Ms. Raelynn",
+  "first_name": "Raelynn",
+  "country": "USA",
+  "pronoun": "her",
+  "treatment": "Gastric Band Surgery",
+  "category": "obesity",
+  "h1_em": "Delhi, India",
+  "hero_lead": "Troubled by knee and back pain that left her barely able to walk a few yards, Ms. Raelynn travelled from the USA to Delhi for gastric band surgery and regained an active life.",
+  "photo_quote": "now after the surgery I am feeling so comfortable and active.",
+  "pull_quote": "I want to thank the doctor for giving me the good times of my life back",
+  "own_words": "feeling so comfortable and active",
+  "own_words_hl": "comfortable and active",
+  "journey_hl": "Raelynn’s Delhi journey",
+  "steps": [
+    {"t": "Limited by Pain & Weight", "d": "Severe back and knee pain left Raelynn fatigued and unable to walk more than a few yards."},
+    {"t": "Friend’s Suggestion", "d": "A friend emailed about India’s medical care, and online quotes in Delhi convinced her to enquire."},
+    {"t": "Supportive Hospital Team", "d": "Though nervous before surgery, caring staff and clean, peaceful hospital rooms put her at ease."},
+    {"t": "Gastric Band in Delhi", "d": "Doctors in Delhi completed her gastric band procedure smoothly with attentive post-op care."},
+    {"t": "Sightseeing & New Energy", "d": "Comfortable and active again, she visited India Gate, Qutub Minar, and gardens before flying home."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Post-Op Visits", "value": "India Gate, Qutub Minar & museums"}
+  ],
+  "sign": {"closing": "Thank You", "name": "Ms. Raelynn", "place": "USA"},
+  "cta_treatment": "gastric band surgery"
+}

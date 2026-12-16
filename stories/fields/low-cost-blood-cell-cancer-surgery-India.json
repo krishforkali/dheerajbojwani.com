@@ -1,0 +1,26 @@
+{
+  "patient": "Mrs. Caroline Johnson",
+  "first_name": "Caroline",
+  "country": "Nigeria",
+  "pronoun": "her",
+  "treatment": "Blood Cell Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "Nigerian patient",
+  "hero_lead": "Seeking advanced oncology care unavailable locally in Nigeria, Mrs. Caroline Johnson travelled to Mumbai for blood cell cancer surgery after careful research and guidance.",
+  "pull_quote": "Hospitalization facilities provided to me were remarkable and Dr. Dheeraj Bojwani was kind enough to visit me at the service apartment.",
+  "own_words": "Doctors were extremely knowledgeable",
+  "own_words_hl": "knowledgeable",
+  "journey_hl": "Caroline’s Mumbai care",
+  "steps": [
+    {"t": "Looking Beyond Nigeria", "d": "Lacking advanced facilities locally, Caroline looked into affordable cancer treatment in India."},
+    {"t": "Overcoming Doubts", "d": "Email exchanges and phone calls with Dr. Dheeraj Bojwani eased her scepticism and built confidence."},
+    {"t": "Thorough Pre-Op Guidance", "d": "Knowledgeable doctors in Mumbai explained every step of her blood cell cancer procedure."},
+    {"t": "Remarkable Hospital Care", "d": "She received attentive inpatient care in Mumbai alongside personal support throughout recovery."},
+    {"t": "Enjoying Her Stay", "d": "Dr. Bojwani visited her at the service apartment, and she left deeply happy with her trip and treatment."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Stay", "value": "Hospital & service apartment"}
+  ],
+  "cta_treatment": "blood cancer treatment"
+}

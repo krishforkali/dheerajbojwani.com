@@ -1,0 +1,26 @@
+{
+  "patient": "Mrs. Johnson",
+  "first_name": "Johnson",
+  "country": "USA",
+  "pronoun": "her",
+  "treatment": "Lower Body Lift Surgery",
+  "category": "cosmetic",
+  "h1_em": "success of the surgery",
+  "hero_lead": "After losing over 120 lbs and being quoted triple the cost at home, Mrs. Johnson travelled from the USA with her husband for a three-week lower body lift (torsoplasty) in India.",
+  "pull_quote": "both I and my husband were totally blown away by how fabulous arrangements were done by our medical consultant",
+  "own_words": "I was given the best treatment",
+  "own_words_hl": "best treatment",
+  "journey_hl": "Johnson’s body lift",
+  "steps": [
+    {"t": "Excess Skin After 120-lb Loss", "d": "Losing over 120 lbs left Mrs. Johnson with distracting loose skin across her back, belly, and thighs."},
+    {"t": "Comparing 50 Estimates", "d": "US quotes were triple India’s cost and stretched over a year; she chose Dr. Dheeraj Bojwani Group."},
+    {"t": "Fabulous Airport Welcome", "d": "She and her husband were impressed from day one by the team’s seamless travel arrangements."},
+    {"t": "Four-to-Six Hour Torsoplasty", "d": "Under a board-certified MD anesthesiologist, surgeons tightened abdominal muscles and lifted contours."},
+    {"t": "Supported Three-Week Recovery", "d": "A three-day pain pump and compression garments helped her heal rapidly and safely."}
+  ],
+  "glance": [
+    {"label": "Procedure", "value": "Torsoplasty (4–6 hours)"},
+    {"label": "Stay", "value": "3 weeks with compression care"}
+  ],
+  "cta_treatment": "lower body lift surgery"
+}

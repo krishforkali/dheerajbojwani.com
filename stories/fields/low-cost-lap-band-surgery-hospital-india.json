@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Bender",
+  "first_name": "Bender",
+  "country": "New Zealand",
+  "pronoun": "his",
+  "treatment": "Lap Band Surgery",
+  "category": "obesity",
+  "h1_em": "patient in India",
+  "hero_lead": "Held back by knee and back pain from excess weight, Mr. Bender travelled from New Zealand to Delhi for lap band surgery, returning to an active life and exploring India’s gardens and heritage.",
+  "photo_quote": "now after the surgery I am feeling so comfortable and active.",
+  "pull_quote": "I want to thank the doctor for giving me the good times of my life back",
+  "own_words": "feeling so comfortable and active",
+  "own_words_hl": "comfortable and active",
+  "journey_hl": "Bender’s India journey",
+  "steps": [
+    {"t": "Struggling with Mobility", "d": "Back and knee pain left Mr. Bender exhausted and unable to sit, stand, or walk more than a few yards."},
+    {"t": "Exploring Options Abroad", "d": "Prompted by a friend’s email, he researched Indian quotes and chose Dheeraj Bojwani Consultants."},
+    {"t": "Calming Pre-Op Fears", "d": "Clean rooms, peaceful surroundings, and reassuring nurses helped overcome his anxiety in Delhi."},
+    {"t": "Lap Band Procedure", "d": "His surgeon performed the lap band procedure safely at a fraction of western surgery expenses."},
+    {"t": "Touring & Feeling Active", "d": "Now doing work himself, Bender visited gardens, museums, temples, and churches before flying home."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Hospital", "value": "Obesity Surgery Hospital, Delhi"}
+  ],
+  "cta_treatment": "lap band surgery"
+}

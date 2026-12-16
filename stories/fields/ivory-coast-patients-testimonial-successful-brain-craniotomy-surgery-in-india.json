@@ -1,0 +1,44 @@
+{
+ "patient": "Tanoh Marie Charlotte",
+ "first_name": "Tanoh",
+ "country": "Ivory Coast",
+ "pronoun": "her",
+ "treatment": "Minimally Invasive Brain Craniotomy",
+ "category": "neuro",
+ "h1_em": "Surgery in India",
+ "hero_lead": "Tanoh Marie Charlotte, 70, from the Ivory Coast suffered worsening headaches, confusion, and balance loss from a meningioma. Read how Dr. V. S. Mehta treated her at Paras Hospital, Gurugram.",
+ "photo_quote": "The surgery was a success. The doctors managed to remove the tumor completely without damaging the surrounding brain tissue.",
+ "pull_quote": "Within two weeks, her speech improved, headaches were gone , and she could walk without support.",
+ "own_words": "she could walk without support",
+ "own_words_hl": "without support",
+ "journey_hl": "Healing After Brain Surgery",
+ "steps": [
+  {
+   "t": "Neurological Symptoms",
+   "d": "At 70, worsening headaches, confusion, and balance loss pointed to a brain lesion."
+  },
+  {
+   "t": "Plan Within 24 Hours",
+   "d": "Her son researched abroad and received a full plan and quote within 24 hours."
+  },
+  {
+   "t": "Meningioma Confirmed",
+   "d": "At Paras Hospital Gurugram, Dr. V. S. Mehta confirmed a meningioma needing surgery."
+  },
+  {
+   "t": "Minimally Invasive Craniotomy",
+   "d": "Surgeons removed the entire tumor using minimally invasive techniques."
+  },
+  {
+   "t": "Walking Without Support",
+   "d": "After physio and speech therapy, she walked unaided within two weeks."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Paras Hospital, Gurugram (Dr. V. S. Mehta)"
+  }
+ ],
+ "cta_treatment": "Brain Craniotomy Surgery"
+}

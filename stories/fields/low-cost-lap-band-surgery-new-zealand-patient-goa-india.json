@@ -1,0 +1,27 @@
+{
+  "patient": "Mrs. Benders",
+  "first_name": "Benders",
+  "country": "New Zealand",
+  "pronoun": "her",
+  "treatment": "Lap Band Surgery",
+  "category": "obesity",
+  "h1_em": "Goa, India",
+  "hero_lead": "Faced with long waiting lists for lap band surgery in New Zealand, Mrs. Benders travelled to Goa for prompt care in a welcoming coastal hospital.",
+  "photo_quote": "And there was a wonderful view of the beach outside the window of my room.",
+  "pull_quote": "I got the best medical facilities and treatment for my surgery.",
+  "own_words": "The staff of the hospital was very nice",
+  "own_words_hl": "very nice",
+  "journey_hl": "Benders’ Goa stay",
+  "steps": [
+    {"t": "Facing Long Waitlists", "d": "Unable to schedule lap band surgery promptly in New Zealand, Mrs. Benders searched overseas."},
+    {"t": "Choosing Goa Hospitals", "d": "Dr. Dheeraj Bojwani answered her concerns about hospital standards and outlined a clear Goa plan."},
+    {"t": "Beach-View Recovery Room", "d": "Once formalities finished, she checked into a clean Goa hospital with beach views outside her window."},
+    {"t": "Attentive Lap Band Care", "d": "Kind nurses and attentive doctors delivered thorough care throughout her lap band surgery."},
+    {"t": "Pleased with Outcome", "d": "Delighted by the treatment quality, she thanked Dr. Bojwani’s team for organizing every detail."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Goa, India"},
+    {"label": "Room", "value": "Beach-view hospital stay"}
+  ],
+  "cta_treatment": "lap band surgery"
+}

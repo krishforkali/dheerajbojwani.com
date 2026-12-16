@@ -1,0 +1,27 @@
+{
+  "patient": "Mrs. Anderson",
+  "first_name": "Mrs. Anderson",
+  "country": "Dubai",
+  "pronoun": "her",
+  "treatment": "Tip Rhinoplasty Surgery",
+  "category": "cosmetic",
+  "h1_em": "Health Tourism",
+  "hero_lead": "Self-conscious about a bulbous nose for years, Mrs. Anderson travelled from Dubai to India with her husband for tip rhinoplasty and gained renewed confidence.",
+  "pull_quote": "After getting Tip Rhinoplasty Surgery in India, my wife is much more confident about her looks.",
+  "own_words": "more confident about her looks",
+  "own_words_hl": "her looks",
+  "journey_hl": "her rhinoplasty trip",
+  "steps": [
+    {"t": "Longstanding Insecurity", "d": "Unhappy with her nose shape, Mrs. Anderson avoided public outings before researching options online."},
+    {"t": "Attractive India Package", "d": "Dheeraj Bojwani Group offered a clear package under an experienced Indian cosmetic surgeon."},
+    {"t": "Warm Arrival from Dubai", "d": "Her husband accompanied her, and a driver met them at the airport to take them to their hotel."},
+    {"t": "Tip Rhinoplasty Surgery", "d": "A skilled cosmetic surgeon performed the tip rhinoplasty with cooperative doctors and nurses."},
+    {"t": "Confidence & Sightseeing", "d": "Thrilled with the exact results they hoped for, the couple saved enough to tour sights before returning."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Shared by her husband, Mr. Anderson"},
+    {"label": "Origin", "value": "Dubai, UAE"}
+  ],
+  "sign": {"closing": "With warm regards", "name": "Mr. & Mrs. Anderson", "place": "Dubai"},
+  "cta_treatment": "tip rhinoplasty surgery"
+}

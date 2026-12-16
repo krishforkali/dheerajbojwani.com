@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Charles",
+  "first_name": "His Wife",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Lobular Breast Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "Patients Husband",
+  "hero_lead": "Mr. Charles brought his wife from Nigeria to India for lobular breast cancer surgery and follow-up hormone therapy after struggling to find quality cancer care nearby.",
+  "pull_quote": "I will certainly recommend my friends and relatives to have any medical treatment including the Lobular Breast Cancer Surgery in India.",
+  "own_words": "recovering from her surgery very fast",
+  "own_words_hl": "very fast",
+  "journey_hl": "her cancer recovery",
+  "steps": [
+    {"t": "Seeking Quality Care", "d": "Unable to find quality cancer care locally, Charles followed his doctor’s advice to check India."},
+    {"t": "Reviewing Hospital Options", "d": "He emailed medical reports and received an oncologist opinion, hospital details, and a clear quote within two days."},
+    {"t": "Airport Reception & Admission", "d": "Company executives met them at the airport, admitted his wife the same day, and arranged a surgeon visit."},
+    {"t": "Excision & Hormone Therapy", "d": "The surgeon performed a wide local excision, followed by five days of hormone therapy."},
+    {"t": "Fast Recovery", "d": "His wife recovered rapidly, leaving Charles deeply grateful for the team’s professional support."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his wife"},
+    {"label": "Post-Op Care", "value": "5 days hormone therapy"}
+  ],
+  "cta_treatment": "breast cancer surgery"
+}

@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Friday",
+  "first_name": "Friday",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Total Hip Replacement Surgery",
+  "category": "joint",
+  "h1_em": "Delhi in India.",
+  "hero_lead": "When Mr. Friday needed urgent hip replacement surgery his family could not find locally in Nigeria, his brother Uche brought him to Delhi for timely, affordable care.",
+  "pull_quote": "His hip problems have been solved and he is back to his normal life.",
+  "own_words": "he is back to his normal life",
+  "own_words_hl": "normal life",
+  "journey_hl": "Friday’s hip recovery",
+  "steps": [
+    {"t": "Seeking Urgent Care", "d": "Friday needed a hip replacement, and high UK and Canadian fees pushed the family to look elsewhere."},
+    {"t": "Contacting Dheeraj Bojwani", "d": "On a local doctor’s advice, Uche called the team and found an affordable hospital option in Delhi."},
+    {"t": "Airport Meet & Consultation", "d": "Staff met the brothers at the airport and brought them to their orthopedic surgeon within 20 minutes."},
+    {"t": "Hip Replacement in Delhi", "d": "The surgeon operated the very next day and transferred Friday to rehab within three hours."},
+    {"t": "Walking Without Pain", "d": "He healed quickly and can now stand, sit, walk, and rest comfortably again."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Patient’s Relative", "value": "Shared by his brother, Uche"}
+  ],
+  "cta_treatment": "total hip replacement surgery"
+}

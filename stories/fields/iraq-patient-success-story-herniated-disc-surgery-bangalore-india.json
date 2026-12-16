@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Mohammed Rasool",
+ "first_name": "His Mother",
+ "country": "Iraq",
+ "pronoun": "his",
+ "treatment": "Herniated Disc Surgery",
+ "category": "spine",
+ "h1_em": "in Bangalore, India",
+ "hero_lead": "Mr. Mohammed Rasool from Iraq searched several countries before bringing his mother to Bangalore for herniated disc surgery. Read about her discectomy and overnight hospital stay.",
+ "photo_quote": "My mother spend one night in the hospital after her Herniated Disc Surgery in Bangalore and was discharged the following day.",
+ "pull_quote": "The surgery has proved a boon for her now as I could see her recovering.",
+ "own_words": "discharged the following day",
+ "own_words_hl": "the following day",
+ "journey_hl": "Recovery in Bangalore",
+ "steps": [
+  {
+   "t": "Advised Disc Surgery",
+   "d": "Local tests showed his mother needed herniated disc surgery, with few options nearby."
+  },
+  {
+   "t": "Opinions in Two Days",
+   "d": "Within two days of sending her reports, senior spine surgeons shared opinions."
+  },
+  {
+   "t": "Welcomed in Bangalore",
+   "d": "An executive met them at the airport, and they consulted the spine surgeon."
+  },
+  {
+   "t": "One-Hour Discectomy",
+   "d": "Her surgeon removed the herniated disc fragment in a one-hour procedure."
+  },
+  {
+   "t": "Home Next Day With Rehab",
+   "d": "Discharged after one night, she followed gentle walking guidance to recover."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his mother in Bangalore"
+  }
+ ],
+ "cta_treatment": "Herniated Disc Surgery"
+}

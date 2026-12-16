@@ -1,0 +1,28 @@
+{
+  "patient": "Khurram Khan",
+  "first_name": "Khurram",
+  "country": "Pakistan",
+  "pronoun": "his",
+  "treatment": "Hernia Surgery",
+  "category": "general",
+  "h1_em": "Patient in India",
+  "hero_lead": "Living with constant abdominal pain, nausea, and an abdominal wall lump, Khurram Khan travelled from Pakistan on a friend’s recommendation for safe, affordable hernia repair in India.",
+  "photo_quote": "After getting a successful Low Cost Hernia Surgery in India I am free from the terrible gastric pain.",
+  "pull_quote": "I really felt being at home as the medical team of the hospital including the associates of Dr. Bojwani who operated and took care of me in a friendly manner.",
+  "own_words": "free from the terrible gastric pain",
+  "own_words_hl": "terrible gastric pain",
+  "journey_hl": "Khurram’s hernia recovery",
+  "steps": [
+    {"t": "Daily Abdominal Distress", "d": "An abdominal wall lump brought constant pain, nausea, and vomiting that disrupted Khurram’s life."},
+    {"t": "Friend’s Referral", "d": "An old friend who had recovered in India recommended Dr. Dheeraj Bojwani for affordable care."},
+    {"t": "Relieved by Honest Quotes", "d": "Reasonable treatment quotes reassured Khurram, and hospital arrangements were set before travel."},
+    {"t": "Safe Hernia Repair", "d": "Admitted to a comfortable, well-equipped ward, he underwent hernia repair by an experienced surgeon."},
+    {"t": "Pain-Free Comfort", "d": "Relieved of all gastric pain and discomfort, he praised the team’s lasting kindness and compassion."}
+  ],
+  "glance": [
+    {"label": "Hospital", "value": "Specialty Surgical Hospital, India"},
+    {"label": "Referral", "value": "Recommended by a past patient"}
+  ],
+  "sign": {"closing": "Thank You", "name": "Khurram Khan", "place": "Pakistan"},
+  "cta_treatment": "hernia surgery"
+}
