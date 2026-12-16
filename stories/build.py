@@ -1,0 +1,274 @@
+"""Step 3 (no AI): build new story pages from data/<slug>.json + fields/<slug>.json.
+
+Usage:  python -X utf8 stories/build.py FILE.html [FILE.html ...]
+        python -X utf8 stories/build.py --all      # every page that has a fields file
+Writes site/<same filename>. Never touches the two template pages.
+"""
+import os, re, sys, json
+from lib import *
+
+TPL = read_text(os.path.join(SITE, TEMPLATE_VIDEO))
+TPL_P = read_text(os.path.join(SITE, TEMPLATE_PHOTO))
+
+
+def _svgs(s):
+    out = []
+    for m in re.finditer(r'<svg.*?</svg>', s, re.S):
+        if m.group(0) not in out: out.append(m.group(0))
+    return out
+
+
+def _pick(lst, needle):
+    for s in lst:
+        if needle in s: return s
+    raise SystemExit('template svg not found: ' + needle)
+
+
+_story = re.search(r'<section class="sf-sec ps-story".*?</section>', TPL, re.S).group(0)
+_hero = re.search(r'<section class="sf-hero3.*?</section>', TPL, re.S).group(0)
+_cta = re.search(r'<section class="sf-cta">.*?</section>', TPL, re.S).group(0)
+_pstory = re.search(r'<section class="sf-sec ps-story".*?</section>', TPL_P, re.S).group(0)
+S = _svgs(_story); H = _svgs(_hero); C = _svgs(_cta); P = _svgs(_pstory)
+SVG = {
+    'play': _pick(S, 'M8 5v14l11-7z'), 'star': _pick(S, 'm12 2.6 2.9'), 'pull': _pick(S, 'M7 7h4v4c0 3'),
+    'g_patient': _pick(S, 'cx="12" cy="8" r="4"'), 'g_from': _pick(S, 'M12 21s-7-6.2'),
+    'g_treat': _pick(S, 'M6 3H4v6a5'), 'g_team': _pick(S, 'M4 21V5a2'), 'g_arr': _pick(S, 'M12 3 4.5 6v5.5'),
+    'wa': _pick(S, 'M17.5 14.4'), 'eye': _pick(H, 'M7 17 17 7'), 'wa_gold': C[0], 'phone': _pick(C, 'M22 16.9'),
+    'photo_q': re.search(r'<figcaption>(<svg.*?</svg>)', _pstory, re.S).group(1),
+    'box': re.search(r'<div class="ps-box"><h3>(<svg.*?</svg>)', _pstory, re.S).group(1),
+}
+HEAD_SHELL = re.search(r'<link rel="shortcut icon".*?</script>\n', TPL, re.S).group(0)  # favicon, fonts, css, GA
+BODY_TOP = re.search(r'<body class="n-page sf-page ps-page">\n<header.*?</header>\n', TPL, re.S).group(0)
+FOOT = re.search(r'</main>\n.*', TPL, re.S).group(0)
+MORE = re.search(r'<section class="sf-sec ps-moreS">.*?</section><script>.*?</script>', TPL, re.S).group(0)
+PLAY_JS = re.search(r'<script>\(function\(\)\{var b=document.querySelector\("\.ps-play"\).*?</script>', TPL, re.S).group(0)
+
+CAT_WORDS = [('spine', r'spine|spinal|disc|lumbar|cervical|scoliosis|laminectomy|kyphoplasty|sciatica|back'),
+             ('neuro', r'brain|neuro|tumou?r of the brain|epilep|parkinson|meningo|hydroceph|aneurysm'),
+             ('joint', r'knee|hip|joint|shoulder|arthroscop|ligament|acl|orthop|elbow|ankle|contracture'),
+             ('heart', r'heart|cardiac|bypass grafting|cabg|valve|angioplasty|coronary'),
+             ('cancer', r'cancer|tumou?r|carcinoma|sarcoma|oncolog|chemo|leukemia|lymphoma|radiation'),
+             ('obesity', r'obesity|weight loss|bariatric|gastric bypass|sleeve|lap band'),
+             ('cosmetic', r'cosmetic|plastic|breast|liposuction|tummy|rhinoplasty|face ?lift|body lift|hair|abdominoplasty'),
+             ('dental', r'dental|teeth|tooth|smile|implant dentistry'),
+             ('eye', r'eye|lasik|cataract|retina|glaucoma|cornea'),
+             ('urology', r'prostate|kidney stone|bph|urolog|vasectomy|bladder|green light'),
+             ('gynae', r'hysterectomy|uter|ovar|fibroid|gynae|gynec'),
+             ('fertility', r'ivf|fertility|infertil|surrogacy'),
+             ('transplant', r'transplant'), ('liver', r'liver|hepat|gall'), ('kidney', r'kidney|renal|dialysis')]
+
+
+def guess_cat(text):
+    t = text.lower()
+    for c, rx in CAT_WORDS:
+        if re.search(rx, t): return c
+    return 'general'
+
+
+TITLES = re.compile(r'^(mr|mrs|ms|miss|dr|prof|master|baby|mst|sir)\.?$', re.I)
+
+
+def initials(name):
+    """'Ms. Lauren Gonzalez' -> 'LG', 'Mrs. Zang' -> 'Z', 'Mr. Chika Uko' -> 'CU'."""
+    parts = [p for p in re.split(r'[\s.]+', name) if p and not TITLES.match(p) and p[0].isalpha()]
+    if not parts:
+        return '?'
+    return (parts[0][0] + (parts[-1][0] if len(parts) > 1 else '')).upper()
+
+
+def hl_split(text, hl):
+    """'... <span>hl</span>' when hl is a suffix of text (case-insensitive), else plain text."""
+    if hl and text.lower().endswith(hl.lower()) and len(hl) < len(text):
+        return esc(text[:-len(hl)]) + '<span>' + esc(text[-len(hl):]) + '</span>'
+    return esc(text)
+
+
+ABBR = re.compile(r'(?:\b(?:Mr|Mrs|Ms|Dr|St|Prof|Sr|Jr|No|vs|etc|e\.g|i\.e)|\b[A-Z])\.$')
+
+
+def split_long(h, target=85, limit=130):
+    """Break a very long paragraph into ~85-word paragraphs at sentence ends (text is unchanged)."""
+    if len(words(h)) <= limit:
+        return [h]
+    cuts = []
+    for m in re.finditer(r'[.!?][”"’]?(?=\s+[“"A-Z])', h):
+        pre = h[:m.end()]
+        if ABBR.search(pre[:-1] if pre[-1] in '”"’' else pre): continue
+        if len(re.findall(r'<(?!/|br)[a-z]', pre)) != pre.count('</'): continue  # inside <strong>/<a>
+        cuts.append(m.end())
+    parts, start, acc = [], 0, 0
+    for c in cuts:
+        n = len(words(h[start:c]))
+        if n >= target and len(words(h[c:])) >= 35:
+            parts.append(h[start:c].strip()); start = c
+    parts.append(h[start:].strip())
+    return [p for p in parts if p]
+
+
+def body_html(d, fl):
+    blocks = []
+    for b in d['blocks']:
+        if b['tag'] == 'p':
+            blocks += [{'tag': 'p', 'html': x} for x in split_long(b['html'])]
+        else:
+            blocks.append(b)
+    out = []; pcount = 0; pulled = False
+    pull = fl.get('pull_quote', '').strip()
+    i = 0
+    while i < len(blocks):
+        b = blocks[i]
+        if b['tag'] == 'h3':
+            title = text_of(b['html'])
+            # "About X" heading + its paragraphs -> info box
+            if re.match(r'(?i)^about\b', title) and i + 1 < len(blocks) and blocks[i + 1]['tag'] == 'p':
+                inner = []; j = i + 1
+                while j < len(blocks) and blocks[j]['tag'] == 'p':
+                    inner.append('<p>%s</p>' % blocks[j]['html']); j += 1
+                out.append('<div class="ps-box"><h3>%s%s</h3>%s</div>' % (SVG['box'], esc(title), ''.join(inner)))
+                i = j; continue
+            out.append('<h3>%s</h3>' % b['html'])
+        elif b['tag'] in ('ul', 'ol'):
+            out.append('<%s>%s</%s>' % (b['tag'], b['html'], b['tag']))
+        else:
+            out.append('<p>%s</p>' % b['html']); pcount += 1
+            if pcount == 2 and pull and not pulled and len([x for x in blocks if x['tag'] == 'p']) >= 3:
+                out.append('<aside class="ps-pull" aria-hidden="true">%s<p>%s</p></aside>' % (SVG['pull'], esc(pull)))
+                pulled = True
+        i += 1
+    return ''.join(out)
+
+
+def jsonld(d, fl):
+    page = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": d['title'],
+            "url": d['canonical'], "description": d['description'], "keywords": d['keywords'],
+            "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "item": {"@id": LIVE + "/", "name": "Home"}},
+                {"@type": "ListItem", "position": 2, "item": {"@id": LIVE + d['crumb_parent']['href'], "name": d['crumb_parent']['text']}},
+                {"@type": "ListItem", "position": 3, "item": {"@id": d['canonical'], "name": d['crumb_current']}}]},
+            "author": d['author'], "aspect": ["Diagnosis", "Treatment"],
+            "audience": "https://schema.org/Patient", "specialty": "https://schema.org/Surgical"}
+    blocks = [page] + [o for o in d['jsonld'] if not (isinstance(o, dict) and o.get('@type') == 'MedicalWebPage')]
+    if d['media']['type'] == 'video' and not any(isinstance(o, dict) and o.get('@type') == 'VideoObject' for o in blocks):
+        blocks.append({"@context": "https://schema.org", "@type": "VideoObject",
+                       "name": '%s, %s - %s' % (fl['patient'], fl['country'], fl['treatment']),
+                       "description": d['description'],
+                       "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % d['media']['yt'],
+                       "embedUrl": "https://www.youtube.com/embed/%s" % d['media']['yt'], "contentUrl": d['canonical']})
+    return ''.join('<script type="application/ld+json">%s</script>\n' % json.dumps(o, ensure_ascii=False, indent=1).replace('</', '<\\/') for o in blocks)
+
+
+def more_section(d, fl):
+    cards = re.findall(r'<a class="ps-card".*?</a>', MORE, re.S)
+    cards = [c for c in cards if '/' + d['file'] + '"' not in c]
+    cat = fl.get('category') or 'general'
+    same = [c for c in cards if guess_cat(text_of(c)) == cat]
+    rest = [c for c in cards if c not in same]
+    track = re.search(r'(<div class="ps-track"[^>]*>).*?(</div><div class="ps-sctl")', MORE, re.S)
+    return MORE[:track.start()] + track.group(1) + ''.join(same + rest) + track.group(2) + MORE[track.end():]
+
+
+def build(f):
+    if f in PROTECTED:
+        raise SystemExit('refusing to overwrite template ' + f)
+    d = load_json(os.path.join(DATA, slug(f) + '.json'))
+    fl = load_json(os.path.join(FIELDS, slug(f) + '.json'))
+    if not d or not fl:
+        raise SystemExit('missing data or fields for ' + f)
+    his = {'his': 'His', 'her': 'Her', 'their': 'Their'}[fl.get('pronoun', 'his')]
+    name, country, treat = fl['patient'], fl['country'], fl['treatment']
+    sign = dict(d.get('sign') or {}); sign.update(fl.get('sign') or {})
+    sign_name = sign.get('name') or name
+    sign_place = sign.get('place') or country
+    closing = (sign.get('closing') or 'Thank you').rstrip(',') + ','
+    m = d['media']
+    og_image = d['og_image'] or (('https://i.ytimg.com/vi/%s/hqdefault.jpg' % m['yt']) if m['type'] == 'video'
+                                 else (LIVE + '/' + m['src']) if m['type'] == 'photo' else LIVE + '/assets/home/logo.png')
+    amp = ('<link rel="amphtml" href="%s">\n' % esc(d['amphtml'])) if d['amphtml'] else ''
+    head = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<title>%s</title>\n<meta name="description" content="%s">\n<meta name="keywords" content="%s">\n'
+            '<meta name="robots" content="%s">\n<meta name="author" content="%s">\n'
+            '<meta itemprop="url" name="twitter:url" property="og:url" content="%s">\n'
+            '<meta itemprop="name" name="twitter:title" property="og:title" content="%s">\n'
+            '<meta itemprop="description" name="twitter:description" property="og:description" content="%s">\n'
+            '<meta itemprop="image" name="twitter:image" property="og:image" content="%s">\n'
+            '<meta property="og:type" content="article">\n<meta name="twitter:card" content="summary">\n'
+            '<meta name="twitter:site" content="@dheeraj_bojwani">\n<link rel="canonical" href="%s">\n%s'
+            ) % (esc(d['title']), esc(d['description']), esc(d['keywords']), esc(d['robots']), esc(d['author']),
+                 esc(d['canonical']), esc(d['og_title']), esc(d['og_description']), esc(og_image), esc(d['canonical']), amp)
+    head += HEAD_SHELL + jsonld(d, fl) + '</head>\n'
+    par = d['crumb_parent']
+    crumb = ('<div class="n-crumb" role="navigation" aria-label="Breadcrumb"><ol class="n-wrap"><li><a href="/" aria-label="Home">'
+             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h4.5V14h4v5.5h4.5V10"/></svg>'
+             'Home</a></li><li><a href="%s">%s</a></li><li aria-current="page">%s</li></ol></div>\n'
+             ) % (esc(par['href']), esc(par['text']), esc(d['crumb_current']))
+    h1 = d['h1']; em = fl.get('h1_em', '')
+    h1_html = (esc(h1[:-len(em)]) + '<em>' + esc(h1[-len(em):]) + '</em>') if em and h1.endswith(em) and len(em) < len(h1) else esc(h1)
+    wa_btn = '<a class="n-btn sf-waSolid" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a>' % (WA_LINK, SVG['wa'])
+    gold_ic = SVG['g_treat'].replace('stroke-width="2"', 'stroke-width="1.9"')
+    hero = ('<section class="sf-hero3 ps-hero ps-halftone ps-ht-soft"><div class="sf-w ps-hGrid"><div class="ps-hTxt">'
+            '<a class="sf-h3Eye" href="%s">Patient Success Story%s</a><h1>%s</h1><p class="sf-h3Sub">%s</p>'
+            '<p class="sf-h3Btns"><a class="n-btn gold" href="/quote.html">%sGet Expert Opinion<i class="ar">&rarr;</i></a>'
+            '<a class="sf-h3Wa" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a></p></div></div></section>\n'
+            ) % (esc(par['href']), SVG['eye'], h1_html, esc(fl['hero_lead']), gold_ic, WA_LINK, SVG['wa'])
+    # media row
+    who = '%s, %s' % (name, country)
+    if m['type'] == 'video':
+        stars = SVG['star'] * 5
+        media = ('<div class="ps-mediaRow"><figure class="ps-video"><div class="ps-frame"><button type="button" class="ps-play" data-yt="%s" data-title="%s" aria-label="Play video: %s">'
+                 '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" width="480" height="360" alt="" fetchpriority="high"><span class="ps-pBtn">%s</span></button></div>'
+                 '<figcaption><div class="ps-cap"><b>%s</b><span>%s · Watch %s Video</span></div>'
+                 '<p class="ps-rate" aria-label="Patient feedback: 5 out of 5 stars"><span class="ps-rStars" aria-hidden="true">%s</span>'
+                 '<span class="ps-rTxt"><b>5.0</b><small>Patient Feedback</small></span></p></figcaption></figure></div>'
+                 ) % (m['yt'], esc(who + ' – ' + treat), esc(who + ', ' + treat), m['yt'], SVG['play'], esc(who), esc(treat), his, stars)
+    elif m['type'] == 'photo':
+        w, h = m.get('w'), m.get('h')
+        try:
+            from PIL import Image
+            w, h = Image.open(os.path.join(SITE, m['src'])).size
+        except Exception:
+            pass
+        alt = fl.get('photo_alt') or '%s from %s during %s treatment in India' % (name, country, treat)
+        media = ('<div class="ps-mediaRow"><figure class="ps-photo"><img src="%s"%s alt="%s" fetchpriority="high">'
+                 '<figcaption>%s<p>%s</p><b>%s</b></figcaption></figure></div>'
+                 ) % (esc(m['src']), (' width="%s" height="%s"' % (w, h)) if w and h else '', esc(alt), SVG['photo_q'], esc(fl['photo_quote']), esc(who))
+    else:
+        media = ''
+    por_html = '<span class="ps-init" aria-hidden="true">%s</span>' % esc(initials(sign_name if sign.get('name') else name))
+    sign_html = ('<div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div><div class="ps-sign ps-signQ%s">%s<div class="ps-signT">'
+                 '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p></div></div>'
+                 ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place))
+    gl = [('g_patient', 'Patient', name), ('g_from', 'From', country), ('g_treat', 'Treatment', treat)]
+    for row in (fl.get('glance') or [])[:2]:
+        gl.append(('g_team' if len(gl) == 3 else 'g_arr', row['label'], row['value']))
+    if len(gl) < 5:
+        gl.append(('g_arr', 'Arranged By', 'Dheeraj Bojwani Consultants'))
+    dl = ''.join('<div><dt><i>%s</i>%s</dt><dd>%s</dd></div>' % (SVG[k], esc(l), esc(v)) for k, l, v in gl)
+    story = ('<section class="sf-sec ps-story" id="story"><div class="sf-w ps-mGrid"><article class="ps-letter">%s<div class="ps-body">%s</div>%s</article>'
+             '<aside class="ps-side"><div class="ps-glance"><h3>Story at a Glance</h3><dl>%s</dl></div>'
+             '<div class="ps-ask"><h3>Need the Same Treatment?</h3><p>Send your reports and get a no-obligation medical opinion from senior surgeons in India.</p>'
+             '<a class="n-btn gold" href="/quote.html">Get Expert Opinion<i class="ar">&rarr;</i></a>%s</div></aside></div></section>\n'
+             ) % (media, body_html(d, fl), sign_html, dl, wa_btn)
+    steps = ''.join('<li><b>%d</b><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(s['t']), esc(s['d'])) for i, s in enumerate(fl['steps'][:5]))
+    first = fl.get('first_name') or name
+    jour = ('<section class="sf-sec sf-tint ps-jour"><div class="sf-w"><div class="sf-h sf-hc"><p class="sf-eye">The Journey</p>'
+            '<h2>%s’s Path to <span>%s</span></h2></div><ol class="ps-steps">%s</ol></div></section>\n'
+            ) % (esc(first), esc(fl['journey_hl']), steps)
+    cta = ('<section class="sf-cta"><div class="sf-w sf-ctaGrid"><div><h2>Get a <em>No-Obligation expert medical opinion</em> for %s in India</h2>'
+           '<ul class="sf-phones"><li><a class="sf-wg" href="%s" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">%s</a>%s<span>India &amp; International</span>'
+           '<a href="tel:+919860755000">+91-9860755000</a> / <a href="tel:+919371136499">+91-9371136499</a></li></ul></div>'
+           '<p class="sf-ctaBtns"><a class="n-btn gold" href="/quote.html">Click Here for Expert Opinion<i class="ar">&rarr;</i></a>%s</p></div></section>\n'
+           ) % (esc(fl.get('cta_treatment') or treat), WA_LINK, SVG['wa_gold'], SVG['phone'], wa_btn)
+    page = (head + BODY_TOP + '<main>\n' + crumb + hero + story + jour + cta + more_section(d, fl)
+            + ('\n' + PLAY_JS if m['type'] == 'video' else '') + '\n' + FOOT)
+    with open(os.path.join(SITE, f), 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write(page)
+    return f
+
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    if args == ['--all']:
+        args = [n[:-5] + '.html' for n in sorted(os.listdir(FIELDS)) if n.endswith('.json')]
+    for a in args:
+        print('built', build(os.path.basename(a)))

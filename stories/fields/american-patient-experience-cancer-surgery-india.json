@@ -1,0 +1,44 @@
+{
+ "patient": "Ms. Lauren Gonzalez",
+ "first_name": "Lauren",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Skin Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Cancer Surgery in India",
+ "hero_lead": "Lauren Gonzalez found a small “dimple” on her nose that turned out to be cancer. Read how her surgery in India was arranged, and why it was a complete success.",
+ "photo_quote": "The operation has been a complete success.",
+ "pull_quote": "I was been treated like a guest in a hotel rather than a patient in a hospital.",
+ "own_words": "The operation has been a complete success",
+ "own_words_hl": "a complete success",
+ "journey_hl": "a Complete Success",
+ "steps": [
+  {
+   "t": "A Small Dimple",
+   "d": "A biopsy showed the mark on her nose was cancer."
+  },
+  {
+   "t": "Surgery Unaffordable",
+   "d": "She could not afford the surgery, so she researched other options."
+  },
+  {
+   "t": "Found Our Team",
+   "d": "She came across Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "First-Class Care",
+   "d": "One-to-one nursing and English-speaking doctors at the hospital."
+  },
+  {
+   "t": "No Scarring",
+   "d": "The operation was a complete success, with no scarring."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "A senior cancer surgeon and his team in India"
+  }
+ ],
+ "cta_treatment": "Cancer Surgery"
+}

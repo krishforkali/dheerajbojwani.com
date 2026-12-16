@@ -1,0 +1,44 @@
+{
+ "patient": "Mr. Emmanuel Jackson",
+ "first_name": "Emmanuel",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Kidney Treatment",
+ "category": "kidney",
+ "h1_em": "Kidney Treatment in India",
+ "hero_lead": "Mr. Emmanuel Jackson from Nigeria brought his father to India for kidney treatment. Read how our team found expert doctors and arranged world-class care.",
+ "photo_quote": "We got the best medical facilities in India with the best and world-class services",
+ "pull_quote": "I was happy that I came across Dr. Dheeraj Bojwani Consultants",
+ "own_words": "I wish the best luck and a great future",
+ "own_words_hl": "a great future",
+ "journey_hl": "Better Health for His Father",
+ "steps": [
+  {
+   "t": "Father in Pain",
+   "d": "His father’s kidney problem caused a lot of pain and discomfort."
+  },
+  {
+   "t": "Looked Abroad",
+   "d": "Good treatment was not available at home, so a friend suggested our team."
+  },
+  {
+   "t": "Sent the Reports",
+   "d": "We shared the reports with expert doctors for their opinion."
+  },
+  {
+   "t": "Treatment Arranged",
+   "d": "Kidney treatment with the best medical and surgical facilities in India."
+  },
+  {
+   "t": "World-Class Care",
+   "d": "The family received world-class services throughout the stay."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his father"
+  }
+ ],
+ "cta_treatment": "Kidney Treatment"
+}

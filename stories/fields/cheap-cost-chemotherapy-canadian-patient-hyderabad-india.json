@@ -1,0 +1,44 @@
+{
+ "patient": "Oliver",
+ "first_name": "Oliver",
+ "country": "Canada",
+ "pronoun": "his",
+ "treatment": "Chemotherapy",
+ "category": "cancer",
+ "h1_em": "in Hyderabad, India",
+ "hero_lead": "Oliver from Canada chose Hyderabad for his chemotherapy because it was affordable. Read how our team arranged his visa, travel and treatment with certified oncologists.",
+ "photo_quote": "I would encourage people to get chemotherapy in Hyderabad, India.",
+ "pull_quote": "They were very accommodating and understand the needs of foreign patients.",
+ "own_words": "It had all the latest medical facilities",
+ "own_words_hl": "the latest medical facilities",
+ "journey_hl": "Affordable Cancer Care",
+ "steps": [
+  {
+   "t": "Costly Treatment",
+   "d": "Cancer treatment is one of the most expensive forms of care back home."
+  },
+  {
+   "t": "A Friend’s Tip",
+   "d": "A family friend who had been to India told him about our team."
+  },
+  {
+   "t": "Discussed His Case",
+   "d": "He contacted us and talked through his problem with our staff."
+  },
+  {
+   "t": "Visa and Travel",
+   "d": "We helped with the visa procedure and other travel arrangements."
+  },
+  {
+   "t": "Treated in Hyderabad",
+   "d": "Chemotherapy under certified, highly qualified oncologists."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "Certified oncologists in Hyderabad, India"
+  }
+ ],
+ "cta_treatment": "Chemotherapy"
+}

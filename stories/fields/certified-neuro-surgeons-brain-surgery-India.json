@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Zang",
+ "first_name": "Mr. Zang",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Brain Surgery",
+ "category": "neuro",
+ "h1_em": "Brain Surgery in India",
+ "hero_lead": "Mrs. Zang from Nigeria brought her husband to India for complex brain surgery. In her video she shares how the treatment was arranged and how fast he is recovering.",
+ "pull_quote": "My husband is recovering fast after getting his Brain Surgery in India",
+ "own_words": "The surgeons were highly skillful",
+ "own_words_hl": "highly skillful",
+ "journey_hl": "a Successful Surgery",
+ "steps": [
+  {
+   "t": "Found Our Website",
+   "d": "The family read the information on our website and sent a query."
+  },
+  {
+   "t": "A Call Within Hours",
+   "d": "Our team called back within a few hours and answered every question patiently."
+  },
+  {
+   "t": "Arrived in India",
+   "d": "All arrangements for the couple were in place from the day they arrived."
+  },
+  {
+   "t": "Certified Neurosurgeons",
+   "d": "The brain surgery was performed successfully by a team of certified neurosurgeons."
+  },
+  {
+   "t": "Recovering Fast",
+   "d": "Her husband is recovering fast after the surgery."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Care Team",
+   "value": "A team of certified neurosurgeons in India"
+  }
+ ],
+ "cta_treatment": "Brain Surgery",
+ "photo_quote": ""
+}

@@ -1,0 +1,44 @@
+{
+ "patient": "Mrs. Rose",
+ "first_name": "Rose",
+ "country": "Australia",
+ "pronoun": "her",
+ "treatment": "Breast Implant Surgery",
+ "category": "cosmetic",
+ "h1_em": "well shaped breasts",
+ "hero_lead": "Rose, a fashion designer from Australia, came to Mumbai for breast implants. In her video and letter she shares the result, the care she received and how much she saved.",
+ "pull_quote": "I now feel and look great, and have more confidence.",
+ "own_words": "Beyond my expectation",
+ "own_words_hl": "my expectation",
+ "journey_hl": "New Confidence",
+ "steps": [
+  {
+   "t": "Losing Confidence",
+   "d": "She felt her appearance was holding her back at work."
+  },
+  {
+   "t": "Read an Article",
+   "d": "She read about a lady who had this operation in India through our team."
+  },
+  {
+   "t": "Planned by Email",
+   "d": "After several emails with Dr. Dheeraj Bojwani she booked her surgery."
+  },
+  {
+   "t": "Surgery in Mumbai",
+   "d": "Breast implant surgery with an exceptional personal touch."
+  },
+  {
+   "t": "Saved and Confident",
+   "d": "She paid a fraction of the cost back home, flights and stay included."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading cosmetic surgery hospital in Mumbai, India"
+  }
+ ],
+ "cta_treatment": "Breast Implant Surgery",
+ "photo_quote": ""
+}
