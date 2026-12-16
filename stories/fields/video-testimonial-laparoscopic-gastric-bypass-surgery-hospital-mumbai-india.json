@@ -1,0 +1,26 @@
+{
+  "patient": "Ms. Mary Starr",
+  "first_name": "Mary",
+  "country": "USA",
+  "pronoun": "her",
+  "treatment": "Laparoscopic Gastric Bypass Surgery",
+  "category": "obesity",
+  "h1_em": "Mumbai in India",
+  "hero_lead": "Seeking treatment for morbid obesity, Ms. Mary Starr travelled from the USA to Mumbai for a two-stage laparoscopic gastric bypass backed by round-the-clock care and clear English guidance.",
+  "pull_quote": "Mary was provided 24/7 hours of patient care by the recommended obesity surgeon of Mumbai",
+  "own_words": "amazing in his expertise",
+  "own_words_hl": "his expertise",
+  "journey_hl": "Mary’s Mumbai stay",
+  "steps": [
+    {"t": "Planning Bariatric Care", "d": "After extensive online and offline research, Mary Starr chose Dheeraj Bojwani Consultants."},
+    {"t": "Committed Pre-Op Guidance", "d": "Dr. Bojwani assured her of attentive clinical care at a specialized Mumbai hospital."},
+    {"t": "Two-Stage Laparoscopy", "d": "Her expert surgeon completed both surgical stages smoothly while communicating clearly in English."},
+    {"t": "24/7 Obesity Care", "d": "Medical staff worked tirelessly around the clock to keep Mary comfortable in recovery."},
+    {"t": "Confident Path Ahead", "d": "Armed with clear post-op guidelines, Mary felt optimistic about steady weight loss ahead."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Support", "value": "24/7 post-operative care"}
+  ],
+  "cta_treatment": "laparoscopic gastric bypass"
+}

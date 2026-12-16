@@ -1,0 +1,26 @@
+{
+  "patient": "Ms. Sharon",
+  "first_name": "Sharon",
+  "country": "New Zealand",
+  "pronoun": "her",
+  "treatment": "Gastric Bypass Surgery",
+  "category": "obesity",
+  "h1_em": "the best options",
+  "hero_lead": "After persistent searching for weight loss surgery, Ms. Sharon found Dr. Dheeraj Bojwani’s website, spoke directly with past patients, and flew from New Zealand for an empowering gastric bypass.",
+  "pull_quote": "This experience has changed my life completely and now I can handle my future medical problems very efficiently.",
+  "own_words": "changed my life completely",
+  "own_words_hl": "completely",
+  "journey_hl": "Sharon’s India journey",
+  "steps": [
+    {"t": "Searching for Answers", "d": "Determined to lose weight safely, Sharon researched widely until finding Dr. Dheeraj Bojwani’s site."},
+    {"t": "Connecting with Past Patients", "d": "Staff sent educational guides and contacts of former patients so Sharon could decide freely."},
+    {"t": "Visa & Stay in Few Weeks", "d": "Accommodation, meals, and visa logistics were arranged smoothly within just a few weeks."},
+    {"t": "Gastric Bypass in India", "d": "Indian surgeons performed her gastric bypass smoothly while guiding her every step of the way."},
+    {"t": "Empowered & Changed Life", "d": "Sharon returned to New Zealand transformed, grateful, and confident managing her health long-term."}
+  ],
+  "glance": [
+    {"label": "Procedure", "value": "Gastric bypass surgery"},
+    {"label": "Support", "value": "Spoke with past patients pre-op"}
+  ],
+  "cta_treatment": "weight loss surgery"
+}

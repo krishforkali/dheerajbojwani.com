@@ -1,0 +1,26 @@
+{
+  "patient": "Ms. Shelly Klassy",
+  "first_name": "Shelly",
+  "country": "USA",
+  "pronoun": "her",
+  "treatment": "Bariatric Weight Loss Surgery",
+  "category": "obesity",
+  "h1_em": "obesity patients",
+  "hero_lead": "Priced out of bariatric care in California and inspired by a friend’s tip, Ms. Shelly Klassy flew from the USA to India after a panel of senior obesity surgeons reviewed her reports and left confident.",
+  "pull_quote": "I came to India as a very nervous patient. But went back home confident and rejuvenated.",
+  "own_words": "went back home confident and rejuvenated",
+  "own_words_hl": "and rejuvenated",
+  "journey_hl": "Shelly’s India journey",
+  "steps": [
+    {"t": "Seeking Affordable Bariatrics", "d": "Faced with steep California surgical fees, Shelly decided to look abroad for safe weight loss care."},
+    {"t": "TV Segment & Friend’s Tip", "d": "After seeing India medical tourism on TV, a friend introduced her to Dheeraj Bojwani Group."},
+    {"t": "Callback Next Morning", "d": "Submitting an online registration form brought a prompt callback the very next morning."},
+    {"t": "Obesity Panel Evaluation", "d": "Senior obesity surgeons reviewed Shelly’s reports and prepared every travel detail smoothly."},
+    {"t": "Confident & Losing Weight", "d": "Arriving nervous, Shelly flew back rejuvenated and steadily shedding excess weight."}
+  ],
+  "glance": [
+    {"label": "Origin", "value": "California, USA"},
+    {"label": "Procedure", "value": "Bariatric weight loss surgery"}
+  ],
+  "cta_treatment": "weight loss surgery"
+}

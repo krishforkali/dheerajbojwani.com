@@ -1,0 +1,27 @@
+{
+  "patient": "Trevor Sanders",
+  "first_name": "Trevor",
+  "country": "UK",
+  "pronoun": "his",
+  "treatment": "Comprehensive Health Check-Up",
+  "category": "general",
+  "h1_em": "Check in India",
+  "hero_lead": "Within ten days of contacting Dr. Dheeraj Bojwani Consultants, Trevor Sanders flew from Manchester to New Delhi for a five-day Well Man Check, endoscopy, and spinal MRI guided by UK-trained specialists.",
+  "photo_quote": "It tool just 5 days to have all the tests at a fraction of the price or time scale it would cost on the NHS.",
+  "pull_quote": "All the consultants I was under, had trained in the UK at some point and always had time to speak or answer any questions.",
+  "own_words": "All the staff was pleasant",
+  "own_words_hl": "was pleasant",
+  "journey_hl": "Trevor’s 5-day check-up",
+  "steps": [
+    {"t": "Booked in Ten Days", "d": "Flights, visa, hotel, and hospital visits in New Delhi were ready ten days after his first contact."},
+    {"t": "Seamless Day-One Testing", "d": "Checking in at 9:00 a.m., Trevor had his first blood draw by 9:15 with staff escorting every scan."},
+    {"t": "Gastro & Spine Consultations", "d": "Nominating two specialists led to an endoscopy spotting hiatus hernia and a diagnostic back MRI."},
+    {"t": "Joint Specialist Review", "d": "Three UK-trained consultants reviewed all findings and mapped out medication, diet, and lifestyle steps."},
+    {"t": "Completed in Five Days", "d": "Finished in five days at a fraction of UK wait times and prices, Trevor gladly recommends the team."}
+  ],
+  "glance": [
+    {"label": "City", "value": "New Delhi, India"},
+    {"label": "Duration", "value": "5-day full Well Man Check"}
+  ],
+  "cta_treatment": "comprehensive health check-up"
+}

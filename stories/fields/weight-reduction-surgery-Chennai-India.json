@@ -1,0 +1,26 @@
+{
+  "patient": "Mrs. Carol",
+  "first_name": "Carol",
+  "country": "UK",
+  "pronoun": "her",
+  "treatment": "Weight Reduction Bariatric Surgery",
+  "category": "obesity",
+  "h1_em": "Goa Travel Package",
+  "hero_lead": "Once considered a hopeless weight case after exhausting countless programs in the UK, Mrs. Carol travelled to Chennai for bariatric surgery with Dr. Dheeraj Bojwani—losing 150 pounds and celebrating in Goa.",
+  "pull_quote": "Dr. Dheeraj Bojwani and his staff have helped me to lose 150 pounds and to keep it off.",
+  "own_words": "lose 150 pounds and to keep it off",
+  "own_words_hl": "keep it off",
+  "journey_hl": "Carol’s 150-pound milestone",
+  "steps": [
+    {"t": "Failed Diets & Hopelessness", "d": "Strict diets and jittery programs failed in the UK, leaving Carol worried nothing would work."},
+    {"t": "Inspired by Goa Testimonials", "d": "Patient stories pairing Chennai surgery with Goa recovery trips drew her to Dheeraj Bojwani’s site."},
+    {"t": "Education & Close Monitoring", "d": "Sincere clinical education, motivation, and close monitoring prepared her well in Chennai."},
+    {"t": "Successful Weight Reduction", "d": "Surgery went smoothly, launching steady weight reduction that totaled 150 pounds kept off."},
+    {"t": "Celebrating on Goa Beaches", "d": "Pairing surgery with the Goa travel package, Carol enjoyed lovely beaches and fitting old clothes again."}
+  ],
+  "glance": [
+    {"label": "Cities", "value": "Chennai & Goa, India"},
+    {"label": "Weight Lost", "value": "150 pounds kept off"}
+  ],
+  "cta_treatment": "weight reduction surgery"
+}

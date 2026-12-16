@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Chika",
+  "first_name": "Chika",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Cardiac Treatment",
+  "category": "heart",
+  "h1_em": "Procedures in India",
+  "hero_lead": "Seeking specialized heart treatment at a fraction of western hospital rates, Mr. Chika travelled from Nigeria to an accredited cardiac center in India with fluent English-speaking clinical staff.",
+  "pull_quote": "I am thankful to Dr.Dheeraj Bojwani Group and its staff for arranging my surgery under the best cardiac surgeon and at one of the best cardiac treatment center in India.",
+  "own_words": "quick recovery with minimal complications",
+  "own_words_hl": "minimal complications",
+  "journey_hl": "Chika’s cardiac care",
+  "steps": [
+    {"t": "Discovering Indian Heart Care", "d": "Online research revealed accredited cardiac treatment centers in India at one-fourth western prices."},
+    {"t": "Arranging Travel from Nigeria", "d": "Following consultations with coordinators, hospital admission and accommodation were smoothly set."},
+    {"t": "International Cardiac Team", "d": "A dedicated cardiologist and surgical team evaluated Chika’s heart condition thoroughly."},
+    {"t": "English-Speaking Hospital Care", "d": "Fluent English-speaking staff and cutting-edge cardiac diagnostics delivered calm, continuous care."},
+    {"t": "Sharing Praise Back Home", "d": "Delighted by the humane touch and hospitality, Chika recommends India warmly back in Nigeria."}
+  ],
+  "glance": [
+    {"label": "Hospital", "value": "Accredited Cardiac Center, India"},
+    {"label": "Care", "value": "Round-the-clock cardiac team"}
+  ],
+  "cta_treatment": "cardiac treatment"
+}

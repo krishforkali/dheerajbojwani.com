@@ -1,0 +1,26 @@
+{
+  "patient": "Mrs. Lizl",
+  "first_name": "Lizl",
+  "country": "South Africa",
+  "pronoun": "her",
+  "treatment": "Laparoscopic Gastric Bypass Surgery",
+  "category": "obesity",
+  "h1_em": "gastric bypass surgery",
+  "hero_lead": "Seeking relief from morbid obesity with international-grade hospital care at an affordable price, Mrs. Lizl travelled from South Africa to a Mumbai bariatric center under Dr. Dheeraj Bojwani’s guidance.",
+  "pull_quote": "Finally after getting a successful completion of her treatment Lizl thanked Dr. Bojwani for his genuine medical care services.",
+  "own_words": "genuine medical care services",
+  "own_words_hl": "care services",
+  "journey_hl": "Lizl’s Mumbai care",
+  "steps": [
+    {"t": "Seeking Gastric Bypass Care", "d": "Looking for quality obesity care at lower cost, Mrs. Lizl turned to bariatric centers in Mumbai."},
+    {"t": "Guiding from South Africa", "d": "Dr. Dheeraj Bojwani’s Healthcare group arranged hospital admission and specialist consultations."},
+    {"t": "Pre-Op Bariatric Evaluation", "d": "Surgeons walked her through laparoscopic gastric bypass pouch creation and dietary safeguards."},
+    {"t": "Laparoscopic Gastric Bypass", "d": "In Mumbai, modern surgical equipment and caring ward staff supported a smooth bypass operation."},
+    {"t": "Grateful Recovery", "d": "Completing treatment safely, Lizl expressed heartfelt thanks to Dr. Bojwani and his medical team."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Procedure", "value": "Laparoscopic gastric bypass"}
+  ],
+  "cta_treatment": "laparoscopic gastric bypass"
+}

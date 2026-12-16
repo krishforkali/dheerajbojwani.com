@@ -1,0 +1,27 @@
+{
+  "patient": "Mrs. Otuoma",
+  "first_name": "Otuoma",
+  "country": "Tanzania",
+  "pronoun": "her",
+  "treatment": "Total Knee Replacement",
+  "category": "joint",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Referred by her Tanzanian GP to Dr. Dheeraj Bojwani Consultants, Mrs. Otuoma underwent total knee replacement in India—walking with a walker in week one and cycling again within a month.",
+  "photo_quote": "Within one week of surgery, I was using a walker to assist me in movement.",
+  "pull_quote": "Within one month, I was completely mobile and able to resume most of my normal everyday activities. I was riding my bicycle in the neighborhood.",
+  "own_words": "riding my bicycle in the neighborhood",
+  "own_words_hl": "the neighborhood",
+  "journey_hl": "Otuoma’s 1-month milestone",
+  "steps": [
+    {"t": "GP’s India Referral", "d": "Mrs. Otuoma’s GP in Tanzania recommended Dr. Dheeraj Bojwani Consultants for total knee replacement."},
+    {"t": "Coordinated Care Plan", "d": "Dr. Bojwani organized her orthopedic surgery in India with thorough, attentive hospitality."},
+    {"t": "Daily Hospital Physiotherapy", "d": "Nurses, physical therapists, and occupational therapists supported daily guided therapy post-op."},
+    {"t": "Walker & Cane Milestones", "d": "Using a walker in week one and a cane in week two, she was in her pool at home by week three."},
+    {"t": "Cycling Within a Month", "d": "Diligently following therapy orders, Otuoma was cycling around her neighborhood within one month."}
+  ],
+  "glance": [
+    {"label": "Recovery", "value": "Pool at 3 wks · cycling at 1 mo"},
+    {"label": "Hospital", "value": "Orthopedic Center, India"}
+  ],
+  "cta_treatment": "total knee replacement surgery"
+}

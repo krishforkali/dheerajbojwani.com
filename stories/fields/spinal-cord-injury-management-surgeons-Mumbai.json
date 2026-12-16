@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Ney Lopez",
+  "first_name": "Ney",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Lumbar Decompression Surgery",
+  "category": "spine",
+  "h1_em": "are the best",
+  "hero_lead": "Advised by his GP to seek Mumbai’s spinal specialists for severe back pain, Mr. Ney Lopez travelled privately from the USA under Dr. Dheeraj Bojwani’s guidance for lumbar decompression surgery.",
+  "pull_quote": "My spine surgery procedure went very smoothly and the surgery center was top-notch.",
+  "own_words": "made me feel very comfortable",
+  "own_words_hl": "very comfortable",
+  "journey_hl": "Ney’s Mumbai care",
+  "steps": [
+    {"t": "GP Recommends Mumbai", "d": "Facing severe back pain needing surgery, Ney’s GP noted Mumbai’s spine specialists lead the field."},
+    {"t": "Deciding on Private Care", "d": "With no direct local referrals, Ney searched online and found Dheeraj Bojwani’s website."},
+    {"t": "Rapid Doctor Response", "d": "Dr. Bojwani responded quickly to his questions and coordinated top spine care in Mumbai."},
+    {"t": "Lumbar Decompression", "d": "His operation proceeded smoothly in a modern surgical center under expert spine specialists."},
+    {"t": "Best Hospital Hospitality", "d": "Attentive staff kept him comfortable throughout recovery, earning his heartfelt praise."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Procedure", "value": "Lumbar decompression surgery"}
+  ],
+  "cta_treatment": "lumbar decompression surgery"
+}

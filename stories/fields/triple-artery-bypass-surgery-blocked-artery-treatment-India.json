@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Ibako",
+  "first_name": "His Sister",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Triple Artery Bypass Surgery",
+  "category": "heart",
+  "h1_em": "Artery Treatment",
+  "hero_lead": "When medications failed for his sister’s coronary artery disease, Mr. Ibako brought her from Nigeria to India for triple artery bypass surgery followed by two days of ICU care.",
+  "pull_quote": "today, we live with happiness in our minds and gratitude in our hearts for Dheeraj Bojwani Health Group and its assistants who helped my sister in her sucessful Triple artery bypass surgery in India.",
+  "own_words": "looked into every detail for my sister’s better health",
+  "own_words_hl": "better health",
+  "journey_hl": "his sister’s bypass",
+  "steps": [
+    {"t": "Failing Heart Medications", "d": "Long-term medication failed to stop coronary artery decline, so her cardiologist urged bypass surgery."},
+    {"t": "Seeking Trusted Guidance", "d": "Frightened yet hopeful, Ibako turned to Dheeraj Bojwani Health Group to organize cardiac care in India."},
+    {"t": "Spotless Private Lodging", "d": "Clean rooms stocked with fresh fruit and attentive, smiling staff put brother and sister at ease."},
+    {"t": "Triple Artery Bypass Surgery", "d": "Surgeons grafted healthy blood vessels to reroute flow cleanly around three blocked coronary arteries."},
+    {"t": "Two Days of ICU Recovery", "d": "Ventilated only six hours post-op, she stabilized smoothly over two ICU days and returned home grateful."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his sister"},
+    {"label": "ICU Care", "value": "2 days post-op monitoring"}
+  ],
+  "cta_treatment": "triple artery bypass surgery"
+}

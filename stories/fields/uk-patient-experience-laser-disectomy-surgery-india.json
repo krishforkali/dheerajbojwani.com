@@ -1,0 +1,27 @@
+{
+  "patient": "Asif",
+  "first_name": "Asif",
+  "country": "UK",
+  "pronoun": "his",
+  "treatment": "Laser Discectomy Surgery",
+  "category": "spine",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Aggravating a police duty back injury until IV narcotics and epidurals left him sleeping just two hours a night, Asif flew from the UK to India within six days for laser discectomy and full pain relief.",
+  "photo_quote": "within 6 days I was seen in the hospital in which I was supposed to get my laser disectomy surgery in India",
+  "pull_quote": "I was not feeling any pain in the back or leg. I was happy that I got my life back.",
+  "own_words": "I got my life back",
+  "own_words_hl": "life back",
+  "journey_hl": "Asif’s rapid relief",
+  "steps": [
+    {"t": "Aggravated Police Injury", "d": "Electrical shooting nerve pain down his left leg immobilized Asif after worsening an April 2007 injury."},
+    {"t": "Two Hours Sleep on Narcotics", "d": "IV narcotics and epidural injections gave fleeting relief, leaving him exhausted and facing lifelong pain."},
+    {"t": "Hospital Visit in Six Days", "d": "Reluctant about open surgery, he found laser discectomy online and was in India six days later."},
+    {"t": "Laser Discectomy in India", "d": "Surgeons completed his minimally invasive laser discectomy cleanly at a partner hospital."},
+    {"t": "No Back or Leg Pain", "d": "Completely free of back and leg pain post-op, Asif felt he had reclaimed his quality of life."}
+  ],
+  "glance": [
+    {"label": "Timeline", "value": "Seen in hospital within 6 days"},
+    {"label": "Procedure", "value": "Laser discectomy"}
+  ],
+  "cta_treatment": "laser discectomy surgery"
+}

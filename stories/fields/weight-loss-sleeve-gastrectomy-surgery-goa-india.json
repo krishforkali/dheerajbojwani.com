@@ -1,0 +1,26 @@
+{
+  "patient": "Ms. Jelly",
+  "first_name": "Jelly",
+  "country": "Tanzania",
+  "pronoun": "her",
+  "treatment": "Sleeve Gastrectomy Surgery",
+  "category": "obesity",
+  "h1_em": "Goa in India",
+  "hero_lead": "Assisted by Dheeraj Bojwani Consultants, Ms. Jelly travelled from Tanzania to Mumbai for laparoscopic sleeve gastrectomy and began losing weight steadily with proper diet and exercise.",
+  "pull_quote": "Proper diet and physical exercices made her to loose weight at a faster pace.",
+  "own_words": "started loosing weight at a balanced rate",
+  "own_words_hl": "balanced rate",
+  "journey_hl": "Jelly’s weight-loss care",
+  "steps": [
+    {"t": "Choosing Sleeve Gastrectomy", "d": "Seeking single-stage weight reduction without a gastric band implant, Jelly looked to India."},
+    {"t": "Support from Dheeraj Bojwani", "d": "Dheeraj Bojwani Consultants arranged her travel and bariatric surgical care in Mumbai."},
+    {"t": "Hospital Bariatric Workup", "d": "Specialists checked her readiness for laparoscopic sleeve gastrectomy without foreign implants."},
+    {"t": "Laparoscopic Sleeve Procedure", "d": "Surgeons stapled and shaped a compact gastric sleeve to gently limit daily food portions."},
+    {"t": "Balanced Weight Reduction", "d": "Combined with healthy diet and exercise, Jelly began shedding weight at a steady, healthy pace."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Procedure", "value": "Laparoscopic sleeve gastrectomy"}
+  ],
+  "cta_treatment": "sleeve gastrectomy surgery"
+}

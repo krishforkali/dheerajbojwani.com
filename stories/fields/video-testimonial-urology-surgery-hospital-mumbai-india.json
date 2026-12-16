@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Jonathan",
+  "first_name": "Jonathan",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Complex Urology Surgery",
+  "category": "urology",
+  "h1_em": "Mumbai in India",
+  "hero_lead": "Mr. Jonathan travelled from the USA to Mumbai for complex urosurgery arranged by Dheeraj Bojwani Healthcare Consultants, recovering quickly in a welcoming hospital setting at reasonable prices.",
+  "pull_quote": "I feel more confident with my new life.",
+  "own_words": "a sense of being complete and healthy again",
+  "own_words_hl": "healthy again",
+  "journey_hl": "Jonathan’s Mumbai recovery",
+  "steps": [
+    {"t": "Turning to Mumbai Experts", "d": "Seeking skilled complex urology care abroad, Jonathan partnered with Dheeraj Bojwani Consultants."},
+    {"t": "Clear Medical Guidance", "d": "Transparent guidance and kindness eased his anxiety before travelling from the USA to Mumbai."},
+    {"t": "Welcoming Atmosphere", "d": "Friendly staff created a relaxed, reassuring hospital atmosphere tailored to healing."},
+    {"t": "Artful Urology Surgery", "d": "Skilled Mumbai surgeons operated with precision at an affordable international fee."},
+    {"t": "Healthy & Confident Again", "d": "Recovering quickly, Jonathan left feeling complete, healthy, and confident in his new life."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Procedure", "value": "Complex urology surgery"}
+  ],
+  "cta_treatment": "urology surgery"
+}

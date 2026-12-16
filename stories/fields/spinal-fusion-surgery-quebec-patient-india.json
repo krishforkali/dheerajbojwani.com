@@ -1,0 +1,27 @@
+{
+  "patient": "Vanessa Barnes",
+  "first_name": "Vanessa",
+  "country": "Canada",
+  "pronoun": "her",
+  "treatment": "Spinal Fusion Surgery",
+  "category": "spine",
+  "h1_em": "Patient in India",
+  "hero_lead": "Completely free of pain since leaving hospital after her spinal fusion surgery in India, Vanessa Barnes from Quebec passed her three-month check-up cleanly and returned gradually to swimming and work.",
+  "photo_quote": "I have had no pain at all since leaving the hospital after my spinal fusion surgery which is amazing.",
+  "pull_quote": "I can now go back to swimming which I am building up gradually.",
+  "own_words": "I have had no pain at all",
+  "own_words_hl": "no pain at all",
+  "journey_hl": "Vanessa’s spinal recovery",
+  "steps": [
+    {"t": "Choosing Abroad-Trained Team", "d": "Seeking timely relief, Vanessa placed her spinal fusion surgery with Dheeraj Bojwani Consultants."},
+    {"t": "First-Class Hospital Care", "d": "Abroad-trained surgeons operated cleanly while supportive nurses and housekeeping tended every detail."},
+    {"t": "Round-the-Clock Rounds", "d": "Head nurses and members of the medical team checked in regularly throughout her stay."},
+    {"t": "Fast Return to Work", "d": "Leaving hospital completely free of spinal pain, she was able to return to work quickly."},
+    {"t": "Cleared to Swim at 3 Months", "d": "Following reassuring 1-month X-rays and a glowing 3-month check-up in Quebec, she resumed swimming."}
+  ],
+  "glance": [
+    {"label": "Origin", "value": "Quebec, Canada"},
+    {"label": "Milestone", "value": "Zero pain · cleared to swim at 3 mos"}
+  ],
+  "cta_treatment": "spinal fusion surgery"
+}

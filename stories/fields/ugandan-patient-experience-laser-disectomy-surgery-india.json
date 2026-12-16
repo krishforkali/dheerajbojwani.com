@@ -1,0 +1,27 @@
+{
+  "patient": "Juliana",
+  "first_name": "Juliana",
+  "country": "Uganda",
+  "pronoun": "her",
+  "treatment": "Laser Discectomy Surgery",
+  "category": "spine",
+  "h1_em": "Surgery India",
+  "hero_lead": "Stopped from running and barely able to walk by sciatic nerve pain—while facing $30,000 uninsured quotes—Juliana flew from Uganda to India with her brother within three weeks for laser discectomy.",
+  "photo_quote": "within 3 weeks was in India having the Laser Disectomy Surgery done.",
+  "pull_quote": "My back has been great ever since",
+  "own_words": "My back has been great ever since",
+  "own_words_hl": "great ever since",
+  "journey_hl": "Juliana’s spine relief",
+  "steps": [
+    {"t": "Sciatica Halts Running", "d": "Severe lower-back and left-leg sciatic pain ended Juliana’s running and made walking painful."},
+    {"t": "Blocked by $30,000 Quotes", "d": "Without private insurance, $30,000 fees pushed her to search abroad and email her MRI to India."},
+    {"t": "In India Within Three Weeks", "d": "Following rapid email replies, Juliana and her brother landed in India just three weeks later."},
+    {"t": "Laser Discectomy Surgery", "d": "In a modern hospital with first-class flights and guesthouse stay, she paid under a quarter of US rates."},
+    {"t": "Lasting Back Comfort", "d": "Pain-free since her laser discectomy, Juliana recommends India wholeheartedly for medical care."}
+  ],
+  "glance": [
+    {"label": "Companion", "value": "Travelled with her brother"},
+    {"label": "Timeline", "value": "Arrived in India within 3 weeks"}
+  ],
+  "cta_treatment": "laser discectomy surgery"
+}

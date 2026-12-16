@@ -1,0 +1,28 @@
+{
+  "patient": "Fayme Cressac",
+  "first_name": "Fayme",
+  "country": "Zambia",
+  "pronoun": "her",
+  "treatment": "Spinal Fusion & Herniated Disc Surgery",
+  "category": "spine",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Writhing on painkillers after an accident caused a herniated lumbar disc in Zambia, teacher Fayme Cressac flew with her friend Jayme to India for bilateral spinal fusion with Dr. S. Karunakaran.",
+  "photo_quote": "now more than 2 years after my Spinal Fusion Surgery in India I am leading an active and healthy life.",
+  "pull_quote": "I woke up with Jayme sitting next to my bed and the hospital staff in attendance.",
+  "own_words": "leading an active and healthy life",
+  "own_words_hl": "healthy life",
+  "journey_hl": "Fayme’s two-year victory",
+  "steps": [
+    {"t": "Accident Leaves Nerve Pain", "d": "Taking a leave from teaching in Zambia, Fayme needed urgent surgery for an accident-injured disc."},
+    {"t": "Choosing Dr. S. Karunakaran", "d": "Comparing several agencies, she picked Dheeraj Bojwani Consultants and chose Dr. S. Karunakaran."},
+    {"t": "Special Airline Assistance", "d": "Flying with her friend Jayme, airline mobility help and plush hotel transfers eased her severe pain."},
+    {"t": "MRI-Guided Spinal Fusion", "d": "After pre-op MRI planning, Dr. Karunakaran removed the herniated disc and placed bone graft stabilization."},
+    {"t": "Healthy Over Two Years Later", "d": "Discharged to recover with brace precautions and physio back home, she stays active two years later."}
+  ],
+  "glance": [
+    {"label": "Surgeon", "value": "Dr. S. Karunakaran"},
+    {"label": "Follow-Up", "value": "Active & healthy 2+ yrs post-op"}
+  ],
+  "sign": {"closing": "Thank You", "name": "Fayme Cressac", "place": "Zambia"},
+  "cta_treatment": "spinal fusion surgery"
+}

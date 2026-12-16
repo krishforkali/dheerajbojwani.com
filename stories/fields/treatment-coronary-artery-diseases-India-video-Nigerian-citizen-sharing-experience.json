@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Isiaka Taiwo",
+  "first_name": "Isiaka",
+  "country": "Nigeria",
+  "pronoun": "his",
+  "treatment": "Coronary Artery Bypass Surgery",
+  "category": "heart",
+  "h1_em": "sharing his experience",
+  "hero_lead": "Suffering dizziness and constant chest pain from blocked coronary arteries in Nigeria, Mr. Isiaka Taiwo met his cardiac surgeon within an hour of landing in New Delhi and returned to normal life in a month.",
+  "pull_quote": "Within a month only, I was back to my normal life. I feel great now.",
+  "own_words": "back to my normal life",
+  "own_words_hl": "normal life",
+  "journey_hl": "Isiaka’s Delhi recovery",
+  "steps": [
+    {"t": "Chest Pain & ECG Findings", "d": "Dizziness and chest pain led Nigerian tests and ECGs to reveal blocked coronary arteries."},
+    {"t": "Comparing Delhi Packages", "d": "Finding no local cure, Isiaka spoke with Dheeraj Bojwani executives and booked care in Delhi."},
+    {"t": "Met Surgeon Within One Hour", "d": "Picked up at the airport, he met his friendly cardiac surgeon within an hour of landing."},
+    {"t": "Two-Hour Bypass Surgery", "d": "At a New Delhi hospital, surgeons completed coronary artery bypass grafting smoothly in two hours."},
+    {"t": "Back to Normal in One Month", "d": "Following cardiac precautions strictly, Mr. Taiwo returned to his normal daily life within a month."}
+  ],
+  "glance": [
+    {"label": "City", "value": "New Delhi, India"},
+    {"label": "Surgery", "value": "2-hour CABG · normal in 1 mo"}
+  ],
+  "cta_treatment": "coronary artery surgery"
+}

@@ -1,0 +1,27 @@
+{
+  "patient": "Mr. Uche Sewawa",
+  "first_name": "His Daughter",
+  "country": "Zambia",
+  "pronoun": "his",
+  "treatment": "Spinal Fistula Surgery",
+  "category": "spine",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Terrified seeing his young daughter cry in pain from a spinal fistula in Zambia, Mr. Uche Sewawa brought her to India with Dr. Dheeraj Bojwani’s prompt support and watched her return healthy and smiling.",
+  "photo_quote": "Now I am so happy when I see my daughter normal and healthy.",
+  "pull_quote": "Before the surgery my child used to cry due to pain but now he is very happy and do not have any pain.",
+  "own_words": "my daughter normal and healthy",
+  "own_words_hl": "normal and healthy",
+  "journey_hl": "his daughter’s relief",
+  "steps": [
+    {"t": "Fearing for His Daughter", "d": "Seeing a spinal fistula disorder make his daughter cry in pain left Uche deeply anxious in Zambia."},
+    {"t": "Reassured by Dr. Bojwani", "d": "A calm talk with Dr. Dheeraj Bojwani assured him of skilled, affordable pediatric spine care."},
+    {"t": "Prompt Trip Arrangement", "d": "Consultants arranged their travel early so his daughter could undergo surgery without needless delay."},
+    {"t": "Spinal Fistula Surgery", "d": "Skilled doctors and caring nurses treated the spinal fistula inside a modern Indian hospital."},
+    {"t": "Normal, Pain-Free Childhood", "d": "Completely free of pain afterward, his daughter returned to joyful, healthy childhood in Zambia."}
+  ],
+  "glance": [
+    {"label": "Patient’s Relative", "value": "Treatment was for his daughter"},
+    {"label": "Hospital", "value": "Spine Surgery Center, India"}
+  ],
+  "cta_treatment": "spinal fistula surgery"
+}

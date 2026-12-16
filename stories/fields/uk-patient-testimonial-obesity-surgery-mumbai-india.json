@@ -1,0 +1,27 @@
+{
+  "patient": "Kirsty Williamson",
+  "first_name": "Kirsty",
+  "country": "UK",
+  "pronoun": "her",
+  "treatment": "Obesity Surgery",
+  "category": "obesity",
+  "h1_em": "Mumbai, India",
+  "hero_lead": "Seeking compassionate bariatric care abroad, Kirsty Williamson travelled from the UK to Mumbai where unhurried pre-op answers, gentle theatre staff, and thoughtful hospitality lifted her spirits.",
+  "photo_quote": "I was made me feel very safe and secure emotionally, while under your medical care.",
+  "pull_quote": "I was presented with the beautiful and stunning huge boquet of flowers when I went home after my surgery, I really appreciate your hospitality.",
+  "own_words": "feel very safe and secure emotionally",
+  "own_words_hl": "secure emotionally",
+  "journey_hl": "Kirsty’s Mumbai care",
+  "steps": [
+    {"t": "Getting Every Answer First", "d": "Kirsty felt comfortable asking Dr. Bojwani even the smallest questions before deciding on Mumbai."},
+    {"t": "Emotional Reassurance", "d": "Open, supportive conversations made her feel emotionally safe and prepared for obesity surgery."},
+    {"t": "Gentle Operating Team", "d": "Kind operating theatre assistants and skilled Mumbai surgeons put her completely at ease."},
+    {"t": "Lifted Spirits Post-Op", "d": "Recovering well after surgery, Kirsty felt her high spirits return under attentive hospital care."},
+    {"t": "Farewell Flowers & Care", "d": "Presented with a stunning bouquet of flowers upon heading home, she deeply praised the team."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Mumbai, India"},
+    {"label": "Procedure", "value": "Bariatric obesity surgery"}
+  ],
+  "cta_treatment": "obesity surgery"
+}

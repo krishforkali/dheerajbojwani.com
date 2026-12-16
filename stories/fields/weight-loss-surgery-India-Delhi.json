@@ -1,0 +1,26 @@
+{
+  "patient": "Ms. Karen Callard",
+  "first_name": "Karen",
+  "country": "UK",
+  "pronoun": "her",
+  "treatment": "Weight Loss Surgery",
+  "category": "obesity",
+  "h1_em": "Delhi, in India",
+  "hero_lead": "Struggling with daily chores and depression from excess weight while facing steep UK costs, Ms. Karen Callard travelled to Delhi after talking with a friend and reading patient testimonials.",
+  "pull_quote": "Physically also, I am feeling much better.",
+  "own_words": "I am feeling much better",
+  "own_words_hl": "much better",
+  "journey_hl": "Karen’s Delhi recovery",
+  "steps": [
+    {"t": "Hindered by Excess Weight", "d": "Struggling with daily chores and worsening depression, Karen needed relief from steep UK costs."},
+    {"t": "A Friend’s Recent Trip", "d": "A friend who returned from India shared affordable treatment details and pointed her to search online."},
+    {"t": "Reading Obesity Testimonials", "d": "Clear website details and former patients’ stories convinced Karen to pick Dheeraj Bojwani Group."},
+    {"t": "Surgery with Zero Waitlist", "d": "In Delhi, modern hospital facilities and cooperative staff made surgical care seamless and prompt."},
+    {"t": "Physically Stronger & Happier", "d": "Feeling much better physically alongside proud family and friends, Karen trusts India for future care."}
+  ],
+  "glance": [
+    {"label": "City", "value": "Delhi, India"},
+    {"label": "Wait Time", "value": "Immediate scheduling"}
+  ],
+  "cta_treatment": "weight loss surgery"
+}

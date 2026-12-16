@@ -1,0 +1,27 @@
+{
+  "patient": "Hana Julienne",
+  "first_name": "Hana",
+  "country": "Cameroon",
+  "pronoun": "her",
+  "treatment": "Brain Aneurysm Surgery",
+  "category": "neuro",
+  "h1_em": "Surgery in India",
+  "hero_lead": "When fainting and double vision uncovered a 1-inch unruptured brain aneurysm in Cameroon, 23-year-old Hana Julienne travelled to India with her father for minimally invasive clipping by Dr. Bipin Swarna Walia.",
+  "photo_quote": "It was solely due to the timely diagnosis and flawless treatment done by Dr. Bipin that I could sail through this life-threatening condition with added ease.",
+  "pull_quote": "I can do all things like a normal person; however, I avoid taking physically demanding jobs like climbing stairs or running, etc.",
+  "own_words": "living a normal life",
+  "own_words_hl": "normal life",
+  "journey_hl": "Hana’s aneurysm recovery",
+  "steps": [
+    {"t": "Fainting & Double Vision", "d": "Frequent headaches escalated into fainting, and scans revealed a 1-inch brain aneurysm."},
+    {"t": "Choosing Dr. Bipin Walia", "d": "Reviewing neurosurgeon profiles via Dheeraj Bojwani Consultants led Hana to Dr. Bipin Swarna Walia."},
+    {"t": "Travelling with Her Father", "d": "With visas and suites arranged, Hana flew in with her father and met Dr. Walia the next morning."},
+    {"t": "Robotic Aneurysm Clipping", "d": "After clear risk counseling and pre-op tests, Dr. Walia sealed the aneurysm in a three-hour surgery."},
+    {"t": "Smoke-Free Normal Life", "d": "Quitting smoking and completing hospital rehab, Hana regained strength and lives a normal life."}
+  ],
+  "glance": [
+    {"label": "Surgeon", "value": "Dr. Bipin Swarna Walia"},
+    {"label": "Procedure", "value": "Robotic clipping · 1-inch aneurysm"}
+  ],
+  "cta_treatment": "brain aneurysm surgery"
+}

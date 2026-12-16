@@ -1,0 +1,26 @@
+{
+  "patient": "Mr. Ricky Sablet",
+  "first_name": "Ricky",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Spinal Decompression Surgery",
+  "category": "spine",
+  "h1_em": "eternal back pain",
+  "hero_lead": "Faced with crowded clinics and steep fees in Florida for worsening back pain, Mr. Ricky Sablet travelled from the USA to Delhi for spinal decompression and was driving again within four weeks.",
+  "pull_quote": "Well after 4 weeks of my Spinal decompression surgery in India I resumed my old life style, I was driving, moving around all the places.",
+  "own_words": "resumed my old life style",
+  "own_words_hl": "life style",
+  "journey_hl": "Ricky’s Delhi recovery",
+  "steps": [
+    {"t": "Worsening Daily Back Pain", "d": "Blood tests and X-rays confirmed Ricky needed decompression, though local costs and crowds blocked care."},
+    {"t": "Affordable Delhi Packages", "d": "After comparing countries, he called Dheeraj Bojwani Group whose expert team explained clear options."},
+    {"t": "Airport Meet in Delhi", "d": "Picked up at Delhi Airport, Ricky met his spine surgeon, who shared his stabilization plan clearly."},
+    {"t": "Spinal Decompression Surgery", "d": "Under general anesthesia, surgeons relieved pressure on the nerve and stabilized the spine smoothly."},
+    {"t": "Driving Within Four Weeks", "d": "Starting physiotherapy the next day, Ricky followed walking guidance and was driving within four weeks."}
+  ],
+  "glance": [
+    {"label": "Origin", "value": "Florida, USA"},
+    {"label": "City", "value": "Delhi, India · Driving at 4 wks"}
+  ],
+  "cta_treatment": "spinal decompression surgery"
+}
