@@ -726,3 +726,7 @@
 .sf-mission{display:flex;flex-direction:column;justify-content:center}
 .sf-trust .sf-take.sf-facts li>span{display:block}
 .sf-trust .sf-author{margin-top:24px!important}
+
+/* patient success pages: blue top border on photo card, no yellow ring on signature photo */
+html body .ps-photo{border-top-color:#123B5D}
+html body .ps-sign img{border:0}
