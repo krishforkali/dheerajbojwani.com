@@ -730,3 +730,4 @@
 /* patient success pages: blue top border on photo card, no yellow ring on signature photo */
 html body .ps-photo{border-top-color:#123B5D}
 html body .ps-sign img{border:0}
+html body .ps-ask{border-top:0}
