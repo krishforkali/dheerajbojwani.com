@@ -361,11 +361,15 @@ def build(f):
     if len(gl) < 5:
         gl.append(('g_arr', 'Arranged By', 'Dheeraj Bojwani Consultants'))
     dl = ''.join('<div><dt><i>%s</i>%s</dt><dd>%s</dd></div>' % (SVG[k], esc(l), esc(v)) for k, l, v in gl)
-    story = ('<section class="sf-sec ps-story" id="story"><div class="sf-w ps-mGrid"><article class="ps-letter">%s<div class="ps-body">%s</div>%s%s</article>'
+    vital = vital_html(d)
+    left_col = '<article class="ps-letter">%s<div class="ps-body">%s</div>%s</article>' % (media, body_html(d, fl), sign_html)
+    if vital:
+        left_col = '<div class="ps-col">%s%s</div>' % (left_col, vital)
+    story = ('<section class="sf-sec ps-story" id="story"><div class="sf-w ps-mGrid">%s'
              '<aside class="ps-side"><div class="ps-glance"><h3>Story at a Glance</h3><dl>%s</dl></div>'
              '<div class="ps-ask"><h3>Need the Same Treatment?</h3><p>Send your reports and get a no-obligation medical opinion from senior surgeons in India.</p>'
              '<a class="n-btn gold" href="/quote.html">Get Expert Opinion<i class="ar">&rarr;</i></a>%s</div></aside></div></section>\n'
-             ) % (media, body_html(d, fl), vital_html(d), sign_html, dl, wa_btn)
+             ) % (left_col, dl, wa_btn)
     steps = ''.join('<li><b>%d</b><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(s['t']), esc(s['d'])) for i, s in enumerate(fl['steps'][:5]))
     first = fl.get('first_name') or name
     jour = ('<section class="sf-sec sf-tint ps-jour"><div class="sf-w"><div class="sf-h sf-hc"><p class="sf-eye">The Journey</p>'
