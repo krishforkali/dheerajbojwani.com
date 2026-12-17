@@ -2475,7 +2475,7 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 .ps-page .ps-story{padding-bottom:28px}
 .ps-page .ps-jour{padding-top:32px}
 .ps-col{min-width:0}
-@media(min-width:960px){html body .ps-mGrid:has(>.ps-col){row-gap:0}html body .ps-mGrid:has(>.ps-col)>.ps-side{grid-row:1}}
+@media(min-width:960px){html body .ps-mGrid:has(>.ps-col){row-gap:0}html body .ps-mGrid:has(>.ps-col)>.ps-side{grid-row:1}html body .ps-col>.ps-vital{margin-top:44px}}
 .ps-vital{margin:24px 0 0;padding:28px 32px;border-radius:22px;background:#fff;border:1px solid var(--lb2,#e7f0f7);color:var(--nv,#123b5d);box-shadow:0 14px 34px rgba(18,59,93,.07)}
 .ps-vitalTop .sf-eye{margin:0 0 6px;color:var(--nv,#123b5d)}
 .ps-vitalTop h3{margin:0;font-size:clamp(18px,2vw,22px);line-height:1.25;font-weight:800;color:var(--nv,#123b5d)}
