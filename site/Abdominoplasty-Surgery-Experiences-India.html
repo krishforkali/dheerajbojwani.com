@@ -43,8 +43,12 @@ a.ps-pnCard:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(18,59,9
 .ps-pnTitle{font-size:15px;font-weight:700;line-height:1.35;color:#123b5d;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .ps-pnCard.is-disabled .ps-pnTitle{color:#94a3b8;font-weight:600}
 .ps-pnAll{justify-content:center;padding:0 28px;min-height:76px;border-radius:999px;background:#F9DD72;color:#123b5d;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 8px 22px rgba(249,221,114,.3);transition:transform .2s ease,box-shadow .2s ease}
-.ps-pnAll:hover{transform:translateY(-2px);background:#fce798;box-shadow:0 14px 28px rgba(249,221,114,.45)}
+html body .ps-pn .ps-pnAll:hover,html body .ps-pn .ps-pnAll:focus-visible{transform:translateY(-2px);background:#fce798;color:#123b5d;box-shadow:0 12px 26px rgba(245,197,24,.38)}
 .ps-pnAll svg{width:18px;height:18px;flex:none}
+/* One yellow for every yellow button on this page: #fce798 (hover is a touch lighter) */
+html body .n-btn.gold,html body .h-head .quote,html body.ps-lt .ps-ask .n-btn.gold,html body.ps-lt .sf-ctaBtns .n-btn.gold,html body .ps-pn .ps-pnAll{background:#fce798;color:#123b5d;box-shadow:0 8px 22px rgba(252,231,152,.45)}
+html body .n-page .n-btn.gold:hover,html body .n-btn.gold:hover,html body .h-head .quote:hover,html body.ps-lt .ps-ask .n-btn.gold:hover,html body.ps-lt .sf-ctaBtns .n-btn.gold:hover,html body .ps-pn .ps-pnAll:hover,html body .ps-pn .ps-pnAll:focus-visible{background:#fff1b8;color:#123b5d;box-shadow:0 12px 26px rgba(252,231,152,.6)}
+html body .ps-pBtn{background:#fce798;color:#123b5d;box-shadow:0 0 0 10px rgba(252,231,152,.3)}
 /* Tighter gap between More Patient Stories and About the author */
 html body .ps-moreS{padding-bottom:20px}
 html body .ps-author.sf-sec{padding-top:0;padding-bottom:48px}
@@ -56,7 +60,7 @@ html body .ps-vitalTop>div{display:block}
 html body .ps-vitalTop .sf-eye{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 8px}
 html body .ps-vitalTop h3{font-size:clamp(19px,2vw,23px)}
 @media(max-width:900px){.ps-pn{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.ps-pnAll{grid-column:1/-1;order:-1;min-height:56px;border-radius:16px}.ps-pnCard{padding:14px 16px}}
-@media(max-width:560px){.ps-pn{grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr);gap:8px}.ps-pnAll{grid-column:auto;order:0;min-height:0;padding:0;border-radius:14px;font-size:0;letter-spacing:0;gap:0}.ps-pn .ps-pnAll{display:flex;align-items:center;justify-content:center;padding:0;text-indent:0}.ps-pnAll svg{display:block;width:26px;height:26px;margin:0}.ps-pn .ps-pnCard{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:8px;align-items:center;align-content:start;padding:11px 12px;border-radius:14px}.ps-pnTxt{display:contents}.ps-pnIco{display:grid;width:24px;height:24px;grid-column:1;grid-row:1}.ps-pnIco svg{width:13px;height:13px}.ps-pnLbl{grid-column:2;grid-row:1;font-size:10px;letter-spacing:.12em}.ps-pnTitle{grid-column:1/-1;grid-row:2;font-size:12.5px;line-height:1.3}.ps-pn .ps-pnNext{grid-template-columns:minmax(0,1fr) auto;text-align:right}.ps-pnNext .ps-pnLbl{grid-column:1;justify-self:end}.ps-pnNext .ps-pnIco{grid-column:2}.ps-pnX,.ps-pnCard.is-disabled .ps-pnTitle{display:none}}
+@media(max-width:560px){.ps-pn{grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr);gap:8px}.ps-pnAll{grid-column:auto;order:0;min-height:0;padding:0;border-radius:14px;font-size:0;letter-spacing:0;gap:0}.ps-pn .ps-pnAll{display:flex;align-items:center;justify-content:center;gap:0;padding:0;text-indent:0}.ps-pnAll svg{display:block;width:26px;height:26px;margin:0}.ps-pn .ps-pnCard{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:8px;align-items:center;align-content:start;padding:11px 12px;border-radius:14px}.ps-pnTxt{display:contents}.ps-pnIco{display:grid;width:24px;height:24px;grid-column:1;grid-row:1}.ps-pnIco svg{width:13px;height:13px}.ps-pnLbl{grid-column:2;grid-row:1;font-size:10px;letter-spacing:.12em}.ps-pnTitle{grid-column:1/-1;grid-row:2;font-size:12.5px;line-height:1.3}.ps-pn .ps-pnNext{grid-template-columns:minmax(0,1fr) auto;text-align:right}.ps-pnNext .ps-pnLbl{grid-column:1;justify-self:end}.ps-pnNext .ps-pnIco{grid-column:2}.ps-pnX,.ps-pnCard.is-disabled .ps-pnTitle{display:none}}
 </style>
 <script>
 if (/(^|\.)dheerajbojwani\.com$/.test(location.hostname)) {
