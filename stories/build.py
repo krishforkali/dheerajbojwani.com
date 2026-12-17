@@ -327,11 +327,12 @@ def build(f):
     h1_html = (esc(h1[:-len(em)]) + '<em>' + esc(h1[-len(em):]) + '</em>') if em and h1.endswith(em) and len(em) < len(h1) else esc(h1)
     wa_btn = '<a class="n-btn sf-waSolid" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a>' % (WA_LINK, SVG['wa'])
     gold_ic = SVG['g_treat'].replace('stroke-width="2"', 'stroke-width="1.9"')
-    hero = ('<section class="sf-hero3 ps-hero ps-halftone ps-ht-soft"><div class="sf-w ps-hGrid"><div class="ps-hTxt">'
+    hero_cls = 'sf-hero3 ps-hero ps-halftone ps-ht-soft' + (' ps-wave' if fl.get('hero_wave') else '')
+    hero = ('<section class="%s"><div class="sf-w ps-hGrid"><div class="ps-hTxt">'
             '<a class="sf-h3Eye" href="%s">Patient Success Story%s</a><h1>%s</h1><p class="sf-h3Sub">%s</p>'
             '<p class="sf-h3Btns"><a class="n-btn gold" href="/quote.html">%sGet Expert Opinion<i class="ar">&rarr;</i></a>'
             '<a class="sf-h3Wa" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a></p></div></div></section>\n'
-            ) % (esc(par['href']), SVG['eye'], h1_html, esc(fl['hero_lead']), gold_ic, WA_LINK, SVG['wa'])
+            ) % (hero_cls, esc(par['href']), SVG['eye'], h1_html, esc(fl['hero_lead']), gold_ic, WA_LINK, SVG['wa'])
     # media row
     who = '%s, %s' % (name, country)
     if m['type'] == 'video':
@@ -352,9 +353,12 @@ def build(f):
     else:
         media = ''
     por_html = '<span class="ps-init" aria-hidden="true">%s</span>' % esc(initials(sign_name if sign.get('name') else name))
+    ver_html = ('<span class="ps-ver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#16A34A"/>'
+                '<path d="m8.2 12.4 2.5 2.5 5.3-5.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'
+                '</svg>Verified Patient</span>') if fl.get('verified_badge') else ''
     sign_html = ('<div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div><div class="ps-sign ps-signQ%s">%s<div class="ps-signT">'
-                 '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p></div></div>'
-                 ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place))
+                 '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p>%s</div></div>'
+                 ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place), ver_html)
     gl = [('g_patient', 'Patient', name), ('g_from', 'From', country), ('g_treat', 'Treatment', treat)]
     for row in (fl.get('glance') or [])[:2]:
         gl.append(('g_team' if len(gl) == 3 else 'g_arr', row['label'], row['value']))
