@@ -78,15 +78,21 @@
  },
  "crumb_current": "Nigerian Patient Experience Total Hip Replacement Procedure in Delhi, India",
  "media": {
-  "type": "video",
-  "yt": "hlnDID-kakc",
-  "photo": {
-   "src": "images/friday-nigeria.jpg",
-   "alt": "Medical Stay Total Hip Replacement Procedure Delhi India Medical Care Dheeraj Bojwani Healthcare Group,Total Hip Replacement Surgery Delhi,",
-   "w": "311",
-   "h": "233"
-  }
+  "type": "photo",
+  "src": "images/friday-nigeria.jpg",
+  "alt": "Medical Stay Total Hip Replacement Procedure Delhi India Medical Care Dheeraj Bojwani Healthcare Group,Total Hip Replacement Surgery Delhi,",
+  "w": "311",
+  "h": "233"
  },
+ "vital": {
+  "heading": "Hip Replacement Surgery in India — Vital Information",
+  "yt": "hlnDID-kakc",
+  "video_title": "Hip Replacement Surgery in India - Why Global Patients Choose India?",
+  "duration": "4:37",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "Total Hip Replacement Surgery",
  "video_head": null,
  "sign": {
   "closing": "Thank You",
@@ -101,12 +107,8 @@
   {
    "tag": "p",
    "html": "My doctor told me about the world class healthcare services of Dr. Dheeraj Bojwani so I visited his website and made a call to him. Thank God Dr. Dheeraj Bojwani took my case with the greatest response and I was very relieved to know that an orthopedic surgeon of Delhi was ready to handle my medical case. I was sent a very cheap price quote for my total hip replacement procedure at Delhi in India and my medical visa was approved very early as Dr. Dheeraj Bojwani personally talked to the associate of the Indian Embassy in Nigeria. On reaching India Dr. Dheeraj Bojwani provided me a comfortable stay in a well decorated and furnished room within the premises of the hospital. The medical staff of the orthopedic hospital at Delhi was really fantastic at spoken English and it dealt with foreign patients in a very efficient way. The doctor who was to treat me with a total hip replacement procedure was an experienced medical professional and he displayed a wonderful skill during my total hip replacement procedure at Delhi in India. After the completion of surgery I stayed for 3 more days at the hospital for a post surgery observation and during this period the Indian medical staff explained me all the required precautions that were to be followed by me for a month and I really followed those instructions. Dheeraj Bojwani Consultants made all the travel arrangements for my return journey and bade me good bye in an efficient way. After a month of getting total hip replacement procedure at Delhi in India I showed prompt signs of recovery and I was able to sit and get up without any trouble in my hip joints. Thank you Dr. Bojwani for making my life happy once again.”"
-  },
-  {
-   "tag": "h3",
-   "html": "Hip Replacement Surgery in India <br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 407,
+ "words": 399,
  "status": "ok"
 }

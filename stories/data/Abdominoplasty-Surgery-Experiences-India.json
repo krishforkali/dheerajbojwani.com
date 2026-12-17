@@ -92,14 +92,17 @@
  "crumb_current": "Patient from UK sharing her Abdominoplasty surgery experiences in India.",
  "media": {
   "type": "video",
-  "yt": "ewe-qjvDRzc",
-  "photo": {
-   "src": "images/down-thumb.png",
-   "alt": "",
-   "w": "28",
-   "h": "32"
-  }
+  "yt": "ewe-qjvDRzc"
  },
+ "vital": {
+  "heading": "Tummy Tuck Surgery in India — Vital Information",
+  "yt": "OgjDVzImPdY",
+  "video_title": "Tummy Tuck Surgery in India - International Patient Guide for Abdominoplasty",
+  "duration": "4:31",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": {
   "name": "Michelle Morelle",
   "place": "UK",
@@ -114,12 +117,8 @@
   {
    "tag": "p",
    "html": "I was happy to see the real fast replies from the company asking for some details. I completed all the formalities for my abdominoplasty surgery in India and got it arranged with the best medical facilities and treatment. In India, I got the best medical facilities in India. I am very happy with the treatment I got for my surgery. I am feeling very much happy to share my abdominoplasty surgery experience in India with everyone. And I want to thank Dr Dheeraj Bojwani and his team for their help and support in arranging my the best medical facilities and treatment for my abdominoplasty surgery in India"
-  },
-  {
-   "tag": "h3",
-   "html": "Tummy Tuck Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 274,
+ "words": 262,
  "status": "ok"
 }

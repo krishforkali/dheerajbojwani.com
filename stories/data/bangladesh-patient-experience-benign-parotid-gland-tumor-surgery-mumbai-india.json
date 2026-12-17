@@ -80,15 +80,21 @@
  },
  "crumb_current": "Bangladesh Patient Experience Benign Parotid Gland Tumor Surgery in Mumbai, India",
  "media": {
-  "type": "video",
-  "yt": "GWa9t8S4FHM",
-  "photo": {
-   "src": "images/daula-bangladesh.jpg",
-   "alt": "Parotidectomy surgery hospitals India, salivary gland surgery Hospitals Mumbai, salivary gland tumor surgery hospitals Delhi, parotid tumor gland surgery testimonial, experience",
-   "w": "288",
-   "h": "216"
-  }
+  "type": "photo",
+  "src": "images/daula-bangladesh.jpg",
+  "alt": "Parotidectomy surgery hospitals India, salivary gland surgery Hospitals Mumbai, salivary gland tumor surgery hospitals Delhi, parotid tumor gland surgery testimonial, experience",
+  "w": "288",
+  "h": "216"
  },
+ "vital": {
+  "heading": "Parotid Gland Treatment in India — Vital Information",
+  "yt": "GWa9t8S4FHM",
+  "video_title": "Parotid Gland Surgery in India: Everything You Need to Know (Complete Guide)",
+  "duration": "4:09",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "Benign Parotid Gland Tumor Surgery",
  "video_head": null,
  "sign": null,
  "blocks": [
@@ -99,10 +105,6 @@
   {
    "tag": "p",
    "html": "Hi, I am Mrs. Daula from Bangladesh. When we came to India, we were in a dilemma. My son was very ill with a serious Benign Parotid salivary gland tumor. We were so frightened. But today, we live with happiness in our minds and gratitude in our hearts for Dheeraj Bojwani Group and the company assistants who helped us and specialy my son for arranging his sucessful Benign Parotid salivary gland tumor surgery in Mumbai. The hospital staff looked into every detail for my son. I think it is wonderful to have such a magnificent medical facility here in India."
-  },
-  {
-   "tag": "h3",
-   "html": "Parotid Gland Treatment in India <br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   },
   {
    "tag": "p",
@@ -129,6 +131,6 @@
    "html": "<strong>Thank you from the bottom of my heart to Dr. Dheeraj Bojwani team,</strong><br><br><strong>Mrs. Daula<br>Bangladesh</strong>"
   }
  ],
- "words": 720,
+ "words": 708,
  "status": "ok"
 }

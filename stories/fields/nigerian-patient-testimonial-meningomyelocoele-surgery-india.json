@@ -12,15 +12,37 @@
   "own_words_hl": "child normal",
   "journey_hl": "his son’s surgery",
   "steps": [
-    {"t": "Born with Spinal Defect", "d": "Peter’s son was born with a meningomyelocoele where spinal tissue protruded at his lower back."},
-    {"t": "Waiting Until Age Six", "d": "Told surgery was costly and limited locally, he searched at age six and found Dr. Dheeraj Bojwani."},
-    {"t": "Quick Guidance & Quote", "d": "Dr. Bojwani phoned back promptly to explain the procedure, recovery timeline, and treatment cost."},
-    {"t": "Meningomyelocoele Surgery", "d": "Skilled doctors operated with high-standard care while attentive hospital nurses looked after the boy."},
-    {"t": "Healthy & Touring India", "d": "Delighted to see his child normal, Peter, his wife, and his son toured India before flying home."}
+    {
+      "t": "Born with Spinal Defect",
+      "d": "Peter’s son was born with a meningomyelocoele where spinal tissue protruded at his lower back."
+    },
+    {
+      "t": "Waiting Until Age Six",
+      "d": "Told surgery was costly and limited locally, he searched at age six and found Dr. Dheeraj Bojwani."
+    },
+    {
+      "t": "Quick Guidance & Quote",
+      "d": "Dr. Bojwani phoned back promptly to explain the procedure, recovery timeline, and treatment cost."
+    },
+    {
+      "t": "Meningomyelocoele Surgery",
+      "d": "Skilled doctors operated with high-standard care while attentive hospital nurses looked after the boy."
+    },
+    {
+      "t": "Healthy & Touring India",
+      "d": "Delighted to see his child normal, Peter, his wife, and his son toured India before flying home."
+    }
   ],
   "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for his 6-year-old son"},
-    {"label": "Hospital", "value": "Pediatric Neurosurgery Center, India"}
+    {
+      "label": "Patient’s Relative",
+      "value": "Treatment was for his 6-year-old son"
+    },
+    {
+      "label": "Hospital",
+      "value": "Pediatric Neurosurgery Center, India"
+    }
   ],
-  "cta_treatment": "meningomyelocoele surgery"
+  "cta_treatment": "meningomyelocoele surgery",
+  "photo_quote": "It was the genuine care and concern of Dr. Dheeraj Bojwani that helped my son to recover so early."
 }

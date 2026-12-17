@@ -78,15 +78,21 @@
  },
  "crumb_current": "Nigerian Patient Experience Ovarian Cancer Surgery in India",
  "media": {
-  "type": "video",
-  "yt": "PKQxWxreiwE",
-  "photo": {
-   "src": "images/Robinson.jpg",
-   "alt": "",
-   "w": "322",
-   "h": "233"
-  }
+  "type": "photo",
+  "src": "images/Robinson.jpg",
+  "alt": "",
+  "w": "322",
+  "h": "233"
  },
+ "vital": {
+  "heading": "Ovarian Cancer Surgery in India — Vital Information — /",
+  "yt": "PKQxWxreiwE",
+  "video_title": "Nigerian Patient Experience Ovarian Cancer Surgery in India",
+  "duration": "5:57",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "Ovarian Cancer Surgery",
  "video_head": null,
  "sign": {
   "closing": "Thank You",
@@ -113,12 +119,8 @@
   {
    "tag": "p",
    "html": "Dr. Dheeraj Bojwani is having a great future ahead and I will be more than happy to recommend the services and treatment facilities of Dr. Dheeraj Bojwani and Dr. Dheeraj Bojwani Consultants for ovarian cancer surgery in India."
-  },
-  {
-   "tag": "h3",
-   "html": "Ovarian Cancer Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 383,
+ "words": 376,
  "status": "ok"
 }

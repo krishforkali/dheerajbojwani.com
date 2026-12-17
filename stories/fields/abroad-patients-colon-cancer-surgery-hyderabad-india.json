@@ -1,43 +1,44 @@
 {
- "patient": "Mr. Mekonena",
- "first_name": "Mekonena",
- "country": "Ethiopia",
- "pronoun": "his",
- "treatment": "Colon Cancer Surgery",
- "category": "cancer",
- "h1_em": "in Hyderabad, India",
- "hero_lead": "Mr. Mekonena from Ethiopia was diagnosed with colon cancer after noticing blood in his stool and flew with his brother to Hyderabad. Watch his video and read about his hospital stay.",
- "pull_quote": "Whenever I was nervous, Dr. Bojwani encouraged me and I felt comfortable again.",
- "own_words": "Nurses and medical staff were very nice, sociable",
- "own_words_hl": "nice, sociable",
- "journey_hl": "Colon Cancer Recovery",
- "steps": [
-  {
-   "t": "Shocking Diagnosis",
-   "d": "Tests after finding blood in his stool led his family doctor to diagnose colon cancer."
-  },
-  {
-   "t": "Advised to Visit India",
-   "d": "His doctor suggested flying to India because Ethiopia lacked top facilities."
-  },
-  {
-   "t": "Flew With His Brother",
-   "d": "Our team handled hospitalization and lodging details after receiving his case."
-  },
-  {
-   "t": "Surgery in Hyderabad",
-   "d": "Cancer surgeons operated in Hyderabad, with English-speaking doctors and caring nurses."
-  },
-  {
-   "t": "Comfortable Recovery",
-   "d": "Encouraged by Dr. Bojwani throughout, he recovered in a well-furnished room."
-  }
- ],
- "glance": [
-  {
-   "label": "Hospital",
-   "value": "A leading cancer hospital in Hyderabad, India"
-  }
- ],
- "cta_treatment": "Colon Cancer Surgery"
+  "patient": "Mr. Mekonena",
+  "first_name": "Mekonena",
+  "country": "Ethiopia",
+  "pronoun": "his",
+  "treatment": "Colon Cancer Surgery",
+  "category": "cancer",
+  "h1_em": "in Hyderabad, India",
+  "hero_lead": "Mr. Mekonena from Ethiopia was diagnosed with colon cancer after noticing blood in his stool and flew with his brother to Hyderabad. Watch his video and read about his hospital stay.",
+  "pull_quote": "Whenever I was nervous, Dr. Bojwani encouraged me and I felt comfortable again.",
+  "own_words": "Nurses and medical staff were very nice, sociable",
+  "own_words_hl": "nice, sociable",
+  "journey_hl": "Colon Cancer Recovery",
+  "steps": [
+    {
+      "t": "Shocking Diagnosis",
+      "d": "Tests after finding blood in his stool led his family doctor to diagnose colon cancer."
+    },
+    {
+      "t": "Advised to Visit India",
+      "d": "His doctor suggested flying to India because Ethiopia lacked top facilities."
+    },
+    {
+      "t": "Flew With His Brother",
+      "d": "Our team handled hospitalization and lodging details after receiving his case."
+    },
+    {
+      "t": "Surgery in Hyderabad",
+      "d": "Cancer surgeons operated in Hyderabad, with English-speaking doctors and caring nurses."
+    },
+    {
+      "t": "Comfortable Recovery",
+      "d": "Encouraged by Dr. Bojwani throughout, he recovered in a well-furnished room."
+    }
+  ],
+  "glance": [
+    {
+      "label": "Hospital",
+      "value": "A leading cancer hospital in Hyderabad, India"
+    }
+  ],
+  "cta_treatment": "Colon Cancer Surgery",
+  "photo_quote": "One thing for sure I would say that Dheeraj Bojwani is a real international Health Guru."
 }

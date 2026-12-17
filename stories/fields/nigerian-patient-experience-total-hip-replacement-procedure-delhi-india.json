@@ -12,15 +12,37 @@
   "own_words_hl": "of recovery",
   "journey_hl": "Friday’s Delhi care",
   "steps": [
-    {"t": "Hip Fracture with No Local Care", "d": "Facing a painful hip fracture and limited Nigerian hospitals, Friday sought his doctor’s advice."},
-    {"t": "Fast Embassy Visa Support", "d": "Dr. Dheeraj Bojwani sent an affordable quote and expedited his visa with the Indian Embassy."},
-    {"t": "English-Speaking Delhi Team", "d": "Settled in a comfortable hospital room, Friday felt well understood by fluent English-speaking staff."},
-    {"t": "Total Hip Replacement", "d": "A skilled Delhi orthopedic surgeon completed his hip replacement, followed by three days’ observation."},
-    {"t": "Sitting & Standing Comfortably", "d": "Following one-month precautions closely, Friday was soon sitting and standing with zero hip trouble."}
+    {
+      "t": "Hip Fracture with No Local Care",
+      "d": "Facing a painful hip fracture and limited Nigerian hospitals, Friday sought his doctor’s advice."
+    },
+    {
+      "t": "Fast Embassy Visa Support",
+      "d": "Dr. Dheeraj Bojwani sent an affordable quote and expedited his visa with the Indian Embassy."
+    },
+    {
+      "t": "English-Speaking Delhi Team",
+      "d": "Settled in a comfortable hospital room, Friday felt well understood by fluent English-speaking staff."
+    },
+    {
+      "t": "Total Hip Replacement",
+      "d": "A skilled Delhi orthopedic surgeon completed his hip replacement, followed by three days’ observation."
+    },
+    {
+      "t": "Sitting & Standing Comfortably",
+      "d": "Following one-month precautions closely, Friday was soon sitting and standing with zero hip trouble."
+    }
   ],
   "glance": [
-    {"label": "City", "value": "Delhi, India"},
-    {"label": "Hospital Stay", "value": "3 days post-op observation"}
+    {
+      "label": "City",
+      "value": "Delhi, India"
+    },
+    {
+      "label": "Hospital Stay",
+      "value": "3 days post-op observation"
+    }
   ],
-  "cta_treatment": "total hip replacement"
+  "cta_treatment": "total hip replacement",
+  "photo_quote": "Thank you Dr. Bojwani for making my life happy once again."
 }

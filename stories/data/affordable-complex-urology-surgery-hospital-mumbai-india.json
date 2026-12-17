@@ -80,109 +80,33 @@
  },
  "crumb_current": "Affordable Complex Urology Surgery of American Patient in Mumbai, India",
  "media": {
-  "type": "video",
-  "yt": "hjMTb7ghEgc",
-  "photo": {
-   "src": "dheerajbojwani.com-images/Urology-surgeons-in-Mumbai.jpg",
-   "alt": "Urology surgeons in Mumbai",
-   "w": "550",
-   "h": "150"
-  }
+  "type": "photo",
+  "src": "dheerajbojwani.com-images/Urology-surgeons-in-Mumbai.jpg",
+  "alt": "Urology surgeons in Mumbai",
+  "w": "550",
+  "h": "150"
  },
+ "vital": {
+  "heading": "Urological Treatment in India — Vital Information",
+  "yt": "hjMTb7ghEgc",
+  "video_title": "Urological Treatment in India - Why Global Patients Choose India for Advanced Urology Treatment?",
+  "duration": "4:33",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": null,
+ "extra_images": [
+  {
+   "src": "dheerajbojwani.com-images/Cost-of-urology-surgery-in-Mumbai.jpg",
+   "alt": "Cost of urology surgery in Mumbai",
+   "w": "195",
+   "h": "150",
+   "ctx": "story"
+  }
+ ],
  "sign": null,
  "blocks": [
-  {
-   "tag": "h3",
-   "html": "Special Services to Patients for Urology Surgery in Mumbai India"
-  },
-  {
-   "tag": "ol",
-   "items": [
-    "<strong>Dedicated Team of Medical Professionals:</strong> Our dedicated team of medical professionals include top urologists in Mumbai who are highly qualified.",
-    "<strong>World Class Medical Facilities:</strong> Our association with the best urology hospitals in Mumbai has state of the art facilities, well equipped with the latest instruments and advanced technology. Our hospitals are renowned for their excellent quality and accreditation for urology surgery in Mumbai.",
-    "<strong>Customized Services:</strong> We offer a comprehensive program from highly skilled surgical team at the customized program. We also provide electronic long term follow up for our international patients.",
-    "<strong>Affordable Cost:</strong> We provide affordable urology surgery cost in Mumbai India will cost only a fraction of the cost in the US.",
-    "<strong>Additional Services:</strong> Additional services include arrangement your entire tour, appointment with top urologists in Mumbai, personal airport pick-up, quotation for urology surgery in Mumbai India and hotel accommodation, optional sightseeing city."
-   ],
-   "html": "<li><strong>Dedicated Team of Medical Professionals:</strong> Our dedicated team of medical professionals include top urologists in Mumbai who are highly qualified.</li><li><strong>World Class Medical Facilities:</strong> Our association with the best urology hospitals in Mumbai has state of the art facilities, well equipped with the latest instruments and advanced technology. Our hospitals are renowned for their excellent quality and accreditation for urology surgery in Mumbai.</li><li><strong>Customized Services:</strong> We offer a comprehensive program from highly skilled surgical team at the customized program. We also provide electronic long term follow up for our international patients.</li><li><strong>Affordable Cost:</strong> We provide affordable urology surgery cost in Mumbai India will cost only a fraction of the cost in the US.</li><li><strong>Additional Services:</strong> Additional services include arrangement your entire tour, appointment with top urologists in Mumbai, personal airport pick-up, quotation for urology surgery in Mumbai India and hotel accommodation, optional sightseeing city.</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "List of Best Urology Surgeons in Mumbai"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Dr. Shrikant Badwe",
-    "Dr. Anirudhha Gokhale",
-    "Dr. Anand Utture",
-    "Dr. Ashish Gupta",
-    "Dr. Suraj Suchak",
-    "Dr. Hemali Trivedi Gupta",
-    "Dr. Vijay Sopanrao Dahiphale",
-    "Dr. Ramesh Mahajan",
-    "Dr. Dilip Raja",
-    "Dr. Mahesh Sane"
-   ],
-   "html": "<li>Dr. Shrikant Badwe</li><li>Dr. Anirudhha Gokhale</li><li>Dr. Anand Utture</li><li>Dr. Ashish Gupta</li><li>Dr. Suraj Suchak</li><li>Dr. Hemali Trivedi Gupta</li><li>Dr. Vijay Sopanrao Dahiphale</li><li>Dr. Ramesh Mahajan</li><li>Dr. Dilip Raja</li><li>Dr. Mahesh Sane</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Dr. Prakash L Tejwani",
-    "Dr. Santosh Palkar",
-    "Dr. Anil Bradoo",
-    "Dr. Amit Khandkar",
-    "Dr. Anjali Bhosle",
-    "Dr. Hiren Sodha",
-    "Dr. Ajit Sawant",
-    "Dr. Manu Sobti",
-    "Dr. Anil Khandkar",
-    "Dr. J G Lalmalani"
-   ],
-   "html": "<li>Dr. Prakash L Tejwani</li><li>Dr. Santosh Palkar</li><li>Dr. Anil Bradoo</li><li>Dr. Amit Khandkar</li><li>Dr. Anjali Bhosle</li><li>Dr. Hiren Sodha</li><li>Dr. Ajit Sawant</li><li>Dr. Manu Sobti</li><li>Dr. Anil Khandkar</li><li>Dr. J G Lalmalani</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "List of Best Urology Surgery Hospitals in Mumbai"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Seven Hills Hospital",
-    "Apollo Spectra Hospitals",
-    "Joy Hospital",
-    "Wockhardt Hospital",
-    "Criticare Hospital",
-    "Lilavati Hospital and Research Centre",
-    "Saifee Hospital",
-    "Brahma Kumaris' Global Hospital &amp; Research Centre",
-    "Fortis Hospital",
-    "Dr. Dahiphale Multi Speciality Hospital"
-   ],
-   "html": "<li>Seven Hills Hospital</li><li>Apollo Spectra Hospitals</li><li>Joy Hospital</li><li>Wockhardt Hospital</li><li>Criticare Hospital</li><li>Lilavati Hospital and Research Centre</li><li>Saifee Hospital</li><li>Brahma Kumaris' Global Hospital &amp; Research Centre</li><li>Fortis Hospital</li><li>Dr. Dahiphale Multi Speciality Hospital</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Kohinoor Hospital",
-    "Shushrusha Citizens Co-Operative Hospital",
-    "S L Raheja Fortis Hospital",
-    "Nanavati Super Speciality Hospital",
-    "Breach Candy Hospital",
-    "Jaslok Hospital",
-    "R.G Stone Hospital",
-    "Dr. LH Hiranandani Hospital",
-    "Godrej Memorial Hospital",
-    "Nefrons Hospital"
-   ],
-   "html": "<li>Kohinoor Hospital</li><li>Shushrusha Citizens Co-Operative Hospital</li><li>S L Raheja Fortis Hospital</li><li>Nanavati Super Speciality Hospital</li><li>Breach Candy Hospital</li><li>Jaslok Hospital</li><li>R.G Stone Hospital</li><li>Dr. LH Hiranandani Hospital</li><li>Godrej Memorial Hospital</li><li>Nefrons Hospital</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "International Patient Experiences"
-  },
   {
    "tag": "p",
    "html": "<strong><br>Mr. Jonathan , USA</strong>"
@@ -190,56 +114,157 @@
   {
    "tag": "p",
    "html": "I am Jonathan from USA. I had an affordable Complex urology surgery at a hospital of Mumbai in India. I came across <strong>Dheeraj Bojwani Consultants</strong> through their health tourism website that gave all services to global patients online wonderful indeed! I had some urological problems diagnosed so I talked to Dr. Bojwani over the phone and through emails. He came up with a solution and arranged a Urosurgeon for me in India at Goa. I am really happy after being assisted by <strong>Dheeraj Bojwani Consultants</strong> for my <strong>Complex urology surgery at a hospital of Mumbai in India.</strong> The procedure of mine was not covered by my health insurance at my home country and it was very expensive to have this surgery in USA. I was looking for urology surgery at a reasonable and least cost. I asked many questions related to the surgery and the doctor solved my all queries through his emails. So I felt very confident to get a <strong>Complex urology surgery at a hospital of Mumbai.</strong> The Indian medical staff was fabulous and excellent. Seeing the hospital with its modern surgical facilities was indeed impressive for me. I felt at ease and was warmly welcomed by the Indian medical staff. I was really impressed with the medical and healthcare facilities that they provided during the surgery. The surgeon was himself highly experienced. My surgery was done very successfully. I will definitely like to return to India if I need any kind of treatment again in future. I would like to suggest coming to India to all patients who are willing to have a low cost treatment. I am grateful to my doctor for supporting me during my <strong>Complex urology surgery at a hospital of Mumbai in India.\"</strong>"
-  },
-  {
-   "tag": "h3",
-   "html": "Urological Treatment in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
-  },
-  {
-   "tag": "h3",
-   "html": "Why Get the Urology Surgery in Mumbai India?"
-  },
-  {
-   "tag": "p",
-   "html": "<strong>Getting the urology surgery in Mumbai India has the following advantages:</strong>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Internationally accredited urology hospitals in Mumbai",
-    "State-of-the-art medical equipment at par with Western nations",
-    "30-70% cost advantage over the US and UK",
-    "Top urologists in Mumbai with international exposure and training",
-    "Reduced waiting time for surgery",
-    "Fewer communication issues as English is second language"
-   ],
-   "html": "<li>Internationally accredited urology hospitals in Mumbai</li><li>State-of-the-art medical equipment at par with Western nations</li><li>30-70% cost advantage over the US and UK</li><li>Top urologists in Mumbai with international exposure and training</li><li>Reduced waiting time for surgery</li><li>Fewer communication issues as English is second language</li>"
-  },
-  {
-   "tag": "p",
-   "html": "India is capitalizing on its highly trained doctors and top urologists for urology surgery in Mumbai by offering low costs advantage that appeal to the flocking medical tourists from abroad. Additionally, Mumbai is a culturally rich place offering many healthy spots to recuperate in peace or to go on sigh-seeing after the recovery. Often many patients combine their urology surgery in Mumbai with a trip to Marine Drive, Bandra Worli Sea Link, Hanging Gardens, Gateway of India, Chowpatty Beach, etc. Almost everyone in urban areas can speak or at least understand English."
-  },
-  {
-   "tag": "h3",
-   "html": "About City"
-  },
-  {
-   "tag": "p",
-   "html": "Mumbai, the capital city of the state of Maharashtra which was initially a composite of seven marshy islands."
-  },
-  {
-   "tag": "p",
-   "html": "Mumbai is the entertainment as well as the commercial hub of India. Formerly known as Bombay and presently referred as the \"Alpha World City\", this exhilarating city of Mumbai is among the most populated cities in the world. Lying in the western coast of India, this glamorous city has a natural harbor."
-  },
-  {
-   "tag": "p",
-   "html": "Mumbai has also grown as a centre for various medical aids. The well-equipped hospitals with advanced facilities and experienced professionals make the city an ideal hub for medical aids"
-  },
-  {
-   "tag": "p",
-   "html": "The city has numerous public and private health care services providing super specialty services to the patients."
   }
  ],
- "words": 886,
+ "sections": [
+  {
+   "kind": "services",
+   "heading": "Special Services to Patients for Urology Surgery in Mumbai India",
+   "blocks": [
+    {
+     "tag": "ol",
+     "items": [
+      "<strong>Dedicated Team of Medical Professionals:</strong> Our dedicated team of medical professionals include top urologists in Mumbai who are highly qualified.",
+      "<strong>World Class Medical Facilities:</strong> Our association with the best urology hospitals in Mumbai has state of the art facilities, well equipped with the latest instruments and advanced technology. Our hospitals are renowned for their excellent quality and accreditation for urology surgery in Mumbai.",
+      "<strong>Customized Services:</strong> We offer a comprehensive program from highly skilled surgical team at the customized program. We also provide electronic long term follow up for our international patients.",
+      "<strong>Affordable Cost:</strong> We provide affordable urology surgery cost in Mumbai India will cost only a fraction of the cost in the US.",
+      "<strong>Additional Services:</strong> Additional services include arrangement your entire tour, appointment with top urologists in Mumbai, personal airport pick-up, quotation for urology surgery in Mumbai India and hotel accommodation, optional sightseeing city."
+     ],
+     "html": "<li><strong>Dedicated Team of Medical Professionals:</strong> Our dedicated team of medical professionals include top urologists in Mumbai who are highly qualified.</li><li><strong>World Class Medical Facilities:</strong> Our association with the best urology hospitals in Mumbai has state of the art facilities, well equipped with the latest instruments and advanced technology. Our hospitals are renowned for their excellent quality and accreditation for urology surgery in Mumbai.</li><li><strong>Customized Services:</strong> We offer a comprehensive program from highly skilled surgical team at the customized program. We also provide electronic long term follow up for our international patients.</li><li><strong>Affordable Cost:</strong> We provide affordable urology surgery cost in Mumbai India will cost only a fraction of the cost in the US.</li><li><strong>Additional Services:</strong> Additional services include arrangement your entire tour, appointment with top urologists in Mumbai, personal airport pick-up, quotation for urology surgery in Mumbai India and hotel accommodation, optional sightseeing city.</li>"
+    }
+   ]
+  },
+  {
+   "kind": "surgeons",
+   "heading": "List of Best Urology Surgeons in Mumbai",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Dr. Shrikant Badwe",
+      "Dr. Anirudhha Gokhale",
+      "Dr. Anand Utture",
+      "Dr. Ashish Gupta",
+      "Dr. Suraj Suchak",
+      "Dr. Hemali Trivedi Gupta",
+      "Dr. Vijay Sopanrao Dahiphale",
+      "Dr. Ramesh Mahajan",
+      "Dr. Dilip Raja",
+      "Dr. Mahesh Sane"
+     ],
+     "html": "<li>Dr. Shrikant Badwe</li><li>Dr. Anirudhha Gokhale</li><li>Dr. Anand Utture</li><li>Dr. Ashish Gupta</li><li>Dr. Suraj Suchak</li><li>Dr. Hemali Trivedi Gupta</li><li>Dr. Vijay Sopanrao Dahiphale</li><li>Dr. Ramesh Mahajan</li><li>Dr. Dilip Raja</li><li>Dr. Mahesh Sane</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Dr. Prakash L Tejwani",
+      "Dr. Santosh Palkar",
+      "Dr. Anil Bradoo",
+      "Dr. Amit Khandkar",
+      "Dr. Anjali Bhosle",
+      "Dr. Hiren Sodha",
+      "Dr. Ajit Sawant",
+      "Dr. Manu Sobti",
+      "Dr. Anil Khandkar",
+      "Dr. J G Lalmalani"
+     ],
+     "html": "<li>Dr. Prakash L Tejwani</li><li>Dr. Santosh Palkar</li><li>Dr. Anil Bradoo</li><li>Dr. Amit Khandkar</li><li>Dr. Anjali Bhosle</li><li>Dr. Hiren Sodha</li><li>Dr. Ajit Sawant</li><li>Dr. Manu Sobti</li><li>Dr. Anil Khandkar</li><li>Dr. J G Lalmalani</li>"
+    }
+   ]
+  },
+  {
+   "kind": "hospitals",
+   "heading": "List of Best Urology Surgery Hospitals in Mumbai",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Seven Hills Hospital",
+      "Apollo Spectra Hospitals",
+      "Joy Hospital",
+      "Wockhardt Hospital",
+      "Criticare Hospital",
+      "Lilavati Hospital and Research Centre",
+      "Saifee Hospital",
+      "Brahma Kumaris' Global Hospital &amp; Research Centre",
+      "Fortis Hospital",
+      "Dr. Dahiphale Multi Speciality Hospital"
+     ],
+     "html": "<li>Seven Hills Hospital</li><li>Apollo Spectra Hospitals</li><li>Joy Hospital</li><li>Wockhardt Hospital</li><li>Criticare Hospital</li><li>Lilavati Hospital and Research Centre</li><li>Saifee Hospital</li><li>Brahma Kumaris' Global Hospital &amp; Research Centre</li><li>Fortis Hospital</li><li>Dr. Dahiphale Multi Speciality Hospital</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Kohinoor Hospital",
+      "Shushrusha Citizens Co-Operative Hospital",
+      "S L Raheja Fortis Hospital",
+      "Nanavati Super Speciality Hospital",
+      "Breach Candy Hospital",
+      "Jaslok Hospital",
+      "R.G Stone Hospital",
+      "Dr. LH Hiranandani Hospital",
+      "Godrej Memorial Hospital",
+      "Nefrons Hospital"
+     ],
+     "html": "<li>Kohinoor Hospital</li><li>Shushrusha Citizens Co-Operative Hospital</li><li>S L Raheja Fortis Hospital</li><li>Nanavati Super Speciality Hospital</li><li>Breach Candy Hospital</li><li>Jaslok Hospital</li><li>R.G Stone Hospital</li><li>Dr. LH Hiranandani Hospital</li><li>Godrej Memorial Hospital</li><li>Nefrons Hospital</li>"
+    }
+   ]
+  },
+  {
+   "kind": "why",
+   "heading": "Why Get the Urology Surgery in Mumbai India?",
+   "blocks": [
+    {
+     "tag": "p",
+     "html": "<strong>Getting the urology surgery in Mumbai India has the following advantages:</strong>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Internationally accredited urology hospitals in Mumbai",
+      "State-of-the-art medical equipment at par with Western nations",
+      "30-70% cost advantage over the US and UK",
+      "Top urologists in Mumbai with international exposure and training",
+      "Reduced waiting time for surgery",
+      "Fewer communication issues as English is second language"
+     ],
+     "html": "<li>Internationally accredited urology hospitals in Mumbai</li><li>State-of-the-art medical equipment at par with Western nations</li><li>30-70% cost advantage over the US and UK</li><li>Top urologists in Mumbai with international exposure and training</li><li>Reduced waiting time for surgery</li><li>Fewer communication issues as English is second language</li>"
+    },
+    {
+     "tag": "p",
+     "html": "India is capitalizing on its highly trained doctors and top urologists for urology surgery in Mumbai by offering low costs advantage that appeal to the flocking medical tourists from abroad. Additionally, Mumbai is a culturally rich place offering many healthy spots to recuperate in peace or to go on sigh-seeing after the recovery. Often many patients combine their urology surgery in Mumbai with a trip to Marine Drive, Bandra Worli Sea Link, Hanging Gardens, Gateway of India, Chowpatty Beach, etc. Almost everyone in urban areas can speak or at least understand English."
+    }
+   ]
+  },
+  {
+   "kind": "about_city",
+   "heading": "About City",
+   "blocks": [
+    {
+     "tag": "p",
+     "html": "Mumbai, the capital city of the state of Maharashtra which was initially a composite of seven marshy islands."
+    },
+    {
+     "tag": "p",
+     "html": "Mumbai is the entertainment as well as the commercial hub of India. Formerly known as Bombay and presently referred as the \"Alpha World City\", this exhilarating city of Mumbai is among the most populated cities in the world. Lying in the western coast of India, this glamorous city has a natural harbor."
+    },
+    {
+     "tag": "p",
+     "html": "Mumbai has also grown as a centre for various medical aids. The well-equipped hospitals with advanced facilities and experienced professionals make the city an ideal hub for medical aids"
+    },
+    {
+     "tag": "p",
+     "html": "The city has numerous public and private health care services providing super specialty services to the patients."
+    }
+   ],
+   "image": {
+    "src": "dheerajbojwani.com-images/Urology-surgery-hospitals-in-Mumbai.jpg",
+    "alt": "Urology surgery hospitals in Mumbai",
+    "w": "195",
+    "h": "150"
+   }
+  }
+ ],
+ "words": 875,
  "status": "ok"
 }

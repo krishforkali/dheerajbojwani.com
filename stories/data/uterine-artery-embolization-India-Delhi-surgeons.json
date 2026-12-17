@@ -89,14 +89,17 @@
  "crumb_current": "Uterine Artery Embolization by Certified Surgeons at Delhi India",
  "media": {
   "type": "video",
-  "yt": "pFCuzjPyvDQ",
-  "photo": {
-   "src": "images/down-thumb.png",
-   "alt": "",
-   "w": "28",
-   "h": "32"
-  }
+  "yt": "pFCuzjPyvDQ"
  },
+ "vital": {
+  "heading": "Laparoscopic & Robotic Myomectomy Surgery in India — Vital Information",
+  "yt": "u8-RfI4z6Fc",
+  "video_title": "Laparoscopic & Robotic Myomectomy Surgery in India - Complete Guide for Global Patients",
+  "duration": "4:04",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": {
   "name": "Ms. Chisa",
   "place": "Nigeria",
@@ -111,12 +114,8 @@
   {
    "tag": "p",
    "html": "I am Chisa from Nigeria. My doctor recommended me the <strong>uterine artery embolization in India</strong> by Delhi Surgeons for low cost surgery. I thank Dr.Dheeraj Bojwani for giving me my productive life again which was history. He is such a wonderful, kind, caring and compassionate doctor. Surgeons in Delhi are truly a godsend. Dr.Dheeraj Bojwani's team in the operating room was wonderful. I could not end this letter without giving special thanks to <strong>Dr. Dheeraj Bojwani</strong>. The uterine artery embolization in India by Delhi Certified Surgeons was a complete success and I am very satisfied with the end result of my surgery. I forgot to mention the surgeons in Delhi are certified and you will feel safe for uterine artery Embolization surgery in their hands trust me on this."
-  },
-  {
-   "tag": "h3",
-   "html": "Laparoscopic &amp; Robotic Myomectomy Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 145,
+ "words": 136,
  "status": "ok"
 }

@@ -1,9 +1,7 @@
 {
  "file": "nigerian-patient-experience-heart-icd-implant-surgery-mumbai-india.html",
  "slug": "nigerian-patient-experience-heart-icd-implant-surgery-mumbai-india",
- "flags": [
-  "no sign-off found"
- ],
+ "flags": [],
  "title": "Nigerian Patient Experience Heart ICD Implant Surgery in Mumbai, India",
  "description": "Low cost Heart ICD Implant Surgery hospitals in Mumbai, Best Heart ICD Implant Surgery with top surgeons in Mumbai, Heart ICD Implant surgeons in Mumbai, Heart ICD Implant Surgery at low cost in top hospitals Mumbai- information provided by www.dheerajbojwani.com",
  "keywords": "Best Heart ICD Implant Surgeons in Mumbai, Low Cost Heart ICD Implant Surgery in Mumbai, Best Heart ICD Implant Surgery with Top Surgeons in Mumbai, Heart ICD Implant Surgery Hospitals in Mumbai at Affordable Cost, Heart ICD Implant Surgery in Top Hospitals Mumbai",
@@ -74,8 +72,13 @@
   "w": "288",
   "h": "216"
  },
+ "cta_hint": "",
  "video_head": null,
- "sign": null,
+ "sign": {
+  "closing": "Thank You",
+  "name": "Raymond",
+  "place": "Nigeria"
+ },
  "blocks": [
   {
    "tag": "p",
@@ -92,164 +95,170 @@
   {
    "tag": "p",
    "html": "My mother was there in the hospital for more 2 days and the doctors kept a constant check on my mother’s health. She was discharged from the cardiac hospital and was told to follow post surgery precautions. Now I am happy to see my mom is leading a healthy lifestyle and doing normal activities. Cardiac Surgeon of Mumbai who performed my mother’s ICD implant surgery was experienced in this field. Cardiac Hospital in Mumbai where the surgery was performed was the best that I can say. It included all the modern facilities and technology required for cardiac surgery. I would definitely like to recommend Dheeraj Bojwani Group for Heart ICD implant in India."
+  }
+ ],
+ "sections": [
+  {
+   "kind": "services",
+   "heading": "Special Services for Cardiac Surgery in Mumbai, India",
+   "blocks": [
+    {
+     "tag": "p",
+     "html": "<strong>World Class Medical Facilities: </strong>Our network of world class facilities includes the heart specialist hospital in Mumbai, India has state of the art infrastructure that are well equipped with the advanced technology and latest instruments."
+    },
+    {
+     "tag": "p",
+     "html": "<strong>Highly Qualified Medical Professionals: </strong> Our team of medical professionals include, the heart specialist doctors in Mumbai who are highly qualified, committed and dedicated."
+    },
+    {
+     "tag": "p",
+     "html": "<strong>Affordable Cost: </strong>We provide affordable cost cardiac surgery in Mumbai from the top cardiologists in Mumbai, that is well within your budget."
+    },
+    {
+     "tag": "p",
+     "html": "<strong>Safety Results: </strong> We ensure safe results for heart surgery Mumbai, India with higher success rates."
+    },
+    {
+     "tag": "p",
+     "html": "<strong>Additional Services: </strong>We help with the arrangement of your entire tour by fixing your appointment with top cardiologists in Mumbai, quotation for heart surgery in Mumbai, India, personal airport pick-up and hotel accommodation, optional sightseeing city."
+    }
+   ]
   },
   {
-   "tag": "p",
-   "html": "<strong>Thank You,</strong><br><br><strong>Raymond<br>Nigeria</strong>"
+   "kind": "hospitals",
+   "heading": "List of Best Heart Hospitals in Mumbai",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Asian Hospitals",
+      "Kokilaben Dhirubhai Ambani Hospital &amp; Medical Research Institute",
+      "Dr. Hamdulay Chief Cardiac Surgeon",
+      "IPC Heart Care Centre",
+      "Dr. Ajay U Mahajan",
+      "Krishna Cardiac Care Centre",
+      "Sterling Wockhardt Hospital Vashi, Navi Mumbai",
+      "Dr. Brian Pinto",
+      "Dr. Nazir I Juvale",
+      "Dr. Satyavan Sharma",
+      "Dr. Ameya Udyavar",
+      "Harshil Heart Hospital",
+      "Ashirvad Heart Hospital",
+      "Sir H. N. Reliance Foundation Hospital and Research Centre",
+      "PD Hinduja Hospital and Medical Research Centre",
+      "Wockhardt Hospitals",
+      "Shushrusha Hospital"
+     ],
+     "html": "<li>Asian Hospitals</li><li>Kokilaben Dhirubhai Ambani Hospital &amp; Medical Research Institute</li><li>Dr. Hamdulay Chief Cardiac Surgeon</li><li>IPC Heart Care Centre</li><li>Dr. Ajay U Mahajan</li><li>Krishna Cardiac Care Centre</li><li>Sterling Wockhardt Hospital Vashi, Navi Mumbai</li><li>Dr. Brian Pinto</li><li>Dr. Nazir I Juvale</li><li>Dr. Satyavan Sharma</li><li>Dr. Ameya Udyavar</li><li>Harshil Heart Hospital</li><li>Ashirvad Heart Hospital</li><li>Sir H. N. Reliance Foundation Hospital and Research Centre</li><li>PD Hinduja Hospital and Medical Research Centre</li><li>Wockhardt Hospitals</li><li>Shushrusha Hospital</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "SevenHills Hospital",
+      "Dr. Anil Potdar's Clinic",
+      "Smt. S. R. Mehta &amp; Sir K. P. Cardiac Institute",
+      "Cumballa Hill Hospital And Heart Institute",
+      "Grant Medical College",
+      "Bellevue Multispeciality Hospital",
+      "Raj Jyoti Heart Hospital",
+      "Heart Hospital",
+      "Dr. Manoj R. Mashru",
+      "Platinum Hospital",
+      "Fortis Heart Failure Program Mulund",
+      "Dr. G. R. Kane",
+      "Bombay Hospitals Consultancy",
+      "IPC Heart Care Pvt Ltd",
+      "Dr. Nilesh Gautam",
+      "Doctor Godboles Heart Care Hospital Private Limited",
+      "Rane Hospital",
+      "Jaslok Hospital and Research Centre"
+     ],
+     "html": "<li>SevenHills Hospital</li><li>Dr. Anil Potdar's Clinic</li><li>Smt. S. R. Mehta &amp; Sir K. P. Cardiac Institute</li><li>Cumballa Hill Hospital And Heart Institute</li><li>Grant Medical College</li><li>Bellevue Multispeciality Hospital</li><li>Raj Jyoti Heart Hospital</li><li>Heart Hospital</li><li>Dr. Manoj R. Mashru</li><li>Platinum Hospital</li><li>Fortis Heart Failure Program Mulund</li><li>Dr. G. R. Kane</li><li>Bombay Hospitals Consultancy</li><li>IPC Heart Care Pvt Ltd</li><li>Dr. Nilesh Gautam</li><li>Doctor Godboles Heart Care Hospital Private Limited</li><li>Rane Hospital</li><li>Jaslok Hospital and Research Centre</li>"
+    }
+   ]
   },
   {
-   "tag": "h3",
-   "html": "Special Services for Cardiac Surgery in Mumbai, India"
+   "kind": "surgeons",
+   "heading": "List of Top Cardiologists in Mumbai",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Ramakant panda heart surgeon",
+      "Dr Nilesh Gautam",
+      "Brian Owen Pinto",
+      "Dr. Ashwin B Mehta",
+      "Dr. Jamshed Dalal",
+      "Dr. Ameya Udyavar",
+      "Dr. A. B. Mehta",
+      "Dr. Brian Pinto",
+      "Asian Heart Institute",
+      "Dr. G. R. Kane",
+      "Dr. Ratan Rathod",
+      "SevenHills Hospital",
+      "Vijan Heart Clinic",
+      "Dr. Yunus Loya",
+      "Cardiologist in Mumbai",
+      "Dr. Anand Rao",
+      "Dr. Nazir I Juvale",
+      "Dr Nilesh Gautam",
+      "Dr. Jamshed Dalal",
+      "Dr. Lekha Pathak",
+      "Dr. Anil Potdar's Clinic"
+     ],
+     "html": "<li>Ramakant panda heart surgeon</li><li>Dr Nilesh Gautam</li><li>Brian Owen Pinto</li><li>Dr. Ashwin B Mehta</li><li>Dr. Jamshed Dalal</li><li>Dr. Ameya Udyavar</li><li>Dr. A. B. Mehta</li><li>Dr. Brian Pinto</li><li>Asian Heart Institute</li><li>Dr. G. R. Kane</li><li>Dr. Ratan Rathod</li><li>SevenHills Hospital</li><li>Vijan Heart Clinic</li><li>Dr. Yunus Loya</li><li>Cardiologist in Mumbai</li><li>Dr. Anand Rao</li><li>Dr. Nazir I Juvale</li><li>Dr Nilesh Gautam</li><li>Dr. Jamshed Dalal</li><li>Dr. Lekha Pathak</li><li>Dr. Anil Potdar's Clinic</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Dr Hamdulay Chief Cardiac Surgeon",
+      "Fayth Clinic-Diagnostic Center Prabhadevi",
+      "Dr. Vijay Bang",
+      "Asian Hospitals",
+      "IPC Heart Care Centre",
+      "Daxini Heart Center",
+      "Dr Kaushal Pandey",
+      "Dr. Shekhar Ambardekar",
+      "Dr. A. B. Mehta",
+      "Dr. Ratan Rathod",
+      "Dr. N.I.Juvale",
+      "Krishna Cardiac Care Centre",
+      "Borges Eric N",
+      "Dr. G. R. Kane",
+      "Dr Ramesh Kawar",
+      "Dr Pavan Kumar Clinic",
+      "Dr. Nitin Burkule",
+      "Dr Farokh E Udwadia",
+      "Chetan P Shah Md Dm Facc Facp (Usa)"
+     ],
+     "html": "<li>Dr Hamdulay Chief Cardiac Surgeon</li><li>Fayth Clinic-Diagnostic Center Prabhadevi</li><li>Dr. Vijay Bang</li><li>Asian Hospitals</li><li>IPC Heart Care Centre</li><li>Daxini Heart Center</li><li>Dr Kaushal Pandey</li><li>Dr. Shekhar Ambardekar</li><li>Dr. A. B. Mehta</li><li>Dr. Ratan Rathod</li><li>Dr. N.I.Juvale</li><li>Krishna Cardiac Care Centre</li><li>Borges Eric N</li><li>Dr. G. R. Kane</li><li>Dr Ramesh Kawar</li><li>Dr Pavan Kumar Clinic</li><li>Dr. Nitin Burkule</li><li>Dr Farokh E Udwadia</li><li>Chetan P Shah Md Dm Facc Facp (Usa)</li>"
+    }
+   ]
   },
   {
-   "tag": "p",
-   "html": "<strong>World Class Medical Facilities: </strong>Our network of world class facilities includes the heart specialist hospital in Mumbai, India has state of the art infrastructure that are well equipped with the advanced technology and latest instruments."
-  },
-  {
-   "tag": "p",
-   "html": "<strong>Highly Qualified Medical Professionals: </strong> Our team of medical professionals include, the heart specialist doctors in Mumbai who are highly qualified, committed and dedicated."
-  },
-  {
-   "tag": "p",
-   "html": "<strong>Affordable Cost: </strong>We provide affordable cost cardiac surgery in Mumbai from the top cardiologists in Mumbai, that is well within your budget."
-  },
-  {
-   "tag": "p",
-   "html": "<strong>Safety Results: </strong> We ensure safe results for heart surgery Mumbai, India with higher success rates."
-  },
-  {
-   "tag": "p",
-   "html": "<strong>Additional Services: </strong>We help with the arrangement of your entire tour by fixing your appointment with top cardiologists in Mumbai, quotation for heart surgery in Mumbai, India, personal airport pick-up and hotel accommodation, optional sightseeing city."
-  },
-  {
-   "tag": "h3",
-   "html": "List of Best Heart Hospitals in Mumbai"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Asian Hospitals",
-    "Kokilaben Dhirubhai Ambani Hospital &amp; Medical Research Institute",
-    "Dr. Hamdulay Chief Cardiac Surgeon",
-    "IPC Heart Care Centre",
-    "Dr. Ajay U Mahajan",
-    "Krishna Cardiac Care Centre",
-    "Sterling Wockhardt Hospital Vashi, Navi Mumbai",
-    "Dr. Brian Pinto",
-    "Dr. Nazir I Juvale",
-    "Dr. Satyavan Sharma",
-    "Dr. Ameya Udyavar",
-    "Harshil Heart Hospital",
-    "Ashirvad Heart Hospital",
-    "Sir H. N. Reliance Foundation Hospital and Research Centre",
-    "PD Hinduja Hospital and Medical Research Centre",
-    "Wockhardt Hospitals",
-    "Shushrusha Hospital"
-   ],
-   "html": "<li>Asian Hospitals</li><li>Kokilaben Dhirubhai Ambani Hospital &amp; Medical Research Institute</li><li>Dr. Hamdulay Chief Cardiac Surgeon</li><li>IPC Heart Care Centre</li><li>Dr. Ajay U Mahajan</li><li>Krishna Cardiac Care Centre</li><li>Sterling Wockhardt Hospital Vashi, Navi Mumbai</li><li>Dr. Brian Pinto</li><li>Dr. Nazir I Juvale</li><li>Dr. Satyavan Sharma</li><li>Dr. Ameya Udyavar</li><li>Harshil Heart Hospital</li><li>Ashirvad Heart Hospital</li><li>Sir H. N. Reliance Foundation Hospital and Research Centre</li><li>PD Hinduja Hospital and Medical Research Centre</li><li>Wockhardt Hospitals</li><li>Shushrusha Hospital</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "SevenHills Hospital",
-    "Dr. Anil Potdar's Clinic",
-    "Smt. S. R. Mehta &amp; Sir K. P. Cardiac Institute",
-    "Cumballa Hill Hospital And Heart Institute",
-    "Grant Medical College",
-    "Bellevue Multispeciality Hospital",
-    "Raj Jyoti Heart Hospital",
-    "Heart Hospital",
-    "Dr. Manoj R. Mashru",
-    "Platinum Hospital",
-    "Fortis Heart Failure Program Mulund",
-    "Dr. G. R. Kane",
-    "Bombay Hospitals Consultancy",
-    "IPC Heart Care Pvt Ltd",
-    "Dr. Nilesh Gautam",
-    "Doctor Godboles Heart Care Hospital Private Limited",
-    "Rane Hospital",
-    "Jaslok Hospital and Research Centre"
-   ],
-   "html": "<li>SevenHills Hospital</li><li>Dr. Anil Potdar's Clinic</li><li>Smt. S. R. Mehta &amp; Sir K. P. Cardiac Institute</li><li>Cumballa Hill Hospital And Heart Institute</li><li>Grant Medical College</li><li>Bellevue Multispeciality Hospital</li><li>Raj Jyoti Heart Hospital</li><li>Heart Hospital</li><li>Dr. Manoj R. Mashru</li><li>Platinum Hospital</li><li>Fortis Heart Failure Program Mulund</li><li>Dr. G. R. Kane</li><li>Bombay Hospitals Consultancy</li><li>IPC Heart Care Pvt Ltd</li><li>Dr. Nilesh Gautam</li><li>Doctor Godboles Heart Care Hospital Private Limited</li><li>Rane Hospital</li><li>Jaslok Hospital and Research Centre</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "List of Top Cardiologists in Mumbai"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Ramakant panda heart surgeon",
-    "Dr Nilesh Gautam",
-    "Brian Owen Pinto",
-    "Dr. Ashwin B Mehta",
-    "Dr. Jamshed Dalal",
-    "Dr. Ameya Udyavar",
-    "Dr. A. B. Mehta",
-    "Dr. Brian Pinto",
-    "Asian Heart Institute",
-    "Dr. G. R. Kane",
-    "Dr. Ratan Rathod",
-    "SevenHills Hospital",
-    "Vijan Heart Clinic",
-    "Dr. Yunus Loya",
-    "Cardiologist in Mumbai",
-    "Dr. Anand Rao",
-    "Dr. Nazir I Juvale",
-    "Dr Nilesh Gautam",
-    "Dr. Jamshed Dalal",
-    "Dr. Lekha Pathak",
-    "Dr. Anil Potdar's Clinic"
-   ],
-   "html": "<li>Ramakant panda heart surgeon</li><li>Dr Nilesh Gautam</li><li>Brian Owen Pinto</li><li>Dr. Ashwin B Mehta</li><li>Dr. Jamshed Dalal</li><li>Dr. Ameya Udyavar</li><li>Dr. A. B. Mehta</li><li>Dr. Brian Pinto</li><li>Asian Heart Institute</li><li>Dr. G. R. Kane</li><li>Dr. Ratan Rathod</li><li>SevenHills Hospital</li><li>Vijan Heart Clinic</li><li>Dr. Yunus Loya</li><li>Cardiologist in Mumbai</li><li>Dr. Anand Rao</li><li>Dr. Nazir I Juvale</li><li>Dr Nilesh Gautam</li><li>Dr. Jamshed Dalal</li><li>Dr. Lekha Pathak</li><li>Dr. Anil Potdar's Clinic</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Dr Hamdulay Chief Cardiac Surgeon",
-    "Fayth Clinic-Diagnostic Center Prabhadevi",
-    "Dr. Vijay Bang",
-    "Asian Hospitals",
-    "IPC Heart Care Centre",
-    "Daxini Heart Center",
-    "Dr Kaushal Pandey",
-    "Dr. Shekhar Ambardekar",
-    "Dr. A. B. Mehta",
-    "Dr. Ratan Rathod",
-    "Dr. N.I.Juvale",
-    "Krishna Cardiac Care Centre",
-    "Borges Eric N",
-    "Dr. G. R. Kane",
-    "Dr Ramesh Kawar",
-    "Dr Pavan Kumar Clinic",
-    "Dr. Nitin Burkule",
-    "Dr Farokh E Udwadia",
-    "Chetan P Shah Md Dm Facc Facp (Usa)"
-   ],
-   "html": "<li>Dr Hamdulay Chief Cardiac Surgeon</li><li>Fayth Clinic-Diagnostic Center Prabhadevi</li><li>Dr. Vijay Bang</li><li>Asian Hospitals</li><li>IPC Heart Care Centre</li><li>Daxini Heart Center</li><li>Dr Kaushal Pandey</li><li>Dr. Shekhar Ambardekar</li><li>Dr. A. B. Mehta</li><li>Dr. Ratan Rathod</li><li>Dr. N.I.Juvale</li><li>Krishna Cardiac Care Centre</li><li>Borges Eric N</li><li>Dr. G. R. Kane</li><li>Dr Ramesh Kawar</li><li>Dr Pavan Kumar Clinic</li><li>Dr. Nitin Burkule</li><li>Dr Farokh E Udwadia</li><li>Chetan P Shah Md Dm Facc Facp (Usa)</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "Why Choose Cardiac Surgery in Mumbai, India?"
-  },
-  {
-   "tag": "p",
-   "html": "Choosing Cardiac surgery in Mumbai, India has the following benefits:"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Top Cardiologists in Mumbai with international exposure and training",
-    "Heart Specialist hospitals in Mumbai are internationally accredited",
-    "30-70% cost advantage over the US and UK",
-    "State-of-the-art equipments at par with Western nations",
-    "Reduced waiting time for surgery"
-   ],
-   "html": "<li>Top Cardiologists in Mumbai with international exposure and training</li><li>Heart Specialist hospitals in Mumbai are internationally accredited</li><li>30-70% cost advantage over the US and UK</li><li>State-of-the-art equipments at par with Western nations</li><li>Reduced waiting time for surgery</li>"
-  },
-  {
-   "tag": "p",
-   "html": "India is capitalizing on its highly trained heart specialist doctors in Mumbai offering the cost effective cardiac surgery in Mumbai, which appeal to the flocking medical tourists from abroad. The top cardiologists in Mumbai have education, certifications, training and experience from the prestigious international medical schools and institutions. Considered as a culturally rich place, Mumbai has many healthy spots where you could recuperate in peace or to go on a sight-seeing post recovery. Often, most patients from abroad combine their Cardiac surgery in Mumbai. You can go for a trip to the Hanging Gardens, Gateway of India, Marine Drive, Chowpatty Beach, Bandra Worli Sea Link, etc. <strong>Dheeraj Bojwani Group </strong>facilitates <strong>excellent services and facilities for cardiac surgery in </strong>Mumbai India for the patients from abroad."
+   "kind": "why",
+   "heading": "Why Choose Cardiac Surgery in Mumbai, India?",
+   "blocks": [
+    {
+     "tag": "p",
+     "html": "Choosing Cardiac surgery in Mumbai, India has the following benefits:"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Top Cardiologists in Mumbai with international exposure and training",
+      "Heart Specialist hospitals in Mumbai are internationally accredited",
+      "30-70% cost advantage over the US and UK",
+      "State-of-the-art equipments at par with Western nations",
+      "Reduced waiting time for surgery"
+     ],
+     "html": "<li>Top Cardiologists in Mumbai with international exposure and training</li><li>Heart Specialist hospitals in Mumbai are internationally accredited</li><li>30-70% cost advantage over the US and UK</li><li>State-of-the-art equipments at par with Western nations</li><li>Reduced waiting time for surgery</li>"
+    },
+    {
+     "tag": "p",
+     "html": "India is capitalizing on its highly trained heart specialist doctors in Mumbai offering the cost effective cardiac surgery in Mumbai, which appeal to the flocking medical tourists from abroad. The top cardiologists in Mumbai have education, certifications, training and experience from the prestigious international medical schools and institutions. Considered as a culturally rich place, Mumbai has many healthy spots where you could recuperate in peace or to go on a sight-seeing post recovery. Often, most patients from abroad combine their Cardiac surgery in Mumbai. You can go for a trip to the Hanging Gardens, Gateway of India, Marine Drive, Chowpatty Beach, Bandra Worli Sea Link, etc. <strong>Dheeraj Bojwani Group </strong>facilitates <strong>excellent services and facilities for cardiac surgery in </strong>Mumbai India for the patients from abroad."
+    }
+   ]
   }
  ],
  "words": 1169,

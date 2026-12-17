@@ -78,15 +78,21 @@
  },
  "crumb_current": "Economical Cost Tummy Tuck Surgery of American Patient in India",
  "media": {
-  "type": "video",
-  "yt": "OgjDVzImPdY",
-  "photo": {
-   "src": "images/yusuf.jpg",
-   "alt": "",
-   "w": "322",
-   "h": "233"
-  }
+  "type": "photo",
+  "src": "images/yusuf.jpg",
+  "alt": "",
+  "w": "322",
+  "h": "233"
  },
+ "vital": {
+  "heading": "Tummy Tuck Surgery in India — Vital Information",
+  "yt": "OgjDVzImPdY",
+  "video_title": "Tummy Tuck Surgery in India - International Patient Guide for Abdominoplasty",
+  "duration": "4:31",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "Tummy Tuck Surgery",
  "video_head": null,
  "sign": {
   "closing": "",
@@ -129,12 +135,8 @@
   {
    "tag": "p",
    "html": "Again, thank you for taking care of me, and I look forward to seeing you again during my follow-up visit."
-  },
-  {
-   "tag": "h3",
-   "html": "Tummy Tuck Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 836,
+ "words": 827,
  "status": "ok"
 }

@@ -89,14 +89,17 @@
  "crumb_current": "Australian Patient has done Cosmetic Tummy Tuck Surgery at hospital of Pune in India",
  "media": {
   "type": "video",
-  "yt": "flx4UmGaPjc",
-  "photo": {
-   "src": "images/down-thumb.png",
-   "alt": "",
-   "w": "28",
-   "h": "32"
-  }
+  "yt": "flx4UmGaPjc"
  },
+ "vital": {
+  "heading": "Tummy Tuck Surgery in India — Vital Information",
+  "yt": "OgjDVzImPdY",
+  "video_title": "Tummy Tuck Surgery in India - International Patient Guide for Abdominoplasty",
+  "duration": "4:31",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": {
   "name": "Mr. Rick",
   "place": "Australia",
@@ -111,12 +114,8 @@
   {
    "tag": "p",
    "html": "Hi, I'm Rick from Australia. My wife Rose was very satisfied with the clinical care of Indian surgery staff during her <strong>cosmetic tummy tuck at hospital of Pune in India</strong>. Earlier my wife was very fat, she always wished to be slim and attractive. We heard of cosmetic tummy tuck procedure which will help Rose to remove excess fat. As Australia is an expensive surgery destination so we kept searching for low cost surgery on the Internet, then I came across Dheeraj Bojwani website which provide low cost surgeries like cosmetic tummy tuck at hospital of Pune in India. I browsed through the website reading all the patient testimonials before contacting them. I also spoke to <strong>Dr. Dheeraj Bojwani</strong> regarding my last minute doubt about getting a surgery in India. After clearing all of my doubts we came for my wife's cosmetic tummy tuck at hospital of Pune in India. What amazes me is that how quick you get medical appointment in India. It’s almost impossible to get such a quick appointment in Australia. Right from our arrival till the surgery we never faced any problems what so ever. My wife's surgery was a success; it seems now I have got a new beautiful wife altogether and I would like to thank Dheeraj Bojwani consultants for providing us excellent services at very affordable prices."
-  },
-  {
-   "tag": "h3",
-   "html": "Tummy Tuck Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 240,
+ "words": 230,
  "status": "ok"
 }

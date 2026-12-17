@@ -74,7 +74,24 @@
   "w": "322",
   "h": "233"
  },
+ "cta_hint": "Liposuction Surgery",
  "video_head": null,
+ "extra_images": [
+  {
+   "src": "pic/dnt1.jpg",
+   "alt": "",
+   "w": "152",
+   "h": "108",
+   "ctx": "top"
+  },
+  {
+   "src": "pic/dnt2.jpg",
+   "alt": "",
+   "w": "152",
+   "h": "108",
+   "ctx": "top"
+  }
+ ],
  "sign": null,
  "blocks": [
   {

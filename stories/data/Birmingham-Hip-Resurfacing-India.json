@@ -92,14 +92,17 @@
  "crumb_current": "Hip Resurfacing Surgery in India for a patient from UK",
  "media": {
   "type": "video",
-  "yt": "NT2dzEZFbXw",
-  "photo": {
-   "src": "images/down-thumb.png",
-   "alt": "",
-   "w": "28",
-   "h": "32"
-  }
+  "yt": "NT2dzEZFbXw"
  },
+ "vital": {
+  "heading": "Hip Replacement Surgery in India — Vital Information",
+  "yt": "hlnDID-kakc",
+  "video_title": "Hip Replacement Surgery in India - Why Global Patients Choose India?",
+  "duration": "4:37",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": {
   "name": "Mr. Joseph",
   "place": "UK",
@@ -118,12 +121,8 @@
   {
    "tag": "p",
    "html": "After the first surgery, my first thought was there is no pain. The care provided by the nursing staff after the surgery was incredible. Six days later I had the second hip resurfacing surgery. Today is day twelve and I am walking without pain. All of this would not have been possible without the excellent care received by all the staff of Forerunners Healthcare Consultants. I want to Thank Dr Bojwani and the whole team of Forerunners Healthcare Consultants for their help and assistance in arranging the best medical facilities and treatment for my <strong>hip resurfacing surgery in India</strong>."
-  },
-  {
-   "tag": "h3",
-   "html": "Hip Replacement Surgery in India <br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 361,
+ "words": 349,
  "status": "ok"
 }

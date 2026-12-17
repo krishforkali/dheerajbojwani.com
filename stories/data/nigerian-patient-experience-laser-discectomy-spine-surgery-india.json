@@ -72,7 +72,17 @@
   "w": "307",
   "h": "150"
  },
+ "cta_hint": "Laser Discectomy Spine Surgery",
  "video_head": null,
+ "extra_images": [
+  {
+   "src": "pic/sw3.jpg",
+   "alt": "",
+   "w": "307",
+   "h": "150",
+   "ctx": "top"
+  }
+ ],
  "sign": {
   "closing": "Thank You",
   "name": "Mr. Patel",
@@ -100,6 +110,6 @@
    "html": "Best Regards and Sincerest Thanks to you and Dr. Dheeraj Bojwani."
   }
  ],
- "words": 195,
+ "words": 200,
  "status": "ok"
 }

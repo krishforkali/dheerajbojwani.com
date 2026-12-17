@@ -78,15 +78,21 @@
  },
  "crumb_current": "American Patient Experience Facelift Surgery in India",
  "media": {
-  "type": "video",
-  "yt": "W7Cui7FaKLU",
-  "photo": {
-   "src": "images/lou-anne.jpg",
-   "alt": "",
-   "w": "322",
-   "h": "233"
-  }
+  "type": "photo",
+  "src": "images/lou-anne.jpg",
+  "alt": "",
+  "w": "322",
+  "h": "233"
  },
+ "vital": {
+  "heading": "Facelift Surgery in India — Vital Information",
+  "yt": "W7Cui7FaKLU",
+  "video_title": "Facelift Surgery in India - Why Global Patients Choose Facial Rejuvenation in India?",
+  "duration": "4:01",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "Facelift Surgery",
  "video_head": null,
  "sign": {
   "closing": "Thank You",
@@ -105,12 +111,8 @@
   {
    "tag": "p",
    "html": "I am very happy at my decision of coming with Dr. Dheeraj Bojwani Consultants for my Body Lift and facelift surgery in India. form many successful surgeries. The support services of housekeeping, maintenance and catering were all first class providing a total service that would be difficult to match. In conclusion, I have no hesitation in recommending to anyone considering Facelift in India, the services of Dheeraj Bojwani Group and would encourage you to make the decision and place yourself in the expert hands of this world class team."
-  },
-  {
-   "tag": "h3",
-   "html": "Facelift Surgery in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 333,
+ "words": 327,
  "status": "ok"
 }

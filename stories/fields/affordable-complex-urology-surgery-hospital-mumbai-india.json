@@ -1,43 +1,44 @@
 {
- "patient": "Mr. Jonathan",
- "first_name": "Jonathan",
- "country": "USA",
- "pronoun": "his",
- "treatment": "Complex Urology Surgery",
- "category": "urology",
- "h1_em": "in Mumbai, India",
- "hero_lead": "Mr. Jonathan from the USA needed complex urology surgery that was not covered by his insurance at home. Watch his video and read about his successful treatment in India.",
- "pull_quote": "Seeing the hospital with its modern surgical facilities was indeed impressive for me.",
- "own_words": "The Indian medical staff was fabulous and excellent",
- "own_words_hl": "and excellent",
- "journey_hl": "Successful Urology Care",
- "steps": [
-  {
-   "t": "Uninsured Urology Issue",
-   "d": "His urological surgery was not covered by US insurance and was very costly."
-  },
-  {
-   "t": "Found Our Website",
-   "d": "He found Dheeraj Bojwani Consultants online and spoke by phone and email."
-  },
-  {
-   "t": "Queries Answered",
-   "d": "Prompt email answers from the doctor gave him confidence to proceed."
-  },
-  {
-   "t": "Experienced Urosurgeon",
-   "d": "Warmly welcomed by staff, he was treated by an experienced urological surgeon."
-  },
-  {
-   "t": "Successful Surgery",
-   "d": "The surgery succeeded, and he says he would return to India if needed."
-  }
- ],
- "glance": [
-  {
-   "label": "Hospital",
-   "value": "A leading urology hospital in Mumbai, India"
-  }
- ],
- "cta_treatment": "Complex Urology Surgery"
+  "patient": "Mr. Jonathan",
+  "first_name": "Jonathan",
+  "country": "USA",
+  "pronoun": "his",
+  "treatment": "Complex Urology Surgery",
+  "category": "urology",
+  "h1_em": "in Mumbai, India",
+  "hero_lead": "Mr. Jonathan from the USA needed complex urology surgery that was not covered by his insurance at home. Watch his video and read about his successful treatment in India.",
+  "pull_quote": "Seeing the hospital with its modern surgical facilities was indeed impressive for me.",
+  "own_words": "The Indian medical staff was fabulous and excellent",
+  "own_words_hl": "and excellent",
+  "journey_hl": "Successful Urology Care",
+  "steps": [
+    {
+      "t": "Uninsured Urology Issue",
+      "d": "His urological surgery was not covered by US insurance and was very costly."
+    },
+    {
+      "t": "Found Our Website",
+      "d": "He found Dheeraj Bojwani Consultants online and spoke by phone and email."
+    },
+    {
+      "t": "Queries Answered",
+      "d": "Prompt email answers from the doctor gave him confidence to proceed."
+    },
+    {
+      "t": "Experienced Urosurgeon",
+      "d": "Warmly welcomed by staff, he was treated by an experienced urological surgeon."
+    },
+    {
+      "t": "Successful Surgery",
+      "d": "The surgery succeeded, and he says he would return to India if needed."
+    }
+  ],
+  "glance": [
+    {
+      "label": "Hospital",
+      "value": "A leading urology hospital in Mumbai, India"
+    }
+  ],
+  "cta_treatment": "Complex Urology Surgery",
+  "photo_quote": "I felt at ease and was warmly welcomed by the Indian medical staff."
 }

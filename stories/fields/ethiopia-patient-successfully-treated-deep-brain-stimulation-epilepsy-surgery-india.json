@@ -1,43 +1,44 @@
 {
- "patient": "Kibra Kebede",
- "first_name": "Kibra",
- "country": "Ethiopia",
- "pronoun": "her",
- "treatment": "Deep Brain Stimulation for Epilepsy",
- "category": "neuro",
- "h1_em": "Epilepsy in India",
- "hero_lead": "Kibra Kebede, 54, from Ethiopia lived with severe epilepsy until her daughter Mia arranged Deep Brain Stimulation with Dr. Paresh Doshi at Jaslok Hospital Mumbai. Watch their story.",
- "pull_quote": "At present, Kibra is back in Ethiopia with her daughter Mia, experiencing significantly reduced symptoms of epilepsy.",
- "own_words": "the electrodes being implanted accurately",
- "own_words_hl": "implanted accurately",
- "journey_hl": "Reduced Epilepsy Symptoms",
- "steps": [
-  {
-   "t": "Uncontrolled Epilepsy",
-   "d": "Years of medications failed to control Kibra’s severe epilepsy symptoms."
-  },
-  {
-   "t": "Daughter Researched DBS",
-   "d": "Her daughter Mia researched Deep Brain Stimulation and contacted our team."
-  },
-  {
-   "t": "Met Dr. Paresh Doshi",
-   "d": "At Jaslok Hospital Mumbai, Dr. Paresh Doshi reviewed risks and benefits clearly."
-  },
-  {
-   "t": "Brain Mapping and Surgery",
-   "d": "Brain imaging guided accurate electrode placement during implantation."
-  },
-  {
-   "t": "Fewer Seizures Back Home",
-   "d": "After device activation and tuning, she returned to Ethiopia with reduced symptoms."
-  }
- ],
- "glance": [
-  {
-   "label": "Hospital",
-   "value": "Jaslok Hospital, Mumbai (Dr. Paresh Doshi)"
-  }
- ],
- "cta_treatment": "Deep Brain Stimulation for Epilepsy"
+  "patient": "Kibra Kebede",
+  "first_name": "Kibra",
+  "country": "Ethiopia",
+  "pronoun": "her",
+  "treatment": "Deep Brain Stimulation for Epilepsy",
+  "category": "neuro",
+  "h1_em": "Epilepsy in India",
+  "hero_lead": "Kibra Kebede, 54, from Ethiopia lived with severe epilepsy until her daughter Mia arranged Deep Brain Stimulation with Dr. Paresh Doshi at Jaslok Hospital Mumbai. Watch their story.",
+  "pull_quote": "At present, Kibra is back in Ethiopia with her daughter Mia, experiencing significantly reduced symptoms of epilepsy.",
+  "own_words": "the electrodes being implanted accurately",
+  "own_words_hl": "implanted accurately",
+  "journey_hl": "Reduced Epilepsy Symptoms",
+  "steps": [
+    {
+      "t": "Uncontrolled Epilepsy",
+      "d": "Years of medications failed to control Kibra’s severe epilepsy symptoms."
+    },
+    {
+      "t": "Daughter Researched DBS",
+      "d": "Her daughter Mia researched Deep Brain Stimulation and contacted our team."
+    },
+    {
+      "t": "Met Dr. Paresh Doshi",
+      "d": "At Jaslok Hospital Mumbai, Dr. Paresh Doshi reviewed risks and benefits clearly."
+    },
+    {
+      "t": "Brain Mapping and Surgery",
+      "d": "Brain imaging guided accurate electrode placement during implantation."
+    },
+    {
+      "t": "Fewer Seizures Back Home",
+      "d": "After device activation and tuning, she returned to Ethiopia with reduced symptoms."
+    }
+  ],
+  "glance": [
+    {
+      "label": "Hospital",
+      "value": "Jaslok Hospital, Mumbai (Dr. Paresh Doshi)"
+    }
+  ],
+  "cta_treatment": "Deep Brain Stimulation for Epilepsy",
+  "photo_quote": "Kibra and Mia are immensely grateful for the exceptional care and support they received throughout their journey."
 }

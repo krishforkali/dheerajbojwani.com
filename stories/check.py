@@ -72,16 +72,43 @@ def check(f):
     page = read_text(path)
     if 'ps-page' not in page: return e + ['page not built (old layout still there)']
     if '<!--#include' in page: e.append('SSI include left in page')
-    outside = re.sub(r'<div class="ps-body">.*?</div><div class="ps-endHead">', '', page, flags=re.S)
+    outside = re.sub(r'<div class="ps-body">.*?</div>(?:<aside class="ps-vital">.*?</aside>)?<div class="ps-endHead">', '', page, flags=re.S)
+    outside = re.sub(r'<section class="sf-sec ps-dirSec">.*?</section>', '', outside, flags=re.S)
     if FREE_OFFER.search(text_of(re.sub(r'<script.*?</script>', '', outside, flags=re.S))): e.append('"free" offer wording outside the story text')
     for tag, want in (('<title>', esc(d['title'])), ('name="description" content="', esc(d['description'])), ('rel="canonical" href="', esc(d['canonical']))):
         if tag + want not in page: e.append('head changed: ' + tag.split('"')[0].strip('<'))
     # every word of the old story text must still be there
-    new_body = re.search(r'<div class="ps-body">(.*?)</div><div class="ps-endHead">', page, re.S)
+    new_body = re.search(r'<div class="ps-body">(.*?)</div>(?:<aside class="ps-vital"|<div class="ps-endHead">)', page, re.S)
     new_words = Counter(words(new_body.group(1))) if new_body else Counter()
     old = Counter(w for b in d['blocks'] for w in words(b['html']))
     miss = sum((old - new_words).values())
     if old and miss / sum(old.values()) > 0.02: e.append('story text lost: %d of %d words missing' % (miss, sum(old.values())))
+    # vital video + directory/country preservation
+    vital_yt = (d.get('vital') or {}).get('yt')
+    if vital_yt and ('data-yt="' + vital_yt + '"') not in page:
+        e.append('missing vital youtube video ' + vital_yt)
+    if d.get('sections') or d.get('countries') or d.get('tables'):
+        dir_m = re.search(r'<section class="sf-sec ps-dirSec">(.*?)</section>', page, re.S)
+        if not dir_m:
+            e.append('section missing: ps-dirSec')
+        else:
+            dw = Counter(words(dir_m.group(1)))
+            old_d = Counter()
+            for sc in (d.get('sections') or []):
+                old_d.update(words(sc['heading']))
+                for b in sc['blocks']: old_d.update(words(b['html']))
+            if d.get('countries'):
+                old_d.update(words(d['countries'].get('heading', '')))
+                for it in d['countries'].get('items', []): old_d.update(words(it))
+            dmiss = sum((old_d - dw).values())
+            if old_d and dmiss / sum(old_d.values()) > 0.02:
+                e.append('directory text lost: %d of %d words missing' % (dmiss, sum(old_d.values())))
+    for im in (d.get('extra_images') or []):
+        if ('src="' + esc(im['src']) + '"') not in page:
+            e.append('missing extra image in HTML ' + im['src'])
+    for sc in (d.get('sections') or []):
+        if sc.get('image') and ('src="' + esc(sc['image']['src']) + '"') not in page:
+            e.append('missing city image in HTML ' + sc['image']['src'])
     for src in re.findall(r'<img src="([^"]+)"', page):
         if not src.startswith('http') and not os.path.exists(os.path.join(SITE, src.split('?')[0])):
             e.append('missing image ' + src)

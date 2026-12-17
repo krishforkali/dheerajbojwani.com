@@ -1,43 +1,44 @@
 {
- "patient": "Yannick Alger",
- "first_name": "Yannick",
- "country": "France",
- "pronoun": "his",
- "treatment": "Scoliosis Surgery",
- "category": "spine",
- "h1_em": "Surgery in India",
- "hero_lead": "Yannick Alger, 12, from France suffered severe breathing difficulty because scoliosis pressed his rib cage against his lungs. Watch his story and read how Dr. Mihir Bapat treated him at Nanavati Max Hospital Mumbai.",
- "pull_quote": "As the days passed, Yannick began to notice a significant improvement in his breathing.",
- "own_words": "significant improvement in his breathing",
- "own_words_hl": "in his breathing",
- "journey_hl": "Easier Breathing After Scoliosis",
- "steps": [
-  {
-   "t": "Breathing Affected by Scoliosis",
-   "d": "Severe spinal curvature pressed Yannick’s rib cage against his lungs."
-  },
-  {
-   "t": "Father Reached Out",
-   "d": "His father contacted our team and received a scoliosis surgeon’s opinion."
-  },
-  {
-   "t": "Visa Invitation Letter",
-   "d": "A case manager arranged the hospital visa letter and travel to Mumbai."
-  },
-  {
-   "t": "Surgery by Dr. Mihir Bapat",
-   "d": "At Nanavati Max Hospital, Dr. Mihir Bapat corrected the spinal curvature."
-  },
-  {
-   "t": "Breathing Improved",
-   "d": "His breathing eased significantly during recovery before hospital discharge."
-  }
- ],
- "glance": [
-  {
-   "label": "Hospital",
-   "value": "Nanavati Max Hospital, Mumbai (Dr. Mihir Bapat)"
-  }
- ],
- "cta_treatment": "Scoliosis Surgery"
+  "patient": "Yannick Alger",
+  "first_name": "Yannick",
+  "country": "France",
+  "pronoun": "his",
+  "treatment": "Scoliosis Surgery",
+  "category": "spine",
+  "h1_em": "Surgery in India",
+  "hero_lead": "Yannick Alger, 12, from France suffered severe breathing difficulty because scoliosis pressed his rib cage against his lungs. Watch his story and read how Dr. Mihir Bapat treated him at Nanavati Max Hospital Mumbai.",
+  "pull_quote": "As the days passed, Yannick began to notice a significant improvement in his breathing.",
+  "own_words": "significant improvement in his breathing",
+  "own_words_hl": "in his breathing",
+  "journey_hl": "Easier Breathing After Scoliosis",
+  "steps": [
+    {
+      "t": "Breathing Affected by Scoliosis",
+      "d": "Severe spinal curvature pressed Yannick’s rib cage against his lungs."
+    },
+    {
+      "t": "Father Reached Out",
+      "d": "His father contacted our team and received a scoliosis surgeon’s opinion."
+    },
+    {
+      "t": "Visa Invitation Letter",
+      "d": "A case manager arranged the hospital visa letter and travel to Mumbai."
+    },
+    {
+      "t": "Surgery by Dr. Mihir Bapat",
+      "d": "At Nanavati Max Hospital, Dr. Mihir Bapat corrected the spinal curvature."
+    },
+    {
+      "t": "Breathing Improved",
+      "d": "His breathing eased significantly during recovery before hospital discharge."
+    }
+  ],
+  "glance": [
+    {
+      "label": "Hospital",
+      "value": "Nanavati Max Hospital, Mumbai (Dr. Mihir Bapat)"
+    }
+  ],
+  "cta_treatment": "Scoliosis Surgery",
+  "photo_quote": "He expressed profound gratitude to the medical team for their expertise, compassion, and unwavering support."
 }

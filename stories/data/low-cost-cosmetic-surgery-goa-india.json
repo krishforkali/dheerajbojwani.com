@@ -74,81 +74,19 @@
   "w": "500",
   "h": "170"
  },
+ "cta_hint": "",
  "video_head": null,
+ "extra_images": [
+  {
+   "src": "dheerajbojwani.com-images/Affordable-cosmetic-surgery-hospitals-in-Goa.jpg",
+   "alt": "Affordable cosmetic surgery hospitals in Goa",
+   "w": "250",
+   "h": "170",
+   "ctx": "story"
+  }
+ ],
  "sign": null,
  "blocks": [
-  {
-   "tag": "h3",
-   "html": "List of Top Cosmetic Surgeons in Goa"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Dr. Manoj Khanna",
-    "Dr. Ashutosh Misra",
-    "Dr. Milind Wagh",
-    "Dr. Vinayak Narahari Kharangate",
-    "Dr. Lairai R Kolwalkar",
-    "Dr. Amala Kamat",
-    "Dr. Manish Patel",
-    "Dr. Smita Rajiv Usgaonkar",
-    "Dr. Barreto Elvino",
-    "Dr. R P Usgaocar"
-   ],
-   "html": "<li>Dr. Manoj Khanna</li><li>Dr. Ashutosh Misra</li><li>Dr. Milind Wagh</li><li>Dr. Vinayak Narahari Kharangate</li><li>Dr. Lairai R Kolwalkar</li><li>Dr. Amala Kamat</li><li>Dr. Manish Patel</li><li>Dr. Smita Rajiv Usgaonkar</li><li>Dr. Barreto Elvino</li><li>Dr. R P Usgaocar</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Dr. Soniya Naik",
-    "Dr. Savionne Dsouza",
-    "Dr. Rajiv Usgaonkar",
-    "Dr. Anand Joshi",
-    "Dr. Satish Arolkar",
-    "Dr. Rajiv Usgaonkar",
-    "Dr. Naik Kiran",
-    "Dr. Anil N Tibrewala",
-    "Dr. Satish Arolkar",
-    "Dr. Naik Kiran"
-   ],
-   "html": "<li>Dr. Soniya Naik</li><li>Dr. Savionne Dsouza</li><li>Dr. Rajiv Usgaonkar</li><li>Dr. Anand Joshi</li><li>Dr. Satish Arolkar</li><li>Dr. Rajiv Usgaonkar</li><li>Dr. Naik Kiran</li><li>Dr. Anil N Tibrewala</li><li>Dr. Satish Arolkar</li><li>Dr. Naik Kiran</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "List of Top Cosmetic Surgery Hospitals in Goa"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Manipal Hospital",
-    "Ashadevi Hospital",
-    "Mother Care Hospital",
-    "Rajagiri Victor Hospital",
-    "Dr. Kolwalkars Galaxy Hospital",
-    "Vintage Hospital &amp; Medical Research Center Pvt Ltd",
-    "R G Stone Urology &amp; Laproscopy Hospital"
-   ],
-   "html": "<li>Manipal Hospital</li><li>Ashadevi Hospital</li><li>Mother Care Hospital</li><li>Rajagiri Victor Hospital</li><li>Dr. Kolwalkars Galaxy Hospital</li><li>Vintage Hospital &amp; Medical Research Center Pvt Ltd</li><li>R G Stone Urology &amp; Laproscopy Hospital</li>"
-  },
-  {
-   "tag": "ul",
-   "items": [
-    "Savaikar Hospital",
-    "Galaxy Hospital",
-    "Apollo Victor Hospital",
-    "Vintage Hospital",
-    "Vision Multispeciality Hospital",
-    "Vrundavan Shalby Hospital",
-    "Dr. Kolwalkars Galaxy Hospital",
-    "NUSI Wockhardt Hospital",
-    "V M Salgaocar Hospital"
-   ],
-   "html": "<li>Savaikar Hospital</li><li>Galaxy Hospital</li><li>Apollo Victor Hospital</li><li>Vintage Hospital</li><li>Vision Multispeciality Hospital</li><li>Vrundavan Shalby Hospital</li><li>Dr. Kolwalkars Galaxy Hospital</li><li>NUSI Wockhardt Hospital</li><li>V M Salgaocar Hospital</li>"
-  },
-  {
-   "tag": "h3",
-   "html": "International Patient Experiences"
-  },
   {
    "tag": "p",
    "html": "<strong><br>Mrs. Hussain, Tanzania </strong>"
@@ -156,16 +94,102 @@
   {
    "tag": "p",
    "html": "The testimonial is concerned with Mrs.Hussain from Tanzania who came to India for her <strong>Cosmetic surgery at Goa.</strong> She was very much depressed by her saggy looks and nothing would help her out until she got her cosmetic surgery in India with success she says “ Whenever I went for outing with my friends, I was always the center of laugh for everyone. Sometimes I was very much disturbed by it. It was really very disheartening! It was a wise decision of mine to get a <strong>low cost Cosmetic surgery in India at Goa</strong> through Dr. Dheeraj Bojwani and it helped me to save more money and time. The decision to choose a good surgeon for cosmetic surgery was a difficult one for me right from the beginning. I was worried about the financial aspect, the surgery itself and the possibility of expected results I contacted <strong>Dheeraj Bojwani Consultants</strong> and collected all necessary information and sent them all my case details via e-mail. They were very much concerned about my case. The cost of <strong>Cosmetic surgery at Goa in India</strong> was very low as compared to that of US and UK. I flew to India for surgery after my medical visa approval. I was very much worried about the surgery but after getting consultation from the doctor it was all gone. The doctor was having a deep knowledge about cosmetic surgery. He was very caring and enthusiastic. <strong>Cosmetic surgery in India at Goa</strong> had really done a miracle to me. Now I look more beautiful and attractive. I am very much thankful to <strong>Dheeraj Bojwani consultants</strong> for giving me such a beautiful look of which I was always fond of. If I have to recommend anyone for their surgery in India I will definitely recommend Dr.Bojwani. Thank You!”"
-  },
-  {
-   "tag": "h3",
-   "html": "About City"
-  },
-  {
-   "tag": "p",
-   "html": "Goa has one of the most extensive health systems in India. The Directorate of Health Services has an important role to perform in the Administration as far as health system &amp; services are concerned."
   }
  ],
- "words": 474,
+ "sections": [
+  {
+   "kind": "surgeons",
+   "heading": "List of Top Cosmetic Surgeons in Goa",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Dr. Manoj Khanna",
+      "Dr. Ashutosh Misra",
+      "Dr. Milind Wagh",
+      "Dr. Vinayak Narahari Kharangate",
+      "Dr. Lairai R Kolwalkar",
+      "Dr. Amala Kamat",
+      "Dr. Manish Patel",
+      "Dr. Smita Rajiv Usgaonkar",
+      "Dr. Barreto Elvino",
+      "Dr. R P Usgaocar"
+     ],
+     "html": "<li>Dr. Manoj Khanna</li><li>Dr. Ashutosh Misra</li><li>Dr. Milind Wagh</li><li>Dr. Vinayak Narahari Kharangate</li><li>Dr. Lairai R Kolwalkar</li><li>Dr. Amala Kamat</li><li>Dr. Manish Patel</li><li>Dr. Smita Rajiv Usgaonkar</li><li>Dr. Barreto Elvino</li><li>Dr. R P Usgaocar</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Dr. Soniya Naik",
+      "Dr. Savionne Dsouza",
+      "Dr. Rajiv Usgaonkar",
+      "Dr. Anand Joshi",
+      "Dr. Satish Arolkar",
+      "Dr. Rajiv Usgaonkar",
+      "Dr. Naik Kiran",
+      "Dr. Anil N Tibrewala",
+      "Dr. Satish Arolkar",
+      "Dr. Naik Kiran"
+     ],
+     "html": "<li>Dr. Soniya Naik</li><li>Dr. Savionne Dsouza</li><li>Dr. Rajiv Usgaonkar</li><li>Dr. Anand Joshi</li><li>Dr. Satish Arolkar</li><li>Dr. Rajiv Usgaonkar</li><li>Dr. Naik Kiran</li><li>Dr. Anil N Tibrewala</li><li>Dr. Satish Arolkar</li><li>Dr. Naik Kiran</li>"
+    }
+   ]
+  },
+  {
+   "kind": "hospitals",
+   "heading": "List of Top Cosmetic Surgery Hospitals in Goa",
+   "blocks": [
+    {
+     "tag": "ul",
+     "items": [
+      "Manipal Hospital",
+      "Ashadevi Hospital",
+      "Mother Care Hospital",
+      "Rajagiri Victor Hospital",
+      "Dr. Kolwalkars Galaxy Hospital",
+      "Vintage Hospital &amp; Medical Research Center Pvt Ltd",
+      "R G Stone Urology &amp; Laproscopy Hospital"
+     ],
+     "html": "<li>Manipal Hospital</li><li>Ashadevi Hospital</li><li>Mother Care Hospital</li><li>Rajagiri Victor Hospital</li><li>Dr. Kolwalkars Galaxy Hospital</li><li>Vintage Hospital &amp; Medical Research Center Pvt Ltd</li><li>R G Stone Urology &amp; Laproscopy Hospital</li>"
+    },
+    {
+     "tag": "ul",
+     "items": [
+      "Savaikar Hospital",
+      "Galaxy Hospital",
+      "Apollo Victor Hospital",
+      "Vintage Hospital",
+      "Vision Multispeciality Hospital",
+      "Vrundavan Shalby Hospital",
+      "Dr. Kolwalkars Galaxy Hospital",
+      "NUSI Wockhardt Hospital",
+      "V M Salgaocar Hospital"
+     ],
+     "html": "<li>Savaikar Hospital</li><li>Galaxy Hospital</li><li>Apollo Victor Hospital</li><li>Vintage Hospital</li><li>Vision Multispeciality Hospital</li><li>Vrundavan Shalby Hospital</li><li>Dr. Kolwalkars Galaxy Hospital</li><li>NUSI Wockhardt Hospital</li><li>V M Salgaocar Hospital</li>"
+    }
+   ]
+  },
+  {
+   "kind": "about_city",
+   "heading": "About City",
+   "blocks": [
+    {
+     "tag": "p",
+     "html": "Goa is a state in India within the coastal region known as the Konkan, in Western India. It is bounded by Maharashtra to the north and Karnataka to the east and south, with the Arabian Sea forming its Western coast. Goa was one of the major trade centres in India, thus it had always been attracting the influential dynasties, seafarers, merchants, traders, monks and missionaries since its earliest known history."
+    },
+    {
+     "tag": "p",
+     "html": "Goa has one of the most extensive health systems in India. The Directorate of Health Services has an important role to perform in the Administration as far as health system &amp; services are concerned."
+    }
+   ],
+   "image": {
+    "src": "dheerajbojwani.com-images/Cosmetic-surgery-hospitals-in-Goa.jpg",
+    "alt": "Cosmetic surgery hospitals in Goa",
+    "w": "250",
+    "h": "170"
+   }
+  }
+ ],
+ "words": 544,
  "status": "ok"
 }

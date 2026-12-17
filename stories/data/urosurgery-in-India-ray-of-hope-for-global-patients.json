@@ -89,14 +89,17 @@
  "crumb_current": "Urosurgery in India: A ray of hope for global patients",
  "media": {
   "type": "video",
-  "yt": "wgrlFZcuJeo",
-  "photo": {
-   "src": "images/down-thumb.png",
-   "alt": "",
-   "w": "28",
-   "h": "32"
-  }
+  "yt": "wgrlFZcuJeo"
  },
+ "vital": {
+  "heading": "Urological Treatment in India — Vital Information",
+  "yt": "hjMTb7ghEgc",
+  "video_title": "Urological Treatment in India - Why Global Patients Choose India for Advanced Urology Treatment?",
+  "duration": "4:33",
+  "phone": "+91-9371136499",
+  "wa": "https://api.whatsapp.com/send?phone=919371136499&text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!"
+ },
+ "cta_hint": "",
  "video_head": {
   "name": "Mrs. Onwozulu",
   "place": "Nigeria",
@@ -111,12 +114,8 @@
   {
    "tag": "p",
    "html": "Hi, I am Mrs. Onwozulu from Nigeria. Recently my husband had his <strong>Urosurgery in India</strong>. Thanks to the medical consultant-Dheeraj Bojwani group, who worked out everything for us. My husband’s experience of having his Urosurgery in India was very good. We found the people here very supporting and caring. The results have surpassed our expectations. I remember my husband was facing some health issues and couldn’t really come out of it, we tried things in Nigeria, however couldn’t really find any solution there. I then browsed the internet and found a medical consultant called Dr. Dheeraj Bojwani. I dropped an email asking about having Urosurgery in India, the same day I got a call from their executive explaining things in proper order. I was convinced with the executive’s explanation and discussed with my husband, to which he immediately nodded. Thus I booked our tickets for my husband’s Urosurgery in India. In India, things went perfect as per the plan, I am thankful to <strong>Dheeraj Bojwani group</strong> for making my husband’s medical journey so safe and comfortable. And also, they also assisted me with the visa procedure. From the moment we reached India to the moment we left, we felt in safe hands. My husband is feeling better now. The doctor was a genius. He made proper diagnosis and gave me appropriate medical treatment. I would highly recommend Dheeraj Bojwani group to all those who are planning to get Urosurgery in India or any other medical treatments."
-  },
-  {
-   "tag": "h3",
-   "html": "Urological Treatment in India<br> Vital Information<br> Phone : <a href=\"tel:+919371136499\"> +91-9371136499</a>/ Whatsapp :<a href=\"https://api.whatsapp.com/send?phone=919371136499&amp;text=*Hello*,%0a%0aI%20saw%20your%20video,%20and%20I%20am%20looking%20for%20treatment%20in%20India.%0APlease%20assist%20me.%20%0a%0a*Thank*%20*You*!\">Chat</a>"
   }
  ],
- "words": 264,
+ "words": 258,
  "status": "ok"
 }

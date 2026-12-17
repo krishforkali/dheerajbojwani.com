@@ -1,43 +1,44 @@
 {
- "patient": "Stephanie Clive",
- "first_name": "Stephanie",
- "country": "USA",
- "pronoun": "her",
- "treatment": "Tummy Tuck & Breast Lift Surgery",
- "category": "cosmetic",
- "h1_em": "Patient in India",
- "hero_lead": "Stephanie Clive from California, a mother of three, sought a tummy tuck and breast lift after diet and exercise fell short. Watch her video and read how her confidence returned.",
- "pull_quote": "I feel so happy, comfortable, and normal again.",
- "own_words": "my self-esteem and confidence was coming back",
- "own_words_hl": "was coming back",
- "journey_hl": "Restored Confidence",
- "steps": [
-  {
-   "t": "Searched After Motherhood",
-   "d": "Years of diet and exercise could not restore her pre-pregnancy body."
-  },
-  {
-   "t": "Spoke With Dr. Bojwani",
-   "d": "Reading testimonials and speaking with Dr. Bojwani made her feel understood."
-  },
-  {
-   "t": "Flat Tummy After 8 Years",
-   "d": "Her tummy tuck gave her a flat stomach again, boosting her self-esteem."
-  },
-  {
-   "t": "Breast Lift Procedure",
-   "d": "Pleased with the first result, she also had breast lift surgery."
-  },
-  {
-   "t": "Happy and Normal Again",
-   "d": "Both physical and emotional changes left her feeling confident and normal."
-  }
- ],
- "glance": [
-  {
-   "label": "Hospital",
-   "value": "A leading cosmetic surgery hospital in India"
-  }
- ],
- "cta_treatment": "Tummy Tuck Surgery"
+  "patient": "Stephanie Clive",
+  "first_name": "Stephanie",
+  "country": "USA",
+  "pronoun": "her",
+  "treatment": "Tummy Tuck & Breast Lift Surgery",
+  "category": "cosmetic",
+  "h1_em": "Patient in India",
+  "hero_lead": "Stephanie Clive from California, a mother of three, sought a tummy tuck and breast lift after diet and exercise fell short. Watch her video and read how her confidence returned.",
+  "pull_quote": "I feel so happy, comfortable, and normal again.",
+  "own_words": "my self-esteem and confidence was coming back",
+  "own_words_hl": "was coming back",
+  "journey_hl": "Restored Confidence",
+  "steps": [
+    {
+      "t": "Searched After Motherhood",
+      "d": "Years of diet and exercise could not restore her pre-pregnancy body."
+    },
+    {
+      "t": "Spoke With Dr. Bojwani",
+      "d": "Reading testimonials and speaking with Dr. Bojwani made her feel understood."
+    },
+    {
+      "t": "Flat Tummy After 8 Years",
+      "d": "Her tummy tuck gave her a flat stomach again, boosting her self-esteem."
+    },
+    {
+      "t": "Breast Lift Procedure",
+      "d": "Pleased with the first result, she also had breast lift surgery."
+    },
+    {
+      "t": "Happy and Normal Again",
+      "d": "Both physical and emotional changes left her feeling confident and normal."
+    }
+  ],
+  "glance": [
+    {
+      "label": "Hospital",
+      "value": "A leading cosmetic surgery hospital in India"
+    }
+  ],
+  "cta_treatment": "Tummy Tuck Surgery",
+  "photo_quote": "The physical changes in my body are just incredible."
 }
