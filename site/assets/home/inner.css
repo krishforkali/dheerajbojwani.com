@@ -2510,7 +2510,7 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 @media(max-width:1099px){.sf-take h3,.sf-take li{font-size:15px}}
 .ps-ver{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;font-weight:700;line-height:1.2;color:#15803D}
 .ps-ver svg{width:17px;height:17px;flex:none}
-.ps-ownCard{position:relative;margin-top:30px;padding:24px 28px;border-radius:20px;background:linear-gradient(145deg,#ffffff 0%,#edf4fb 100%);border:1px solid #c5daf0;border-left:5px solid var(--gd,#f5c518);box-shadow:0 10px 26px rgba(18,59,93,.06);overflow:hidden}
+.ps-ownCard{position:relative;margin-top:30px;padding:24px 28px;border-radius:20px;background:linear-gradient(145deg,#ffffff 0%,#edf4fb 100%);border:1px solid #c5daf0;box-shadow:0 10px 26px rgba(18,59,93,.06);overflow:hidden}
 .ps-ownCard::after{content:"\201D";position:absolute;top:-12px;right:20px;font-family:Georgia,serif;font-size:112px;line-height:1;color:rgba(18,59,93,.06);pointer-events:none}
 html body .ps-ownCard .ps-endHead{margin:0 0 14px;padding:0;border:0}
 html body .ps-signQ.ps-signE{align-items:center;gap:24px;margin:0;padding:0;border:0}
@@ -2525,4 +2525,5 @@ html body .ps-signQ.ps-signE p.ps-signMeta b{font-size:17.5px;line-height:1.2;fo
 html body .ps-signQ.ps-signE p.ps-signMeta span{font-size:14px;font-style:normal;font-weight:600;color:#475569}
 html body .ps-signQ.ps-signE p.ps-signMeta .ps-signDot{color:#94a3b8;font-weight:700}
 html body .ps-signE .ps-ver{margin-top:0;padding:5px 12px;border-radius:999px;background:#ecfdf5;border:1px solid #a7f3d0;color:#15803d;font-size:12.5px;font-weight:700;box-shadow:0 2px 6px rgba(21,128,61,.08)}
+.ps-card img{object-position:center 22%}
 @media(max-width:599px){.ps-ownCard{padding:20px 18px;border-radius:16px}html body .ps-signQ.ps-signE{align-items:flex-start;gap:14px}html body .ps-signQ.ps-signE>.ps-init{width:76px;height:76px;border-radius:16px;font-size:27px}html body .ps-signQ.ps-signE h2{font-size:18.5px;margin-bottom:10px}.ps-signFoot{gap:8px}}

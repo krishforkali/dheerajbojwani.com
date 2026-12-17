@@ -4,7 +4,7 @@ Usage:  python -X utf8 stories/build.py FILE.html [FILE.html ...]
         python -X utf8 stories/build.py --all      # every page that has a fields file
 Writes site/<same filename>. Never touches the two template pages.
 """
-import os, re, sys, json
+import hashlib, os, random, re, sys, json
 from lib import *
 
 TPL = read_text(os.path.join(SITE, TEMPLATE_VIDEO))
@@ -276,14 +276,79 @@ def jsonld(d, fl):
     return ''.join('<script type="application/ld+json">%s</script>\n' % json.dumps(o, ensure_ascii=False, indent=1).replace('</', '<\\/') for o in blocks)
 
 
+CARD_ARROW = re.search(r'<span class="ps-cMore">Read Story(<svg.*?</svg>)</span>', MORE, re.S).group(1)
+
+
+def _load_story_pool():
+    pool = []
+    curated = {}
+    for c in re.findall(r'<a class="ps-card" href="/([^"]+)">\s*<img src="([^"]+)"[^>]*>\s*<span class="ps-cTag">([^<]+)</span>\s*<h3>(.*?)</h3>', MORE, re.S):
+        fn, img, tag, h3 = c
+        curated[fn] = (img, tag, text_of(h3))
+    try:
+        from PIL import Image
+    except Exception:
+        Image = None
+    for n in sorted(os.listdir(FIELDS)):
+        if not n.endswith('.json'):
+            continue
+        f = n[:-5] + '.html'
+        d = load_json(os.path.join(DATA, n))
+        fl = load_json(os.path.join(FIELDS, n))
+        if not d or not fl:
+            continue
+        cat = fl.get('category') or 'general'
+        tag = '%s \u00b7 %s' % (fl['treatment'], fl['country'])
+        title = d['h1']
+        if f in curated:
+            c_img, c_tag, c_title = curated[f]
+            pool.append({'file': f, 'cat': cat, 'img': c_img, 'tag': c_tag, 'title': c_title, 'q': 3})
+            continue
+        m = d['media']
+        if m['type'] == 'photo':
+            src = m['src']
+            ok = True
+            if Image is not None:
+                try:
+                    w, h = Image.open(os.path.join(SITE, src)).size
+                    ok = w >= 140 and h >= 100 and (w / h) <= 3.2 and (h / w) <= 2.5
+                except Exception:
+                    ok = False
+            if ok:
+                pool.append({'file': f, 'cat': cat, 'img': src, 'tag': tag, 'title': title, 'q': 2})
+        elif m['type'] == 'video':
+            pool.append({'file': f, 'cat': cat, 'img': 'https://i.ytimg.com/vi/%s/hqdefault.jpg' % m['yt'], 'tag': tag, 'title': title, 'q': 1})
+    return pool
+
+
+STORY_POOL = None
+
+
+def _card_html(c):
+    return (
+        '<a class="ps-card" href="/%s"><img src="%s" width="640" height="320" alt="" loading="lazy">'
+        '<span class="ps-cTag">%s</span><h3>%s</h3><span class="ps-cMore">Read Story%s</span></a>'
+    ) % (esc(c['file']), esc(c['img']), esc(c['tag']), esc(c['title']), CARD_ARROW)
+
+
 def more_section(d, fl):
-    cards = re.findall(r'<a class="ps-card".*?</a>', MORE, re.S)
-    cards = [c for c in cards if '/' + d['file'] + '"' not in c]
+    global STORY_POOL
+    if STORY_POOL is None:
+        STORY_POOL = _load_story_pool()
+    rng = random.Random(int(hashlib.sha256(d['file'].encode()).hexdigest()[:16], 16))
     cat = fl.get('category') or 'general'
-    same = [c for c in cards if guess_cat(text_of(c)) == cat]
-    rest = [c for c in cards if c not in same]
+    same_p = [c for c in STORY_POOL if c['file'] != d['file'] and c['cat'] == cat and c['q'] >= 2]
+    same_v = [c for c in STORY_POOL if c['file'] != d['file'] and c['cat'] == cat and c['q'] == 1]
+    other_p = [c for c in STORY_POOL if c['file'] != d['file'] and c['cat'] != cat and c['q'] >= 2]
+    rng.shuffle(same_p); rng.shuffle(same_v); rng.shuffle(other_p)
+    picked = (same_p[:6] + same_v[:max(0, 6 - len(same_p[:6]))] + other_p)[:17]
+    if len(picked) < 17:
+        used = {c['file'] for c in picked} | {d['file']}
+        rest = [c for c in STORY_POOL if c['file'] not in used]
+        rng.shuffle(rest)
+        picked.extend(rest[:17 - len(picked)])
     track = re.search(r'(<div class="ps-track"[^>]*>).*?(</div><div class="ps-sctl")', MORE, re.S)
-    return MORE[:track.start()] + track.group(1) + ''.join(same + rest) + track.group(2) + MORE[track.end():]
+    return MORE[:track.start()] + track.group(1) + ''.join(_card_html(c) for c in picked) + track.group(2) + MORE[track.end():]
 
 
 def build(f):
