@@ -177,23 +177,16 @@ def vital_html(d):
     title = v.get('video_title') or v.get('heading') or 'Procedure Guide Video'
     sub = ('<p class="ps-vitalSub">%s</p>' % esc(v['video_title'])) if v.get('video_title') else ''
     dur = ('<span class="ps-dur">%s</span>' % esc(v['duration'])) if v.get('duration') else ''
-    ph = v.get('phone') or '+91-9371136499'
-    tel = 'tel:' + re.sub(r'[^\d+]', '', ph)
-    wa = v.get('wa') or WA_LINK
     return (
         '<aside class="ps-vital" aria-label="Vital Information and Procedure Guide">'
-        '<div class="ps-vitalTop"><div><p class="sf-eye">Vital Information</p><h3>%s</h3>%s</div>'
-        '<div class="ps-vitalBtns">'
-        '<a class="ps-vPhone" href="%s">%s%s</a>'
-        '<a class="ps-vWa" href="%s" target="_blank" rel="noopener">%sWhatsApp Chat</a>'
-        '</div></div>'
+        '<div class="ps-vitalTop"><div><p class="sf-eye">Vital Information</p><h3>%s</h3>%s</div></div>'
         '<figure class="ps-video ps-vitalVid"><div class="ps-frame">'
         '<button type="button" class="ps-play" data-yt="%s" data-title="%s" aria-label="Play video: %s">'
         '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" width="480" height="360" alt="" loading="lazy">'
         '<span class="ps-pBtn">%s</span>%s</button>'
         '</div></figure></aside>'
-    ) % (esc(v.get('heading') or 'Vital Information'), sub, esc(tel), SVG['phone'], esc(ph),
-         esc(wa), SVG['wa'], esc(yt), esc(title), esc(title), esc(yt), SVG['play'], dur)
+    ) % (esc(v.get('heading') or 'Vital Information'), sub,
+         esc(yt), esc(title), esc(title), esc(yt), SVG['play'], dur)
 
 
 def _dir_icon(kind):
