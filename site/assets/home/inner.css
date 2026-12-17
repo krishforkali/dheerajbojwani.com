@@ -2509,8 +2509,5 @@ background:linear-gradient(115deg,transparent 55%,rgba(245,197,24,.2) 70%,transp
 @media(max-width:959px){.ps-dirGrid{grid-template-columns:1fr}.ps-cityRow{grid-template-columns:1fr}}
 @media(max-width:599px){.ps-vital{padding:20px 18px;border-radius:16px}.ps-dirList{grid-template-columns:1fr}.ps-dirSec{padding:36px 0}.ps-dirCard{padding:18px 16px}}
 @media(max-width:1099px){.sf-take h3,.sf-take li{font-size:15px}}
-.sf-hero3.ps-wave::before{display:block;content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:url(hero-wave.webp) center/cover no-repeat;opacity:.24;mix-blend-mode:normal;filter:none;-webkit-mask-image:none;mask-image:none}
-.sf-hero3.ps-wave::after{z-index:1}
-.sf-hero3.ps-wave .sf-w{position:relative;z-index:2}
 .ps-ver{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;font-weight:700;line-height:1.2;color:#15803D}
 .ps-ver svg{width:17px;height:17px;flex:none}
