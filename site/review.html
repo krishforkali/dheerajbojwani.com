@@ -131,7 +131,7 @@ body.dopen .side{transform:none}
       <select id="dsel" aria-label="Phone model" hidden><option value="m12">Samsung Galaxy M12</option><option value="s">Apple iPhone 14</option><option value="p">Google Pixel 7</option></select>
     </div>
     <div><span class="gl">Mode</span>
-      <div class="seg" role="group" aria-label="Mode"><button type="button" id="mc" aria-pressed="true">Comment</button><button type="button" id="mb" aria-pressed="false">Browse</button></div>
+      <div class="seg" role="group" aria-label="Mode"><button type="button" id="mc" aria-pressed="false">Comment</button><button type="button" id="mb" aria-pressed="true">Browse</button></div>
     </div>
     <button type="button" class="rb" id="cbtn">Comments <em id="cbn">0</em></button>
     <div id="idn"></div>
@@ -169,7 +169,7 @@ body.dopen .side{transform:none}
   var S = window.ReviewStore;
   S.mount($("idn"));
   var fr = $("fr"), stage = $("stage"), tip = $("tip"), pop = $("pop");
-  var doc = null, mode = "comment", cands = [], cur = null, onlyOpen = false, ov = null, pins = null;
+  var doc = null, mode = P.get("m") === "comment" ? "comment" : "browse", cands = [], cur = null, onlyOpen = false, ov = null, pins = null;
   $("live").href = file;
   fr.src = file;
 
@@ -448,7 +448,7 @@ body.dopen .side{transform:none}
   }
   S.on(function () { render(); placePins(); });
   render();
-  toast("Comment mode: click any text, image, button or section to comment");
+  setMode(mode);
 })();
 </script>
 </body>
