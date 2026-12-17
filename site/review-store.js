@@ -1,17 +1,18 @@
 /* Shared review comments.
    On the preview site they are stored on the server (/api/comments) so everyone sees them.
    On a local test server they stay in this browser only.
-   Who is commenting (Manager or Krish) is chosen with the switch on the page. */
+   Who is commenting (Furquan Sir or Krish) is chosen with the switch on the page. */
 (function (w) {
   var AK = "redesign-review-as-v3", LK = "redesign-review-local-v3";
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
   var API = local ? "" : "/api/comments";
   var cache = [], subs = [];
 
-  function who() { try { var n = localStorage.getItem(AK); return n === "Krish" ? "Krish" : "Manager"; } catch (e) { return "Manager"; } }
+  function who() { try { var n = localStorage.getItem(AK); return n === "Krish" ? "Krish" : "Furquan Sir"; } catch (e) { return "Furquan Sir"; } }
   function uid() { return "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
   function emit() { subs.forEach(function (f) { try { f(cache); } catch (e) {} }); }
-  function readLocal() { try { return JSON.parse(localStorage.getItem(LK) || "[]"); } catch (e) { return []; } }
+  function normItems(arr) { return (arr || []).map(function (c) { if (c && c.author === "Manager") c.author = "Furquan Sir"; return c; }); }
+  function readLocal() { try { return normItems(JSON.parse(localStorage.getItem(LK) || "[]")); } catch (e) { return []; } }
   function writeLocal() { try { localStorage.setItem(LK, JSON.stringify(cache)); } catch (e) {} }
 
   function call(action, body) {
@@ -30,14 +31,14 @@
     on: function (f) { subs.push(f); },
     ok: false,
     name: who,
-    setName: function (n) { try { localStorage.setItem(AK, n === "Krish" ? "Krish" : "Manager"); } catch (e) {} emit(); },
+    setName: function (n) { try { localStorage.setItem(AK, n === "Krish" ? "Krish" : "Furquan Sir"); } catch (e) {} emit(); },
     state: function () { return !API ? "This browser only" : S.ok ? "Connected" : S.error ? "Not connected" : "Connecting..."; },
     mount: function (el) {
       var st = document.createElement("style");
       st.textContent = ".rv-id{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:13px system-ui,sans-serif;color:#334155}.rv-id .rv-s{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#123B5D}.rv-id .rv-s i{width:9px;height:9px;border-radius:50%;background:#64748B}.rv-id .rv-s.on i{background:#1f8a4c}.rv-id .rv-s.off i{background:#c2410c}.rv-id .rv-b{display:inline-flex;border:2px solid #B8D1E5;border-radius:999px;overflow:hidden}.rv-id .rv-b button{font:inherit;font-weight:600;padding:4px 12px;border:0;background:#fff;color:#123B5D;cursor:pointer}.rv-id .rv-b button[aria-pressed=true]{background:#123B5D;color:#fff}";
       document.head.appendChild(st);
       el.className += " rv-id";
-      el.innerHTML = '<span class="rv-s"><i></i><span class="rv-t"></span></span><span>Commenting as</span><span class="rv-b" role="group" aria-label="Commenting as"><button type="button" data-n="Manager">Manager</button><button type="button" data-n="Krish">Krish</button></span>';
+      el.innerHTML = '<span class="rv-s"><i></i><span class="rv-t"></span></span><span>Commenting as</span><span class="rv-b" role="group" aria-label="Commenting as"><button type="button" data-n="Furquan Sir">Furquan Sir</button><button type="button" data-n="Krish">Krish</button></span>';
       el.querySelector(".rv-b").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) S.setName(b.dataset.n); });
       function paint() {
         var s = S.state(), sp = el.querySelector(".rv-s");
@@ -49,7 +50,7 @@
     },
     refresh: function () {
       if (!API) { cache = readLocal(); emit(); return Promise.resolve(); }
-      return call("list", {}).then(function (j) { cache = j.items || []; S.error = null; S.ok = true; emit(); }).catch(fail);
+      return call("list", {}).then(function (j) { cache = normItems(j.items); S.error = null; S.ok = true; emit(); }).catch(fail);
     },
     add: function (c) {
       var item = { id: uid(), page: c.page, key: c.key, label: c.label, idx: c.idx || 0, path: c.path || "", view: c.view || "", author: S.name(), text: c.text, created: new Date().toISOString(), status: "open", fixedAt: "" };

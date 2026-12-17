@@ -28,14 +28,14 @@ module.exports = async (req, res) => {
     if (b.action === "list") {
       const flat = (await redis(["HGETALL", HASH])) || [];
       const items = [];
-      for (let i = 1; i < flat.length; i += 2) { try { items.push(JSON.parse(flat[i])); } catch (e) {} }
+      for (let i = 1; i < flat.length; i += 2) { try { const c = JSON.parse(flat[i]); if (c && c.author === "Manager") c.author = "Furquan Sir"; items.push(c); } catch (e) {} }
       return res.status(200).json({ ok: true, items });
     }
     if (b.action === "add") {
       const it = b.item || {};
       if (!okId(it.id)) return res.status(400).json({ ok: false, error: "id" });
       const clean = { id: it.id, page: str(it.page, 200), key: str(it.key, 100), label: str(it.label, 120), idx: Number(it.idx) || 0, path: /^[0-9.]{0,300}$/.test(String(it.path || "")) ? String(it.path || "") : "", view: /^(desktop|phone:[a-z0-9]{1,10})$/.test(String(it.view || "")) ? String(it.view) : "",
-        author: it.author === "Krish" ? "Krish" : "Manager", text: str(it.text, 4000), created: new Date().toISOString(), status: "open", fixedAt: "" };
+        author: it.author === "Krish" ? "Krish" : "Furquan Sir", text: str(it.text, 4000), created: new Date().toISOString(), status: "open", fixedAt: "" };
       if (!clean.text.trim()) return res.status(400).json({ ok: false, error: "empty" });
       if ((await redis(["HLEN", HASH])) > 3000) return res.status(429).json({ ok: false, error: "full" });
       await redis(["HSET", HASH, clean.id, JSON.stringify(clean)]);
