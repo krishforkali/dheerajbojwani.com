@@ -453,12 +453,14 @@ def build(f):
             '<h2>%s’s Path to <span>%s</span></h2></div><ol class="ps-steps">%s</ol></div></section>\n'
             ) % (esc(first), esc(fl['journey_hl']), steps)
     dirs = dir_section(d)
-    cta = ('<section class="sf-cta"><div class="sf-w sf-ctaGrid"><div><h2>Get a <em>No-Obligation expert medical opinion</em> for %s in India</h2>'
+    cta_phrase = 'No-Obligation Expert Medical Opinion' if fl.get('cta_cap') else 'No-Obligation expert medical opinion'
+    cta = ('<section class="sf-cta"><div class="sf-w sf-ctaGrid"><div><h2>Get a <em>%s</em> for %s in India</h2>'
            '<ul class="sf-phones"><li><a class="sf-wg" href="%s" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">%s</a>%s<span>India &amp; International</span>'
            '<a href="tel:+919860755000">+91-9860755000</a> / <a href="tel:+919371136499">+91-9371136499</a></li></ul></div>'
            '<p class="sf-ctaBtns"><a class="n-btn gold" href="/quote.html">Click Here for Expert Opinion<i class="ar">&rarr;</i></a>%s</p></div></section>\n'
-           ) % (esc(fl.get('cta_treatment') or treat), WA_LINK, SVG['wa_gold'], SVG['phone'], wa_btn)
-    page = (head + BODY_TOP + '<main>\n' + crumb + hero + story + jour + dirs + cta + more_section(d, fl)
+           ) % (cta_phrase, esc(fl.get('cta_treatment') or treat), WA_LINK, SVG['wa_gold'], SVG['phone'], wa_btn)
+    body_top = BODY_TOP.replace('ps-page">', 'ps-page ps-lt">', 1) if fl.get('light_palette') else BODY_TOP
+    page = (head + body_top + '<main>\n' + crumb + hero + story + jour + dirs + cta + more_section(d, fl)
             + ('\n' + PLAY_JS if (m['type'] == 'video' or has_vital_yt) else '') + '\n' + FOOT)
     with open(os.path.join(SITE, f), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(page)
