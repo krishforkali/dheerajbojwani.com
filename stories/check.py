@@ -72,13 +72,13 @@ def check(f):
     page = read_text(path)
     if 'ps-page' not in page: return e + ['page not built (old layout still there)']
     if '<!--#include' in page: e.append('SSI include left in page')
-    outside = re.sub(r'<div class="ps-body">.*?</div>(?:<aside class="ps-vital">.*?</aside>)?<div class="ps-endHead">', '', page, flags=re.S)
+    outside = re.sub(r'<div class="ps-body">.*?</div>(?:<aside class="ps-vital".*?</aside>)?(?:<div class="ps-ownCard">)?<div class="ps-endHead">', '', page, flags=re.S)
     outside = re.sub(r'<section class="sf-sec ps-dirSec">.*?</section>', '', outside, flags=re.S)
     if FREE_OFFER.search(text_of(re.sub(r'<script.*?</script>', '', outside, flags=re.S))): e.append('"free" offer wording outside the story text')
     for tag, want in (('<title>', esc(d['title'])), ('name="description" content="', esc(d['description'])), ('rel="canonical" href="', esc(d['canonical']))):
         if tag + want not in page: e.append('head changed: ' + tag.split('"')[0].strip('<'))
     # every word of the old story text must still be there
-    new_body = re.search(r'<div class="ps-body">(.*?)</div>(?:<aside class="ps-vital"|<div class="ps-endHead">)', page, re.S)
+    new_body = re.search(r'<div class="ps-body">(.*?)</div>(?:<aside class="ps-vital"|<div class="ps-ownCard">|<div class="ps-endHead">)', page, re.S)
     new_words = Counter(words(new_body.group(1))) if new_body else Counter()
     old = Counter(w for b in d['blocks'] for w in words(b['html']))
     miss = sum((old - new_words).values())

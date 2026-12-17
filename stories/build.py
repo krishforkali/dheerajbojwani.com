@@ -354,9 +354,19 @@ def build(f):
     ver_html = ('<span class="ps-ver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#16A34A"/>'
                 '<path d="m8.2 12.4 2.5 2.5 5.3-5.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'
                 '</svg>Verified Patient</span>')
-    sign_html = ('<div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div><div class="ps-sign ps-signQ%s">%s<div class="ps-signT">'
-                 '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p>%s</div></div>'
-                 ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place), ver_html)
+    if fl.get('sign_enhanced'):
+        sign_html = ('<div class="ps-ownCard"><div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div>'
+                     '<div class="ps-sign ps-signQ ps-signE%s">%s<div class="ps-signT">'
+                     '<h2>“%s”</h2><div class="ps-signFoot"><div class="ps-signWho"><span class="ps-signSay">%s</span>'
+                     '<p class="ps-signMeta"><b>%s</b><span class="ps-signDot" aria-hidden="true">&middot;</span><span>%s</span></p></div>'
+                     '%s</div></div></div></div>'
+                     ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html,
+                          hl_split(fl['own_words'], fl.get('own_words_hl', '')),
+                          esc(closing), esc(sign_name), esc(sign_place), ver_html)
+    else:
+        sign_html = ('<div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div><div class="ps-sign ps-signQ%s">%s<div class="ps-signT">'
+                     '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p>%s</div></div>'
+                     ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place), ver_html)
     gl = [('g_patient', 'Patient', name), ('g_from', 'From', country), ('g_treat', 'Treatment', treat)]
     for row in (fl.get('glance') or [])[:2]:
         gl.append(('g_team' if len(gl) == 3 else 'g_arr', row['label'], row['value']))
