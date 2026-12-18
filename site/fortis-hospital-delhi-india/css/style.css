@@ -500,3 +500,5 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .doc-btn:hover{background:var(--tint)}
 @media (max-width:1079.98px){.doc-c{flex-basis:calc((100% - 36px)/3)}}
 @media (max-width:719.98px){.doctors{margin-top:40px}.doc-feat{grid-template-columns:1fr}.doc-card{padding:16px;gap:14px}.doc-card img{width:84px;height:84px}.doc-row{padding:0 22px}.doc-c{flex-basis:calc((100% - 18px)/2)}}
+.doc-role{font-weight:600;color:var(--ink);font-size:.92rem;margin:0}
+.doc-q{margin-top:2px}
