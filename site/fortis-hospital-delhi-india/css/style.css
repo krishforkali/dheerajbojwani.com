@@ -451,3 +451,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (min-width:1080px) and (max-height:700px){
   .rail-sticky{position:static}
 }
+
+.cases-foot{display:none;margin-top:16px}
+@media (max-width:719.98px){.cases-top{display:none}.cases-foot{display:block}.gal-h{gap:12px}.gal-h .ico{width:40px;height:40px}}
+.gal-h .acc-w{margin-left:0}
