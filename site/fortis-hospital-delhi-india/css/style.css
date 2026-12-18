@@ -503,3 +503,4 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .doc-role{font-weight:600;color:var(--ink);font-size:.92rem;margin:0}
 .doc-q{margin-top:2px}
 .doc-card img{border:0;box-shadow:0 10px 20px -12px rgba(18,59,93,.45)}
+.doc-role{white-space:nowrap}
