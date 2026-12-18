@@ -171,17 +171,7 @@ var mysticky2=new stickynote({
     <!-- Only display departments actually available at the selected Fortis facility. -->
   </section>
 
-  <!-- DOCTORS (hidden until real profiles are supplied) -->
-  <!--
-  <section class="doctors" aria-labelledby="doc-title">
-    <p class="eyebrow">Doctors</p>
-    <h2 id="doc-title" class="h-sec">Meet the Experienced Doctors</h2>
-    One card per doctor: photograph, name, qualifications, designation, speciality and profile link.
-    A stock portrait from the PDF is saved at images/doctor-placeholder.jpg for layout only; do not publish it as a named doctor.
-  </section>
-  -->
-
-  <!-- WHY -->
+<!-- WHY -->
   <section class="prose-block" aria-labelledby="why-title">
     <p class="eyebrow">Why Choose This Hospital?</p>
     <h2 id="why-title" class="h-sec">Why International Patients Consider <span>Fortis Hospital Delhi</span></h2>
@@ -266,10 +256,39 @@ var mysticky2=new stickynote({
     -->
   </section>
 
+  <!-- DOCTORS -->
+  <section class="doctors" aria-labelledby="doc-title">
+    <p class="eyebrow">Doctors</p>
+    <h2 id="doc-title" class="h-sec">Best Spine and Neuro Surgeon Fortis Hospital Delhi</h2>
+    <!-- Doctor details are taken from the site's own surgeon listings (top-neurosurgeons... and top-12-spine-surgeons... pages). Verify designations and locations before publishing. -->
+    <ul class="doc-feat">
+      <li class="doc-card"><img src="images/doctors/vaishya.jpg" alt="Dr. Sandeep Vaishya" width="250" height="200"><div><h3>Dr. Sandeep Vaishya</h3><p class="doc-q">MBBS, MS - General Surgery, MCh - Neurosurgery</p><p class="doc-d">Executive Director - Neurosurgery, Fortis Memorial Research Institute, Fortis Hospital Gurgaon</p><p class="doc-y">27+ Years of Practice</p><a class="doc-cta" href="#enquiry" data-open-enquiry data-msg="Please arrange an opinion with Dr. Sandeep Vaishya.">Get Expert Opinion &rarr;</a></div></li>
+      <li class="doc-card"><img src="images/doctors/patir.jpg" alt="Dr. Rana Patir" width="250" height="200"><div><h3>Dr. Rana Patir</h3><p class="doc-q">MBBS, MS - General Surgery, MCh - Neurosurgery</p><p class="doc-d">Director &amp; Head - Neurosurgery, Fortis Hospital Gurgaon</p><p class="doc-y">32 Years of Practice</p><a class="doc-cta" href="#enquiry" data-open-enquiry data-msg="Please arrange an opinion with Dr. Rana Patir.">Get Expert Opinion &rarr;</a></div></li>
+    </ul>
+    <h3 class="doc-sub">Best Doctors in Fortis Hospital in Delhi</h3>
+    <div class="doc-row" role="region" aria-label="Doctors at Fortis Hospital" >
+      <button type="button" class="doc-btn doc-prev" aria-label="Previous doctors">&lsaquo;</button>
+      <ul class="doc-circles">
+        <li class="doc-c"><img src="images/doctors/vaishya.jpg" alt="Dr. Sandeep Vaishya" width="250" height="200"><b>Dr. Sandeep Vaishya</b><span>Executive Director - Neurosurgery</span></li>
+        <li class="doc-c"><img src="images/doctors/patir.jpg" alt="Dr. Rana Patir" width="250" height="200"><b>Dr. Rana Patir</b><span>Director &amp; Head - Neurosurgery</span></li>
+        <li class="doc-c"><img src="images/doctors/gupta.jpg" alt="Dr. Rahul Gupta" width="250" height="200"><b>Dr. Rahul Gupta</b><span>Additional Director - Neurosurgery</span></li>
+        <li class="doc-c"><img src="images/doctors/garg.jpg" alt="Dr. Rajesh Garg" width="250" height="200"><b>Dr. Rajesh Garg</b><span>Director &amp; HOD - Neurology</span></li>
+        <li class="doc-c"><img src="images/doctors/miglani.jpg" alt="Dr. Manoj Miglani" width="250" height="200"><b>Dr. Manoj Miglani</b><span>Orthopaedic Spine Surgeon</span></li>
+        <li class="doc-c"><img src="images/doctors/tyagi.jpg" alt="Dr. Himanshu Tyagi" width="250" height="200"><b>Dr. Himanshu Tyagi</b><span>Spine Surgeon</span></li>
+      </ul>
+      <button type="button" class="doc-btn doc-next" aria-label="Next doctors">&rsaquo;</button>
+    </div>
+    <script>
+    (function(){var r=document.querySelector(".doc-circles");if(!r)return;function step(){return r.clientWidth*.8}
+    document.querySelector(".doc-prev").onclick=function(){r.scrollBy({left:-step(),behavior:"smooth"})};
+    document.querySelector(".doc-next").onclick=function(){r.scrollBy({left:step(),behavior:"smooth"})};})();
+    </script>
+  </section>
+
   <!-- CASE STUDIES -->
   <section class="cases" aria-labelledby="cases-title">
     <div class="cases-head">
-      <h2 id="cases-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-message"/></svg></span><span class="gal-t">Our Patients: Case Studies</span></h2>
+      <h2 id="cases-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-message"/></svg></span><span class="gal-t">Our Patients: <span class="acc-w">Case Studies</span></span></h2>
     </div>
     <!-- Replace with stories of patients treated at the selected Fortis facility once supplied (with thumbnails and consent). -->
     <ul class="case-grid">
@@ -307,7 +326,7 @@ var mysticky2=new stickynote({
   </section>
   <section class="photos" aria-labelledby="photos-title">
     <div class="gal-panel">
-      <h2 id="photos-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-image"/></svg></span><span class="gal-t">Images of <span class="acc-w">Fortis Hospital, Delhi</span></span></h2>
+      <h2 id="photos-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-image"/></svg></span><span class="gal-t">Images of Fortis Hospital, Delhi</span></h2>
       <div class="slider" role="region" aria-roledescription="carousel" aria-label="Images of Fortis Hospital, Delhi">
         <ul class="slides">
           <li class="slide" id="slide-0"><img src="images/fortis-hospital.jpg" alt="Fortis hospital building, Delhi" width="1050" height="732"></li>
@@ -342,7 +361,7 @@ var mysticky2=new stickynote({
   <!-- FAQ -->
   <section class="faq" id="faq" aria-labelledby="faq-title">
     <p class="eyebrow">FAQ</p>
-    <h2 id="faq-title" class="h-sec">Frequently Asked Questions</h2>
+    <h2 id="faq-title" class="h-sec">Frequently Asked <span>Questions</span></h2>
     <div class="faq-list">
       <details open><summary>How Can I Consult a Fortis Doctor from Another Country?</summary><p>Share your medical reports through the Quick Enquiry form, WhatsApp or email. Your case is reviewed and an opinion is arranged from the appropriate specialist before you travel.</p></details>
       <details><summary>How Do I Get a Treatment Cost Estimate?</summary><p>Send your diagnosis, scans and previous treatment records. After the medical team reviews them, you receive a proposed treatment plan with an estimate. The final cost depends on clinical evaluation.</p></details>
