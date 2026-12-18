@@ -507,3 +507,5 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 /* smaller circle photos in the doctors row */
 .doc-c img{max-width:84px}
 @media (max-width:719.98px){.doc-c img{max-width:72px}}
+/* sub-heading matches the main doctors heading: same size, left aligned */
+.doc-sub{font:800 clamp(1.7rem,3vw,2.4rem)/1.15 var(--display);letter-spacing:-.025em;margin:34px 0 18px;text-align:left}
