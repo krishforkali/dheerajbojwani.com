@@ -511,3 +511,6 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .doc-sub{font:800 clamp(1.7rem,3vw,2.4rem)/1.15 var(--display);letter-spacing:-.025em;margin:34px 0 18px;text-align:left}
 .doc-eyebrow{margin:34px 0 0}
 .doc-eyebrow + .doc-sub{margin-top:6px}
+/* featured doctor photos match the circle-row photo size */
+.doc-card img{width:84px;height:84px}
+@media (max-width:719.98px){.doc-card img{width:72px;height:72px}}
