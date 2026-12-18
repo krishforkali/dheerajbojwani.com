@@ -504,3 +504,6 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .doc-q{margin-top:2px}
 .doc-card img{border:0;box-shadow:0 10px 20px -12px rgba(18,59,93,.45)}
 .doc-role{white-space:nowrap}
+/* smaller circle photos in the doctors row */
+.doc-c img{max-width:84px}
+@media (max-width:719.98px){.doc-c img{max-width:72px}}
