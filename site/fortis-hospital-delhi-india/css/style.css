@@ -514,3 +514,5 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 /* featured doctor photos match the circle-row photo size */
 .doc-card img{width:84px;height:84px}
 @media (max-width:719.98px){.doc-card img{width:72px;height:72px}}
+/* all section headings: 30px */
+.h-sec,.gal-h,.doc-sub,.cta-band h2{font-size:30px!important;line-height:1.2!important}
