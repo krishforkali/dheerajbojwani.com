@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Andrew",
-  "first_name": "Andrew",
-  "country": "Kenya",
-  "pronoun": "his",
-  "treatment": "Anal Fistula Surgery",
-  "category": "general",
-  "h1_em": "Patient in India",
-  "hero_lead": "Suffering from painful complications including peritonitis and inflammation, Mr. Andrew travelled from Kenya to India for affordable anal fistula surgery and lasting relief.",
-  "photo_quote": "The surgeon was very nice and very much professional.",
-  "pull_quote": "After my surgery in India I am free from peritonitis, dermatitis and the inflammation and feeling very comfortable.",
-  "own_words": "feeling very comfortable",
-  "own_words_hl": "comfortable",
-  "journey_hl": "Andrew’s recovery",
-  "steps": [
-    {"t": "Researching Options Abroad", "d": "Seeking relief from painful symptoms, Andrew researched surgeons and contacted Dheeraj Bojwani online."},
-    {"t": "Fast Travel Arrangements", "d": "The team replied promptly and handled his medical visa, flight tickets, and hospital booking."},
-    {"t": "Warm Hospital Welcome", "d": "On arrival in India, he was impressed by the hospital facilities, friendly staff, and smooth assistance."},
-    {"t": "Anal Fistula Surgery", "d": "His Indian surgeon performed the fistula procedure with skill, warmth, and professionalism."},
-    {"t": "Complete Pain Relief", "d": "Free of peritonitis, dermatitis, and inflammation, Andrew returned home comfortable and pain-free."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Multi-speciality Hospital, India"},
-    {"label": "Assistance", "value": "Medical visa, flights & care"}
-  ],
-  "cta_treatment": "anal fistula surgery"
+ "patient": "Mr. Andrew",
+ "first_name": "Andrew",
+ "country": "Kenya",
+ "pronoun": "his",
+ "treatment": "Anal Fistula Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Andrew travelled from Kenya to India for affordable anal fistula surgery to relieve painful chronic symptoms. Read his story and discover how our team handled his medical visa, flights, and hospital care.",
+ "photo_quote": "The surgeon was very nice and very much professional.",
+ "pull_quote": "After my surgery in India I am free from peritonitis, dermatitis and the inflammation and feeling very comfortable.",
+ "own_words": "feeling very comfortable",
+ "own_words_hl": "comfortable",
+ "journey_hl": "Andrew’s recovery",
+ "steps": [
+  {
+   "t": "Researching Options Abroad",
+   "d": "Seeking relief from painful symptoms, Andrew researched surgeons and contacted Dheeraj Bojwani online."
+  },
+  {
+   "t": "Fast Travel Arrangements",
+   "d": "The team replied promptly and handled his medical visa, flight tickets, and hospital booking."
+  },
+  {
+   "t": "Warm Hospital Welcome",
+   "d": "On arrival in India, he was impressed by the hospital facilities, friendly staff, and smooth assistance."
+  },
+  {
+   "t": "Anal Fistula Surgery",
+   "d": "His Indian surgeon performed the fistula procedure with skill, warmth, and professionalism."
+  },
+  {
+   "t": "Complete Pain Relief",
+   "d": "Free of peritonitis, dermatitis, and inflammation, Andrew returned home comfortable and pain-free."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Multi-speciality Hospital, India"
+  },
+  {
+   "label": "Assistance",
+   "value": "Medical visa, flights & care"
+  }
+ ],
+ "cta_treatment": "anal fistula surgery"
 }

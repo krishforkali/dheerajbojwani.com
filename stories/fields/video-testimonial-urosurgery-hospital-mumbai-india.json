@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Victor",
-  "first_name": "Victor",
-  "country": "Kenya",
-  "pronoun": "his",
-  "treatment": "Urosurgery",
-  "category": "urology",
-  "h1_em": "Mumbai in India",
-  "hero_lead": "Referred by a friend, Mr. Victor spoke with a Mumbai urosurgeon online and flew from Kenya for two-stage urological care where English-speaking staff made him feel completely at home.",
-  "pull_quote": "He simply gave me all the medical options so that I could make my own decision.",
-  "own_words": "made me feel at home",
-  "own_words_hl": "feel at home",
-  "journey_hl": "Victor’s Mumbai stay",
-  "steps": [
-    {"t": "Referred by a Friend", "d": "A friend pointed Victor to Dheeraj Bojwani Consultants for affordable Mumbai urosurgery."},
-    {"t": "Online Urologist Consult", "d": "Dr. Bojwani arranged an online consultation with a Mumbai urosurgeon to answer all queries."},
-    {"t": "Empowered Options", "d": "Presented with all medical choices and clear package costs, Victor decided confidently."},
-    {"t": "Two-Stage Care in Mumbai", "d": "Skilled English-speaking surgeons and warm nurses managed both stages smoothly and gently."},
-    {"t": "Rewarding Medical Journey", "d": "Back in Kenya after pocket-friendly care, Victor deeply appreciated his Mumbai experience."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Care Plan", "value": "Two-stage urosurgery"}
-  ],
-  "cta_treatment": "urosurgery"
+ "patient": "Mr. Victor",
+ "first_name": "Victor",
+ "country": "Kenya",
+ "pronoun": "his",
+ "treatment": "Urosurgery",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Victor travelled from Kenya to Mumbai for cost-effective two-stage urosurgery after a friend's recommendation. Watch his video and discover how our team arranged his online urologist consultation and welcoming hospital care.",
+ "pull_quote": "He simply gave me all the medical options so that I could make my own decision.",
+ "own_words": "made me feel at home",
+ "own_words_hl": "feel at home",
+ "journey_hl": "Victor’s Mumbai stay",
+ "steps": [
+  {
+   "t": "Referred by a Friend",
+   "d": "A friend pointed Victor to Dheeraj Bojwani Consultants for affordable Mumbai urosurgery."
+  },
+  {
+   "t": "Online Urologist Consult",
+   "d": "Dr. Bojwani arranged an online consultation with a Mumbai urosurgeon to answer all queries."
+  },
+  {
+   "t": "Empowered Options",
+   "d": "Presented with all medical choices and clear package costs, Victor decided confidently."
+  },
+  {
+   "t": "Two-Stage Care in Mumbai",
+   "d": "Skilled English-speaking surgeons and warm nurses managed both stages smoothly and gently."
+  },
+  {
+   "t": "Rewarding Medical Journey",
+   "d": "Back in Kenya after pocket-friendly care, Victor deeply appreciated his Mumbai experience."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Care Plan",
+   "value": "Two-stage urosurgery"
+  }
+ ],
+ "cta_treatment": "urosurgery"
 }

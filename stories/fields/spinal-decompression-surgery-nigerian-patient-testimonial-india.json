@@ -1,26 +1,47 @@
 {
-  "patient": "Ogunsina",
-  "first_name": "Ogunsina",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Spinal Decompression Surgery",
-  "category": "spine",
-  "h1_em": "‘A Life of Energy’",
-  "hero_lead": "After five painful years of numbness and weakness with no progress at home in Nigeria, Ogunsina travelled with his son to Mumbai for a seven-hour spinal decompression that restored pain-free living.",
-  "pull_quote": "Ogunsina is now living a pain free life and the entire team at Dheerajbojwani Healthcare wishes him a healthy and fruitful life ahead.",
-  "own_words": "now living a pain free life",
-  "own_words_hl": "pain free life",
-  "journey_hl": "Ogunsina’s transformation",
-  "steps": [
-    {"t": "Five Years of Chronic Pain", "d": "Spinal compression caused numbness, weakness, and sleepless nights while local visits failed."},
-    {"t": "Five Top Spine Options", "d": "Guided by a friend, his son contacted Dheeraj Bojwani and chose Mumbai from five specialist plans."},
-    {"t": "Diagnostic Heart & Chest Prep", "d": "In Mumbai, his surgeon ran blood, chest X-ray, and ECG tests before pausing NSAIDs for surgery."},
-    {"t": "Seven-Hour Mumbai Surgery", "d": "Though an anticipated three-hour procedure took seven hours, doctors brought joyful news of success."},
-    {"t": "Living Free of Pain", "d": "Recovering well under cooperative ward nurses, Ogunsina returned home energized and pain-free."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India · 4.9/5 rating"},
-    {"label": "Procedure", "value": "7-hour decompression (Aug 2018)"}
-  ],
-  "cta_treatment": "spinal decompression surgery"
+ "patient": "Ogunsina",
+ "first_name": "Ogunsina",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Spinal Decompression Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ogunsina travelled from Nigeria to India for spinal decompression surgery after years of chronic pain. Watch his video and discover how our team arranged top Mumbai surgeon options and seamless transfers.",
+ "pull_quote": "Ogunsina is now living a pain free life and the entire team at Dheerajbojwani Healthcare wishes him a healthy and fruitful life ahead.",
+ "own_words": "now living a pain free life",
+ "own_words_hl": "pain free life",
+ "journey_hl": "Ogunsina’s transformation",
+ "steps": [
+  {
+   "t": "Five Years of Chronic Pain",
+   "d": "Spinal compression caused numbness, weakness, and sleepless nights while local visits failed."
+  },
+  {
+   "t": "Five Top Spine Options",
+   "d": "Guided by a friend, his son contacted Dheeraj Bojwani and chose Mumbai from five specialist plans."
+  },
+  {
+   "t": "Diagnostic Heart & Chest Prep",
+   "d": "In Mumbai, his surgeon ran blood, chest X-ray, and ECG tests before pausing NSAIDs for surgery."
+  },
+  {
+   "t": "Seven-Hour Mumbai Surgery",
+   "d": "Though an anticipated three-hour procedure took seven hours, doctors brought joyful news of success."
+  },
+  {
+   "t": "Living Free of Pain",
+   "d": "Recovering well under cooperative ward nurses, Ogunsina returned home energized and pain-free."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India · 4.9/5 rating"
+  },
+  {
+   "label": "Procedure",
+   "value": "7-hour decompression (Aug 2018)"
+  }
+ ],
+ "cta_treatment": "spinal decompression surgery"
 }

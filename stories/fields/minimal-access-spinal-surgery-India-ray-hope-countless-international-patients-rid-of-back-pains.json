@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Sonia Lafond",
-  "first_name": "Sonia",
-  "country": "Canada",
-  "pronoun": "her",
-  "treatment": "Minimal Access Spinal Surgery",
-  "category": "spine",
-  "h1_em": "New Delhi, India.",
-  "hero_lead": "Confined to her room by disabling back pain and unable to afford local fees in Canada, Mrs. Sonia Lafond travelled to India for minimal access spinal surgery and felt great by week eight.",
-  "pull_quote": "during the eighth week following the Minimal access spinal surgery in India, I felt great and was ready to go.",
-  "own_words": "I felt great and was ready to go",
-  "own_words_hl": "ready to go",
-  "journey_hl": "Sonia’s spine recovery",
-  "steps": [
-    {"t": "Confined by Spinal Pain", "d": "Unable to move or bend, Sonia faced steep local surgery costs across Canadian medical centres."},
-    {"t": "Researching India Options", "d": "Her husband compared countries online and found budget-friendly packages at Dr. Dheeraj Bojwani Group."},
-    {"t": "Expert Report Review", "d": "After orthopedic specialists reviewed her scans and explained keyhole care, the couple booked travel."},
-    {"t": "Keyhole Spine Surgery", "d": "Her surgeon’s warmth calmed pre-op nerves, and image-guided minimal access surgery proceeded smoothly."},
-    {"t": "Breakthrough by Week Eight", "d": "After steady rehabilitation, week eight brought dramatic relief and Sonia felt ready to return home."}
-  ],
-  "glance": [
-    {"label": "Procedure", "value": "Image-guided keyhole spine surgery"},
-    {"label": "Milestone", "value": "Felt great by week 8"}
-  ],
-  "cta_treatment": "minimal access spinal surgery"
+ "patient": "Mrs. Sonia Lafond",
+ "first_name": "Sonia",
+ "country": "Canada",
+ "pronoun": "her",
+ "treatment": "Minimal Access Spinal Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Confined by back pain and high local Canadian costs, Mrs. Sonia Lafond travelled from Canada to India for minimal access spinal surgery. Watch her video and discover how Dr. Bojwani’s team reviewed her scans and arranged care.",
+ "pull_quote": "during the eighth week following the Minimal access spinal surgery in India, I felt great and was ready to go.",
+ "own_words": "I felt great and was ready to go",
+ "own_words_hl": "ready to go",
+ "journey_hl": "Sonia’s spine recovery",
+ "steps": [
+  {
+   "t": "Confined by Spinal Pain",
+   "d": "Unable to move or bend, Sonia faced steep local surgery costs across Canadian medical centres."
+  },
+  {
+   "t": "Researching India Options",
+   "d": "Her husband compared countries online and found budget-friendly packages at Dr. Dheeraj Bojwani Group."
+  },
+  {
+   "t": "Expert Report Review",
+   "d": "After orthopedic specialists reviewed her scans and explained keyhole care, the couple booked travel."
+  },
+  {
+   "t": "Keyhole Spine Surgery",
+   "d": "Her surgeon’s warmth calmed pre-op nerves, and image-guided minimal access surgery proceeded smoothly."
+  },
+  {
+   "t": "Breakthrough by Week Eight",
+   "d": "After steady rehabilitation, week eight brought dramatic relief and Sonia felt ready to return home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Image-guided keyhole spine surgery"
+  },
+  {
+   "label": "Milestone",
+   "value": "Felt great by week 8"
+  }
+ ],
+ "cta_treatment": "minimal access spinal surgery"
 }

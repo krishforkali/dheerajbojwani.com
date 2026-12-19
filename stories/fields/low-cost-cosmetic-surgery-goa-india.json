@@ -1,28 +1,53 @@
 {
-  "patient": "Mrs. Hussain",
-  "first_name": "Hussain",
-  "country": "Tanzania",
-  "pronoun": "her",
-  "treatment": "Cosmetic Surgery",
-  "category": "cosmetic",
-  "h1_em": "hospitals in Goa",
-  "hero_lead": "Disheartened by sagging features and worried about high costs elsewhere, Mrs. Hussain travelled from Tanzania to Goa for cosmetic surgery that restored her confidence.",
-  "photo_quote": "Cosmetic surgery in India at Goa had really done a miracle to me.",
-  "pull_quote": "If I have to recommend anyone for their surgery in India I will definitely recommend Dr.Bojwani.",
-  "own_words": "Now I look more beautiful and attractive",
-  "own_words_hl": "beautiful and attractive",
-  "journey_hl": "Hussain’s Goa journey",
-  "steps": [
-    {"t": "Struggling with Confidence", "d": "Teasing during outings with friends left Mrs. Hussain disheartened and seeking cosmetic help."},
-    {"t": "Researching Costs & Options", "d": "She emailed her details to Dheeraj Bojwani Consultants and found Goa far cheaper than the US or UK."},
-    {"t": "Visa & Travel to Goa", "d": "Once her medical visa was approved, she flew to India despite initial anxiety about surgery."},
-    {"t": "Reassuring Consultation", "d": "Her surgeon’s deep knowledge and warm approach dissolved her fears before the procedure."},
-    {"t": "Renewed Confidence", "d": "Delighted with her refreshed appearance, she warmly recommends Dr. Bojwani to future patients."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Hospital", "value": "Cosmetic Surgery Hospital, Goa"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mrs. Hussain", "place": "Tanzania"},
-  "cta_treatment": "cosmetic surgery"
+ "patient": "Mrs. Hussain",
+ "first_name": "Hussain",
+ "country": "Tanzania",
+ "pronoun": "her",
+ "treatment": "Cosmetic Surgery",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Seeking affordable cosmetic surgery to overcome social teasing, Mrs. Hussain travelled from Tanzania to Goa after medical visa approval. Read her story and discover how our team guided her case and reassuring surgical care.",
+ "photo_quote": "Cosmetic surgery in India at Goa had really done a miracle to me.",
+ "pull_quote": "If I have to recommend anyone for their surgery in India I will definitely recommend Dr.Bojwani.",
+ "own_words": "Now I look more beautiful and attractive",
+ "own_words_hl": "beautiful and attractive",
+ "journey_hl": "Hussain’s Goa journey",
+ "steps": [
+  {
+   "t": "Struggling with Confidence",
+   "d": "Teasing during outings with friends left Mrs. Hussain disheartened and seeking cosmetic help."
+  },
+  {
+   "t": "Researching Costs & Options",
+   "d": "She emailed her details to Dheeraj Bojwani Consultants and found Goa far cheaper than the US or UK."
+  },
+  {
+   "t": "Visa & Travel to Goa",
+   "d": "Once her medical visa was approved, she flew to India despite initial anxiety about surgery."
+  },
+  {
+   "t": "Reassuring Consultation",
+   "d": "Her surgeon’s deep knowledge and warm approach dissolved her fears before the procedure."
+  },
+  {
+   "t": "Renewed Confidence",
+   "d": "Delighted with her refreshed appearance, she warmly recommends Dr. Bojwani to future patients."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Hospital",
+   "value": "Cosmetic Surgery Hospital, Goa"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mrs. Hussain",
+  "place": "Tanzania"
+ },
+ "cta_treatment": "cosmetic surgery"
 }

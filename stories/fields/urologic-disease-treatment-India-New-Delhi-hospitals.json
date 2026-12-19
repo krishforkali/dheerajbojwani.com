@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Orodor",
-  "first_name": "Her Husband",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Laser Prostate Surgery",
-  "category": "urology",
-  "h1_em": "of New Delhi",
-  "hero_lead": "Seeking specialized urologic care for her husband, Mrs. Orodor contacted Dheeraj Bojwani Group from Nigeria, had his reports reviewed by three senior surgeons, and flew to New Delhi within weeks.",
-  "pull_quote": "They asked for my husband’ medical reports and got them studied by three Senior Surgeons. Within a few weeks we were in India",
-  "own_words": "the entire hospital staff was extremely compassionate",
-  "own_words_hl": "extremely compassionate",
-  "journey_hl": "her husband’s New Delhi care",
-  "steps": [
-    {"t": "Evening Follow-Up Call", "d": "After emailing Dheeraj Bojwani Group, the couple received a reassuring phone call the same evening."},
-    {"t": "Three-Surgeon Review", "d": "Coordinators had her husband’s medical reports evaluated by three senior urology surgeons."},
-    {"t": "Warm New Delhi Welcome", "d": "Friendly staff met them at the airport within weeks and brought them straight to the hospital."},
-    {"t": "Laser Prostate Surgery", "d": "A kind urologic surgeon and compassionate Delhi hospital team delivered smooth care."},
-    {"t": "Pleased & Confident to Return", "d": "Delighted with the outcome and hospitality, the couple plans to rely on India for future care."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her husband"},
-    {"label": "City", "value": "New Delhi, India"}
-  ],
-  "cta_treatment": "urologic treatment"
+ "patient": "Mrs. Orodor",
+ "first_name": "Her Husband",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Laser Prostate Surgery",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Orodor travelled from Nigeria to New Delhi for her husband's urologic disease treatment and laser prostate surgery. Watch her video and discover how our team reviewed his reports and welcomed them.",
+ "pull_quote": "They asked for my husband’ medical reports and got them studied by three Senior Surgeons. Within a few weeks we were in India",
+ "own_words": "the entire hospital staff was extremely compassionate",
+ "own_words_hl": "extremely compassionate",
+ "journey_hl": "her husband’s New Delhi care",
+ "steps": [
+  {
+   "t": "Evening Follow-Up Call",
+   "d": "After emailing Dheeraj Bojwani Group, the couple received a reassuring phone call the same evening."
+  },
+  {
+   "t": "Three-Surgeon Review",
+   "d": "Coordinators had her husband’s medical reports evaluated by three senior urology surgeons."
+  },
+  {
+   "t": "Warm New Delhi Welcome",
+   "d": "Friendly staff met them at the airport within weeks and brought them straight to the hospital."
+  },
+  {
+   "t": "Laser Prostate Surgery",
+   "d": "A kind urologic surgeon and compassionate Delhi hospital team delivered smooth care."
+  },
+  {
+   "t": "Pleased & Confident to Return",
+   "d": "Delighted with the outcome and hospitality, the couple plans to rely on India for future care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her husband"
+  },
+  {
+   "label": "City",
+   "value": "New Delhi, India"
+  }
+ ],
+ "cta_treatment": "urologic treatment"
 }

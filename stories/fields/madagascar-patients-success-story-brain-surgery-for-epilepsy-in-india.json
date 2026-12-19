@@ -1,27 +1,48 @@
 {
-  "patient": "Patrick Toute",
-  "first_name": "Patrick",
-  "country": "Madagascar",
-  "pronoun": "his",
-  "treatment": "Epilepsy Brain Surgery",
-  "category": "neuro",
-  "h1_em": "Epilepsy in India",
-  "hero_lead": "Battling frequent seizures since his teens with no access to epilepsy neurosurgery in Madagascar, 21-year-old Patrick Toute travelled to India for focal resection and left seizure-free.",
-  "photo_quote": "His seizures had stopped completely, and he was finally free of the fear that had controlled his life for years.",
-  "pull_quote": "He came to India scared and unsure. But now, he feel like he have been given a second chance at life.",
-  "own_words": "given a second chance at life",
-  "own_words_hl": "second chance at life",
-  "journey_hl": "Patrick’s seizure-free life",
-  "steps": [
-    {"t": "Teens Marked by Seizures", "d": "Frequent seizures, convulsions, and memory lapses halted Patrick’s studies when medications failed."},
-    {"t": "Looking Beyond Madagascar", "d": "Advised he needed surgery unavailable at home, Patrick contacted Dr. Dheeraj Bojwani Consultants."},
-    {"t": "Brain Mapping & Evaluation", "d": "In India, MRI, CT, EEG, and neuropsychology tests confirmed temporal lobe resection suited him."},
-    {"t": "Precision Focal Resection", "d": "Neurosurgeons removed the seizure focus using intraoperative brain mapping and real-time imaging."},
-    {"t": "Completely Seizure-Free", "d": "After physiotherapy and cognitive rehab, Patrick returned to Madagascar healthy and seizure-free."}
-  ],
-  "glance": [
-    {"label": "Age & Rating", "value": "21 years old · 4.9/5 rating"},
-    {"label": "Procedure", "value": "Temporal lobe focal resection"}
-  ],
-  "cta_treatment": "epilepsy brain surgery"
+ "patient": "Patrick Toute",
+ "first_name": "Patrick",
+ "country": "Madagascar",
+ "pronoun": "his",
+ "treatment": "Epilepsy Brain Surgery",
+ "category": "neuro",
+ "h1_em": "Experience in India",
+ "hero_lead": "With seizures unresponsive to medication and limited neurosurgical care in Madagascar, Patrick Toute travelled to India for epilepsy brain surgery. Read his story and discover how Dr. Bojwani’s team guided his evaluation and precision care.",
+ "photo_quote": "His seizures had stopped completely, and he was finally free of the fear that had controlled his life for years.",
+ "pull_quote": "He came to India scared and unsure. But now, he feel like he have been given a second chance at life.",
+ "own_words": "given a second chance at life",
+ "own_words_hl": "second chance at life",
+ "journey_hl": "Patrick’s seizure-free life",
+ "steps": [
+  {
+   "t": "Teens Marked by Seizures",
+   "d": "Frequent seizures, convulsions, and memory lapses halted Patrick’s studies when medications failed."
+  },
+  {
+   "t": "Looking Beyond Madagascar",
+   "d": "Advised he needed surgery unavailable at home, Patrick contacted Dr. Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Brain Mapping & Evaluation",
+   "d": "In India, MRI, CT, EEG, and neuropsychology tests confirmed temporal lobe resection suited him."
+  },
+  {
+   "t": "Precision Focal Resection",
+   "d": "Neurosurgeons removed the seizure focus using intraoperative brain mapping and real-time imaging."
+  },
+  {
+   "t": "Completely Seizure-Free",
+   "d": "After physiotherapy and cognitive rehab, Patrick returned to Madagascar healthy and seizure-free."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Age & Rating",
+   "value": "21 years old · 4.9/5 rating"
+  },
+  {
+   "label": "Procedure",
+   "value": "Temporal lobe focal resection"
+  }
+ ],
+ "cta_treatment": "epilepsy brain surgery"
 }

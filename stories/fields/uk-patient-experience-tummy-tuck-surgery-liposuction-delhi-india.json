@@ -1,27 +1,48 @@
 {
-  "patient": "Sajid Khan",
-  "first_name": "Sajid",
-  "country": "UK",
-  "pronoun": "his",
-  "treatment": "Tummy Tuck & Liposuction",
-  "category": "cosmetic",
-  "h1_em": "Delhi, India",
-  "hero_lead": "Discouraged by steep cosmetic surgery quotes in the UK, Sajid Khan sent photos to Dr. Dheeraj Bojwani and travelled to Delhi for a three-day tummy tuck and liposuction stay matching UK surgical quality.",
-  "photo_quote": "The surgery quality in India was really the best that I had seen in the UK",
-  "pull_quote": "Dheeraj Bojwani Consultants were really fantastic and cared for me 24 hours during my 3 days medical stay",
-  "own_words": "cared for me 24 hours",
-  "own_words_hl": "24 hours",
-  "journey_hl": "Sajid’s Delhi stay",
-  "steps": [
-    {"t": "Seeking Figure Contouring", "d": "Encouraged by his wife to consider fat removal and tummy shaping, Sajid found UK fees prohibitive."},
-    {"t": "Honest Photo Assessment", "d": "Dr. Bojwani reviewed Sajid’s photos cordially, confirmed eligibility, and shared a Delhi surgeon’s profile."},
-    {"t": "Visa & Delhi Hospitalization", "d": "Once Sajid agreed, the team secured his medical visa and arranged admission in Delhi."},
-    {"t": "Tummy Tuck & Liposuction", "d": "Skilled surgeons operated to high standards while consultants checked in round-the-clock over three days."},
-    {"t": "Attractive Outcome & Savings", "d": "Delighted with his contoured appearance and attentive recovery care, Sajid praised the low cost."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Delhi, India"},
-    {"label": "Hospital Stay", "value": "3 days with 24-hr support"}
-  ],
-  "cta_treatment": "tummy tuck and liposuction"
+ "patient": "Sajid Khan",
+ "first_name": "Sajid",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Tummy Tuck & Liposuction",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Sajid Khan travelled from the UK to Delhi for affordable tummy tuck and liposuction surgery after facing high local fees. Read his story and discover how our team secured his visa and care.",
+ "photo_quote": "The surgery quality in India was really the best that I had seen in the UK",
+ "pull_quote": "Dheeraj Bojwani Consultants were really fantastic and cared for me 24 hours during my 3 days medical stay",
+ "own_words": "cared for me 24 hours",
+ "own_words_hl": "24 hours",
+ "journey_hl": "Sajid’s Delhi stay",
+ "steps": [
+  {
+   "t": "Seeking Figure Contouring",
+   "d": "Encouraged by his wife to consider fat removal and tummy shaping, Sajid found UK fees prohibitive."
+  },
+  {
+   "t": "Honest Photo Assessment",
+   "d": "Dr. Bojwani reviewed Sajid’s photos cordially, confirmed eligibility, and shared a Delhi surgeon’s profile."
+  },
+  {
+   "t": "Visa & Delhi Hospitalization",
+   "d": "Once Sajid agreed, the team secured his medical visa and arranged admission in Delhi."
+  },
+  {
+   "t": "Tummy Tuck & Liposuction",
+   "d": "Skilled surgeons operated to high standards while consultants checked in round-the-clock over three days."
+  },
+  {
+   "t": "Attractive Outcome & Savings",
+   "d": "Delighted with his contoured appearance and attentive recovery care, Sajid praised the low cost."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Delhi, India"
+  },
+  {
+   "label": "Hospital Stay",
+   "value": "3 days with 24-hr support"
+  }
+ ],
+ "cta_treatment": "tummy tuck and liposuction"
 }

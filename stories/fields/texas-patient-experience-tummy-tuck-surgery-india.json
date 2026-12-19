@@ -1,27 +1,48 @@
 {
-  "patient": "Patrachia",
-  "first_name": "Patrachia",
-  "country": "USA",
-  "pronoun": "her",
-  "treatment": "Tummy Tuck & Breast Implant Surgery",
-  "category": "cosmetic",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Unable to afford combined tummy tuck and breast implant procedures in Texas, Patrachia travelled to India for skilled plastic surgery followed by four hotel nights and five days at a beach resort.",
-  "photo_quote": "The plastic surgeon has the highest credentials and performed a fine job with kindness and concern for my safety and comfort.",
-  "pull_quote": "The people of India are the friendliest people I have ever met and I felt as safe there as I ever have anywhere.",
-  "own_words": "highest credentials and performed a fine job",
-  "own_words_hl": "a fine job",
-  "journey_hl": "Patrachia’s recovery trip",
-  "steps": [
-    {"t": "Unaffordable Fees in Texas", "d": "Combined tummy tuck and breast implant surgery proved financially out of reach in Texas."},
-    {"t": "Personal Driver & Coordinator", "d": "Dheeraj Bojwani Group arranged clean lodging, a dedicated driver, and attentive post-op check-ins."},
-    {"t": "Three Days in Hospital", "d": "Her credentialed plastic surgeon prioritized safety and comfort during the combined procedures."},
-    {"t": "Beach Resort Recuperation", "d": "After four hotel nights, she rested five more days at a beach resort before flying home."},
-    {"t": "English-Speaking Hospitality", "d": "Warm people and widely spoken English left Patrachia feeling safe and thrilled two months later."}
-  ],
-  "glance": [
-    {"label": "Origin", "value": "Texas, USA"},
-    {"label": "Recovery", "value": "3d hospital · 4n hotel · 5d beach"}
-  ],
-  "cta_treatment": "tummy tuck surgery"
+ "patient": "Patrachia",
+ "first_name": "Patrachia",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Tummy Tuck & Breast Implant Surgery",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Patrachia travelled from the USA to India for tummy tuck and breast implant surgery unaffordable in Texas. Read her story and discover how our team arranged hotels, a personal driver, and post-op check-ins.",
+ "photo_quote": "The plastic surgeon has the highest credentials and performed a fine job with kindness and concern for my safety and comfort.",
+ "pull_quote": "The people of India are the friendliest people I have ever met and I felt as safe there as I ever have anywhere.",
+ "own_words": "highest credentials and performed a fine job",
+ "own_words_hl": "a fine job",
+ "journey_hl": "Patrachia’s recovery trip",
+ "steps": [
+  {
+   "t": "Unaffordable Fees in Texas",
+   "d": "Combined tummy tuck and breast implant surgery proved financially out of reach in Texas."
+  },
+  {
+   "t": "Personal Driver & Coordinator",
+   "d": "Dheeraj Bojwani Group arranged clean lodging, a dedicated driver, and attentive post-op check-ins."
+  },
+  {
+   "t": "Three Days in Hospital",
+   "d": "Her credentialed plastic surgeon prioritized safety and comfort during the combined procedures."
+  },
+  {
+   "t": "Beach Resort Recuperation",
+   "d": "After four hotel nights, she rested five more days at a beach resort before flying home."
+  },
+  {
+   "t": "English-Speaking Hospitality",
+   "d": "Warm people and widely spoken English left Patrachia feeling safe and thrilled two months later."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Origin",
+   "value": "Texas, USA"
+  },
+  {
+   "label": "Recovery",
+   "value": "3d hospital · 4n hotel · 5d beach"
+  }
+ ],
+ "cta_treatment": "tummy tuck surgery"
 }

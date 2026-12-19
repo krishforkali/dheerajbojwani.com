@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Saka",
-  "first_name": "Saka",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Diabetic Foot Surgery",
-  "category": "general",
-  "h1_em": "Mr. Saka, Nigeria",
-  "hero_lead": "Guided by a friend who had spine surgery in India, Mr. Saka travelled from Nigeria for diabetic foot surgery using modern technology and English-speaking clinical support.",
-  "pull_quote": "My Diabetic foot surgery in India was performed using the latest state of art technology.",
-  "own_words": "making my life better",
-  "own_words_hl": "life better",
-  "journey_hl": "Saka’s India care",
-  "steps": [
-    {"t": "Referred by a Former Patient", "d": "A friend who underwent spine surgery in India introduced Mr. Saka to Dr. Dheeraj Bojwani Group."},
-    {"t": "Encouraging First Call", "d": "Polite, encouraging coordinators discussed his diabetic foot needs and prepared his travel package."},
-    {"t": "Smooth Arrival & Welcome", "d": "Touched by warm hospitality, Saka settled easily into a modern hospital where everyone spoke clear English."},
-    {"t": "Diabetic Foot Surgery", "d": "Experienced surgeons performed his diabetic foot procedure with modern technology and friendly nursing."},
-    {"t": "Contented Recovery", "d": "Happy with the food, care, and outcome, Saka thanked the team and India for improving his life."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Multi-speciality Hospital, India"},
-    {"label": "Referral", "value": "Friend’s spine surgery experience"}
-  ],
-  "cta_treatment": "diabetic foot surgery"
+ "patient": "Mr. Saka",
+ "first_name": "Saka",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Diabetic Foot Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Saka travelled from Nigeria to India for affordable diabetic foot surgery after a friend's referral. Watch his video and discover how encouraging coordinators arranged his travel, modern hospital, and experienced surgical care.",
+ "pull_quote": "My Diabetic foot surgery in India was performed using the latest state of art technology.",
+ "own_words": "making my life better",
+ "own_words_hl": "life better",
+ "journey_hl": "Saka’s India care",
+ "steps": [
+  {
+   "t": "Referred by a Former Patient",
+   "d": "A friend who underwent spine surgery in India introduced Mr. Saka to Dr. Dheeraj Bojwani Group."
+  },
+  {
+   "t": "Encouraging First Call",
+   "d": "Polite, encouraging coordinators discussed his diabetic foot needs and prepared his travel package."
+  },
+  {
+   "t": "Smooth Arrival & Welcome",
+   "d": "Touched by warm hospitality, Saka settled easily into a modern hospital where everyone spoke clear English."
+  },
+  {
+   "t": "Diabetic Foot Surgery",
+   "d": "Experienced surgeons performed his diabetic foot procedure with modern technology and friendly nursing."
+  },
+  {
+   "t": "Contented Recovery",
+   "d": "Happy with the food, care, and outcome, Saka thanked the team and India for improving his life."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Multi-speciality Hospital, India"
+  },
+  {
+   "label": "Referral",
+   "value": "Friend’s spine surgery experience"
+  }
+ ],
+ "cta_treatment": "diabetic foot surgery"
 }

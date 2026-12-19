@@ -1,28 +1,53 @@
 {
-  "patient": "Noah Jhurry",
-  "first_name": "Noah",
-  "country": "Mauritius",
-  "pronoun": "his",
-  "treatment": "Disc Replacement Surgery",
-  "category": "spine",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Enduring severe nerve pain from a herniated disc despite medications in Mauritius, 42-year-old Noah Jhurry consulted Dr. Arvind G. Kulkarni online and underwent successful surgery at Saifee Hospital Mumbai.",
-  "photo_quote": "As the days passed, Noah began to notice a significant reduction in his pain.",
-  "pull_quote": "The debilitating discomfort that had plagued him for so long was finally easing, and he felt a renewed sense of hope for a pain-free future.",
-  "own_words": "a significant reduction in his pain",
-  "own_words_hl": "his pain",
-  "journey_hl": "Noah’s Mumbai spine care",
-  "steps": [
-    {"t": "Severe Nerve Compression", "d": "At 42, Noah struggled with simple tasks due to a herniated disc pressing relentlessly on his nerve."},
-    {"t": "Online Surgeon Consultation", "d": "Case managers connected him online with Mumbai spine surgeon Dr. Arvind G. Kulkarni to review scans."},
-    {"t": "Visa & Mumbai Arrival", "d": "With visa and stay sorted, Noah arrived at Saifee Hospital Mumbai for a full pre-op briefing."},
-    {"t": "Discectomy at Saifee", "d": "Dr. Kulkarni carefully removed the herniated disc fragment under close postoperative monitoring."},
-    {"t": "Pain Easing Day by Day", "d": "Discharged from Saifee Hospital with steadily fading pain, Noah looked ahead to a pain-free future."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Saifee Hospital, Mumbai"},
-    {"label": "Surgeon", "value": "Dr. Arvind G. Kulkarni · 4.9/5"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Noah Jhurry", "place": "Mauritius"},
-  "cta_treatment": "disc replacement surgery"
+ "patient": "Noah Jhurry",
+ "first_name": "Noah",
+ "country": "Mauritius",
+ "pronoun": "his",
+ "treatment": "Disc Replacement Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Noah Jhurry travelled from Mauritius to Mumbai for low-cost disc replacement surgery after severe nerve pain resisted medication. Read his story and discover how our team arranged his online consultation, visa, and care.",
+ "photo_quote": "As the days passed, Noah began to notice a significant reduction in his pain.",
+ "pull_quote": "The debilitating discomfort that had plagued him for so long was finally easing, and he felt a renewed sense of hope for a pain-free future.",
+ "own_words": "a significant reduction in his pain",
+ "own_words_hl": "his pain",
+ "journey_hl": "Noah’s Mumbai spine care",
+ "steps": [
+  {
+   "t": "Severe Nerve Compression",
+   "d": "At 42, Noah struggled with simple tasks due to a herniated disc pressing relentlessly on his nerve."
+  },
+  {
+   "t": "Online Surgeon Consultation",
+   "d": "Case managers connected him online with Mumbai spine surgeon Dr. Arvind G. Kulkarni to review scans."
+  },
+  {
+   "t": "Visa & Mumbai Arrival",
+   "d": "With visa and stay sorted, Noah arrived at Saifee Hospital Mumbai for a full pre-op briefing."
+  },
+  {
+   "t": "Discectomy at Saifee",
+   "d": "Dr. Kulkarni carefully removed the herniated disc fragment under close postoperative monitoring."
+  },
+  {
+   "t": "Pain Easing Day by Day",
+   "d": "Discharged from Saifee Hospital with steadily fading pain, Noah looked ahead to a pain-free future."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Saifee Hospital, Mumbai"
+  },
+  {
+   "label": "Surgeon",
+   "value": "Dr. Arvind G. Kulkarni · 4.9/5"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Noah Jhurry",
+  "place": "Mauritius"
+ },
+ "cta_treatment": "disc replacement surgery"
 }

@@ -1,27 +1,48 @@
 {
-  "patient": "Udofia",
-  "first_name": "Udofia",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Mitral Valve Replacement Surgery",
-  "category": "heart",
-  "h1_em": "Mumbai in India",
-  "hero_lead": "Troubled by palpitations, chest pain, and breathlessness at night, Udofia travelled from Nigeria to Mumbai for spontaneous mitral valve replacement and healed rapidly over a five-day hospital stay.",
-  "photo_quote": "My medical operation was fast and five days post surgery stay at the cardiac surgery hospital of Mumbai helped me to heal very early.",
-  "pull_quote": "they have been so welcoming and friendly.",
-  "own_words": "so welcoming and friendly",
-  "own_words_hl": "and friendly",
-  "journey_hl": "Udofia’s Mumbai stay",
-  "steps": [
-    {"t": "Chest Pain & Breathlessness", "d": "Intense heartbeat, coughing, and trouble breathing while sleeping signaled the need for valve surgery."},
-    {"t": "Neighbour’s Recommendation", "d": "A neighbour explained Indian medical care, prompting Udofia to contact Dr. Dheeraj Bojwani."},
-    {"t": "No Long Waiting Lists", "d": "Surgery dates in Mumbai were arranged quickly without the long waits found in western hospitals."},
-    {"t": "Heart Surgery in Mumbai", "d": "His operation proceeded smoothly, supported by good meals and welcoming Mumbai hospital staff."},
-    {"t": "Five-Day Rapid Healing", "d": "Five post-op days in hospital helped Udofia recover quickly over his pleasant festive-season stay."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Hospital Stay", "value": "5 days post-surgery"}
-  ],
-  "cta_treatment": "mitral valve replacement surgery"
+ "patient": "Udofia",
+ "first_name": "Udofia",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Mitral Valve Replacement Surgery",
+ "category": "heart",
+ "h1_em": "Experience in India",
+ "hero_lead": "Udofia travelled from Nigeria to Mumbai for affordable mitral valve replacement surgery without long waits. Read his story and discover how our team arranged quick surgery dates and attentive hospital care.",
+ "photo_quote": "My medical operation was fast and five days post surgery stay at the cardiac surgery hospital of Mumbai helped me to heal very early.",
+ "pull_quote": "they have been so welcoming and friendly.",
+ "own_words": "so welcoming and friendly",
+ "own_words_hl": "and friendly",
+ "journey_hl": "Udofia’s Mumbai stay",
+ "steps": [
+  {
+   "t": "Chest Pain & Breathlessness",
+   "d": "Intense heartbeat, coughing, and trouble breathing while sleeping signaled the need for valve surgery."
+  },
+  {
+   "t": "Neighbour’s Recommendation",
+   "d": "A neighbour explained Indian medical care, prompting Udofia to contact Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "No Long Waiting Lists",
+   "d": "Surgery dates in Mumbai were arranged quickly without the long waits found in western hospitals."
+  },
+  {
+   "t": "Heart Surgery in Mumbai",
+   "d": "His operation proceeded smoothly, supported by good meals and welcoming Mumbai hospital staff."
+  },
+  {
+   "t": "Five-Day Rapid Healing",
+   "d": "Five post-op days in hospital helped Udofia recover quickly over his pleasant festive-season stay."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Hospital Stay",
+   "value": "5 days post-surgery"
+  }
+ ],
+ "cta_treatment": "mitral valve replacement surgery"
 }

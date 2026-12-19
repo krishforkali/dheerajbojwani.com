@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Adeyanju",
-  "first_name": "Adeyanju",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Sclerotherapy for Spider Veins",
-  "category": "general",
-  "h1_em": "Goa, India",
-  "hero_lead": "Exhausted by persistent leg pain and cramps with no reliable clinic at home, Mr. Adeyanju travelled from Nigeria to Goa for ultrasound-free 45-minute sclerotherapy sessions and beachside recovery.",
-  "photo_quote": "My procedure of Sclerotherapy for spider Vein in Goa-India went just smooth and was seen completed within 45 minutes.",
-  "pull_quote": "I am pleased by the results of my Sclerotherapy for spider Vein in Goa-India",
-  "own_words": "completed within 45 minutes",
-  "own_words_hl": "45 minutes",
-  "journey_hl": "Adeyanju’s Goa care",
-  "steps": [
-    {"t": "Leg Cramps & Pain", "d": "Leg cramps and venous pain led Adeyanju’s Nigerian doctor to advise sclerotherapy for spider veins."},
-    {"t": "Friends Point to India", "d": "Unable to find a trustworthy clinic locally, he chose Dheeraj Bojwani Group after talking with friends."},
-    {"t": "Same-Day Call & Visa Help", "d": "An executive called the same day, arranged his medical visa, and recommended Goa for care and rest."},
-    {"t": "45-Minute Sclerotherapy", "d": "Without anesthesia, his doctor injected vein-dissolving solution cleanly over a 45-minute session."},
-    {"t": "Enjoying Goa’s Beaches", "d": "Pleased with the smooth outcome, Mr. Adeyanju visited nearby Goa beaches before heading home."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Duration", "value": "45-minute vein procedure"}
-  ],
-  "cta_treatment": "sclerotherapy for spider veins"
+ "patient": "Mr. Adeyanju",
+ "first_name": "Adeyanju",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Sclerotherapy for Spider Veins",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Adeyanju travelled from Nigeria to Goa for spider vein sclerotherapy after struggling with painful leg cramps. Read his story and discover how our team swiftly arranged his visa and caring treatment.",
+ "photo_quote": "My procedure of Sclerotherapy for spider Vein in Goa-India went just smooth and was seen completed within 45 minutes.",
+ "pull_quote": "I am pleased by the results of my Sclerotherapy for spider Vein in Goa-India",
+ "own_words": "completed within 45 minutes",
+ "own_words_hl": "45 minutes",
+ "journey_hl": "Adeyanju’s Goa care",
+ "steps": [
+  {
+   "t": "Leg Cramps & Pain",
+   "d": "Leg cramps and venous pain led Adeyanju’s Nigerian doctor to advise sclerotherapy for spider veins."
+  },
+  {
+   "t": "Friends Point to India",
+   "d": "Unable to find a trustworthy clinic locally, he chose Dheeraj Bojwani Group after talking with friends."
+  },
+  {
+   "t": "Same-Day Call & Visa Help",
+   "d": "An executive called the same day, arranged his medical visa, and recommended Goa for care and rest."
+  },
+  {
+   "t": "45-Minute Sclerotherapy",
+   "d": "Without anesthesia, his doctor injected vein-dissolving solution cleanly over a 45-minute session."
+  },
+  {
+   "t": "Enjoying Goa’s Beaches",
+   "d": "Pleased with the smooth outcome, Mr. Adeyanju visited nearby Goa beaches before heading home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Duration",
+   "value": "45-minute vein procedure"
+  }
+ ],
+ "cta_treatment": "sclerotherapy for spider veins"
 }

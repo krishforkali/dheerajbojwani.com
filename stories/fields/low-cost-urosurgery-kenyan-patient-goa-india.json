@@ -1,28 +1,53 @@
 {
-  "patient": "Victor",
-  "first_name": "Victor",
-  "country": "Kenya",
-  "pronoun": "his",
-  "treatment": "Urosurgery",
-  "category": "urology",
-  "h1_em": "Goa in India",
-  "hero_lead": "Advised by his Kenyan doctor to seek surgical equipment unavailable locally, Victor travelled to Goa for affordable urosurgery and praised the hospital’s hygiene, warmth, and food.",
-  "photo_quote": "But when I came to the hospital I found everything here really hygienic.",
-  "pull_quote": "Thank you Dheeraj Bojwani consultants for making my life so beautiful!",
-  "own_words": "making my life so beautiful",
-  "own_words_hl": "so beautiful",
-  "journey_hl": "Victor’s Goa experience",
-  "steps": [
-    {"t": "Local Surgeon’s Advice", "d": "Living in discomfort, Victor learned Kenyan clinics lacked needed equipment and was advised to look at India."},
-    {"t": "Sending Case Details", "d": "He contacted Dr. Dheeraj Bojwani, submitted medical details, and received a Goa appointment."},
-    {"t": "Hospitality & Hygiene", "d": "Though initially worried about food and cleanliness, Victor found strict hygiene and delicious meals."},
-    {"t": "Urosurgery in Goa", "d": "A cheerful surgeon and friendly nursing team carried out his procedure with warm hospitality."},
-    {"t": "Significant Cost Savings", "d": "Saving far more than US or European rates allowed, Victor returned to Kenya deeply grateful."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Hospital", "value": "Urology Hospital, Goa"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Victor", "place": "Kenya"},
-  "cta_treatment": "urology surgery"
+ "patient": "Victor",
+ "first_name": "Victor",
+ "country": "Kenya",
+ "pronoun": "his",
+ "treatment": "Urosurgery",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Living in discomfort while Kenyan clinics lacked needed equipment, Victor travelled to Goa for affordable urosurgery. Read his story and discover how Dr. Bojwani’s team arranged his appointment, lodging, and attentive hospital care.",
+ "photo_quote": "But when I came to the hospital I found everything here really hygienic.",
+ "pull_quote": "Thank you Dheeraj Bojwani consultants for making my life so beautiful!",
+ "own_words": "making my life so beautiful",
+ "own_words_hl": "so beautiful",
+ "journey_hl": "Victor’s Goa experience",
+ "steps": [
+  {
+   "t": "Local Surgeon’s Advice",
+   "d": "Living in discomfort, Victor learned Kenyan clinics lacked needed equipment and was advised to look at India."
+  },
+  {
+   "t": "Sending Case Details",
+   "d": "He contacted Dr. Dheeraj Bojwani, submitted medical details, and received a Goa appointment."
+  },
+  {
+   "t": "Hospitality & Hygiene",
+   "d": "Though initially worried about food and cleanliness, Victor found strict hygiene and delicious meals."
+  },
+  {
+   "t": "Urosurgery in Goa",
+   "d": "A cheerful surgeon and friendly nursing team carried out his procedure with warm hospitality."
+  },
+  {
+   "t": "Significant Cost Savings",
+   "d": "Saving far more than US or European rates allowed, Victor returned to Kenya deeply grateful."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Hospital",
+   "value": "Urology Hospital, Goa"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Victor",
+  "place": "Kenya"
+ },
+ "cta_treatment": "urology surgery"
 }

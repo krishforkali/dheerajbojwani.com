@@ -1,44 +1,44 @@
 {
-  "patient": "Mrs. Ezeani",
-  "first_name": "Mrs. Ezeani",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Laparoscopic Gallbladder Surgery",
-  "category": "liver",
-  "h1_em": "in Delhi, India",
-  "hero_lead": "Mrs. Ezeani from Nigeria suffered upper abdominal pain, nausea, and vomiting from gallstones before traveling with her husband to Apollo Hospital in Delhi. Watch her video and read about her one-day recovery.",
-  "pull_quote": "I am back to my normal life now.",
-  "own_words": "I am back to my normal life now",
-  "own_words_hl": "normal life now",
-  "journey_hl": "a Quick Gallstone Recovery",
-  "steps": [
-    {
-      "t": "Gallstones Diagnosed",
-      "d": "Ultrasound and X-rays confirmed gallstones causing severe upper abdominal pain."
-    },
-    {
-      "t": "Met Past Patient",
-      "d": "She and her husband met a friend’s colleague who praised his stay in India."
-    },
-    {
-      "t": "Chose Apollo Hospital Delhi",
-      "d": "After doctor review of her reports, they chose Apollo Hospital in Delhi."
-    },
-    {
-      "t": "One-Hour Laparoscopy",
-      "d": "Surgeons removed the gallbladder via four small incisions under general anesthesia."
-    },
-    {
-      "t": "Discharged Next Day",
-      "d": "She walked soon after waking, was discharged the next day, and resumed life."
-    }
-  ],
-  "glance": [
-    {
-      "label": "Hospital",
-      "value": "Apollo Hospital, Delhi, India"
-    }
-  ],
-  "cta_treatment": "Laparoscopic Gallbladder Surgery",
-  "photo_quote": "It was indeed a U-turn of my life after getting rid off my medical ailment through this surgery."
+ "patient": "Mrs. Ezeani",
+ "first_name": "Mrs. Ezeani",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Laparoscopic Gallbladder Surgery",
+ "category": "liver",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Ezeani travelled from Nigeria to Delhi for laparoscopic gallbladder surgery to relieve severe gallstone pain. Read her story and discover how our team arranged Apollo Hospital care and smooth recovery.",
+ "pull_quote": "I am back to my normal life now.",
+ "own_words": "I am back to my normal life now",
+ "own_words_hl": "normal life now",
+ "journey_hl": "a Quick Gallstone Recovery",
+ "steps": [
+  {
+   "t": "Gallstones Diagnosed",
+   "d": "Ultrasound and X-rays confirmed gallstones causing severe upper abdominal pain."
+  },
+  {
+   "t": "Met Past Patient",
+   "d": "She and her husband met a friend’s colleague who praised his stay in India."
+  },
+  {
+   "t": "Chose Apollo Hospital Delhi",
+   "d": "After doctor review of her reports, they chose Apollo Hospital in Delhi."
+  },
+  {
+   "t": "One-Hour Laparoscopy",
+   "d": "Surgeons removed the gallbladder via four small incisions under general anesthesia."
+  },
+  {
+   "t": "Discharged Next Day",
+   "d": "She walked soon after waking, was discharged the next day, and resumed life."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Apollo Hospital, Delhi, India"
+  }
+ ],
+ "cta_treatment": "Laparoscopic Gallbladder Surgery",
+ "photo_quote": "It was indeed a U-turn of my life after getting rid off my medical ailment through this surgery."
 }

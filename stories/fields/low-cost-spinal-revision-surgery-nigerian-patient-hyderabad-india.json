@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Tanko",
-  "first_name": "Tanko",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Spinal Revision Surgery",
-  "category": "spine",
-  "h1_em": "Hyderabad, India",
-  "hero_lead": "When an earlier back operation in Nigeria left him in renewed pain, Mr. Tanko travelled to Hyderabad for microsurgical spinal revision and returned to normal life after rehab.",
-  "photo_quote": "Once I had a meeting with him, I realized how down to earth the person is",
-  "pull_quote": "Now I am back to my normal life with same pace as I had in the past.",
-  "own_words": "back to my normal life",
-  "own_words_hl": "normal life",
-  "journey_hl": "Tanko’s Hyderabad recovery",
-  "steps": [
-    {"t": "Failed Prior Back Surgery", "d": "Months after back surgery in Nigeria failed to hold, his local doctor advised spinal revision."},
-    {"t": "Comparing Asian Options", "d": "On a friend’s tip, Tanko compared costs and chose Dr. Dheeraj Bojwani Group in Hyderabad."},
-    {"t": "Two-Day Package Quote", "d": "After sharing X-rays and reports, he received a clear package and visa invitation letter within a week."},
-    {"t": "Microsurgical Revision", "d": "In a three-hour procedure under microscopy, a senior Hyderabad spine surgeon repaired the prior damage."},
-    {"t": "Physiotherapy & Recovery", "d": "After a week of hospital physiotherapy and two weeks of rehab, Tanko returned to his normal pace."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Hyderabad, India"},
-    {"label": "Procedure", "value": "3-hour microscopic spine revision"}
-  ],
-  "cta_treatment": "spinal revision surgery"
+ "patient": "Mr. Tanko",
+ "first_name": "Tanko",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Spinal Revision Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "When an earlier back surgery failed in Nigeria, Mr. Tanko travelled to Hyderabad for affordable spinal revision surgery. Read his story and discover how Dr. Bojwani’s team coordinated his visa, package, and microsurgical care.",
+ "photo_quote": "Once I had a meeting with him, I realized how down to earth the person is",
+ "pull_quote": "Now I am back to my normal life with same pace as I had in the past.",
+ "own_words": "back to my normal life",
+ "own_words_hl": "normal life",
+ "journey_hl": "Tanko’s Hyderabad recovery",
+ "steps": [
+  {
+   "t": "Failed Prior Back Surgery",
+   "d": "Months after back surgery in Nigeria failed to hold, his local doctor advised spinal revision."
+  },
+  {
+   "t": "Comparing Asian Options",
+   "d": "On a friend’s tip, Tanko compared costs and chose Dr. Dheeraj Bojwani Group in Hyderabad."
+  },
+  {
+   "t": "Two-Day Package Quote",
+   "d": "After sharing X-rays and reports, he received a clear package and visa invitation letter within a week."
+  },
+  {
+   "t": "Microsurgical Revision",
+   "d": "In a three-hour procedure under microscopy, a senior Hyderabad spine surgeon repaired the prior damage."
+  },
+  {
+   "t": "Physiotherapy & Recovery",
+   "d": "After a week of hospital physiotherapy and two weeks of rehab, Tanko returned to his normal pace."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Hyderabad, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "3-hour microscopic spine revision"
+  }
+ ],
+ "cta_treatment": "spinal revision surgery"
 }

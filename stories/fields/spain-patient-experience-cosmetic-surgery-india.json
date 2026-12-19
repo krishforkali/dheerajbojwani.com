@@ -1,27 +1,48 @@
 {
-  "patient": "Vallerie Miller",
-  "first_name": "Vallerie",
-  "country": "Spain",
-  "pronoun": "her",
-  "treatment": "Cosmetic Surgery",
-  "category": "cosmetic",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Even with HMO approval for another doctor, Vallerie Miller sought a second opinion in India and travelled from Spain for cosmetic care that ended years of neck and shoulder pain.",
-  "photo_quote": "Now I find myself excited at the prospect of running into people and having a visit without feeling self-conscious about my appearance.",
-  "pull_quote": "From the first phone call to schedule an appointment, I realized you had a staff that truly cares about the complete well being of its patients.",
-  "own_words": "new found self-confidence",
-  "own_words_hl": "self-confidence",
-  "journey_hl": "Vallerie’s recovery",
-  "steps": [
-    {"t": "Hiding from Social Life", "d": "Self-conscious about her appearance, Vallerie often avoided social settings and old friends."},
-    {"t": "Trusted Friends’ Advice", "d": "Two friends urged her to contact the team for a second opinion despite existing HMO approval."},
-    {"t": "Respectful First Call", "d": "Warm staff and a respectful initial consultation eased her worries about travelling outside Spain."},
-    {"t": "Cosmetic Surgery in India", "d": "Hospital staff welcomed her warmly and looked after every aspect of her care and comfort."},
-    {"t": "Pain-Free New Energy", "d": "With more energy and years of neck and shoulder pain gone, she only wishes she had gone sooner."}
-  ],
-  "glance": [
-    {"label": "Origin", "value": "Spain"},
-    {"label": "Outcome", "value": "Ended neck & shoulder weight pain"}
-  ],
-  "cta_treatment": "cosmetic surgery"
+ "patient": "Vallerie Miller",
+ "first_name": "Vallerie",
+ "country": "Spain",
+ "pronoun": "her",
+ "treatment": "Cosmetic Surgery",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Seeking a second opinion for self-confidence and neck pain relief, Vallerie Miller travelled from Spain to India for cosmetic surgery. Read her story and discover how our respectful staff delivered attentive hospital care.",
+ "photo_quote": "Now I find myself excited at the prospect of running into people and having a visit without feeling self-conscious about my appearance.",
+ "pull_quote": "From the first phone call to schedule an appointment, I realized you had a staff that truly cares about the complete well being of its patients.",
+ "own_words": "new found self-confidence",
+ "own_words_hl": "self-confidence",
+ "journey_hl": "Vallerie’s recovery",
+ "steps": [
+  {
+   "t": "Hiding from Social Life",
+   "d": "Self-conscious about her appearance, Vallerie often avoided social settings and old friends."
+  },
+  {
+   "t": "Trusted Friends’ Advice",
+   "d": "Two friends urged her to contact the team for a second opinion despite existing HMO approval."
+  },
+  {
+   "t": "Respectful First Call",
+   "d": "Warm staff and a respectful initial consultation eased her worries about travelling outside Spain."
+  },
+  {
+   "t": "Cosmetic Surgery in India",
+   "d": "Hospital staff welcomed her warmly and looked after every aspect of her care and comfort."
+  },
+  {
+   "t": "Pain-Free New Energy",
+   "d": "With more energy and years of neck and shoulder pain gone, she only wishes she had gone sooner."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Origin",
+   "value": "Spain"
+  },
+  {
+   "label": "Outcome",
+   "value": "Ended neck & shoulder weight pain"
+  }
+ ],
+ "cta_treatment": "cosmetic surgery"
 }

@@ -1,27 +1,52 @@
 {
-  "patient": "Mr. Mohammed Rasool",
-  "first_name": "His Mother",
-  "country": "Iraq",
-  "pronoun": "his",
-  "treatment": "Lumbar Spine Surgery",
-  "category": "spine",
-  "h1_em": "your back pain",
-  "hero_lead": "When MRIs showed a severely ruptured L4/5 disc threatening permanent sciatic nerve damage, Mr. Mohammed Rasool flew with his mother from Iraq to India within two weeks for urgent lumbar surgery.",
-  "pull_quote": "Today 3 months after Spine surgery in India, my mother feels no pain and the stiffness is gradually going away.",
-  "own_words": "my mother feels no pain",
-  "own_words_hl": "feels no pain",
-  "journey_hl": "his mother’s care",
-  "steps": [
-    {"t": "Urgent Ruptured L4/5 Disc", "d": "Severe back pain and MRIs revealed an L4/5 disc rupture endangering S1 and sciatic nerves."},
-    {"t": "Second Opinion by Courier", "d": "Mohammed couriered reports to Dr. Bojwani’s spinal consultant and got rapid hospital recommendations."},
-    {"t": "Flying Within Two Weeks", "d": "Mother and son arrived in India in two weeks, where fresh MRI, CT, and X-rays confirmed the plan."},
-    {"t": "2.5-Hour Lumbar Surgery", "d": "After a 2.5-hour decompression operation, she moved to a service apartment within 24 hours."},
-    {"t": "10 Physio Sessions & Pain Relief", "d": "Dr. Bojwani visited her stay and arranged physiotherapy; three months on, her pain is gone."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for his mother"},
-    {"label": "Recovery", "value": "10 physio sessions · 4.9/5 rating"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mr. Mohammed Rasool", "place": "Iraq"},
-  "cta_treatment": "lumbar spine surgery"
+ "patient": "Mr. Mohammed Rasool",
+ "first_name": "His Mother",
+ "country": "Iraq",
+ "pronoun": "his",
+ "treatment": "Lumbar Spine Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Mohammed Rasool travelled from Iraq to India for his mother's urgent spine surgery after a ruptured disc. Watch his video and discover how our team reviewed reports and arranged care within two weeks.",
+ "pull_quote": "Today 3 months after Spine surgery in India, my mother feels no pain and the stiffness is gradually going away.",
+ "own_words": "my mother feels no pain",
+ "own_words_hl": "feels no pain",
+ "journey_hl": "his mother’s care",
+ "steps": [
+  {
+   "t": "Urgent Ruptured L4/5 Disc",
+   "d": "Severe back pain and MRIs revealed an L4/5 disc rupture endangering S1 and sciatic nerves."
+  },
+  {
+   "t": "Second Opinion by Courier",
+   "d": "Mohammed couriered reports to Dr. Bojwani’s spinal consultant and got rapid hospital recommendations."
+  },
+  {
+   "t": "Flying Within Two Weeks",
+   "d": "Mother and son arrived in India in two weeks, where fresh MRI, CT, and X-rays confirmed the plan."
+  },
+  {
+   "t": "2.5-Hour Lumbar Surgery",
+   "d": "After a 2.5-hour decompression operation, she moved to a service apartment within 24 hours."
+  },
+  {
+   "t": "10 Physio Sessions & Pain Relief",
+   "d": "Dr. Bojwani visited her stay and arranged physiotherapy; three months on, her pain is gone."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his mother"
+  },
+  {
+   "label": "Recovery",
+   "value": "10 physio sessions · 4.9/5 rating"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mr. Mohammed Rasool",
+  "place": "Iraq"
+ },
+ "cta_treatment": "lumbar spine surgery"
 }

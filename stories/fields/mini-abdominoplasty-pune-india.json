@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Mohommad",
-  "first_name": "Mohommad",
-  "country": "Bangladesh",
-  "pronoun": "his",
-  "treatment": "Mini Abdominoplasty",
-  "category": "cosmetic",
-  "h1_em": "medical tourism",
-  "hero_lead": "Seeking abdominal contouring with limited loose skin, Mr. Mohommad travelled from Bangladesh to India for mini abdominoplasty and achieved a cleaner contour under cosmetic specialists.",
-  "pull_quote": "Mohommad a native of Bangladesh got the assistance and guidance of Dr. Dheeraj Bojwani a health consultant cum doctor and ultimately he got a fine stomach contour",
-  "own_words": "he got a fine stomach contour",
-  "own_words_hl": "stomach contour",
-  "journey_hl": "Mohommad’s Mumbai care",
-  "steps": [
-    {"t": "Choosing Mini Tummy Tuck", "d": "Seeking contouring without full abdominoplasty, Mr. Mohommad looked to Indian cosmetic clinics."},
-    {"t": "Guiding from Bangladesh", "d": "He reached out to Dr. Dheeraj Bojwani for medical guidance and surgical coordination in India."},
-    {"t": "Pre-Op Cosmetic Plan", "d": "Cosmetic specialists planned limited skin excision, fascia tightening, and liposuction contouring."},
-    {"t": "Mini Abdominoplasty in Mumbai", "d": "Performed by an experienced Mumbai cosmetic surgeon, the shorter incision reshaped his lower abdomen."},
-    {"t": "Finer Stomach Contour", "d": "Mohommad recovered smoothly with an improved stomach contour at an affordable total cost."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Procedure", "value": "Mini abdominoplasty & liposuction"}
-  ],
-  "cta_treatment": "mini abdominoplasty"
+ "patient": "Mr. Mohommad",
+ "first_name": "Mohommad",
+ "country": "Bangladesh",
+ "pronoun": "his",
+ "treatment": "Mini Abdominoplasty",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Seeking affordable abdominal contouring without a full tummy tuck, Mr. Mohommad travelled from Bangladesh to Mumbai for mini abdominoplasty. Watch his video and discover how Dr. Bojwani guided his cosmetic plan and surgical care.",
+ "pull_quote": "Mohommad a native of Bangladesh got the assistance and guidance of Dr. Dheeraj Bojwani a health consultant cum doctor and ultimately he got a fine stomach contour",
+ "own_words": "he got a fine stomach contour",
+ "own_words_hl": "stomach contour",
+ "journey_hl": "Mohommad’s Mumbai care",
+ "steps": [
+  {
+   "t": "Choosing Mini Tummy Tuck",
+   "d": "Seeking contouring without full abdominoplasty, Mr. Mohommad looked to Indian cosmetic clinics."
+  },
+  {
+   "t": "Guiding from Bangladesh",
+   "d": "He reached out to Dr. Dheeraj Bojwani for medical guidance and surgical coordination in India."
+  },
+  {
+   "t": "Pre-Op Cosmetic Plan",
+   "d": "Cosmetic specialists planned limited skin excision, fascia tightening, and liposuction contouring."
+  },
+  {
+   "t": "Mini Abdominoplasty in Mumbai",
+   "d": "Performed by an experienced Mumbai cosmetic surgeon, the shorter incision reshaped his lower abdomen."
+  },
+  {
+   "t": "Finer Stomach Contour",
+   "d": "Mohommad recovered smoothly with an improved stomach contour at an affordable total cost."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Mini abdominoplasty & liposuction"
+  }
+ ],
+ "cta_treatment": "mini abdominoplasty"
 }

@@ -1,27 +1,48 @@
 {
-  "patient": "Mrs. Austin",
-  "first_name": "Austin",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Hysterectomy Surgery",
-  "category": "gynae",
-  "h1_em": "Kolkata, India",
-  "hero_lead": "Exhausted by severe pain and heavy bleeding from uterine fibroids, Mrs. Austin travelled from Nigeria with her husband to Kolkata for abdominal hysterectomy and resumed normal life within weeks.",
-  "photo_quote": "So with my Hysterectomy surgery in Kolkata, I got my normal life back, I was free from the fibroid",
-  "pull_quote": "Within couple of weeks followed by my surgery, I resumed my old life",
-  "own_words": "I got my normal life back",
-  "own_words_hl": "normal life back",
-  "journey_hl": "Austin’s Kolkata recovery",
-  "steps": [
-    {"t": "Fibroid Pain & Bleeding", "d": "Severe pain and prolonged bleeding led local doctors to diagnose uterine fibroids needing surgery."},
-    {"t": "Comparing Options with Husband", "d": "Finding no suitable option at home, Austin and her husband chose Dheeraj Bojwani Group for Kolkata."},
-    {"t": "Reports & Quick Offer", "d": "After emailing her reports, the team arranged her surgeon, hospital, and visa within weeks."},
-    {"t": "Open Hysterectomy in Kolkata", "d": "Based on her history, surgeons performed a laparotomy hysterectomy under general anesthesia."},
-    {"t": "Back to Daily Life", "d": "Free of fibroid symptoms within weeks of returning to Nigeria, she recommends Kolkata hospitals warmly."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Kolkata, India"},
-    {"label": "Procedure", "value": "Abdominal hysterectomy (laparotomy)"}
-  ],
-  "cta_treatment": "hysterectomy surgery"
+ "patient": "Mrs. Austin",
+ "first_name": "Austin",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Hysterectomy Surgery",
+ "category": "gynae",
+ "h1_em": "Experience in India",
+ "hero_lead": "Suffering severe fibroid pain with no suitable local option, Mrs. Austin travelled from Nigeria to Kolkata for hysterectomy surgery. Read her story and discover how quick report reviews secured her surgeon and visa.",
+ "photo_quote": "So with my Hysterectomy surgery in Kolkata, I got my normal life back, I was free from the fibroid",
+ "pull_quote": "Within couple of weeks followed by my surgery, I resumed my old life",
+ "own_words": "I got my normal life back",
+ "own_words_hl": "normal life back",
+ "journey_hl": "Austin’s Kolkata recovery",
+ "steps": [
+  {
+   "t": "Fibroid Pain & Bleeding",
+   "d": "Severe pain and prolonged bleeding led local doctors to diagnose uterine fibroids needing surgery."
+  },
+  {
+   "t": "Comparing Options with Husband",
+   "d": "Finding no suitable option at home, Austin and her husband chose Dheeraj Bojwani Group for Kolkata."
+  },
+  {
+   "t": "Reports & Quick Offer",
+   "d": "After emailing her reports, the team arranged her surgeon, hospital, and visa within weeks."
+  },
+  {
+   "t": "Open Hysterectomy in Kolkata",
+   "d": "Based on her history, surgeons performed a laparotomy hysterectomy under general anesthesia."
+  },
+  {
+   "t": "Back to Daily Life",
+   "d": "Free of fibroid symptoms within weeks of returning to Nigeria, she recommends Kolkata hospitals warmly."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Kolkata, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Abdominal hysterectomy (laparotomy)"
+  }
+ ],
+ "cta_treatment": "hysterectomy surgery"
 }

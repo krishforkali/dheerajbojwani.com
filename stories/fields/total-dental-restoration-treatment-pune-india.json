@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Mpai Hopkins",
-  "first_name": "Mpai",
-  "country": "USA",
-  "pronoun": "her",
-  "treatment": "Full Mouth Dental Restoration",
-  "category": "dental",
-  "h1_em": "trained medical staff",
-  "hero_lead": "Travelling from the United States to Mumbai for two-stage full mouth reconstruction, Ms. Mpai Hopkins restored her smile, speech, and bite with modern implants, bridges, and cosmetic dental care.",
-  "pull_quote": "Mpai a USA national came to Mumbai for getting total dental restoration treatment and she was quite impressed and contented with the modern clinical and dental care provisions",
-  "own_words": "quite impressed and contented",
-  "own_words_hl": "and contented",
-  "journey_hl": "Mpai’s Mumbai smile",
-  "steps": [
-    {"t": "Seeking Full Restoration", "d": "Looking for comprehensive two-stage dental reconstruction, Mpai turned to dental specialists in India."},
-    {"t": "Coordinating Mumbai Care", "d": "Dr. Dheeraj Bojwani and his healthcare team arranged her dental itinerary in Mumbai cleanly."},
-    {"t": "Modern Clinical Assessment", "d": "Dental surgeons evaluated implants, bridges, root canals, and cosmetic finishing options."},
-    {"t": "Two-Stage Reconstruction", "d": "Carefully supervised clinical teams rebuilt her bite and smile at a fraction of US dental fees."},
-    {"t": "Eating & Speaking Confidently", "d": "Contented with modern hygiene and results, Mpai felt genuinely at home throughout treatment."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Procedure", "value": "2-stage full mouth reconstruction"}
-  ],
-  "cta_treatment": "total dental restoration"
+ "patient": "Ms. Mpai Hopkins",
+ "first_name": "Mpai",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Full Mouth Dental Restoration",
+ "category": "dental",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ms. Mpai Hopkins travelled from the USA to India for affordable total dental restoration treatment. Watch her video and discover how our team arranged modern Mumbai clinical care that left her feeling at home.",
+ "pull_quote": "Mpai a USA national came to Mumbai for getting total dental restoration treatment and she was quite impressed and contented with the modern clinical and dental care provisions",
+ "own_words": "quite impressed and contented",
+ "own_words_hl": "and contented",
+ "journey_hl": "Mpai’s Mumbai smile",
+ "steps": [
+  {
+   "t": "Seeking Full Restoration",
+   "d": "Looking for comprehensive two-stage dental reconstruction, Mpai turned to dental specialists in India."
+  },
+  {
+   "t": "Coordinating Mumbai Care",
+   "d": "Dr. Dheeraj Bojwani and his healthcare team arranged her dental itinerary in Mumbai cleanly."
+  },
+  {
+   "t": "Modern Clinical Assessment",
+   "d": "Dental surgeons evaluated implants, bridges, root canals, and cosmetic finishing options."
+  },
+  {
+   "t": "Two-Stage Reconstruction",
+   "d": "Carefully supervised clinical teams rebuilt her bite and smile at a fraction of US dental fees."
+  },
+  {
+   "t": "Eating & Speaking Confidently",
+   "d": "Contented with modern hygiene and results, Mpai felt genuinely at home throughout treatment."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "2-stage full mouth reconstruction"
+  }
+ ],
+ "cta_treatment": "total dental restoration"
 }

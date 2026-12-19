@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Onwozulu",
-  "first_name": "Her Husband",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Urosurgery",
-  "category": "urology",
-  "h1_em": "global patients",
-  "hero_lead": "When medical options in Nigeria failed to resolve her husband’s condition, Mrs. Onwozulu turned to Dheeraj Bojwani Group for urosurgery in India and saw results surpass all expectations.",
-  "pull_quote": "From the moment we reached India to the moment we left, we felt in safe hands. My husband is feeling better now.",
-  "own_words": "The results have surpassed our expectations",
-  "own_words_hl": "our expectations",
-  "journey_hl": "her husband’s urosurgery",
-  "steps": [
-    {"t": "Dead Ends in Nigeria", "d": "Persistent health issues went unresolved in Nigeria, prompting Mrs. Onwozulu to search abroad."},
-    {"t": "Same-Day Clarity", "d": "Hours after emailing Dr. Dheeraj Bojwani, an executive called and laid out clear next steps."},
-    {"t": "Visa & Flight Help", "d": "Convinced by clear explanations, the couple booked tickets with full visa procedure support."},
-    {"t": "Skilled Urosurgery Care", "d": "Their Indian surgeon made an accurate diagnosis and delivered attentive, safe urological care."},
-    {"t": "Better Health & Gratitude", "d": "Feeling much better from arrival to departure, her husband recovered smoothly."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her husband"},
-    {"label": "Hospital", "value": "Urology Surgery Center, India"}
-  ],
-  "cta_treatment": "urology surgery"
+ "patient": "Mrs. Onwozulu",
+ "first_name": "Her Husband",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Urosurgery",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Onwozulu travelled from Nigeria with her husband for urosurgery after local options failed to resolve his condition. Watch her video and discover how our team arranged his visa, travel, and attentive care.",
+ "pull_quote": "From the moment we reached India to the moment we left, we felt in safe hands. My husband is feeling better now.",
+ "own_words": "The results have surpassed our expectations",
+ "own_words_hl": "our expectations",
+ "journey_hl": "her husband’s urosurgery",
+ "steps": [
+  {
+   "t": "Dead Ends in Nigeria",
+   "d": "Persistent health issues went unresolved in Nigeria, prompting Mrs. Onwozulu to search abroad."
+  },
+  {
+   "t": "Same-Day Clarity",
+   "d": "Hours after emailing Dr. Dheeraj Bojwani, an executive called and laid out clear next steps."
+  },
+  {
+   "t": "Visa & Flight Help",
+   "d": "Convinced by clear explanations, the couple booked tickets with full visa procedure support."
+  },
+  {
+   "t": "Skilled Urosurgery Care",
+   "d": "Their Indian surgeon made an accurate diagnosis and delivered attentive, safe urological care."
+  },
+  {
+   "t": "Better Health & Gratitude",
+   "d": "Feeling much better from arrival to departure, her husband recovered smoothly."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her husband"
+  },
+  {
+   "label": "Hospital",
+   "value": "Urology Surgery Center, India"
+  }
+ ],
+ "cta_treatment": "urology surgery"
 }

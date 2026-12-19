@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Oyindamola",
-  "first_name": "Oyindamola",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Pheochromocytoma Surgery",
-  "category": "general",
-  "h1_em": "Goa in India",
-  "hero_lead": "Ms. Oyindamola travelled from Nigeria for pheochromocytoma surgery in India, receiving attentive hospital care and a permanent cure at an affordable cost.",
-  "pull_quote": "She came to India from Nigeria and recieved world class hospitality from Dheeraj Bojwani consultants along with permanent cure.",
-  "own_words": "along with permanent cure",
-  "own_words_hl": "permanent cure",
-  "journey_hl": "Oyindamola’s care",
-  "steps": [
-    {"t": "Reaching Out from Nigeria", "d": "Ms. Oyindamola contacted Dheeraj Bojwani Consultants to plan her adrenal tumor surgery in India."},
-    {"t": "Evaluating Treatment Options", "d": "Laparoscopic pheochromocytoma removal and multi-speciality hospital options were arranged."},
-    {"t": "Arriving in India", "d": "She travelled from Nigeria and settled in with coordinated hospitality and medical support."},
-    {"t": "Tumor Removal Surgery", "d": "Surgeons stabilized her vitals and completed her pheochromocytoma surgery in Mumbai."},
-    {"t": "Permanent Cure & Recovery", "d": "She recovered smoothly and returned home cured after attentive care throughout her stay."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Multi-speciality Hospital, Mumbai"},
-    {"label": "Procedure", "value": "Laparoscopic tumor removal"}
-  ],
-  "cta_treatment": "pheochromocytoma surgery"
+ "patient": "Ms. Oyindamola",
+ "first_name": "Oyindamola",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Pheochromocytoma Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ms. Oyindamola travelled from Nigeria to India for affordable laparoscopic pheochromocytoma surgery to remove an adrenal tumor. Watch her video and discover how our team coordinated her hospital care and smooth recovery.",
+ "pull_quote": "She came to India from Nigeria and recieved world class hospitality from Dheeraj Bojwani consultants along with permanent cure.",
+ "own_words": "along with permanent cure",
+ "own_words_hl": "permanent cure",
+ "journey_hl": "Oyindamola’s care",
+ "steps": [
+  {
+   "t": "Reaching Out from Nigeria",
+   "d": "Ms. Oyindamola contacted Dheeraj Bojwani Consultants to plan her adrenal tumor surgery in India."
+  },
+  {
+   "t": "Evaluating Treatment Options",
+   "d": "Laparoscopic pheochromocytoma removal and multi-speciality hospital options were arranged."
+  },
+  {
+   "t": "Arriving in India",
+   "d": "She travelled from Nigeria and settled in with coordinated hospitality and medical support."
+  },
+  {
+   "t": "Tumor Removal Surgery",
+   "d": "Surgeons stabilized her vitals and completed her pheochromocytoma surgery in Mumbai."
+  },
+  {
+   "t": "Permanent Cure & Recovery",
+   "d": "She recovered smoothly and returned home cured after attentive care throughout her stay."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Multi-speciality Hospital, Mumbai"
+  },
+  {
+   "label": "Procedure",
+   "value": "Laparoscopic tumor removal"
+  }
+ ],
+ "cta_treatment": "pheochromocytoma surgery"
 }

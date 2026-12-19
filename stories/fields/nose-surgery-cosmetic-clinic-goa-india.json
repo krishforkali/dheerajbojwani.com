@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Yvanna",
-  "first_name": "Yvanna",
-  "country": "Norway",
-  "pronoun": "her",
-  "treatment": "Rhinoplasty (Nose Surgery)",
-  "category": "cosmetic",
-  "h1_em": "for nose surgery",
-  "hero_lead": "Seeking refined nasal harmony, Ms. Yvanna travelled from Norway to Mumbai under Dr. Dheeraj Bojwani Health Consultants for rhinoplasty and gained renewed confidence.",
-  "pull_quote": "She has gained an unknown confidence after the surgery and was very pleased with the hospital’s infrastructure and state of art facilities.",
-  "own_words": "gained an unknown confidence",
-  "own_words_hl": "unknown confidence",
-  "journey_hl": "Yvanna’s India stay",
-  "steps": [
-    {"t": "Deciding on Rhinoplasty", "d": "Ms. Yvanna looked to India for cosmetic nose reshaping combining skill and low overall cost."},
-    {"t": "Coordinating from Norway", "d": "Dr. Dheeraj Bojwani Health Consultants organized her Mumbai itinerary and surgical consultation."},
-    {"t": "Personalized Nose Design", "d": "Her surgeon planned delicate nasal adjustments tailored to match her natural facial features."},
-    {"t": "Rhinoplasty in Mumbai", "d": "Surgery went smoothly in a modern Mumbai hospital with attentive post-procedure nursing."},
-    {"t": "Renewed Confidence", "d": "Pleased with hospital standards and aesthetic balance, Yvanna gained lasting self-confidence."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Procedure", "value": "Cosmetic rhinoplasty"}
-  ],
-  "cta_treatment": "rhinoplasty nose surgery"
+ "patient": "Ms. Yvanna",
+ "first_name": "Yvanna",
+ "country": "Norway",
+ "pronoun": "her",
+ "treatment": "Rhinoplasty (Nose Surgery)",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ms. Yvanna travelled from Norway to Mumbai for affordable cosmetic rhinoplasty. Watch her video and discover how our team organized her surgical consultation, modern hospital care, and confident recovery.",
+ "pull_quote": "She has gained an unknown confidence after the surgery and was very pleased with the hospital’s infrastructure and state of art facilities.",
+ "own_words": "gained an unknown confidence",
+ "own_words_hl": "unknown confidence",
+ "journey_hl": "Yvanna’s India stay",
+ "steps": [
+  {
+   "t": "Deciding on Rhinoplasty",
+   "d": "Ms. Yvanna looked to India for cosmetic nose reshaping combining skill and low overall cost."
+  },
+  {
+   "t": "Coordinating from Norway",
+   "d": "Dr. Dheeraj Bojwani Health Consultants organized her Mumbai itinerary and surgical consultation."
+  },
+  {
+   "t": "Personalized Nose Design",
+   "d": "Her surgeon planned delicate nasal adjustments tailored to match her natural facial features."
+  },
+  {
+   "t": "Rhinoplasty in Mumbai",
+   "d": "Surgery went smoothly in a modern Mumbai hospital with attentive post-procedure nursing."
+  },
+  {
+   "t": "Renewed Confidence",
+   "d": "Pleased with hospital standards and aesthetic balance, Yvanna gained lasting self-confidence."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Cosmetic rhinoplasty"
+  }
+ ],
+ "cta_treatment": "rhinoplasty nose surgery"
 }

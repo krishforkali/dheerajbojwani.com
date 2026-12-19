@@ -1,26 +1,47 @@
 {
-  "patient": "Aline Samson",
-  "first_name": "Her Mother",
-  "country": "Canada",
-  "pronoun": "her",
-  "treatment": "Spinal Nerve Root Surgery",
-  "category": "spine",
-  "h1_em": "Nerve Root Disorders",
-  "hero_lead": "Waking daily at 5 a.m. in unbearable pain that robbed her will to live, Aline Samson’s mother travelled from Canada to India for 90-minute keyhole nerve root surgery—and walked miles the next day.",
-  "pull_quote": "After being operated on for one and a half hours, she was out of the hospital three hours after arriving. A miracle!",
-  "own_words": "walked around two miles at a museum",
-  "own_words_hl": "at a museum",
-  "journey_hl": "her mother’s recovery",
-  "steps": [
-    {"t": "5 a.m. Daily Agony", "d": "Extreme nerve pain each morning left Aline’s mother exhausted and unable to live normally."},
-    {"t": "Options Within 48 Hours", "d": "After Aline emailed Dheeraj Bojwani Group, they called promptly and sent viable plans in 48 hours."},
-    {"t": "Travelling Together from Canada", "d": "After consulting close friends, mother and daughter flew to India for affordable spine care."},
-    {"t": "90-Minute METRx Keyhole Surgery", "d": "Using endoscopic METRx tubes, surgeons relieved disc pressure cleanly in a 1.5-hour outpatient stay."},
-    {"t": "Walking Two Miles Next Day", "d": "Out of hospital three hours after arrival, her mother walked a museum and visited an aquarium next day."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her mother"},
-    {"label": "Discharge", "value": "Same-day · walked next day"}
-  ],
-  "cta_treatment": "spinal nerve root surgery"
+ "patient": "Aline Samson",
+ "first_name": "Her Mother",
+ "country": "Canada",
+ "pronoun": "her",
+ "treatment": "Spinal Nerve Root Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Aline Samson travelled from Canada to India for her mother's affordable spinal nerve root surgery after severe daily pain. Watch her video and discover how our team sent care plans within 48 hours.",
+ "pull_quote": "After being operated on for one and a half hours, she was out of the hospital three hours after arriving. A miracle!",
+ "own_words": "walked around two miles at a museum",
+ "own_words_hl": "at a museum",
+ "journey_hl": "her mother’s recovery",
+ "steps": [
+  {
+   "t": "5 a.m. Daily Agony",
+   "d": "Extreme nerve pain each morning left Aline’s mother exhausted and unable to live normally."
+  },
+  {
+   "t": "Options Within 48 Hours",
+   "d": "After Aline emailed Dheeraj Bojwani Group, they called promptly and sent viable plans in 48 hours."
+  },
+  {
+   "t": "Travelling Together from Canada",
+   "d": "After consulting close friends, mother and daughter flew to India for affordable spine care."
+  },
+  {
+   "t": "90-Minute METRx Keyhole Surgery",
+   "d": "Using endoscopic METRx tubes, surgeons relieved disc pressure cleanly in a 1.5-hour outpatient stay."
+  },
+  {
+   "t": "Walking Two Miles Next Day",
+   "d": "Out of hospital three hours after arrival, her mother walked a museum and visited an aquarium next day."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her mother"
+  },
+  {
+   "label": "Discharge",
+   "value": "Same-day · walked next day"
+  }
+ ],
+ "cta_treatment": "spinal nerve root surgery"
 }

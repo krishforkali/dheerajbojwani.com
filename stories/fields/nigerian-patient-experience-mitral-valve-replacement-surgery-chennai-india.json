@@ -1,27 +1,48 @@
 {
-  "patient": "Mrs. Nweke",
-  "first_name": "Nweke",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Mitral Valve Replacement Surgery",
-  "category": "heart",
-  "h1_em": "Chennai, India",
-  "hero_lead": "Discovered at a medical camp in Nigeria to have a damaged heart valve, Mrs. Nweke travelled with her son to India for mitral valve replacement and got her life back within weeks.",
-  "photo_quote": "After checking with my doctor I was convinced that I am at the right place for my Mitral valve replacement surgery in India.",
-  "pull_quote": "With my Mitral valve replacement surgery in India, I got my life back",
-  "own_words": "enjoying my normal life",
-  "own_words_hl": "normal life",
-  "journey_hl": "Nweke’s valve replacement",
-  "steps": [
-    {"t": "Heart Disorder Found", "d": "A Nigerian medical camp and stress test revealed mitral valve damage causing angina and fatigue."},
-    {"t": "Cardiologist Opinions Online", "d": "She and her son emailed Dheeraj Bojwani Group and received opinions from senior Indian cardiologists."},
-    {"t": "Meeting Her Heart Surgeon", "d": "Welcomed at the airport, Nweke felt reassured by her surgeon’s strong valve replacement track record."},
-    {"t": "Mitral Valve Replacement", "d": "Placed on heart-lung bypass under general anesthesia, her diseased calcified valve was replaced."},
-    {"t": "Back to Normal Living", "d": "Within weeks of surgery, she returned home enjoying a normal life and recommending India."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Chennai, India"},
-    {"label": "Companion", "value": "Travelled with her son"}
-  ],
-  "cta_treatment": "mitral valve replacement surgery"
+ "patient": "Mrs. Nweke",
+ "first_name": "Nweke",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Mitral Valve Replacement Surgery",
+ "category": "heart",
+ "h1_em": "Experience in India",
+ "hero_lead": "Diagnosed with a damaged heart valve, Mrs. Nweke travelled from Nigeria to Chennai for mitral valve replacement surgery. Read her story and discover how Dheeraj Bojwani Group arranged senior cardiologist opinions and reassuring care.",
+ "photo_quote": "After checking with my doctor I was convinced that I am at the right place for my Mitral valve replacement surgery in India.",
+ "pull_quote": "With my Mitral valve replacement surgery in India, I got my life back",
+ "own_words": "enjoying my normal life",
+ "own_words_hl": "normal life",
+ "journey_hl": "Nweke’s valve replacement",
+ "steps": [
+  {
+   "t": "Heart Disorder Found",
+   "d": "A Nigerian medical camp and stress test revealed mitral valve damage causing angina and fatigue."
+  },
+  {
+   "t": "Cardiologist Opinions Online",
+   "d": "She and her son emailed Dheeraj Bojwani Group and received opinions from senior Indian cardiologists."
+  },
+  {
+   "t": "Meeting Her Heart Surgeon",
+   "d": "Welcomed at the airport, Nweke felt reassured by her surgeon’s strong valve replacement track record."
+  },
+  {
+   "t": "Mitral Valve Replacement",
+   "d": "Placed on heart-lung bypass under general anesthesia, her diseased calcified valve was replaced."
+  },
+  {
+   "t": "Back to Normal Living",
+   "d": "Within weeks of surgery, she returned home enjoying a normal life and recommending India."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Chennai, India"
+  },
+  {
+   "label": "Companion",
+   "value": "Travelled with her son"
+  }
+ ],
+ "cta_treatment": "mitral valve replacement surgery"
 }

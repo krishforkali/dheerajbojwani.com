@@ -1,27 +1,48 @@
 {
-  "patient": "Mrs. Okoh",
-  "first_name": "Okoh",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Pituitary Macroadenoma Surgery",
-  "category": "neuro",
-  "h1_em": "Goa in India",
-  "hero_lead": "Devastated after being diagnosed with a pituitary macroadenoma, Mrs. Okoh travelled from Nigeria to Goa with her husband for neurosurgery and recovered free of her symptoms.",
-  "photo_quote": "The brain surgeon was trained from US and was a reputed medical professional.",
-  "pull_quote": "After my surgery It I felt in a better health I was feeling as If I have got a new life.",
-  "own_words": "got a new life",
-  "own_words_hl": "new life",
-  "journey_hl": "Okoh’s Goa recovery",
-  "steps": [
-    {"t": "Frightening Diagnosis", "d": "Learning she had a pituitary macroadenoma left Mrs. Okoh deeply worried and eager for urgent care."},
-    {"t": "Guidance from Dr. Bojwani", "d": "Clear explanations from Dr. Bojwani reassured her that she would be in safe hands in India."},
-    {"t": "Travelling with Her Husband", "d": "After medical visa approval, she flew to Goa with her husband and met Dheeraj Bojwani associates."},
-    {"t": "Neurosurgery in Goa", "d": "A US-trained brain surgeon performed the surgery while Dr. Bojwani arranged travel and stay savings."},
-    {"t": "Exploring Goa Beaches", "d": "Free from vomiting and symptoms, Mrs. Okoh and her husband relaxed on Goa’s beaches before returning home."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Surgeon", "value": "US-trained neurosurgeon"}
-  ],
-  "cta_treatment": "pituitary macroadenoma surgery"
+ "patient": "Mrs. Okoh",
+ "first_name": "Okoh",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Pituitary Macroadenoma Surgery",
+ "category": "neuro",
+ "h1_em": "Experience in India",
+ "hero_lead": "Seeking urgent neurosurgery at lower cost than the US or UK, Mrs. Okoh travelled from Nigeria to Goa for pituitary macroadenoma surgery. Read her story and discover how our team arranged her visa, stay, and care.",
+ "photo_quote": "The brain surgeon was trained from US and was a reputed medical professional.",
+ "pull_quote": "After my surgery It I felt in a better health I was feeling as If I have got a new life.",
+ "own_words": "got a new life",
+ "own_words_hl": "new life",
+ "journey_hl": "Okoh’s Goa recovery",
+ "steps": [
+  {
+   "t": "Frightening Diagnosis",
+   "d": "Learning she had a pituitary macroadenoma left Mrs. Okoh deeply worried and eager for urgent care."
+  },
+  {
+   "t": "Guidance from Dr. Bojwani",
+   "d": "Clear explanations from Dr. Bojwani reassured her that she would be in safe hands in India."
+  },
+  {
+   "t": "Travelling with Her Husband",
+   "d": "After medical visa approval, she flew to Goa with her husband and met Dheeraj Bojwani associates."
+  },
+  {
+   "t": "Neurosurgery in Goa",
+   "d": "A US-trained brain surgeon performed the surgery while Dr. Bojwani arranged travel and stay savings."
+  },
+  {
+   "t": "Exploring Goa Beaches",
+   "d": "Free from vomiting and symptoms, Mrs. Okoh and her husband relaxed on Goa’s beaches before returning home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Surgeon",
+   "value": "US-trained neurosurgeon"
+  }
+ ],
+ "cta_treatment": "pituitary macroadenoma surgery"
 }

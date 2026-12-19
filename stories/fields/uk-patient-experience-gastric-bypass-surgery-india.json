@@ -1,27 +1,48 @@
 {
-  "patient": "Spruce Newman",
-  "first_name": "Spruce",
-  "country": "UK",
-  "pronoun": "his",
-  "treatment": "Gastric Bypass Surgery",
-  "category": "obesity",
-  "h1_em": "Surgery in India",
-  "hero_lead": "After decades of losing and regaining hundreds of pounds, Spruce Newman travelled from the UK to India for gastric bypass surgery and found unmatched warmth from every member of the hospital team.",
-  "photo_quote": "Everyone here from the C.E.O to the cleaning staff influenced my stay and made me welcome.",
-  "pull_quote": "The care given by every employee and the expertise of the doctors is unmatched.",
-  "own_words": "beyond expectation or belief",
-  "own_words_hl": "or belief",
-  "journey_hl": "Spruce’s India care",
-  "steps": [
-    {"t": "Cycle of Weight Regain", "d": "After losing and regaining hundreds of pounds, Spruce decided on lasting gastric bypass surgery."},
-    {"t": "Exploring Options Abroad", "d": "Searching beyond UK options led him to Dr. Dheeraj Bojwani Group Consultants online."},
-    {"t": "Swift Q&A & City Options", "d": "Dr. Bojwani answered every question promptly and presented several hospital options across India."},
-    {"t": "Exceptional Hospital Stay", "d": "Doctors’ expertise and attentive staff—from hospital leadership to cleaners—exceeded all expectations."},
-    {"t": "Lasting Friendship & Gratitude", "d": "Reassured throughout his journey, Spruce returned home thankful and eager to stay in touch."}
-  ],
-  "glance": [
-    {"label": "Procedure", "value": "Gastric bypass surgery"},
-    {"label": "Hospital", "value": "Bariatric Surgery Center, India"}
-  ],
-  "cta_treatment": "gastric bypass surgery"
+ "patient": "Spruce Newman",
+ "first_name": "Spruce",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Gastric Bypass Surgery",
+ "category": "obesity",
+ "h1_em": "Experience in India",
+ "hero_lead": "Spruce Newman travelled from the UK to India for gastric bypass surgery seeking better options after repeated weight regain. Read his story and discover how Dr. Bojwani's team promptly coordinated his hospital arrangements.",
+ "photo_quote": "Everyone here from the C.E.O to the cleaning staff influenced my stay and made me welcome.",
+ "pull_quote": "The care given by every employee and the expertise of the doctors is unmatched.",
+ "own_words": "beyond expectation or belief",
+ "own_words_hl": "or belief",
+ "journey_hl": "Spruce’s India care",
+ "steps": [
+  {
+   "t": "Cycle of Weight Regain",
+   "d": "After losing and regaining hundreds of pounds, Spruce decided on lasting gastric bypass surgery."
+  },
+  {
+   "t": "Exploring Options Abroad",
+   "d": "Searching beyond UK options led him to Dr. Dheeraj Bojwani Group Consultants online."
+  },
+  {
+   "t": "Swift Q&A & City Options",
+   "d": "Dr. Bojwani answered every question promptly and presented several hospital options across India."
+  },
+  {
+   "t": "Exceptional Hospital Stay",
+   "d": "Doctors’ expertise and attentive staff—from hospital leadership to cleaners—exceeded all expectations."
+  },
+  {
+   "t": "Lasting Friendship & Gratitude",
+   "d": "Reassured throughout his journey, Spruce returned home thankful and eager to stay in touch."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Gastric bypass surgery"
+  },
+  {
+   "label": "Hospital",
+   "value": "Bariatric Surgery Center, India"
+  }
+ ],
+ "cta_treatment": "gastric bypass surgery"
 }

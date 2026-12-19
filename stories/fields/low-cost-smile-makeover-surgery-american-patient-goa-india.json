@@ -1,27 +1,48 @@
 {
-  "patient": "Tyler Smith",
-  "first_name": "Tyler",
-  "country": "USA",
-  "pronoun": "his",
-  "treatment": "Smile Makeover",
-  "category": "dental",
-  "h1_em": "Goa, India",
-  "hero_lead": "After an accident cost him most of his teeth and left him unable to eat properly, Tyler Smith travelled from the USA to Goa for an affordable dental smile makeover.",
-  "photo_quote": "Now I am smiling happily and eating almost all foods as normal.",
-  "pull_quote": "I had a high confidence level now a days and I am feeling like altogether a new person",
-  "own_words": "Now I am smiling happily",
-  "own_words_hl": "smiling happily",
-  "journey_hl": "Tyler’s Goa dental care",
-  "steps": [
-    {"t": "Loss After an Accident", "d": "Losing most of his teeth in an accident hurt Tyler’s smile, ability to eat, and daily confidence."},
-    {"t": "A Friend’s Tip", "d": "A friend told him about Dheeraj Bojwani Healthcare Group, who replied quickly with Goa dental options."},
-    {"t": "Flying to Goa", "d": "With dates and travel arranged at low cost, Tyler flew to India accompanied by his friend."},
-    {"t": "Quick Dental Work in Goa", "d": "An experienced Goa dentist fitted his braces and restorations swiftly with warm hospitality."},
-    {"t": "Eating & Smiling Again", "d": "Feeling like a new person, Tyler eats normally again and even referred his son to Dr. Bojwani."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Hospital", "value": "Dental Clinic, Goa"}
-  ],
-  "cta_treatment": "smile makeover surgery"
+ "patient": "Tyler Smith",
+ "first_name": "Tyler",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Smile Makeover",
+ "category": "dental",
+ "h1_em": "Experience in India",
+ "hero_lead": "After losing most of his teeth in an accident, Tyler Smith travelled from the USA to Goa for affordable smile makeover surgery. Read his story and discover how Dr. Bojwani’s team arranged his trip and dental care.",
+ "photo_quote": "Now I am smiling happily and eating almost all foods as normal.",
+ "pull_quote": "I had a high confidence level now a days and I am feeling like altogether a new person",
+ "own_words": "Now I am smiling happily",
+ "own_words_hl": "smiling happily",
+ "journey_hl": "Tyler’s Goa dental care",
+ "steps": [
+  {
+   "t": "Loss After an Accident",
+   "d": "Losing most of his teeth in an accident hurt Tyler’s smile, ability to eat, and daily confidence."
+  },
+  {
+   "t": "A Friend’s Tip",
+   "d": "A friend told him about Dheeraj Bojwani Healthcare Group, who replied quickly with Goa dental options."
+  },
+  {
+   "t": "Flying to Goa",
+   "d": "With dates and travel arranged at low cost, Tyler flew to India accompanied by his friend."
+  },
+  {
+   "t": "Quick Dental Work in Goa",
+   "d": "An experienced Goa dentist fitted his braces and restorations swiftly with warm hospitality."
+  },
+  {
+   "t": "Eating & Smiling Again",
+   "d": "Feeling like a new person, Tyler eats normally again and even referred his son to Dr. Bojwani."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Hospital",
+   "value": "Dental Clinic, Goa"
+  }
+ ],
+ "cta_treatment": "smile makeover surgery"
 }

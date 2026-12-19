@@ -1,28 +1,53 @@
 {
-  "patient": "Mrs. Hellena Justina Umagwe",
-  "first_name": "Hellena",
-  "country": "Uganda",
-  "pronoun": "her",
-  "treatment": "Acoustic Neuroma Surgery",
-  "category": "neuro",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Experiencing ear pain, tingling numbness, and involuntary eye movements from an inner-ear tumor, Mrs. Hellena Justina Umagwe travelled from Uganda to India for acoustic neuroma removal.",
-  "photo_quote": "The surgery was completed successfully and her tumour was removed.",
-  "pull_quote": "With complete satisfaction, she left from India after being completely treated through the acoustic neuroma surgery and her tumour is removed.",
-  "own_words": "completed successfully and her tumour was removed",
-  "own_words_hl": "was removed",
-  "journey_hl": "Hellena’s tumor recovery",
-  "steps": [
-    {"t": "Ear Pain & Loss of Sensation", "d": "Ear discomfort, needle sensations, numbness, and eye movements led to finding an inner-ear tumor."},
-    {"t": "Friend’s Referral to India", "d": "Lacking acoustic neuroma specialists in Uganda, Hellena contacted Dheeraj Bojwani Consultants."},
-    {"t": "Choosing Her Neurosurgeon", "d": "Reviewed specialist profiles and reasonable packages helped her select a qualified surgeon."},
-    {"t": "Pre-Op Talk & Tumor Removal", "d": "After clear precautions and post-care discussions, surgeons removed the acoustic neuroma cleanly."},
-    {"t": "Constant Ward Support", "d": "Coordinators checked on her hospital stay daily until she left India tumor-free and deeply grateful."}
-  ],
-  "glance": [
-    {"label": "Rating & Origin", "value": "4.9/5 rating · Uganda"},
-    {"label": "Outcome", "value": "Complete tumor removal"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mrs. Hellena Justina Umagwe", "place": "Uganda"},
-  "cta_treatment": "acoustic neuroma surgery"
+ "patient": "Mrs. Hellena Justina Umagwe",
+ "first_name": "Hellena",
+ "country": "Uganda",
+ "pronoun": "her",
+ "treatment": "Acoustic Neuroma Surgery",
+ "category": "neuro",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Hellena Justina Umagwe travelled from Uganda to India seeking specialized acoustic neuroma surgery for her inner-ear tumor. Read her story and discover how our team arranged her surgeon, travel, and attentive stay.",
+ "photo_quote": "The surgery was completed successfully and her tumour was removed.",
+ "pull_quote": "With complete satisfaction, she left from India after being completely treated through the acoustic neuroma surgery and her tumour is removed.",
+ "own_words": "completed successfully and her tumour was removed",
+ "own_words_hl": "was removed",
+ "journey_hl": "Hellena’s tumor recovery",
+ "steps": [
+  {
+   "t": "Ear Pain & Loss of Sensation",
+   "d": "Ear discomfort, needle sensations, numbness, and eye movements led to finding an inner-ear tumor."
+  },
+  {
+   "t": "Friend’s Referral to India",
+   "d": "Lacking acoustic neuroma specialists in Uganda, Hellena contacted Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Choosing Her Neurosurgeon",
+   "d": "Reviewed specialist profiles and reasonable packages helped her select a qualified surgeon."
+  },
+  {
+   "t": "Pre-Op Talk & Tumor Removal",
+   "d": "After clear precautions and post-care discussions, surgeons removed the acoustic neuroma cleanly."
+  },
+  {
+   "t": "Constant Ward Support",
+   "d": "Coordinators checked on her hospital stay daily until she left India tumor-free and deeply grateful."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Rating & Origin",
+   "value": "4.9/5 rating · Uganda"
+  },
+  {
+   "label": "Outcome",
+   "value": "Complete tumor removal"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mrs. Hellena Justina Umagwe",
+  "place": "Uganda"
+ },
+ "cta_treatment": "acoustic neuroma surgery"
 }

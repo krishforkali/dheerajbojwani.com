@@ -1,28 +1,53 @@
 {
-  "patient": "Mr. Ofomata",
-  "first_name": "Ofomata",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Knee Joint Surgery",
-  "category": "joint",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Left sleepless at night and barely able to walk a few yards from severe knee pain, Mr. Ofomata travelled from Nigeria to Apollo Hospital in India and walked independently again.",
-  "photo_quote": "My appointment was fixed with the doctor in not more than ten minutes",
-  "pull_quote": "now I don’t have any pain in my knees and I can do all my work by my own.",
-  "own_words": "today I am really very happy",
-  "own_words_hl": "very happy",
-  "journey_hl": "Ofomata’s Apollo care",
-  "steps": [
-    {"t": "Sleepless Knee Agony", "d": "Atrocious knee pain kept Ofomata awake at night and left him unable to walk far or work alone."},
-    {"t": "High Fees Without Relief", "d": "Massage and local doctors gave no solution while fees remained high, pushing him to look at India."},
-    {"t": "Ten-Minute Scheduling", "d": "Encouraged by quotes from Dr. Dheeraj Bojwani Consultants, his doctor appointment was fixed rapidly."},
-    {"t": "Care at Apollo Hospital", "d": "Greeted on arrival and taken to Apollo Hospital, caring staff eased his anxiety before knee surgery."},
-    {"t": "Pain-Free Independence", "d": "Completely free of knee pain after surgery, Mr. Ofomata now handles all his daily work himself."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Apollo Hospital, India"},
-    {"label": "Outcome", "value": "Pain-free independent mobility"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mr. Ofomata", "place": "Nigeria"},
-  "cta_treatment": "knee joint surgery"
+ "patient": "Mr. Ofomata",
+ "first_name": "Ofomata",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Knee Joint Surgery",
+ "category": "joint",
+ "h1_em": "Experience in India",
+ "hero_lead": "Tired of sleepless knee pain and high local fees, Mr. Ofomata travelled from Nigeria to India for knee joint surgery. Read his story and discover how ten-minute scheduling and Apollo Hospital staff restored mobility.",
+ "photo_quote": "My appointment was fixed with the doctor in not more than ten minutes",
+ "pull_quote": "now I don’t have any pain in my knees and I can do all my work by my own.",
+ "own_words": "today I am really very happy",
+ "own_words_hl": "very happy",
+ "journey_hl": "Ofomata’s Apollo care",
+ "steps": [
+  {
+   "t": "Sleepless Knee Agony",
+   "d": "Atrocious knee pain kept Ofomata awake at night and left him unable to walk far or work alone."
+  },
+  {
+   "t": "High Fees Without Relief",
+   "d": "Massage and local doctors gave no solution while fees remained high, pushing him to look at India."
+  },
+  {
+   "t": "Ten-Minute Scheduling",
+   "d": "Encouraged by quotes from Dr. Dheeraj Bojwani Consultants, his doctor appointment was fixed rapidly."
+  },
+  {
+   "t": "Care at Apollo Hospital",
+   "d": "Greeted on arrival and taken to Apollo Hospital, caring staff eased his anxiety before knee surgery."
+  },
+  {
+   "t": "Pain-Free Independence",
+   "d": "Completely free of knee pain after surgery, Mr. Ofomata now handles all his daily work himself."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Apollo Hospital, India"
+  },
+  {
+   "label": "Outcome",
+   "value": "Pain-free independent mobility"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mr. Ofomata",
+  "place": "Nigeria"
+ },
+ "cta_treatment": "knee joint surgery"
 }

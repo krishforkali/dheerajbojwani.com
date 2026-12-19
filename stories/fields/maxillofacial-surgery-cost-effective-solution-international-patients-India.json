@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Aderan",
-  "first_name": "Aderan",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Maxillofacial Jaw Surgery",
-  "category": "general",
-  "h1_em": "developed nations",
-  "hero_lead": "Left with a misaligned jaw, headaches, and joint pain after a car accident, Mr. Aderan travelled from Nigeria to India for maxillofacial surgery and can enjoy food pain-free again.",
-  "pull_quote": "Now I can enjoy my food and got rid of the pain in my jaw joints.",
-  "own_words": "got rid of the pain",
-  "own_words_hl": "the pain",
-  "journey_hl": "Aderan’s jaw recovery",
-  "steps": [
-    {"t": "Post-Accident Jaw Trouble", "d": "A car accident left Aderan’s jaw misaligned, causing chronic joint pain, headaches, and eating trouble."},
-    {"t": "Doctor’s India Referral", "d": "His Nigerian doctor referred him to Dr. Dheeraj Bojwani Group, whose packages beat competing quotes."},
-    {"t": "Medical Panel Review", "d": "After panel review, emails, and calls, visa help had him flying to India within roughly a week."},
-    {"t": "Complex Jaw Reconstruction", "d": "Patiently briefed by his attentive surgeon, Aderan underwent complex maxillofacial surgery smoothly."},
-    {"t": "Pain-Free Eating Restored", "d": "Following post-op instructions after discharge, he recovered cleanly and enjoys meals free of jaw pain."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Maxillofacial Surgery Center, India"},
-    {"label": "Cause", "value": "Post-accident jaw misalignment"}
-  ],
-  "cta_treatment": "maxillofacial surgery"
+ "patient": "Mr. Aderan",
+ "first_name": "Aderan",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Maxillofacial Jaw Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "After a car accident left his jaw misaligned and painful, Mr. Aderan travelled from Nigeria to India for maxillofacial surgery. Watch his video and discover how Dheeraj Bojwani Group coordinated his panel review, visa, and surgeon.",
+ "pull_quote": "Now I can enjoy my food and got rid of the pain in my jaw joints.",
+ "own_words": "got rid of the pain",
+ "own_words_hl": "the pain",
+ "journey_hl": "Aderan’s jaw recovery",
+ "steps": [
+  {
+   "t": "Post-Accident Jaw Trouble",
+   "d": "A car accident left Aderan’s jaw misaligned, causing chronic joint pain, headaches, and eating trouble."
+  },
+  {
+   "t": "Doctor’s India Referral",
+   "d": "His Nigerian doctor referred him to Dr. Dheeraj Bojwani Group, whose packages beat competing quotes."
+  },
+  {
+   "t": "Medical Panel Review",
+   "d": "After panel review, emails, and calls, visa help had him flying to India within roughly a week."
+  },
+  {
+   "t": "Complex Jaw Reconstruction",
+   "d": "Patiently briefed by his attentive surgeon, Aderan underwent complex maxillofacial surgery smoothly."
+  },
+  {
+   "t": "Pain-Free Eating Restored",
+   "d": "Following post-op instructions after discharge, he recovered cleanly and enjoys meals free of jaw pain."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Maxillofacial Surgery Center, India"
+  },
+  {
+   "label": "Cause",
+   "value": "Post-accident jaw misalignment"
+  }
+ ],
+ "cta_treatment": "maxillofacial surgery"
 }

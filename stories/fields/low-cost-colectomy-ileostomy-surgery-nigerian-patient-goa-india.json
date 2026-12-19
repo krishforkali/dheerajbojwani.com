@@ -1,27 +1,48 @@
 {
-  "patient": "Ewansiha",
-  "first_name": "Ewansiha",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Colectomy with Ileostomy",
-  "category": "cancer",
-  "h1_em": "Goa in India",
-  "hero_lead": "Diagnosed with colon cancer and without health insurance, Ewansiha travelled from Nigeria to Goa for an affordable colectomy with ileostomy and a peaceful coastal recovery.",
-  "photo_quote": "The facilities were plush, the staff members were extremely friendly, the food (in the cafeteria) was delicious",
-  "pull_quote": "After surgery also enjoyed a holiday in Goa for 3 days.",
-  "own_words": "the whole staff there was very caring",
-  "own_words_hl": "very caring",
-  "journey_hl": "Ewansiha’s Goa recovery",
-  "steps": [
-    {"t": "Shocking Diagnosis", "d": "After diagnostic tests, Ewansiha learned he had colon cancer while lacking health insurance cover."},
-    {"t": "Connecting Online", "d": "He read about Dr. Dheeraj Bojwani in a press release and called for accurate cost quotations."},
-    {"t": "Plush Care & Clear English", "d": "He travelled to Goa, where friendly staff, plush rooms, and fluent English doctors put him at ease."},
-    {"t": "Colectomy with Ileostomy", "d": "His surgeon explained every possible risk clearly and performed the procedure with great care."},
-    {"t": "Three-Day Goa Holiday", "d": "After recovering smoothly, Ewansiha enjoyed a three-day holiday in Goa before heading home."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Post-Op Stay", "value": "3-day holiday in Goa"}
-  ],
-  "cta_treatment": "colectomy with ileostomy"
+ "patient": "Ewansiha",
+ "first_name": "Ewansiha",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Colectomy with Ileostomy",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "Diagnosed with colon cancer and lacking insurance, Ewansiha travelled from Nigeria to Goa for affordable colectomy with ileostomy surgery. Read his story and discover how our team arranged his medical trip and caring hospital stay.",
+ "photo_quote": "The facilities were plush, the staff members were extremely friendly, the food (in the cafeteria) was delicious",
+ "pull_quote": "After surgery also enjoyed a holiday in Goa for 3 days.",
+ "own_words": "the whole staff there was very caring",
+ "own_words_hl": "very caring",
+ "journey_hl": "Ewansiha’s Goa recovery",
+ "steps": [
+  {
+   "t": "Shocking Diagnosis",
+   "d": "After diagnostic tests, Ewansiha learned he had colon cancer while lacking health insurance cover."
+  },
+  {
+   "t": "Connecting Online",
+   "d": "He read about Dr. Dheeraj Bojwani in a press release and called for accurate cost quotations."
+  },
+  {
+   "t": "Plush Care & Clear English",
+   "d": "He travelled to Goa, where friendly staff, plush rooms, and fluent English doctors put him at ease."
+  },
+  {
+   "t": "Colectomy with Ileostomy",
+   "d": "His surgeon explained every possible risk clearly and performed the procedure with great care."
+  },
+  {
+   "t": "Three-Day Goa Holiday",
+   "d": "After recovering smoothly, Ewansiha enjoyed a three-day holiday in Goa before heading home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Post-Op Stay",
+   "value": "3-day holiday in Goa"
+  }
+ ],
+ "cta_treatment": "colectomy with ileostomy"
 }

@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Jeff Nwaeke",
-  "first_name": "His Father",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Prostate Metastatic Tumor Surgery",
-  "category": "cancer",
-  "h1_em": "Nagpur, India",
-  "hero_lead": "When urinary pain and blood led to a prostate tumor diagnosis requiring surgery, Mr. Jeff Nwaeke brought his father from Nigeria to Nagpur and watched him return to normal life within a week home.",
-  "photo_quote": "My father is lucky to have got away from the clutches of cancer",
-  "pull_quote": "After having his Metastatic tumor surgery for prostate gland in Nagpur we returned to Nigeria, within a week’s time, he was back to his normal life.",
-  "own_words": "back to his normal life",
-  "own_words_hl": "normal life",
-  "journey_hl": "his father’s Nagpur care",
-  "steps": [
-    {"t": "Urgent Urinary Symptoms", "d": "Nighttime pain and blood during urination led doctors in Nigeria to biopsy and advise prostate surgery."},
-    {"t": "Reviewing Testimonials", "d": "Jeff’s doctor suggested India; Nigerian video testimonials led him to call Dheeraj Bojwani Group."},
-    {"t": "Packages Within 48 Hours", "d": "Senior doctors reviewed the case and offered clear Nagpur options within two days; they flew next week."},
-    {"t": "Radical Prostate Surgery", "d": "In Nagpur, a supportive surgeon eased their worries and completed open radical prostatectomy smoothly."},
-    {"t": "Normal Life Within a Week", "d": "Back in Nigeria, Jeff’s father returned to his normal daily routine within a week."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for his father"},
-    {"label": "City", "value": "Nagpur, India"}
-  ],
-  "cta_treatment": "prostate tumor surgery"
+ "patient": "Mr. Jeff Nwaeke",
+ "first_name": "His Father",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Prostate Metastatic Tumor Surgery",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "After alarming urinary symptoms, Mr. Jeff Nwaeke brought his father from Nigeria to Nagpur for prostate metastatic tumor surgery. Read his story and discover how 48-hour package planning and supportive surgeons eased worries.",
+ "photo_quote": "My father is lucky to have got away from the clutches of cancer",
+ "pull_quote": "After having his Metastatic tumor surgery for prostate gland in Nagpur we returned to Nigeria, within a week’s time, he was back to his normal life.",
+ "own_words": "back to his normal life",
+ "own_words_hl": "normal life",
+ "journey_hl": "his father’s Nagpur care",
+ "steps": [
+  {
+   "t": "Urgent Urinary Symptoms",
+   "d": "Nighttime pain and blood during urination led doctors in Nigeria to biopsy and advise prostate surgery."
+  },
+  {
+   "t": "Reviewing Testimonials",
+   "d": "Jeff’s doctor suggested India; Nigerian video testimonials led him to call Dheeraj Bojwani Group."
+  },
+  {
+   "t": "Packages Within 48 Hours",
+   "d": "Senior doctors reviewed the case and offered clear Nagpur options within two days; they flew next week."
+  },
+  {
+   "t": "Radical Prostate Surgery",
+   "d": "In Nagpur, a supportive surgeon eased their worries and completed open radical prostatectomy smoothly."
+  },
+  {
+   "t": "Normal Life Within a Week",
+   "d": "Back in Nigeria, Jeff’s father returned to his normal daily routine within a week."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his father"
+  },
+  {
+   "label": "City",
+   "value": "Nagpur, India"
+  }
+ ],
+ "cta_treatment": "prostate tumor surgery"
 }

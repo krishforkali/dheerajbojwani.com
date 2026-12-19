@@ -1,28 +1,53 @@
 {
-  "patient": "A New York Nurse",
-  "first_name": "A New York Nurse",
-  "country": "USA",
-  "pronoun": "their",
-  "treatment": "Lap Band Surgery",
-  "category": "obesity",
-  "h1_em": "Surgery in India",
-  "hero_lead": "After ruling out clinics in Mexico over hygiene and standardization concerns, a registered nurse from New York chose India for lap band surgery and returned energetic and happy.",
-  "photo_quote": "India has excellent hygiene norms with the best patient and doctor ratio.",
-  "pull_quote": "After my surgery was over I was feeling very much energetic and happy that finally I got my surgery done.",
-  "own_words": "feeling very much energetic and happy",
-  "own_words_hl": "energetic and happy",
-  "journey_hl": "New York to India",
-  "steps": [
-    {"t": "Evaluating Clinical Hygiene", "d": "As a registered nurse in New York, she prioritized strict hygiene standards while comparing options."},
-    {"t": "Ruling Out Unstandardized Care", "d": "Finding no consistent hygiene norms in Mexico, she looked into Indian medical tourism instead."},
-    {"t": "Checking Patient Stories", "d": "Strong hygiene ratios and past patient testimonials on Dr. Bojwani’s website earned her trust."},
-    {"t": "Lap Band Surgery in India", "d": "Experienced surgeons and attentive staff delivered high-standard care at a low total cost."},
-    {"t": "Energetic & Proud Advocate", "d": "Happy and energized after surgery, she proudly recommends Dr. Bojwani Consultants to others."}
-  ],
-  "glance": [
-    {"label": "Background", "value": "Registered nurse from New York"},
-    {"label": "Hospital", "value": "Accredited Surgical Hospital, India"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Registered Nurse", "place": "New York, USA"},
-  "cta_treatment": "lap band surgery"
+ "patient": "A New York Nurse",
+ "first_name": "A New York Nurse",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Lap Band Surgery",
+ "category": "obesity",
+ "h1_em": "Experience in India",
+ "hero_lead": "A New York registered nurse travelled from the USA to India for affordable lap band surgery after ruling out Mexico over hygiene norms. Read her story and discover how Dr. Bojwani's team arranged high-standard care.",
+ "photo_quote": "India has excellent hygiene norms with the best patient and doctor ratio.",
+ "pull_quote": "After my surgery was over I was feeling very much energetic and happy that finally I got my surgery done.",
+ "own_words": "feeling very much energetic and happy",
+ "own_words_hl": "energetic and happy",
+ "journey_hl": "New York to India",
+ "steps": [
+  {
+   "t": "Evaluating Clinical Hygiene",
+   "d": "As a registered nurse in New York, she prioritized strict hygiene standards while comparing options."
+  },
+  {
+   "t": "Ruling Out Unstandardized Care",
+   "d": "Finding no consistent hygiene norms in Mexico, she looked into Indian medical tourism instead."
+  },
+  {
+   "t": "Checking Patient Stories",
+   "d": "Strong hygiene ratios and past patient testimonials on Dr. Bojwani’s website earned her trust."
+  },
+  {
+   "t": "Lap Band Surgery in India",
+   "d": "Experienced surgeons and attentive staff delivered high-standard care at a low total cost."
+  },
+  {
+   "t": "Energetic & Proud Advocate",
+   "d": "Happy and energized after surgery, she proudly recommends Dr. Bojwani Consultants to others."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Background",
+   "value": "Registered nurse from New York"
+  },
+  {
+   "label": "Hospital",
+   "value": "Accredited Surgical Hospital, India"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Registered Nurse",
+  "place": "New York, USA"
+ },
+ "cta_treatment": "lap band surgery"
 }

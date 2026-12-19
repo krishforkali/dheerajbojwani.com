@@ -1,28 +1,53 @@
 {
-  "patient": "Miss Noor",
-  "first_name": "Noor",
-  "country": "Malaysia",
-  "pronoun": "her",
-  "treatment": "Cosmetic Surgery",
-  "category": "cosmetic",
-  "h1_em": "Mumbai, India",
-  "hero_lead": "Finding no suitable option at home in Malaysia, Miss Noor travelled first-class to Mumbai under Dr. Dheeraj Bojwani’s guidance for cosmetic surgery—spending under a quarter of European estimates.",
-  "photo_quote": "Noor felt very very comfortable with the hospitality and was simply touched with the kindness and warmth of the Indian medical staff.",
-  "pull_quote": "And she is quite satisfied with her new looks after getting cosmetic surgery from an Indian doctor recommended by Dr. Dheeraj Bojwani.",
-  "own_words": "satisfied with her new looks",
-  "own_words_hl": "new looks",
-  "journey_hl": "Noor’s Mumbai journey",
-  "steps": [
-    {"t": "Looking Beyond Malaysia", "d": "Unable to find a suitable package locally, Miss Noor learned about care via Dheeraj Bojwani Consultants."},
-    {"t": "Surgeon Review in Mumbai", "d": "Dr. Bojwani presented her medical details to top Mumbai cosmetic surgeons and arranged travel."},
-    {"t": "Comfortable First-Class Trip", "d": "She enjoyed first-class flights and family guesthouse lodging for under a quarter of European fees."},
-    {"t": "Cosmetic Surgery in Mumbai", "d": "Hospital staff welcomed her warmly, delivering attentive care in a modern Mumbai facility."},
-    {"t": "Pleased & Referring Friends", "d": "Thrilled with her refined appearance, Noor encourages friends to trust India for surgery."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Value", "value": "Under 25% of European costs"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Miss Noor", "place": "Malaysia"},
-  "cta_treatment": "cosmetic surgery"
+ "patient": "Miss Noor",
+ "first_name": "Noor",
+ "country": "Malaysia",
+ "pronoun": "her",
+ "treatment": "Cosmetic Surgery",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Miss Noor travelled from Malaysia to India for affordable cosmetic surgery unavailable locally. Read her story and discover how our team presented her reports to Mumbai surgeons and arranged comfortable travel and lodging.",
+ "photo_quote": "Noor felt very very comfortable with the hospitality and was simply touched with the kindness and warmth of the Indian medical staff.",
+ "pull_quote": "And she is quite satisfied with her new looks after getting cosmetic surgery from an Indian doctor recommended by Dr. Dheeraj Bojwani.",
+ "own_words": "satisfied with her new looks",
+ "own_words_hl": "new looks",
+ "journey_hl": "Noor’s Mumbai journey",
+ "steps": [
+  {
+   "t": "Looking Beyond Malaysia",
+   "d": "Unable to find a suitable package locally, Miss Noor learned about care via Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Surgeon Review in Mumbai",
+   "d": "Dr. Bojwani presented her medical details to top Mumbai cosmetic surgeons and arranged travel."
+  },
+  {
+   "t": "Comfortable First-Class Trip",
+   "d": "She enjoyed first-class flights and family guesthouse lodging for under a quarter of European fees."
+  },
+  {
+   "t": "Cosmetic Surgery in Mumbai",
+   "d": "Hospital staff welcomed her warmly, delivering attentive care in a modern Mumbai facility."
+  },
+  {
+   "t": "Pleased & Referring Friends",
+   "d": "Thrilled with her refined appearance, Noor encourages friends to trust India for surgery."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Value",
+   "value": "Under 25% of European costs"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Miss Noor",
+  "place": "Malaysia"
+ },
+ "cta_treatment": "cosmetic surgery"
 }

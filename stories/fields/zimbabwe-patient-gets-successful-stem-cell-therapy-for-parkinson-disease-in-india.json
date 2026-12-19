@@ -1,28 +1,53 @@
 {
-  "patient": "Mr. Karanwga",
-  "first_name": "Karanwga",
-  "country": "Zimbabwe",
-  "pronoun": "his",
-  "treatment": "Stem Cell Therapy for Parkinson’s",
-  "category": "neuro",
-  "h1_em": "Treatment in India",
-  "hero_lead": "Suffering tremors, severe L-Dopa side effects, and loss of independence at 50 in Zimbabwe, Mr. Karanwga travelled to India with his son Harun for autologous stem cell therapy with Dr. Dharma Choudhary.",
-  "photo_quote": "When I woke up I saw the faces of Harun and Dr. Dharma. The doctor said that everything had gone exceptionally well",
-  "pull_quote": "It has been 2 years to my surgery and I am living a healthy life without any of the problems that I was facing with PD.",
-  "own_words": "living a healthy life",
-  "own_words_hl": "healthy life",
-  "journey_hl": "Karanwga’s two-year recovery",
-  "steps": [
-    {"t": "Tremors & Drug Side Effects", "d": "At 50, Parkinson’s tremors worsened while L-Dopa brought hallucinations and cognitive side effects."},
-    {"t": "Son’s Research to India", "d": "His son Harun researched autologous stem cell therapy and connected with Dheeraj Bojwani Consultants."},
-    {"t": "Choosing Dr. Dharma Choudhary", "d": "Reviewing seven doctor profiles led Karanwga to select stem cell specialist Dr. Dharma Choudhary."},
-    {"t": "Autologous Stem Cell Procedure", "d": "In India with Harun, Karanwga had his own blood-derived stem cells prepared and transplanted safely."},
-    {"t": "Healthy Two Years Later", "d": "Now two years post-procedure, Karanwga enjoys a healthy, independent life without Parkinson’s hurdles."}
-  ],
-  "glance": [
-    {"label": "Surgeon", "value": "Dr. Dharma Choudhary"},
-    {"label": "Follow-Up", "value": "Healthy 2 years post-op"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mr. Karanwga", "place": "Zimbabwe"},
-  "cta_treatment": "stem cell therapy for Parkinson’s"
+ "patient": "Mr. Karanwga",
+ "first_name": "Karanwga",
+ "country": "Zimbabwe",
+ "pronoun": "his",
+ "treatment": "Stem Cell Therapy for Parkinson’s",
+ "category": "neuro",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Karanwga travelled from Zimbabwe to India for stem cell therapy for Parkinson's disease after worsening tremors and drug side effects. Read his story and discover how our team arranged Dr. Dharma Choudhary's care.",
+ "photo_quote": "When I woke up I saw the faces of Harun and Dr. Dharma. The doctor said that everything had gone exceptionally well",
+ "pull_quote": "It has been 2 years to my surgery and I am living a healthy life without any of the problems that I was facing with PD.",
+ "own_words": "living a healthy life",
+ "own_words_hl": "healthy life",
+ "journey_hl": "Karanwga’s two-year recovery",
+ "steps": [
+  {
+   "t": "Tremors & Drug Side Effects",
+   "d": "At 50, Parkinson’s tremors worsened while L-Dopa brought hallucinations and cognitive side effects."
+  },
+  {
+   "t": "Son’s Research to India",
+   "d": "His son Harun researched autologous stem cell therapy and connected with Dheeraj Bojwani Consultants."
+  },
+  {
+   "t": "Choosing Dr. Dharma Choudhary",
+   "d": "Reviewing seven doctor profiles led Karanwga to select stem cell specialist Dr. Dharma Choudhary."
+  },
+  {
+   "t": "Autologous Stem Cell Procedure",
+   "d": "In India with Harun, Karanwga had his own blood-derived stem cells prepared and transplanted safely."
+  },
+  {
+   "t": "Healthy Two Years Later",
+   "d": "Now two years post-procedure, Karanwga enjoys a healthy, independent life without Parkinson’s hurdles."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Surgeon",
+   "value": "Dr. Dharma Choudhary"
+  },
+  {
+   "label": "Follow-Up",
+   "value": "Healthy 2 years post-op"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mr. Karanwga",
+  "place": "Zimbabwe"
+ },
+ "cta_treatment": "stem cell therapy for Parkinson’s"
 }

@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Daula",
-  "first_name": "Her Son",
-  "country": "Bangladesh",
-  "pronoun": "her",
-  "treatment": "Parotid Gland Tumor Surgery",
-  "category": "cancer",
-  "h1_em": "parotid gland",
-  "hero_lead": "Frightened by her son’s persistent parotid salivary gland tumor in Bangladesh, Mrs. Daula brought him to India for surgery under general anesthesia and saw him resume daily life within days.",
-  "pull_quote": "He resumed most of his normal daily activities within few days after his Parotid salivary gland tumor surgery.",
-  "own_words": "resumed most of his normal daily activities",
-  "own_words_hl": "daily activities",
-  "journey_hl": "her son’s recovery",
-  "steps": [
-    {"t": "Lingering Salivary Tumor", "d": "Prior treatment in Bangladesh failed to resolve her son’s parotid tumor, so his doctor advised surgery."},
-    {"t": "Choosing Dr. Bojwani", "d": "Their local doctor recommended Dr. Dheeraj Bojwani Group, bringing hope amid early fear."},
-    {"t": "Private Room & Warm Staff", "d": "Clean private quarters and smiling nurses and doctors explained every detail before asking."},
-    {"t": "Parotid Gland Tumor Surgery", "d": "Surgeons removed the tumor cleanly under general anesthesia, keeping him under observation for two days."},
-    {"t": "Fast Return to Routine", "d": "Resuming normal activities within days, he had stitches removed at two weeks with full aftercare."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her son"},
-    {"label": "Post-Op Stay", "value": "2 days observation · stitches out in 2 wks"}
-  ],
-  "cta_treatment": "parotid gland tumor surgery"
+ "patient": "Mrs. Daula",
+ "first_name": "Her Son",
+ "country": "Bangladesh",
+ "pronoun": "her",
+ "treatment": "Parotid Gland Tumor Surgery",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Daula brought her son from Bangladesh to India for parotid gland tumor surgery after prior treatment failed. Watch her video and discover how our team arranged private hospital care and attentive support.",
+ "pull_quote": "He resumed most of his normal daily activities within few days after his Parotid salivary gland tumor surgery.",
+ "own_words": "resumed most of his normal daily activities",
+ "own_words_hl": "daily activities",
+ "journey_hl": "her son’s recovery",
+ "steps": [
+  {
+   "t": "Lingering Salivary Tumor",
+   "d": "Prior treatment in Bangladesh failed to resolve her son’s parotid tumor, so his doctor advised surgery."
+  },
+  {
+   "t": "Choosing Dr. Bojwani",
+   "d": "Their local doctor recommended Dr. Dheeraj Bojwani Group, bringing hope amid early fear."
+  },
+  {
+   "t": "Private Room & Warm Staff",
+   "d": "Clean private quarters and smiling nurses and doctors explained every detail before asking."
+  },
+  {
+   "t": "Parotid Gland Tumor Surgery",
+   "d": "Surgeons removed the tumor cleanly under general anesthesia, keeping him under observation for two days."
+  },
+  {
+   "t": "Fast Return to Routine",
+   "d": "Resuming normal activities within days, he had stitches removed at two weeks with full aftercare."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her son"
+  },
+  {
+   "label": "Post-Op Stay",
+   "value": "2 days observation · stitches out in 2 wks"
+  }
+ ],
+ "cta_treatment": "parotid gland tumor surgery"
 }

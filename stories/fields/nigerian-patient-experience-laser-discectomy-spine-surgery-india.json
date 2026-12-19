@@ -1,28 +1,53 @@
 {
-  "patient": "Okonkwo Nnamdi",
-  "first_name": "Okonkwo",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Laser Discectomy Spine Surgery",
-  "category": "spine",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Left immobilized within a week by severe herniated disc pain after a football game, 22-year-old student Okonkwo Nnamdi travelled from Nigeria with his parents for laser discectomy in India.",
-  "photo_quote": "He was treated by the Laser Discectomy Spine Surgery and was mobile just on the next day of the surgery.",
-  "pull_quote": "He stayed in India for only 4 days and is back to all his routine activities without any backpain.",
-  "own_words": "mobile just on the next day",
-  "own_words_hl": "the next day",
-  "journey_hl": "Okonkwo’s 4-day recovery",
-  "steps": [
-    {"t": "Pain After Football", "d": "Minor post-football back pain escalated within a week into severe, disabling herniated disc agony."},
-    {"t": "Seeking Reliable Care", "d": "With limited hospital infrastructure at home, the 22-year-old student turned to Dr. Dheeraj Bojwani."},
-    {"t": "Travelling with Parents", "d": "Accompanied by his parents, Okonkwo travelled from Nigeria to India for specialized spine treatment."},
-    {"t": "Laser Discectomy Spine Care", "d": "Surgeons completed laser discectomy cleanly, and he was up walking on the very next day."},
-    {"t": "Four-Day Recovery", "d": "After just four days in India, he returned to college routines completely free of back pain."}
-  ],
-  "glance": [
-    {"label": "Age & Stay", "value": "22-year-old student · 4 days in India"},
-    {"label": "Mobility", "value": "Walking the next day"}
-  ],
-  "sign": {"closing": "Best Regards and Sincerest Thanks", "name": "Okonkwo Nnamdi", "place": "Nigeria"},
-  "cta_treatment": "laser discectomy spine surgery"
+ "patient": "Okonkwo Nnamdi",
+ "first_name": "Okonkwo",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Laser Discectomy Spine Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Facing severe herniated disc pain and limited local hospitals, Okonkwo Nnamdi travelled from Nigeria to India for laser discectomy spine surgery. Read his story and discover how Dr. Bojwani's guidance aided his four-day recovery.",
+ "photo_quote": "He was treated by the Laser Discectomy Spine Surgery and was mobile just on the next day of the surgery.",
+ "pull_quote": "He stayed in India for only 4 days and is back to all his routine activities without any backpain.",
+ "own_words": "mobile just on the next day",
+ "own_words_hl": "the next day",
+ "journey_hl": "Okonkwo’s 4-day recovery",
+ "steps": [
+  {
+   "t": "Pain After Football",
+   "d": "Minor post-football back pain escalated within a week into severe, disabling herniated disc agony."
+  },
+  {
+   "t": "Seeking Reliable Care",
+   "d": "With limited hospital infrastructure at home, the 22-year-old student turned to Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Travelling with Parents",
+   "d": "Accompanied by his parents, Okonkwo travelled from Nigeria to India for specialized spine treatment."
+  },
+  {
+   "t": "Laser Discectomy Spine Care",
+   "d": "Surgeons completed laser discectomy cleanly, and he was up walking on the very next day."
+  },
+  {
+   "t": "Four-Day Recovery",
+   "d": "After just four days in India, he returned to college routines completely free of back pain."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Age & Stay",
+   "value": "22-year-old student · 4 days in India"
+  },
+  {
+   "label": "Mobility",
+   "value": "Walking the next day"
+  }
+ ],
+ "sign": {
+  "closing": "Best Regards and Sincerest Thanks",
+  "name": "Okonkwo Nnamdi",
+  "place": "Nigeria"
+ },
+ "cta_treatment": "laser discectomy spine surgery"
 }

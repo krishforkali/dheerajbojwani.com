@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. John",
-  "first_name": "John",
-  "country": "USA",
-  "pronoun": "his",
-  "treatment": "Lumbar Discectomy Surgery",
-  "category": "spine",
-  "h1_em": "Surgeons in Mumbai",
-  "hero_lead": "Encouraged by international spine patient stories online, Mr. John travelled from the United States to Mumbai for lumbar microdiscectomy surgery and has lived pain-free since.",
-  "pull_quote": "My Lumbar Discectomy Surgery in India was carried out successfully by a team of experienced spine surgeons and ever since then, I am not experiencing pain at all.",
-  "own_words": "not experiencing pain at all",
-  "own_words_hl": "pain at all",
-  "journey_hl": "John’s Mumbai spine care",
-  "steps": [
-    {"t": "Reading Spine Testimonials", "d": "John found Dheeraj Bojwani Group online and read stories from fellow international spine patients."},
-    {"t": "MRI & X-Ray Review", "d": "Senior spine surgeons reviewed his MRI and X-rays and confirmed lumbar discectomy suited his case."},
-    {"t": "Seamless Travel Planning", "d": "Through emails and phone calls, coordinators organized every detail of his Mumbai trip smoothly."},
-    {"t": "Discectomy in Mumbai", "d": "Surprised by the modern hospital facilities, John underwent successful surgery by seasoned spine surgeons."},
-    {"t": "Living Pain-Free", "d": "Free of back pain ever since, John hopes to visit India again in the future."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Procedure", "value": "Lumbar microdiscectomy"}
-  ],
-  "cta_treatment": "lumbar discectomy surgery"
+ "patient": "Mr. John",
+ "first_name": "John",
+ "country": "USA",
+ "pronoun": "his",
+ "treatment": "Lumbar Discectomy Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Inspired by spine patient reviews, Mr. John travelled from the USA to Mumbai for lumbar discectomy surgery. Watch his video and discover how Dheeraj Bojwani Group reviewed his scans and planned his seamless treatment.",
+ "pull_quote": "My Lumbar Discectomy Surgery in India was carried out successfully by a team of experienced spine surgeons and ever since then, I am not experiencing pain at all.",
+ "own_words": "not experiencing pain at all",
+ "own_words_hl": "pain at all",
+ "journey_hl": "John’s Mumbai spine care",
+ "steps": [
+  {
+   "t": "Reading Spine Testimonials",
+   "d": "John found Dheeraj Bojwani Group online and read stories from fellow international spine patients."
+  },
+  {
+   "t": "MRI & X-Ray Review",
+   "d": "Senior spine surgeons reviewed his MRI and X-rays and confirmed lumbar discectomy suited his case."
+  },
+  {
+   "t": "Seamless Travel Planning",
+   "d": "Through emails and phone calls, coordinators organized every detail of his Mumbai trip smoothly."
+  },
+  {
+   "t": "Discectomy in Mumbai",
+   "d": "Surprised by the modern hospital facilities, John underwent successful surgery by seasoned spine surgeons."
+  },
+  {
+   "t": "Living Pain-Free",
+   "d": "Free of back pain ever since, John hopes to visit India again in the future."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Lumbar microdiscectomy"
+  }
+ ],
+ "cta_treatment": "lumbar discectomy surgery"
 }

@@ -1,44 +1,44 @@
 {
-  "patient": "Mr. Saka",
-  "first_name": "Saka",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Diabetic Foot Surgery",
-  "category": "general",
-  "h1_em": "with best surgeons",
-  "hero_lead": "Mr. Saka from Nigeria learned about high-end Indian hospitals from a friend who had spine surgery before arranging his diabetic foot surgery. Watch his video and read about his care.",
-  "pull_quote": "Flying to India for my treatment was an awesome experience, since I was touched by their professionalism and hospitality.",
-  "own_words": "I was really amazed to see its result",
-  "own_words_hl": "see its result",
-  "journey_hl": "Diabetic Foot Recovery",
-  "steps": [
-    {
-      "t": "Friend’s Spine Story",
-      "d": "A friend who had spine surgery in India told him about our team’s facilities."
-    },
-    {
-      "t": "Polite Phone Guidance",
-      "d": "After researching packages, he called and got city and surgeon options."
-    },
-    {
-      "t": "Hospitality on Arrival",
-      "d": "Flying to India, he was touched by the team’s professionalism and hospitality."
-    },
-    {
-      "t": "Diabetic Foot Surgery",
-      "d": "An experienced surgeon operated at a hospital with modern facilities."
-    },
-    {
-      "t": "Amazed by the Result",
-      "d": "Thrilled with his surgical outcome, he warmly recommends India to others."
-    }
-  ],
-  "glance": [
-    {
-      "label": "Hospital",
-      "value": "A leading surgical hospital in India"
-    }
-  ],
-  "cta_treatment": "Diabetic Foot Surgery",
-  "photo_quote": "The medical staff that treated me had the best surgeon with immense of experience and caliber."
+ "patient": "Mr. Saka",
+ "first_name": "Saka",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Diabetic Foot Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Saka travelled from Nigeria to India for affordable diabetic foot surgery. Read his story and discover how our team arranged city options, top surgeons, and hospitality at a modern hospital.",
+ "pull_quote": "Flying to India for my treatment was an awesome experience, since I was touched by their professionalism and hospitality.",
+ "own_words": "I was really amazed to see its result",
+ "own_words_hl": "see its result",
+ "journey_hl": "Diabetic Foot Recovery",
+ "steps": [
+  {
+   "t": "Friend’s Spine Story",
+   "d": "A friend who had spine surgery in India told him about our team’s facilities."
+  },
+  {
+   "t": "Polite Phone Guidance",
+   "d": "After researching packages, he called and got city and surgeon options."
+  },
+  {
+   "t": "Hospitality on Arrival",
+   "d": "Flying to India, he was touched by the team’s professionalism and hospitality."
+  },
+  {
+   "t": "Diabetic Foot Surgery",
+   "d": "An experienced surgeon operated at a hospital with modern facilities."
+  },
+  {
+   "t": "Amazed by the Result",
+   "d": "Thrilled with his surgical outcome, he warmly recommends India to others."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "A leading surgical hospital in India"
+  }
+ ],
+ "cta_treatment": "Diabetic Foot Surgery",
+ "photo_quote": "The medical staff that treated me had the best surgeon with immense of experience and caliber."
 }

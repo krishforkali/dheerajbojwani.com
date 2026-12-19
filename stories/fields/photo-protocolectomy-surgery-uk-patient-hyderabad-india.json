@@ -1,27 +1,48 @@
 {
-  "patient": "Kelly",
-  "first_name": "Kelly",
-  "country": "UK",
-  "pronoun": "her",
-  "treatment": "Proctocolectomy Surgery",
-  "category": "general",
-  "h1_em": "Hyderabad, India",
-  "hero_lead": "After turning away from steep quotes and busy waitlists elsewhere, Kelly travelled from the UK to Hyderabad under Dr. Dheeraj Bojwani Consultants for proctocolectomy surgery and attentive care.",
-  "photo_quote": "I am satisfied with the results of the surgery as now I am feeling very comfortable",
-  "pull_quote": "here I was treated well by a very caring medical staff.",
-  "own_words": "feeling very comfortable",
-  "own_words_hl": "very comfortable",
-  "journey_hl": "Kelly’s Hyderabad stay",
-  "steps": [
-    {"t": "Long Waits & High Quotes", "d": "Other providers quoted high fees, packed calendars, and vague hospital details during Kelly’s search."},
-    {"t": "Fast Hyderabad Plan", "d": "Dr. Bojwani replied promptly with attractive quotes and forwarded her case to a Hyderabad specialist."},
-    {"t": "Reviewing Surgeon Credentials", "d": "Concerned about qualifications, Kelly reviewed the surgeon’s strong credentials before travelling."},
-    {"t": "Surgery in Hyderabad", "d": "In a modern Hyderabad hospital, caring doctors and a daily patient coordinator supported every step."},
-    {"t": "Comfortable & Satisfied", "d": "Feeling comfortable after surgery, Kelly felt grateful for both the medical team and cost value."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Hyderabad, India"},
-    {"label": "Support", "value": "Dedicated patient coordinator"}
-  ],
-  "cta_treatment": "proctocolectomy surgery"
+ "patient": "Kelly",
+ "first_name": "Kelly",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Proctocolectomy Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Kelly travelled from the UK to Hyderabad for proctocolectomy surgery after facing high costs and long waits elsewhere. Read her story and discover how our team shared surgeon credentials and arranged attentive care.",
+ "photo_quote": "I am satisfied with the results of the surgery as now I am feeling very comfortable",
+ "pull_quote": "here I was treated well by a very caring medical staff.",
+ "own_words": "feeling very comfortable",
+ "own_words_hl": "very comfortable",
+ "journey_hl": "Kelly’s Hyderabad stay",
+ "steps": [
+  {
+   "t": "Long Waits & High Quotes",
+   "d": "Other providers quoted high fees, packed calendars, and vague hospital details during Kelly’s search."
+  },
+  {
+   "t": "Fast Hyderabad Plan",
+   "d": "Dr. Bojwani replied promptly with attractive quotes and forwarded her case to a Hyderabad specialist."
+  },
+  {
+   "t": "Reviewing Surgeon Credentials",
+   "d": "Concerned about qualifications, Kelly reviewed the surgeon’s strong credentials before travelling."
+  },
+  {
+   "t": "Surgery in Hyderabad",
+   "d": "In a modern Hyderabad hospital, caring doctors and a daily patient coordinator supported every step."
+  },
+  {
+   "t": "Comfortable & Satisfied",
+   "d": "Feeling comfortable after surgery, Kelly felt grateful for both the medical team and cost value."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Hyderabad, India"
+  },
+  {
+   "label": "Support",
+   "value": "Dedicated patient coordinator"
+  }
+ ],
+ "cta_treatment": "proctocolectomy surgery"
 }

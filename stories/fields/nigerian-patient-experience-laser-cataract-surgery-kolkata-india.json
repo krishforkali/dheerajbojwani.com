@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Okeke",
-  "first_name": "Okeke",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Laser Cataract Surgery",
-  "category": "eye",
-  "h1_em": "Kolkata India",
-  "hero_lead": "Unable to read price tags or restaurant menus clearly due to cataracts, Mr. Okeke travelled from Nigeria to Kolkata for a 15-minute bladeless laser surgery and read newsprint without glasses six hours later.",
-  "photo_quote": "The Laser cataract surgery procedure is quick and painless.",
-  "pull_quote": "Only six hours after my Laser cataract surgery procedure, I glanced across the work surface and realized that I could actually read the newsprint without my glasses",
-  "own_words": "read the newsprint without my glasses",
-  "own_words_hl": "without my glasses",
-  "journey_hl": "Okeke’s vision restored",
-  "steps": [
-    {"t": "Blurred Vision Daily", "d": "Cataracts stopped Mr. Okeke from reading price tags, instructions, or menus clearly in Nigeria."},
-    {"t": "Eye Doctor’s India Advice", "d": "His local eye specialist confirmed cataract surgery was needed and recommended Kolkata in India."},
-    {"t": "15-Minute Outpatient Laser", "d": "Using numbing drops and laser precision, surgeons treated his eye in 15 minutes with no stitches."},
-    {"t": "Reading Within Six Hours", "d": "Just six hours after the procedure, Okeke looked down and read newsprint cleanly without glasses."},
-    {"t": "Back to Normal Living", "d": "Returning to routine the next day, he praised the holistic hospital staff and Dheeraj Bojwani team."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Kolkata, India"},
-    {"label": "Recovery", "value": "Read newsprint 6 hrs post-op"}
-  ],
-  "cta_treatment": "laser cataract surgery"
+ "patient": "Mr. Okeke",
+ "first_name": "Okeke",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Laser Cataract Surgery",
+ "category": "eye",
+ "h1_em": "Experience in India",
+ "hero_lead": "Unable to read clearly due to cataracts, Mr. Okeke travelled from Nigeria to Kolkata for laser cataract surgery on his doctor's advice. Read his story and discover how Dheeraj Bojwani Group arranged affordable care.",
+ "photo_quote": "The Laser cataract surgery procedure is quick and painless.",
+ "pull_quote": "Only six hours after my Laser cataract surgery procedure, I glanced across the work surface and realized that I could actually read the newsprint without my glasses",
+ "own_words": "read the newsprint without my glasses",
+ "own_words_hl": "without my glasses",
+ "journey_hl": "Okeke’s vision restored",
+ "steps": [
+  {
+   "t": "Blurred Vision Daily",
+   "d": "Cataracts stopped Mr. Okeke from reading price tags, instructions, or menus clearly in Nigeria."
+  },
+  {
+   "t": "Eye Doctor’s India Advice",
+   "d": "His local eye specialist confirmed cataract surgery was needed and recommended Kolkata in India."
+  },
+  {
+   "t": "15-Minute Outpatient Laser",
+   "d": "Using numbing drops and laser precision, surgeons treated his eye in 15 minutes with no stitches."
+  },
+  {
+   "t": "Reading Within Six Hours",
+   "d": "Just six hours after the procedure, Okeke looked down and read newsprint cleanly without glasses."
+  },
+  {
+   "t": "Back to Normal Living",
+   "d": "Returning to routine the next day, he praised the holistic hospital staff and Dheeraj Bojwani team."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Kolkata, India"
+  },
+  {
+   "label": "Recovery",
+   "value": "Read newsprint 6 hrs post-op"
+  }
+ ],
+ "cta_treatment": "laser cataract surgery"
 }

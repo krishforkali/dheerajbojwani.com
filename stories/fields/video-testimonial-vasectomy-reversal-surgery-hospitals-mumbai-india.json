@@ -1,26 +1,47 @@
 {
-  "patient": "Stephen Hines",
-  "first_name": "Stephen",
-  "country": "UK",
-  "pronoun": "his",
-  "treatment": "Vasectomy Reversal Surgery",
-  "category": "fertility",
-  "h1_em": "Mumbai in India",
-  "hero_lead": "Hoping to start a family after an earlier vasectomy, Stephen Hines returned to Dr. Dheeraj Bojwani Consultants with his wife for low-cost vasectomy reversal in Mumbai—and joyfully welcomed a baby.",
-  "pull_quote": "After my Vasectomy reversal surgery at a hospital of Mumbai in India, we were very happy. Now, we have got a kid who is very beautiful!",
-  "own_words": "we have got a kid who is very beautiful",
-  "own_words_hl": "very beautiful",
-  "journey_hl": "Stephen’s Mumbai joy",
-  "steps": [
-    {"t": "Returning Trust", "d": "Having trusted Dheeraj Bojwani earlier, Stephen consulted his wife and called Dr. Bojwani again."},
-    {"t": "Affordable Mumbai Package", "d": "Dr. Bojwani outlined an affordable vasectomy reversal package in Mumbai for the couple."},
-    {"t": "Respectful Hospital Care", "d": "Excited on arrival in Mumbai, Stephen and his wife found attentive respect at every step."},
-    {"t": "US/UK-Trained Fertility Team", "d": "Experienced specialists used modern microsurgical equipment to put Stephen completely at ease."},
-    {"t": "Welcoming a Beautiful Child", "d": "Thrilled with their successful outcome, the couple proudly celebrated their new baby."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Outcome", "value": "Welcomed a healthy child"}
-  ],
-  "cta_treatment": "vasectomy reversal surgery"
+ "patient": "Stephen Hines",
+ "first_name": "Stephen",
+ "country": "UK",
+ "pronoun": "his",
+ "treatment": "Vasectomy Reversal Surgery",
+ "category": "fertility",
+ "h1_em": "Experience in India",
+ "hero_lead": "Stephen Hines travelled from the UK to Mumbai for affordable vasectomy reversal surgery so he and his wife could have a baby. Watch his video and discover how our team coordinated his specialist care.",
+ "pull_quote": "After my Vasectomy reversal surgery at a hospital of Mumbai in India, we were very happy. Now, we have got a kid who is very beautiful!",
+ "own_words": "we have got a kid who is very beautiful",
+ "own_words_hl": "very beautiful",
+ "journey_hl": "Stephen’s Mumbai joy",
+ "steps": [
+  {
+   "t": "Returning Trust",
+   "d": "Having trusted Dheeraj Bojwani earlier, Stephen consulted his wife and called Dr. Bojwani again."
+  },
+  {
+   "t": "Affordable Mumbai Package",
+   "d": "Dr. Bojwani outlined an affordable vasectomy reversal package in Mumbai for the couple."
+  },
+  {
+   "t": "Respectful Hospital Care",
+   "d": "Excited on arrival in Mumbai, Stephen and his wife found attentive respect at every step."
+  },
+  {
+   "t": "US/UK-Trained Fertility Team",
+   "d": "Experienced specialists used modern microsurgical equipment to put Stephen completely at ease."
+  },
+  {
+   "t": "Welcoming a Beautiful Child",
+   "d": "Thrilled with their successful outcome, the couple proudly celebrated their new baby."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Outcome",
+   "value": "Welcomed a healthy child"
+  }
+ ],
+ "cta_treatment": "vasectomy reversal surgery"
 }

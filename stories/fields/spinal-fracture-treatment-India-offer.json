@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Yusuf Wahab",
-  "first_name": "Yusuf",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Spinal Fracture Treatment",
-  "category": "spine",
-  "h1_em": "has to offer?",
-  "hero_lead": "Initially unsure if affordable care meant lower standards, Mr. Yusuf Wahab travelled from Nigeria on a family friend’s advice for spinal fracture surgery and found western-grade hospitals in India.",
-  "pull_quote": "The doctors, nurses, physicians and the entire hospital staff were very friendly and compassionate.",
-  "own_words": "very friendly and compassionate",
-  "own_words_hl": "and compassionate",
-  "journey_hl": "Yusuf’s spine recovery",
-  "steps": [
-    {"t": "Friend’s Recommendation", "d": "A family friend introduced Yusuf to Dheeraj Bojwani Group after he learned about medical care in India."},
-    {"t": "Senior Spine Panel Review", "d": "Responsive coordinators followed up steadily and had senior spine surgeons review his medical reports."},
-    {"t": "Choosing Hospital & Surgeon", "d": "Armed with a clear shortlist of top hospitals and spine doctors, Yusuf completed travel plans smoothly."},
-    {"t": "Spinal Fracture Surgery", "d": "Surprised by western-standard equipment, he underwent skilled fracture care in a spotless hospital."},
-    {"t": "Compassionate Care", "d": "With friendly nurses and zero regrets, Yusuf encourages global patients to trust care in India."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Spine Surgery Hospital, India"},
-    {"label": "Condition", "value": "Spinal fracture treatment"}
-  ],
-  "cta_treatment": "spinal fracture treatment"
+ "patient": "Mr. Yusuf Wahab",
+ "first_name": "Yusuf",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Spinal Fracture Treatment",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Yusuf Wahab travelled from Nigeria to India seeking affordable, high-standard spinal fracture treatment. Watch his video and discover how our team reviewed his reports with senior surgeons, shortlisted hospitals, and arranged travel.",
+ "pull_quote": "The doctors, nurses, physicians and the entire hospital staff were very friendly and compassionate.",
+ "own_words": "very friendly and compassionate",
+ "own_words_hl": "and compassionate",
+ "journey_hl": "Yusuf’s spine recovery",
+ "steps": [
+  {
+   "t": "Friend’s Recommendation",
+   "d": "A family friend introduced Yusuf to Dheeraj Bojwani Group after he learned about medical care in India."
+  },
+  {
+   "t": "Senior Spine Panel Review",
+   "d": "Responsive coordinators followed up steadily and had senior spine surgeons review his medical reports."
+  },
+  {
+   "t": "Choosing Hospital & Surgeon",
+   "d": "Armed with a clear shortlist of top hospitals and spine doctors, Yusuf completed travel plans smoothly."
+  },
+  {
+   "t": "Spinal Fracture Surgery",
+   "d": "Surprised by western-standard equipment, he underwent skilled fracture care in a spotless hospital."
+  },
+  {
+   "t": "Compassionate Care",
+   "d": "With friendly nurses and zero regrets, Yusuf encourages global patients to trust care in India."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Spine Surgery Hospital, India"
+  },
+  {
+   "label": "Condition",
+   "value": "Spinal fracture treatment"
+  }
+ ],
+ "cta_treatment": "spinal fracture treatment"
 }

@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Jessica",
-  "first_name": "Jessica",
-  "country": "USA",
-  "pronoun": "her",
-  "treatment": "Full Body Liposuction",
-  "category": "cosmetic",
-  "h1_em": "Mumbai in India",
-  "hero_lead": "Turned off by high US fees and over a month of appointment delays, Ms. Jessica flew from the USA to Mumbai for combined tummy, thigh, and breast liposuction and praised every staff member.",
-  "pull_quote": "Everyone at the cosmetic surgery hospital of Mumbai right receptionist to the surgeon in the medical staff performed his or her duties in a very thorough, professional and caring manner.",
-  "own_words": "thorough, professional and caring manner",
-  "own_words_hl": "caring manner",
-  "journey_hl": "Jessica’s Mumbai care",
-  "steps": [
-    {"t": "Searching After a Busy Year", "d": "Domestic US providers proved too costly and slow, with wait times stretching past a month."},
-    {"t": "Prompt Reply from Dr. Bojwani", "d": "Impressed by detailed information online, Jessica emailed and was moved by Dr. Bojwani’s kindness."},
-    {"t": "Coordinated Mumbai Trip", "d": "Thorough phone calls and swift emails gave Jessica complete confidence to fly to Mumbai."},
-    {"t": "Multi-Area Liposuction", "d": "At a Mumbai cosmetic hospital, surgeons completed tummy, thigh, and breast liposuction smoothly."},
-    {"t": "Hospital-Wide Warmth", "d": "From receptionist to surgeon, attentive staff delivered unique care she calls unforgettable."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Areas Treated", "value": "Tummy, thighs & breasts"}
-  ],
-  "cta_treatment": "full body liposuction"
+ "patient": "Ms. Jessica",
+ "first_name": "Jessica",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Full Body Liposuction",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ms. Jessica travelled from the USA to Mumbai for full body liposuction after facing high domestic costs and long waits. Watch her video and discover how Dr. Bojwani's team arranged her unforgettable care.",
+ "pull_quote": "Everyone at the cosmetic surgery hospital of Mumbai right receptionist to the surgeon in the medical staff performed his or her duties in a very thorough, professional and caring manner.",
+ "own_words": "thorough, professional and caring manner",
+ "own_words_hl": "caring manner",
+ "journey_hl": "Jessica’s Mumbai care",
+ "steps": [
+  {
+   "t": "Searching After a Busy Year",
+   "d": "Domestic US providers proved too costly and slow, with wait times stretching past a month."
+  },
+  {
+   "t": "Prompt Reply from Dr. Bojwani",
+   "d": "Impressed by detailed information online, Jessica emailed and was moved by Dr. Bojwani’s kindness."
+  },
+  {
+   "t": "Coordinated Mumbai Trip",
+   "d": "Thorough phone calls and swift emails gave Jessica complete confidence to fly to Mumbai."
+  },
+  {
+   "t": "Multi-Area Liposuction",
+   "d": "At a Mumbai cosmetic hospital, surgeons completed tummy, thigh, and breast liposuction smoothly."
+  },
+  {
+   "t": "Hospital-Wide Warmth",
+   "d": "From receptionist to surgeon, attentive staff delivered unique care she calls unforgettable."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Areas Treated",
+   "value": "Tummy, thighs & breasts"
+  }
+ ],
+ "cta_treatment": "full body liposuction"
 }

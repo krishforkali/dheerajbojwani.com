@@ -1,27 +1,48 @@
 {
-  "patient": "Mrs. Silverline",
-  "first_name": "Her Husband",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Morbid Obesity Treatment",
-  "category": "obesity",
-  "h1_em": "Nagpur, India",
-  "hero_lead": "Weighing 350 pounds with high blood pressure, sleep apnea, and pre-diabetes, Mrs. Silverline’s husband travelled from Nigeria to Nagpur for laparoscopic bypass surgery and a healthy new start.",
-  "photo_quote": "During my husband’s Morbid obesity treatment in Nagpur, I found everyone professional and skilled.",
-  "pull_quote": "This new lease of his life is amazing, and there is not a day when I take it for granted.",
-  "own_words": "This new lease of his life is amazing",
-  "own_words_hl": "is amazing",
-  "journey_hl": "his Nagpur transformation",
-  "steps": [
-    {"t": "Health Declining at 350 lbs", "d": "Severe obesity caused breathlessness, dizziness, high blood pressure, GERD, sleep apnea, and isolation."},
-    {"t": "Searching Beyond Diets", "d": "After diets and exercise failed, Mrs. Silverline contacted Dheeraj Bojwani Group about Nagpur packages."},
-    {"t": "Confirming Nagpur Care", "d": "Detailed discussions and strong hospital facilities convinced the couple to proceed in Nagpur."},
-    {"t": "Laparoscopic Bypass", "d": "Skilled surgeons performed laparoscopic gastric bypass, followed by a 3-to-4-day hospital stay."},
-    {"t": "Playing with the Children", "d": "Now reading food labels carefully, her husband plays with their kids without dizziness or breathlessness."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her husband"},
-    {"label": "City", "value": "Nagpur, India"}
-  ],
-  "cta_treatment": "morbid obesity treatment"
+ "patient": "Mrs. Silverline",
+ "first_name": "Her Husband",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Morbid Obesity Treatment",
+ "category": "obesity",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mrs. Silverline travelled from Nigeria to Nagpur for her husband's morbid obesity treatment after diets failed and his health worsened. Read her story and discover how coordinators arranged skilled laparoscopic surgery and care.",
+ "photo_quote": "During my husband’s Morbid obesity treatment in Nagpur, I found everyone professional and skilled.",
+ "pull_quote": "This new lease of his life is amazing, and there is not a day when I take it for granted.",
+ "own_words": "This new lease of his life is amazing",
+ "own_words_hl": "is amazing",
+ "journey_hl": "his Nagpur transformation",
+ "steps": [
+  {
+   "t": "Health Declining at 350 lbs",
+   "d": "Severe obesity caused breathlessness, dizziness, high blood pressure, GERD, sleep apnea, and isolation."
+  },
+  {
+   "t": "Searching Beyond Diets",
+   "d": "After diets and exercise failed, Mrs. Silverline contacted Dheeraj Bojwani Group about Nagpur packages."
+  },
+  {
+   "t": "Confirming Nagpur Care",
+   "d": "Detailed discussions and strong hospital facilities convinced the couple to proceed in Nagpur."
+  },
+  {
+   "t": "Laparoscopic Bypass",
+   "d": "Skilled surgeons performed laparoscopic gastric bypass, followed by a 3-to-4-day hospital stay."
+  },
+  {
+   "t": "Playing with the Children",
+   "d": "Now reading food labels carefully, her husband plays with their kids without dizziness or breathlessness."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her husband"
+  },
+  {
+   "label": "City",
+   "value": "Nagpur, India"
+  }
+ ],
+ "cta_treatment": "morbid obesity treatment"
 }

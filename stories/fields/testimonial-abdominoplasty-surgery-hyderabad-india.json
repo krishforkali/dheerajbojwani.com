@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Meshelle",
-  "first_name": "Meshelle",
-  "country": "USA",
-  "pronoun": "her",
-  "treatment": "Abdominoplasty (Tummy Tuck)",
-  "category": "cosmetic",
-  "h1_em": "Hyderabad in India",
-  "hero_lead": "Unable to use US insurance or find an affordable domestic option over two years of searching, Ms. Meshelle travelled from the USA to Hyderabad for abdominoplasty with Dr. Dheeraj Bojwani Health Consultants.",
-  "pull_quote": "I am very happy with the post surgery results of my abdominoplasty surgery in India.",
-  "own_words": "best medical facilities and treatment",
-  "own_words_hl": "and treatment",
-  "journey_hl": "Meshelle’s Hyderabad stay",
-  "steps": [
-    {"t": "Two Years of Searching", "d": "Lacking insurance coverage for tummy tuck surgery in the USA, Meshelle searched two years for options."},
-    {"t": "Connecting with Dr. Bojwani", "d": "Reaching out from the US brought prompt support and a reasonably priced package in Hyderabad."},
-    {"t": "Coordinated Care Plan", "d": "Consultants arranged hospital admission and surgical care smoothly through every preparation step."},
-    {"t": "Abdominoplasty in Hyderabad", "d": "She received attentive cosmetic surgery at an accredited facility focused on patient comfort."},
-    {"t": "Happy with Post-Op Results", "d": "Delighted by her surgical outcome and team professionalism, Meshelle thanked everyone involved."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Hyderabad, India"},
-    {"label": "Procedure", "value": "Abdominoplasty (tummy tuck)"}
-  ],
-  "cta_treatment": "abdominoplasty surgery"
+ "patient": "Ms. Meshelle",
+ "first_name": "Meshelle",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Abdominoplasty (Tummy Tuck)",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ms. Meshelle travelled from the USA to India for affordable abdominoplasty surgery after lacking US insurance coverage. Watch her video and discover how our team supported her and arranged top Hyderabad care.",
+ "pull_quote": "I am very happy with the post surgery results of my abdominoplasty surgery in India.",
+ "own_words": "best medical facilities and treatment",
+ "own_words_hl": "and treatment",
+ "journey_hl": "Meshelle’s Hyderabad stay",
+ "steps": [
+  {
+   "t": "Two Years of Searching",
+   "d": "Lacking insurance coverage for tummy tuck surgery in the USA, Meshelle searched two years for options."
+  },
+  {
+   "t": "Connecting with Dr. Bojwani",
+   "d": "Reaching out from the US brought prompt support and a reasonably priced package in Hyderabad."
+  },
+  {
+   "t": "Coordinated Care Plan",
+   "d": "Consultants arranged hospital admission and surgical care smoothly through every preparation step."
+  },
+  {
+   "t": "Abdominoplasty in Hyderabad",
+   "d": "She received attentive cosmetic surgery at an accredited facility focused on patient comfort."
+  },
+  {
+   "t": "Happy with Post-Op Results",
+   "d": "Delighted by her surgical outcome and team professionalism, Meshelle thanked everyone involved."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Hyderabad, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Abdominoplasty (tummy tuck)"
+  }
+ ],
+ "cta_treatment": "abdominoplasty surgery"
 }

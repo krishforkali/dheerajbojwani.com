@@ -1,28 +1,53 @@
 {
-  "patient": "A UK Patient",
-  "first_name": "A UK Patient",
-  "country": "UK",
-  "pronoun": "her",
-  "treatment": "Liposuction & Dental Care",
-  "category": "obesity",
-  "h1_em": "Surgery in India",
-  "hero_lead": "After giving up on getting her consultant in the UK to approve care, a UK patient turned to Dr. Dheeraj Bojwani for affordable liposuction and dental work, enjoying a two-week stay with time in Goa.",
-  "photo_quote": "The services have raised my expectations of how medical treatment should be.",
-  "pull_quote": "What amazed me was the costs that I got here for my surgery",
-  "own_words": "made my liposuction treatment successful",
-  "own_words_hl": "treatment successful",
-  "journey_hl": "her two-week India stay",
-  "steps": [
-    {"t": "Hitting Dead Ends in UK", "d": "Unable to persuade her UK consultant to approve treatment, she had nearly lost hope."},
-    {"t": "Discovering Dr. Bojwani", "d": "Preliminary talks impressed her with Dr. Dheeraj Bojwani’s thorough knowledge of doctors and hospitals."},
-    {"t": "Amazed by Transparent Costs", "d": "Clear, affordable treatment costs convinced her to travel from the UK to India."},
-    {"t": "Liposuction & Dental Care", "d": "Attentive clinical teams delivered both successful liposuction treatment and dental care."},
-    {"t": "Two Weeks & A Goa Visit", "d": "After visiting Goa during her two-week stay, she returned to the UK with a bright new smile."}
-  ],
-  "glance": [
-    {"label": "Duration", "value": "2-week stay · visited Goa"},
-    {"label": "Hospital", "value": "Cosmetic & Dental Center, India"}
-  ],
-  "sign": {"closing": "Thank You", "name": "A UK Patient", "place": "UK"},
-  "cta_treatment": "weight loss & liposuction surgery"
+ "patient": "A UK Patient",
+ "first_name": "A UK Patient",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Liposuction & Dental Care",
+ "category": "obesity",
+ "h1_em": "Experience in India",
+ "hero_lead": "A UK patient travelled to India for affordable liposuction and dental care after her UK consultant declined approval. Read her story and discover how Dr. Bojwani's team guided her consultations and two-week stay.",
+ "photo_quote": "The services have raised my expectations of how medical treatment should be.",
+ "pull_quote": "What amazed me was the costs that I got here for my surgery",
+ "own_words": "made my liposuction treatment successful",
+ "own_words_hl": "treatment successful",
+ "journey_hl": "her two-week India stay",
+ "steps": [
+  {
+   "t": "Hitting Dead Ends in UK",
+   "d": "Unable to persuade her UK consultant to approve treatment, she had nearly lost hope."
+  },
+  {
+   "t": "Discovering Dr. Bojwani",
+   "d": "Preliminary talks impressed her with Dr. Dheeraj Bojwani’s thorough knowledge of doctors and hospitals."
+  },
+  {
+   "t": "Amazed by Transparent Costs",
+   "d": "Clear, affordable treatment costs convinced her to travel from the UK to India."
+  },
+  {
+   "t": "Liposuction & Dental Care",
+   "d": "Attentive clinical teams delivered both successful liposuction treatment and dental care."
+  },
+  {
+   "t": "Two Weeks & A Goa Visit",
+   "d": "After visiting Goa during her two-week stay, she returned to the UK with a bright new smile."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Duration",
+   "value": "2-week stay · visited Goa"
+  },
+  {
+   "label": "Hospital",
+   "value": "Cosmetic & Dental Center, India"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "A UK Patient",
+  "place": "UK"
+ },
+ "cta_treatment": "weight loss & liposuction surgery"
 }

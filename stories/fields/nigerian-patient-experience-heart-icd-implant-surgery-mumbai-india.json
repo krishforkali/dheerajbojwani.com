@@ -1,28 +1,53 @@
 {
-  "patient": "Raymond",
-  "first_name": "His Mother",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Heart ICD Implant Surgery",
-  "category": "heart",
-  "h1_em": "Mumbai, India",
-  "hero_lead": "When his mother suffered chest pain from cardiac arrhythmia with no treatment available in Nigeria, Raymond brought her to Mumbai for a 25-minute ICD implant that restored her active routine.",
-  "photo_quote": "Now I am happy to see my mom is leading a healthy lifestyle and doing normal activities.",
-  "pull_quote": "Cardiac Hospital in Mumbai where the surgery was performed was the best that I can say.",
-  "own_words": "leading a healthy lifestyle",
-  "own_words_hl": "healthy lifestyle",
-  "journey_hl": "his mother’s Mumbai care",
-  "steps": [
-    {"t": "Arrhythmia with No Local Care", "d": "Chest pains revealed cardiac arrhythmia, and Nigerian doctors advised flying to India for an ICD."},
-    {"t": "Booking a Mumbai Cardiologist", "d": "Raymond contacted Dheeraj Bojwani Group, who scheduled an appointment with a senior Mumbai specialist."},
-    {"t": "Diagnostic Heart Workup", "d": "Cardiac tests in Mumbai confirmed that an implantable cardioverter defibrillator was needed next day."},
-    {"t": "25-Minute ICD Implant", "d": "Surgeons placed the leads and pulse generator under the collarbone and tested the device safely."},
-    {"t": "Healthy Everyday Living", "d": "After two monitored days in hospital, his mother returned to Nigeria enjoying normal daily activities."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for his mother"},
-    {"label": "City", "value": "Mumbai, India"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Raymond", "place": "Nigeria"},
-  "cta_treatment": "heart ICD implant surgery"
+ "patient": "Raymond",
+ "first_name": "His Mother",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Heart ICD Implant Surgery",
+ "category": "heart",
+ "h1_em": "Experience in India",
+ "hero_lead": "With no arrhythmia care in Nigeria, Raymond took his mother to Mumbai for heart ICD implant surgery. Read his story and discover how Dheeraj Bojwani Group booked a senior cardiologist and smooth procedure.",
+ "photo_quote": "Now I am happy to see my mom is leading a healthy lifestyle and doing normal activities.",
+ "pull_quote": "Cardiac Hospital in Mumbai where the surgery was performed was the best that I can say.",
+ "own_words": "leading a healthy lifestyle",
+ "own_words_hl": "healthy lifestyle",
+ "journey_hl": "his mother’s Mumbai care",
+ "steps": [
+  {
+   "t": "Arrhythmia with No Local Care",
+   "d": "Chest pains revealed cardiac arrhythmia, and Nigerian doctors advised flying to India for an ICD."
+  },
+  {
+   "t": "Booking a Mumbai Cardiologist",
+   "d": "Raymond contacted Dheeraj Bojwani Group, who scheduled an appointment with a senior Mumbai specialist."
+  },
+  {
+   "t": "Diagnostic Heart Workup",
+   "d": "Cardiac tests in Mumbai confirmed that an implantable cardioverter defibrillator was needed next day."
+  },
+  {
+   "t": "25-Minute ICD Implant",
+   "d": "Surgeons placed the leads and pulse generator under the collarbone and tested the device safely."
+  },
+  {
+   "t": "Healthy Everyday Living",
+   "d": "After two monitored days in hospital, his mother returned to Nigeria enjoying normal daily activities."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for his mother"
+  },
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Raymond",
+  "place": "Nigeria"
+ },
+ "cta_treatment": "heart ICD implant surgery"
 }

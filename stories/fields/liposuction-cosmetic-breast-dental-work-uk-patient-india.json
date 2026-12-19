@@ -1,27 +1,48 @@
 {
-  "patient": "Emma",
-  "first_name": "Emma",
-  "country": "UK",
-  "pronoun": "her",
-  "treatment": "Cosmetic Liposuction & Dental Work",
-  "category": "cosmetic",
-  "h1_em": "Patient in India",
-  "hero_lead": "After searching across Europe without finding a reasonable option, Emma travelled from the UK to India for comprehensive cosmetic liposuction and dental implant work.",
-  "photo_quote": "After my surgeries were over I was happy with the results.",
-  "pull_quote": "Overall the experience with Dr. Dheeraj Bojwani Consultants was awesome and I enjoyed my Trip",
-  "own_words": "the results",
-  "own_words_hl": "results",
-  "journey_hl": "Emma’s India journey",
-  "steps": [
-    {"t": "Searching Across Europe", "d": "Emma researched cosmetic and dental options across Europe before reading about medical tourism in India."},
-    {"t": "Comparing Quotes Online", "d": "She contacted Dheeraj Bojwani Consultants and received fast replies and reasonable cost details."},
-    {"t": "Phone Consultations", "d": "After reviewing past patient stories, she held detailed calls with Dr. Bojwani about her procedures."},
-    {"t": "Cosmetic & Dental Surgery", "d": "Both her cosmetic surgeries and dental implant work were completed at a well-equipped hospital."},
-    {"t": "Happy with Results", "d": "Pleased with the outcome and reasonable charges, Emma thoroughly enjoyed her trip to India."}
-  ],
-  "glance": [
-    {"label": "Procedures", "value": "Liposuction & dental implants"},
-    {"label": "Hospital", "value": "Leading Hospital, India"}
-  ],
-  "cta_treatment": "cosmetic and dental surgery"
+ "patient": "Emma",
+ "first_name": "Emma",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Cosmetic Liposuction & Dental Work",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Emma travelled from the UK to India for affordable cosmetic liposuction and dental work after searching across Europe. Read her story and discover how our team provided fast replies and hospital coordination.",
+ "photo_quote": "After my surgeries were over I was happy with the results.",
+ "pull_quote": "Overall the experience with Dr. Dheeraj Bojwani Consultants was awesome and I enjoyed my Trip",
+ "own_words": "the results",
+ "own_words_hl": "results",
+ "journey_hl": "Emma’s India journey",
+ "steps": [
+  {
+   "t": "Searching Across Europe",
+   "d": "Emma researched cosmetic and dental options across Europe before reading about medical tourism in India."
+  },
+  {
+   "t": "Comparing Quotes Online",
+   "d": "She contacted Dheeraj Bojwani Consultants and received fast replies and reasonable cost details."
+  },
+  {
+   "t": "Phone Consultations",
+   "d": "After reviewing past patient stories, she held detailed calls with Dr. Bojwani about her procedures."
+  },
+  {
+   "t": "Cosmetic & Dental Surgery",
+   "d": "Both her cosmetic surgeries and dental implant work were completed at a well-equipped hospital."
+  },
+  {
+   "t": "Happy with Results",
+   "d": "Pleased with the outcome and reasonable charges, Emma thoroughly enjoyed her trip to India."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedures",
+   "value": "Liposuction & dental implants"
+  },
+  {
+   "label": "Hospital",
+   "value": "Leading Hospital, India"
+  }
+ ],
+ "cta_treatment": "cosmetic and dental surgery"
 }

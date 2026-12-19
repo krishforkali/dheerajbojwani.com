@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Nweke",
-  "first_name": "Nweke",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Mitral Valve Repair Surgery",
-  "category": "heart",
-  "h1_em": "world class quality",
-  "hero_lead": "Diagnosed with mitral valve prolapse and lacking surgical options locally in Nigeria, Mrs. Nweke travelled to India with her son for mitral valve repair and regained her strength.",
-  "pull_quote": "as the days passed following my Mitral Valve repair surgery in India, I started feeling great and was ready to go.",
-  "own_words": "I started feeling great",
-  "own_words_hl": "feeling great",
-  "journey_hl": "Nweke’s heart recovery",
-  "steps": [
-    {"t": "Fatigue & Valve Diagnosis", "d": "Shortness of breath and fatigue led doctors in Nigeria to diagnose mitral valve prolapse."},
-    {"t": "Son’s Global Search", "d": "Finding no local repair option, her son searched abroad and selected Dr. Dheeraj Bojwani Group."},
-    {"t": "Report Review & Planning", "d": "Indian cardiac experts reviewed her records and explained the repair plan before mother and son flew in."},
-    {"t": "Precision Valve Repair", "d": "Her friendly cardiac surgeon eased her nerves and repaired the valve leaflets with his experienced team."},
-    {"t": "Regaining Strength Daily", "d": "Though early recovery took patience, each passing day brought strength until she was ready to go home."}
-  ],
-  "glance": [
-    {"label": "Companion", "value": "Travelled with her son"},
-    {"label": "Procedure", "value": "Posterior & anterior leaflet repair"}
-  ],
-  "cta_treatment": "mitral valve repair surgery"
+ "patient": "Mrs. Nweke",
+ "first_name": "Nweke",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Mitral Valve Repair Surgery",
+ "category": "heart",
+ "h1_em": "Experience in India",
+ "hero_lead": "Facing mitral valve prolapse with no repair option in Nigeria, Mrs. Nweke travelled to India for mitral valve repair surgery. Watch her video and discover how Dheeraj Bojwani Group reviewed her reports and arranged cardiac care.",
+ "pull_quote": "as the days passed following my Mitral Valve repair surgery in India, I started feeling great and was ready to go.",
+ "own_words": "I started feeling great",
+ "own_words_hl": "feeling great",
+ "journey_hl": "Nweke’s heart recovery",
+ "steps": [
+  {
+   "t": "Fatigue & Valve Diagnosis",
+   "d": "Shortness of breath and fatigue led doctors in Nigeria to diagnose mitral valve prolapse."
+  },
+  {
+   "t": "Son’s Global Search",
+   "d": "Finding no local repair option, her son searched abroad and selected Dr. Dheeraj Bojwani Group."
+  },
+  {
+   "t": "Report Review & Planning",
+   "d": "Indian cardiac experts reviewed her records and explained the repair plan before mother and son flew in."
+  },
+  {
+   "t": "Precision Valve Repair",
+   "d": "Her friendly cardiac surgeon eased her nerves and repaired the valve leaflets with his experienced team."
+  },
+  {
+   "t": "Regaining Strength Daily",
+   "d": "Though early recovery took patience, each passing day brought strength until she was ready to go home."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Companion",
+   "value": "Travelled with her son"
+  },
+  {
+   "label": "Procedure",
+   "value": "Posterior & anterior leaflet repair"
+  }
+ ],
+ "cta_treatment": "mitral valve repair surgery"
 }

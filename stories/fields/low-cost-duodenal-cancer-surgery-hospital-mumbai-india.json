@@ -1,28 +1,53 @@
 {
-  "patient": "Abby",
-  "first_name": "Abby",
-  "country": "Germany",
-  "pronoun": "her",
-  "treatment": "Duodenal Cancer Surgery",
-  "category": "cancer",
-  "h1_em": "Mumbai, India",
-  "hero_lead": "Faced with urgent duodenal cancer surgery she could not afford in Germany, Abby travelled to Mumbai for prompt oncology care and was doing well six weeks after her operation.",
-  "photo_quote": "The hospital that Dr. Bojwani referred me was one of the best for cancer recovery.",
-  "pull_quote": "I am now ok after 6 weeks of my operation and I am very pleased with my results",
-  "own_words": "The surgeon was fantastic and very kind",
-  "own_words_hl": "very kind",
-  "journey_hl": "Abby’s Mumbai recovery",
-  "steps": [
-    {"t": "Duodenal Cancer Diagnosis", "d": "Persistent abdominal and back pain led to a diagnosis of duodenum cancer needing prompt surgery."},
-    {"t": "Seeking Affordable Care", "d": "Surgery in Germany was beyond her reach, so Abby looked abroad and found Dr. Dheeraj Bojwani."},
-    {"t": "Reassurance from Mumbai", "d": "Dr. Bojwani answered all her questions, and doctors reassured her that timely care brings recovery."},
-    {"t": "Cancer Surgery in Mumbai", "d": "At a leading cancer hospital, a kind surgeon and dedicated staff operated safely and smoothly."},
-    {"t": "Well at Six Weeks", "d": "Welcomed from day one, Abby recovered well within six weeks and felt deeply pleased with her outcome."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Recovery", "value": "Doing well 6 weeks post-op"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Abby", "place": "Germany"},
-  "cta_treatment": "duodenal cancer surgery"
+ "patient": "Abby",
+ "first_name": "Abby",
+ "country": "Germany",
+ "pronoun": "his",
+ "treatment": "Duodenal Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "Diagnosed with duodenum cancer and facing unaffordable local costs, Mr. Abby travelled from Germany to Mumbai for duodenal cancer surgery. Read his story and discover how our team welcomed him and arranged specialist care.",
+ "photo_quote": "The hospital that Dr. Bojwani referred me was one of the best for cancer recovery.",
+ "pull_quote": "I am now ok after 6 weeks of my operation and I am very pleased with my results",
+ "own_words": "The surgeon was fantastic and very kind",
+ "own_words_hl": "very kind",
+ "journey_hl": "Abby’s Mumbai recovery",
+ "steps": [
+  {
+   "t": "Duodenal Cancer Diagnosis",
+   "d": "Persistent abdominal and back pain led to a diagnosis of duodenum cancer needing prompt surgery."
+  },
+  {
+   "t": "Seeking Affordable Care",
+   "d": "Surgery in Germany was beyond her reach, so Abby looked abroad and found Dr. Dheeraj Bojwani."
+  },
+  {
+   "t": "Reassurance from Mumbai",
+   "d": "Dr. Bojwani answered all her questions, and doctors reassured her that timely care brings recovery."
+  },
+  {
+   "t": "Cancer Surgery in Mumbai",
+   "d": "At a leading cancer hospital, a kind surgeon and dedicated staff operated safely and smoothly."
+  },
+  {
+   "t": "Well at Six Weeks",
+   "d": "Welcomed from day one, Abby recovered well within six weeks and felt deeply pleased with her outcome."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Recovery",
+   "value": "Doing well 6 weeks post-op"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Abby",
+  "place": "Germany"
+ },
+ "cta_treatment": "duodenal cancer surgery"
 }

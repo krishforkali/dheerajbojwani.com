@@ -1,26 +1,47 @@
 {
-  "patient": "Mrs. Innocent",
-  "first_name": "Her Husband",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Radical Prostatectomy Surgery",
-  "category": "cancer",
-  "h1_em": "India at Goa",
-  "hero_lead": "Stunned after a urologist diagnosed her husband with prostate cancer in Nigeria, Mrs. Innocent brought him to Goa for radical prostatectomy and watched him recover just as swiftly as promised.",
-  "pull_quote": "It was hard to believe that the recovery would proceed as quickly as the surgeon described, but now my husband is a living proof of it.",
-  "own_words": "my husband is a living proof of it",
-  "own_words_hl": "living proof of it",
-  "journey_hl": "his Goa recovery",
-  "steps": [
-    {"t": "Devastating News", "d": "A check-up call revealed prostate cancer, leaving Mrs. Innocent numb until a surgeon explained surgery cures it."},
-    {"t": "Comparing Costs Together", "d": "Reviewing clear procedure details and costs across countries, the couple chose Goa, India."},
-    {"t": "Personal Supportive Welcome", "d": "Consultants and staff delivered thoughtful, personal support from their first contact through admission."},
-    {"t": "Radical Prostatectomy in Goa", "d": "Goa’s surgical team performed the prostatectomy cleanly at a pocket-friendly package cost."},
-    {"t": "Faster-Than-Expected Recovery", "d": "Healing rapidly as the surgeon predicted, her husband became living proof of the smooth care."}
-  ],
-  "glance": [
-    {"label": "Patient’s Relative", "value": "Treatment was for her husband"},
-    {"label": "City", "value": "Goa, India"}
-  ],
-  "cta_treatment": "radical prostatectomy"
+ "patient": "Mrs. Innocent",
+ "first_name": "Her Husband",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Radical Prostatectomy Surgery",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "After a devastating prostate cancer diagnosis, Mrs. Innocent travelled with her husband from Nigeria to Goa for affordable radical prostatectomy surgery. Watch her video and discover how our consultants supported every step.",
+ "pull_quote": "It was hard to believe that the recovery would proceed as quickly as the surgeon described, but now my husband is a living proof of it.",
+ "own_words": "my husband is a living proof of it",
+ "own_words_hl": "living proof of it",
+ "journey_hl": "his Goa recovery",
+ "steps": [
+  {
+   "t": "Devastating News",
+   "d": "A check-up call revealed prostate cancer, leaving Mrs. Innocent numb until a surgeon explained surgery cures it."
+  },
+  {
+   "t": "Comparing Costs Together",
+   "d": "Reviewing clear procedure details and costs across countries, the couple chose Goa, India."
+  },
+  {
+   "t": "Personal Supportive Welcome",
+   "d": "Consultants and staff delivered thoughtful, personal support from their first contact through admission."
+  },
+  {
+   "t": "Radical Prostatectomy in Goa",
+   "d": "Goa’s surgical team performed the prostatectomy cleanly at a pocket-friendly package cost."
+  },
+  {
+   "t": "Faster-Than-Expected Recovery",
+   "d": "Healing rapidly as the surgeon predicted, her husband became living proof of the smooth care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Patient’s Relative",
+   "value": "Treatment was for her husband"
+  },
+  {
+   "label": "City",
+   "value": "Goa, India"
+  }
+ ],
+ "cta_treatment": "radical prostatectomy"
 }

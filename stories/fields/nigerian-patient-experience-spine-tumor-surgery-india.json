@@ -1,27 +1,48 @@
 {
-  "patient": "Namutebi",
-  "first_name": "Namutebi",
-  "country": "Nigeria",
-  "pronoun": "their",
-  "treatment": "Spine Tumor Surgery",
-  "category": "spine",
-  "h1_em": "Surgery in India",
-  "hero_lead": "After two unsuccessful surgeries in Nigeria and a three-week stay in China that ended in refusal, Namutebi turned to India for spinal tumor surgery and returned pain-free to normal life.",
-  "photo_quote": "Now after my spine tumor surgery in India I am surprised that I am back to my original life.",
-  "pull_quote": "Now I do not experience any kind of pain and problem in doing anything.",
-  "own_words": "back to my original life",
-  "own_words_hl": "original life",
-  "journey_hl": "Namutebi’s India breakthrough",
-  "steps": [
-    {"t": "Years of Tumor Recurrence", "d": "Two surgeries in Nigeria failed to halt Namutebi’s spine tumor, leaving daily tasks painful."},
-    {"t": "Turned Away in China", "d": "After waiting three weeks in China, surgeons declined to operate, while western fees stayed unaffordable."},
-    {"t": "Neighbour’s Hope", "d": "A neighbour recommended Dr. Dheeraj Bojwani, who replied quickly with an affordable quote and invite."},
-    {"t": "Spine Tumor Fusion Surgery", "d": "Dr. Bojwani visited personally at the hospital, where caring teams performed the spine surgery."},
-    {"t": "Pain-Free Normal Life", "d": "Surprised to regain pain-free movement, Namutebi returned home able to handle every task again."}
-  ],
-  "glance": [
-    {"label": "Procedure", "value": "Spine tumor & fusion surgery"},
-    {"label": "Visit", "value": "Personal hospital check-in by Dr. Bojwani"}
-  ],
-  "cta_treatment": "spine tumor surgery"
+ "patient": "Namutebi",
+ "first_name": "Namutebi",
+ "country": "Nigeria",
+ "pronoun": "their",
+ "treatment": "Spine Tumor Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Namutebi travelled from Nigeria to India for spine tumor surgery after failed treatments and refusals abroad. Read their story and discover how our team arranged affordable care and personal hospital support.",
+ "photo_quote": "Now after my spine tumor surgery in India I am surprised that I am back to my original life.",
+ "pull_quote": "Now I do not experience any kind of pain and problem in doing anything.",
+ "own_words": "back to my original life",
+ "own_words_hl": "original life",
+ "journey_hl": "Namutebi’s India breakthrough",
+ "steps": [
+  {
+   "t": "Years of Tumor Recurrence",
+   "d": "Two surgeries in Nigeria failed to halt Namutebi’s spine tumor, leaving daily tasks painful."
+  },
+  {
+   "t": "Turned Away in China",
+   "d": "After waiting three weeks in China, surgeons declined to operate, while western fees stayed unaffordable."
+  },
+  {
+   "t": "Neighbour’s Hope",
+   "d": "A neighbour recommended Dr. Dheeraj Bojwani, who replied quickly with an affordable quote and invite."
+  },
+  {
+   "t": "Spine Tumor Fusion Surgery",
+   "d": "Dr. Bojwani visited personally at the hospital, where caring teams performed the spine surgery."
+  },
+  {
+   "t": "Pain-Free Normal Life",
+   "d": "Surprised to regain pain-free movement, Namutebi returned home able to handle every task again."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Spine tumor & fusion surgery"
+  },
+  {
+   "label": "Visit",
+   "value": "Personal hospital check-in by Dr. Bojwani"
+  }
+ ],
+ "cta_treatment": "spine tumor surgery"
 }

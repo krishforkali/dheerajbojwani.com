@@ -1,26 +1,47 @@
 {
-  "patient": "Ms. Bettina Peters",
-  "first_name": "Bettina",
-  "country": "Belgium",
-  "pronoun": "her",
-  "treatment": "Smile Makeover & Dental Implants",
-  "category": "dental",
-  "h1_em": "beautiful smile...",
-  "hero_lead": "Working as a front-office executive in Belgium where welcoming guests lacked confidence over her teeth, Ms. Bettina Peters avoided steep European fees with a swift smile makeover in India.",
-  "pull_quote": "Your meticulous work has made a significant impact on not only my smile, but my confidence as well.",
-  "own_words": "My experience of smile makeover in India was awesome",
-  "own_words_hl": "was awesome",
-  "journey_hl": "Bettina’s smile makeover",
-  "steps": [
-    {"t": "Front-Office Confidence Goal", "d": "As a front-office executive welcoming company guests, Bettina wanted a confident, healthy smile."},
-    {"t": "Costly Quotes in Belgium", "d": "Local dental quotes in Belgium cost a fortune, leading her to Dr. Dheeraj Bojwani’s website."},
-    {"t": "Arranged in a Blink", "d": "Once she reached out, everything for her dental implants and cosmetic work was arranged quickly."},
-    {"t": "Meticulous Dental Care", "d": "Clinicians turned an anxious dental visit into a warm, comfortable experience focused on detail."},
-    {"t": "Radiant Smile & Return Trust", "d": "Delighted with her confident new smile, she plans to return to India for all future dental care."}
-  ],
-  "glance": [
-    {"label": "Profession", "value": "Front-office executive, Belgium"},
-    {"label": "Procedure", "value": "Dental implants & cosmetics"}
-  ],
-  "cta_treatment": "smile makeover"
+ "patient": "Ms. Bettina Peters",
+ "first_name": "Bettina",
+ "country": "Belgium",
+ "pronoun": "her",
+ "treatment": "Smile Makeover & Dental Implants",
+ "category": "dental",
+ "h1_em": "Experience in India",
+ "hero_lead": "Deterred by costly dental quotes in Belgium, front-office executive Ms. Bettina Peters travelled to India for a smile makeover. Watch her video and discover how Dr. Dheeraj Bojwani arranged fast, comfortable care.",
+ "pull_quote": "Your meticulous work has made a significant impact on not only my smile, but my confidence as well.",
+ "own_words": "My experience of smile makeover in India was awesome",
+ "own_words_hl": "was awesome",
+ "journey_hl": "Bettina’s smile makeover",
+ "steps": [
+  {
+   "t": "Front-Office Confidence Goal",
+   "d": "As a front-office executive welcoming company guests, Bettina wanted a confident, healthy smile."
+  },
+  {
+   "t": "Costly Quotes in Belgium",
+   "d": "Local dental quotes in Belgium cost a fortune, leading her to Dr. Dheeraj Bojwani’s website."
+  },
+  {
+   "t": "Arranged in a Blink",
+   "d": "Once she reached out, everything for her dental implants and cosmetic work was arranged quickly."
+  },
+  {
+   "t": "Meticulous Dental Care",
+   "d": "Clinicians turned an anxious dental visit into a warm, comfortable experience focused on detail."
+  },
+  {
+   "t": "Radiant Smile & Return Trust",
+   "d": "Delighted with her confident new smile, she plans to return to India for all future dental care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Profession",
+   "value": "Front-office executive, Belgium"
+  },
+  {
+   "label": "Procedure",
+   "value": "Dental implants & cosmetics"
+  }
+ ],
+ "cta_treatment": "smile makeover"
 }

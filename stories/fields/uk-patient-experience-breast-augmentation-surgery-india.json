@@ -1,27 +1,48 @@
 {
-  "patient": "Linda Tucker",
-  "first_name": "Linda",
-  "country": "UK",
-  "pronoun": "her",
-  "treatment": "Revision Breast Augmentation & Lift",
-  "category": "cosmetic",
-  "h1_em": "Surgery in India",
-  "hero_lead": "When an 11-year-old saline implant leaked with severe rippling after childbirth, Linda Tucker flew from the UK to India for specialist secondary breast revision, bilateral lift, and dental implants.",
-  "photo_quote": "My breasts are so soft and look very natural now. I am amazed at the difference.",
-  "pull_quote": "Traveling to India was the best decision I made. It was worth every mile",
-  "own_words": "soft and look very natural now",
-  "own_words_hl": "very natural now",
-  "journey_hl": "Linda’s revision care",
-  "steps": [
-    {"t": "Leaking 11-Year-Old Implant", "d": "Rippling, stretched skin after two children, and a leaking saline implant spurred Linda to seek revision."},
-    {"t": "Finding Revision Specialists", "d": "Unlike clinics doing routine implants, Dr. Bojwani’s team specialized in complex secondary cases."},
-    {"t": "Personal Sizing Appointments", "d": "Doctors spent unhurried time helping Linda choose implant size before removing scars and placing silicone."},
-    {"t": "Attentive Hotel Follow-Up", "d": "When evening nausea struck at her hotel, Dr. Bojwani phoned in a prescription immediately."},
-    {"t": "Natural Results & Dental Care", "d": "Amazed by how soft and natural she looked, Linda added dental implants before flying home happy."}
-  ],
-  "glance": [
-    {"label": "Procedure", "value": "Secondary implant revision & lift"},
-    {"label": "Bonus Care", "value": "Added dental implants"}
-  ],
-  "cta_treatment": "revision breast augmentation"
+ "patient": "Linda Tucker",
+ "first_name": "Linda",
+ "country": "UK",
+ "pronoun": "her",
+ "treatment": "Revision Breast Augmentation & Lift",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Linda Tucker travelled from the UK to India for revision breast augmentation and lift surgery after a leaking saline implant. Read her story and discover how Dr. Bojwani's team supported her consultations and recovery.",
+ "photo_quote": "My breasts are so soft and look very natural now. I am amazed at the difference.",
+ "pull_quote": "Traveling to India was the best decision I made. It was worth every mile",
+ "own_words": "soft and look very natural now",
+ "own_words_hl": "very natural now",
+ "journey_hl": "Linda’s revision care",
+ "steps": [
+  {
+   "t": "Leaking 11-Year-Old Implant",
+   "d": "Rippling, stretched skin after two children, and a leaking saline implant spurred Linda to seek revision."
+  },
+  {
+   "t": "Finding Revision Specialists",
+   "d": "Unlike clinics doing routine implants, Dr. Bojwani’s team specialized in complex secondary cases."
+  },
+  {
+   "t": "Personal Sizing Appointments",
+   "d": "Doctors spent unhurried time helping Linda choose implant size before removing scars and placing silicone."
+  },
+  {
+   "t": "Attentive Hotel Follow-Up",
+   "d": "When evening nausea struck at her hotel, Dr. Bojwani phoned in a prescription immediately."
+  },
+  {
+   "t": "Natural Results & Dental Care",
+   "d": "Amazed by how soft and natural she looked, Linda added dental implants before flying home happy."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Secondary implant revision & lift"
+  },
+  {
+   "label": "Bonus Care",
+   "value": "Added dental implants"
+  }
+ ],
+ "cta_treatment": "revision breast augmentation"
 }

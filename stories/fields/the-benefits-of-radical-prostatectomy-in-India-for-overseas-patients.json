@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Sidney",
-  "first_name": "Sidney",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Laparoscopic Radical Prostatectomy",
-  "category": "cancer",
-  "h1_em": "overseas patients",
-  "hero_lead": "Drawn by thorough online surgical details and attentive planning, Mr. Sidney travelled from Nigeria to India for laparoscopic radical prostatectomy and credited his care team with giving him his life back.",
-  "pull_quote": "What impressed me was their hospitality, they are truly professionals.",
-  "own_words": "getting my life back",
-  "own_words_hl": "life back",
-  "journey_hl": "Sidney’s India stay",
-  "steps": [
-    {"t": "Exploring Prostatectomy Care", "d": "Browsing options online brought Mr. Sidney to Dheeraj Bojwani Group’s prostatectomy overview."},
-    {"t": "Tailored Treatment Proposals", "d": "After discussing his case, the team proposed practical packages matching what he needed."},
-    {"t": "Spotless Hospital Arrival", "d": "Clean hospital rooms, courteous staff, and smooth travel setup welcomed him in India."},
-    {"t": "Laparoscopic Prostatectomy", "d": "An experienced surgeon performed the radical prostatectomy professionally and gently."},
-    {"t": "Grateful Recommendation", "d": "Feeling he got his life back, Sidney enjoys recommending India to friends and relatives."}
-  ],
-  "glance": [
-    {"label": "Procedure", "value": "Laparoscopic radical prostatectomy"},
-    {"label": "Hospital", "value": "Cancer Surgery Center, India"}
-  ],
-  "cta_treatment": "radical prostatectomy"
+ "patient": "Mr. Sidney",
+ "first_name": "Sidney",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Laparoscopic Radical Prostatectomy",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Sidney travelled from Nigeria to India for a radical prostatectomy after exploring overseas care options. Watch his video and discover how our team proposed tailored plans and coordinated his smooth hospital stay.",
+ "pull_quote": "What impressed me was their hospitality, they are truly professionals.",
+ "own_words": "getting my life back",
+ "own_words_hl": "life back",
+ "journey_hl": "Sidney’s India stay",
+ "steps": [
+  {
+   "t": "Exploring Prostatectomy Care",
+   "d": "Browsing options online brought Mr. Sidney to Dheeraj Bojwani Group’s prostatectomy overview."
+  },
+  {
+   "t": "Tailored Treatment Proposals",
+   "d": "After discussing his case, the team proposed practical packages matching what he needed."
+  },
+  {
+   "t": "Spotless Hospital Arrival",
+   "d": "Clean hospital rooms, courteous staff, and smooth travel setup welcomed him in India."
+  },
+  {
+   "t": "Laparoscopic Prostatectomy",
+   "d": "An experienced surgeon performed the radical prostatectomy professionally and gently."
+  },
+  {
+   "t": "Grateful Recommendation",
+   "d": "Feeling he got his life back, Sidney enjoys recommending India to friends and relatives."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Procedure",
+   "value": "Laparoscopic radical prostatectomy"
+  },
+  {
+   "label": "Hospital",
+   "value": "Cancer Surgery Center, India"
+  }
+ ],
+ "cta_treatment": "radical prostatectomy"
 }

@@ -1,26 +1,47 @@
 {
-  "patient": "Master Paul",
-  "first_name": "Wale",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Pediatric Bladder Obstruction Surgery",
-  "category": "urology",
-  "h1_em": "Delhi are certified",
-  "hero_lead": "When young Wale needed specialized pediatric urology care in Nigeria, his family turned to certified pediatric urinary surgeons in Delhi for a successful bladder obstruction procedure.",
-  "pull_quote": "The surgery done by pediatric urinary surgeons of Delhi India was awesome and 100% successful.",
-  "own_words": "awesome and 100% successful",
-  "own_words_hl": "100% successful",
-  "journey_hl": "Wale’s Delhi care",
-  "steps": [
-    {"t": "Researching Pediatric Urology", "d": "The family found clear surgical guidance on Dr. Dheeraj Bojwani’s website for young Wale."},
-    {"t": "Coordinating Delhi Care", "d": "Coordinators planned travel and introduced them to certified pediatric urinary surgeons in Delhi."},
-    {"t": "Attentive Listening", "d": "Doctors and hospital staff stayed open to suggestions and attentive to every pediatric need."},
-    {"t": "Bladder Obstruction Surgery", "d": "Delhi’s pediatric urinary surgical team carried out the bladder obstruction procedure cleanly."},
-    {"t": "Life-Changing Outcome", "d": "The family called the 100% successful surgery life changing and praised the caring hospital team."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Delhi, India"},
-    {"label": "Procedure", "value": "Bladder obstruction surgery"}
-  ],
-  "cta_treatment": "pediatric urology surgery"
+ "patient": "Master Paul",
+ "first_name": "Wale",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Pediatric Bladder Obstruction Surgery",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Master Paul brought his son from Nigeria to Delhi for pediatric bladder obstruction surgery after researching online. Watch his video and discover how our team coordinated certified pediatric surgeons and attentive hospital care.",
+ "pull_quote": "The surgery done by pediatric urinary surgeons of Delhi India was awesome and 100% successful.",
+ "own_words": "awesome and 100% successful",
+ "own_words_hl": "100% successful",
+ "journey_hl": "Wale’s Delhi care",
+ "steps": [
+  {
+   "t": "Researching Pediatric Urology",
+   "d": "The family found clear surgical guidance on Dr. Dheeraj Bojwani’s website for young Wale."
+  },
+  {
+   "t": "Coordinating Delhi Care",
+   "d": "Coordinators planned travel and introduced them to certified pediatric urinary surgeons in Delhi."
+  },
+  {
+   "t": "Attentive Listening",
+   "d": "Doctors and hospital staff stayed open to suggestions and attentive to every pediatric need."
+  },
+  {
+   "t": "Bladder Obstruction Surgery",
+   "d": "Delhi’s pediatric urinary surgical team carried out the bladder obstruction procedure cleanly."
+  },
+  {
+   "t": "Life-Changing Outcome",
+   "d": "The family called the 100% successful surgery life changing and praised the caring hospital team."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Delhi, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Bladder obstruction surgery"
+  }
+ ],
+ "cta_treatment": "pediatric urology surgery"
 }

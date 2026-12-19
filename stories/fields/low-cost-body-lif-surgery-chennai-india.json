@@ -1,28 +1,53 @@
 {
-  "patient": "Mrs. Lou Anne",
-  "first_name": "Lou Anne",
-  "country": "USA",
-  "pronoun": "her",
-  "treatment": "Body Lift Surgery",
-  "category": "cosmetic",
-  "h1_em": "Chennai, India",
-  "hero_lead": "Trusted by a relative who had spine surgery in India, Mrs. Lou Anne travelled from the USA to Chennai for an affordable body lift that restored her mobility and energy.",
-  "photo_quote": "I am so active and lively than before as I have undergone my Body Lift Surgery in Chennai India.",
-  "pull_quote": "I am feeling so comfortable and am able to do most of my work by myself.",
-  "own_words": "I am so active and lively",
-  "own_words_hl": "active and lively",
-  "journey_hl": "Lou Anne’s transformation",
-  "steps": [
-    {"t": "Limited by Pain & Weight", "d": "Knee pain and excess weight left Lou Anne unable to walk far or handle daily chores comfortably."},
-    {"t": "Shocking Local Fees", "d": "US doctors quoted steep fees, prompting her to ask a relative who had spine surgery in India."},
-    {"t": "Reassured by Costs", "d": "She contacted Dheeraj Bojwani Consultants and found their fees and total travel expenses far lower."},
-    {"t": "Body Lift in Chennai", "d": "Lou Anne flew to Chennai and received attentive cosmetic surgical care from the medical team."},
-    {"t": "Active & Independent", "d": "Overjoyed with her outcome, she feels comfortable, lively, and able to manage most work herself."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Chennai, India"},
-    {"label": "Hospital", "value": "Cosmetic Surgery Center, Chennai"}
-  ],
-  "sign": {"closing": "Thank You", "name": "Mrs. Lou Anne", "place": "USA"},
-  "cta_treatment": "body lift surgery"
+ "patient": "Mrs. Lou Anne",
+ "first_name": "Lou Anne",
+ "country": "USA",
+ "pronoun": "her",
+ "treatment": "Body Lift Surgery",
+ "category": "cosmetic",
+ "h1_em": "Experience in India",
+ "hero_lead": "Facing steep US fees, knee pain, and limited mobility, Mrs. Lou Anne travelled to Chennai for affordable body lift surgery. Read her story and discover how our team coordinated her travel and attentive care.",
+ "photo_quote": "I am so active and lively than before as I have undergone my Body Lift Surgery in Chennai India.",
+ "pull_quote": "I am feeling so comfortable and am able to do most of my work by myself.",
+ "own_words": "I am so active and lively",
+ "own_words_hl": "active and lively",
+ "journey_hl": "Lou Anne’s transformation",
+ "steps": [
+  {
+   "t": "Limited by Pain & Weight",
+   "d": "Knee pain and excess weight left Lou Anne unable to walk far or handle daily chores comfortably."
+  },
+  {
+   "t": "Shocking Local Fees",
+   "d": "US doctors quoted steep fees, prompting her to ask a relative who had spine surgery in India."
+  },
+  {
+   "t": "Reassured by Costs",
+   "d": "She contacted Dheeraj Bojwani Consultants and found their fees and total travel expenses far lower."
+  },
+  {
+   "t": "Body Lift in Chennai",
+   "d": "Lou Anne flew to Chennai and received attentive cosmetic surgical care from the medical team."
+  },
+  {
+   "t": "Active & Independent",
+   "d": "Overjoyed with her outcome, she feels comfortable, lively, and able to manage most work herself."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Chennai, India"
+  },
+  {
+   "label": "Hospital",
+   "value": "Cosmetic Surgery Center, Chennai"
+  }
+ ],
+ "sign": {
+  "closing": "Thank You",
+  "name": "Mrs. Lou Anne",
+  "place": "USA"
+ },
+ "cta_treatment": "body lift surgery"
 }

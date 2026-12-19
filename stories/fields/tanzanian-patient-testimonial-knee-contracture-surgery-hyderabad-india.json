@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Biccolimana",
-  "first_name": "Biccolimana",
-  "country": "Tanzania",
-  "pronoun": "his",
-  "treatment": "Knee Contracture Surgery",
-  "category": "joint",
-  "h1_em": "Hyderabad, India",
-  "hero_lead": "Left in persistent knee pain after a motorbike crash plaster failed to resolve soft-tissue contraction, Mr. Biccolimana travelled from Tanzania to Hyderabad within four days and found a lasting cure.",
-  "photo_quote": "In India I enjoyed a fine quality of healthcare I am now cured from the knee contraction disorder",
-  "pull_quote": "I really think that the Indian doctor who operated on me was really brilliant and a real medical pioneer.",
-  "own_words": "really happy with my sound health",
-  "own_words_hl": "sound health",
-  "journey_hl": "Biccolimana’s Hyderabad care",
-  "steps": [
-    {"t": "Pain After Motorbike Crash", "d": "Following a motorbike injury, bandaging and plaster in Tanzania left Mr. Biccolimana in lingering pain."},
-    {"t": "Relative’s Advice", "d": "Tired of costly, ineffective local visits, he learned about Dr. Dheeraj Bojwani from a relative."},
-    {"t": "Appointment in Four Days", "d": "Dr. Bojwani fixed a Hyderabad consultation in four days and faxed full travel and lodging details."},
-    {"t": "Diagnosing Knee Contracture", "d": "Doctors identified contracted knee tissue and performed corrective surgery after easing his worries."},
-    {"t": "Cured & Healthy Again", "d": "Freed from long-running knee pain, Biccolimana returned to Tanzania in sound health."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Hyderabad, India"},
-    {"label": "Scheduling", "value": "Doctor booked within 4 days"}
-  ],
-  "cta_treatment": "knee contracture surgery"
+ "patient": "Mr. Biccolimana",
+ "first_name": "Biccolimana",
+ "country": "Tanzania",
+ "pronoun": "his",
+ "treatment": "Knee Contracture Surgery",
+ "category": "joint",
+ "h1_em": "Experience in India",
+ "hero_lead": "Mr. Biccolimana travelled from Tanzania to India for knee contracture surgery after ineffective local treatment left him in pain. Read his story and discover how our team booked his Hyderabad specialist within four days.",
+ "photo_quote": "In India I enjoyed a fine quality of healthcare I am now cured from the knee contraction disorder",
+ "pull_quote": "I really think that the Indian doctor who operated on me was really brilliant and a real medical pioneer.",
+ "own_words": "really happy with my sound health",
+ "own_words_hl": "sound health",
+ "journey_hl": "Biccolimana’s Hyderabad care",
+ "steps": [
+  {
+   "t": "Pain After Motorbike Crash",
+   "d": "Following a motorbike injury, bandaging and plaster in Tanzania left Mr. Biccolimana in lingering pain."
+  },
+  {
+   "t": "Relative’s Advice",
+   "d": "Tired of costly, ineffective local visits, he learned about Dr. Dheeraj Bojwani from a relative."
+  },
+  {
+   "t": "Appointment in Four Days",
+   "d": "Dr. Bojwani fixed a Hyderabad consultation in four days and faxed full travel and lodging details."
+  },
+  {
+   "t": "Diagnosing Knee Contracture",
+   "d": "Doctors identified contracted knee tissue and performed corrective surgery after easing his worries."
+  },
+  {
+   "t": "Cured & Healthy Again",
+   "d": "Freed from long-running knee pain, Biccolimana returned to Tanzania in sound health."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Hyderabad, India"
+  },
+  {
+   "label": "Scheduling",
+   "value": "Doctor booked within 4 days"
+  }
+ ],
+ "cta_treatment": "knee contracture surgery"
 }

@@ -1,27 +1,48 @@
 {
-  "patient": "Mr. Taban",
-  "first_name": "Taban",
-  "country": "Uganda",
-  "pronoun": "his",
-  "treatment": "Holmium Laser Treatment",
-  "category": "urology",
-  "h1_em": "Bangalore, India",
-  "hero_lead": "Diagnosed with prostate cancer and lacking specialized care in his Ugandan hometown, Mr. Taban travelled to Bangalore for minimally invasive holmium laser treatment and resumed daily life within a week.",
-  "photo_quote": "With Holmium Laser treatment, I experienced minimal pain after the operation and had to spend pretty less time as compared with other treatments in the hospital.",
-  "pull_quote": "I soon was able to resume my normal activities within a week.",
-  "own_words": "resume my normal activities within a week",
-  "own_words_hl": "within a week",
-  "journey_hl": "Taban’s Bangalore care",
-  "steps": [
-    {"t": "Prostate Cancer Diagnosis", "d": "Local doctors diagnosed prostate cancer and advised holmium laser care unavailable in Taban’s town."},
-    {"t": "Discussing Reports Online", "d": "He contacted Dheeraj Bojwani Group, shared his reports, and learned how holmium laser works."},
-    {"t": "Visa & Stay Arranged", "d": "Convinced by clear explanations, he flew to Bangalore with visa and lodging smoothly arranged."},
-    {"t": "Minimally Invasive Laser", "d": "Treatment began right away, and the laser procedure left him with minimal post-op pain."},
-    {"t": "Back to Routine in a Week", "d": "Spending little time in hospital, Taban resumed normal activities within seven days."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Bangalore, India"},
-    {"label": "Recovery", "value": "Active within 1 week"}
-  ],
-  "cta_treatment": "holmium laser treatment"
+ "patient": "Mr. Taban",
+ "first_name": "Taban",
+ "country": "Uganda",
+ "pronoun": "his",
+ "treatment": "Holmium Laser Treatment",
+ "category": "urology",
+ "h1_em": "Experience in India",
+ "hero_lead": "Lacking local prostate cancer centres, Mr. Taban travelled from Uganda to Bangalore for minimally invasive holmium laser treatment. Read his story and discover how our team reviewed his reports and organized his stay.",
+ "photo_quote": "With Holmium Laser treatment, I experienced minimal pain after the operation and had to spend pretty less time as compared with other treatments in the hospital.",
+ "pull_quote": "I soon was able to resume my normal activities within a week.",
+ "own_words": "resume my normal activities within a week",
+ "own_words_hl": "within a week",
+ "journey_hl": "Taban’s Bangalore care",
+ "steps": [
+  {
+   "t": "Prostate Cancer Diagnosis",
+   "d": "Local doctors diagnosed prostate cancer and advised holmium laser care unavailable in Taban’s town."
+  },
+  {
+   "t": "Discussing Reports Online",
+   "d": "He contacted Dheeraj Bojwani Group, shared his reports, and learned how holmium laser works."
+  },
+  {
+   "t": "Visa & Stay Arranged",
+   "d": "Convinced by clear explanations, he flew to Bangalore with visa and lodging smoothly arranged."
+  },
+  {
+   "t": "Minimally Invasive Laser",
+   "d": "Treatment began right away, and the laser procedure left him with minimal post-op pain."
+  },
+  {
+   "t": "Back to Routine in a Week",
+   "d": "Spending little time in hospital, Taban resumed normal activities within seven days."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Bangalore, India"
+  },
+  {
+   "label": "Recovery",
+   "value": "Active within 1 week"
+  }
+ ],
+ "cta_treatment": "holmium laser treatment"
 }

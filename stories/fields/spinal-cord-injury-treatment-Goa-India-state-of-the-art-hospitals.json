@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. Sylvain",
-  "first_name": "Sylvain",
-  "country": "Canada",
-  "pronoun": "his",
-  "treatment": "Laser Spine Surgery",
-  "category": "spine",
-  "h1_em": "the art hospitals",
-  "hero_lead": "Injured in a car accident that left him with back pain and muscle spasms, Mr. Sylvain travelled from Canada to Goa for laser spine surgery paired with a peaceful recuperative stay.",
-  "pull_quote": "The hospital where I got my Spinal cord Injury treatment in Goa, India was state of the art.",
-  "own_words": "excellent medical facilities",
-  "own_words_hl": "medical facilities",
-  "journey_hl": "Sylvain’s Goa recovery",
-  "steps": [
-    {"t": "Car Accident Injury", "d": "A car accident left Sylvain battling spinal cord injury symptoms, back pain, and muscle spasms."},
-    {"t": "Newspaper Ad & Friend’s Tip", "d": "Told about Indian hospitals by a friend, he spotted Dheeraj Bojwani Group in a newspaper and called."},
-    {"t": "Senior Spine Panel Review", "d": "After emailing his reports, a panel of senior spine surgeons proposed top specialists across India."},
-    {"t": "Choosing Goa Hospitals", "d": "Wanting modern surgical facilities alongside a calm recovery holiday, Sylvain picked Goa."},
-    {"t": "Grateful for Goa Spine Team", "d": "Treated in a well-equipped Goa hospital, Sylvain praised the spine surgeons for their skilled care."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Goa, India"},
-    {"label": "Procedure", "value": "Laser spine surgery"}
-  ],
-  "cta_treatment": "spinal cord injury treatment"
+ "patient": "Mr. Sylvain",
+ "first_name": "Sylvain",
+ "country": "Canada",
+ "pronoun": "his",
+ "treatment": "Laser Spine Surgery",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Suffering back pain and spasms after a car accident, Mr. Sylvain travelled from Canada to Goa for affordable spinal cord injury treatment. Watch his video and discover how our spine panel guided his care.",
+ "pull_quote": "The hospital where I got my Spinal cord Injury treatment in Goa, India was state of the art.",
+ "own_words": "excellent medical facilities",
+ "own_words_hl": "medical facilities",
+ "journey_hl": "Sylvain’s Goa recovery",
+ "steps": [
+  {
+   "t": "Car Accident Injury",
+   "d": "A car accident left Sylvain battling spinal cord injury symptoms, back pain, and muscle spasms."
+  },
+  {
+   "t": "Newspaper Ad & Friend’s Tip",
+   "d": "Told about Indian hospitals by a friend, he spotted Dheeraj Bojwani Group in a newspaper and called."
+  },
+  {
+   "t": "Senior Spine Panel Review",
+   "d": "After emailing his reports, a panel of senior spine surgeons proposed top specialists across India."
+  },
+  {
+   "t": "Choosing Goa Hospitals",
+   "d": "Wanting modern surgical facilities alongside a calm recovery holiday, Sylvain picked Goa."
+  },
+  {
+   "t": "Grateful for Goa Spine Team",
+   "d": "Treated in a well-equipped Goa hospital, Sylvain praised the spine surgeons for their skilled care."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Laser spine surgery"
+  }
+ ],
+ "cta_treatment": "spinal cord injury treatment"
 }

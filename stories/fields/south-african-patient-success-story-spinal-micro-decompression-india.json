@@ -1,27 +1,48 @@
 {
-  "patient": "Mubashira Hussein",
-  "first_name": "Mubashira",
-  "country": "South Africa",
-  "pronoun": "her",
-  "treatment": "Spinal Micro Decompression",
-  "category": "spine",
-  "h1_em": "Decompression in India",
-  "hero_lead": "Left reliant on painkillers and unable to walk or play with her grandchildren by spinal stenosis in South Africa, 62-year-old Mubashira Hussein stood up pain-free after micro decompression at Medanta Hospital.",
-  "photo_quote": "For the first time in years, she stood up without pain",
-  "pull_quote": "Back in South Africa, Mubashira is now completely pain-free",
-  "own_words": "stood up without pain",
-  "own_words_hl": "without pain",
-  "journey_hl": "Mubashira’s Gurgaon recovery",
-  "steps": [
-    {"t": "Living on Painkillers at 62", "d": "Spinal stenosis with nerve compression crippled Mubashira’s mobility despite temporary South African care."},
-    {"t": "Video Consult Within 24 Hours", "d": "Within 24 hours of her enquiry, a coordinator reviewed her scans and set a video consult."},
-    {"t": "Admission at Medanta Gurgaon", "d": "With visas and translation sorted, Dr. Vineesh Mathur recommended minimally invasive micro decompression."},
-    {"t": "Standing Up Without Pain", "d": "Two days after arrival, a sub-two-hour procedure succeeded—letting her stand pain-free for the first time in years."},
-    {"t": "Rehab, India Gate & Home", "d": "Following two weeks of physiotherapy and sightseeing, she enjoys gardening and grandkids pain-free."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Medanta Hospital, Gurgaon"},
-    {"label": "Surgeon", "value": "Dr. Vineesh Mathur · 4.9/5"}
-  ],
-  "cta_treatment": "spinal micro decompression"
+ "patient": "Mubashira Hussein",
+ "first_name": "Mubashira",
+ "country": "South Africa",
+ "pronoun": "her",
+ "treatment": "Spinal Micro Decompression",
+ "category": "spine",
+ "h1_em": "Experience in India",
+ "hero_lead": "Debilitated by spinal stenosis and relying on painkillers, Mubashira Hussein travelled from South Africa to Gurgaon for spinal micro decompression. Read her story and discover how our team arranged fast consults, visas, and care.",
+ "photo_quote": "For the first time in years, she stood up without pain",
+ "pull_quote": "Back in South Africa, Mubashira is now completely pain-free",
+ "own_words": "stood up without pain",
+ "own_words_hl": "without pain",
+ "journey_hl": "Mubashira’s Gurgaon recovery",
+ "steps": [
+  {
+   "t": "Living on Painkillers at 62",
+   "d": "Spinal stenosis with nerve compression crippled Mubashira’s mobility despite temporary South African care."
+  },
+  {
+   "t": "Video Consult Within 24 Hours",
+   "d": "Within 24 hours of her enquiry, a coordinator reviewed her scans and set a video consult."
+  },
+  {
+   "t": "Admission at Medanta Gurgaon",
+   "d": "With visas and translation sorted, Dr. Vineesh Mathur recommended minimally invasive micro decompression."
+  },
+  {
+   "t": "Standing Up Without Pain",
+   "d": "Two days after arrival, a sub-two-hour procedure succeeded—letting her stand pain-free for the first time in years."
+  },
+  {
+   "t": "Rehab, India Gate & Home",
+   "d": "Following two weeks of physiotherapy and sightseeing, she enjoys gardening and grandkids pain-free."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Medanta Hospital, Gurgaon"
+  },
+  {
+   "label": "Surgeon",
+   "value": "Dr. Vineesh Mathur · 4.9/5"
+  }
+ ],
+ "cta_treatment": "spinal micro decompression"
 }

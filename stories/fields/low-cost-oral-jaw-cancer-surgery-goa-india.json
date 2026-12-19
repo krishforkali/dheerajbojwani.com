@@ -1,26 +1,47 @@
 {
-  "patient": "Mr. David Lugard",
-  "first_name": "David",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Oral Jaw Cancer Surgery",
-  "category": "cancer",
-  "h1_em": "low cost package",
-  "hero_lead": "Mr. David Lugard travelled from Nigeria to Mumbai for jaw cancer surgery under Dr. Dheeraj Bojwani’s medical team, achieving a successful recovery through intensive surgical and nursing care.",
-  "pull_quote": "Proper medication, nursing and intensive surgery proved a successful recovery of David.",
-  "own_words": "perfect healing at a low cost",
-  "own_words_hl": "at a low cost",
-  "journey_hl": "David’s cancer care",
-  "steps": [
-    {"t": "Seeking Oncology Expertise", "d": "Needing specialized oral jaw cancer care, Mr. David Lugard turned to India from Nigeria."},
-    {"t": "Coordinating with Dr. Bojwani", "d": "Dr. Dheeraj Bojwani’s medical team arranged his Mumbai clinic admission and surgical review."},
-    {"t": "Arriving in Mumbai", "d": "Hospital doctors, nurses, and support staff welcomed David with personalized oncology attention."},
-    {"t": "Jaw Cancer Surgery", "d": "Experienced cancer surgeons carried out the intensive jaw procedure with targeted medication."},
-    {"t": "Steady Recovery", "d": "Supported by attentive nursing and medication, David achieved complete healing at an affordable cost."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Mumbai, India"},
-    {"label": "Procedure", "value": "Jaw cancer surgery"}
-  ],
-  "cta_treatment": "oral jaw cancer surgery"
+ "patient": "Mr. David Lugard",
+ "first_name": "David",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Oral Jaw Cancer Surgery",
+ "category": "cancer",
+ "h1_em": "Experience in India",
+ "hero_lead": "Seeking specialized oncology care unavailable locally, David Lugard travelled from Nigeria to Mumbai for oral jaw cancer surgery. Watch his video and discover how our medical team arranged his clinic admission and attentive nursing.",
+ "pull_quote": "Proper medication, nursing and intensive surgery proved a successful recovery of David.",
+ "own_words": "perfect healing at a low cost",
+ "own_words_hl": "at a low cost",
+ "journey_hl": "David’s cancer care",
+ "steps": [
+  {
+   "t": "Seeking Oncology Expertise",
+   "d": "Needing specialized oral jaw cancer care, Mr. David Lugard turned to India from Nigeria."
+  },
+  {
+   "t": "Coordinating with Dr. Bojwani",
+   "d": "Dr. Dheeraj Bojwani’s medical team arranged his Mumbai clinic admission and surgical review."
+  },
+  {
+   "t": "Arriving in Mumbai",
+   "d": "Hospital doctors, nurses, and support staff welcomed David with personalized oncology attention."
+  },
+  {
+   "t": "Jaw Cancer Surgery",
+   "d": "Experienced cancer surgeons carried out the intensive jaw procedure with targeted medication."
+  },
+  {
+   "t": "Steady Recovery",
+   "d": "Supported by attentive nursing and medication, David achieved complete healing at an affordable cost."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Mumbai, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Jaw cancer surgery"
+  }
+ ],
+ "cta_treatment": "oral jaw cancer surgery"
 }

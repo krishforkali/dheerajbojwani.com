@@ -1,26 +1,47 @@
 {
-  "patient": "Chisa",
-  "first_name": "Chisa",
-  "country": "Nigeria",
-  "pronoun": "her",
-  "treatment": "Uterine Artery Embolization",
-  "category": "gynae",
-  "h1_em": "Delhi India",
-  "hero_lead": "Guided by her doctor in Nigeria to seek affordable treatment in New Delhi, Chisa underwent uterine artery embolization under certified surgeons and regained her productive life.",
-  "pull_quote": "I thank Dr.Dheeraj Bojwani for giving me my productive life again which was history.",
-  "own_words": "giving me my productive life again",
-  "own_words_hl": "productive life again",
-  "journey_hl": "Chisa’s Delhi care",
-  "steps": [
-    {"t": "Doctor Recommends Delhi", "d": "Her local doctor in Nigeria advised travelling to Delhi surgeons for affordable, safe care."},
-    {"t": "Warm Support from Dr. Bojwani", "d": "Chisa connected with Dr. Dheeraj Bojwani, whose gentle, caring guidance eased her worries."},
-    {"t": "Certified Delhi Surgical Team", "d": "She trusted the board-certified Delhi doctors and Dr. Bojwani’s attentive operating room staff."},
-    {"t": "Uterine Artery Embolization", "d": "The procedure went smoothly to complete success at a manageable international cost."},
-    {"t": "Productive Life Restored", "d": "Deeply satisfied with her results, Chisa returned to her active routine with special gratitude."}
-  ],
-  "glance": [
-    {"label": "City", "value": "Delhi, India"},
-    {"label": "Procedure", "value": "Uterine artery embolization"}
-  ],
-  "cta_treatment": "uterine artery embolization"
+ "patient": "Chisa",
+ "first_name": "Chisa",
+ "country": "Nigeria",
+ "pronoun": "her",
+ "treatment": "Uterine Artery Embolization",
+ "category": "gynae",
+ "h1_em": "Experience in India",
+ "hero_lead": "Chisa travelled from Nigeria to Delhi for affordable uterine artery embolization on her doctor's recommendation. Watch her video and discover how Dr. Bojwani's certified surgical team restored her active, productive life.",
+ "pull_quote": "I thank Dr.Dheeraj Bojwani for giving me my productive life again which was history.",
+ "own_words": "giving me my productive life again",
+ "own_words_hl": "productive life again",
+ "journey_hl": "Chisa’s Delhi care",
+ "steps": [
+  {
+   "t": "Doctor Recommends Delhi",
+   "d": "Her local doctor in Nigeria advised travelling to Delhi surgeons for affordable, safe care."
+  },
+  {
+   "t": "Warm Support from Dr. Bojwani",
+   "d": "Chisa connected with Dr. Dheeraj Bojwani, whose gentle, caring guidance eased her worries."
+  },
+  {
+   "t": "Certified Delhi Surgical Team",
+   "d": "She trusted the board-certified Delhi doctors and Dr. Bojwani’s attentive operating room staff."
+  },
+  {
+   "t": "Uterine Artery Embolization",
+   "d": "The procedure went smoothly to complete success at a manageable international cost."
+  },
+  {
+   "t": "Productive Life Restored",
+   "d": "Deeply satisfied with her results, Chisa returned to her active routine with special gratitude."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Delhi, India"
+  },
+  {
+   "label": "Procedure",
+   "value": "Uterine artery embolization"
+  }
+ ],
+ "cta_treatment": "uterine artery embolization"
 }

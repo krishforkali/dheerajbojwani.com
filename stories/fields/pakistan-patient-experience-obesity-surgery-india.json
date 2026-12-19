@@ -1,27 +1,48 @@
 {
-  "patient": "Ali Ahmed",
-  "first_name": "Ali",
-  "country": "Pakistan",
-  "pronoun": "his",
-  "treatment": "Obesity Surgery",
-  "category": "obesity",
-  "h1_em": "Surgery in India",
-  "hero_lead": "Warned by his local doctor about future diabetes and spine trouble alongside painful knees from excess weight, Ali Ahmed travelled from Pakistan to India for obesity surgery and relief.",
-  "photo_quote": "Now I can do most of my work by my own and I am not suffering from any pain in my knees also.",
-  "pull_quote": "My life was so hard before but after the surgery I and my family are leading our lives happily.",
-  "own_words": "leading our lives happily",
-  "own_words_hl": "lives happily",
-  "journey_hl": "Ali’s transformation",
-  "steps": [
-    {"t": "Knee Pain & Health Warnings", "d": "Excess weight caused knee pain and left his doctor warning of diabetes and spinal risks."},
-    {"t": "Relative’s Referral", "d": "A visiting relative told Ali about Dr. Dheeraj Bojwani Consultants for care in India."},
-    {"t": "Encouraged by Quotes", "d": "Surprised by affordable quotes and warm reassurance, he promptly finalized travel to India."},
-    {"t": "Obesity Surgery in India", "d": "Admitted to a reputed hospital, Ali completed his bariatric procedure safely and smoothly."},
-    {"t": "Pain-Free Family Life", "d": "Now handling work independently without knee pain, Ali and his family live far more happily."}
-  ],
-  "glance": [
-    {"label": "Hospital", "value": "Reputed Bariatric Hospital, India"},
-    {"label": "Outcome", "value": "No more knee pain"}
-  ],
-  "cta_treatment": "obesity surgery"
+ "patient": "Ali Ahmed",
+ "first_name": "Ali",
+ "country": "Pakistan",
+ "pronoun": "his",
+ "treatment": "Obesity Surgery",
+ "category": "obesity",
+ "h1_em": "Experience in India",
+ "hero_lead": "Ali Ahmed travelled from Pakistan to India for affordable obesity surgery to relieve knee pain and health risks. Read his story and discover how our team arranged his treatment and smooth recovery.",
+ "photo_quote": "Now I can do most of my work by my own and I am not suffering from any pain in my knees also.",
+ "pull_quote": "My life was so hard before but after the surgery I and my family are leading our lives happily.",
+ "own_words": "leading our lives happily",
+ "own_words_hl": "lives happily",
+ "journey_hl": "Ali’s transformation",
+ "steps": [
+  {
+   "t": "Knee Pain & Health Warnings",
+   "d": "Excess weight caused knee pain and left his doctor warning of diabetes and spinal risks."
+  },
+  {
+   "t": "Relative’s Referral",
+   "d": "A visiting relative told Ali about Dr. Dheeraj Bojwani Consultants for care in India."
+  },
+  {
+   "t": "Encouraged by Quotes",
+   "d": "Surprised by affordable quotes and warm reassurance, he promptly finalized travel to India."
+  },
+  {
+   "t": "Obesity Surgery in India",
+   "d": "Admitted to a reputed hospital, Ali completed his bariatric procedure safely and smoothly."
+  },
+  {
+   "t": "Pain-Free Family Life",
+   "d": "Now handling work independently without knee pain, Ali and his family live far more happily."
+  }
+ ],
+ "glance": [
+  {
+   "label": "Hospital",
+   "value": "Reputed Bariatric Hospital, India"
+  },
+  {
+   "label": "Outcome",
+   "value": "No more knee pain"
+  }
+ ],
+ "cta_treatment": "obesity surgery"
 }

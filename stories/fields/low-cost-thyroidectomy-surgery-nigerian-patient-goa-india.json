@@ -1,48 +1,48 @@
 {
-  "patient": "Charles",
-  "first_name": "Charles",
-  "country": "Nigeria",
-  "pronoun": "his",
-  "treatment": "Thyroidectomy Surgery",
-  "category": "general",
-  "h1_em": "Goa, India",
-  "hero_lead": "Troubled by a neck mass from a thyroid disorder and limited local options in Nigeria, Charles travelled to Goa for thyroidectomy surgery by a UK-trained surgeon.",
-  "pull_quote": "The surgeon was trained and qualified from UK. He was very much caring and so much conscious about my case.",
-  "own_words": "made me feel very special",
-  "own_words_hl": "very special",
-  "journey_hl": "Charles’s Goa trip",
-  "steps": [
-    {
-      "t": "Thyroid Mass Diagnosis",
-      "d": "Diagnosed with a thyroid disorder needing thyroidectomy, Charles looked beyond limited local hospitals."
-    },
-    {
-      "t": "Choosing Goa, India",
-      "d": "Hearing of India’s quality and low costs, he contacted Dr. Dheeraj Bojwani for arrangements."
-    },
-    {
-      "t": "Visa & Hotel Punctuality",
-      "d": "The consultancy handled everything smoothly from medical visa support to hotel booking in Goa."
-    },
-    {
-      "t": "UK-Trained Surgeon’s Care",
-      "d": "A caring UK-qualified surgeon removed the neck mass with attentive follow-up from the team."
-    },
-    {
-      "t": "Sightseeing Around Goa",
-      "d": "With the neck mass gone, Charles toured scenic spots around Goa and treasured the whole trip."
-    }
-  ],
-  "glance": [
-    {
-      "label": "City",
-      "value": "Goa, India"
-    },
-    {
-      "label": "Surgeon",
-      "value": "UK-qualified thyroid surgeon"
-    }
-  ],
-  "cta_treatment": "thyroidectomy surgery",
-  "photo_quote": "After the surgery I toured the most appealing spots of Goa and my medical trip was simply amazing."
+ "patient": "Charles",
+ "first_name": "Charles",
+ "country": "Nigeria",
+ "pronoun": "his",
+ "treatment": "Thyroidectomy Surgery",
+ "category": "general",
+ "h1_em": "Experience in India",
+ "hero_lead": "Facing limited hospital facilities in Nigeria, Charles travelled to Goa for affordable thyroidectomy surgery to remove a thyroid mass. Read his story and discover how Dr. Bojwani’s team handled his visa, hotel, and surgical care.",
+ "pull_quote": "The surgeon was trained and qualified from UK. He was very much caring and so much conscious about my case.",
+ "own_words": "made me feel very special",
+ "own_words_hl": "very special",
+ "journey_hl": "Charles’s Goa trip",
+ "steps": [
+  {
+   "t": "Thyroid Mass Diagnosis",
+   "d": "Diagnosed with a thyroid disorder needing thyroidectomy, Charles looked beyond limited local hospitals."
+  },
+  {
+   "t": "Choosing Goa, India",
+   "d": "Hearing of India’s quality and low costs, he contacted Dr. Dheeraj Bojwani for arrangements."
+  },
+  {
+   "t": "Visa & Hotel Punctuality",
+   "d": "The consultancy handled everything smoothly from medical visa support to hotel booking in Goa."
+  },
+  {
+   "t": "UK-Trained Surgeon’s Care",
+   "d": "A caring UK-qualified surgeon removed the neck mass with attentive follow-up from the team."
+  },
+  {
+   "t": "Sightseeing Around Goa",
+   "d": "With the neck mass gone, Charles toured scenic spots around Goa and treasured the whole trip."
+  }
+ ],
+ "glance": [
+  {
+   "label": "City",
+   "value": "Goa, India"
+  },
+  {
+   "label": "Surgeon",
+   "value": "UK-qualified thyroid surgeon"
+  }
+ ],
+ "cta_treatment": "thyroidectomy surgery",
+ "photo_quote": "After the surgery I toured the most appealing spots of Goa and my medical trip was simply amazing."
 }
