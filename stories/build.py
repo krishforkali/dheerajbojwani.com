@@ -178,7 +178,7 @@ def vital_html(d):
     dur = ('<span class="ps-dur">%s</span>' % esc(v['duration'])) if v.get('duration') else ''
     return (
         '<aside class="ps-vital" aria-label="Vital Information and Procedure Guide">'
-        '<div class="ps-vitalTop"><div><p class="sf-eye">Vital Information</p><h3>%s</h3></div></div>'
+        '<div class="ps-vitalTop"><div><p class="sf-eye">%s</p></div></div>'
         '<figure class="ps-video ps-vitalVid"><div class="ps-frame">'
         '<button type="button" class="ps-play" data-yt="%s" data-title="%s" aria-label="Play video: %s">'
         '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" width="480" height="360" alt="" loading="lazy">'
@@ -279,6 +279,9 @@ def jsonld(d, fl):
 CARD_ARROW = re.search(r'<span class="ps-cMore">Read Story(<svg.*?</svg>)</span>', MORE, re.S).group(1)
 
 
+NON_PATIENT_CARD = {'ethiopia-patient-successfully-treated-deep-brain-stimulation-epilepsy-surgery-india.html', 'american-patient-successfully-undergoes-robotic-spine-surgery-india.html', 'dubai-patient-review-gets-rid-persistent-spinal-pain-after-5-years.html', 'south-african-patient-success-story-spinal-micro-decompression-india.html', 'iraq-patient-undergoes-lumbar-artificial-disc-replacement-india.html', 'low-cost-aortic-regurgitation-surgery-goa-india.html', 'france-patient-story-successfully-treated-scoliosis-surgery-india.html', 'patient-mauritius-underwent-successful-disc-replacement-surgery-india.html', 'american-patient-shares-acdf-spine-surgery-experience-india.html', 'cheap-hair-transplant-india.html', 'madagascar-patients-success-story-brain-surgery-for-epilepsy-in-india.html', 'cheap-health-check-up-american-patient-india.html', 'ivory-coast-patients-testimonial-successful-brain-craniotomy-surgery-in-india.html'}
+
+
 def _load_story_pool():
     pool = []
     curated = {}
@@ -300,8 +303,12 @@ def _load_story_pool():
         cat = fl.get('category') or 'general'
         tag = '%s \u00b7 %s' % (fl['treatment'], fl['country'])
         title = d['h1']
+        if f in NON_PATIENT_CARD:
+            continue  # page photo is a graphic / stock image, not a patient photo
         if f in curated:
             c_img, c_tag, c_title = curated[f]
+            if d['media']['type'] == 'photo':
+                c_img = d['media']['src']  # always show the page's own patient photo on cards
             pool.append({'file': f, 'cat': cat, 'img': c_img, 'tag': c_tag, 'title': c_title, 'q': 3})
             continue
         m = d['media']

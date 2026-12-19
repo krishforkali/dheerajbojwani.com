@@ -2566,3 +2566,19 @@ html body.ps-page .ps-vitalTop .sf-eye{display:flex;justify-content:center;align
 html body.ps-page figcaption .ps-rate .ps-rStars .ps-rBg svg{color:rgba(18,59,93,.18);filter:none}
 .ps-rFg{position:absolute;left:0;top:0;bottom:0;display:inline-flex;overflow:hidden;color:currentColor}
 @media(max-width:520px){.ps-rPart,.ps-rPart svg{width:15px;height:15px}}
+
+/* testimonial heroes: one fixed height on every page (title = 2 lines, subtitle = 3 lines) */
+.ps-hero .ps-hTxt{max-width:900px}
+.ps-hero h1{min-height:2.3em}
+.ps-hero .sf-h3Sub{max-width:900px;min-height:4.65em}
+
+/* testimonial photo card: no coloured top border; story-card tag line shows in full */
+.ps-photo{border-top:0}
+html body.ps-page .ps-track>.ps-card .ps-cTag{font-weight:500}
+html body.ps-page .ps-photo,html body.ps-page .ps-video,html body.ps-page .ps-letter .ps-photo,html body.ps-page .ps-letter .ps-video{border-top:0}
+
+/* vital-information label: bolder and larger */
+.ps-vitalTop .sf-eye{font-weight:800;font-size:19px;letter-spacing:.08em}
+@media(max-width:599px){.ps-vitalTop .sf-eye{font-size:15px}}
+.ps-vitalTop .sf-eye{white-space:nowrap;font-size:clamp(9px,2.1vw,19px);letter-spacing:.06em}
+@media(max-width:599px){.ps-vitalTop .sf-eye{font-size:clamp(9px,2.3vw,15px);letter-spacing:.03em}}
