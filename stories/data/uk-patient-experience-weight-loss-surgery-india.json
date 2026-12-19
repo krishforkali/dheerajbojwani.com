@@ -76,19 +76,19 @@
  },
  "cta_hint": "Weight Loss Surgery",
  "video_head": null,
- "sign": null,
+ "sign": {
+  "closing": "Thank You",
+  "name": "A UK Patient",
+  "place": "UK"
+ },
  "blocks": [
   {
-   "tag": "p",
-   "html": "I would just like to thank Dheeraj Bojwani and specially Dheeraj Bojwani who made my liposuction treatment successful. The services have raised my expectations of how medical treatment should be. I was particularly impressed by Dr. Dheeraj Bojwani's exhaustive knowledge of the treatments, the doctors and the hospitals. What amazed me was the costs that I got here for my surgery) She had tried a lot to convince her consultant in UK to consider this treatment as a necessity,but after a while had let go of all the hope. She contacted the Dheeraj Bojwani and after the preliminary consultations decided to travel to India for her dental treatment. Please read her hand written testimonial-about the the same."
+   "html": "I would just like to thank Dheeraj Bojwani and specially Dheeraj Bojwani who made my liposuction treatment successful. The services have raised my expectations of how medical treatment should be. I was particularly impressed by Dr. Dheeraj Bojwani's exhaustive knowledge of the treatments, the doctors and the hospitals. What amazed me was the costs that I got here for my surgery. She had tried a lot to convince her consultant in UK to consider this treatment as a necessity,but after a while had let go of all the hope. She contacted the Dheeraj Bojwani and after the preliminary consultations decided to travel to India for her dental treatment. Please read her hand written testimonial about the same.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "She stayed in India for two weeks, visited Goa and went with a totally new smile!! <strong>Thank You,</strong>"
-  },
-  {
-   "tag": "p",
-   "html": "<strong><br>UK</strong>"
+   "html": "She stayed in India for two weeks, visited Goa and went with a totally new smile!!",
+   "tag": "p"
   }
  ],
  "words": 139,

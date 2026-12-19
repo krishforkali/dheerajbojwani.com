@@ -85,19 +85,19 @@
    "ctx": "story"
   }
  ],
- "sign": null,
+ "sign": {
+  "closing": "Thank you",
+  "name": "Ms. Judy",
+  "place": "Kenya"
+ },
  "blocks": [
   {
-   "tag": "p",
-   "html": "<strong><br>Ms. Judy , Kenya</strong>"
+   "html": "I am Ms. Judy from Kenya. I came to Mumbai India for my Dental Implants Surgery to the <strong>Best Dental Implants Surgeon</strong> through Dr. Dheeraj Bojwani Consultants. I was suffering from dental problems and because of it I was not able to eat and most of the times I was not even able to sleep. So I went to a doctor in my country and asked about the problem that I was facing and to have an Idea about the fees structure for my dental implant surgery but there I was shocked to hear about the fees structure of the doctor and is also not providing good medical services. So I was confused about it and I was thinking about whom to consult and get my surgery done. Then few days later a close friend of mine told me about Dr. Dheeraj Bojwani consultants in India, he also told me that his wife has undergone a spine surgery through them and was happy with the results so this made me have faith in them, So I enquired them through the internet and was happy to see the quotes for a my Dental Implant. And went to India for the surgery to the <strong>Best Dental Implants Surgeon in Mumbai India</strong>.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "I am Ms. Judy from Kenya. I came to Mumbai India for my Dental Implants Surgery to the <strong>Best Dental Implants Surgeon</strong> through Dr. Dheeraj Bojwani Consultants. I was suffering from dental problems and because of it I was not able to eat and most of the times I was not even able to sleep. So I went to a doctor in my country and asked about the problem that I was facing and to have an Idea about the fees structure for my dental implant surgery but there I was shocked to hear about the fees structure of the doctor and is also not providing good medical services. So I was confused about it and I was thinking about whom to consult and get my surgery done. Then few days later a close friend of mine told me about Dr. Dheeraj Bojwani consultants in"
-  },
-  {
-   "tag": "p",
-   "html": "India, he also told me that his wife has undergone a spine surgery through them and was happy with the results so this made me have faith in them, So I enquired them through the internet and was happy to see the quotes for a my Dental Implant. And went to India for the surgery to the <strong>Best Dental Implants Surgeon in Mumbai India</strong>. Now after the surgery I have reprieved from the terrible pain I had. I am now able to eat tasty and good food and am having a sound sleep at night. Undergoing the Dental Implant Surgery through the <strong>Best Dental Implants Surgeon in Mumbai India</strong> was a great experience and I thank the doctors for providing me with the best treatment."
+   "html": "Now after the surgery I have reprieved from the terrible pain I had. I am now able to eat tasty and good food and am having a sound sleep at night. Undergoing the Dental Implant Surgery through the <strong>Best Dental Implants Surgeon in Mumbai India</strong> was a great experience and I thank the doctors for providing me with the best treatment.",
+   "tag": "p"
   }
  ],
  "sections": [

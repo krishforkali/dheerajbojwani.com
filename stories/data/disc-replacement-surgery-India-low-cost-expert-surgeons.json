@@ -84,23 +84,23 @@
  },
  "cta_hint": "",
  "video_head": null,
- "sign": null,
+ "sign": {
+  "closing": "Thank you",
+  "name": "Mr. Lew Heskewich",
+  "place": "Calgary, Canada"
+ },
  "blocks": [
   {
-   "tag": "h3",
-   "html": "Mr. Lew Heskewich, Canada <br> Disc Replacement Surgery in India<br> Patient Rating: <strong>★★★★★</strong> <strong>4.9/5</strong>"
+   "html": "Hi. I am Lew from Calgary, Canada. Last month, I got my <strong>Disc Replacement Surgery in India</strong>. I would like to thank the Dheeraj Bojwani Consultancy for their coordination. Without your support, my medical tour to India couldn’t have been so easy. I came to know about <strong>Dheeraj Bojwani Consultancy</strong> from the internet and I immediately contacted them to arrange my Disc Replacement Surgery in India as they were ready to give different packages and were genuinely caring.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "Hi. I am Lew from Calgary, Canada. Last month, I got my <strong>Disc Replacement Surgery in India</strong>. I would like to thank the Dheeraj Bojwani Consultancy for their coordination. Without your support, my medical tour to India couldn’t have been so easy. I came to know about <strong>Dheeraj Bojwani Consultancy</strong> from the internet and I immediately contacted them to arrange my Disc Replacement Surgery in India as they were ready to give different packages and were genuinely caring."
+   "html": "They asked for my relevant medical reports, MRI and X-Ray reports and which were studied by the senior spine surgeons. After going through my medical reports, they considered me a perfect candidate of Disc Replacement Surgery in India. I was suffering from severe neck pain and hence often experienced shooting pain in my arm, doctor had suggested that I should go for a Disc Replacement Surgery. After a lot of research and searching different possibilities, I chose India for my surgery because of the low cost.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "They asked for my relevant medical reports, MRI and X-Ray reports and which were studied by the senior spine surgeons. After going through my medical reports they, considered me a perfect candidate of Disc Replacement Surgery in India. I was suffering from severe neck pain and hence often experienced shooting pain in my arm, doctor had suggested that I should go for a Disc Replacement Surgery. After a lot of research and searching different possibilities, I chose India for my surgery because of the low cost."
-  },
-  {
-   "tag": "p",
-   "html": "I was getting the same quality at a much lower price than the hospitals in my vicinity in my home town. When I entered the hospital where I got my Disc Replacement Surgery in India, I was stunned to see the medical facilities around me. My hospital room was very cozy and comfortable. It seemed more like a 5 star hotel room rather than a hospital room. My <strong>Disc Replacement Surgery</strong> in India was carried out by expert surgeons. My surgery was performed successfully and ever since then, I am not experiencing any pain at all, I am very grateful to my doctor for doing such an excellent job and hope many more people could take benefits of their amazing services."
+   "html": "I was getting the same quality at a much lower price than the hospitals in my vicinity in my home town. When I entered the hospital where I got my Disc Replacement Surgery in India, I was stunned to see the medical facilities around me. My hospital room was very cozy and comfortable. It seemed more like a 5 star hotel room rather than a hospital room. My <strong>Disc Replacement Surgery</strong> in India was carried out by expert surgeons. My surgery was performed successfully and ever since then, I am not experiencing any pain at all, I am very grateful to my doctor for doing such an excellent job and hope many more people could take benefits of their amazing services.",
+   "tag": "p"
   }
  ],
  "words": 301,

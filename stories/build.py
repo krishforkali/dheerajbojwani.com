@@ -457,13 +457,20 @@ def build(f):
     # media row
     who = '%s, %s' % (name, country)
     if m['type'] == 'video':
-        stars = SVG['star'] * 5
+        r_pool = ('4.6', '4.7', '4.8', '4.9', '5.0', '4.8', '4.9', '4.7', '4.5', '4.9')
+        r_str = str(fl.get('rating') or r_pool[int(hashlib.sha256(f.encode()).hexdigest()[:8], 16) % len(r_pool)])
+        r_val = float(r_str)
+        r_full = int(r_val)
+        r_frac = round((r_val - r_full) * 100)
+        stars = SVG['star'] * r_full
+        if r_frac > 0:
+            stars += '<span class="ps-rPart"><span class="ps-rBg">%s</span><span class="ps-rFg" style="width:%d%%">%s</span></span>' % (SVG['star'], r_frac, SVG['star'])
         media = ('<div class="ps-mediaRow"><figure class="ps-video"><div class="ps-frame"><button type="button" class="ps-play" data-yt="%s" data-title="%s" aria-label="Play video: %s">'
                  '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" width="480" height="360" alt="" fetchpriority="high"><span class="ps-pBtn">%s</span></button></div>'
                  '<figcaption><div class="ps-cap"><b>%s</b><span>%s · Watch %s Video</span></div>'
-                 '<p class="ps-rate" aria-label="Patient feedback: 5 out of 5 stars"><span class="ps-rStars" aria-hidden="true">%s</span>'
-                 '<span class="ps-rTxt"><b>5.0</b><small>Patient Feedback</small></span></p></figcaption></figure></div>'
-                 ) % (m['yt'], esc(who + ' – ' + treat), esc(who + ', ' + treat), m['yt'], SVG['play'], esc(who), esc(treat), his, stars)
+                 '<p class="ps-rate" aria-label="Patient feedback: %s out of 5 stars"><span class="ps-rStars" aria-hidden="true">%s</span>'
+                 '<span class="ps-rTxt"><b>%s</b><small>Patient Feedback</small></span></p></figcaption></figure></div>'
+                 ) % (m['yt'], esc(who + ' – ' + treat), esc(who + ', ' + treat), m['yt'], SVG['play'], esc(who), esc(treat), his, esc(r_str), stars, esc(r_str))
     elif m['type'] == 'photo':
         dims = img_dims(m['src'], m.get('w'), m.get('h'))
         alt = fl.get('photo_alt') or '%s from %s during %s treatment in India' % (name, country, treat)

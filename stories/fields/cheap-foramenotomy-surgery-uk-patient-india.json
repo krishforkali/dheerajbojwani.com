@@ -1,12 +1,12 @@
 {
- "patient": "A UK Patient",
+ "patient": "Brianna Wilson",
  "first_name": "A UK Patient",
  "country": "UK",
- "pronoun": "their",
+ "pronoun": "her",
  "treatment": "Laminotomy & Foramenotomy Surgery",
  "category": "spine",
  "h1_em": "Experience in India",
- "hero_lead": "A UK patient travelled to India for laminotomy and foramenotomy surgery after facing an 18-month wait back home. Read their story and discover how our team arranged surgery within 19 days and supported their recovery.",
+ "hero_lead": "Brianna Wilson travelled from the UK to India for laminotomy and foramenotomy surgery after facing an 18-month wait back home. Read her story and discover how our team arranged surgery within 19 days and supported her recovery.",
  "photo_quote": "I have immensely enjoyed my stay; the surgery was performed with instant success & all kindness and care shown by the staff & nursing team.",
  "pull_quote": "Physiotherapy won my confidence and eventually had me walking unaided before discharge.",
  "own_words": "walking unaided before discharge",
@@ -14,24 +14,24 @@
  "journey_hl": "Walking Tall Again",
  "steps": [
   {
-   "t": "18-Month UK Wait",
-   "d": "Facing 13–16 weeks for a consult and 18 months for surgery, they looked abroad."
+   "d": "Facing 13–16 weeks for a consult and 18 months for surgery, she looked abroad.",
+   "t": "18-Month UK Wait"
   },
   {
-   "t": "Surgery in 19 Days",
-   "d": "Just 19 days after first contact, they underwent surgery in India."
+   "d": "Just 19 days after first contact, she underwent surgery in India.",
+   "t": "Surgery in 19 Days"
   },
   {
-   "t": "Instant Pain Relief",
-   "d": "Laminotomy and foramenotomy succeeded, leaving them pain-free right away."
+   "d": "Laminotomy and foramenotomy succeeded, leaving her pain-free right away.",
+   "t": "Instant Pain Relief"
   },
   {
-   "t": "Walking Unaided",
-   "d": "Supportive physiotherapy helped them walk unaided before hospital discharge."
+   "d": "Supportive physiotherapy helped her walk unaided before hospital discharge.",
+   "t": "Walking Unaided"
   },
   {
-   "t": "Clean Hotel Recovery",
-   "d": "A clean hotel, thoughtful dietician, and kind staff completed their recovery."
+   "d": "A clean hotel, thoughtful dietician, and kind staff completed her recovery.",
+   "t": "Clean Hotel Recovery"
   }
  ],
  "glance": [

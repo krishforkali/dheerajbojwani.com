@@ -76,15 +76,19 @@
  },
  "cta_hint": "Radical Mastectomy Surgery",
  "video_head": null,
- "sign": null,
+ "sign": {
+  "closing": "Thank you",
+  "name": "Mrs. Esther",
+  "place": "Uganda"
+ },
  "blocks": [
   {
-   "tag": "p",
-   "html": "I am Mrs. Esther from Uganda. I came for my Breast Cancer Surgery from one of the <strong>Best Radical Mastectomy Surgeon at Mumbai in India</strong> through the medical guidance of <strong>Dr. Dheeraj Bojwani</strong>. I am lucky that I got help in time and today I am free from dreaded breast cancer. Before my surgery I have experienced problems like swollen breasts, breast pain, breast tenderness, etc. I always wanted to undergo a surgery to cure my disease but I never got a good surgeon as Uganda has shortage of good medical infrastructure."
+   "html": "I am Mrs. Esther from Uganda. I came for my Breast Cancer Surgery from one of the <strong>Best Radical Mastectomy Surgeon at Mumbai in India</strong> through the medical guidance of <strong>Dr. Dheeraj Bojwani</strong>. I am lucky that I got help in time and today I am free from dreaded breast cancer. Before my surgery I have experienced problems like swollen breasts, breast pain, breast tenderness, etc. I always wanted to undergo a surgery to cure my disease but I never got a good surgeon as Uganda has shortage of good medical infrastructure.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "So I enquired about my surgery online from Dr. Bojwani who through his medical tie ups arranged me the <strong>Best Radical Mastectomy Surgeon at Mumbai in India</strong>. After getting assured of the cost, procedure and recovery time of mastectomy surgery I fixed my medical appointment with the Best Radical Mastectomy Surgeon in Mumbai India. The associates of Dr. Bojwani were kind enough to receive me warmly at the airport so I felt like being at home. Getting the surgery done from India was really affordable to me. Even the fees and the overall cost of my medical trip to India was very less, I got the best medical services with the best surgeons and in a very advanced medical hospital. The staff of the hospital took wonderful care of me and it was really a fabulous trip to India. After my surgery from the Best Radical Mastectomy Surgeon at Mumbai in India I started showing signs of recovery from breast cancer within a week. All credit of my speedy recovery goes to Dr. Bojwani and the Indian hospital staff. My warm regards to all of them.”"
+   "html": "So I enquired about my surgery online from Dr. Bojwani who through his medical tie ups arranged me the <strong>Best Radical Mastectomy Surgeon at Mumbai in India</strong>. After getting assured of the cost, procedure and recovery time of mastectomy surgery I fixed my medical appointment with the Best Radical Mastectomy Surgeon in Mumbai India. The associates of Dr. Bojwani were kind enough to receive me warmly at the airport so I felt like being at home. Getting the surgery done from India was really affordable to me. Even the fees and the overall cost of my medical trip to India was very less, I got the best medical services with the best surgeons and in a very advanced medical hospital. The staff of the hospital took wonderful care of me and it was really a fabulous trip to India. After my surgery from the Best Radical Mastectomy Surgeon at Mumbai in India I started showing signs of recovery from breast cancer within a week. All credit of my speedy recovery goes to Dr. Bojwani and the Indian hospital staff. My warm regards to all of them.",
+   "tag": "p"
   }
  ],
  "words": 278,

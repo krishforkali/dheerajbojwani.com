@@ -76,23 +76,23 @@
  },
  "cta_hint": "Colo Vescical Fistula Surgery",
  "video_head": null,
- "sign": null,
+ "sign": {
+  "closing": "Thank you",
+  "name": "Cleon Hilliar",
+  "place": "USA"
+ },
  "blocks": [
   {
-   "tag": "p",
-   "html": "This is a very well run program. I would highly recommend that anyone curious about going overseas to have surgery, do yourselves a favor and check out <strong>Dr. Dheeraj Bojwani Group</strong> I would never have been able to afford the procedures of Sigmoid Colectomy and repair of Colo-Vescical Fistula that I had done if we had stayed in the United States for surgery."
+   "html": "This is a very well run program. I would highly recommend that anyone curious about going overseas to have surgery, do yourselves a favor and check out <strong>Dr. Dheeraj Bojwani Group</strong> I would never have been able to afford the procedures of Sigmoid Colectomy and repair of Colo-Vescical Fistula that I had done if we had stayed in the United States for surgery.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "I am very pleased with the assistance you have given us throughout. From first making contact with you, all our questions were answered promptly and thoroughly. When considering the big step of travelling abroad for treatment, it was most reassuring to have someone at hand who could either phone or email immediate replies to the many queries I had before making the decision to go ahead."
+   "html": "I am very pleased with the assistance you have given us throughout. From first making contact with you, all our questions were answered promptly and thoroughly. When considering the big step of travelling abroad for treatment, it was most reassuring to have someone at hand who could either phone or email immediate replies to the many queries I had before making the decision to go ahead.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "Once I had made this decision, you immediately arranged everything with the hospital, arranged visas for us and we were off within days. I appreciated you meeting us at the hotel before we left USA - it was good to put a face to the person we had been corresponding with so frequently!"
-  },
-  {
-   "tag": "p",
-   "html": "Thank you so much for all your help!<br> Regards,<br><strong>Cleon Hilliar<br>USA</strong>"
+   "html": "Once I had made this decision, you immediately arranged everything with the hospital, arranged visas for us and we were off within days. I appreciated you meeting us at the hotel before we left USA - it was good to put a face to the person we had been corresponding with so frequently!",
+   "tag": "p"
   }
  ],
  "words": 194,

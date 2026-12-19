@@ -84,30 +84,22 @@
   }
  ],
  "sign": {
-  "closing": "Thank You",
-  "name": "Mr. Patel",
-  "place": "Kenya"
+  "closing": "Best Regards and Sincerest Thanks",
+  "name": "Okonkwo Nnamdi",
+  "place": "Nigeria"
  },
  "blocks": [
   {
-   "tag": "p",
-   "html": "This surgery was done at very low rates-as a philanthropic activity. <strong>Mr. Patel</strong> was unable to bear the complete cost of the surgery and was sponsored by a <strong>NRI club in Kenya.</strong>"
+   "html": "Okonkwo Nnamdi- from Nigeria who was treated for Herniated Disc. He was treated by the Laser Discectomy Spine Surgery and was mobile just on the next day of the surgery. He came to India with his parents. He is 22 year old college student. He stayed in India for only 4 days and is back to all his routine activities without any backpain.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "Okonkwo Nnamdi- from Nigeria who was treated for Herniated Disc. He was treated by the Laser Discectomy Spine Surgery and was mobile just on the next day of the surgery. He came to India with his parents. He is 22 year old college student. He stayed in India for only 4 days and is back to all his routine activities without any backpain."
+   "html": "Dear Dheeraj Bojwani- You are Godsend to my life. Thank you so much for the guidance you have given us-cant expect better. I had thought my life was finished. It began as a minor pain after a football game and just within a week I was down with such severe pain. Our country does not have the medical Infrastructure like in India.",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "Dear Dheeraj Bojwani- You are Godsend to my life. Thank you so much for the guidance you have given us-cant expect better. I had thought my life was finished. It began as a minor pain after a football game and just within a week I was down with such severe pain. Our country does not have the medical Infrastructure like in India."
-  },
-  {
-   "tag": "p",
-   "html": "The Hospitals are in a dilapidated condition. I request you and your company - Dr. Dheeraj Bojwani to come and help the people of my country."
-  },
-  {
-   "tag": "p",
-   "html": "Best Regards and Sincerest Thanks to you and Dr. Dheeraj Bojwani."
+   "html": "The Hospitals are in a dilapidated condition. I request you and your company - Dr. Dheeraj Bojwani to come and help the people of my country.",
+   "tag": "p"
   }
  ],
  "words": 200,

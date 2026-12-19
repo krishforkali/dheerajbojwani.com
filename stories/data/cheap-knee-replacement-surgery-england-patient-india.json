@@ -75,18 +75,18 @@
  "cta_hint": "Knee Replacement Surgery",
  "video_head": null,
  "sign": {
-  "closing": "Thank You",
+  "closing": "Thank you",
   "name": "Seth Rivera",
-  "place": "Arizona"
+  "place": "UK"
  },
  "blocks": [
   {
-   "tag": "p",
-   "html": "I would like to thank Dr. Dheeraj Bojwani and staff members of Dr. Dheeraj Bojwani Consultants involved in my recent Knee operations. Thank You\" is so inadequate an expression for my gratitude but alas we can think of no other. My progress since my return has been remarkable; again thanks to the work by the Physiotherapists on providing such a good grounding on returning my muscles to work. Our GP arranged for Physiotherapy as soon as I returned and the first visit was about a week after my return. At that point they said my recovery was what they would have expected at that time after a knee replacement in England. However at their visit yesterday they considered my knee movement, muscle strength etc was much further forward than other similar patients."
+   "html": "<p>I would like to thank Dr. Dheeraj Bojwani and staff members of Dr. Dheeraj Bojwani Consultants involved in my recent Knee operations. \"Thank You\" is so inadequate an expression for my gratitude but alas we can think of no other. My progress since my return has been remarkable; again thanks to the work by the Physiotherapists on providing such a good grounding on returning my muscles to work. Our GP arranged for Physiotherapy as soon as I returned and the first visit was about a week after my return. At that point they said my recovery was what they would have expected at that time after a knee replacement in England. However at their visit yesterday they considered my knee movement, muscle strength etc was much further forward than other similar patients.</p>",
+   "tag": "p"
   },
   {
-   "tag": "p",
-   "html": "I am able to walk about 10 times further than I could before the operations and is only limited by tiredness not by any pain. Again, I can't thank Dr. Dheeraj Bojwani Consultants enough for all that they have done for me and I will keep you up to date with progress at the next milestone."
+   "html": "<p>I am able to walk about 10 times further than I could before the operations and is only limited by tiredness not by any pain. Again, I can't thank Dr. Dheeraj Bojwani Consultants enough for all that they have done for me and I will keep you up to date with progress at the next milestone.</p>",
+   "tag": "p"
   }
  ],
  "words": 194,
