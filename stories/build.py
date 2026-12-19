@@ -322,6 +322,64 @@ def _load_story_pool():
 
 
 STORY_POOL = None
+STORY_ORDER = None
+
+AUTHOR_SEC = (
+    '<section class="sf-sec ps-author"><div class="sf-w"><div class="sf-author">'
+    '<img src="images/dr-Dheeraj-Bojwani.jpg" width="110" height="110" alt="Dr. Dheeraj Bojwani" loading="lazy">'
+    '<div><p class="sf-aKick">About the author</p>'
+    '<h3>Dr. Dheeraj Bojwani <i aria-label="Verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i></h3>'
+    '<p class="sf-aRole">Medical Content Writer &amp; Reviewer</p>'
+    '<p class="sf-aSub">Medical Travel Advisor &amp; International Patient Counsellor<br>24+ Years of Experience &bull; 5,000+ International Patients Assisted</p>'
+    '<blockquote>Dr. Dheeraj Bojwani is a Medical Travel Advisor with over <b>24 years of experience</b> assisting international patients seeking treatment in India. He has helped more than <b>5,000 patients</b> from Africa, the Middle East, Europe, the USA, Asia, and other regions access treatment in leading hospitals across India.</blockquote>'
+    '</div></div></div></section>\n'
+)
+
+
+def _load_story_order():
+    items = []
+    for n in sorted(os.listdir(FIELDS)):
+        if not n.endswith('.json'):
+            continue
+        fl = load_json(os.path.join(FIELDS, n))
+        if not fl:
+            continue
+        country = fl.get('country') or ''
+        who = '%s: %s' % (fl['treatment'], fl['patient'])
+        if country and country.lower() != 'international':
+            who += ' from ' + country
+        items.append((n[:-5] + '.html', who))
+    return items
+
+
+def pager_html(f):
+    global STORY_ORDER
+    if STORY_ORDER is None:
+        STORY_ORDER = _load_story_order()
+    idx = next((i for i, (fn, _) in enumerate(STORY_ORDER) if fn == f), -1)
+    prev_item = STORY_ORDER[idx - 1] if idx > 0 else None
+    next_item = STORY_ORDER[idx + 1] if 0 <= idx < len(STORY_ORDER) - 1 else None
+    prev_svg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>'
+    next_svg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+    all_svg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>'
+    if prev_item:
+        prev_card = ('<a class="ps-pnCard" href="/%s" rel="prev"><span class="ps-pnIco">%s</span>'
+                     '<span class="ps-pnTxt"><span class="ps-pnLbl">Previous<span class="ps-pnX"> story</span></span>'
+                     '<span class="ps-pnTitle">%s</span></span></a>') % (esc(prev_item[0]), prev_svg, esc(prev_item[1]))
+    else:
+        prev_card = ('<span class="ps-pnCard is-disabled" aria-disabled="true"><span class="ps-pnIco">%s</span>'
+                     '<span class="ps-pnTxt"><span class="ps-pnLbl">Previous<span class="ps-pnX"> story</span></span>'
+                     '<span class="ps-pnTitle">You are at the first story</span></span></span>') % prev_svg
+    all_btn = '<a class="ps-pnAll" href="/surgery-india-testimonials.html" aria-label="All Patient Stories">%sAll Patient Stories</a>' % all_svg
+    if next_item:
+        next_card = ('<a class="ps-pnCard ps-pnNext" href="/%s" rel="next"><span class="ps-pnIco">%s</span>'
+                     '<span class="ps-pnTxt"><span class="ps-pnLbl">Next<span class="ps-pnX"> story</span></span>'
+                     '<span class="ps-pnTitle">%s</span></span></a>') % (esc(next_item[0]), next_svg, esc(next_item[1]))
+    else:
+        next_card = ('<span class="ps-pnCard ps-pnNext is-disabled" aria-disabled="true"><span class="ps-pnIco">%s</span>'
+                     '<span class="ps-pnTxt"><span class="ps-pnLbl">Next<span class="ps-pnX"> story</span></span>'
+                     '<span class="ps-pnTitle">You are at the last story</span></span></span>') % next_svg
+    return '<div class="sf-w ps-pn" role="navigation" aria-label="Previous and next patient story">%s%s%s</div>' % (prev_card, all_btn, next_card)
 
 
 def _card_html(c):
@@ -419,19 +477,14 @@ def build(f):
     ver_html = ('<span class="ps-ver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#16A34A"/>'
                 '<path d="m8.2 12.4 2.5 2.5 5.3-5.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'
                 '</svg>Verified Patient</span>')
-    if fl.get('sign_enhanced'):
-        sign_html = ('<div class="ps-ownCard"><div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div>'
-                     '<div class="ps-sign ps-signQ ps-signE%s">%s<div class="ps-signT">'
-                     '<h2>“%s”</h2><div class="ps-signFoot"><div class="ps-signWho"><span class="ps-signSay">%s</span>'
-                     '<p class="ps-signMeta"><b>%s</b><span class="ps-signDot" aria-hidden="true">&middot;</span><span>%s</span></p></div>'
-                     '%s</div></div></div></div>'
-                     ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html,
-                          hl_split(fl['own_words'], fl.get('own_words_hl', '')),
-                          esc(closing), esc(sign_name), esc(sign_place), ver_html)
-    else:
-        sign_html = ('<div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div><div class="ps-sign ps-signQ%s">%s<div class="ps-signT">'
-                     '<h2>“%s”</h2><p><span>%s</span><b>%s</b>%s</p>%s</div></div>'
-                     ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html, hl_split(fl['own_words'], fl.get('own_words_hl', '')), esc(closing), esc(sign_name), esc(sign_place), ver_html)
+    sign_html = ('<div class="ps-ownCard"><div class="ps-endHead"><p class="sf-eye">In %s Own Words</p></div>'
+                 '<div class="ps-sign ps-signQ ps-signE%s">%s<div class="ps-signT">'
+                 '<h2>“%s”</h2><div class="ps-signFoot"><div class="ps-signWho"><span class="ps-signSay">%s</span>'
+                 '<p class="ps-signMeta"><b>%s</b><span class="ps-signDot" aria-hidden="true">&middot;</span><span>%s</span></p></div>'
+                 '%s</div></div></div></div>'
+                 ) % (his, ' ps-signW' if len(fl['own_words']) > 36 else '', por_html,
+                      hl_split(fl['own_words'], fl.get('own_words_hl', '')),
+                      esc(closing), esc(sign_name), esc(sign_place), ver_html)
     gl = [('g_patient', 'Patient', name), ('g_from', 'From', country), ('g_treat', 'Treatment', treat)]
     for row in (fl.get('glance') or [])[:2]:
         gl.append(('g_team' if len(gl) == 3 else 'g_arr', row['label'], row['value']))
@@ -445,23 +498,23 @@ def build(f):
     story = ('<section class="sf-sec ps-story" id="story"><div class="sf-w ps-mGrid">%s'
              '<aside class="ps-side"><div class="ps-glance"><h3>Story at a Glance</h3><dl>%s</dl></div>'
              '<div class="ps-ask"><h3>Need the Same Treatment?</h3><p>Send your reports and get a no-obligation medical opinion from senior surgeons in India.</p>'
-             '<a class="n-btn gold" href="/quote.html">Get Expert Opinion<i class="ar">&rarr;</i></a>%s</div></aside></div></section>\n'
-             ) % (left_col, dl, wa_btn)
+             '<a class="n-btn gold" href="/quote.html">Get Expert Opinion<i class="ar">&rarr;</i></a>%s</div></aside></div>%s</section>\n'
+             ) % (left_col, dl, wa_btn, pager_html(f))
     steps = ''.join('<li><b>%d</b><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(s['t']), esc(s['d'])) for i, s in enumerate(fl['steps'][:5]))
     first = fl.get('first_name') or name
     jour = ('<section class="sf-sec sf-tint ps-jour"><div class="sf-w"><div class="sf-h sf-hc"><p class="sf-eye">The Journey</p>'
             '<h2>%s’s Path to <span>%s</span></h2></div><ol class="ps-steps">%s</ol></div></section>\n'
             ) % (esc(first), esc(fl['journey_hl']), steps)
     dirs = dir_section(d)
-    cta_phrase = 'No-Obligation Expert Medical Opinion' if fl.get('cta_cap') else 'No-Obligation expert medical opinion'
+    cta_phrase = 'No-Obligation Expert Medical Opinion'
     cta = ('<section class="sf-cta"><div class="sf-w sf-ctaGrid"><div><h2>Get a <em>%s</em> for %s in India</h2>'
            '<ul class="sf-phones"><li><a class="sf-wg" href="%s" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">%s</a>%s<span>India &amp; International</span>'
            '<a href="tel:+919860755000">+91-9860755000</a> / <a href="tel:+919371136499">+91-9371136499</a></li></ul></div>'
            '<p class="sf-ctaBtns"><a class="n-btn gold" href="/quote.html">Click Here for Expert Opinion<i class="ar">&rarr;</i></a>%s</p></div></section>\n'
            ) % (cta_phrase, esc(fl.get('cta_treatment') or treat), WA_LINK, SVG['wa_gold'], SVG['phone'], wa_btn)
-    body_top = BODY_TOP.replace('ps-page">', 'ps-page ps-lt">', 1) if fl.get('light_palette') else BODY_TOP
+    body_top = BODY_TOP.replace('ps-page">', 'ps-page ps-lt">', 1)
     page = (head + body_top + '<main>\n' + crumb + hero + story + jour + dirs + cta + more_section(d, fl)
-            + ('\n' + PLAY_JS if (m['type'] == 'video' or has_vital_yt) else '') + '\n' + FOOT)
+            + ('\n' + PLAY_JS if (m['type'] == 'video' or has_vital_yt) else '') + '\n' + AUTHOR_SEC + FOOT)
     with open(os.path.join(SITE, f), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(page)
     return f
