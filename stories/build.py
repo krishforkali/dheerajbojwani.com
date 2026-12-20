@@ -389,6 +389,75 @@ def pager_html(f):
     return '<div class="sf-w ps-pn" role="navigation" aria-label="Previous and next patient story">%s%s%s</div>' % (prev_card, all_btn, next_card)
 
 
+def hero_art_class(d, fl):
+    t = (fl.get('treatment') or '').lower()
+    cat = fl.get('category') or 'general'
+    hv = 'ps-hv-%d' % (int(hashlib.sha256(d['file'].encode()).hexdigest()[:8], 16) % 4)
+    if cat == 'spine':
+        art = 'ps-art-cervical' if 'cervical' in t else 'ps-art-spine'
+    elif cat == 'heart':
+        art = 'ps-art-pacemaker' if any(k in t for k in ('pacemaker', 'aicd', 'icd')) else 'ps-art-heart'
+    elif cat == 'joint':
+        if any(k in t for k in ('hip', 'resurfacing')):
+            art = 'ps-art-hip'
+        elif any(k in t for k in ('shoulder', 'rotator', 'elbow')):
+            art = 'ps-art-shoulder'
+        else:
+            art = 'ps-art-knee'
+    elif cat == 'cosmetic':
+        if any(k in t for k in ('abdominoplasty', 'tummy', 'liposuction', 'body lift', 'lipoplasty')):
+            art = 'ps-art-tummy'
+        elif any(k in t for k in ('breast', 'mammoplasty')):
+            art = 'ps-art-breast'
+        elif 'hair' in t:
+            art = 'ps-art-hair'
+        else:
+            art = 'ps-art-face'
+    elif cat == 'obesity':
+        art = 'ps-art-stomach'
+    elif cat == 'neuro':
+        art = 'ps-art-cervical' if 'spine' in t else 'ps-art-neuro'
+    elif cat == 'dental':
+        art = 'ps-art-dental'
+    elif cat == 'eye':
+        art = 'ps-art-eye'
+    elif cat in ('urology', 'kidney'):
+        art = 'ps-art-kidney'
+    elif cat == 'liver':
+        art = 'ps-art-liver'
+    elif cat in ('gynae', 'fertility'):
+        art = 'ps-art-gynae'
+    elif cat == 'cancer':
+        if 'breast' in t:
+            art = 'ps-art-breast'
+        elif any(k in t for k in ('brain', 'pituitary', 'acoustic')):
+            art = 'ps-art-neuro'
+        elif any(k in t for k in ('thyroid', 'parotid')):
+            art = 'ps-art-thyroid'
+        elif any(k in t for k in ('renal', 'kidney', 'prostate', 'bladder')):
+            art = 'ps-art-kidney'
+        elif any(k in t for k in ('endometrial', 'ovarian', 'uter', 'cervical')):
+            art = 'ps-art-gynae'
+        elif any(k in t for k in ('oral', 'mouth', 'jaw', 'skin')):
+            art = 'ps-art-face'
+        else:
+            art = 'ps-art-cancer'
+    else:
+        if any(k in t for k in ('thyroid', 'neck', 'parathyroid')):
+            art = 'ps-art-thyroid'
+        elif any(k in t for k in ('foot', 'ankle', 'diabetic foot')):
+            art = 'ps-art-foot'
+        elif any(k in t for k in ('breast', 'abscess')):
+            art = 'ps-art-breast'
+        elif any(k in t for k in ('gall', 'liver', 'biliary', 'pancrea')):
+            art = 'ps-art-liver'
+        elif any(k in t for k in ('kidney', 'renal', 'prostate', 'bladder', 'uro')):
+            art = 'ps-art-kidney'
+        else:
+            art = 'ps-art-general'
+    return '%s %s' % (art, hv)
+
+
 def _card_html(c):
     return (
         '<a class="ps-card" href="/%s"><img src="%s" width="640" height="320" alt="" loading="lazy">'
@@ -456,11 +525,11 @@ def build(f):
     h1_html = (esc(h1[:-len(em)]) + '<em>' + esc(h1[-len(em):]) + '</em>') if em and h1.endswith(em) and len(em) < len(h1) else esc(h1)
     wa_btn = '<a class="n-btn sf-waSolid" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a>' % (WA_LINK, SVG['wa'])
     gold_ic = SVG['g_treat'].replace('stroke-width="2"', 'stroke-width="1.9"')
-    hero = ('<section class="sf-hero3 ps-hero ps-halftone ps-ht-soft"><div class="sf-w ps-hGrid"><div class="ps-hTxt">'
+    hero = ('<section class="sf-hero3 ps-hero %s ps-halftone ps-ht-soft"><div class="sf-w ps-hGrid"><div class="ps-hTxt">'
             '<a class="sf-h3Eye" href="%s">Patient Success Story%s</a><h1>%s</h1><p class="sf-h3Sub">%s</p>'
             '<p class="sf-h3Btns"><a class="n-btn gold" href="/quote.html">%sGet Expert Opinion<i class="ar">&rarr;</i></a>'
             '<a class="sf-h3Wa" href="%s" target="_blank" rel="noopener">%sWhatsApp Us</a></p></div></div></section>\n'
-            ) % (esc(par['href']), SVG['eye'], h1_html, esc(fl['hero_lead']), gold_ic, WA_LINK, SVG['wa'])
+            ) % (hero_art_class(d, fl), esc(par['href']), SVG['eye'], h1_html, esc(fl['hero_lead']), gold_ic, WA_LINK, SVG['wa'])
     # media row
     who = '%s, %s' % (name, country)
     if m['type'] == 'video':

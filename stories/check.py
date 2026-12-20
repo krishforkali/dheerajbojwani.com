@@ -116,6 +116,8 @@ def check(f):
     if b.errors or [t for t in b.stack if t not in ('html', 'body')]: e.append('HTML not balanced: ' + ', '.join((b.errors + b.stack)[:4]))
     for k in ('ps-story', 'ps-jour', 'sf-cta', 'ps-moreS', 'ps-signQ', 'ps-glance'):
         if page.count(k) < 1: e.append('section missing: ' + k)
+    if not re.search(r'\bps-art-[a-z]+\b', page):
+        e.append('missing ps-art-* hero artwork class')
     return e
 
 
