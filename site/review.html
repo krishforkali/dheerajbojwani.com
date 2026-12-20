@@ -171,7 +171,8 @@ body.dopen .side{transform:none}
   var fr = $("fr"), stage = $("stage"), tip = $("tip"), pop = $("pop");
   var doc = null, mode = P.get("m") === "comment" ? "comment" : "browse", cands = [], cur = null, onlyOpen = false, ov = null, pins = null;
   $("live").href = file;
-  fr.src = file;
+  /* the local server sends no cache headers, so the browser can keep showing an old copy of the page; a fresh query string forces the current file every time the review opens */
+  fr.src = file + "?v=" + Date.now();
 
   /* ---------- panel ---------- */
   function setRail(open) {
