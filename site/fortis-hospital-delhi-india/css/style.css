@@ -449,7 +449,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .rail-card .btn{padding-top:10px;padding-bottom:10px}
 }
 @media (min-width:1080px) and (max-height:700px){
-  .rail-sticky{position:static}
+  .rail-sticky{max-height:calc(100vh - 48px);overflow:auto}
 }
 
 .cases-foot{display:none;margin-top:16px}
@@ -518,3 +518,24 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .h-sec,.gal-h,.doc-sub,.cta-band h2{font-size:30px!important;line-height:1.2!important}
 .doc-prof{display:inline-block;margin-top:8px;font:600 .82rem/1 var(--text);color:var(--blue);text-decoration:none}
 .doc-prof:hover{text-decoration:underline}
+
+/* ---------- desktop scale: render at 100% browser zoom the way the page looks at 80% ---------- */
+@media (min-width:1080px){
+  html{zoom:.8}
+  .rail-sticky{top:30px}
+}
+
+/* no white strip between the page content and the footer on desktop */
+@media (min-width:1080px){.page{padding-bottom:0}}
+/* every FAQ is a bordered card; first one starts open but can be closed like the rest */
+.faq-list{border-top:0;display:flex;flex-direction:column;gap:12px}
+.faq-list details{border:1px solid var(--line-2);border-radius:12px;background:#fff;padding:0 16px}
+.faq-list details[open]{border-color:var(--gold-deep)}
+
+/* FAQ: all closed on load, light-blue bordered cards, breathing room above the footer */
+.faq-list details{border-color:#b9cfe0;border-radius:16px}
+.faq-list details[open]{border-color:var(--blue)}
+@media (min-width:1080px){.maincontent{padding-bottom:64px}}
+
+/* keep the enquiry form floating at every browser zoom / window height */
+@media (min-width:1080px){.rail-sticky{position:sticky}}
