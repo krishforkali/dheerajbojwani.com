@@ -87,14 +87,15 @@ def check(f):
     vital_yt = (d.get('vital') or {}).get('yt')
     if vital_yt and ('data-yt="' + vital_yt + '"') not in page:
         e.append('missing vital youtube video ' + vital_yt)
-    if d.get('sections') or d.get('countries') or d.get('tables'):
+    keep_secs = [sc for sc in (d.get('sections') or []) if sc.get('kind') not in ('surgeons', 'hospitals')]
+    if keep_secs or d.get('countries') or d.get('tables'):
         dir_m = re.search(r'<section class="sf-sec ps-dirSec">(.*?)</section>', page, re.S)
         if not dir_m:
             e.append('section missing: ps-dirSec')
         else:
             dw = Counter(words(dir_m.group(1)))
             old_d = Counter()
-            for sc in (d.get('sections') or []):
+            for sc in keep_secs:
                 old_d.update(words(sc['heading']))
                 for b in sc['blocks']: old_d.update(words(b['html']))
             if d.get('countries'):

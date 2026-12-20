@@ -199,7 +199,7 @@ def _dir_icon(kind):
 
 
 def dir_section(d):
-    secs = d.get('sections') or []
+    secs = [s for s in (d.get('sections') or []) if s.get('kind') not in ('surgeons', 'hospitals')]
     cntry = d.get('countries')
     tbls = d.get('tables') or []
     if not secs and not cntry and not tbls:
@@ -210,33 +210,18 @@ def dir_section(d):
         kind = s['kind']
         head = '<div class="ps-dirHead"><i>%s</i><h3>%s</h3></div>' % (_dir_icon(kind), esc(s['heading']))
         body = []
-        if kind in ('surgeons', 'hospitals'):
-            items = []
-            extra_p = []
-            for b in s['blocks']:
-                if b['tag'] in ('ul', 'ol'):
-                    items.extend(b.get('items') or [])
-                elif b['tag'] == 'p' and '•' in b['html']:
-                    items.extend([x.strip() for x in b['html'].split('•') if text_of(x).strip()])
-                elif b['tag'] == 'p':
-                    extra_p.append('<p>%s</p>' % b['html'])
-            if items:
-                body.append('<ul class="ps-dirList">%s</ul>' % ''.join('<li>%s</li>' % it for it in items))
-            body.extend(extra_p)
-            dir_cards.append('<article class="ps-dirCard">%s%s</article>' % (head, ''.join(body)))
-        else:
-            for b in s['blocks']:
-                if b['tag'] in ('ul', 'ol'):
-                    body.append('<%s class="ps-dirBul">%s</%s>' % (b['tag'], b['html'], b['tag']))
-                else:
-                    body.append('<p>%s</p>' % b['html'])
-            if s.get('image'):
-                im = s['image']
-                dims = img_dims(im['src'], im.get('w'), im.get('h'))
-                fig = '<figure class="ps-cityImg"><img src="%s"%s alt="%s" loading="lazy"></figure>' % (esc(im['src']), dims, esc(im.get('alt') or s['heading']))
-                info_cards.append('<article class="ps-dirCard">%s<div class="ps-cityRow"><div>%s</div>%s</div></article>' % (head, ''.join(body), fig))
+        for b in s['blocks']:
+            if b['tag'] in ('ul', 'ol'):
+                body.append('<%s class="ps-dirBul">%s</%s>' % (b['tag'], b['html'], b['tag']))
             else:
-                info_cards.append('<article class="ps-dirCard">%s%s</article>' % (head, ''.join(body)))
+                body.append('<p>%s</p>' % b['html'])
+        if s.get('image'):
+            im = s['image']
+            dims = img_dims(im['src'], im.get('w'), im.get('h'))
+            fig = '<figure class="ps-cityImg"><img src="%s"%s alt="%s" loading="lazy"></figure>' % (esc(im['src']), dims, esc(im.get('alt') or s['heading']))
+            info_cards.append('<article class="ps-dirCard">%s<div class="ps-cityRow"><div>%s</div>%s</div></article>' % (head, ''.join(body), fig))
+        else:
+            info_cards.append('<article class="ps-dirCard">%s%s</article>' % (head, ''.join(body)))
 
     parts = []
     if dir_cards:
