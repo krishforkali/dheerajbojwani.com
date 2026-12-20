@@ -2572,56 +2572,28 @@ html body.ps-page figcaption .ps-rate .ps-rStars .ps-rBg svg{color:rgba(18,59,93
 .sf-hero3.ps-hero.ps-hv-3::after{background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 42%,auto 40%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 24px top 22px,left 36px bottom 26px}
 @media(max-width:959px){.sf-hero3.ps-hero::after,.sf-hero3.ps-hero.ps-hv-1::after,.sf-hero3.ps-hero.ps-hv-2::after,.sf-hero3.ps-hero.ps-hv-3::after{background-image:linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),var(--ps-art-r,url(hero-bone-b.webp));background-size:32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,auto 26%;background-position:left 12px top 12px,left 12px top 12px,left 12px bottom 12px,left 12px bottom 12px,right 12px top 12px,right 12px top 12px,right 12px bottom 12px,right 12px bottom 12px,right 16px top 18px}}
 @media(max-width:599px){.sf-hero3.ps-hero::after,.sf-hero3.ps-hero.ps-hv-1::after,.sf-hero3.ps-hero.ps-hv-2::after,.sf-hero3.ps-hero.ps-hv-3::after{display:none}}
-.ps-art-tummy{--ps-art-r:url(hero-art-abdominoplasty.webp);--ps-art-l:url(hero-art-abdominoplasty.webp)}
+.ps-art-tummy{--ps-art-r:url(hero-art-abdominoplasty.webp);--ps-art-l:url(hero-art-stomach.webp)}
 .ps-art-heart{--ps-art-r:url(hero-art-heart.webp);--ps-art-l:url(hero-art-ecg.webp)}
 .ps-art-pacemaker{--ps-art-r:url(hero-art-pacemaker.webp);--ps-art-l:url(hero-art-ecg.webp)}
-.ps-art-knee{--ps-art-r:url(hero-art-knee.webp);--ps-art-l:url(hero-art-knee.webp)}
-.ps-art-hip{--ps-art-r:url(hero-art-hip.webp);--ps-art-l:url(hero-art-hip.webp)}
-.ps-art-shoulder{--ps-art-r:url(hero-art-shoulder.webp);--ps-art-l:url(hero-art-shoulder.webp)}
+.ps-art-knee{--ps-art-r:url(hero-art-knee.webp);--ps-art-l:url(hero-art-hip.webp)}
+.ps-art-hip{--ps-art-r:url(hero-art-hip.webp);--ps-art-l:url(hero-art-knee.webp)}
+.ps-art-shoulder{--ps-art-r:url(hero-art-shoulder.webp);--ps-art-l:url(hero-bone-a.webp)}
 .ps-art-spine{--ps-art-r:url(hero-bone-b.webp);--ps-art-l:url(hero-bone-a.webp)}
 .ps-art-cervical{--ps-art-r:url(hero-art-cervical.webp);--ps-art-l:url(hero-bone-a.webp)}
-.ps-art-face{--ps-art-r:url(hero-art-face.webp);--ps-art-l:url(hero-art-face.webp)}
-.ps-art-breast{--ps-art-r:url(hero-art-breast.webp);--ps-art-l:url(hero-art-breast.webp)}
-.ps-art-hair{--ps-art-r:url(hero-art-hair.webp);--ps-art-l:url(hero-art-hair.webp)}
-.ps-art-stomach{--ps-art-r:url(hero-art-stomach.webp);--ps-art-l:url(hero-art-stomach.webp)}
-.ps-art-neuro{--ps-art-r:url(hero-art-brain.webp);--ps-art-l:url(hero-art-brain.webp)}
-.ps-art-dental{--ps-art-r:url(hero-art-dental.webp);--ps-art-l:url(hero-art-dental.webp)}
-.ps-art-eye{--ps-art-r:url(hero-art-eye.webp);--ps-art-l:url(hero-art-eye.webp)}
-.ps-art-kidney{--ps-art-r:url(hero-art-kidney.webp);--ps-art-l:url(hero-art-kidney.webp)}
-.ps-art-liver{--ps-art-r:url(hero-art-liver.webp);--ps-art-l:url(hero-art-liver.webp)}
-.ps-art-gynae{--ps-art-r:url(hero-art-gynae.webp);--ps-art-l:url(hero-art-gynae.webp)}
-.ps-art-thyroid{--ps-art-r:url(hero-art-thyroid.webp);--ps-art-l:url(hero-art-thyroid.webp)}
-.ps-art-foot{--ps-art-r:url(hero-art-foot.webp);--ps-art-l:url(hero-art-foot.webp)}
-.ps-art-cancer{--ps-art-r:url(hero-art-oncology.webp);--ps-art-l:url(hero-art-oncology.webp)}
-.ps-art-general{--ps-art-r:url(hero-art-checkup.webp);--ps-art-l:url(hero-art-checkup.webp)}
-.sf-hero3.ps-hero::after{background-image:linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),var(--ps-art-r,url(hero-bone-b.webp)),var(--ps-art-l,url(hero-bone-a.webp));background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 44%,auto 38%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 28px top 24px,left 34px bottom 24px}
-.sf-hero3.ps-hero.ps-hv-1::after{background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 48%,auto 34%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 26px bottom 22px,left 30px top 22px}
-.sf-hero3.ps-hero.ps-hv-2::after{background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 46%,auto 36%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 32px center,left 28px bottom 22px}
-.sf-hero3.ps-hero.ps-hv-3::after{background-size:46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,46px 2px,2px 46px,auto 42%,auto 40%;background-position:left 22px top 22px,left 22px top 22px,right 22px top 22px,right 22px top 22px,left 22px bottom 22px,left 22px bottom 22px,right 22px bottom 22px,right 22px bottom 22px,right 24px top 22px,left 36px bottom 26px}
-@media(max-width:959px){.sf-hero3.ps-hero::after,.sf-hero3.ps-hero.ps-hv-1::after,.sf-hero3.ps-hero.ps-hv-2::after,.sf-hero3.ps-hero.ps-hv-3::after{background-image:linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),linear-gradient(rgba(245,197,24,.55),rgba(245,197,24,.55)),var(--ps-art-r,url(hero-bone-b.webp));background-size:32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,32px 2px,2px 32px,auto 26%;background-position:left 12px top 12px,left 12px top 12px,left 12px bottom 12px,left 12px bottom 12px,right 12px top 12px,right 12px top 12px,right 12px bottom 12px,right 12px bottom 12px,right 16px top 18px}}
-@media(max-width:599px){.sf-hero3.ps-hero::after,.sf-hero3.ps-hero.ps-hv-1::after,.sf-hero3.ps-hero.ps-hv-2::after,.sf-hero3.ps-hero.ps-hv-3::after{display:none}}
-.ps-art-tummy{--ps-art-r:url(hero-art-abdominoplasty.webp);--ps-art-l:url(hero-art-abdominoplasty.webp)}
-.ps-art-heart{--ps-art-r:url(hero-art-heart.webp);--ps-art-l:url(hero-art-ecg.webp)}
-.ps-art-pacemaker{--ps-art-r:url(hero-art-pacemaker.svg);--ps-art-l:url(hero-art-ecg.webp)}
-.ps-art-knee{--ps-art-r:url(hero-art-knee.webp);--ps-art-l:url(hero-art-knee.webp)}
-.ps-art-hip{--ps-art-r:url(hero-art-hip.svg);--ps-art-l:url(hero-art-hip.svg)}
-.ps-art-shoulder{--ps-art-r:url(hero-art-shoulder.svg);--ps-art-l:url(hero-art-shoulder.svg)}
-.ps-art-spine{--ps-art-r:url(hero-bone-b.webp);--ps-art-l:url(hero-bone-a.webp)}
-.ps-art-cervical{--ps-art-r:url(hero-art-cervical.svg);--ps-art-l:url(hero-bone-a.webp)}
-.ps-art-face{--ps-art-r:url(hero-art-face.webp);--ps-art-l:url(hero-art-face.webp)}
-.ps-art-breast{--ps-art-r:url(hero-art-breast.svg);--ps-art-l:url(hero-art-breast.svg)}
-.ps-art-hair{--ps-art-r:url(hero-art-hair.svg);--ps-art-l:url(hero-art-hair.svg)}
-.ps-art-stomach{--ps-art-r:url(hero-art-stomach.svg);--ps-art-l:url(hero-art-stomach.svg)}
-.ps-art-neuro{--ps-art-r:url(hero-art-brain.svg);--ps-art-l:url(hero-art-brain.svg)}
-.ps-art-dental{--ps-art-r:url(hero-art-dental.svg);--ps-art-l:url(hero-art-dental.svg)}
-.ps-art-eye{--ps-art-r:url(hero-art-eye.svg);--ps-art-l:url(hero-art-eye.svg)}
-.ps-art-kidney{--ps-art-r:url(hero-art-kidney.svg);--ps-art-l:url(hero-art-kidney.svg)}
-.ps-art-liver{--ps-art-r:url(hero-art-liver.svg);--ps-art-l:url(hero-art-liver.svg)}
-.ps-art-gynae{--ps-art-r:url(hero-art-gynae.svg);--ps-art-l:url(hero-art-gynae.svg)}
-.ps-art-thyroid{--ps-art-r:url(hero-art-thyroid.svg);--ps-art-l:url(hero-art-thyroid.svg)}
-.ps-art-foot{--ps-art-r:url(hero-art-foot.svg);--ps-art-l:url(hero-art-foot.svg)}
-.ps-art-cancer{--ps-art-r:url(hero-art-oncology.svg);--ps-art-l:url(hero-art-oncology.svg)}
-.ps-art-general{--ps-art-r:url(hero-art-checkup.svg);--ps-art-l:url(hero-art-checkup.svg)}
+.ps-art-face{--ps-art-r:url(hero-art-face.webp);--ps-art-l:url(hero-art-eye.webp)}
+.ps-art-breast{--ps-art-r:url(hero-art-breast.webp);--ps-art-l:url(hero-art-abdominoplasty.webp)}
+.ps-art-hair{--ps-art-r:url(hero-art-hair.webp);--ps-art-l:url(hero-art-face.webp)}
+.ps-art-stomach{--ps-art-r:url(hero-art-stomach.webp);--ps-art-l:url(hero-art-abdominoplasty.webp)}
+.ps-art-neuro{--ps-art-r:url(hero-art-brain.webp);--ps-art-l:url(hero-art-ecg.webp)}
+.ps-art-dental{--ps-art-r:url(hero-art-dental.webp);--ps-art-l:url(hero-art-face.webp)}
+.ps-art-eye{--ps-art-r:url(hero-art-eye.webp);--ps-art-l:url(hero-art-face.webp)}
+.ps-art-kidney{--ps-art-r:url(hero-art-kidney.webp);--ps-art-l:url(hero-art-checkup.webp)}
+.ps-art-liver{--ps-art-r:url(hero-art-liver.webp);--ps-art-l:url(hero-art-stomach.webp)}
+.ps-art-gynae{--ps-art-r:url(hero-art-gynae.webp);--ps-art-l:url(hero-art-oncology.webp)}
+.ps-art-thyroid{--ps-art-r:url(hero-art-thyroid.webp);--ps-art-l:url(hero-art-checkup.webp)}
+.ps-art-foot{--ps-art-r:url(hero-art-foot.webp);--ps-art-l:url(hero-art-knee.webp)}
+.ps-art-cancer{--ps-art-r:url(hero-art-oncology.webp);--ps-art-l:url(hero-art-checkup.webp)}
+.ps-art-general{--ps-art-r:url(hero-art-checkup.webp);--ps-art-l:url(hero-art-ecg.webp)}
 
 /* testimonial heroes: one fixed height on every page (title = 2 lines, subtitle = 3 lines) */
 .ps-hero .ps-hTxt{max-width:900px}
