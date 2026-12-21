@@ -1,0 +1,174 @@
+{
+  "slug": "dr-mehta-hospitals-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/DR. MEHTA HOSPITALS, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/5.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/4.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Dr. Mehta's Hospitals Chennai, photo 1"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Dr. Mehta's Hospitals Chennai, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Dr. Mehta's Hospitals Chennai, photo 3"
+      },
+      {
+        "file": "infra/1.jfif",
+        "focus": 0.4,
+        "alt": "Dr. Mehta's Hospitals Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Bhanu K",
+    "Dr. Dinesh R",
+    "Dr. Gopi Ramu",
+    "Dr. Govindaraj",
+    "Dr. Harishankar B G V",
+    "Dr. Kamala Kannan R",
+    "Dr. Karthikeyan Manickam",
+    "Dr. Mugundhan K",
+    "Dr. Naveen Raja R",
+    "Dr. Prabhakar D",
+    "Dr. Priya D",
+    "Dr. Priyadharshan K P",
+    "Dr. Pugazhendhi P",
+    "Dr. Sivasubramaniam K",
+    "Dr. Vijay Balaji M"
+  ],
+  "name": "Dr. Mehta's Hospitals Chennai",
+  "short": "Dr. Mehta's Hospitals",
+  "accreditations": [
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cardiac",
+    "ortho",
+    "gi",
+    "cancer",
+    "neuro",
+    "kidney"
+  ],
+  "tagline": "Paediatrics | Cardiology | Orthopaedics",
+  "lede": "Dr. Mehta's Hospitals is a multispecialty group in Chennai with 90+ years of experience, 400+ beds and 50+ specialties across its Chetpet and Velappanchavadi campuses.",
+  "about": "Dr. Mehta's Hospitals is a multispecialty hospital group in Chennai with more than 90 years of healthcare experience. It has 400+ beds and 50+ specialties across two campuses, Chetpet and Velappanchavadi. Both campuses provide 24-hour emergency services, and the hospital lists NABH, NABL and QAI-ER certification.",
+  "why": [
+    "90+ years of healthcare experience, 400+ beds and 50+ specialties on two Chennai campuses.",
+    "Centres of Excellence include paediatrics, NICU, PICU, obstetrics and gynaecology and emergency medicine.",
+    "Cardiology is a designated Centre of Excellence at the Velappanchavadi campus.",
+    "Medical and surgical oncology, plus surgical gastroenterology and general and laparoscopic surgery.",
+    "Adult ICU, PICU and NICU, with a negative-pressure isolation ward in the adult ICU.",
+    "Reports 100+ successful kidney transplants; 24-hour emergency services at both campuses."
+  ],
+  "facts": [
+    "Send records and scans for specialist assessment",
+    "Confirm visa documents with the hospital",
+    "Tell the hospital which language you need",
+    "Confirm stay with the hospital or arrange yourself",
+    "Agree follow-up with your specialist before discharge"
+  ],
+  "cards": [
+    "Share records, scans and medicines with the hospital before you travel.",
+    "Confirm transport and accommodation arrangements directly with the hospital.",
+    "Confirm visa documents and invitation needs directly with the hospital.",
+    "Tell the hospital which language you need when booking the appointment.",
+    "Billing team assists with insurance processes and cost estimates.",
+    "Leave with discharge records, prescriptions and follow-up instructions."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "You can contact the hospital for appointments and share your medical records, scans and medicines for specialist assessment. For complex cases, settle the specialist and treatment pathway before you book flights."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The hospital states its billing team assists with cost estimates and insurance processes. The final amount can change with investigations, treatment decisions and length of stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "The source does not confirm a dedicated medical visa invitation service. Please confirm visa documentation and invitation requirements directly with the hospital before you make travel plans."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The source does not clearly describe a dedicated airport pickup and accommodation programme. Please confirm with the hospital, or arrange these yourself near the correct campus."
+    ],
+    [
+      "Are interpreters available?",
+      "A detailed list of interpreter services or languages is not given. Tell the hospital which language you need when you make the appointment and ask whether an interpreter can be arranged."
+    ],
+    [
+      "Which campus should I choose?",
+      "Chetpet highlights paediatrics, obstetrics and gynaecology, PICU, NICU and emergency medicine. Velappanchavadi highlights cardiology, paediatrics, obstetrics and gynaecology, NICU and emergency medicine. Confirm the campus first."
+    ],
+    [
+      "Can kidney transplant patients be treated here?",
+      "The hospital reports 100+ successful kidney transplants and lists nephrology and urology. Confirm the current transplant programme, donor and recipient evaluation and the responsible team before travelling."
+    ],
+    [
+      "Can I follow up after returning home?",
+      "Agree follow-up with your treating specialist before discharge. Leave with discharge records, prescriptions, investigation results and clear instructions for continuing care with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Karthikeyan Manickam",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Prabhakar D",
+      "role": "Cardiology",
+      "note": "Preventive and interventional cardiologist"
+    },
+    {
+      "name": "Dr. Kamala Kannan R",
+      "role": "Surgical Gastroenterology",
+      "note": "Chetpet campus"
+    },
+    {
+      "name": "Dr. Sivasubramaniam K",
+      "role": "Medical Oncology and Radiation"
+    },
+    {
+      "name": "Dr. Priyadharshan K P",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Vijay Balaji M",
+      "role": "Medical Gastroenterology & Hepatology"
+    },
+    {
+      "name": "Dr. Priya D",
+      "role": "Surgical Oncology"
+    },
+    {
+      "name": "Dr. Bhanu K",
+      "role": "Neurology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Source gives no dedicated international patient services (visa, pickup, interpreters), so those sections say to confirm with the hospital. No prices given.",
+    "Paediatric, NICU and obstetrics strengths have no matching speciality keys in the standard list, so 6 general keys were used."
+  ]
+}

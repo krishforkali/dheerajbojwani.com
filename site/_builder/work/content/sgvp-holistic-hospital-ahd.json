@@ -1,0 +1,55 @@
+{
+  "name": "SGVP Holistic Hospital Ahmedabad",
+  "short": "SGVP Holistic Hospital",
+  "accreditations": [],
+  "specialities": ["cardiac", "cancer", "neuro", "ortho", "spine", "gi"],
+  "tagline": "Cardiac Care | Cancer Care | Neurosciences",
+  "lede": "A multispecialty hospital on the SGVP Campus in Ahmedabad, Gujarat. Explore cardiac, cancer, neuroscience, orthopaedic, spine and gastrointestinal care at SGVP Holistic Hospital.",
+  "about": "SGVP Holistic Hospital is a multispecialty hospital located within the SGVP Campus, Ahmedabad, Gujarat. It offers medical and surgical care across cardiac, cancer, neurosciences, orthopaedic, spine, gastrointestinal and renal services, with hospital-based critical care. Patients are advised to send records for specialist review and confirm travel and stay arrangements with the hospital before they travel.",
+  "why": [
+    "Multispecialty hospital on the SGVP Campus in Ahmedabad, Gujarat.",
+    "Cardiac, cancer, neurosciences, orthopaedic and spine departments with named consultants.",
+    "Medical and surgical care, including minimally invasive and conventional procedures.",
+    "Interventional cardiology, cardiac surgery and paediatric cardiology consultants.",
+    "Hospital-based critical-care support for patients needing higher-level inpatient care.",
+    "Rehabilitation and physiotherapy for recovery after surgery or major treatment."
+  ],
+  "facts": [
+    "Pre-travel record review recommended",
+    "Visa support to be confirmed with the hospital",
+    "Interpreter support to be requested before arrival",
+    "Accommodation planning for patient and attendant",
+    "Follow-up plan agreed with the treating team"
+  ],
+  "cards": [
+    "Send reports for specialist review and a preliminary opinion before you travel.",
+    "Airport transfer and admission arrangements to be confirmed in advance.",
+    "Medical visa and attendant documentation, checked against current official rules.",
+    "Interpreter support, requested before arrival with your language named.",
+    "Accommodation planned for the patient and attendant during the recovery stay.",
+    "Follow-up plan agreed with the treating specialist before you fly home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Ahmedabad?", "Pre-travel record review and specialist consultation should be requested before booking flights. Send recent reports, imaging, pathology, operative notes and your medication list."],
+    ["Can I get an approximate treatment cost in advance?", "A preliminary estimate can be requested from your available medical records. The final amount may change after examination, extra investigations or a change in the treatment plan."],
+    ["Does the hospital help with medical visa documents?", "Please confirm the current medical-visa and invitation-letter support with the hospital's international patient or administrative team. Check official visa rules for your nationality."],
+    ["Is airport pickup and accommodation arranged?", "Confirm airport transport and accommodation help with the hospital before you travel. Choose accommodation by distance, lift access and caregiver needs, as your stay may outlast your admission."],
+    ["Are interpreters available?", "Request interpreter support before arrival and confirm that your required language is available."],
+    ["Is robotic surgery available?", "Confirm whether robotic surgery is available for your procedure and suitable for your case. The hospital's orthopaedic team lists robotic knee replacement among its procedures."],
+    ["Does the hospital provide cancer treatment beyond surgery?", "The hospital lists medical oncology, haemato-oncology including bone marrow transplantation, and head and neck surgical oncology. Confirm the services needed for your cancer type."],
+    ["Can I follow up after returning to my home country?", "Agree the follow-up and communication process with your treating specialist before you leave Ahmedabad, and keep your discharge documents and imaging."]
+  ],
+  "doctors": [
+    {"name": "Dr. Krishnakishore Goyal", "role": "Interventional Cardiologist", "note": "Complex angioplasty and pacemaker implantation"},
+    {"name": "Dr. Sagar Betai", "role": "Director, Neurosciences", "note": "Head, Division of Neuromodulation"},
+    {"name": "Dr. Amit Chandan", "role": "Cardiothoracic & Vascular Surgeon"},
+    {"name": "Dr. Jatin Vadodaria", "role": "Orthopaedics & Joint Replacement", "note": "Robotic and unicondylar knee replacement"},
+    {"name": "Dr. Mansi Shah", "role": "Medical Oncologist"},
+    {"name": "Dr. Abhishek Dudhatra", "role": "Haemato-Oncologist", "note": "Blood cancers and bone marrow transplantation"},
+    {"name": "Dr. Ravi Jain", "role": "Urologist", "note": "RIRS kidney stone removal and laser procedures"},
+    {"name": "Dr. Abhinav Jain", "role": "Gastroenterologist & Hepatologist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Source document is generic: it says doctors, bed capacity, robotic systems, transplant programmes and international services must be confirmed with the hospital. No beds, accreditations or prices stated."]
+}

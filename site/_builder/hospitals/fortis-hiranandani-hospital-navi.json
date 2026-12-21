@@ -1,0 +1,174 @@
+{
+  "slug": "fortis-hiranandani-hospital-navi-mumbai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Navi Mumbai/FORTIS HIRANANDANI HOSPITAL, NAVI MUMBAI",
+  "city": "Navi Mumbai",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/4.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Fortis Hiranandani Hospital Navi Mumbai, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Fortis Hiranandani Hospital Navi Mumbai, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Fortis Hiranandani Hospital Navi Mumbai, photo 3"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Fortis Hiranandani Hospital Navi Mumbai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhay Jain",
+    "Dr. Adulkar Deepanjali G",
+    "Dr. Akshay Kiran Rathod",
+    "Dr. Amit Vatkar",
+    "Dr. Anil Potdar",
+    "Dr. Atul Vinayak Ingle",
+    "Dr. Avanish Saklani",
+    "Dr. Farah Atul Ingale",
+    "Dr. Gurneetsingh Sawhney",
+    "Dr. Jeyhan Boman Dhabhar",
+    "Dr. Prashant Vasant Bhamare",
+    "Dr. Raghuprasad Varma",
+    "Dr. Samir Jagannath Kale",
+    "Dr. Soumyan Dey",
+    "Dr. Sourabh Shirish Kulkarni",
+    "Dr. Subhaprakash Sanyal",
+    "Dr. Vikram Raut"
+  ],
+  "name": "Fortis Hiranandani Hospital Navi Mumbai",
+  "short": "Fortis Hiranandani Hospital",
+  "accreditations": [
+    "nabh"
+  ],
+  "specialities": [
+    "ortho",
+    "cardiac",
+    "cancer",
+    "neuro",
+    "gi",
+    "kidney"
+  ],
+  "tagline": "Joint Replacement | Cardiac | Oncology",
+  "lede": "A multispeciality tertiary-care hospital in Vashi, Navi Mumbai with 150+ beds. Explore orthopaedic, cardiac, cancer and neuro care at Fortis Hiranandani Hospital Navi Mumbai, with international patient support.",
+  "about": "Fortis Hiranandani Hospital Navi Mumbai, in Vashi, is a multispeciality tertiary-care hospital with 150+ beds and advanced diagnostics. It was the first hospital in Navi Mumbai to receive NABH accreditation. Fortis international patient services support overseas patients with records review, visas, transfers, accommodation and interpreters.",
+  "why": [
+    "Multispeciality tertiary-care hospital in Vashi with 150+ beds and a state-of-the-art ICU.",
+    "Listed as the first hospital in Navi Mumbai to receive NABH accreditation.",
+    "Orthopaedics with robotic knee replacement and complex revision joint surgery.",
+    "Surgical, medical and radiation oncology plus haematology for multidisciplinary cancer care.",
+    "Cardiology and cardio-thoracic and vascular surgery under one roof.",
+    "Fortis international services cover visa help, airport transfers, accommodation and interpreters."
+  ],
+  "facts": [
+    "Pre-travel second opinion via Fortis services",
+    "Medical visa and FRRO assistance",
+    "Interpreter and language assistance",
+    "Airport transfers and accommodation support",
+    "Follow-up coordinated with your treating team"
+  ],
+  "cards": [
+    "Submit your records for specialist review and treatment planning.",
+    "Airport transfers and local travel arrangements through Fortis services.",
+    "Visa-related documentation and coordination for patients and attendants.",
+    "Interpreter and language support, requested before arrival.",
+    "Accommodation assistance near the hospital in Vashi.",
+    "Written follow-up instructions and coordination with your treating team."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Yes. Fortis Healthcare has international-patient pathways through which records can be submitted for specialist review and treatment planning. This helps before you book flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "The international-patient team can help with an estimate from the medical information available. The final amount may change after examination, extra investigations, complications or a change in the plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Fortis International Patient Services helps eligible patients and attendants with medical-visa documentation and coordination. Check current Indian visa requirements before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Fortis international-patient services include help with airport transfers and accommodation. Tell the team your needs before arrival so travel and admission can be coordinated."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Interpreter and language assistance is available through Fortis international-patient support. Request the language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures and specialities, including robotic knee replacement. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Does the hospital provide cancer treatment beyond surgery?",
+      "Yes. It offers surgical oncology, medical oncology, radiation oncology and haematology. The right mix of surgery, systemic treatment and radiation depends on the type and stage of cancer."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up can be coordinated with the treating team after discharge. Before you leave, get written follow-up instructions and agree how consultations and reports will be handled."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sourabh Shirish Kulkarni",
+      "role": "Director & HOD, Orthopaedics",
+      "note": "Robotic knee and hip replacement"
+    },
+    {
+      "name": "Dr. Soumyan Dey",
+      "role": "Director, Urology"
+    },
+    {
+      "name": "Dr. Atul Vinayak Ingle",
+      "role": "Director, Nephrology"
+    },
+    {
+      "name": "Dr. Abhay Jain",
+      "role": "Cardio Thoracic Vascular Surgery"
+    },
+    {
+      "name": "Dr. Anil Potdar",
+      "role": "Consultant, Cardiology"
+    },
+    {
+      "name": "Dr. Avanish Saklani",
+      "role": "Consultant, Surgical Oncology"
+    },
+    {
+      "name": "Dr. Vikram Raut",
+      "role": "Consultant, GI Surgery"
+    },
+    {
+      "name": "Dr. Samir Jagannath Kale",
+      "role": "Consultant, Neuro and Spine Surgery"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "NABH included from 'first hospital in Navi Mumbai to receive NABH accreditation'; confirm it is current.",
+    "Document gives no transplant programme, no bed breakdown beyond 150+, and no prices. Dr. Atul Vinayak Ingle also listed at another Fortis location; Dr. Prashant Vasant Bhamare (also in Cloudnine doc) not used."
+  ]
+}

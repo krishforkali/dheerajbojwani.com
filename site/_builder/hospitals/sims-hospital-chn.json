@@ -1,0 +1,177 @@
+{
+  "slug": "sims-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/SIMS HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Exterior_Vadapalani_Campus.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Hospital_Exterior_Vadapalani_Campus.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Hospital_Exterior_Vadapalani_Campus.jpg",
+        "focus": 0.4,
+        "alt": "SIMS Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Hospital_Main_Building.jpg",
+        "focus": 0.4,
+        "alt": "SIMS Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Exterior_Vadapalani_Campus.jpg",
+        "focus": 0.4,
+        "alt": "SIMS Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Main_Building.jpg",
+        "focus": 0.4,
+        "alt": "SIMS Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Anand_Praveen_Kumar_A",
+    "Dr_G_Venkatesh_Kumar",
+    "Dr_K_Jai_Shankar",
+    "Dr_K_R_Suresh_Bapu",
+    "Dr_Muthu_Veeramani",
+    "Dr_P_Lakshmi_Narasimman",
+    "Dr_P_Suryanarayan",
+    "Dr_Patta_Radhakrishna",
+    "Dr_Saravanan_Periasamy",
+    "Dr_Senthil_Ganesan",
+    "Dr_Shanmugasundaram_Rajaian",
+    "Dr_Sumana_Premkumar",
+    "Dr_T_S_Srinath",
+    "Dr_V_M_Durai_Mavalavan",
+    "Dr_V_V_Bashi",
+    "Dr_Vijay_C_Bose",
+    "Dr_Vijay_Sankaran",
+    "Dr_Vishwaraj_Ratha",
+    "Dr_Vivekanandan_Shanmugam"
+  ],
+  "name": "SIMS Hospital Chennai",
+  "short": "SIMS Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "liver",
+    "kidney",
+    "neuro",
+    "cardiac",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Transplantation | Robotic Surgery",
+  "lede": "A 345-bed tertiary and multispeciality hospital in Vadapalani, Chennai, with a focus on super-speciality and multi-organ transplant care. SIMS Hospital Chennai has an international patient desk that runs round the clock.",
+  "about": "SIMS Hospital Chennai is a tertiary and multispeciality hospital on Jawaharlal Nehru Salai (100 Feet Road), Vadapalani, next to Vadapalani Metro Station. It lists 345 beds, 15 operating theatres, two cath labs and two robotic surgical systems. The International Patients Desk reviews records before travel and supports you through treatment and follow-up.",
+  "why": [
+    "345 beds, 15 operating theatres and two cath labs in one multispeciality hospital.",
+    "Kidney and liver transplantation, with heart, lung, pancreas and other transplant services also listed.",
+    "Institute of Oncology affiliated with the National Cancer Grid, with multidisciplinary tumour-board care.",
+    "Two robotic surgical systems used across urology, gynaecology, GI, oncology, ENT and cardiothoracic surgery.",
+    "Separate ICUs including Neuro, Cardiothoracic, Paediatric, Neonatal and Burns ICU.",
+    "128 multi-slice CT, 1.5 Tesla MRI and an 18,000 sq ft laboratory facility."
+  ],
+  "facts": [
+    "Pre-travel review by the International Patients Desk",
+    "Visa assistance for international patients",
+    "Arabic, Spanish, French, Italian, Urdu and more",
+    "Hotel and accommodation assistance",
+    "Phone, email and video follow-up"
+  ],
+  "cards": [
+    "Send your records for review through the International Patients Desk before you travel.",
+    "Help with travel arrangements and airport-related support.",
+    "Assistance with visa-related arrangements.",
+    "Interpreters for Arabic, Spanish, French, Italian, Urdu and others.",
+    "Help with hotel bookings and accommodation for patient and attendant.",
+    "Follow-up by phone, email and video consultation after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. SIMS has an International Patient Services pathway for overseas patients. Medical information is coordinated and reviewed before arrival. The plan stays provisional until you are examined and tested in Chennai."
+    ],
+    [
+      "Can I get a treatment cost estimate in advance?",
+      "Cost-estimate coordination is part of the international service. Ask for a written estimate that states what is included, such as room category, ICU days, implants and investigations, and what could change the final bill."
+    ],
+    [
+      "Does SIMS help with medical visas?",
+      "Yes. The international-patient service includes assistance with visa-related arrangements. Check the Indian medical visa and attendant requirements for your nationality before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The service helps with travel, airport-related arrangements, hotel bookings and accommodation. Tell the team early if you need lift access, limited walking distance or oxygen support."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. The International Patients Desk operates around the clock and offers help in Arabic, Spanish, French, Italian and Urdu, with other languages subject to availability."
+    ],
+    [
+      "Is robotic surgery available?",
+      "SIMS lists two robotic surgical systems used for selected urology, gynaecology, GI, surgical oncology, ENT, general and cardiothoracic procedures. Whether robotic surgery suits you depends on your diagnosis."
+    ],
+    [
+      "Does SIMS perform organ transplants?",
+      "Yes. Kidney and liver transplantation are major programmes, with living-donor and deceased-donor procedures. Donor and recipient suitability need detailed assessment in India and cannot be confirmed from documents alone."
+    ],
+    [
+      "Can follow-up continue after I return home?",
+      "Yes. Follow-up support continues by phone, email and video consultation. Ask the team for your discharge summary, follow-up plan and fit-to-fly documents before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Vijay_C_Bose",
+      "role": "Joint Director, Orthopaedics",
+      "note": "More than 40 years of experience"
+    },
+    {
+      "name": "Dr_Saravanan_Periasamy",
+      "role": "Director, Surgical Oncology",
+      "note": "Leads multidisciplinary tumour-board discussions"
+    },
+    {
+      "name": "Dr_Muthu_Veeramani",
+      "role": "Director, Urology and Renal Transplant",
+      "note": "More than 30 years of experience"
+    },
+    {
+      "name": "Dr_K_R_Suresh_Bapu",
+      "role": "Director, Neurosurgery"
+    },
+    {
+      "name": "Dr_V_V_Bashi",
+      "role": "Director, Cardiothoracic Surgery"
+    },
+    {
+      "name": "Dr_Patta_Radhakrishna",
+      "role": "Director, Surgical Gastroenterology"
+    },
+    {
+      "name": "Dr_G_Venkatesh_Kumar",
+      "role": "Senior Consultant, Orthopaedics",
+      "note": "19 years of clinical experience"
+    },
+    {
+      "name": "Dr_Vivekanandan_Shanmugam",
+      "role": "Lead Surgeon, Liver Transplantation"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No accreditation (JCI, NABH, NABL) is stated in the document, so none is shown.",
+    "No prices in the document."
+  ]
+}

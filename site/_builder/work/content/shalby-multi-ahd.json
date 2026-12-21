@@ -1,0 +1,54 @@
+{
+  "name": "Shalby Multi-Specialty Hospital Ahmedabad",
+  "short": "Shalby Hospital",
+  "accreditations": ["nabh", "nabl"],
+  "specialities": ["ortho", "robotic", "spine", "cancer", "cardiac", "neuro"],
+  "tagline": "Joint Replacement | Orthopaedics | Cancer Care",
+  "lede": "A 201-bed multispecialty hospital on S.G. Road, Ahmedabad, with a long-standing focus on joint replacement. Explore orthopaedic, cancer, cardiac and neuro care at Shalby Multi-Specialty Hospital.",
+  "about": "Shalby Multi-Specialty Hospital is the flagship hospital of Shalby Hospitals, opposite Karnavati Club on S.G. Road, Ahmedabad. Established in 2007 with 201 beds, it has 12 operation theatres, 24-hour emergency and trauma care, and NABH and NABL accreditation. Its international patient programme covers pre-travel consultations, cost estimates, airport transfers, accommodation help and a dedicated relationship manager.",
+  "why": [
+    "Established 2007 with 201 beds and a long-standing focus on orthopaedics and joint replacement.",
+    "CUVIS robotic system used for selected robotic knee-replacement procedures.",
+    "Cardiac, oncology, neuro, kidney and gastro sciences under one roof.",
+    "12 operation theatres and a 24-hour emergency and trauma centre.",
+    "Intensive care with mechanical ventilation, haemodialysis, CRRT and IABP support.",
+    "PET-CT imaging and a dedicated relationship manager for international patients."
+  ],
+  "facts": [
+    "Telemedicine and record review before travel",
+    "Visa invitation letter and visa procedure help",
+    "Translator assistance on request",
+    "Guest houses, hotels and service apartments",
+    "Online and video follow-up consultations"
+  ],
+  "cards": [
+    "Online diagnosis, treatment planning and telemedicine consultation before travel.",
+    "Airport pickup and drop-off, plus travel assistance and a relationship manager.",
+    "Help with medical visa invitation letters and visa procedures.",
+    "Translator assistance; request your language before arrival.",
+    "Guest houses, hotels and apartments near the hospital, with attendant stay options.",
+    "Online and video follow-up after you return home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Ahmedabad?", "Yes. The international patient programme offers online diagnosis and treatment planning and telemedicine consultations before travel. You can submit your medical information for specialist assessment."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. Cost estimation is part of the international patient services. The final amount may change after examination, extra investigations, a change in treatment or a longer hospital stay."],
+    ["Does the hospital help with medical visa documents?", "Yes. The international patient services include help with medical visa invitation letters and visa procedures. Please also check current Indian visa requirements before you travel."],
+    ["Is airport pickup and accommodation arranged?", "Yes. Shalby states airport pickup and drop-off can be arranged for international patients. The team also assists with hotels, guest houses and apartments near the hospital."],
+    ["Are interpreters available?", "Yes. Translator assistance is listed among the international patient services. Please request your language before you arrive."],
+    ["Is robotic surgery available?", "For selected procedures. The hospital uses the CUVIS Joint System for robotic-assisted joint replacement and offers robotic-assisted surgery in some oncology procedures. Suitability depends on your diagnosis and surgeon's advice."],
+    ["Does the hospital provide cancer treatment beyond surgery?", "Yes. The oncology services include surgical, medical and radiation oncology, so a plan can combine treatments when clinically appropriate. PET-CT imaging supports diagnosis and staging."],
+    ["Can I continue follow-up after returning home?", "Yes. The international patient programme provides continued coordination and online or video consultations after you return home."]
+  ],
+  "doctors": [
+    {"name": "Dr. Vikram Shah", "role": "Chairman & MD, Joint Replacement", "note": "Founder and Director of Knee Replacement Surgery"},
+    {"name": "Dr. Pranay Gujjar", "role": "Orthopaedics & Joint Replacement", "note": "Hip and knee replacement"},
+    {"name": "Dr. Riddhi Patel", "role": "Neurologist, Neuro Sciences"},
+    {"name": "Dr. Juhi Patel", "role": "Obstetrics & Gynaecology"},
+    {"name": "Dr. Nikita Rajguru", "role": "Pulmonology"},
+    {"name": "Dr. Anish Nagpal", "role": "Laparoscopic & Bariatric Surgery"},
+    {"name": "Dr. Darshini Vikram Shah", "role": "Head, Dental Cosmetic & Implantology"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Only 7 doctor photos, so 7 doctors returned. Document names no cancer, cardiac or spine doctors, so those speciality keys rest on department listings only."]
+}

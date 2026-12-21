@@ -1,0 +1,170 @@
+{
+  "slug": "u-n-mehta-institute-of-cardiology-research-centre-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/U.N. MEHTA INSTITUTE OF CARDIOLOGY & RESEARCH CENTRE, AHMEDABAD",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/1.jfif",
+        "focus": 0.4,
+        "alt": "U.N. Mehta Institute of Cardiology Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "U.N. Mehta Institute of Cardiology Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "U.N. Mehta Institute of Cardiology Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/1.jfif",
+        "focus": 0.4,
+        "alt": "U.N. Mehta Institute of Cardiology Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhay",
+    "Dr. Amit Mishra",
+    "Dr. Bhavik Champaneri",
+    "Dr. Chirag Doshi",
+    "Dr. Gajendra Lalsahab Dubey",
+    "Dr. Hasit Suresh Joshi",
+    "Dr. Jayesh Somabhai Prajapati",
+    "Dr. Maruti Haranal",
+    "Dr. Ramesh Patel",
+    "Dr. Shyam Sunder Kothari",
+    "Dr. Sibasis Shasikant Sahoo",
+    "Dr. Tarun Parmar",
+    "Dr. Tushar Gajjar"
+  ],
+  "name": "U.N. Mehta Institute of Cardiology Ahmedabad",
+  "short": "U.N. Mehta Institute",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "robotic",
+    "paeds",
+    "neonatal",
+    "pulmo",
+    "kidney"
+  ],
+  "tagline": "Cardiology | Cardiac Surgery | Heart Transplant",
+  "lede": "A dedicated 1,251-bed cardiac hospital on the Civil Hospital Campus in Asarwa, Ahmedabad. Explore adult and paediatric heart care at U.N. Mehta Institute of Cardiology & Research Centre.",
+  "about": "U.N. Mehta Institute of Cardiology & Research Centre is a dedicated single-super-speciality cardiac hospital on the Civil Hospital Campus, Asarwa, Ahmedabad. It is an autonomous institution promoted by the Government of Gujarat, with 1,251 beds, 15 cardiac operation theatres and 6 cardiac cath labs. Its Medical Value Travel service supports international patients with teleconsultation, visa help and accommodation.",
+  "why": [
+    "Dedicated cardiac hospital with 1,251 beds, promoted by the Government of Gujarat.",
+    "15 cardiac operation theatres, 6 cardiac cath labs and 513 cardiac ICU beds (2025 statistics).",
+    "62 heart transplants and 162 robotic cardiac surgeries reported through 31 December 2025.",
+    "Complex PCI, electrophysiology, pacemaker and device therapy, TAVI and EVAR/TEVAR.",
+    "Paediatric cardiology, congenital heart surgery, fetal cardiology and neonatal cardiac care.",
+    "3D and 4D echocardiography, cardiac CT and a 3-Tesla cardiac MRI facility."
+  ],
+  "facts": [
+    "Teleconsultation through Medical Value Travel",
+    "Medical visa and attendant documentation help",
+    "Language-interpreter support",
+    "Guest-house or hotel help within your budget",
+    "Follow-up on the OPD date in the discharge card"
+  ],
+  "cards": [
+    "Teleconsultation and appointment coordination before you travel.",
+    "Single point of contact for non-medical coordination, FRRO and SIM-card help.",
+    "Help with medical visa documentation, attendant requirements and visa extension.",
+    "Language-interpreter support; request it in advance.",
+    "Guest-house or hotel arrangements according to your preferred budget.",
+    "Discharge summary, medication plan and follow-up instructions before you leave."
+  ],
+  "faq": [
+    [
+      "Can my cardiac reports be reviewed before I travel to Ahmedabad?",
+      "You can share relevant medical information with the Medical Value Travel service for appointment and treatment planning. A final decision may still need examination and tests after you arrive."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate that states which investigations, procedure charges and stay are included. The institute says patients should receive estimated total costs and a detailed bill at discharge. The final amount may change."
+    ],
+    [
+      "Does the institute help with medical visa documents?",
+      "Yes. The Medical Value Travel department states that it assists international patients with medical visa documentation and attendant requirements, and with visa extension and FRRO formalities."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The department can help arrange guest-house or hotel accommodation to your budget. Confirm transport and airport arrangements with the team before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language-interpreter support is listed among the services for overseas patients. Request it in advance and confirm your language."
+    ],
+    [
+      "Is robotic cardiac surgery available?",
+      "Yes, for selected procedures. The institute states robotic cardiac surgery using the Da Vinci Xi system has been performed, including robotic-assisted minimally invasive CABG. Suitability depends on your diagnosis."
+    ],
+    [
+      "Can international patients be evaluated for heart transplantation?",
+      "Heart transplantation is among the advanced services, with 62 heart transplants reported through 2025. Eligibility needs detailed evaluation and compliance with Indian requirements."
+    ],
+    [
+      "How long should I stay in Ahmedabad after cardiac surgery?",
+      "The institute states long-distance travel is normally considered 2 to 4 weeks after surgery, after stitch removal. Your treating doctor makes the final decision."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Jayesh Somabhai Prajapati",
+      "role": "Professor & Head, Cardiology",
+      "note": "28 years of experience"
+    },
+    {
+      "name": "Dr. Gajendra Lalsahab Dubey",
+      "role": "Professor, Interventional Cardiology",
+      "note": "More than 6,000 coronary angioplasties"
+    },
+    {
+      "name": "Dr. Chirag Doshi",
+      "role": "Director, Paediatric CVTS"
+    },
+    {
+      "name": "Dr. Shyam Sunder Kothari",
+      "role": "Professor, Cardiology"
+    },
+    {
+      "name": "Dr. Hasit Suresh Joshi",
+      "role": "Professor, Cardiology"
+    },
+    {
+      "name": "Dr. Bhavik Champaneri",
+      "role": "Paediatric Cardiology"
+    },
+    {
+      "name": "Dr. Amit Mishra",
+      "role": "Paediatric CVTS"
+    },
+    {
+      "name": "Dr. Ramesh Patel",
+      "role": "Cardiac Anaesthesia",
+      "note": "More than 24 years of experience"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Cardiology-only institute: fewer than 6 supported keys. cardiac, robotic, paeds (paediatric cardiology), neonatal (neonatal cardiac care) are supported; pulmo (lung transplant facilities) and kidney (haemodialysis in ICU) are the closest and weak.",
+    "Photo 'Dr. Abhay' matches 'Dr. Abhay Pota' in the document; not used. Document gives no airport pickup statement."
+  ]
+}

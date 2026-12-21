@@ -1,0 +1,82 @@
+{
+  "name": "KIMS Hospitals Hyderabad",
+  "short": "KIMS Hospitals",
+  "accreditations": [],
+  "specialities": ["cardiac", "cancer", "neuro", "ortho", "liver", "kidney"],
+  "tagline": "Cardiac Sciences | Oncology | Transplants",
+  "lede": "KIMS Hospitals is a private tertiary and quaternary-care hospital network in Hyderabad, with campuses in Kondapur and Secunderabad and a dedicated international patient team.",
+  "about": "KIMS Hospitals is a major private hospital network in Hyderabad, Telangana, with campuses in Kondapur and Secunderabad. It offers cardiac sciences, oncology, neurosciences, orthopaedics, spine, renal care, transplantation, gastroenterology and critical care, backed by MRI, CT and PET-CT. The international patient team reviews your records before you travel and supports you through treatment and follow-up.",
+  "why": [
+    "Cardiac services include interventional cardiology, cardiac surgery and heart and lung transplantation.",
+    "Multidisciplinary cancer care covers surgical, medical and radiation oncology, plus haematology and BMT.",
+    "Transplant services cover kidney, liver, heart, lung and bone marrow, depending on the campus.",
+    "Minimally invasive and robotic surgery is offered for selected procedures.",
+    "Advanced MRI, CT, PET-CT and nuclear medicine support diagnosis and cancer staging.",
+    "Critical-care support is available for complex medical, surgical, cardiac and transplant patients."
+  ],
+  "facts": [
+    "Record review and specialist opinion before travel",
+    "Visa-related assistance for medical travel",
+    "Interpreter support, requested in advance",
+    "Hotel and serviced apartment planning",
+    "Follow-up agreed with your treating specialist"
+  ],
+  "cards": [
+    "Specialists review your records and give a preliminary opinion and estimate.",
+    "Airport transport coordinated, depending on the campus.",
+    "Help with documents for medical and attendant visas.",
+    "Interpreters can be arranged if you ask before arrival.",
+    "Accommodation planning near the Kondapur or Secunderabad campus.",
+    "Remote follow-up agreed with your treating specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. You can arrange specialist consultation and a pre-travel medical review through the appropriate KIMS team. This is advisable before booking flights for complex cancer, transplant, cardiac, neurological, orthopaedic or major surgical treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be given from your records and the proposed treatment. The final amount can change after examination, new investigations, a change of plan, complications or a longer hospital stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "International patient coordination can help with the documents and hospital requirements for medical travel. Please check the current Indian visa rules for your nationality, including attendant documents."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The team can help with airport transport and accommodation planning, depending on the services at the relevant KIMS campus. Please tell them your needs before you arrive."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance can be arranged for international patients. Please ask in advance, especially for consent discussions, treatment instructions, medication advice and discharge planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, robotic and minimally invasive approaches are available for selected procedures within the KIMS network. Suitability depends on your diagnosis, anatomy, disease stage and the surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at KIMS Hospitals?",
+      "KIMS has transplant programmes for selected organs, supported by multidisciplinary teams and critical care. Eligibility and donor and recipient suitability need detailed medical evaluation and must follow Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Follow-up can be discussed with your treating KIMS specialist before discharge. Agree the method of contact, tests, medicines and coordination with your local doctor before you fly home."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr_Bhaskar_Rao_B", "role": "Cardiothoracic Surgery", "note": "Chairman & Managing Director, KIMS Hospitals"},
+    {"name": "Dr_Sandeep_Attawar", "role": "Heart & Lung Transplantation", "note": "Director, mechanical circulatory support"},
+    {"name": "Dr_Ravi_Kumar_Aluri", "role": "Cardiac Sciences, Kondapur", "note": "Chief Interventional Cardiologist"},
+    {"name": "Dr_Manas_Kumar_Panigrahi", "role": "Neurosurgery, Secunderabad", "note": "HOD & Sr. Consultant"},
+    {"name": "Dr_Satish_Pawar", "role": "Surgical Oncology, Kondapur", "note": "Clinical Director, Oncology Services"},
+    {"name": "Dr_Sai_Laxman_Anne", "role": "Orthopaedics & Joint Replacement", "note": "Clinical Director, Kondapur"},
+    {"name": "Dr_Venugopal_Kota", "role": "HPB & Liver Transplant Surgery", "note": "Senior Consultant, Secunderabad"},
+    {"name": "Dr_V_S_Reddy", "role": "Nephrology, Secunderabad", "note": "Senior Consultant Nephrologist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Source gives no bed count and no accreditations, so none are shown.",
+    "Doctor photo names use underscores as listed. Source says confirm campus and treating consultant with the hospital."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "jaslok-hospital-research-centre-mumbai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Mumbai/JASLOK HOSPITAL & RESEARCH CENTRE, MUMBAI",
+  "city": "Mumbai",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/4.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Jaslok Hospital & Research Centre Mumbai, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Jaslok Hospital & Research Centre Mumbai, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Jaslok Hospital & Research Centre Mumbai, photo 3"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Jaslok Hospital & Research Centre Mumbai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. A. B. Mehta",
+    "Dr. Ajit Desai",
+    "Dr. Amit Sharma",
+    "Dr. Darius F. Soonawalla",
+    "Dr. Ganapathi Bhat",
+    "Dr. Gautam Zaveri",
+    "Dr. Joy Desai",
+    "Dr. Kamran Khan",
+    "Dr. Mukul Roy",
+    "Dr. Ninad V. Katdare",
+    "Dr. Pravin Omprakash Agrawal",
+    "Dr. Reetu Jain",
+    "Dr. Sanjay Nagral",
+    "Dr. Santosh Raghunath Gawali",
+    "Dr. Shailesh Raina",
+    "Dr. Sharmila Agarwal",
+    "Dr. Shubhranshu S. Mohanty",
+    "Dr. Vaibhav Kasodekar",
+    "Dr. Vivek Shetty"
+  ],
+  "name": "Jaslok Hospital & Research Centre Mumbai",
+  "short": "Jaslok Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "urology",
+    "kidney",
+    "robotic",
+    "cardiac",
+    "gi"
+  ],
+  "tagline": "Cancer Care | Renal Transplant | Robotic Surgery",
+  "lede": "A 350-bed tertiary-care multi-speciality hospital on Peddar Road, South Mumbai. Jaslok Hospital & Research Centre offers cancer, transplant, robotic and cardiac care with a dedicated international patient service.",
+  "about": "Jaslok Hospital & Research Centre is a private tertiary-care hospital at 15, Dr. G. Deshmukh Marg, Peddar Road, Mumbai. It lists 350 beds including 75 ICU beds, 300+ consultants and about 50 established specialities. The international patient service handles medical reports, visa help, airport transfers, translators and hotel tie-ups.",
+  "why": [
+    "350 beds including 75 ICU beds, with 300+ consultants and 200 resident doctors.",
+    "Oncosciences programme covering medical, radiation and surgical oncology, BMT and palliative care.",
+    "Long-established renal transplant programme, with a liver transplant programme as well.",
+    "Da Vinci X robotic platform used in urology, gynaecology, general surgery, oncology and bariatrics.",
+    "Urology department reports more than 1,200 robotic urological surgeries over the last decade.",
+    "Online facility for international patients to upload medical reports for consultation."
+  ],
+  "facts": [
+    "Upload reports online for consultation",
+    "Medical-visa assistance",
+    "24x7 translators",
+    "Hotel tie-ups near the hospital",
+    "Remote follow-up in selected programmes"
+  ],
+  "cards": [
+    "Upload your medical reports online and receive a specialist consultation.",
+    "Airport pickup and drop, plus travel support.",
+    "Medical-visa assistance for patient and attendant.",
+    "24x7 translators; name your language before you arrive.",
+    "Hotel tie-ups at varying distances from the hospital.",
+    "Selected programmes offer remote follow-up, for example telemedicine."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. The international patient service has an online facility to upload medical reports for consultation. The journey is structured around an initial query, online consultation, treatment planning and cost discussion before travel."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. An estimated cost can be discussed during the pre-travel consultation. The final amount may change after examination, extra investigations, a change in treatment, complications or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Medical-visa assistance is listed among the international patient facilities. Please still check the current Indian visa requirements for your nationality and attendant before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Airport pickup and drop, travel support and hotel tie-ups are listed. Confirm current availability and rates with the hospital before booking any hotel."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. The hospital lists 24x7 translators among its international patient facilities. Please state the language you need before arrival, especially for consent and discharge discussions."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. A dedicated robotic surgery department uses the Da Vinci X platform for selected urological, gynaecological, general, oncological, paediatric and bariatric procedures. Suitability depends on your diagnosis and surgeon."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital provides kidney transplantation, living and deceased donor, and liver transplantation. Suitability needs detailed medical and regulatory evaluation in India."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your specialist before discharge. Some programmes offer remote follow-up for overseas patients; the deep brain stimulation programme describes postoperative programming by telemedicine."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Shailesh Raina",
+      "role": "Director, Urology & Renal Transplant",
+      "note": "38 years of experience"
+    },
+    {
+      "name": "Dr. Sharmila Agarwal",
+      "role": "Head & Director, Radiation Oncology",
+      "note": "30 years of experience"
+    },
+    {
+      "name": "Dr. Santosh Raghunath Gawali",
+      "role": "Urology, Renal Transplant & Robotics"
+    },
+    {
+      "name": "Dr. Kamran Khan",
+      "role": "Consultant, Surgical Oncology",
+      "note": "More than 30 years of experience"
+    },
+    {
+      "name": "Dr. Reetu Jain",
+      "role": "Director, BMT & Academics"
+    },
+    {
+      "name": "Dr. A. B. Mehta",
+      "role": "Director, Cardiology"
+    },
+    {
+      "name": "Dr. Sanjay Nagral",
+      "role": "Director, Surgical Gastroenterology"
+    },
+    {
+      "name": "Dr. Gautam Zaveri",
+      "role": "Director, Spine Surgery"
+    }
+  ],
+  "review_notes": [
+    "Document lists 350 beds/75 ICU beds (recent) but notes an older profile with 348 beds/57 ICU; used the recent figures as the document does. Please confirm.",
+    "No accreditation (JCI/NABH/NABL) stated, so accreditations is empty. No estimate timing or payment terms given. Dr. Nilesh Doctor appears in the document but has no photo."
+  ]
+}

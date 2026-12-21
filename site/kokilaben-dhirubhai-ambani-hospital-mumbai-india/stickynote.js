@@ -27,7 +27,7 @@ stickynote.prototype={
 		var windowmeasure={w:$(window).width(), h:$(window).height(), left:$(document).scrollLeft(), top:$(document).scrollTop()} //get various window measurements
 		var notedimensions={w:$note.outerWidth(), h:$note.outerHeight()}
 		var xpos=(x=="center")? windowmeasure.w/2-notedimensions.w/2 : (x=="left")? 10 : (x=="right")? windowmeasure.w-notedimensions.w-25 : parseInt(x)
-		var ypos=(y=="center")? windowmeasure.h/2-notedimensions.h/2 : (y=="top")? 120: (y=="bottom")? windowmeasure.h-notedimensions.h-25 : parseInt(y)
+		var ypos=(y=="center")? windowmeasure.h/2-notedimensions.h/2 : (y=="top")? 10 : (y=="bottom")? windowmeasure.h-notedimensions.h-25 : parseInt(y)
 		xpos=(this.cssfixedsupport && this.s.fixed)? xpos : xpos+windowmeasure.left 
 		ypos=(this.cssfixedsupport && this.s.fixed)? ypos : ypos+windowmeasure.top
 		$note.css({left:xpos, top:ypos})

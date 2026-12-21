@@ -1,0 +1,55 @@
+{
+  "name": "Max Hospital Gurugram",
+  "short": "Max Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "kidney", "urology", "robotic", "ortho"],
+  "tagline": "Cancer Care | Kidney Transplant | Robotics",
+  "lede": "A 104-bed multi-speciality hospital in Sushant Lok 1, Sector 43, part of the Max Healthcare network. Max Hospital Gurugram offers cancer, cardiac, kidney transplant and robotic surgery services.",
+  "about": "Max Hospital Gurugram is a 104-bed multi-speciality hospital at B Block, Sushant Lok 1, Sector 43, within the Max Healthcare network. It lists 36 clinical specialties and 155 doctors, including Da Vinci Xi robotic surgery and kidney transplantation. The international patient team supports travel planning, appointments, visa formalities and accommodation.",
+  "why": [
+    "104 beds, 36 clinical specialties and 155 doctors, as listed in the Max Healthcare profile.",
+    "Medical, surgical and radiation oncology with organ-specific cancer programmes.",
+    "Da Vinci Xi robotic surgery for selected urological, GI, gynaecological and orthopaedic cases.",
+    "Kidney transplantation, including ABO-incompatible transplantation for selected cases.",
+    "Advanced cardiac procedures listed by the hospital, including TAVI and MitraClip.",
+    "Virtual consultation before travel for appropriate patients."
+  ],
+  "facts": [
+    "Virtual consultation before travel",
+    "Visa formalities support",
+    "Language support on request",
+    "Accommodation assistance",
+    "Follow-up planned with your treating team"
+  ],
+  "cards": [
+    "Virtual consultation and treatment planning before you travel, for appropriate cases.",
+    "Travel planning and appointment coordination.",
+    "Help with visa-related formalities; check current rules for your nationality.",
+    "Language and interpreter support, requested before arrival.",
+    "Accommodation assistance for the patient and attendant.",
+    "Follow-up planned with your treating team after discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Yes. Max Healthcare offers consultation and international patient pathways, including virtual consultation for appropriate cases, so you can begin assessment and treatment planning before travelling."],
+    ["Can I get an approximate treatment cost in advance?", "An estimated expenditure can be prepared or discussed from your records and proposed treatment. The final amount may change after examination, extra investigations, a change in treatment, a longer stay or complications."],
+    ["Does the hospital help with medical visa documents?", "Max Healthcare international patient services include travel and visa-related coordination. Confirm the current medical visa and attendant visa rules and obtain hospital documents before you travel."],
+    ["Is airport pickup and accommodation arranged?", "The international patient team can assist with travel planning, including airport transfer and accommodation arrangements. Share needs such as limited mobility or direct admission before you arrive."],
+    ["Are interpreters available?", "Language support can be coordinated to your needs. Please request an interpreter before arrival, especially for consent discussions, medication instructions and post-operative counselling."],
+    ["Is robotic surgery available?", "Yes. The hospital lists Da Vinci Xi robotic surgery for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice, compared with laparoscopic or open options."],
+    ["Can transplant patients be treated here?", "Yes. The hospital provides kidney transplant services, including evaluation of selected complex cases such as ABO-incompatible transplantation. Eligibility needs detailed medical, compatibility and regulatory evaluation."],
+    ["Can I continue follow-up after returning home?", "Follow-up can be planned with the treating team, depending on your treatment and condition. Before leaving India, collect discharge summaries, reports, imaging, prescriptions and a clear follow-up plan."]
+  ],
+  "doctors": [
+    {"name": "Dr. Sandeep Batra", "role": "Vice Chairman, Medical Oncology"},
+    {"name": "Dr. Mandeep Kr. Dhanda", "role": "Senior Director, Urology & Kidney Tx", "note": "Robotic surgery and kidney transplant"},
+    {"name": "Dr. Tushar Aditya Narain", "role": "Director, Uro-Oncology & Robotics"},
+    {"name": "Dr. S.K.S. Marya", "role": "Chairman, Ortho & Robotic Surgery"},
+    {"name": "Dr. Sanjiv Saigal", "role": "Gastroenterology & Liver Transplant"},
+    {"name": "Dr. Arvind M. Das", "role": "Interventional Cardiology"},
+    {"name": "Dr. Arun Saroha", "role": "Neurosurgery & Spine Surgery"},
+    {"name": "Dr. Rayaz Ahmed", "role": "Vice Chairman, Haematology & BMT"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Doc does not state NABH, JCI or NABL accreditation, so accreditations is empty.", "Doc gives no estimate turnaround or payment terms."]
+}

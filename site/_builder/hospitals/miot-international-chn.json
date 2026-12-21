@@ -1,0 +1,160 @@
+{
+  "slug": "miot-international-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/MIOT INTERNATIONAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Exterior.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Main_Lobby.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Atrium_Waiting_Area.jpg",
+        "focus": 0.4,
+        "alt": "MIOT International Chennai, photo 1"
+      },
+      {
+        "file": "infra/Patient_Room.jpg",
+        "focus": 0.4,
+        "alt": "MIOT International Chennai, photo 2"
+      },
+      {
+        "file": "infra/Retreat_Room.jpg",
+        "focus": 0.4,
+        "alt": "MIOT International Chennai, photo 3"
+      },
+      {
+        "file": "infra/Patient_Room_Panorama.jpg",
+        "focus": 0.4,
+        "alt": "MIOT International Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Chezhian_Subash",
+    "Dr_Karthik_Mathivanan",
+    "Dr_Karthikeyan_Damodharan",
+    "Dr_Robert_Coelho",
+    "Dr_Surendran_Rajagopal",
+    "Dr_Vimalraj_Velayutham",
+    "Prof_Dr_P_V_A_Mohandas"
+  ],
+  "name": "MIOT International Chennai",
+  "short": "MIOT International",
+  "accreditations": [],
+  "specialities": [
+    "ortho",
+    "cardiac",
+    "liver",
+    "cancer",
+    "kidney",
+    "robotic"
+  ],
+  "tagline": "Orthopaedics | Transplant | Cancer Care",
+  "lede": "A 1,000-bed quaternary-care hospital in Manapakkam, Chennai with 63 specialities. Explore joint replacement, cardiac care, transplant and cancer treatment at MIOT International Chennai.",
+  "about": "MIOT International Chennai is a quaternary-care multispeciality hospital at 4/112, Mount Poonamallee Road, Manapakkam. It lists 1,000 beds, 63 specialities, 250+ full-time doctors and 21 operation theatres, and has treated patients from 130+ countries. The International Patient Care team supports opinions, visa, travel, accommodation and follow-up.",
+  "why": [
+    "1,000 beds, 63 specialities and 250+ full-time doctors on one campus.",
+    "Began as an orthopaedic and trauma institution; programmes cover joint replacement, revision, spine and sports medicine.",
+    "Liver, kidney, heart, lung and bone-marrow transplant programmes.",
+    "Institute of Cancer Cure with a Tumour Board meeting three times a week.",
+    "MIOT Institute of Robotic Surgery, 21 operation theatres and a 3 Tesla MRI.",
+    "Patients treated from more than 130 countries."
+  ],
+  "facts": [
+    "Opinion and teleconsultation from your records",
+    "Visa invitation letter after passport details",
+    "Coordinators can act as interpreters",
+    "Hotels, guest houses and serviced apartments nearby",
+    "Follow-up care, including remote contact"
+  ],
+  "cards": [
+    "Send records, preferably in English, for specialist opinion and a cost estimate.",
+    "Airport pickup and drop arranged by international coordinators.",
+    "Visa documentation help and an invitation letter.",
+    "Coordinators can assist with interpretation; request your language early.",
+    "Arrangements with hotels, guest houses and serviced apartments nearby.",
+    "Follow-up care included, with doctors reachable remotely in suitable cases."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. The International Patient Care team asks overseas patients to submit complete records, preferably in English, including scans, X-rays and test results. These are used for specialist review and a preliminary opinion before travel."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The team reviews your case history, reports, scans and previous treatment before giving an estimated cost. The estimate can change if the treatment plan changes or extra treatment is needed."
+    ],
+    [
+      "Does MIOT help with medical visa documents?",
+      "Yes. The service helps with visa documentation and can issue an invitation letter after receiving patient and attendant passport details. The final visa decision rests with the relevant Indian authorities."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. International coordinators can arrange airport pickup and drop. The hospital has arrangements with hotels, guest houses and serviced apartments nearby and can share options with you in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language assistance is part of the international services, and coordinators can help with interpretation. Tell the team which language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. MIOT has an Institute of Robotic Surgery covering selected cancer, GI, HPB, urological, gynaecological, cardiothoracic and paediatric surgery. Suitability depends on your diagnosis and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at MIOT?",
+      "Yes. The hospital has liver, kidney, heart, lung and bone-marrow transplant programmes. Eligibility depends on detailed clinical evaluation, donor and recipient suitability and Indian regulatory requirements."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Yes. Follow-up care is part of the international pathway, and doctors can stay in contact through remote communication such as WhatsApp and Skype in suitable cases. Confirm arrangements with your team before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Prof_Dr_P_V_A_Mohandas",
+      "role": "Founder, Chief Surgeon Orthopaedics",
+      "note": "Padma Shri for joint replacement"
+    },
+    {
+      "name": "Dr_Surendran_Rajagopal",
+      "role": "Chairman Emeritus, HPB Surgery",
+      "note": "Over two decades of experience"
+    },
+    {
+      "name": "Dr_Karthik_Mathivanan",
+      "role": "Programme Director, Liver Transplant"
+    },
+    {
+      "name": "Dr_Vimalraj_Velayutham",
+      "role": "Senior Surgeon, HPB and Transplant"
+    },
+    {
+      "name": "Dr_Chezhian_Subash",
+      "role": "HOD, Haematology and BMT"
+    },
+    {
+      "name": "Dr_Robert_Coelho",
+      "role": "Paediatric Cardiac Surgery",
+      "note": "More than two decades of experience"
+    },
+    {
+      "name": "Dr_Karthikeyan_Damodharan",
+      "role": "Director, Interventional Radiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document mentions IASIOS accreditation for interventional oncology only; no NABH, JCI or NABL stated, so none listed.",
+    "Only 7 doctor photos available, all used."
+  ]
+}

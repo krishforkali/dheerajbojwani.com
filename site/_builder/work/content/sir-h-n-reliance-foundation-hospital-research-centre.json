@@ -1,0 +1,58 @@
+{
+  "name": "Sir H. N. Reliance Foundation Hospital Mumbai",
+  "short": "Reliance Foundation Hospital",
+  "accreditations": ["jci", "nabh"],
+  "specialities": ["cardiac", "cancer", "liver", "kidney", "robotic", "neuro"],
+  "tagline": "Cardiac Care | Cancer Care | Transplants",
+  "lede": "A multi-speciality quaternary-care hospital in South Mumbai. Sir H. N. Reliance Foundation Hospital & Research Centre offers heart, liver, lung, kidney and bone marrow transplantation.",
+  "about": "Sir H. N. Reliance Foundation Hospital & Research Centre is a multi-speciality quaternary-care hospital in South Mumbai. It reports 690+ transplants and 2,300+ robot-assisted surgeries, and lists JCI and NABH accreditation. The International Patient Services Department supports consultation, visa, travel, accommodation, translation and follow-up.",
+  "why": [
+    "JCI and NABH accreditation listed by the hospital.",
+    "Reports 690+ transplants across heart, liver, lung, kidney and bone marrow programmes.",
+    "Reports 2,300+ robot-assisted surgeries; da Vinci Xi and CORI systems in use.",
+    "Medical, radiation and surgical oncology, with the Ethos adaptive radiotherapy system.",
+    "Naeotom Alpha photon-counting CT scanner among its advanced imaging systems.",
+    "Virtual consultation and an online Seek Medical Opinion & Estimate facility."
+  ],
+  "facts": [
+    "Virtual consultation and online opinion request",
+    "Medical-visa help and online invitation request",
+    "On-site interpretation and written translation",
+    "Budget to luxury accommodation, transport arranged",
+    "Support team assists with follow-up and records"
+  ],
+  "cards": [
+    "Pre-travel consultation, appointments and a virtual consultation option.",
+    "Flights, airport transfers and transport to the hospital can be arranged.",
+    "Visa guidance and an online facility for a medical visa invitation.",
+    "On-site interpretation and written translation of records and plans.",
+    "Budget, mid-range and luxury options; concierge help with bookings.",
+    "The overseas-patient team helps with follow-up and records after you return."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. The hospital offers pre-travel international medical consultation and appointments, and virtual consultation for international patients. You can also use its online Seek Medical Opinion & Estimate facility."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The hospital provides financial counselling and treatment cost estimates. The final cost can change if the diagnosis, treatment plan, length of stay or investigations change."],
+    ["Does the hospital help with medical visa documents?", "Yes. The International Patient Services Department guides you on documents and the visa application, and there is an online facility to apply for a medical visa invitation."],
+    ["Is airport pickup and accommodation arranged?", "The international team can assist with airport transfers, accommodation and transport to the hospital. Confirm current rates and availability directly before you book."],
+    ["Are interpreters available?", "Yes. The hospital provides on-site interpretation and written translation of medical records and treatment plans. Tell the team which language you need in advance."],
+    ["Is robotic surgery available?", "Yes. The hospital lists the da Vinci Xi system and the CORI system for selected joint replacements, and reports 2,300+ robot-assisted surgeries. Your surgeon decides whether it suits your case."],
+    ["Can transplant patients be treated here?", "The hospital lists heart, liver, lung, kidney and bone marrow transplantation. Suitability needs full clinical, donor and compatibility assessment, and must follow Indian transplant regulations."],
+    ["Can I continue follow-up after returning home?", "Yes. The hospital states its overseas-patient support team assists with follow-up arrangements, records and guidance after you return home. Agree the plan with your treating team before you leave."]
+  ],
+  "doctors": [
+    {"name": "Dr. Anvay Mulay", "role": "Cardiac Surgery & Heart Transplant"},
+    {"name": "Dr. Ravi Mohanka", "role": "Liver Transplant & HPB Surgery"},
+    {"name": "Dr. Ajit Menon", "role": "Director, Cardiology"},
+    {"name": "Dr. Vijay V. Haribhakti", "role": "Group Chairman, Oncosciences"},
+    {"name": "Dr. Sewanti Limaye", "role": "Director, Medical & Precision Oncology"},
+    {"name": "Dr. Rushi Deshpande", "role": "Nephrology & Kidney Transplant"},
+    {"name": "Dr. Amit Maydeo", "role": "Chairman, Gastroenterology & Endoscopy"},
+    {"name": "Dr. Balkrishna Padate", "role": "Director, Haematology & BMT"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Bed count conflicts across official pages (345, 358 and 360), so no bed number is used.",
+    "No estimate timing or payment terms in the document; estimate_note left empty."
+  ]
+}

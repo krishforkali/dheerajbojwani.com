@@ -1,0 +1,55 @@
+{
+  "_nophoto_ok": true,
+  "name": "Wisdom Superspeciality Hospital Panaji Goa",
+  "short": "Wisdom Superspeciality Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "ortho", "neuro", "urology", "kidney", "cardiac"],
+  "tagline": "Oncology | Orthopaedics | Neurosciences",
+  "lede": "A private multispeciality hospital in Miramar, Panaji, and part of Dempo Healthcare. Wisdom Superspeciality Hospital offers oncology, surgery, neurosciences, orthopaedics and 24x7 emergency care.",
+  "about": "Wisdom Superspeciality Hospital is a private multispeciality hospital in Miramar, Panaji, Goa, and a Dempo Healthcare associate. It lists medical and surgical oncology, general and laparoscopic surgery, cardiology, neurology, neurosurgery, orthopaedics, urology and nephrology, with 24x7 emergency and intensive care. Confirm international-patient services with the hospital before you travel.",
+  "why": [
+    "Private multispeciality hospital in Miramar, Panaji, part of Dempo Healthcare.",
+    "Medical and surgical oncology listed among its specialities.",
+    "General and laparoscopic surgery and minimally invasive surgery are listed services.",
+    "Neurology and neurosurgery, orthopaedics, urology and andrology, and nephrology departments.",
+    "A dialysis centre has been established at the hospital.",
+    "24x7 emergency care, medical and surgical intensive care, with radiology, pathology, echocardiography and CT."
+  ],
+  "facts": [
+    "Ask the hospital if records can be reviewed",
+    "Confirm visa documents with the hospital",
+    "Request interpreter support in advance",
+    "Hotels and serviced stays nearby in Panaji",
+    "Agree follow-up plan before discharge"
+  ],
+  "cards": [
+    "Ask the hospital or specialist whether your records can be reviewed before travel.",
+    "Confirm airport transport with the hospital rather than assuming it is included.",
+    "Confirm whether visa invitation or supporting documents can be provided.",
+    "Ask for interpreter support in advance and confirm your language.",
+    "Panaji offers hotels and serviced accommodation; confirm hospital help.",
+    "Agree a follow-up plan with your specialist before you leave."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Goa?", "Ask the hospital or the proposed specialist whether your records can be reviewed before travel. This is useful before booking flights for complex treatment."],
+    ["Can I get an approximate treatment cost in advance?", "You can request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in the plan."],
+    ["Does the hospital help with medical visa documents?", "Confirm directly with the hospital whether a medical-visa invitation or supporting documents can be provided for your case and your attendant."],
+    ["Is airport pickup and accommodation arranged?", "Confirm airport transport and accommodation help before travelling rather than assuming they are included. Miramar and Panaji have hotels and serviced accommodation nearby."],
+    ["Are interpreters available?", "Request interpreter support in advance and confirm whether your language can be accommodated."],
+    ["Is minimally invasive surgery available?", "Yes. The hospital lists general and laparoscopic surgery and minimally invasive surgery among its services. Suitability depends on your diagnosis, anatomy, procedure and the surgeon's advice."],
+    ["Does the hospital provide cancer treatment beyond surgery?", "It lists medical and surgical oncology. Confirm whether the chemotherapy, immunotherapy, radiation therapy or other treatment you need is available through the proposed programme."],
+    ["Can transplant patients be treated here?", "The hospital provides nephrology, dialysis-related care and critical care. Confirm whether an established transplant programme for your organ is currently operational before you travel."]
+  ],
+  "doctors": [
+    {"name": "Dr. Vardhan Bhobe", "role": "Director"},
+    {"name": "Dr. Haradatt R. Karande", "role": "Chairman"},
+    {"name": "Dr. Ketan Naik", "role": "Orthopaedic & Joint Replacement", "note": "Knee and hip replacement, ACL surgery"},
+    {"name": "Dr. Rohit R. Ranade", "role": "Senior Consultant, Gynae-Oncology", "note": "Robotic and laparoscopic gynaecological surgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Only photo is the hospital logo, so doctors have no photos. Doc names only 4 doctors; Dr. Bhobe and Dr. Karande are leadership with clinical specialty unconfirmed.",
+    "Doc says the hospital is relatively new and the roster changes; no beds, accreditation or international-patient services are stated."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "asian-heart-institute-mumbai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Mumbai/ASIAN HEART INSTITUTE, MUMBAI",
+  "city": "Mumbai",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/asian-heart-institute-mumbai-india-procedures-5-1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/images.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/images (1).jpg",
+        "focus": 0.4,
+        "alt": "Asian Heart Institute Mumbai, photo 1"
+      },
+      {
+        "file": "infra/images (2).jpg",
+        "focus": 0.4,
+        "alt": "Asian Heart Institute Mumbai, photo 2"
+      },
+      {
+        "file": "infra/images (3).jpg",
+        "focus": 0.4,
+        "alt": "Asian Heart Institute Mumbai, photo 3"
+      },
+      {
+        "file": "infra/images (4).jpg",
+        "focus": 0.4,
+        "alt": "Asian Heart Institute Mumbai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhijit Borse",
+    "Dr. Dumpala Dinesh",
+    "Dr. Nilay Patel",
+    "Dr. Pradyot Kumar Rath",
+    "Dr. Prafulla Kerkar",
+    "Dr. Rajiv Karnik",
+    "Dr. Ramakanta Panda",
+    "Dr. Rishabh Neeraj Kapoor",
+    "Dr. Santosh Kumar Dora",
+    "Dr. Shekhar Ambardekar",
+    "Dr. Sunil Vanzara",
+    "Dr. Tilak Suvarna"
+  ],
+  "name": "Asian Heart Institute Mumbai",
+  "short": "Asian Heart Institute",
+  "accreditations": [
+    "jci"
+  ],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "pulmo",
+    "ortho",
+    "spine",
+    "gi"
+  ],
+  "tagline": "Cardiac Surgery | Valve & TAVR | Heart Transplant",
+  "lede": "A specialised heart and multispeciality hospital in Bandra Kurla Complex, Mumbai, providing cardiac care since 2002. Asian Heart Institute has a dedicated International Patient Services Cell.",
+  "about": "Asian Heart Institute is a specialised heart and multispeciality hospital at G/N Block, Bandra Kurla Complex, Bandra East, Mumbai. It has provided cardiac care since 2002 and covers 25+ specialties, with a focus on cardiology, cardiac surgery and minimally invasive heart surgery. The hospital states it has cared for patients from 38+ countries through its International Patient Services Cell.",
+  "why": [
+    "Cardiac care since 2002, with 25+ specialties at Bandra Kurla Complex.",
+    "CABG, angioplasty, TAVR, valve surgery, aneurysm repair and pacemaker implantation.",
+    "Minimally invasive cardiac surgery programme for selected patients.",
+    "Heart transplant evaluation and mechanical circulatory support for selected patients.",
+    "JCI accredited; the hospital states it has received JCI Gold accreditation seven times.",
+    "Patients from 38+ countries, with a dedicated International Patient Services Cell."
+  ],
+  "facts": [
+    "Pre-travel second opinion available",
+    "Medical visa assistance",
+    "Interpreters on request, for a fee",
+    "Accommodation help for relatives",
+    "Cardiac rehabilitation and follow-up planning"
+  ],
+  "cards": [
+    "Share your records for a specialist opinion before you travel.",
+    "Airport pickup and drop with a hospital staff escort.",
+    "Help with medical visa requirements and related travel paperwork.",
+    "Foreign-language interpreters on request, for a fee.",
+    "Help arranging accommodation for relatives.",
+    "Cardiac rehabilitation, and follow-up planned with your team before you leave."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. The hospital has an international-patient pathway for sharing medical information and arranging a specialist consultation before you travel. This helps before you book flights for complex cardiac treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The international-patient team can give cost information based on the proposed procedure and your records. The final amount may change after examination, extra investigations or a change in the treatment plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international-patient services include help with medical-visa requirements and related travel arrangements. Please check the current Indian visa rules for your nationality before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Services include airport-to-airport assistance with a hospital staff escort, and help with accommodation for relatives. Share your arrival details and accommodation needs in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Foreign-language interpreters can be arranged on request, for a fee. Please tell the team which language you need before you arrive, especially for consent discussions."
+    ],
+    [
+      "Is minimally invasive cardiac surgery available?",
+      "Yes, for selected patients. The hospital has a minimally invasive cardiac surgery programme. Suitability depends on your diagnosis, anatomy, previous procedures, general health and your surgeon's advice."
+    ],
+    [
+      "Can heart transplant patients be treated here?",
+      "The hospital provides heart transplant evaluation and transplantation for selected patients with advanced or end-stage heart disease. Eligibility needs detailed cardiac assessment by the transplant team."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree the follow-up plan with your treating team before you leave Mumbai. Take your discharge summary, reports, medication plan and rehabilitation instructions, and clarify how your local physician will be involved."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Ramakanta Panda",
+      "role": "Founder and Chairman, Cardiac Surgery",
+      "note": "Profile states 30,000+ cardiac surgeries"
+    },
+    {
+      "name": "Dr. Pradyot Kumar Rath",
+      "role": "Head of Department, Cardiac Surgery",
+      "note": "20+ years of cardiac surgery experience"
+    },
+    {
+      "name": "Dr. Tilak Suvarna",
+      "role": "Interventional Cardiology",
+      "note": "2,500+ interventional procedures"
+    },
+    {
+      "name": "Dr. Rishabh Neeraj Kapoor",
+      "role": "Cardiothoracic Surgeon"
+    },
+    {
+      "name": "Dr. Santosh Kumar Dora",
+      "role": "Electrophysiology and Pacing"
+    },
+    {
+      "name": "Dr. Nilay Patel",
+      "role": "Cardiology, Interventional Cardiology"
+    },
+    {
+      "name": "Dr. Shekhar Ambardekar",
+      "role": "Cardiology, Interventional Cardiology"
+    },
+    {
+      "name": "Dr. Rajiv Karnik",
+      "role": "Consultant, Cardiology",
+      "note": "40+ years of experience"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No bed count, OT count or prices in the document.",
+    "Specialities pulmo, ortho, spine, gi are only broad mentions in the document; cardiac is the clear strength."
+  ]
+}

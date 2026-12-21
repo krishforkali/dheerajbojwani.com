@@ -1,0 +1,80 @@
+{
+  "name": "Institute of Neurosciences Ahmedabad",
+  "short": "Institute of Neurosciences",
+  "accreditations": [],
+  "specialities": ["neuro", "spine", "cancer", "ortho", "ent", "pulmo"],
+  "tagline": "Neurosurgery | Brain & Spine | Neurotrauma",
+  "lede": "The Institute of Neurosciences is the neurosurgery service of the Civil Hospital campus in Asarwa, Ahmedabad, linked to B.J. Medical College.",
+  "about": "The Institute of Neurosciences works within the New Civil Hospital and B.J. Medical College campus at Asarwa, Ahmedabad. The wider campus covers about 110 acres with more than 2,000 beds. The neurosurgery department is led by Dr. Jaimin K. Shah as Professor and Head, supported by seven consultant neurosurgeons.",
+  "why": [
+    "Part of a campus of about 110 acres with more than 2,000 beds across the wider hospital system.",
+    "Department treats brain tumours, spinal tumours, skull-base and vascular lesions.",
+    "Endoscopic spinal surgery is listed among its routinely performed procedures.",
+    "A dedicated emergency operating theatre runs 24 hours for neurotrauma and acute emergencies.",
+    "M.Ch. Neurosurgery training is offered at B.J. Medical College.",
+    "NABL-accredited pathology laboratory, reassessed in April 2025."
+  ],
+  "facts": [
+    "Send records for a pre-travel review",
+    "Check current Indian medical visa rules",
+    "Arrange interpreter support in advance",
+    "Plan accommodation near the campus",
+    "Follow-up plan agreed before you leave"
+  ],
+  "cards": [
+    "Send reports and CT or MRI images for a preliminary neurosurgical opinion.",
+    "Confirm admission and reporting arrangements before you travel.",
+    "Check current Indian medical visa and attendant requirements.",
+    "Arrange interpretation in advance for consent and discharge instructions.",
+    "Choose accommodation by travel time, lifts, cooking facilities and caregiver needs.",
+    "Return home with discharge, imaging and operative reports and a follow-up plan."
+  ],
+  "faq": [
+    [
+      "Can my medical reports be reviewed before I travel to Ahmedabad?",
+      "Patients should arrange a preliminary review of their records before travelling, especially for brain tumours, spinal tumours and major neurosurgery. The final decision may need examination and updated investigations after arrival."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested from the diagnosis and records. The final cost may change with extra investigations, procedures, a longer stay or complications."
+    ],
+    [
+      "Does the Civil Hospital campus provide neurosurgical treatment?",
+      "Yes. The Department of Neurosurgery treats brain tumours, spinal tumours, vascular lesions, skull-base lesions, paediatric neurosurgical conditions and neurotrauma."
+    ],
+    [
+      "Is emergency neurosurgery available?",
+      "The department reports a dedicated emergency operating theatre functioning 24 hours for neurotrauma and other acute neurosurgical emergencies."
+    ],
+    [
+      "Is endoscopic neurosurgery available?",
+      "Endoscopic spinal surgery is listed among the department's procedures. Suitability depends on your diagnosis, anatomy and the surgeon's assessment."
+    ],
+    [
+      "Does the department treat brain and spinal tumours?",
+      "Yes. Brain tumours and spinal tumours are listed among the conditions treated, together with skull-base and central nervous system vascular lesions."
+    ],
+    [
+      "Will I need rehabilitation after neurosurgery?",
+      "Some patients do. It depends on the diagnosis and procedure and may include physiotherapy or mobility training. Discuss this before travelling so accommodation and caregiver support can be planned."
+    ],
+    [
+      "Can follow-up continue after I return home?",
+      "Agree the follow-up plan with the treating neurosurgical team before you leave. Take discharge papers, imaging and operative reports, prescriptions and clear instructions for your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Jaimin K. Shah", "role": "Professor & Head, Neurosurgery"},
+    {"name": "Dr. Shailendra J. Solanki", "role": "Associate Professor, Neurosurgery"},
+    {"name": "Dr. Nilay S. Adhvaryu", "role": "Associate Professor, Neurosurgery"},
+    {"name": "Dr. Pradip Solanki", "role": "Assistant Professor, Neurosurgery"},
+    {"name": "Dr. Dhaval Patel", "role": "Assistant Professor, Neurosurgery"},
+    {"name": "Dr. Kaustubh Shah", "role": "Assistant Professor, Neurosurgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Document supports only neuro, spine and cancer as speciality keys. ortho, ent and pulmo are weak padding (campus departments or ICU support), please review.",
+    "No accreditation for the institute, and no international-patient desk (pickup, visa, interpreters), are stated; the NABL lab belongs to the campus pathology department. Bed count is for the wider campus."
+  ]
+}

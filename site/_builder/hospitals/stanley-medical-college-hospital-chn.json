@@ -1,0 +1,164 @@
+{
+  "slug": "stanley-medical-college-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/STANLEY MEDICAL COLLEGE & HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Campus_Main_Entrance.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Campus_Main_Entrance.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Administration_Block_Facade.jpg",
+        "focus": 0.4,
+        "alt": "Stanley Medical College Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Campus_Main_Entrance.jpg",
+        "focus": 0.4,
+        "alt": "Stanley Medical College Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Heritage_Building_Emblem.jpg",
+        "focus": 0.4,
+        "alt": "Stanley Medical College Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Campus_Main_Entrance.jpg",
+        "focus": 0.4,
+        "alt": "Stanley Medical College Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. A. Sendilkumar",
+    "Dr. M. M. Sankar",
+    "Dr. P. Magesh",
+    "Dr. P. N. Sathiyamoorthy",
+    "Dr. S. Murugan",
+    "Dr. S. Velusamy",
+    "Dr. V. Kannan",
+    "Prof_Dr_S_Jeswanth"
+  ],
+  "name": "Stanley Medical College Hospital Chennai",
+  "short": "Stanley Hospital",
+  "accreditations": [],
+  "specialities": [
+    "liver",
+    "gi",
+    "kidney",
+    "cardiac",
+    "neuro",
+    "cancer"
+  ],
+  "tagline": "Liver Transplant | GI Surgery | Neurosciences",
+  "lede": "A government teaching hospital in Royapuram, North Chennai, listing 1,661 beds. Stanley Medical College Hospital Chennai is known for surgical gastroenterology, liver and kidney transplantation.",
+  "about": "Stanley Medical College & Government Stanley Hospital is a major government teaching and tertiary-care hospital on Old Jail Road, Royapuram, Chennai. The medical college was established in 1938 and the hospital lists 1,661 beds, including 30 emergency beds. An eight-storey surgical complex houses several surgical specialities.",
+  "why": [
+    "1,661 listed beds, including 30 emergency beds, with 24-hour casualty services.",
+    "Stated to be the first Government Medical College in India to perform liver transplantation.",
+    "Liver and kidney transplantation services are documented.",
+    "Eight-storey surgical complex bringing multiple surgical specialities together.",
+    "Super-speciality departments include cardiology, neurology, neurosurgery, nephrology and urology.",
+    "Dedicated Institute of Research and Rehabilitation of Hand and Department of Plastic Surgery."
+  ],
+  "facts": [
+    "Ask the relevant department about record review",
+    "Confirm visa documents with hospital and officials",
+    "Not described: arrange language help yourself",
+    "Not described: arrange your own accommodation",
+    "Agree follow-up with your department before discharge"
+  ],
+  "cards": [
+    "Contact the relevant department to ask if your records can be reviewed before travel.",
+    "Public information does not describe airport transfers; arrange travel independently.",
+    "No dedicated visa service is described; check with the hospital and authorities.",
+    "No dedicated interpreter service is described; arrange language support beforehand.",
+    "No hotel booking service is described; plan accommodation for patient and attendant.",
+    "Agree follow-up with the treating department and keep all discharge records."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Contact the relevant Stanley department directly to ask whether your records can be reviewed before travel and whether a preliminary consultation is possible."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Confirm the applicable charges and payment process directly with Government Stanley Hospital. Costs vary with investigations, treatment, medicines, length of stay and your clinical needs."
+    ],
+    [
+      "Does Stanley help with medical visa documents?",
+      "Public information does not clearly describe a dedicated international-patient visa service. Check current visa documentation rules with the Indian authorities and hospital administration before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Public hospital information does not describe an airport-transfer or hotel-booking service. Arrange transport and accommodation yourself unless the hospital confirms otherwise."
+    ],
+    [
+      "Are interpreters available?",
+      "Public information does not specify a dedicated international interpreter service. If you need language assistance, arrange support before you travel."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Public information confirms many surgical specialities but does not establish a hospital-wide robotic surgery programme. Confirm availability for your procedure with the relevant department."
+    ],
+    [
+      "Can transplant patients be treated at Stanley?",
+      "Yes. Liver and kidney transplantation services are documented. The first successful public-sector liver transplant at Stanley is recorded in 1995. Final eligibility needs detailed medical and regulatory assessment."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with the relevant Stanley department before discharge. Take your discharge summary, test results, prescriptions, operative reports and follow-up instructions home."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Prof_Dr_S_Jeswanth",
+      "role": "Director, Surgical Gastroenterology",
+      "note": "Professor; HPB surgery and liver transplantation"
+    },
+    {
+      "name": "Dr. M. M. Sankar",
+      "role": "Professor & Head, Neurosurgery"
+    },
+    {
+      "name": "Dr. S. Murugan",
+      "role": "Head & Professor, Cardiology"
+    },
+    {
+      "name": "Dr. P. N. Sathiyamoorthy",
+      "role": "Professor & Head, Medical Oncology"
+    },
+    {
+      "name": "Dr. S. Velusamy",
+      "role": "Professor & Head, Neurology"
+    },
+    {
+      "name": "Dr. P. Magesh",
+      "role": "Professor, Neurosurgery",
+      "note": "Also Medical Superintendent"
+    },
+    {
+      "name": "Dr. A. Sendilkumar",
+      "role": "Associate Professor, Neurosurgery"
+    },
+    {
+      "name": "Dr. V. Kannan",
+      "role": "Associate Professor, Neurology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Government hospital: the document says no dedicated international-patient service is publicly described, so facts and cards say so.",
+    "No accreditation or prices stated; 6 supported specialities chosen from the listed departments."
+  ]
+}

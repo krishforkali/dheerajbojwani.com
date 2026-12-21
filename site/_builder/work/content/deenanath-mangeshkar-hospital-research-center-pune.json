@@ -1,0 +1,114 @@
+{
+  "name": "Deenanath Mangeshkar Hospital Pune",
+  "short": "Deenanath Mangeshkar Hospital",
+  "accreditations": [],
+  "specialities": [
+    "ortho",
+    "cancer",
+    "cardiac",
+    "neuro",
+    "gi",
+    "urology"
+  ],
+  "tagline": "Joint Replacement | Oncology | Cardiac",
+  "lede": "A multispeciality tertiary-care hospital and research centre in Erandwane, Pune. Explore joint replacement, cancer, cardiac, neuro, gastro and urology care at Deenanath Mangeshkar Hospital Pune.",
+  "about": "Deenanath Mangeshkar Hospital & Research Center is a multispeciality tertiary-care hospital and research centre in Erandwane, Pune. It covers cancer, cardiac sciences, neurosciences, orthopaedics, gastroenterology, nephrology, urology and transplantation, with critical care and advanced diagnostics. International patients can coordinate consultation, investigations and treatment planning before travelling.",
+  "why": [
+    "Dedicated joint replacement team for primary and revision hip and knee surgery.",
+    "Cancer care through surgical, medical and radiation oncology at the V. L. Mutha Cancer Center.",
+    "Cardiology, interventional cardiology, electrophysiology and cardiac surgery.",
+    "Neurology and neurosurgery, including stroke care and epilepsy monitoring and surgery.",
+    "Gastroenterology with advanced diagnostic and therapeutic GI endoscopy.",
+    "Critical-care infrastructure and transplant-related services for appropriately selected patients."
+  ],
+  "facts": [
+    "Records reviewed by the treating department",
+    "Confirm visa assistance with the hospital",
+    "Interpreter support, requested in advance",
+    "Stay near Erandwane, Kothrud or Deccan Gymkhana",
+    "Follow-up agreed with your team before discharge"
+  ],
+  "cards": [
+    "Share records and imaging with the treating department before travel.",
+    "Confirm airport transfer arrangements with the hospital before arrival.",
+    "Confirm visa assistance with the hospital and current Indian rules.",
+    "Request interpreter support in advance for consultations and consent.",
+    "Hotels and serviced apartments near Erandwane and Kothrud.",
+    "Keep discharge records so follow-up can continue with your local doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Ask the hospital or the relevant specialist team whether your medical records can be reviewed before travel. This is useful before booking flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be possible once the hospital reviews your medical information. The final amount may change after examination, extra investigations, complications or a change in plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the current visa assistance process with the hospital. Check medical and attendant visa requirements against the latest official Indian government rules."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm airport transfer and accommodation assistance with the hospital before arrival. Plan around your mobility, treatment schedule and expected stay in Pune."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support in advance and confirm availability for consultations, consent discussions and treatment-related communication."
+    ],
+    [
+      "Is robotic or minimally invasive surgery available?",
+      "The hospital provides laparoscopic and minimally invasive surgery. Availability and suitability of robotic surgery depend on the department and procedure, so ask your treating surgeon."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides transplant-related services for appropriately selected patients. Eligibility and donor-recipient suitability need detailed assessment under Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with your treating team before leaving Pune. Keep your discharge summary, prescriptions, imaging and pathology reports so follow-up can continue with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Hemant_Wakankar",
+      "role": "Senior Consultant, Joint Replacement"
+    },
+    {
+      "name": "Dr_Mahesh_Kulkarni",
+      "role": "Sr Joint Replacement Surgeon",
+      "note": "More than 2,000 hip and knee replacements in Pune"
+    },
+    {
+      "name": "Dr_Rajesh_Dhopeshwarkar",
+      "role": "Consultant, Interventional Cardiology"
+    },
+    {
+      "name": "Dr_Amol_Bapaye",
+      "role": "Sr Consultant, Gastroenterology"
+    },
+    {
+      "name": "Dr_Dhananjay_Kelkar",
+      "role": "Sr Consultant, Surgical Oncology"
+    },
+    {
+      "name": "Dr_Abhijit_Baheti",
+      "role": "Consultant, Clinical Haematology"
+    },
+    {
+      "name": "Dr_Nilesh_Kurwale",
+      "role": "Hon. Consultant, Neurological Surgery"
+    },
+    {
+      "name": "Dr_Subodh_R_Shivde",
+      "role": "Honorary Consultant, Urology"
+    }
+  ],
+  "estimate_note": "Ask for a written estimate and note that the final cost can change with your clinical condition, extra investigations, complications, treatment duration and medicines. Ask what is included for surgery, ICU days, implants and follow-up.",
+  "costs": null,
+  "review_notes": [
+    "Document gives no bed count, accreditation or named international desk; wording kept to 'confirm with hospital'.",
+    "Display name shortened to fit 50 characters; doctor roles abbreviated."
+  ]
+}

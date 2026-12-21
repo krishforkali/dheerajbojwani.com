@@ -1,0 +1,55 @@
+{
+  "name": "Breach Candy Hospital Mumbai",
+  "short": "Breach Candy Hospital",
+  "accreditations": [],
+  "specialities": ["cardiac", "ortho", "cancer", "urology", "neuro", "kidney"],
+  "tagline": "Cardiac Care | Orthopaedics | Uro-Oncology",
+  "lede": "A multispeciality hospital at Bhulabhai Desai Road, South Mumbai, with more than 75 years of history. Breach Candy Hospital Trust has a broad specialist panel across cardiac, cancer, ortho, neuro and kidney care.",
+  "about": "Breach Candy Hospital Trust is a multispeciality hospital at 60-A, Bhulabhai Desai Road, South Mumbai, with more than 75 years of institutional history. Its specialist panel covers cardiology, cardiothoracic surgery, oncology, neurosurgery, orthopaedics, GI and HPB surgery, nephrology and urology. International patients are asked to provide passport and visa documents at admission.",
+  "why": [
+    "More than 75 years of history as a multispeciality hospital in South Mumbai.",
+    "Interventional cardiology, with the first coronary angioplasty in India at the hospital in 1985.",
+    "Oncology surgery, medical oncology and interventional oncology such as TACE, TARE and tumour ablation.",
+    "Robotic and advanced laparoscopic urology for prostate, kidney and bladder cancers.",
+    "Kidney transplant programme with dialysis and emergency ICU dialysis.",
+    "3 Tesla MRI and a photon-counting CT introduced in November 2025."
+  ],
+  "facts": [
+    "Share records with your specialist before travel",
+    "Passport and visa documents needed at admission",
+    "Request language support in advance",
+    "Plan hotel or serviced apartment near the hospital",
+    "Agree follow-up with your specialist before leaving"
+  ],
+  "cards": [
+    "Send reports, imaging and pathology to the proposed specialist before you travel.",
+    "Plan airport transport and hospital arrival in advance.",
+    "Foreign nationals, NRI, PIO and OCI patients show passport and visa papers at admission.",
+    "Request language support in advance and confirm your language is available.",
+    "Plan a hotel or serviced apartment in South Mumbai for the recovery period.",
+    "Agree follow-up with your specialist and share records with your local doctor."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. Share your medical records, imaging and pathology reports with the proposed specialist before travelling where possible. This helps decide whether the hospital suits your case and what else is needed."],
+    ["Can I get an approximate treatment cost in advance?", "A treatment estimate can be discussed based on your proposed treatment and records. The final amount may change after examination, extra investigations, complications or a longer stay."],
+    ["What documents are needed for admission?", "The patient guide says foreign nationals and NRI, PIO and OCI patients must give a valid passport copy and applicable visa or status documents at admission. Check the requirements with the hospital before you travel."],
+    ["Can accommodation and transport be arranged?", "Plan accommodation and transport before you travel, especially for major surgery. The South Mumbai location lets you consider hotels or serviced apartments within practical distance of the hospital."],
+    ["Are interpreters available?", "Request language support in advance and confirm your language is available. This matters most for consent discussions, medication instructions and discharge counselling."],
+    ["Is robotic surgery available?", "Selected robotic procedures are available, mainly in urology for prostate, kidney and bladder cancers. The general surgery department also offers laparoscopic surgery. Suitability depends on your diagnosis and surgeon."],
+    ["Does the hospital provide transplant-related treatment?", "The hospital has a kidney transplant programme with living-related and deceased-donor transplantation, plus dialysis services. Suitability needs recipient and donor evaluation and Indian regulatory approval."],
+    ["Can I continue follow-up after returning home?", "Agree the follow-up plan with your specialist before you leave. Take your discharge summary, operative and pathology reports, imaging, prescriptions and follow-up plan to share with your local doctor."]
+  ],
+  "doctors": [
+    {"name": "Dr. Dev B. Pahlajani", "role": "Head of Department, Cardiology", "note": "Performed first coronary angioplasty in India here in 1985"},
+    {"name": "Dr. Mangesh Patil", "role": "Urologist and Robotic Uro-Oncosurgeon", "note": "6,000+ urological procedures"},
+    {"name": "Dr. Arun Mullaji", "role": "Consultant, Orthopaedics"},
+    {"name": "Dr. Arvind G. Kulkarni", "role": "Consultant Spinal Surgeon"},
+    {"name": "Dr. Aadil S. Chagla", "role": "Neurosurgery"},
+    {"name": "Dr. Anup Ramani", "role": "Urology, Uro-Oncology"},
+    {"name": "Dr. Sultan Pradhan", "role": "Oncology Surgery, Head and Neck"},
+    {"name": "Dr. Bhavesh J. Vora", "role": "Nephrologist and Transplant Physician"}
+  ],
+  "estimate_note": "The hospital's patient guide states that an estimate is provided for admitted and surgical patients, and that 90% of the estimated amount is to be paid before surgery. The final bill can vary with the services provided. Please reconfirm the financial terms before admission.",
+  "costs": null,
+  "review_notes": ["Document does not state beds, OTs, doctor counts, accreditation, airport pickup, visa help or an international desk; wording tells patients to confirm.", "90% pre-surgery payment is from the hospital patient guide per the document; reconfirm."]
+}

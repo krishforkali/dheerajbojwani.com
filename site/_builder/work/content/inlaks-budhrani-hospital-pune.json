@@ -1,0 +1,113 @@
+{
+  "name": "Inlaks & Budhrani Hospital Pune",
+  "short": "Inlaks & Budhrani Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "kidney",
+    "neuro",
+    "gi",
+    "urology"
+  ],
+  "tagline": "Cardiology | Oncology | Nephrology",
+  "lede": "A multispeciality hospital in Koregaon Park, central Pune. Explore cardiology, oncology, kidney care, neurosciences, gastroenterology and urology at Inlaks & Budhrani Hospital Pune.",
+  "about": "Inlaks & Budhrani Hospital Pune is a multispeciality hospital in Koregaon Park, Pune, associated with the Inlaks and Budhrani charitable healthcare institutions. Its departments include cardiology, oncology, nephrology, neurology, neurosurgery, gastroenterology, urology, orthopaedics and general surgery, with intensive-care support. International patients should confirm record review, estimates and visa help with the hospital before travel.",
+  "why": [
+    "Multispeciality hospital with medical and surgical departments in central Pune.",
+    "Oncology services covering medical, surgical and radiation oncology.",
+    "Cardiology and cardiac surgery for patients needing specialist heart assessment.",
+    "Nephrology and renal care for advanced kidney disease and dialysis needs.",
+    "Neurology and neurosurgery for brain, spine and neurological conditions.",
+    "Intensive-care support for seriously ill medical and surgical patients."
+  ],
+  "facts": [
+    "Confirm record review with the hospital",
+    "Confirm visa and invitation help with the hospital",
+    "Request interpreter support in advance",
+    "Hotels and serviced stays near Koregaon Park",
+    "Follow-up agreed with your specialist"
+  ],
+  "cards": [
+    "Send reports first and confirm pre-travel review with the hospital.",
+    "Confirm airport transport arrangements with the hospital in advance.",
+    "Confirm visa and invitation letter assistance before you travel.",
+    "Request interpreter support in advance for your language.",
+    "Hotels or serviced accommodation near Koregaon Park and central Pune.",
+    "Agree the follow-up pathway with your specialist before leaving Pune."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Contact the hospital to confirm current availability of pre-travel record review and specialist consultation. Sending relevant reports first helps identify the right department and treatment pathway."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in the treatment plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the hospital's current help with medical visa requirements and invitation documents before you make travel plans. Also check your visa rules against current Indian government guidance."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm the current arrangements for airport transport and accommodation assistance before arrival. Coordinate these before you travel to Pune."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support in advance and confirm availability for your language. Consent discussions, medicines and discharge counselling should be clear to you and your attendant."
+    ],
+    [
+      "Is robotic or minimally invasive surgery available?",
+      "The hospital provides general and laparoscopic surgery, including minimally invasive care for selected conditions. Confirm whether robotic surgery is available for your procedure before you travel."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Confirm that the specific transplant programme you need is available before you travel. Eligibility and donor-recipient suitability need detailed evaluation under Indian transplant regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree the follow-up pathway with your treating specialist before leaving Pune. It may involve contact with the treating team and coordination with your local physician."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Abhishek_Gadge",
+      "role": "Consultant Cardiologist"
+    },
+    {
+      "name": "Dr_Vedanti_Shringare",
+      "role": "Consultant Cardiologist"
+    },
+    {
+      "name": "Dr_Aseem_Thamba",
+      "role": "Nephrologist"
+    },
+    {
+      "name": "Dr_B_K_Acharya",
+      "role": "Neurosurgeon"
+    },
+    {
+      "name": "Dr_Ramesh_Patankar",
+      "role": "Neuro Physician"
+    },
+    {
+      "name": "Dr_Pradeep_Raisinghani",
+      "role": "Gastroenterologist"
+    },
+    {
+      "name": "Dr_Santosh_Palkar",
+      "role": "Urologist"
+    },
+    {
+      "name": "Dr_Chintan_Doshi",
+      "role": "Orthopaedic Surgeon"
+    }
+  ],
+  "estimate_note": "Ask for a written estimate that lists inclusions, exclusions and what can change. The final amount may change after examination, extra investigations, complications or a change in the treatment plan.",
+  "costs": null,
+  "review_notes": [
+    "Document gives no bed count, accreditation, equipment or named international desk; most services worded as 'confirm with hospital'.",
+    "Document states no transplant or robotic programme; FAQ says to confirm."
+  ]
+}

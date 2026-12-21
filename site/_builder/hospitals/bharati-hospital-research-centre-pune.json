@@ -1,0 +1,169 @@
+{
+  "slug": "bharati-hospital-research-centre-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/BHARATI HOSPITAL & RESEARCH CENTRE, PUNE",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/02_exterior_building_aerial.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/04_general_ward.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/01_exterior_entrance_gate.jpg",
+        "focus": 0.4,
+        "alt": "Bharati Hospital & Research Centre Pune, photo 1"
+      },
+      {
+        "file": "infra/03_exterior_front_block.jpg",
+        "focus": 0.4,
+        "alt": "Bharati Hospital & Research Centre Pune, photo 2"
+      },
+      {
+        "file": "infra/05_icu_ward_corridor.jpg",
+        "focus": 0.4,
+        "alt": "Bharati Hospital & Research Centre Pune, photo 3"
+      },
+      {
+        "file": "infra/04_general_ward.jpg",
+        "focus": 0.4,
+        "alt": "Bharati Hospital & Research Centre Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Brig_Dr_S_P_Gorthi",
+    "Dr_Amit_Prabhakar_Mahajan",
+    "Dr_Dulari_Gupta",
+    "Dr_Pawan_Rahangdale",
+    "Dr_Radhika_Chavhan",
+    "Dr_Rajesh_Kaushish",
+    "Dr_Ravi_Kalra",
+    "Dr_Sachin_Lakade",
+    "Dr_Sangram_Rajale",
+    "Dr_Sanjay_Ninganagouda_Patil",
+    "Dr_Swapneel_Karne",
+    "Dr_Vishal_Seth"
+  ],
+  "name": "Bharati Hospital & Research Centre Pune",
+  "short": "Bharati Hospital",
+  "accreditations": [
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "kidney",
+    "cardiac",
+    "neuro",
+    "ortho",
+    "spine"
+  ],
+  "tagline": "Oncology | Kidney Transplant | Cardiac",
+  "lede": "A 1,071-bed tertiary-care teaching hospital in Dhankawadi, Pune. Explore oncology, transplant, cardiac, neuro, orthopaedic and spine care at Bharati Hospital & Research Centre Pune.",
+  "about": "Bharati Hospital & Research Centre Pune is a tertiary-care teaching hospital founded in 1989 at Pune-Satara Road, Bharati Vidyapeeth Campus, Dhankawadi, Pune 411043. It has 1,071 beds, 15 operation theatres and more than 100 critical-care beds, with NABH accreditation. Patient services handle appointments, admission formalities and billing, and records can be shared with specialists before you travel.",
+  "why": [
+    "1,071 beds, 15 operation theatres and more than 100 critical-care beds in one teaching hospital.",
+    "NABH-accredited hospital services and NABL-accredited laboratory infrastructure.",
+    "Medical, surgical and paediatric oncology with bone marrow transplantation, psycho-oncology and palliative care.",
+    "Kidney transplant programme with a transplant ICU, tissue typing and 24/7 anaesthetic and critical-care backup.",
+    "Cardiology and cardiothoracic surgery, including bypass, valve, aortic and congenital heart procedures.",
+    "3 Tesla and 1.5 Tesla MRI, 128-slice CT and interventional radiology on site."
+  ],
+  "facts": [
+    "Share records with a specialist before travel",
+    "Confirm visa process directly with the hospital",
+    "Request interpreter support in advance",
+    "Plan stay near Dhankawadi and southern Pune",
+    "Follow-up agreed with your specialist before discharge"
+  ],
+  "cards": [
+    "Share your records with the relevant specialist or department before travelling.",
+    "Confirm airport transfer arrangements with the hospital before arrival.",
+    "Confirm the visa process with the hospital and current Indian rules.",
+    "Ask for interpreter support in advance for your language.",
+    "Plan accommodation in or around Dhankawadi for recovery.",
+    "Agree follow-up with your treating specialist before you leave Pune."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Share your medical records with the relevant Bharati Hospital specialist or department before travelling, where a pre-travel opinion is available. This matters most before booking flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "You can request an estimate based on your records and the proposed treatment. The final amount may change after examination, extra investigations, complications, a change in plan or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the current medical visa assistance and paperwork directly with the hospital before you travel. Also check your visa requirements against current Indian government rules."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm current airport transfer and accommodation assistance with the hospital or your patient coordinator before arrival. Plan accommodation around your expected treatment and recovery period."
+    ],
+    [
+      "Are interpreters available?",
+      "Ask for interpreter support in advance and confirm availability for your language. Consent discussions, medicines and discharge instructions should be clearly understood by you and your attendant."
+    ],
+    [
+      "Is robotic surgery available?",
+      "The hospital provides laparoscopic and minimally invasive surgery across several specialties. Confirm with your proposed surgeon whether robotic technology is available and suitable for your procedure before you travel."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital provides kidney transplantation and bone marrow transplantation. Kidney transplant care includes donor and recipient evaluation, compatibility testing, dialysis support and transplant critical care."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your specialist before leaving Pune. Take full discharge records, prescriptions, operative and pathology reports so your local physician can continue care."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Amit_Prabhakar_Mahajan",
+      "role": "HOD, Orthopaedics"
+    },
+    {
+      "name": "Dr_Ravi_Kalra",
+      "role": "HOD, Cardiology"
+    },
+    {
+      "name": "Dr_Sangram_Rajale",
+      "role": "Consultant Spine Surgeon"
+    },
+    {
+      "name": "Brig_Dr_S_P_Gorthi",
+      "role": "HOD, Neurology"
+    },
+    {
+      "name": "Dr_Rajesh_Kaushish",
+      "role": "Cardiothoracic & Vascular Surgeon"
+    },
+    {
+      "name": "Dr_Pawan_Rahangdale",
+      "role": "Senior Consultant, Urology"
+    },
+    {
+      "name": "Dr_Vishal_Seth",
+      "role": "Consultant Gastroenterologist"
+    },
+    {
+      "name": "Dr_Dulari_Gupta",
+      "role": "Consultant Neurologist"
+    }
+  ],
+  "estimate_note": "A written estimate is a planning document and the final bill can differ. Costs vary with the procedure, room category, stay, ICU needs, implants and medicines. The hospital lists multiple payment options and cashless facilities with some insurers; confirm eligibility in advance.",
+  "review_notes": [
+    "Document does not describe a dedicated international patient desk; services worded as 'confirm with hospital'.",
+    "Doc says robotic surgery availability must be confirmed; no robotic system named."
+  ]
+}

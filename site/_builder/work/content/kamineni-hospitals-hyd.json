@@ -1,0 +1,55 @@
+{
+  "name": "Kamineni Hospitals Hyderabad",
+  "short": "Kamineni Hospitals",
+  "accreditations": ["nabh", "nabl"],
+  "specialities": ["liver", "cancer", "neuro", "kidney", "cardiac", "ortho"],
+  "tagline": "Liver Transplant | Cancer Care | Neurosciences",
+  "lede": "A multispeciality hospital network in Hyderabad with an 810-bed unit at LB Nagar and a 100-bed unit at King Koti. Kamineni Hospitals covers 40+ specialties with an international patient pathway.",
+  "about": "Kamineni Hospitals has two Hyderabad units: LB Nagar, established in 1991 with 810 beds, and King Koti, established in 2006 with 100 beds. It lists 40+ specialties, supported by NABH and NABL accreditation. Services include oncology, liver and kidney transplantation, neurosciences, orthopaedics and critical care, with a dedicated international patient pathway.",
+  "why": [
+    "LB Nagar has 810 beds and King Koti has 100 beds, across 40+ specialties.",
+    "NABH and NABL accreditation is stated by the hospital.",
+    "Surgical, medical and radiation oncology with PET-CT-supported treatment planning.",
+    "Liver transplant and HPB team, and kidney transplant services.",
+    "Bone marrow transplantation, both autologous and allogeneic.",
+    "Neurodiagnostics include MRI, CT, EEG, NCS, EMG, DSA and CT angiography."
+  ],
+  "facts": [
+    "Record review and preliminary opinion before travel",
+    "Visa supporting documents; confirm with the hospital",
+    "Language assistance requested before arrival",
+    "Accommodation planning for patient and attendant",
+    "Discharge summary and follow-up plan provided"
+  ],
+  "cards": [
+    "Specialists review your records before you buy flights.",
+    "Airport transport to be discussed with the team before arrival.",
+    "Confirm what supporting visa documents the hospital can provide.",
+    "Request language assistance before you arrive.",
+    "Accommodation planning for the patient and attendant.",
+    "Follow-up agreed with your specialist before discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Hyderabad?", "Contact the hospital about submitting medical records for preliminary specialist review and treatment planning. This helps before booking flights for complex cancer, transplant, neurological, orthopaedic or gastrointestinal treatment."],
+    ["Can I get an approximate treatment cost in advance?", "A preliminary estimate can be requested from your records and proposed treatment. The final amount may change after examination, extra investigations, a change in plan, complications or a longer hospital stay."],
+    ["Does the hospital help with medical visa documents?", "Confirm the current visa-related assistance with the hospital before travelling. Patients and attendants should also check the latest Indian medical visa requirements and make sure documents are complete."],
+    ["Is airport pickup and accommodation arranged?", "Discuss airport transport and accommodation with the international patient coordination team before arrival. Confirm the exact services, arrangements and costs in advance."],
+    ["Are interpreters available?", "If you need a particular language, request assistance before arrival. Clear communication matters most for consent, medication instructions, chemotherapy precautions and discharge counselling."],
+    ["Which unit will treat me, LB Nagar or King Koti?", "Kamineni has two Hyderabad units. LB Nagar has 810 beds and King Koti has 100. Confirm where your consultation, procedure or admission will take place before you travel."],
+    ["Can transplant patients be treated here?", "Kamineni provides liver transplant, kidney transplant-related and bone marrow transplantation services. Eligibility needs detailed medical evaluation and compliance with Indian regulations."],
+    ["Can I continue follow-up after returning home?", "Agree follow-up with your treating specialist before discharge. Take your discharge summary, operative reports, pathology results, imaging, prescriptions and instructions home for your local doctor."]
+  ],
+  "doctors": [
+    {"name": "Dr_A_V_Krishna_Chaitanya", "role": "Liver Transplantation & HPB Surgery", "note": "Senior Consultant & Director, LB Nagar"},
+    {"name": "Dr_V_Vishnu_Vardhana_Reddy", "role": "Urology & Transplant Surgery", "note": "Professor & HOD, LB Nagar"},
+    {"name": "Dr_Ashwin_M_Shah", "role": "Radiation Oncology", "note": "HOD & Senior Consultant"},
+    {"name": "Dr_M_A_Jaleel", "role": "Neurosurgery", "note": "Senior Consultant"},
+    {"name": "Dr_Jeevan_Babu_Vesapogu", "role": "Interventional Cardiology & EP"},
+    {"name": "Dr_A_Santosh_Kumar", "role": "Nephrology & Transplant Physician", "note": "Senior Consultant"},
+    {"name": "Dr_Prashanth_Dhanraj", "role": "Orthopaedics & Knee Replacement", "note": "14 years of experience"},
+    {"name": "Dr_M_Srinivas_Reddy", "role": "Surgical Oncology", "note": "Consultant, LB Nagar"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document says accreditation is NABH and NABL (not JCI); NABL taken as laboratory accreditation, please confirm.", "Document does not describe robotic surgery explicitly, only minimally invasive and laparoscopic; FAQ reflects that."]
+}

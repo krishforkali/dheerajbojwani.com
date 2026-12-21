@@ -1,0 +1,166 @@
+{
+  "slug": "sci-hospital-gurugram-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GURUGRAM/SCI HOSPITAL, GURUGRAM",
+  "city": "Gurugram",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/5.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "SCI Hospital Gurugram, photo 1"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "SCI Hospital Gurugram, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "SCI Hospital Gurugram, photo 3"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "SCI Hospital Gurugram, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Anil Behl",
+    "Dr. Ankit Gupta",
+    "Dr. Daipayan Ghosh",
+    "Dr. Madhur Chadha",
+    "Dr. Sanjeev Kumar Gupta",
+    "Dr. Shivam Dev Singh",
+    "Dr. Shivani Sachdev Gour",
+    "Dr. Shubhda Gupta",
+    "Dr. Sujata Garg",
+    "Dr. Vishal Dutt Gour"
+  ],
+  "name": "SCI Hospital Gurugram",
+  "short": "SCI Hospital",
+  "accreditations": [],
+  "specialities": [
+    "urology",
+    "womens",
+    "ortho",
+    "gi",
+    "bariatric",
+    "ent"
+  ],
+  "tagline": "Urology | Fertility & IVF | Laparoscopy",
+  "lede": "A multispeciality hospital on Golf Course Road, Sector 43, Gurugram. SCI Hospital Gurugram is known for urology, fertility and IVF, and laparoscopic surgery, with an international patient programme.",
+  "about": "SCI Hospital Gurugram is a multispeciality hospital at Plot No. 7, Golf Course Road, Sector 43, Gurugram. It states 20+ years of experience, 25,000+ surgeries and 45+ doctors across its wider organisation, with 24/7 emergency services. The international patient team reviews your reports before you travel and supports you through follow-up.",
+  "why": [
+    "Urology and andrology care, including kidney stones, prostate conditions and male infertility.",
+    "Fertility and IVF services for couples seeking assisted reproduction.",
+    "General and laparoscopic surgery for hernia, gallstones, appendicitis, piles and more.",
+    "Orthopaedic, women's health, ENT, paediatric and plastic surgery services in one hospital.",
+    "The wider organisation states 25,000+ successful surgeries and 45+ doctors.",
+    "Online consultation and record review, with a preliminary plan and estimate before you travel."
+  ],
+  "facts": [
+    "Online consultation and report review before travel",
+    "Medical visa assistance and invitation support",
+    "Interpreter support, request in advance",
+    "Accommodation assistance and airport transfers",
+    "Online follow-up after treatment"
+  ],
+  "cards": [
+    "Online consultation and record review, with a preliminary plan and estimate.",
+    "Airport transfers and travel coordination.",
+    "Medical visa assistance and visa invitation support.",
+    "Interpreter support. Request your language before arrival.",
+    "Accommodation assistance near the hospital.",
+    "Online follow-up and communication after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Yes. The international patient pathway includes online consultation and medical record review. Send your reports and imaging so a specialist can advise whether treatment at the Gurugram hospital is appropriate."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. A preliminary estimate can be prepared from your records and the proposed treatment. The final amount may change after examination, extra investigations, a change of plan, complications or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Assistance with medical visa formalities and documents is part of the international services. Please check the current Indian visa rules for your nationality and attendant before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. The pathway includes help with airport transfers and accommodation. Confirm the exact arrangements, charges and timing before arrival. Most patients arrive at Delhi airport, then travel by road to Sector 43."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language support is part of the international services. Please request an interpreter for your language before you arrive."
+    ],
+    [
+      "Is minimally invasive or laparoscopic surgery available?",
+      "Yes, for selected conditions. Suitability depends on your diagnosis, anatomy, earlier operations and your surgeon's advice. Ask whether your procedure can be done laparoscopically."
+    ],
+    [
+      "Is fertility and IVF treatment offered?",
+      "Yes. The hospital lists fertility evaluation, IVF and assisted reproduction for selected patients, along with male infertility care in andrology. Share your earlier fertility tests and records before travelling."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. Post-treatment follow-up and online communication are included. Take your discharge summary, prescriptions and reports, and agree the follow-up method with your specialist before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Ankit Gupta",
+      "role": "Consultant, Urology",
+      "note": "MBBS, MS, MCh Urology"
+    },
+    {
+      "name": "Dr. Vishal Dutt Gour",
+      "role": "Consultant, Urology & Andrology"
+    },
+    {
+      "name": "Dr. Shivani Sachdev Gour",
+      "role": "Gynaecology & Infertility",
+      "note": "Founder and Senior Consultant"
+    },
+    {
+      "name": "Dr. Sujata Garg",
+      "role": "Senior Consultant, Infertility"
+    },
+    {
+      "name": "Dr. Sanjeev Kumar Gupta",
+      "role": "Consultant, General Surgery"
+    },
+    {
+      "name": "Dr. Madhur Chadha",
+      "role": "Consultant, Orthopaedics"
+    },
+    {
+      "name": "Dr. Shivam Dev Singh",
+      "role": "Consultant, ENT",
+      "note": "MBBS, MS, MRCS"
+    },
+    {
+      "name": "Dr. Shubhda Gupta",
+      "role": "Consultant, Obstetrics & Gynaecology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document does not list beds or accreditations. Fewer than 6 strongly supported speciality keys: bariatric (selected procedures) and ent chosen as closest. Cancer, transplant and advanced neuro are explicitly not claimed."
+  ]
+}

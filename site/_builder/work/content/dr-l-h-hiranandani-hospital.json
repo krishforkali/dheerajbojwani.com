@@ -1,0 +1,55 @@
+{
+  "name": "Dr. L H Hiranandani Hospital Mumbai",
+  "short": "Hiranandani Hospital",
+  "accreditations": [],
+  "specialities": ["liver", "kidney", "cancer", "cardiac", "ortho", "neuro"],
+  "tagline": "Liver Transplant | Cancer Care | Cardiac",
+  "lede": "A multispeciality hospital at Hiranandani Gardens, Powai, Mumbai, established in 2004. Dr. L H Hiranandani Hospital has liver and kidney transplant programmes and a dedicated international-patient programme.",
+  "about": "Dr. L H Hiranandani Hospital is a multispeciality hospital at Hill Side Avenue, Hiranandani Gardens, Powai, Mumbai, established in 2004. Its strengths include liver and kidney transplantation, cancer care, cardiac sciences, neurosciences and orthopaedics, with critical-care support. A relationship manager supports international patients from admission to discharge.",
+  "why": [
+    "Dedicated liver and kidney transplant programmes, plus bone-marrow transplantation.",
+    "Liver transplant director profile states participation in more than 1,200 liver transplants.",
+    "Surgical oncology team covering GI, head and neck and breast cancers, with HIPEC offered.",
+    "Cardiac Heart Centre led by a director who has headed cardiology since 2004.",
+    "Robotic joint replacement, and MRI, CT, PET-CT and nuclear medicine diagnostics.",
+    "Single-point relationship manager for international patients, from admission to discharge."
+  ],
+  "facts": [
+    "Ask the Expert and audio-video consultation",
+    "Medical visa assistance for patients and attendants",
+    "Tell the team your language needs before arrival",
+    "Attendant stay near the hospital during ICU admission",
+    "Follow-up planned with the treating specialist"
+  ],
+  "cards": [
+    "Submit reports through Ask the Expert; a video consultation can be arranged.",
+    "Airport transfers and travel arrangements, with a single relationship manager.",
+    "Help with medical visa requirements for foreign patients and attendants.",
+    "Tell the international team which language you need before arrival.",
+    "Attendant stay at a nearby hotel during ICU admission; sofa-cum-bed in the room.",
+    "Follow-up agreed with your specialist, shared with your local doctor."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. You can submit your medical reports through the hospital's Ask the Expert pathway. An audio-video consultation with an expert can be arranged before you travel to discuss a detailed treatment plan."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The hospital has a Request a Quote facility that gives an approximate estimate from the information you send. The final estimate may change after you are physically evaluated."],
+    ["Does the hospital help with medical visa documents?", "Yes. The international-patient services include medical-visa assistance for foreign patients and attendants. Please verify the current Indian visa rules for your nationality before you travel."],
+    ["Is airport pickup and accommodation arranged?", "The international-patient service assists with airport transfers and travel arrangements, and accommodation support can be coordinated. During ICU admission an attendant can stay at a nearby hotel."],
+    ["Are interpreters available?", "Tell the international-patient team which language or communication support you need before you arrive, and confirm it in advance. This helps with consent discussions and discharge instructions."],
+    ["Is robotic surgery available?", "Selected robotic and minimally invasive procedures are available. The orthopaedic programme includes robotic-assisted joint replacement. Suitability depends on your diagnosis, anatomy and your surgeon's advice."],
+    ["Can transplant patients be treated here?", "Yes. The hospital has liver and kidney transplantation programmes, and also provides bone-marrow transplantation. Eligibility needs detailed evaluation and must follow Indian regulations."],
+    ["Can I continue follow-up after returning home?", "Agree the follow-up plan with your treating specialist before discharge. Take your discharge summary, investigation reports, medication plan and clear instructions on how follow-up will be done."]
+  ],
+  "doctors": [
+    {"name": "Dr. Prashantha Srikantha Rao", "role": "Director, Liver Transplant", "note": "Profile states 1,200+ liver transplants"},
+    {"name": "Dr. A. V. Ganesh Kumar", "role": "Director, Cardiac Heart Centre", "note": "Has headed cardiology since 2004"},
+    {"name": "Dr. Vinayak Gangadhar Nikam", "role": "Senior Consultant, Liver Transplant", "note": "Profile states 800+ liver transplants"},
+    {"name": "Dr. Geeta Malkan Billa", "role": "Director, Gastroenterology", "note": "30+ years of experience"},
+    {"name": "Dr. Sachin Bhonsle", "role": "Chief Joint Replacement Surgeon"},
+    {"name": "Dr. Praveen S. Kammar", "role": "Consultant, Onco Surgery"},
+    {"name": "Dr. Pradeep Kumar Singh", "role": "Senior Consultant, Spine Surgery", "note": "20+ years of experience"},
+    {"name": "Dr. Sachin Gandhi", "role": "Consultant, Neurosurgery"}
+  ],
+  "estimate_note": "The hospital describes the Request a Quote amount as an approximate estimate that can change after physical evaluation. Its admission information states that 100% of the estimated hospitalisation bill is payable before admission, with a security deposit for cashless patients. Please reconfirm payment terms before you travel.",
+  "costs": null,
+  "review_notes": ["Document gives no bed or OT counts, no accreditation, and no explicit interpreter service (only 'tell us your language').", "Doctor Dr. Raghuprasad Varma (spine) appears in the document but has no photo in _photo_names."]
+}

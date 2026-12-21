@@ -1,0 +1,174 @@
+{
+  "slug": "marengo-asia-hospitals-gurugram-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GURUGRAM/MARENGO ASIA HOSPITALS, GURUGRAM",
+  "city": "Gurugram",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/4.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Marengo Asia Hospitals Gurugram, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Marengo Asia Hospitals Gurugram, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Marengo Asia Hospitals Gurugram, photo 3"
+      },
+      {
+        "file": "infra/7.webp",
+        "focus": 0.4,
+        "alt": "Marengo Asia Hospitals Gurugram, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Amit Mittal",
+    "Dr. Anshuman Singh",
+    "Dr. Hemant Sharma",
+    "Dr. Mahesh Kumar Gupta",
+    "Dr. Meet Kumar",
+    "Dr. Nitin Arora",
+    "Dr. Piyush Ojha",
+    "Dr. Pooja Wadwa",
+    "Dr. Punit Singla",
+    "Dr. Rajeev Sood",
+    "Dr. Rajesh Kumar Verma",
+    "Dr. Sameer Kumar"
+  ],
+  "name": "Marengo Asia Hospitals Gurugram",
+  "short": "Marengo Asia Hospitals",
+  "accreditations": [
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "liver",
+    "gi",
+    "cardiac",
+    "neuro",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Liver & GI | Joint Care",
+  "lede": "A 250-bed multispeciality hospital on Golf Course Extension Road, Gurugram. Marengo Asia Hospitals Gurugram offers cancer, liver transplant, gastrointestinal, cardiac and neuro care with an international patient programme.",
+  "about": "Marengo Asia Hospitals Gurugram is a 250-bed multispeciality hospital on Golf Course Extension Road, Sushant Lok II, Sector 56. It lists cancer care, cardiac sciences, gastroenterology, liver transplant, bone marrow transplant, neurosciences and orthopaedics among its specialities. The international patient team reviews records before you travel and supports you through treatment and follow-up.",
+  "why": [
+    "250-bed multispeciality hospital with NABH and NABL accreditation.",
+    "Cancer care with medical and surgical oncology and multidisciplinary treatment planning.",
+    "Liver transplant and biliary sciences, with renal transplant related services.",
+    "Gastroenterology and GI surgery, including robotic and minimally invasive options for selected cases.",
+    "Bone marrow transplant, cardiac, neuro and orthopaedic programmes in one hospital.",
+    "Free second opinions and virtual consultations before travel for selected pathways."
+  ],
+  "facts": [
+    "Record review and free second opinion",
+    "Medical visa assistance",
+    "Language interpretation support",
+    "Travel and accommodation coordination",
+    "Post-hospitalisation and remote follow-up"
+  ],
+  "cards": [
+    "Medical record review and second opinion, with virtual consultation for selected cases.",
+    "Travel coordination from your home country to Gurugram.",
+    "Medical visa assistance; check current Indian visa rules for your nationality.",
+    "Language interpretation, requested before you arrive.",
+    "Accommodation coordination for the patient and attendant.",
+    "Post-hospitalisation support and remote follow-up with the treating team."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Yes. The international patient programme includes medical record review and second opinion pathways, with virtual consultations for appropriate cases. This helps before booking flights for complex cancer, liver, GI or transplant care."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. A preliminary estimate can be prepared from your records and proposed plan. The final amount may change after examination, extra investigations, complications, a longer stay or a change in treatment."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international patient programme includes medical visa assistance. Please verify the current Indian visa requirements for your nationality and treatment before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The programme includes travel and accommodation coordination. Confirm the exact airport transfer and stay arrangements before arrival. Most patients fly into Indira Gandhi International Airport, Delhi, then travel by road."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpretation is part of the international patient services. Please ask for the language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic and minimally invasive surgery is offered for selected procedures, mainly in the GI and bariatric programme. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital lists liver transplant and biliary sciences, renal transplant related services and bone marrow transplant. Eligibility and donor-recipient suitability need detailed medical and regulatory evaluation."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. The programme includes post-hospitalisation support, and remote follow-up can be discussed with the treating team. Agree the schedule and method before you leave Gurugram."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Punit Singla",
+      "role": "Programme Director, Liver Transplant",
+      "note": "GI and HPB surgical oncology"
+    },
+    {
+      "name": "Dr. Nitin Arora",
+      "role": "Director, Robotic & GI Surgery",
+      "note": "Robotic, minimally invasive and bariatric surgery"
+    },
+    {
+      "name": "Dr. Amit Mittal",
+      "role": "Director and HOD, Gastroenterology",
+      "note": "Gastroenterology, hepatology and endoscopy"
+    },
+    {
+      "name": "Dr. Hemant Sharma",
+      "role": "Chairman, Robotic Ortho & Joint Care",
+      "note": "Joint replacement, sports injuries and trauma"
+    },
+    {
+      "name": "Dr. Rajesh Kumar Verma",
+      "role": "Director, Ortho, Trauma and Spine"
+    },
+    {
+      "name": "Dr. Rajeev Sood",
+      "role": "Chairman, Urology & Renal Transplant"
+    },
+    {
+      "name": "Dr. Meet Kumar",
+      "role": "Director and HOD, Haematology & BMT",
+      "note": "Haemato-oncology and bone marrow transplant"
+    },
+    {
+      "name": "Dr. Piyush Ojha",
+      "role": "Clinical Director, Neurology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Doc gives no estimate turnaround time or payment terms, so estimate_note is empty.",
+    "Doc says Dr. Sameer Kumar and Dr. Pooja Wadwa cover the wider network; not featured."
+  ]
+}

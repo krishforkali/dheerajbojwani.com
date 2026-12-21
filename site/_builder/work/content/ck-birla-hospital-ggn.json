@@ -1,0 +1,55 @@
+{
+  "name": "CK Birla Hospital Gurugram",
+  "short": "CK Birla Hospital",
+  "accreditations": ["nabh"],
+  "specialities": ["cancer", "robotic", "gi", "ortho", "urology", "bariatric"],
+  "tagline": "Cancer Care | Robotic Surgery | GI & HPB Surgery",
+  "lede": "A NABH-accredited multispeciality hospital in Sector 51, Gurugram, led by 100+ specialists. CK Birla Hospital Gurugram offers cancer, robotic, GI, orthopaedic and urology care with international patient support.",
+  "about": "CK Birla Hospital Gurugram is a NABH-accredited multispeciality hospital at Block J, Mayfield Garden, Sector 51, Gurugram, and is part of the CK Birla Group. It is led by 100+ specialists across oncology, GI and HPB surgery, robotic surgery, orthopaedics, urology, cardiology and neurosciences. The international patient team supports you from pre-travel consultation to teleconsultation follow-up.",
+  "why": [
+    "NABH-accredited multispeciality hospital led by a team of 100+ specialists.",
+    "Multidisciplinary cancer care with chemotherapy, targeted therapy, immunotherapy and surgery.",
+    "Robotic programmes across selected oncology, GI, urology, gynaecology, orthopaedic and bariatric cases.",
+    "GI oncology and HPB surgery for oesophagus, stomach, colon, pancreas, gallbladder and liver conditions.",
+    "A dedicated Breast Centre led by Dr. Rohan Khandelwal, with a robotic breast surgery programme.",
+    "Pre-travel teleconsultation, written cost estimates and teleconsultation follow-up after discharge."
+  ],
+  "facts": [
+    "Pre-travel teleconsultation and cost estimate",
+    "Visa and travel coordination support",
+    "Language interpretation, request in advance",
+    "Rooms, suites and luxury categories",
+    "Teleconsultation follow-up after you return home"
+  ],
+  "cards": [
+    "Pre-travel teleconsultation, treatment planning and a preliminary cost estimate.",
+    "Appointment, travel and airport transfer coordination.",
+    "Visa and travel assistance; check current Indian visa rules.",
+    "Language interpretation, requested before arrival.",
+    "Accommodation support, with rooms, suites and luxury categories.",
+    "Post-treatment teleconsultation with your treating team."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Yes. The international patient programme offers pre-travel consultation and treatment-planning support. This helps before booking flights for complex cancer, GI, robotic, orthopaedic or other major treatment."],
+    ["Can I get an approximate treatment cost in advance?", "A preliminary estimate can be discussed using your records and the proposed plan. The final amount may change after examination, extra investigations, complications, a longer stay or a change in treatment."],
+    ["Does the hospital help with medical visa documents?", "The programme includes visa and travel assistance. Confirm the current visa support process with the international patient team and check the Indian government visa rules for your nationality."],
+    ["Is airport pickup and accommodation arranged?", "The international patient services include help with travel and accommodation planning. Confirm the exact airport transfer and lodging arrangements with the team before you arrive."],
+    ["Are interpreters available?", "Yes. Language interpretation is part of the international patient services. If you need a particular language, ask before arrival so arrangements can be made."],
+    ["Is robotic surgery available?", "Yes, for selected procedures across oncology, GI surgery, urology, gynaecology, orthopaedics and bariatric surgery. Suitability depends on your diagnosis, anatomy, disease stage and the surgeon's advice."],
+    ["Does the hospital provide cancer treatment beyond surgery?", "Yes. The oncology programme covers medical and surgical oncology, chemotherapy, targeted therapy and immunotherapy, with radiation oncology pathways, in addition to surgery."],
+    ["Can I follow up after returning to my home country?", "Yes. The programme provides post-treatment teleconsultation. Agree the follow-up schedule and communication method with your treating specialist before leaving Gurugram."]
+  ],
+  "doctors": [
+    {"name": "Dr. Bhawana S. Awasthy", "role": "Medical Oncology", "note": "33+ years of clinical and research experience"},
+    {"name": "Dr. Pushpinder Gulia", "role": "Surgical Oncology", "note": "23+ years of experience"},
+    {"name": "Dr. Harish Verma", "role": "Surgical and Robotic Oncology", "note": "10+ years of experience"},
+    {"name": "Dr. Rohan Khandelwal", "role": "Breast Surgeon, Breast Oncology", "note": "18+ years; 800+ breast cancer surgeries"},
+    {"name": "Dr. Mriganka Sekhar Sharma", "role": "GI, Minimal Access & Bariatric Surgery", "note": "28+ years of experience"},
+    {"name": "Dr. Amit D. Goswami", "role": "GI, Minimal Access & Bariatric Surgery", "note": "27+ years of experience"},
+    {"name": "Dr. Shalabh Agrawal", "role": "Urology, Robotic Surgery", "note": "25+ years of experience"},
+    {"name": "Dr. Ramkinkar Jha", "role": "Orthopaedic Oncology", "note": "20+ years of experience"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document does not say whether airport pickup is complimentary or whether visa invitation letters are issued; wording kept general."]
+}

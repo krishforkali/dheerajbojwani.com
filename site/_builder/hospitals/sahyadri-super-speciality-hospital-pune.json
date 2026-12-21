@@ -1,0 +1,170 @@
+{
+  "slug": "sahyadri-super-speciality-hospital-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/SAHYADRI SUPER SPECIALITY HOSPITAL, PUNE",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/01_exterior_building.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/04_reception_counter.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/02_exterior_campus_view.jpg",
+        "focus": 0.4,
+        "alt": "Sahyadri Super Speciality Hospital Pune, photo 1"
+      },
+      {
+        "file": "infra/05_waiting_area.jpg",
+        "focus": 0.4,
+        "alt": "Sahyadri Super Speciality Hospital Pune, photo 2"
+      },
+      {
+        "file": "infra/06_patient_room.jpg",
+        "focus": 0.4,
+        "alt": "Sahyadri Super Speciality Hospital Pune, photo 3"
+      },
+      {
+        "file": "infra/03_exterior_night_signage.jpg",
+        "focus": 0.4,
+        "alt": "Sahyadri Super Speciality Hospital Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Abhijeet_Palshikar",
+    "Dr_Abhijit_Agashe",
+    "Dr_Amit_Bhatt",
+    "Dr_Atul_D_Sajgure",
+    "Dr_Jaydev_Panchwagh",
+    "Dr_Manish_Salunkhe",
+    "Dr_Manoj_Durairaj",
+    "Dr_Rahul_Pathade",
+    "Dr_Sachin_Karkamkar",
+    "Dr_Sachin_Mahajan",
+    "Dr_Sachin_Pathak",
+    "Dr_Sanjay_Hunugundmath",
+    "Dr_Shashikant_Apte",
+    "Dr_Sumit_Shah",
+    "Dr_Vini_Talwar"
+  ],
+  "name": "Sahyadri Super Speciality Hospital Pune",
+  "short": "Sahyadri Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "liver",
+    "kidney",
+    "cardiac",
+    "neuro",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Organ Transplants | Neurosciences",
+  "lede": "The flagship Deccan Gymkhana hospital of the Sahyadri Hospitals network in Pune. Explore cancer, transplant, cardiac, neuro and orthopaedic care at Sahyadri Super Speciality Hospital.",
+  "about": "Sahyadri Super Speciality Hospital is the flagship multispeciality and tertiary-care hospital of the Sahyadri Hospitals network, at Karve Road, Deccan Gymkhana, Pune. It offers oncology, liver and kidney transplantation, bone marrow transplantation, cardiac sciences, neurosciences, orthopaedics and spine surgery. Dedicated international patient coordinators support you before, during and after treatment.",
+  "why": [
+    "Flagship hospital of the Sahyadri Hospitals network, on Karve Road, Deccan Gymkhana.",
+    "Surgical, medical and radiation oncology, with chemotherapy and immunotherapy.",
+    "Liver, kidney and bone marrow transplant programmes.",
+    "Network technology listed includes PET/CT, TrueBeam radiotherapy and Da Vinci Xi robotic systems.",
+    "Dedicated international patient coordinators, private rooms and dietary accommodations.",
+    "Medical opinion and cost estimation before arrival, with virtual specialist consultations."
+  ],
+  "facts": [
+    "Medical opinion and cost estimate before arrival",
+    "Medical visa invitation letter from passport copies",
+    "Language translation support",
+    "Accommodation help; caregivers can accompany you",
+    "Online follow-up consultations"
+  ],
+  "cards": [
+    "Submit your reports for a medical opinion and virtual specialist consultation.",
+    "Airport pickup and drop assistance through the international patient team.",
+    "Visa invitation letter after the team receives passport copies of patient and attendants.",
+    "Language translation support, with interpreters arranged when required.",
+    "Accommodation assistance; family or caregivers can accompany the patient.",
+    "Post-care and online follow-up, coordinated with your local doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Yes. The international patient services include medical opinion and treatment cost estimation before travel. You can submit your medical information and reports for specialist review."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Yes. The international patient service provides cost estimation based on your information. The final amount may change after examination, additional tests, complications or a change in treatment plan."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. The international patient team can assist with visa formalities and provide a medical visa invitation letter after receiving passport information for the patient and attendants."
+    ],
+    [
+      "Does Sahyadri arrange airport pickup and accommodation?",
+      "Yes. The international patient services include airport pickup and drop assistance and accommodation support. Tell the team your requirements before arrival."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language translation is listed among the international patient support services. Request your language before arrival."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, within Sahyadri Hospitals for selected procedures, including Da Vinci Xi systems on the network's technology list. Suitability depends on your diagnosis, anatomy and the surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Sahyadri?",
+      "Yes. The hospital has liver and kidney transplant programmes and bone marrow transplantation. Eligibility and donor-recipient suitability need detailed evaluation and Indian regulatory compliance."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Yes. The international programme includes post-care follow-up, including online consultations, and care can be coordinated with your local doctor. Agree the method and frequency before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Abhijit_Agashe",
+      "role": "Director, Orthopaedics"
+    },
+    {
+      "name": "Dr_Manoj_Durairaj",
+      "role": "Cardiac Surgeon",
+      "note": "Coronary bypass, valve and other cardiac surgery"
+    },
+    {
+      "name": "Dr_Abhijeet_Palshikar",
+      "role": "Cardiologist"
+    },
+    {
+      "name": "Dr_Amit_Bhatt",
+      "role": "Medical Oncologist"
+    },
+    {
+      "name": "Dr_Sumit_Shah",
+      "role": "Surgical Oncology"
+    },
+    {
+      "name": "Dr_Sachin_Mahajan",
+      "role": "Neurosurgeon"
+    },
+    {
+      "name": "Dr_Atul_D_Sajgure",
+      "role": "Nephrologist"
+    },
+    {
+      "name": "Dr_Sachin_Pathak",
+      "role": "Spine Surgery"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document gives conflicting network bed counts (1,300+ vs 1,200+) and covers the whole network; no bed figure used.",
+    "No accreditation or prices in source; technology list is for the network, so confirm it applies at Deccan Gymkhana."
+  ]
+}

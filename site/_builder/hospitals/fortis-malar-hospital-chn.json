@@ -1,0 +1,150 @@
+{
+  "slug": "fortis-malar-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/FORTIS MALAR HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Exterior_Front.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Hospital_Building_Side_View.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Patient_Ward.jpg",
+        "focus": 0.4,
+        "alt": "Fortis Malar Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Hospital_Exterior_MGM_Malar.jpg",
+        "focus": 0.4,
+        "alt": "Fortis Malar Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Street_View.jpg",
+        "focus": 0.4,
+        "alt": "Fortis Malar Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Building.jpg",
+        "focus": 0.4,
+        "alt": "Fortis Malar Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 5,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_A_B_Gopalamurugan",
+    "Dr_Madan_Mohan_B",
+    "Dr_Manohar_G",
+    "Dr_Pradeep_Gopinath_Nayar",
+    "Dr_Sanjay_Theodore"
+  ],
+  "name": "Fortis Malar Hospital Chennai",
+  "short": "Fortis Malar Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "ortho",
+    "robotic",
+    "neuro",
+    "pulmo",
+    "womens"
+  ],
+  "tagline": "Cardiac Care | Robotic Knee | Emergency Care",
+  "lede": "Fortis Malar Hospital in Adyar, Chennai now operates as MGM Malar within MGM Healthcare, with 150+ consultants, dedicated ICU beds and 24-hour emergency services.",
+  "about": "Fortis Malar Hospital is in Gandhi Nagar, Adyar, Chennai. Fortis Healthcare completed its divestment to MGM Healthcare on 1 February 2024, and it now operates as MGM Malar, Adyar. MGM reports 150+ consultants, dedicated ICU beds, robotic knee replacement and cardiac care, backed by a dedicated international patient service.",
+  "why": [
+    "Part of MGM Healthcare, with a Malar Hospital legacy in Adyar of about 30 years.",
+    "150+ experienced consultants at MGM Malar.",
+    "Cardiac care covers interventional cardiology, cardiac surgery and electrophysiology.",
+    "Advanced robotic knee replacement is highlighted at MGM Malar.",
+    "Dedicated ICU beds and 24-hour emergency services.",
+    "MGM network reports 700+ multi-organ transplants and a 150-bed MGM Cancer Institute."
+  ],
+  "facts": [
+    "Online consultation and medical opinion pathways",
+    "Visa assistance and invitation letter",
+    "Russian and Arabic support; others on request",
+    "Hotel booking and post-discharge accommodation",
+    "Follow-up by video consultation in many cases"
+  ],
+  "cards": [
+    "Online and video consultations for a preliminary opinion and timeline.",
+    "Airport pickup and drop, and travel coordination.",
+    "Visa assistance and a visa invitation letter for treatment.",
+    "Language support, with Russian and Arabic officers listed.",
+    "Hotel booking and post-discharge accommodation.",
+    "Video follow-up after you return home; in-person visit if needed."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. MGM Healthcare offers online and video consultations and medical opinion pathways. The international patient team can help obtain a preliminary opinion and timeline before you travel."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The international patient service can give preliminary treatment and expenditure information from your records. The final amount may change after examination, investigations or a change in plan."
+    ],
+    [
+      "Does MGM help with medical visa documents?",
+      "Yes. The international patient team provides visa assistance and can provide a visa invitation letter for patients travelling for treatment."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. MGM states it can arrange Chennai international airport transfers, hotel bookings and post-discharge accommodation for international patients."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language assistance is provided. Russian and Arabic cultural support officers are listed, and other languages may be arranged on request, subject to availability."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. MGM highlights advanced robotic knee replacement at MGM Malar. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Can transplant or cancer patients be treated here?",
+      "MGM has established organ transplant programmes and a separate MGM Cancer Institute. Confirm the organ, team and treatment centre, as some services sit at other MGM centres rather than MGM Malar."
+    ],
+    [
+      "Can I follow up after returning home?",
+      "Yes. MGM states that in many conditions follow-up can be done by video consultation after you return home, with an in-person visit arranged if further evaluation is needed."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Pradeep_Gopinath_Nayar",
+      "role": "Interventional Cardiology",
+      "note": "Nearly three decades of expertise"
+    },
+    {
+      "name": "Dr_Sanjay_Theodore",
+      "role": "Cardiothoracic & Vascular Surgery",
+      "note": "Over two decades of experience"
+    },
+    {
+      "name": "Dr_A_B_Gopalamurugan",
+      "role": "Interventional Cardiology & EP"
+    },
+    {
+      "name": "Dr_Manohar_G",
+      "role": "Interventional Cardiology",
+      "note": "Over 23 years of experience"
+    },
+    {
+      "name": "Dr_Madan_Mohan_B",
+      "role": "Interventional Cardiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Only 5 doctor photos, all cardiac. The document lists no orthopaedic, neuro, respiratory or women's health doctors by name, and these specialities are only loosely supported (robotic knee, neurosciences, respiratory, women's health), so please check.",
+    "Hospital now operates as MGM Malar (MGM Healthcare since 1 Feb 2024); no accreditations are stated."
+  ]
+}

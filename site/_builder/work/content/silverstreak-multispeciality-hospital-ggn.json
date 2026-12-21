@@ -1,0 +1,55 @@
+{
+  "name": "SilverStreak Multispeciality Hospital Gurugram",
+  "short": "SilverStreak Hospital",
+  "accreditations": ["nabh"],
+  "specialities": ["neuro", "ortho", "spine", "cardiac", "gi", "urology"],
+  "tagline": "Neurosciences | Orthopaedics | Cardiology",
+  "lede": "A NABH-accredited multispeciality hospital in Sector 87, Gurugram with 350+ beds. SilverStreak Multispeciality Hospital Gurugram offers neurosciences, orthopaedic, cardiac and GI care.",
+  "about": "SilverStreak Multispeciality Hospital is a NABH-accredited hospital in Sector 87, opposite DLF Skycourt, Gurugram, founded in 2021. It lists 350+ beds, 15+ specialties and 24x7 emergency and trauma care, with 1.5T MRI and 32-slice CT. The international patient team reviews your reports before you travel and supports you through follow-up.",
+  "why": [
+    "NABH-accredited hospital with 350+ beds and 15+ specialties.",
+    "Neurosciences programme led by founder and neurosurgeon Dr. V. K. Gupta.",
+    "Orthopaedic and spine surgeons, including joint replacement and spine specialists.",
+    "Cardiology with electrophysiology and a dedicated cath-lab.",
+    "1.5T MRI, 32-slice CT, 5D ultrasound, digital X-ray and modular operating theatres.",
+    "Written treatment plan and itemised estimate before you travel."
+  ],
+  "facts": [
+    "Written plan and itemised estimate before travel",
+    "Medical visa invitation support",
+    "Interpreter and case-manager support",
+    "Accommodation assistance",
+    "Post-treatment teleconsultation and follow-up"
+  ],
+  "cards": [
+    "Send reports for review, teleconsultation and a written plan with estimate.",
+    "Airport and arrival coordination with a personal case manager.",
+    "Medical visa invitation assistance. Check current rules for your nationality.",
+    "Interpreter and case-manager support. Request your language early.",
+    "Accommodation assistance in and around New Gurgaon.",
+    "Post-treatment teleconsultation and follow-up after you return home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Yes. The international programme includes medical record review, teleconsultation and second-opinion support. Submit your reports and imaging so a specialist can give preliminary treatment guidance."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The hospital describes a written treatment plan and itemised estimate before travel. The final amount may change after examination, extra investigations, a change of plan, complications or a longer stay."],
+    ["Does the hospital help with medical visa documents?", "Yes. Medical visa documentation and invitation support are included. Please check the current Indian medical visa and attendant rules for your nationality before you travel."],
+    ["Is airport pickup and accommodation arranged?", "The programme includes airport coordination and accommodation assistance. Confirm the exact arrangements and any charges before arrival. Most patients arrive at Delhi airport, then travel by road to Sector 87."],
+    ["Are interpreters available?", "Yes. Interpreter and case-manager support is part of the international services. Please request your language before you arrive."],
+    ["Is minimally invasive surgery available?", "Yes. The hospital has a Minimal Access Surgery programme for selected procedures. Suitability depends on your diagnosis, anatomy, earlier operations and your surgeon's advice."],
+    ["Does the hospital offer neurosurgery and spine care?", "Yes. Neurosciences is a principal area, led by Dr. V. K. Gupta, alongside orthopaedic and spine surgeons. Send scans and reports in advance so the team can confirm your exact procedure."],
+    ["Can I continue follow-up after returning home?", "Yes. Post-treatment follow-up and teleconsultation support are included. Take your discharge summary, prescriptions and reports, and agree the follow-up method with your team before leaving."]
+  ],
+  "doctors": [
+    {"name": "Dr. V. K. Gupta", "role": "Founder, Senior Neurosurgeon", "note": "Medical Director, leads neurosciences"},
+    {"name": "Dr. Vimal Gupta", "role": "Senior Consultant, Orthopaedics", "note": "30+ years of experience"},
+    {"name": "Dr. Gagan Deep Yadav", "role": "Orthopaedic & Spine Surgeon", "note": "10+ years of experience"},
+    {"name": "Dr. Nitin Parashar", "role": "Cardiology & Electrophysiology"},
+    {"name": "Dr. Manish Kumar", "role": "Head & Neck Oncosurgery", "note": "18+ years of experience"},
+    {"name": "Dr. Paras Kumar Gupta", "role": "Minimal Access & GI Surgery", "note": "12+ years of experience"},
+    {"name": "Dr. Ankit Gupta", "role": "Consultant Urologist", "note": "13+ years of experience"},
+    {"name": "Dr. Abhijeet Ranjan", "role": "Consultant, Gastroenterology", "note": "14+ years of experience"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document states cancer and transplant availability must be confirmed; only head-and-neck oncosurgery is listed. Ankit Gupta also appears in the SCI Hospital photo list; confirm this is the right person."]
+}

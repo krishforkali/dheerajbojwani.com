@@ -1,0 +1,82 @@
+{
+  "name": "Medicover Hospitals Navi Mumbai",
+  "short": "Medicover Hospitals",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "robotic", "ortho", "neuro", "gi"],
+  "tagline": "Cancer Care | Cardiac Sciences | Robotic Surgery",
+  "lede": "A 320-bed multispecialty hospital in Kharghar, Navi Mumbai. Explore cancer, cardiac, robotic surgery, orthopaedic and neurosciences care at Medicover Hospitals Navi Mumbai, with an international patient department.",
+  "about": "Medicover Hospitals Navi Mumbai is a multispecialty hospital at Sector 10, Kharghar, Navi Mumbai, with 320 beds, 85 critical-care beds and 8 operation theatres. It lists 65+ specialist doctors, 3T MRI, a cath lab with IVUS, robotic surgery, ECMO and IABP support. A dedicated International Patient Department helps overseas patients plan their journey with a coordinator.",
+  "why": [
+    "320 beds, 85 critical-care beds, 20 neonatal-care beds and 8 operation theatres.",
+    "65+ specialist doctors listed for the Navi Mumbai hospital.",
+    "Medical, surgical and radiation oncology with tumour-board treatment planning.",
+    "Robotic and minimally invasive surgery listed for selected procedures.",
+    "3T MRI, cath lab with IVUS, ECMO and IABP support and a 26-bed dialysis unit.",
+    "Dedicated International Patient Department with a coordinator for overseas patients."
+  ],
+  "facts": [
+    "Records reviewed through a specialist pathway",
+    "Guidance on valid medical visa and documents",
+    "Language assistance, request before arrival",
+    "Plan accommodation near Kharghar with coordinator",
+    "Follow-up agreed with your treating team"
+  ],
+  "cards": [
+    "Send your records so the right specialist or department can be identified.",
+    "Confirm transport arrangements with the international patient coordinator.",
+    "Guidance on the medical visa and documents needed before travel.",
+    "Request language assistance before you arrive.",
+    "Accommodation planned with the coordinator around your recovery needs.",
+    "Follow-up agreed with your treating specialist before you leave Navi Mumbai."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Yes. You can enquire about the consultation and specialist-review pathway before travelling. Submit your records, imaging and pathology reports so the right specialist or department can be identified."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "An initial estimate can be discussed from your records and proposed treatment. The final amount may change after examination, extra investigations, complications or a longer stay. Ask for it in writing."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "The hospital has an international-patient service and gives guidance on the medical-travel process. Confirm the current visa documents with the hospital and check Indian government rules for your nationality."
+    ],
+    [
+      "Does Medicover arrange airport pickup and accommodation?",
+      "Confirm transport and accommodation with the international-patient coordinator before arrival. Share your treatment duration, mobility needs and expected recovery period in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language assistance before you arrive and confirm the arrangements. Consent, medication instructions and discharge counselling should be clearly understood by you and your attendant."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. Robotic surgery is listed among the Navi Mumbai hospital's capabilities for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's recommendation."
+    ],
+    [
+      "Does the hospital provide cancer treatment beyond surgery?",
+      "Yes. The oncology programme covers medical, surgical and radiation oncology. Listed options include chemotherapy, immunotherapy, targeted therapy, molecular testing and radiation treatment, depending on cancer type and stage."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your treating specialist before leaving Navi Mumbai. Keep discharge summaries, operative and pathology reports, imaging and prescriptions so your local physician can coordinate care."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Pramod Tukaram Bhor", "role": "Director of Orthopaedics", "note": "23+ years of listed experience"},
+    {"name": "Dr. Pawan Ojha", "role": "Regional Director of Neurosciences", "note": "24+ years of listed experience"},
+    {"name": "Dr. Rahulkumar Narayan Chavan", "role": "Surgical Oncologist", "note": "18+ years of listed experience"},
+    {"name": "Dr. Varun V. Agarwal", "role": "Urologist, Uro-Oncologist", "note": "Robotic surgeon, 11+ years listed"},
+    {"name": "Dr. Sameer Vankar", "role": "Interventional Cardiologist", "note": "19+ years of listed experience"},
+    {"name": "Dr. Keshav Dada Kale", "role": "Senior Interventional Cardiologist", "note": "15+ years of listed experience"},
+    {"name": "Dr. Sarang Paramhans Bajpai", "role": "General, Laparoscopic, Robotic Surgery", "note": "15+ years of listed experience"},
+    {"name": "Dr. Raosaheb Rathod", "role": "Gastroenterology & Hepatology", "note": "12+ years of listed experience"}
+  ],
+  "estimate_note": "Ask for the estimate in writing, including what is included and excluded, and how long the quote stays valid. The final amount may change after examination, extra investigations, a longer stay or a change in treatment plan.",
+  "costs": null,
+  "review_notes": [
+    "No accreditations stated in document. Doc says services such as airport pickup, visa letters and interpreters should be confirmed with the coordinator, so these are worded as confirm-with-hospital.",
+    "Hospital 'Medicover Hospitals' is in Kharghar (Sector 10); doc also lists kidney/liver transplant in its wider network, not confirmed as a Navi Mumbai programme."
+  ]
+}

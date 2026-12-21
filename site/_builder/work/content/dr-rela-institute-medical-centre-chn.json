@@ -1,0 +1,82 @@
+{
+  "name": "Dr. Rela Institute & Medical Centre Chennai",
+  "short": "Dr. Rela Institute",
+  "accreditations": [],
+  "specialities": ["liver", "gi", "cancer", "robotic", "kidney", "cardiac"],
+  "tagline": "Liver Transplant | HPB Surgery | Cancer Care",
+  "lede": "Dr. Rela Institute & Medical Centre in Chromepet, Chennai is a quaternary-care hospital known for liver disease and transplantation, with a dedicated international patients team.",
+  "about": "Dr. Rela Institute & Medical Centre is a quaternary-care multispeciality hospital at #7, CLC Works Road, Chromepet, Chennai 600044. Its profile lists 450 beds, 130 critical-care beds, 130+ specialists and 50+ disciplines. A dedicated international patients team matches overseas patients with doctors and services.",
+  "why": [
+    "Institute of Liver Disease & Transplantation covers adult and paediatric liver transplants.",
+    "HPB surgery includes liver resections, Whipple procedures and bile-duct resections.",
+    "Robotic surgery with Da Vinci, including robotic living-donor liver surgery.",
+    "A 36-bed liver ICU and a 24-bed liver transplant ICU for round-the-clock liver care.",
+    "Oncology covers surgical, medical and radiation oncology, HIPEC and PIPAC.",
+    "Kidney, heart and lung transplant programmes, and video consultations for follow-up."
+  ],
+  "facts": [
+    "Doctor and service matching from your records",
+    "Visa assistance from the international desk",
+    "Language translators available",
+    "Hotel bookings and travel arrangements",
+    "Video consultations for follow-up"
+  ],
+  "cards": [
+    "International team matches you with doctors and services.",
+    "Help with travel-related arrangements. Confirm airport transfers.",
+    "International Patients desk assists with visa paperwork.",
+    "Language translators; request your language before arrival.",
+    "Help with hotel bookings for patient and attendant.",
+    "Video consultations across many specialties after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. The International Patients service helps overseas patients find the right doctors and services. Submit your relevant medical records before travelling so the appropriate specialist pathway can be considered."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The hospital states it provides cost estimates to international patients. The estimate is preliminary, as the final cost can change after examination, investigations, complications or a change in treatment."
+    ],
+    [
+      "Does Rela help with medical visa documents?",
+      "Yes. The International Patients service lists visa and travel assistance and can help with the paperwork. Please also verify current Indian visa requirements through official government channels."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The international service assists with hotel bookings and travel-related requirements. Please confirm airport transport and direct admission arrangements with the team before you arrive."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language assistance is part of the support for overseas patients. Request the language you need before arrival so availability can be confirmed."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The Da Vinci system is used for selected procedures, with a focus on robotic living-donor liver surgery and robotic cancer surgery. Suitability depends on your diagnosis, anatomy and surgeon's advice."
+    ],
+    [
+      "Can liver transplant patients be treated at Rela?",
+      "Yes. Liver transplantation is a major programme, covering adult and paediatric patients. Living-donor patients should send recipient and donor records. Suitability needs detailed assessment under Indian regulations."
+    ],
+    [
+      "Can I follow up after returning home?",
+      "Agree follow-up with the treating team before discharge. Rela offers video consultations across a range of specialties, which may allow selected follow-up appointments to be done remotely."
+    ]
+  ],
+  "doctors": [
+    {"name": "Prof_Mohamed_Rela", "role": "HPB Surgery & Liver Transplantation", "note": "Chairman & Managing Director"},
+    {"name": "Dr_Dinesh_Jothimani", "role": "Director, Hepatology", "note": "18+ years of clinical experience"},
+    {"name": "Dr_Radhika_Venugopal", "role": "Consultant, Hepatology", "note": "24+ years of clinical experience"},
+    {"name": "Dr_Rajesh_Rajalingam", "role": "Clinical Lead, HPB Surgery"},
+    {"name": "Dr_Ashwin_Rammohan", "role": "Consultant, HPB Surgery & Transplant"},
+    {"name": "Dr_Ashok_S_Gavaskar", "role": "Head, Joint Replacement Services"},
+    {"name": "Dr_Srinath_Vijayasekharan", "role": "Cardiothoracic & Transplant Surgery"},
+    {"name": "Dr_M_Anbuselvam", "role": "Senior Consultant, Neurosurgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Document gives conflicting operating theatre counts (9 on the main profile, 14 on liver pages), so neither is used. No accreditations stated.",
+    "Doctor names use underscores exactly as in _photo_names."
+  ]
+}

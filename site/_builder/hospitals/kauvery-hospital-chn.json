@@ -1,0 +1,182 @@
+{
+  "slug": "kauvery-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/KAUVERY HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Main_Building.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Hospital_Building_Flyover_View.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Hospital_Exterior_Alwarpet_Campus.jpg",
+        "focus": 0.4,
+        "alt": "Kauvery Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Hospital_Building_Flyover_View.jpg",
+        "focus": 0.4,
+        "alt": "Kauvery Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Main_Building.jpg",
+        "focus": 0.4,
+        "alt": "Kauvery Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Building_Flyover_View.jpg",
+        "focus": 0.4,
+        "alt": "Kauvery Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_A_Preethi",
+    "Dr_Anandan_Nagalingam",
+    "Dr_Aravindan_Selvaraj",
+    "Dr_Balaji_Kirushnan",
+    "Dr_G_Balamurali",
+    "Dr_Jeevagan_Murugesan",
+    "Dr_K_Malcolm_Jeyaraj",
+    "Dr_K_P_Suresh_Kumar",
+    "Dr_Kesavan_G",
+    "Dr_Kishore_Kumar_R",
+    "Dr_M_A_Arvind",
+    "Dr_Mohan_Sampthkumar",
+    "Dr_Mukunth_K",
+    "Dr_R_Anantharaman",
+    "Dr_R_Balasubramaniyam",
+    "Dr_Soma_Sundar_S",
+    "Dr_Sujay_Susikar",
+    "Dr_Suresh_Kumar_B",
+    "Dr_Venkatraman_Karthikeyan",
+    "Prof_D_Kannan"
+  ],
+  "name": "Kauvery Hospital Chennai",
+  "short": "Kauvery Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "liver",
+    "cancer",
+    "kidney",
+    "ortho",
+    "robotic"
+  ],
+  "tagline": "Cardiac Care | Liver Transplant | Robotic Surgery",
+  "lede": "A multispeciality private hospital in Chennai with 300+ beds and 160+ doctors at its Mylapore campus. Explore cardiac, liver, kidney, cancer and robotic care at Kauvery Hospital Chennai.",
+  "about": "Kauvery Hospital Chennai is a multispeciality private hospital; the Mylapore campus at No. 199, Luz Church Road lists 300+ beds and 160+ doctors. Services cover cardiac sciences, liver and kidney transplant, heart and lung transplant, oncology, orthopaedics, spine and neurosciences. Its international team coordinates travel, visa, airport transfer, accommodation and interpreters.",
+  "why": [
+    "300+ beds and 160+ doctors listed at the Mylapore campus.",
+    "Liver, kidney, heart and lung transplant services, with a dedicated Liver Intensive Care Unit.",
+    "Surgical, medical and radiation oncology with Tumor Board planning and 24x7 oncology emergency support.",
+    "Kauvery 3X Chennai robotic programme using fourth-generation da Vinci technology across three hospitals.",
+    "Radial Road campus lists 3 Tesla MRI and 128-slice CT.",
+    "International team offers interpreters, stated to be available 24x7, plus travel and hotel help."
+  ],
+  "facts": [
+    "Records reviewed through the international pathway",
+    "Travel and visa assistance",
+    "Interpreters, stated as available 24x7",
+    "Airport transfer and hotel arrangements",
+    "Follow-up with your referring doctor"
+  ],
+  "cards": [
+    "Send your medical information for review before you arrive.",
+    "Airline ticketing, airport reception and ground transport help.",
+    "Travel and visa assistance; check current Indian visa rules too.",
+    "Multilingual interpreters, stated as available 24x7.",
+    "Hotel arrangements across budgets within driving distance.",
+    "Team can help coordinate follow-up with your referring doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. The hospital provides international-patient consultation and treatment coordination before arrival. You can send your medical information to the international services team so the right specialist consultation can be arranged."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "The international service assists with treatment coordination and billing information. Ask for a written estimate for your diagnosis and procedure. The final cost can change after examination, extra investigations or a longer stay."
+    ],
+    [
+      "Does Kauvery help with medical visa and travel?",
+      "Yes. The international services include travel and visa assistance, and the travel team can help with airline tickets, accommodation and ground transport. Please also check current Indian visa requirements yourself before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. The International Patient Care Services team states it can arrange transport from the airport to the hospital campus and help with hotels. It keeps accommodation information across budgets within driving distance of its campuses."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. The hospital states that interpreters are available 24x7 and that many languages are supported. Please request the language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The Kauvery 3X Chennai programme uses fourth-generation da Vinci technology across its three Chennai hospitals for selected GI, urological, gynaecological, oncological and transplant procedures. Suitability depends on your diagnosis and anatomy."
+    ],
+    [
+      "Can transplant patients be treated at Kauvery?",
+      "Yes. The hospital lists liver, kidney, heart and lung transplant services, and describes robotic kidney transplantation. Eligibility and donor and recipient suitability need detailed medical and regulatory assessment."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Yes. The international-patient guide states the team can assist with follow-up involving your referring doctor. Agree the exact follow-up method with your treating team before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Prof_D_Kannan",
+      "role": "Surgical Gastroenterology",
+      "note": "MCh and Honorary FRCS (Glasgow)"
+    },
+    {
+      "name": "Dr_K_P_Suresh_Kumar",
+      "role": "Interventional Cardiology",
+      "note": "DM Cardiology, FACC, FESC, FSCAI"
+    },
+    {
+      "name": "Dr_R_Anantharaman",
+      "role": "Interventional Cardiology",
+      "note": "MRCP, FRCP (UK)"
+    },
+    {
+      "name": "Dr_M_A_Arvind",
+      "role": "Gastroenterology and Hepatology",
+      "note": "Interventional gastroenterology"
+    },
+    {
+      "name": "Dr_Suresh_Kumar_B",
+      "role": "Medical Oncology",
+      "note": "DM Medical Oncology, MRCP (UK)"
+    },
+    {
+      "name": "Dr_Mukunth_K",
+      "role": "Orthopaedics and Joint Replacement",
+      "note": "Hip fellowship from Exeter"
+    },
+    {
+      "name": "Dr_Soma_Sundar_S",
+      "role": "Orthopaedics and Spine Surgery",
+      "note": "Minimally invasive and endoscopic spine"
+    },
+    {
+      "name": "Dr_G_Balamurali",
+      "role": "Spine and Neurosurgery",
+      "note": "Fellowships in the UK, USA and Switzerland"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document mentions NABH documentation and an accredited clinical-services list but never says plainly that the hospital is NABH or JCI accredited, so none listed.",
+    "Kauvery has several Chennai campuses (Mylapore, Vadapalani, Radial Road); 3T MRI and 128-slice CT are listed for Radial Road only. Doctor campuses are not stated."
+  ]
+}

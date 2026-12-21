@@ -1,0 +1,79 @@
+{
+  "name": "Dr. D. Y. Patil Hospital Navi Mumbai",
+  "short": "Dr. D. Y. Patil Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "kidney", "neuro", "gi", "robotic"],
+  "tagline": "Oncology | Cardiac Care | Transplants",
+  "lede": "A 1,550-bed multispecialty teaching hospital in Nerul, Navi Mumbai with 400+ doctors. Explore cancer, cardiac, kidney, neuro and transplant care at Dr. D. Y. Patil Hospital Navi Mumbai.",
+  "about": "Dr. D. Y. Patil Hospital & Research Centre is a 1,550-bed multispecialty teaching hospital at Sector 7, Nerul, Navi Mumbai, established in 2004. It lists 400+ doctors, 21 operation theatres and 24x7 laboratory and radiology services. Overseas patients should confirm international-patient coordination with the hospital before travel.",
+  "why": [
+    "1,550-bed multispecialty teaching hospital with 400+ doctors, listed in university information.",
+    "21 operation theatres with 24x7 laboratory and radiology services.",
+    "Intensive care across MICU, NICU, ICCU, PICU and SICU, plus trauma and emergency care.",
+    "Organ-transplant facilities, with liver and kidney transplantation programmes.",
+    "Cardiac catheterisation laboratory, cardiology and cardiovascular and thoracic surgery.",
+    "Surgical oncology, medical oncology and minimal-access and robotic surgery in selected specialities."
+  ],
+  "facts": [
+    "Ask the hospital to review your records first",
+    "Confirm visa documents with the hospital",
+    "Request an interpreter before you arrive",
+    "Confirm accommodation help with the coordinator",
+    "Agree follow-up with your specialist before leaving"
+  ],
+  "cards": [
+    "Ask the department or coordination team to review your records.",
+    "Confirm airport transfer and admission needs before you travel.",
+    "Confirm the hospital's process for visa supporting documents.",
+    "Request an interpreter in advance for consent and discharge advice.",
+    "Confirm accommodation help with the hospital or patient coordinator.",
+    "Keep discharge papers and agree follow-up with your specialist."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Ask the relevant department or international-patient coordination team to confirm that your records can be reviewed. Review is useful for complex cancer, transplant, cardiac, neurosurgical and major surgical cases."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "An initial estimate can be prepared from your records and proposed treatment. The final amount can change after examination, extra investigations, complications or a longer stay. Ask for it in writing."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the hospital's current process for visa supporting documents for you and your attendant. Visa rules vary by nationality and current Indian regulations."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm airport transfer and accommodation coordination with the hospital or patient coordinator before you travel. Tell them about your mobility and expected recovery needs."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language help before arrival and confirm an interpreter for consultations, consent discussions and discharge advice."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic and minimally invasive programmes are associated with selected specialities, including endourology and gynaecology. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital has organ-transplant facilities. Recipient and donor evaluation, compatibility and Indian regulatory requirements must be assessed before a transplant can be confirmed."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with your specialist before leaving. Take discharge summaries, operative reports, pathology, imaging, prescriptions and instructions for your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Somnath Mallakamir", "role": "Cardiology"},
+    {"name": "Dr. Suhas Bendre", "role": "Cardiovascular & Thoracic Surgery"},
+    {"name": "Dr. Shishir Shetty", "role": "Surgical Oncology"},
+    {"name": "Dr. Tejinder Singh", "role": "Medical Oncology"},
+    {"name": "Dr. Samir Kale", "role": "Neurosurgery"},
+    {"name": "Dr. Amar Kulkarni", "role": "Nephrology"},
+    {"name": "Dr. Joseph S", "role": "Urology"},
+    {"name": "Dr. Audumber Borgaonkar", "role": "Plastic & Reconstructive Surgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document lists 11 doctors by department but also says no individual doctor names were verified; confirm names before publishing.", "No accreditation, visa, pickup or accommodation services stated; wording says 'confirm with hospital'. No ortho or radiation oncology details beyond mentions."]
+}

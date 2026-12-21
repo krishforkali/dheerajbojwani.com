@@ -1,0 +1,181 @@
+{
+  "slug": "gleneagles-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/GLENEAGLES HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Campus_Aerial_View.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Outpatient_Block_Entrance.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Hospital_Entrance.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Main_Lobby.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Reception.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Waiting_Area_Corridor.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_A_R_A_Changanidi",
+    "Dr_Ajit_Yadav",
+    "Dr_Akshya_Raj_A",
+    "Dr_Arun_Ramanan_V",
+    "Dr_Azmi_Saundarya_K",
+    "Dr_Balaji_Ramani",
+    "Dr_Govini_Balasubramani",
+    "Dr_Joy_Varghese",
+    "Dr_Karthik_V_C",
+    "Dr_Manikandan_Kathirvel",
+    "Dr_Muruganandham_K",
+    "Dr_Nigel_Symss",
+    "Dr_Padmapriya_Vivek",
+    "Dr_Phani_Kiran_S",
+    "Dr_Praveen_Chander",
+    "Dr_Rajanikanth_Patcha",
+    "Dr_Sathish_Kumar_K",
+    "Dr_Selva_Seetharaman_S",
+    "Dr_Venkatesan_Sanjeevi"
+  ],
+  "name": "Gleneagles Hospital Chennai",
+  "short": "Gleneagles Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "liver",
+    "robotic",
+    "cardiac",
+    "kidney",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Liver Transplant | Robotic Surgery",
+  "lede": "A multispeciality hospital at Perumbakkam, Chennai with 200 operational beds. Explore cancer, liver and kidney transplant, heart and lung transplant and robotic surgery at Gleneagles Hospital Chennai.",
+  "about": "Gleneagles Hospital Chennai is a multispeciality hospital at 439, Cheran Nagar, Perumbakkam–Sholinganallur, Chennai. It lists 200 operational beds, 15 operation theatres, a 3 Tesla MRI, a 128-slice CT, a Da Vinci Xi robotic system and a 24x7 cath lab. The international patient team coordinates specialist review of your records before you travel and supports visa, travel and stay.",
+  "why": [
+    "200 operational beds and 15 operation theatres, with 24x7 emergency medicine.",
+    "Liver, kidney, heart and lung transplant programmes, with liver transplant a highlighted strength.",
+    "Surgical, medical and radiation oncology, plus haemato-oncology, BMT and HIPEC.",
+    "Da Vinci Xi robotic system for selected urology, gynaecology, GI, liver and cardiothoracic procedures.",
+    "3 Tesla MRI, 128-slice CT and a 24x7 cath lab.",
+    "International pathway covering visa, travel, accommodation and interpreter assistance."
+  ],
+  "facts": [
+    "Specialist review of records before travel",
+    "Visa paperwork help through the international team",
+    "Interpreter support, requested in advance",
+    "Help with travel and stay in India",
+    "Follow-up agreed with your team before you leave"
+  ],
+  "cards": [
+    "Send your records for specialist review and a preliminary treatment plan.",
+    "Help with travel arrangements and stay in India.",
+    "Help with medical visa paperwork; the embassy makes the final decision.",
+    "Request interpreter support in advance for your language.",
+    "Accommodation support near Perumbakkam–Sholinganallur.",
+    "Follow-up method and schedule agreed with your team before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. International patients can coordinate appointments and treatment planning through the hospital's international-patient pathway. Send your records in advance so the right specialist can assess the case and say if more information is needed."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. A preliminary estimate can be requested as part of treatment planning. The final amount may change after examination, extra investigations, a change in treatment or a longer hospital stay."
+    ],
+    [
+      "Does Gleneagles help with medical visa documents?",
+      "Yes. The international-patient service states that its team helps facilitate the paperwork for a medical visa. The final visa decision is made by the relevant Indian embassy or authorities."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The international service assists with travel arrangements and stay in India. Please confirm the exact airport transfer and accommodation arrangements with the team before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "International-patient support includes help with communication. If you need a specific language, ask for language assistance before you arrive so it can be confirmed."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The hospital has a Da Vinci Xi system and performs selected robotic procedures in urology, gynaecology, oncology, GI, colorectal, hepatobiliary and cardiothoracic surgery. Suitability depends on your diagnosis, anatomy and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Gleneagles?",
+      "Yes. The hospital lists liver, kidney, heart and lung transplantation. Eligibility and donor and recipient suitability need detailed evaluation, and living-donor patients should send both sets of records in advance."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Follow-up should be agreed with the treating team before you leave. The exact method and frequency of remote follow-up should be confirmed for each patient."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Balaji_Ramani",
+      "role": "Director, Institute of Oncology",
+      "note": "Surgical oncology and robotic surgery"
+    },
+    {
+      "name": "Dr_Joy_Varghese",
+      "role": "Director, Hepatology",
+      "note": "Hepatology and liver transplant"
+    },
+    {
+      "name": "Dr_Rajanikanth_Patcha",
+      "role": "HPB Surgery and Liver Transplant",
+      "note": "22 years of experience"
+    },
+    {
+      "name": "Dr_Govini_Balasubramani",
+      "role": "Cardiothoracic and Vascular Surgery",
+      "note": "20 years of experience"
+    },
+    {
+      "name": "Dr_Muruganandham_K",
+      "role": "Urology and Kidney Transplant",
+      "note": "19 years of experience"
+    },
+    {
+      "name": "Dr_Ajit_Yadav",
+      "role": "Orthopaedics and Joint Replacement",
+      "note": "33 years of experience"
+    },
+    {
+      "name": "Dr_Phani_Kiran_S",
+      "role": "HOD, Spine Surgery",
+      "note": "More than 19 years of experience"
+    },
+    {
+      "name": "Dr_Praveen_Chander",
+      "role": "HOD, Neurology",
+      "note": "More than 20 years of experience"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document does not state NABH, JCI or NABL accreditation, so none listed.",
+    "Doc has no stated estimate timing or payment terms."
+  ]
+}

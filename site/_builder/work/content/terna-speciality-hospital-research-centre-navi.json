@@ -1,0 +1,57 @@
+{
+  "name": "Terna Speciality Hospital Nerul Navi Mumbai",
+  "short": "Terna Hospital",
+  "accreditations": ["nabh"],
+  "specialities": ["cardiac", "cancer", "ortho", "neuro", "kidney", "urology"],
+  "tagline": "Cardiac Care | Cancer Care | Kidney Care",
+  "lede": "A NABH-accredited multispeciality hospital opposite Nerul Railway Station, Navi Mumbai, with 20+ specialties, a cath lab, dialysis and a dedicated International Patient Desk at Terna Speciality Hospital.",
+  "about": "Terna Speciality Hospital & Research Centre is at Plot No. 12, Sector 22, Opp. Nerul Railway Station, Nerul (West), Navi Mumbai. It lists 200+ doctors, 20+ specialties, a 20-bed ICU, PICU, Level III NICU and a cath lab. Its International Patient Desk assists with visa invitation letters, airport pickup, accommodation, interpreters and follow-up.",
+  "why": [
+    "NABH-accredited multispeciality hospital in Nerul with 200+ doctors and 20+ specialties.",
+    "Oncology and onco-surgery in one hospital, with chemotherapy, targeted therapy and laparoscopic cancer surgery.",
+    "Cardiac care with cardiology, cardiovascular and thoracic surgery, and a cath lab.",
+    "Nephrology, kidney biopsy and a dedicated dialysis unit.",
+    "20-bed ICU, PICU, Level III NICU and 24×7 emergency and ambulance services.",
+    "64-slice CT, 1.5 Tesla MRI, 4D sonography, 2D echo, pathology and a blood bank."
+  ],
+  "facts": [
+    "Reports reviewed for an opinion and cost estimate",
+    "Visa invitation letter after appointment is confirmed",
+    "Interpreter support, requested before arrival",
+    "Accommodation near the hospital arranged",
+    "Follow-up support after you return home"
+  ],
+  "cards": [
+    "Send your reports to the International Patient Desk for an opinion and cost estimate.",
+    "Airport pickup is handled by the international patient service.",
+    "Visa assistance and an official invitation letter once your appointment is confirmed.",
+    "Interpreter support is listed; request your language before you arrive.",
+    "Accommodation near the hospital is arranged or coordinated for you.",
+    "The desk states follow-up support continues after you return to your home country."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Navi Mumbai?", "Yes. The International Patient Desk states that overseas patients can send medical reports for an opinion and cost estimate. This is useful before booking flights for complex treatment."],
+    ["Can I get an approximate treatment cost in advance?", "The international patient service can provide an opinion and cost estimate based on the information you send. The final amount may change after examination, extra investigations or a change in the treatment plan."],
+    ["Does the hospital help with medical visa documents?", "Yes. The International Patient Desk provides visa assistance and an official invitation letter after your appointment is confirmed. Still check the latest Indian visa requirements before you travel."],
+    ["Is airport pickup and accommodation arranged?", "Yes. The hospital states that its international patient service handles airport pickup and accommodation near the hospital. Tell the desk about mobility or recovery needs before you arrive."],
+    ["Are interpreters available?", "Yes. Interpreter support is listed among the international patient services. Request the language you need before arrival."],
+    ["Is robotic surgery available?", "Robotic and minimally invasive techniques are described for selected procedures, including robotic-assisted joint replacement. Suitability depends on your diagnosis, anatomy, disease severity and your surgeon's advice."],
+    ["Can transplant patients be treated here?", "Terna has nephrology, dialysis and transplant services. Confirm the transplant type, donor-recipient suitability, regulatory requirements and programme availability with the relevant specialist before you travel."],
+    ["Can I continue follow-up after returning home?", "Yes. The International Patient Desk states that follow-up support is available after you return home. Agree the method and schedule with your treating specialist before departure."]
+  ],
+  "doctors": [
+    {"name": "Dr. Rakesh Tirmale", "role": "Cardiologist"},
+    {"name": "Dr. Suvarna Kulkarni", "role": "Oncologist, Surgical Oncology", "note": "12 years of experience"},
+    {"name": "Dr. Bhaskar Semitha", "role": "Cardiovascular & Thoracic Surgery"},
+    {"name": "Dr. Yogesh Bansod", "role": "Surgical Oncologist", "note": "7+ years of experience"},
+    {"name": "Dr. Pramod Tukaram Bhor", "role": "Orthopaedic Surgeon"},
+    {"name": "Dr. Jitendra Khandge", "role": "Nephrologist"},
+    {"name": "Dr. Nishant Khathale", "role": "Urologist"},
+    {"name": "Dr. Aarati Kulkarni", "role": "Neurologist"}
+  ],
+  "costs": null,
+  "review_notes": [
+    "Source gives two bed counts (500+ on the website, 400-bed on an institutional page), so beds are left out.",
+    "Dr. Umesh Shelke also appears in the Spandan document; Dr. Rakesh Tirmale appears in the Seawoods document (each source treats them separately)."
+  ]
+}

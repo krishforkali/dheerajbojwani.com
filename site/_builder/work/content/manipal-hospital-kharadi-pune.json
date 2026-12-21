@@ -1,0 +1,52 @@
+{
+  "name": "Manipal Hospital Kharadi Pune",
+  "short": "Manipal Hospital Kharadi",
+  "accreditations": [],
+  "specialities": ["cancer", "kidney", "cardiac", "neuro", "gi", "ortho"],
+  "tagline": "Cancer Care | Kidney Transplant | Cardiac Care",
+  "lede": "A 100-bed multispeciality hospital in Kharadi, Pune, part of the Manipal Hospitals network. Manipal Hospital Kharadi Pune offers cancer care, kidney transplant, cardiac care and neurosciences.",
+  "about": "Manipal Hospital Kharadi Pune is a 100-bed multispeciality tertiary-care hospital near Nyati Empire on Kharadi Bypass Road, Pune, established in 2013 within the Manipal Hospitals network. It lists cancer care, cardiology, nephrology, kidney transplant, neurosciences, orthopaedics, urology and critical care. Confirm international patient services with the hospital before arrival.",
+  "why": [
+    "100-bed tertiary-care hospital, established in 2013, within the Manipal Hospitals network.",
+    "Cancer care with a multidisciplinary tumour-board model and robotic-assisted cancer surgery for selected procedures.",
+    "Kidney transplant services, including ABO-incompatible and paired-exchange transplantation.",
+    "Cardiology and cardiothoracic vascular surgery, with angioplasty and pacemaker implantation.",
+    "Neurology with a stroke care unit, plus neurosurgery.",
+    "24-hour emergency care and ICU with ventilators and renal-replacement capability."
+  ],
+  "facts": [
+    "Consultation and review pathways, some by video",
+    "Confirm visa documents with the hospital",
+    "Interpreter support, request in advance",
+    "Stay near Kharadi or Viman Nagar, planned ahead",
+    "Telemedicine follow-up for selected specialties"
+  ],
+  "cards": [
+    "Submit records in advance; telemedicine is offered for selected specialties.",
+    "Coordinate airport transport with the patient-care team before arrival.",
+    "Confirm visa and invitation requirements with Manipal Hospitals.",
+    "Interpreter support, requested before arrival.",
+    "Serviced apartments or hotels in Kharadi and nearby areas suit recovery.",
+    "Telemedicine and follow-up pathways for selected specialties."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Pune?", "Yes. Manipal Hospitals offers consultation and specialist-review pathways, including telemedicine for selected specialties. Submit your medical records and reports in advance when seeking an opinion before travel."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. You can request an estimated treatment plan and cost from the medical information you send. The final amount may change after examination, extra investigations, complications or a change in plan."],
+    ["Does the hospital help with medical visa documents?", "Confirm the current medical visa and attendant documentation process with Manipal Hospitals before you travel. The international patient coordination team can clarify what hospital documents or invitation are needed."],
+    ["Is airport pickup and accommodation arranged?", "Coordinate airport transport and accommodation with the patient-care or international patient team before you arrive. Arrangements depend on your treatment, mobility and expected length of stay."],
+    ["Are interpreters available?", "Request interpreter assistance for your language before you arrive. This matters most for consent discussions, medication instructions, surgery planning and post-operative counselling."],
+    ["Is robotic surgery available?", "Robotic-assisted surgery is available for selected procedures within Manipal Hospitals. Kharadi lists robotic cancer-surgery programmes for selected gynaecological, kidney, prostate, colorectal and oesophageal cancers."],
+    ["Can transplant patients be treated at Manipal Hospital Kharadi?", "Yes. Kharadi provides kidney transplant and nephrology services. Eligibility and donor and recipient suitability need detailed evaluation and must follow Indian regulations. Other organ transplants are in the wider network."],
+    ["Can I follow up after returning home?", "Yes. Manipal Hospitals provides telemedicine and follow-up pathways for selected specialties. Agree the method and frequency with your treating specialist before leaving Pune."]
+  ],
+  "doctors": [
+    {"name": "Dr_Manohar_Sakhare", "role": "Cardiology", "note": "25+ years; 10,000+ PTCA procedures"},
+    {"name": "Dr_Anup_Tamhankar", "role": "Surgical Oncology"},
+    {"name": "Dr_Akash_Motgi", "role": "Interventional Cardiology"},
+    {"name": "Dr_Bhushan_Joshi", "role": "Neurology", "note": "Involved in running the stroke care unit"},
+    {"name": "Dr_Pravin_Tukaram_Survashe", "role": "Neurosurgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Only 5 doctors in document and photos; 5 returned.", "No accreditation stated; none listed. Doc says confirm visa, pickup and interpreters with hospital; radiation oncology may involve the wider network."]
+}

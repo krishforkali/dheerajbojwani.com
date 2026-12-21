@@ -1,0 +1,177 @@
+{
+  "slug": "gleneagles-hospital-lakdikapul-hyderabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Haidrabaad/GLENEAGLES HOSPITAL, LAKDIKAPUL, HYDERABAD",
+  "city": "Hyderabad",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Reception.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Emergency_Reception.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Patient_Room.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Lakdikapul Hyderabad, photo 1"
+      },
+      {
+        "file": "infra/Waiting_Area.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Lakdikapul Hyderabad, photo 2"
+      },
+      {
+        "file": "infra/Front_Desk.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Lakdikapul Hyderabad, photo 3"
+      },
+      {
+        "file": "infra/OPD_Consultation_Desk.jpg",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Lakdikapul Hyderabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Avinash_Kumar_Addoju",
+    "Dr_Bindhu_S",
+    "Dr_K_S_Nayak",
+    "Dr_K_Saketh",
+    "Dr_Karthik_Y",
+    "Dr_Kishore_Reddy_Y",
+    "Dr_Muthadi_Sridhar_Reddy",
+    "Dr_Naveen_P_Reddy",
+    "Dr_Obul_Reddy",
+    "Dr_Rakesh_Komuravelli",
+    "Dr_Sai_Sudhakar",
+    "Dr_Syed_Murtuza_Ahmed",
+    "Dr_Vaibhav_Joshi",
+    "Dr_Victor_Vinod_Babu_G",
+    "Dr_Vishal_Kumar_Chorasiya"
+  ],
+  "name": "Gleneagles Hospital Lakdikapul Hyderabad",
+  "short": "Gleneagles Hospital",
+  "accreditations": [],
+  "specialities": [
+    "liver",
+    "ortho",
+    "cancer",
+    "kidney",
+    "gi",
+    "neuro"
+  ],
+  "tagline": "Liver & HPB | Joint Replacement | Cancer",
+  "lede": "A private tertiary and quaternary-care multispeciality hospital in Lakdikapul, Hyderabad. Gleneagles Hospital offers liver, orthopaedic, cancer, kidney, gastro and neuro care for international patients.",
+  "about": "Gleneagles Hospital, Lakdikapul is a private tertiary and quaternary-care multispeciality hospital in Hyderabad, Telangana. It has specialist services across liver transplantation, HPB surgery, orthopaedics, nephrology, neurosciences, cardiology and surgical oncology, with intensive-care support. The international patient team can review records before travel and help with planning during your stay.",
+  "why": [
+    "Liver transplantation and HPB surgery teams with intensive-care backup.",
+    "Orthopaedic department with robotic joint replacement, arthroscopy and trauma surgery.",
+    "Multidisciplinary cancer care across surgical, medical and radiation oncology.",
+    "Renal transplant and nephrology services led by a department director.",
+    "Neuro and spine surgery, neurology and cardiac catheter-lab services.",
+    "Pre-travel medical-record review with appointment coordination and estimates."
+  ],
+  "facts": [
+    "Pre-travel record review by specialists",
+    "Visa support procedure confirmed with the hospital",
+    "Interpreters requested in advance",
+    "Accommodation near Lakdikapul; confirm before arrival",
+    "Discharge summary and follow-up plan provided"
+  ],
+  "cards": [
+    "Specialists review your records before you commit to travel.",
+    "Airport transfer to be confirmed with the team before arrival.",
+    "Confirm visa support and documents with the hospital team.",
+    "Request interpreter support in advance.",
+    "Hotel or serviced apartment near Lakdikapul; confirm before arrival.",
+    "Follow-up discussed before discharge, with your reports to take home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. International patients can request pre-travel medical-record review so the right specialist or team can assess the case before you commit to travel. For complex treatment, it can show whether more information or tests are needed."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be prepared from your records and proposed treatment. The final amount can change after examination, extra investigations, a change in treatment, complications or a longer hospital stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Contact the international patient coordination team about current visa support procedures and required documents. Patients and attendants should also verify current Indian visa requirements before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "International patient coordination can help with arrangements around your hospital stay. Confirm airport transfer, accommodation and admission before arrival rather than assuming they are included in a treatment package."
+    ],
+    [
+      "Are interpreters available?",
+      "If you need language assistance, request interpreter support in advance. Clear communication matters most for consent, medication instructions, postoperative counselling and discharge planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic and minimally invasive approaches may be available for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage, previous surgery and your surgeon's recommendation."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital has services covering liver and renal transplantation, with hepatology, transplant surgery and critical-care support. Eligibility, donor suitability and recipient fitness need detailed evaluation under Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up can be discussed with your treating specialist before discharge. Take your discharge summary, operative and pathology reports, imaging, medication list and follow-up plan home for your local physician."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Vishal_Kumar_Chorasiya",
+      "role": "Liver Transplant and HPB Surgery",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Naveen_P_Reddy",
+      "role": "Orthopaedics and Joint Replacement",
+      "note": "More than 23 years of experience"
+    },
+    {
+      "name": "Dr_Kishore_Reddy_Y",
+      "role": "GI, HPB & Liver Transplant Surgery",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Rakesh_Komuravelli",
+      "role": "Robotic Joint Replacement & Trauma",
+      "note": "Head of Department"
+    },
+    {
+      "name": "Dr_K_S_Nayak",
+      "role": "Nephrology & Renal Transplant",
+      "note": "Director of the department"
+    },
+    {
+      "name": "Dr_Sai_Sudhakar",
+      "role": "Interventional Cardiology",
+      "note": "Director, Cath Lab"
+    },
+    {
+      "name": "Dr_Syed_Murtuza_Ahmed",
+      "role": "Surgical Oncology",
+      "note": "Consultant"
+    },
+    {
+      "name": "Dr_Karthik_Y",
+      "role": "Neuro and Spine Surgery",
+      "note": "Consultant Neurosurgeon"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No bed count or accreditations stated in the document, so none given.",
+    "Document does not promise airport pickup or visa letters; cards and FAQ say to confirm with the hospital."
+  ]
+}

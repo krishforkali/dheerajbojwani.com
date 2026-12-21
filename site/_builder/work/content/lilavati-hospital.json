@@ -1,0 +1,82 @@
+{
+  "name": "Lilavati Hospital Mumbai",
+  "short": "Lilavati Hospital",
+  "accreditations": ["jci", "nabh", "nabl"],
+  "specialities": ["cardiac", "cancer", "liver", "kidney", "ortho", "urology"],
+  "tagline": "Cardiac Care | Cancer Care | Liver Transplant",
+  "lede": "A 323-bed multispeciality tertiary-care hospital at Bandra Reclamation, Bandra West, Mumbai. Lilavati Hospital has a dedicated International Patient Department from first review to post-treatment coordination.",
+  "about": "Lilavati Hospital & Research Centre is a private tertiary-care hospital in Bandra West, Mumbai, which began in 1997. It has 323 beds, 300+ consultants, 12 operation theatres and around 50 specialities. The International Patient Department arranges medical opinions, estimates, visa invitation letters, airport transfers, accommodation and follow-up coordination.",
+  "why": [
+    "323 beds, 300+ consultants and 12 operation theatres across around 50 specialities.",
+    "Accredited by JCI, NABH and NABL, as stated by the hospital.",
+    "Liver transplant programme with a Liver ICU at a 1:1 patient-nurse ratio.",
+    "Nephrology services with round-the-clock haemodialysis, ICU dialysis and kidney transplantation.",
+    "Orthopaedic department with six operative suites, two for joint replacement, and navigation systems.",
+    "CT, MRI, PET-CT and nuclear medicine, including a 256-slice dual-source CT."
+  ],
+  "facts": [
+    "Medical opinion and provisional estimate",
+    "Visa invitation letter after appointment confirmation",
+    "Translator support on request",
+    "Accommodation arrangements assisted",
+    "Post-treatment coordination"
+  ],
+  "cards": [
+    "Share records for specialist review and a provisional treatment estimate.",
+    "Airport pickup through trusted cab operators; the airport is about 11 km away.",
+    "Help with the visa invitation letter after your appointment is confirmed.",
+    "Translator support, requested in advance.",
+    "Accommodation assistance for patient and attendant.",
+    "Post-treatment coordination with your local doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. International patients can share medical records for specialist review before travelling. This helps identify the right specialist or team and gives an initial view of the proposed treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The International Patient Department provides provisional estimates after medical review. Ask for a written estimate and clarify what is included, excluded and subject to change."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. After appointment confirmation, the department can assist with the medical visa invitation letter. Please check current Indian visa rules for your nationality and attendant."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Airport pickup can be arranged through trusted cab operators, and the department assists with accommodation. Share your arrival details and any mobility needs in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Translator services are available for international patients. Please request the language you need in advance, especially for consent and postoperative instructions."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Selected specialists offer robotic procedures in uro-oncology, GI surgery and surgical oncology. Minimally invasive surgery is also offered. Suitability depends on your diagnosis and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital has a liver transplant programme, living and deceased donor, and offers kidney transplantation. Suitability needs detailed medical, compatibility and regulatory assessment in India."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. Post-treatment coordination is part of the International Patient Department's services. Take your discharge summary, prescriptions, reports and follow-up instructions so your local doctor can continue care."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Chandrashekhar Kulkarni", "role": "Director & Head, CVTS", "note": "Robotic heart surgeon"},
+    {"name": "Dr. Deepak Chhabra", "role": "Consultant Surgical Oncologist", "note": "More than 5,000 cancer surgeries"},
+    {"name": "Dr. Vishal Khullar", "role": "Cardiovascular & Aortic Surgery", "note": "32 years of experience"},
+    {"name": "Dr. Anup Ramani", "role": "Uro-Oncology & Robotic Surgery"},
+    {"name": "Dr. Vibha Varma", "role": "Liver Transplant & HPB Surgery"},
+    {"name": "Dr. Nitin Narayan Dange", "role": "Consultant Neurosurgeon"},
+    {"name": "Dr. Abhay Nene", "role": "Consultant Spinal Surgeon", "note": "More than 16 years of experience"},
+    {"name": "Dr. D. R. Kulkarni", "role": "GI, HPB & Liver Transplant Surgery"}
+  ],
+  "estimate_note": "The International Patient Department provides provisional treatment estimates after your medical information is reviewed. Lilavati lists cash, credit card and RTGS/NEFT as payment options. Please clarify the payment schedule and deposit requirements before admission.",
+  "costs": null,
+  "review_notes": [
+    "Document gives no estimate timing; estimate_note uses only the stated provisional estimate and payment methods.",
+    "Dr. Nilesh Lokeshwar, Ashish Joshi and others are in the document and have photos; only 8 used. Airport distance 11 km is the hospital's own statement."
+  ]
+}

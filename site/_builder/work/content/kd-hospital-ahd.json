@@ -1,0 +1,82 @@
+{
+  "name": "KD Hospital Ahmedabad",
+  "short": "KD Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "robotic", "liver", "ortho", "spine", "cardiac"],
+  "tagline": "Oncology | Robotic Surgery | Liver Transplant",
+  "lede": "KD Hospital Ahmedabad is a 300+ bed multispeciality hospital on S.G. Highway with nearly 45 super-specialities and a dedicated International Patient Care Department.",
+  "about": "KD Hospital (Kusum Dhirajlal Hospital) is at Vaishnodevi Circle on S.G. Highway, Ahmedabad. It has a 6-acre campus, 300+ beds and nearly 45 super-specialities. The International Patient Care Department helps overseas patients with estimates, appointments, airport transfers, accommodation, interpretation and visa extension.",
+  "why": [
+    "300+ beds and nearly 45 super-specialities on a 6-acre campus.",
+    "Oncology covers breast, GI, HPB, head and neck, thoracic, gynaecological and peritoneal cancers.",
+    "Robotic surgery with the Da Vinci X system, including selected GI, thoracic and head and neck cases.",
+    "Liver transplantation listed with hepatology and transplant services.",
+    "Orthopaedics with joint replacement and CORI robotic-assisted knee replacement.",
+    "Dedicated International Patient Care Department for estimates, transfers and accommodation."
+  ],
+  "facts": [
+    "Direct access to consultants before travel",
+    "Visa and visa-extension assistance",
+    "Interpretation on request, subject to availability",
+    "Airport pickup and accommodation assistance",
+    "Follow-up agreed with your treating specialist"
+  ],
+  "cards": [
+    "Share reports and speak to the treating consultant about treatment and expected stay.",
+    "Airport pickup and drop arranged through the international patient team.",
+    "Help with visa-related requirements and visa extension where applicable.",
+    "Interpretation on request, subject to availability; ask before you arrive.",
+    "Accommodation assistance for patient and attendant near S.G. Highway.",
+    "Discharge records and follow-up instructions for your local physician."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Ahmedabad?",
+      "Yes. The International Patient Care Department assists with treatment coordination before arrival. Submit your available reports and records in advance, especially for complex treatment."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Yes. The international patient team can provide treatment and stay estimates from the available information. The final amount may change after examination, more tests, complications or changes in treatment."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. International patient services include help with visa-related requirements, including visa extension where applicable. Check current Indian visa rules before travelling."
+    ],
+    [
+      "Does KD Hospital arrange airport pickup and accommodation?",
+      "Yes. The international patient department can assist with airport pickup and drop and with accommodation arrangements."
+    ],
+    [
+      "Are interpreters available?",
+      "Interpretation assistance is listed among international patient services, subject to availability. Request the language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The hospital has a Da Vinci X programme, including selected GI, thoracic and head and neck procedures. Suitability depends on diagnosis, anatomy, disease stage and surgeon advice."
+    ],
+    [
+      "Can transplant patients be treated at KD Hospital?",
+      "Yes. KD Hospital provides liver-transplant services. Eligibility and donor and recipient suitability need detailed medical evaluation and compliance with Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Agree follow-up with your treating specialist before discharge. Take your records, prescriptions, reports and instructions so care can continue with your local physician."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Somesh Chandra", "role": "Surgical Oncology & Robotic Surgery"},
+    {"name": "Dr. Janak Desai", "role": "Urologist & Robotic Surgeon"},
+    {"name": "Dr. Kush Shah", "role": "Surgical Oncologist & Robotic Surgeon"},
+    {"name": "Dr. Ashish Kaushal", "role": "Medical Oncology"},
+    {"name": "Dr. V. Y. Bhargav", "role": "Hepatologist & Liver Transplant"},
+    {"name": "Dr. Hemang Ambani", "role": "Orthopaedics, Joint Replacement"},
+    {"name": "Dr. Sandip Modh", "role": "Consultant Neurosurgeon"},
+    {"name": "Dr. Krunal K. Tamakuwala", "role": "Cardiology"}
+  ],
+  "estimate_note": "The international patient team provides an estimate for treatment and stay. International cards and wire transfer are accepted, and the hospital provides a proforma invoice based on the estimate. The final amount can change with clinical findings, tests, length of stay or complications.",
+  "costs": null,
+  "review_notes": [
+    "No accreditations are stated in the document, so none are listed.",
+    "Years of experience for several doctors appear without numbers in the source, so notes were omitted."
+  ]
+}

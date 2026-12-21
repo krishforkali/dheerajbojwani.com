@@ -1,0 +1,173 @@
+{
+  "slug": "ruby-hall-clinic-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/RUBY HALL CLINIC",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/02_entrance_arch_sassoon_road.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/04_patient_room.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/01_main_entrance.jpg",
+        "focus": 0.4,
+        "alt": "Ruby Hall Clinic Pune, photo 1"
+      },
+      {
+        "file": "infra/03_exterior_tower_view.jpg",
+        "focus": 0.4,
+        "alt": "Ruby Hall Clinic Pune, photo 2"
+      },
+      {
+        "file": "infra/04_patient_room.jpg",
+        "focus": 0.4,
+        "alt": "Ruby Hall Clinic Pune, photo 3"
+      },
+      {
+        "file": "infra/02_entrance_arch_sassoon_road.jpg",
+        "focus": 0.4,
+        "alt": "Ruby Hall Clinic Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Abhay_Huprikar",
+    "Dr_Abhay_Sadre",
+    "Dr_Aniruddha_Deshpande",
+    "Dr_Ashish_Khanijo",
+    "Dr_Ashok_Bhanage",
+    "Dr_Bhooshan_Zade",
+    "Dr_Chakor_Vora",
+    "Dr_Durgesh_Makwana",
+    "Dr_Harshal_Ingale",
+    "Dr_Himesh_Gandhi",
+    "Dr_Jayant_Shah",
+    "Dr_Kaushik_Sheth",
+    "Dr_Nitin_Pai",
+    "Dr_Pramod_Kadam",
+    "Dr_Sanjay_Deshmukh",
+    "Dr_Shirish_Yande",
+    "Dr_Sunil_Bandishti",
+    "Dr_Vijay_Ramanan"
+  ],
+  "name": "Ruby Hall Clinic Pune",
+  "short": "Ruby Hall Clinic",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "kidney",
+    "liver",
+    "ortho",
+    "robotic"
+  ],
+  "tagline": "Cancer Care | Transplants | Robotic Surgery",
+  "lede": "A 600-bed multispeciality medical centre on Sassoon Road, Pune, with more than 50 years of healthcare experience. Explore cancer, cardiac, transplant, orthopaedic and robotic care at Ruby Hall Clinic.",
+  "about": "Ruby Hall Clinic is a 600-bed multispeciality medical centre at 40, Sassoon Road, Sangamvadi, Pune, with more than 50 years of healthcare experience. It has 300+ consultants, 650 panel doctors and 1,500 paramedical professionals, with cancer, cardiac, transplant, neuro and orthopaedic services. The international patient team supports record review, consultations and coordination before travel.",
+  "why": [
+    "600-bed multispeciality medical centre with more than 50 years of healthcare experience.",
+    "300+ consultants, 650 panel doctors and 1,500 paramedical professionals.",
+    "Cancer care across surgical, medical and radiation oncology, with bone marrow transplant facilities.",
+    "Kidney and liver transplantation, supported by a dedicated transplant centre.",
+    "Robotic surgery, including the Da Vinci Robotic System for selected urological procedures.",
+    "Cardiac, neurosciences, orthopaedic, spine and critical-care services in one hospital."
+  ],
+  "facts": [
+    "Share records for pre-travel specialist consultation",
+    "Visa process to be confirmed with the hospital",
+    "Interpreter support to be requested in advance",
+    "Stay near Sangamvadi or Koregaon Park; confirm help",
+    "Follow-up plan agreed with the team before leaving"
+  ],
+  "cards": [
+    "Share your medical information and plan a specialist consultation before you travel.",
+    "Confirm airport transfer and admission needs with the team before arrival.",
+    "Confirm the visa assistance process with the hospital and check official rules.",
+    "Request interpreter support in advance for consultations and consent talks.",
+    "Hotels and serviced apartments near Sangamvadi and central Pune suit longer stays.",
+    "Follow-up is agreed with the team, with records kept for your local doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Ask Ruby Hall Clinic or the relevant specialist team for a record review before travel. This is useful before booking flights for complex surgery, cancer treatment or transplantation."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "A preliminary estimate may be possible after the hospital reviews your information. The final amount can change after examination, extra investigations, complications and length of stay."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Please confirm the current visa assistance process directly with Ruby Hall Clinic. Check medical and attendant visa requirements against the latest official Indian government rules."
+    ],
+    [
+      "Does Ruby Hall Clinic arrange airport pickup and accommodation?",
+      "Confirm airport transfer and accommodation help with the hospital or international patient team before arrival, based on your mobility and expected treatment duration."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support in advance and confirm availability for consultations, consent discussions and treatment-related communication."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures, including robotic-assisted urological surgery with the Da Vinci system. Suitability depends on your diagnosis, anatomy, disease stage and the surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Ruby Hall Clinic?",
+      "The hospital provides kidney and liver transplant services. Eligibility and donor-recipient suitability need detailed medical evaluation and must follow applicable Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Agree the follow-up plan with the treating team before leaving Pune. Keep your discharge summary, prescriptions, imaging and pathology reports to share with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Ashok_Bhanage",
+      "role": "Chairman, Cancer Centre; Neurosurgery",
+      "note": "Director and Head of Neurosurgery"
+    },
+    {
+      "name": "Dr_Himesh_Gandhi",
+      "role": "Director, Robotic Surgery; Urology"
+    },
+    {
+      "name": "Dr_Sanjay_Deshmukh",
+      "role": "Director, Surgical Oncology"
+    },
+    {
+      "name": "Dr_Jayant_Shah",
+      "role": "Head of Orthopaedics"
+    },
+    {
+      "name": "Dr_Abhay_Huprikar",
+      "role": "Head of Nephrology"
+    },
+    {
+      "name": "Dr_Vijay_Ramanan",
+      "role": "Director, Bone Marrow Transplant"
+    },
+    {
+      "name": "Dr_Ashish_Khanijo",
+      "role": "Cardiac Surgeon"
+    },
+    {
+      "name": "Dr_Sunil_Bandishti",
+      "role": "Head of Neurology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Source gives no accreditation or prices, and says to confirm visa, pickup and interpreter services; wording kept cautious.",
+    "Document says capacity and staffing figures change; reconfirm 600 beds before launch."
+  ]
+}

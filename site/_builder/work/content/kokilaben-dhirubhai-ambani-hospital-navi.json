@@ -1,0 +1,79 @@
+{
+  "name": "Kokilaben Hospital Navi Mumbai",
+  "short": "Kokilaben Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "ortho", "neuro", "kidney", "robotic"],
+  "tagline": "Cancer Care | Cardiac | Bone & Joint",
+  "lede": "A 225-bed multispeciality tertiary-care hospital in Koparkhairane, Navi Mumbai with 35 speciality centres. Explore cancer, cardiac, orthopaedic and robotic surgery care at Kokilaben Hospital Navi Mumbai.",
+  "about": "Kokilaben Dhirubhai Ambani Hospital Navi Mumbai is a multispeciality tertiary-care hospital in Koparkhairane with 225 beds and 35 speciality centres. It has a Centre for Cancer, a Centre for Robotic Surgery, 3 Tesla MRI and multidetector CT. Its international patient team offers report review, visa help, airport pickup, translators and accommodation support.",
+  "why": [
+    "225 beds and 35 speciality centres in a multispeciality tertiary-care hospital.",
+    "Centre for Cancer with surgical, medical and radiation oncology under one roof.",
+    "Dedicated Centre for Robotic Surgery for selected procedures across several specialities.",
+    "Radiology with multidetector CT, 3 Tesla MRI, mammography, ultrasound and Doppler.",
+    "Critical care with advanced monitoring, ventilation and dialysis support, plus 24-hour emergency care.",
+    "Medical-report review, visa help, airport pickup, translators and accommodation support for overseas patients."
+  ],
+  "facts": [
+    "Send reports for specialist opinion before travel",
+    "Invitation letter for patient and one attendant",
+    "Language translators available",
+    "Accommodation assistance; one relative's stay free",
+    "Written follow-up instructions before you leave"
+  ],
+  "cards": [
+    "Submit recent reports for a specialist opinion before you travel.",
+    "Airport pickup and drop, plus local-travel assistance.",
+    "Visa assistance, with an invitation letter for the patient and one attendant.",
+    "Language translators listed among international patient facilities.",
+    "Accommodation support; relatives can stay in designated suites.",
+    "Written follow-up instructions and a plan agreed with your treating team."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Yes. The hospital provides medical-report review for international patients before travel. You submit recent reports and information from your doctor to get a specialist opinion."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "The international patient team can help with an estimate based on your records. The final amount may change after examination, extra investigations, complications or a change in plan. Tariffs are subject to revision."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Medical-visa assistance is offered, and the hospital states it can provide an invitation letter for a bona fide patient and one attendant. Check current Indian visa rules before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. International patient facilities include airport pickup and drop, accommodation assistance and local-travel support. Share your needs before arrival so travel and admission can be planned."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language translators are listed among the international patient facilities. Request the language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. The hospital has a dedicated Centre for Robotic Surgery. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Does the hospital treat cancer beyond surgery?",
+      "Yes. The Centre for Cancer offers surgical, medical and radiation oncology. The right mix of surgery, systemic treatment and radiation depends on the type and stage of cancer."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with the treating team before discharge. Get written instructions and agree how consultations, reports and questions will be handled once you are home."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Manit Gundavda", "role": "Orthopaedic Oncology", "note": "Limb salvage and reconstruction"},
+    {"name": "Dr. Amit Singh", "role": "Cardiology"},
+    {"name": "Dr. Suyog Chavhan", "role": "Orthopaedics, Hip & Knee Replacement"},
+    {"name": "Dr. Amjad Shaikh", "role": "Cardiovascular & Thoracic Surgery"},
+    {"name": "Dr. Avinash Talele", "role": "Medical & Hemato-Oncology", "note": "Senior Consultant"},
+    {"name": "Dr. Deepak Kumar Dangwal", "role": "Radiation Oncology"},
+    {"name": "Dr. Nikhil Shinde", "role": "Nephrology"},
+    {"name": "Dr. Prriya Eshpuniyani", "role": "Thoracic Surgery"}
+  ],
+  "estimate_note": "Kokilaben's admission information states that tariffs are subject to revision and that international tariffs apply to foreign nationals. Ask for a current written estimate before you confirm treatment arrangements.",
+  "costs": null,
+  "review_notes": ["Navi Mumbai document only; no accreditations stated. Doc has editorial remarks about Dr. Nikhil Iyer and Dr. Tanveer Abdul Majeed profiles; neither used.", "Transplant availability is not confirmed in the document, so it is not claimed."]
+}

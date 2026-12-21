@@ -1,0 +1,169 @@
+{
+  "slug": "vijaya-hospital-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/VIJAYA HOSPITAL, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Main_Building.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Campus_Entrance.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Campus_Walkway.jpg",
+        "focus": 0.4,
+        "alt": "Vijaya Hospital Chennai, photo 1"
+      },
+      {
+        "file": "infra/Garden_Block.jpg",
+        "focus": 0.4,
+        "alt": "Vijaya Hospital Chennai, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Building_Block.jpg",
+        "focus": 0.4,
+        "alt": "Vijaya Hospital Chennai, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Wings.jpg",
+        "focus": 0.4,
+        "alt": "Vijaya Hospital Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Anand_R_V",
+    "Dr_Bhaskar_Naidu",
+    "Dr_C_G_Sreenivas",
+    "Dr_Chenna_Reddy_Preetham",
+    "Dr_Kirthi_Srinivasan",
+    "Dr_P_Sathish",
+    "Dr_P_Susheel_Reddy",
+    "Dr_Ramanathan_Ramkumar",
+    "Dr_T_Ganesh",
+    "Dr_Thennarasu_D",
+    "Dr_V_S_Shanthi",
+    "Dr_Venkateshwara_Mahadevan"
+  ],
+  "name": "Vijaya Hospital Chennai",
+  "short": "Vijaya Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "gi",
+    "cancer",
+    "ortho",
+    "neuro",
+    "kidney"
+  ],
+  "tagline": "Cardiac Care | Gastro Surgery | Cancer Care",
+  "lede": "A multispeciality hospital in Vadapalani, Chennai, founded in 1972, with 340 beds and 9 operating theatres. Vijaya Hospital has a dedicated International Patient Service Centre.",
+  "about": "Vijaya Hospital is a multispeciality hospital in Vadapalani, Chennai, founded in 1972. It lists 340 beds, 9 operating theatres and 24/7 emergency services. Its units include Vijaya Heart Foundation and the Vijaya Institute of Trauma & Orthopaedics (VITO). The International Patient Service Centre supports you from arrival through registration and discharge.",
+  "why": [
+    "Founded in 1972, with 340 beds and 9 operating theatres.",
+    "Vijaya Heart Foundation offers angioplasty, electrophysiology, pacemakers, CRT, ICD and cardiothoracic surgery.",
+    "Cancer care covers medical, surgical, radiation and haemato-oncology in a team approach.",
+    "Surgical gastroenterology includes liver resection, pancreatic resection and Whipple procedures.",
+    "VITO covers knee replacement, trauma, spine and soft-tissue surgery.",
+    "Dedicated renal transplantation centre with recipient and living-donor evaluation."
+  ],
+  "facts": [
+    "Second Medical Opinion Service for your reports",
+    "Carry passport and visa; no visa service described",
+    "No interpreter service described; ask the centre",
+    "Hospital cottages and help booking star hotels",
+    "Follow-up advice at discharge; contact by email"
+  ],
+  "cards": [
+    "Submit reports or an enquiry to the International Patient Service Centre for review.",
+    "Airport pickup and drop can be arranged; share your flight details.",
+    "Carry a valid passport and visa; the hospital describes no visa service.",
+    "No interpreter service is described; ask about language help before you travel.",
+    "Hospital cottages, plus help with booking nearby star hotels.",
+    "Follow-up instructions at discharge; email contact and follow-up with your own doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. Vijaya provides a Second Medical Opinion Service through its International Patient Service Centre. You can submit medical reports or an enquiry before travelling for preliminary review."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "An approximate estimate can be discussed from your medical information and proposed treatment. The final amount can change after examination, extra investigations or a change in treatment. Ask for a written estimate."
+    ],
+    [
+      "Does Vijaya help with medical visa documents?",
+      "The hospital's international-patient information advises you to carry a valid passport and visa, but does not describe a visa assistance service. Check current Indian visa requirements before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Airport pickup and drop can be arranged if you share your arrival date, time, airline and flight number. Accommodation includes cottages on the hospital premises and help booking nearby star hotels."
+    ],
+    [
+      "Are interpreters available?",
+      "The document does not describe an interpreter service. Ask the International Patient Service Centre about language support before you travel."
+    ],
+    [
+      "What cardiac treatment does Vijaya offer?",
+      "The cardiology service lists coronary angiography, angioplasty and stenting, complex bifurcation and CTO interventions, RF ablation, pacemakers, CRT and ICD. The interventional team is stated to be available 24/7 for cardiac emergencies."
+    ],
+    [
+      "Does Vijaya perform kidney transplantation?",
+      "Yes. A dedicated transplantation centre handles renal transplantation, with recipient and donor assessment, compatibility testing and post-transplant care. Final eligibility depends on medical and regulatory assessment."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up and review instructions are part of discharge advice, and you can write to the hospital by email. You can also follow up with your doctor at home. Agree the schedule with your specialist before you leave."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_C_G_Sreenivas",
+      "role": "Cardiologist",
+      "note": "MBBS, MD, DM, FESC"
+    },
+    {
+      "name": "Dr_Venkateshwara_Mahadevan",
+      "role": "Surgical Gastroenterologist"
+    },
+    {
+      "name": "Dr_V_S_Shanthi",
+      "role": "Medical Gastroenterologist",
+      "note": "Fellowship in Advanced GI Endoscopy"
+    },
+    {
+      "name": "Dr_Bhaskar_Naidu",
+      "role": "Neurosurgeon"
+    },
+    {
+      "name": "Dr_Anand_R_V",
+      "role": "Neurologist"
+    },
+    {
+      "name": "Dr_T_Ganesh",
+      "role": "Cardiologist",
+      "note": "DM (Cardiology), FSCAI"
+    },
+    {
+      "name": "Dr_P_Sathish",
+      "role": "Surgical Gastroenterologist"
+    },
+    {
+      "name": "Dr_Kirthi_Srinivasan",
+      "role": "Medical Gastroenterologist"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document describes no visa service, interpreters or accreditation, so facts/cards say so and none are claimed.",
+    "No prices in the document; no oncology, orthopaedic or urology doctor has a photo."
+  ]
+}

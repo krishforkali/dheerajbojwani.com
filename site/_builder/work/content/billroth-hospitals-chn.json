@@ -1,0 +1,82 @@
+{
+  "name": "Billroth Hospitals Chennai",
+  "short": "Billroth Hospitals",
+  "accreditations": [],
+  "specialities": ["gi", "liver", "cancer", "cardiac", "robotic", "kidney"],
+  "tagline": "GI & Liver Care | Cancer Care | Robotics",
+  "lede": "Billroth Hospitals in Chennai is a super-speciality hospital system founded in 1990, with a dedicated International Patient Service and a Billroth Institute of Robotics.",
+  "about": "Billroth Hospitals began in 1990 as a 30-bed facility and is now described as a 350-bed super-speciality hospital system, with hospitals at Shenoy Nagar and R.A. Puram in Chennai. It is noted for gastroenterology, GI surgery, liver transplantation, oncology and cardiac care. A dedicated International Patient Service reviews your records before you travel.",
+  "why": [
+    "Founded in 1990 and grown from a 30-bed facility into a super-speciality hospital system.",
+    "Gastroenterology and GI surgery with advanced endoscopy and laparoscopic surgery.",
+    "Liver transplantation and HPB surgery, with transplant hepatologists in the team.",
+    "Cancer care across medical, surgical and radiation oncology, plus nuclear medicine.",
+    "Billroth Institute of Robotics covers GI, cardiac, urology, gynaecology and ENT procedures.",
+    "Dedicated Multiorgan Transplant Institute and a 24-hour round-the-clock laboratory."
+  ],
+  "facts": [
+    "Records reviewed and an estimated fee provided",
+    "Letters to the Indian Embassy for travel",
+    "English-speaking staff; interpreters when required",
+    "Help with travel, local transport and hotels",
+    "Plan follow-up with the team before discharge"
+  ],
+  "cards": [
+    "Send records, films and test results; receive an estimated fee.",
+    "Help with travel to Chennai and in-city transportation.",
+    "Letters to the Indian Embassy in your country to support travel.",
+    "English-speaking staff, with interpreter assistance when required.",
+    "Accommodation arranged through associated hotel arrangements.",
+    "Discharge summary, medication plan and follow-up instructions."
+  ],
+  "faq": [
+    [
+      "Can my medical reports be reviewed before I travel to Chennai?",
+      "Yes. The International Patient Service asks overseas patients to send medical records and related documents so physicians can review the case and suggest the consultation or treatment pathway."
+    ],
+    [
+      "Can I get an approximate treatment cost before travelling?",
+      "Yes. After reviewing your history, documents, films, test results and medicines, the hospital can provide an estimated fee. The final cost may change if the diagnosis, plan, investigations or length of stay changes."
+    ],
+    [
+      "Does Billroth help with visa documents?",
+      "The hospital states it can provide letters to the Indian Embassy in your country to help travel for treatment. Please confirm the current documentation requirements before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The service can assist with travel to Chennai, in-city transportation and accommodation arrangements through associated travel and hotel arrangements. Share your arrival details in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Staff communicate in English and interpreter assistance can be arranged when required. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Is robotic surgery available at Billroth?",
+      "Yes, for selected procedures. The Billroth Institute of Robotics lists GI and HPB, cardiac, gynaecology, ENT and head and neck, urology and thoracic surgery. Suitability depends on your diagnosis and surgeon's advice."
+    ],
+    [
+      "Does Billroth treat liver disease and offer transplants?",
+      "Billroth has a Multiorgan Transplant Institute and a liver transplant programme with hepatology and HPB surgery teams. Suitability and donor evaluation are assessed individually under Indian requirements."
+    ],
+    [
+      "Can follow-up continue after I return home?",
+      "Plan follow-up with the treating team before discharge. Collect your discharge summary, procedure records, medication plan, results and instructions for contacting the Billroth team and your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Senthil Gnansekaran", "role": "Liver Transplant & Surgical Gastro", "note": "Senior Consultant"},
+    {"name": "Dr. S. M. Sivaraj", "role": "Senior Surgical Gastroenterologist", "note": "15 years of overall experience"},
+    {"name": "Prof. Dr. M. Subramaniam", "role": "Senior Surgical / Gastro Surgeon"},
+    {"name": "Dr. B. Ramamurthy", "role": "Senior Interventional Cardiologist"},
+    {"name": "Dr. Baskar Pandian Rao", "role": "Medical Oncologist"},
+    {"name": "Dr. A. C. Mani", "role": "Senior Urologist", "note": "Part of the Institute of Robotics team"},
+    {"name": "Dr. A. Dorairajan", "role": "Orthopaedic Surgeon"},
+    {"name": "Dr. Vijay Iyer", "role": "Neurosurgeon"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "No accreditations stated in the document, so none are listed. Bed count of 350 is described both for a hospital system and for each of two hospitals; wording kept to 'system'. Please confirm.",
+    "Dr. Mohammed Ali (endoscopy) is named in the document but has no photo."
+  ]
+}

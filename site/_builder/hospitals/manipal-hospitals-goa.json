@@ -1,0 +1,167 @@
+{
+  "slug": "manipal-hospitals-goa-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GOA/MANIPAL HOSPITALS GOA",
+  "city": "Goa",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/7.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/5.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Manipal Hospitals Goa Dona Paula, photo 1"
+      },
+      {
+        "file": "infra/33.webp",
+        "focus": 0.4,
+        "alt": "Manipal Hospitals Goa Dona Paula, photo 2"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Manipal Hospitals Goa Dona Paula, photo 3"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Manipal Hospitals Goa Dona Paula, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhijit P. Patil",
+    "Dr. Amol Mahaldar",
+    "Dr. Anuj Kamat",
+    "Dr. Kedar S. Jadhav",
+    "Dr. Kinjal Avdhut Kothari",
+    "Dr. Madhav Sanzgiri",
+    "Dr. Nathaniel John Pinto",
+    "Dr. Pradeep Naik",
+    "Dr. Prashant M. Mhatre",
+    "Dr. Rajesh K. Pai",
+    "Dr. Sandeep Kamat"
+  ],
+  "name": "Manipal Hospitals Goa Dona Paula",
+  "short": "Manipal Hospitals Goa",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "neuro",
+    "kidney",
+    "ortho",
+    "gi"
+  ],
+  "tagline": "Cancer Care | Cardiac | Neurosciences",
+  "lede": "A 235-bed private multispeciality hospital in Dona Paula, Panaji. Manipal Hospitals Goa offers cancer, cardiac, neuro, renal, orthopaedic and gastro care, with an international patient pathway.",
+  "about": "Manipal Hospitals Goa is a 235-bed private multispeciality hospital on Dr. E. Borges Road, Dona Paula, Panaji, Goa. It lists six operation theatres, critical-care and emergency support, and 24-hour pharmacy and laboratory services. Manipal's international patient programme describes help with treatment planning, visa and FRRO processes, airport transfers, accommodation and interpreters.",
+  "why": [
+    "235-bed private multispeciality hospital in Dona Paula, Panaji.",
+    "Six operation theatres listed by the hospital.",
+    "Cancer, cardiac, neuro, renal, orthopaedic and gastro sciences in one hospital.",
+    "Critical-care and emergency support, with 24-hour pharmacy and laboratory services.",
+    "Advanced laboratory and imaging services, including CT and PET-CT.",
+    "Access to the wider Manipal Hospitals network for highly specialised needs."
+  ],
+  "facts": [
+    "Pre-travel record review and treatment planning",
+    "Visa and FRRO support described",
+    "Interpreter support described",
+    "Accommodation assistance described",
+    "Follow-up coordination described"
+  ],
+  "cards": [
+    "Pre-travel review of your records and a preliminary treatment plan.",
+    "Airport transfers listed in Manipal's international programme.",
+    "Visa and FRRO assistance listed in the international programme.",
+    "Interpreter support, to be requested before arrival.",
+    "Accommodation assistance; confirm options and charges before travel.",
+    "Discharge and follow-up coordination with your treating team."
+  ],
+  "faq": [
+    [
+      "Can my medical reports be reviewed before I travel to Goa?",
+      "Yes. International patients can seek pre-travel record review and treatment coordination through Manipal's international patient pathway. This helps before you book flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can be prepared from your available medical information. The final cost can change after examination, extra investigations, a change in treatment or complications."
+    ],
+    [
+      "Does Manipal Hospitals help with medical visa documents?",
+      "Manipal's international patient services include visa-related assistance. Please confirm the current documents and the help available for treatment at the Goa hospital."
+    ],
+    [
+      "Can airport pickup and accommodation be arranged?",
+      "Manipal's international programme lists airport transportation and accommodation assistance. Please confirm the arrangements, availability and any charges before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance is listed among the international patient support services. Please request interpreter support in your language before you arrive."
+    ],
+    [
+      "Is minimally invasive or robotic surgery available?",
+      "Minimally invasive surgery is available for selected procedures. Please confirm whether your robotic or minimally invasive procedure is performed at the Goa campus and suits your diagnosis."
+    ],
+    [
+      "Can patients with kidney disease be treated at Manipal Hospitals Goa?",
+      "Yes. The hospital provides nephrology and renal-care services, including dialysis and transplant nephrology under Dr. Amol Mahaldar. Share your records in advance to identify the right specialist and plan."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up can be discussed with your treating team before discharge. Depending on treatment, it may involve the Goa specialist, local care at home and further visits to India when clinically needed."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sandeep Kamat",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Kedar S. Jadhav",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Prashant M. Mhatre",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Rajesh K. Pai",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Abhijit P. Patil",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Pradeep Naik",
+      "role": "Gastroenterology"
+    },
+    {
+      "name": "Dr. Madhav Sanzgiri",
+      "role": "Urology",
+      "note": "Endourology and kidney stone treatment"
+    },
+    {
+      "name": "Dr. Amol Mahaldar",
+      "role": "Nephrology & Transplant Physician",
+      "note": "Lead Consultant, Nephrology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No accreditation is stated in the document, so accreditations is empty.",
+    "Document gives no cancer specialist by name; cancer care is listed as a service area only."
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "kokilaben-dhirubhai-ambani-hospital-mumbai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Mumbai/Kokilaben Dhirubhai Ambani Hospital",
+  "city": "Mumbai",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Kokilaben Dhirubhai Ambani Hospital Mumbai, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Kokilaben Dhirubhai Ambani Hospital Mumbai, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Kokilaben Dhirubhai Ambani Hospital Mumbai, photo 3"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Kokilaben Dhirubhai Ambani Hospital Mumbai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    ". Dr. Abhaya Kumar",
+    "Dr. Abhijit Pawar",
+    "Dr. Avinash Date",
+    "Dr. Dinshaw Pardiwala",
+    "Dr. Gaurav Mehta",
+    "Dr. Madan Maitre",
+    "Dr. Mandar Deshpande",
+    "Dr. Manish Hinduja",
+    "Dr. Mohit Bhatt",
+    "Dr. Niranjan Kulkarni",
+    "Dr. Nishant Jindal",
+    "Dr. Rajendra Sonawane",
+    "Dr. Santanu Sen",
+    "Dr. Sharad Sheth",
+    "Dr. Shyam Varma",
+    "Dr. Sumit Basu",
+    "Dr. Suresh Rao",
+    "Dr. Venkat D. Nagarajan",
+    "Dr. Vidhi Shah",
+    "Dr. Yuvaraja T. B."
+  ],
+  "name": "Kokilaben Dhirubhai Ambani Hospital Mumbai",
+  "short": "Kokilaben Hospital",
+  "accreditations": [
+    "jci",
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "robotic",
+    "cardiac",
+    "neuro",
+    "ortho",
+    "kidney"
+  ],
+  "tagline": "Cancer Care | Robotic Surgery | Transplants",
+  "lede": "A 750-bed quaternary-care hospital in Andheri West, Mumbai, run on a Full-Time Specialist System. Kokilaben Hospital offers a dedicated International Patient Department and an International Patient Lounge.",
+  "about": "Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute is a private quaternary-care hospital in Andheri West, Mumbai, established in 2009. It lists 750 beds, 180 critical-care beds and 22 operating theatres. The International Patient Department handles report review, visas, airport transfers, interpreters and accommodation.",
+  "why": [
+    "750 beds, 180 critical-care beds and 22 operating theatres in one hospital.",
+    "Full-Time Specialist System, with dedicated specialists rather than a visiting-consultant model.",
+    "Hospital states it holds four accreditations: JCI, NABH, CAP and NABL.",
+    "Robotic programmes on the da Vinci and Toumai platforms across urology, GI, thoracic and more.",
+    "Transplant ICU plus surgical, medical, neuromedical, coronary and stroke critical-care units.",
+    "3 Tesla MRI, PET-CT, SPECT, dual-source CT and intraoperative MRI."
+  ],
+  "facts": [
+    "Complimentary report review and online consultation",
+    "Invitation letter for patient and one attendant",
+    "Language interpreters on request",
+    "Accommodation support; International Patient Lounge",
+    "Post-treatment support and local-doctor coordination"
+  ],
+  "cards": [
+    "Submit reports for specialist review and book an online consultation.",
+    "Airport pickup and drop through the International Patient Department.",
+    "Invitation letter for a bona fide patient and one attendant.",
+    "Language interpreters, requested in advance.",
+    "Accommodation support; one attendant may receive complimentary stay during admission.",
+    "Post-treatment support, with ongoing care coordinated with your local doctor."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. International patients can submit recent reports for specialist review. The hospital states you can receive a specialist opinion, a proposed treatment plan, a cost estimate and an expected length of stay."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. After your records are reviewed, a cost estimate and expected length of stay can be provided. Ask what is included and excluded, as extra tests or a longer stay can change the final amount."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The hospital states it can provide an invitation letter for a bona fide patient and one attendant. Please check current Indian visa rules for your nationality, as the authorities decide issuance."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. The international patient services include airport pickup and drop, accommodation assistance and a dedicated International Patient Coordinator. Send your arrival and accommodation needs in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpreters are part of the international patient services. Please request the language you need before or during treatment planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The da Vinci and Toumai robotic platforms are used for selected urological, GI, gynaecological oncology, thoracic and bariatric procedures. Suitability depends on your diagnosis and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital offers liver and kidney transplant programmes backed by a dedicated Transplant ICU. Suitability needs detailed medical, anatomical, compatibility and regulatory evaluation in India."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "The hospital provides post-treatment support in its international patient pathway. Before you leave, collect your discharge summary, prescriptions, reports and follow-up instructions, and coordinate with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Mandar Deshpande",
+      "role": "Head, Head & Neck Oncology",
+      "note": "More than 23 years of practice"
+    },
+    {
+      "name": "Dr. Yuvaraja T. B.",
+      "role": "Director, Uro-Oncology & Robotics",
+      "note": "More than 24 years of practice"
+    },
+    {
+      "name": "Dr. Manish Hinduja",
+      "role": "Consultant, Adult Cardiac Surgery",
+      "note": "More than 8,000 operations"
+    },
+    {
+      "name": "Dr. Rajendra Sonawane",
+      "role": "Consultant, GI & HPB Surgery",
+      "note": "30 years of practice"
+    },
+    {
+      "name": "Dr. Dinshaw Pardiwala",
+      "role": "Director, Sports Orthopaedics",
+      "note": "27 years of practice"
+    },
+    {
+      "name": ". Dr. Abhaya Kumar",
+      "role": "Head, Neurosurgery",
+      "note": "20 years of practice"
+    },
+    {
+      "name": "Dr. Sharad Sheth",
+      "role": "Consultant and Head, Nephrology",
+      "note": "44 years of practice"
+    },
+    {
+      "name": "Dr. Suresh Rao",
+      "role": "Director, Children's Heart Centre",
+      "note": "37 years of practice"
+    }
+  ],
+  "review_notes": [
+    "Accreditations: document states JCI, NABH, CAP and NABL; CAP has no badge so only jci, nabh and nabl are used. The 'only hospital in Mumbai' claim was not repeated.",
+    "Document gives no estimate timing or payment terms, so estimate_note is omitted."
+  ]
+}

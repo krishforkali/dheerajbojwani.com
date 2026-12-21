@@ -1,0 +1,185 @@
+{
+  "slug": "wockhardt-hospital-mumbai-central-india",
+  "name": "Wockhardt Hospital Mumbai Central",
+  "short": "Wockhardt Hospital",
+  "city": "Mumbai",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Mumbai/WOCKHARDT HOSPITALS, MUMBAI CENTRAL",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.15
+    },
+    "about": {
+      "file": "infra/4.webp",
+      "focus": 0.6
+    },
+    "slides": [
+      {
+        "file": "infra/1.webp",
+        "focus": 0.2,
+        "alt": "Wockhardt Hospital Mumbai Central building"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.45,
+        "alt": "Reception area at Wockhardt Hospital Mumbai Central"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.3,
+        "alt": "Atrium and cafe at Wockhardt Hospital Mumbai Central"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.5,
+        "alt": "Front desk team at Wockhardt Hospital Mumbai Central"
+      }
+    ]
+  },
+  "specialities": [
+    "cardiac",
+    "neuro",
+    "cancer",
+    "ortho",
+    "liver",
+    "kidney"
+  ],
+  "doctors_dir": "Doctor",
+  "doctors": [
+    {
+      "name": "Dr. Dharmesh Solanki",
+      "role": "Cardiology",
+      "note": "28 years of experience"
+    },
+    {
+      "name": "Dr. Mazda K. Turel",
+      "role": "Neurosurgery & Spine Care",
+      "note": "Complex brain, neurological and spine conditions"
+    },
+    {
+      "name": "Dr. Meghal Sanghavi",
+      "role": "Onco-Surgery"
+    },
+    {
+      "name": "Dr. Supreet Bajwa",
+      "role": "Orthopaedics & Joint Replacement"
+    },
+    {
+      "name": "Dr. Swapnil Sharma",
+      "role": "Liver Transplant"
+    },
+    {
+      "name": "Dr. Suryashree Pandey",
+      "role": "Nephrology"
+    },
+    {
+      "name": "Dr. Nitin Tiwari",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Sumit Narang",
+      "role": "Cardiothoracic Surgery"
+    }
+  ],
+  "doctor_role": "Consultant",
+  "featured_count": 2,
+  "circle_count": 6,
+  "profile_url": "",
+  "why": [
+    "350 beds, 30+ specialities and 80+ specialist doctors in one hospital.",
+    "Cardiac, brain and spine, cancer and orthopaedic programmes with robotic joint replacement.",
+    "Kidney and liver transplant services for patients who are medically evaluated.",
+    "10 modular operation theatres, 24/7 emergency care and round-the-clock critical-care support.",
+    "3T MRI, 128-slice CT and an NABL-accredited diagnostic laboratory.",
+    "Treatment plan and cost estimate generally within 48 hours of sending your reports."
+  ],
+  "accreditations": [
+    "jci",
+    "nabh",
+    "nabl"
+  ],
+  "tagline": "Cardiac Sciences | Brain & Spine | Cancer Care",
+  "lede": "A 350-bed tertiary-care hospital in South Mumbai with 30+ specialities. Explore cardiac, brain and spine, cancer, orthopaedic and transplant care at Wockhardt Hospital Mumbai Central, with dedicated international patient support.",
+  "_source": "Facts from 'Mumbai HOSPITAL/WOCKHARDT HOSPITALS, MUMBAI CENTRAL.docx' (Updated Sept 2026). Doc says reconfirm with hospital before launch.",
+  "about": "Wockhardt Hospital Mumbai Central is a 350-bed tertiary-care hospital at 1877, Dr Anandrao Nair Marg, near Agripada, Mumbai Central, South Mumbai. It offers 30+ specialities with 80+ specialist doctors, 10 modular operation theatres and 24/7 emergency care, backed by 3T MRI, a 128-slice CT and robotic joint replacement. The international patient team reviews your reports before you travel and supports you through treatment and follow-up.",
+  "facts": [
+    "Treatment plan and estimate within about 48 hours",
+    "Visa paperwork help and an official invitation letter",
+    "Multilingual interpreters on request",
+    "Guest houses, partner hotels and serviced apartments",
+    "Online follow-up consultations"
+  ],
+  "cards": [
+    "Specialists review your reports; plan and estimate generally within 48 hours.",
+    "Complimentary airport pickup and drop.",
+    "Documentation help and an official visa invitation letter.",
+    "Multilingual interpreters, requested before arrival.",
+    "Guest houses, partner hotels and serviced apartments.",
+    "Online follow-up consultations after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. You can send your medical reports, symptoms and diagnosis to the international patient team. Specialists review them and the hospital states you receive a recommended treatment plan and cost estimate, generally within 48 hours."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. Once your records are reviewed and a treatment plan is set, you receive a detailed estimate covering the stay, procedure and associated expenses. The final amount can change if extra investigations, a longer stay or a change in treatment is needed."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international patient team helps with visa paperwork and can issue an official invitation letter. Please check the current visa rules for your nationality before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Airport pickup and drop is complimentary for international patients, and the team assists with accommodation such as hospital guest houses, partner hotels and serviced apartments."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Multilingual interpreters are available for patients and families. Please tell the team which language you need before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Selected robotic procedures are available. At Mumbai Central the hospital lists the Stryker Mako system, mainly for robotic-assisted knee and hip replacement. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The international programme lists kidney and liver transplantation. Eligibility, donor-recipient suitability and the final plan need detailed specialist evaluation and must follow Indian transplant regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. The hospital provides online follow-up consultations after you leave India. Agree the follow-up method and schedule with your treating team before you fly home."
+    ]
+  ],
+  "_costs_note": "No prices in the source document, so the cost section shows the estimate process instead of a table. To show a table, add \"costs\": [[\"Treatment\",\"US$a – b\"],...] with hospital-confirmed figures.",
+  "estimate_note": "The exact cost is confirmed after your medical opinion. The hospital states you generally receive a treatment plan and estimate within 48 hours, and that about 80% of the estimate is payable at admission with the balance at discharge. Please reconfirm the financial terms for your treatment before you travel.",
+  "estimate_includes": [
+    "Surgeon, anaesthesia and operating-theatre charges, with routine consumables.",
+    "Room category and the expected number of inpatient days.",
+    "ICU or critical-care days, if they are needed.",
+    "Implants, prostheses, devices, blood products and high-cost medicines.",
+    "Pathology, imaging and pre-operative investigations."
+  ],
+  "_photo_names": [
+    "Dr. Dharmesh Solanki",
+    "Dr. Jeyhan B. Dhabhar",
+    "Dr. Jimmy Mirani",
+    "Dr. Keval Shukla",
+    "Dr. Mazda K. Turel",
+    "Dr. Meghal Sanghavi",
+    "Dr. Mudit Khanna",
+    "Dr. Nitin Tiwari",
+    "Dr. Piyush Marudwar",
+    "Dr. Praful Kamani",
+    "Dr. Prashant Makhija",
+    "Dr. Puneet Bhuwania",
+    "Dr. Rajesh Ganatra",
+    "Dr. Ramen Goel",
+    "Dr. Sheetal Goyal",
+    "Dr. Shrikant Jai",
+    "Dr. Sumit Narang",
+    "Dr. Supreet Bajwa",
+    "Dr. Suryashree Pandey",
+    "Dr. Swapnil Sharma"
+  ]
+}

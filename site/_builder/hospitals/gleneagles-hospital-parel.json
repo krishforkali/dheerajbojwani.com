@@ -1,0 +1,171 @@
+{
+  "slug": "gleneagles-hospital-parel-mumbai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Mumbai/GLENEAGLES HOSPITAL, PAREL, MUMBAI",
+  "city": "Mumbai",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/6.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Parel Mumbai, photo 1"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Parel Mumbai, photo 2"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Parel Mumbai, photo 3"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Gleneagles Hospital Parel Mumbai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhay Bhave",
+    "Dr. Abhay Narvekar",
+    "Dr. Abhay Nene",
+    "Dr. Aditya Kunte",
+    "Dr. Ameet Mandot",
+    "Dr. Amit Chopde",
+    "Dr. Anurag Shrimal",
+    "Dr. Girish Bhalerao",
+    "Dr. Jitendra Jagtap",
+    "Dr. Nitin Dange",
+    "Dr. Pradeep Rao",
+    "Dr. Prashanth Rao",
+    "Dr. Rohan Chaudhary",
+    "Dr. Shailesh Shrikhande"
+  ],
+  "name": "Gleneagles Hospital Parel Mumbai",
+  "short": "Gleneagles Hospital",
+  "accreditations": [
+    "jci",
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "liver",
+    "kidney",
+    "gi",
+    "cancer",
+    "robotic",
+    "urology"
+  ],
+  "tagline": "Liver Transplant | HPB Surgery | Robotic Surgery",
+  "lede": "A quaternary-care multi-speciality hospital in Parel, Mumbai, with a strong transplant foundation. Gleneagles Hospital Parel supports international patients from record review to recovery.",
+  "about": "Gleneagles Hospital Parel is a quaternary-care multi-speciality hospital at 35, Dr E Borges Road, Parel, Mumbai. It has 10 operation theatres, 3 Tesla MRI, 128-slice CT, a Da Vinci Xi robotic system and 24x7 emergency and cath-lab services. Its international patient team helps with appointments, visas, travel, accommodation and interpreters.",
+  "why": [
+    "Transplant-focused foundation covering liver, kidney and complex multi-organ transplant services.",
+    "Dedicated transplant ICU facilities with continuous monitoring for complex postoperative patients.",
+    "Da Vinci Xi robotic system used across urology, GI, liver, pancreas, oncology and gynaecology.",
+    "10 operation theatres, 24x7 emergency services, a 24x7 cath lab and a bi-plane cath lab.",
+    "3 Tesla MRI, 128-slice CT, PET-CT and interventional radiology facilities.",
+    "GI and HPB oncology with an integrated tumour-board approach to treatment planning."
+  ],
+  "facts": [
+    "Records can be shared for treatment planning",
+    "Assistance with medical-visa documentation",
+    "Language and interpretation assistance",
+    "Accommodation arrangements assisted",
+    "Post-treatment coordination with your team"
+  ],
+  "cards": [
+    "Share medical records and imaging so the team can discuss your treatment plan.",
+    "Help with appointments, travel arrangements and hospital admission planning.",
+    "Assistance with medical-visa requirements and supporting documents.",
+    "Language and interpretation support, requested before arrival.",
+    "Assistance with accommodation for patient and attendant.",
+    "Follow-up coordination with the treating team after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. Overseas patients can share medical information for treatment planning. Sending reports and imaging before travel helps identify the right specialist and the likely treatment pathway before you book flights."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can be discussed from the information available. The final cost may change after examination, extra investigations, a change in plan, complications or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international patient services include help with medical-visa requirements and related documents. Patients and attendants should confirm current documentation requirements before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The international patient services include help with travel and accommodation arrangements. Tell the team your needs before arrival, especially if you have limited mobility or expect a long recovery."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. International patient support includes language and interpretation assistance. Please request the language you need before you arrive so arrangements can be confirmed."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The hospital has a Da Vinci Xi system for selected urological, GI, colorectal, hepatobiliary, oncological and gynaecological procedures. Suitability depends on your diagnosis, anatomy and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital provides liver, kidney and other complex transplant services with dedicated transplant and critical-care infrastructure. Eligibility needs detailed evaluation and must follow Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Post-treatment coordination can be arranged with the treating team. Agree the follow-up method before you leave, and take your discharge summary, prescriptions, pathology and imaging records with you."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Anurag Shrimal",
+      "role": "Director, HPB & Liver Transplant"
+    },
+    {
+      "name": "Dr. Shailesh Shrikhande",
+      "role": "Director, Surgical Oncology"
+    },
+    {
+      "name": "Dr. Rohan Chaudhary",
+      "role": "Assoc. Director, Liver Transplant"
+    },
+    {
+      "name": "Dr. Ameet Mandot",
+      "role": "Director, Hepatology & Transplant"
+    },
+    {
+      "name": "Dr. Prashanth Rao",
+      "role": "Surgical Gastroenterology & Robotic"
+    },
+    {
+      "name": "Dr. Pradeep Rao",
+      "role": "Director, Urology & Robotic Surgery"
+    },
+    {
+      "name": "Dr. Girish Bhalerao",
+      "role": "Orthopaedics & Joint Replacement"
+    },
+    {
+      "name": "Dr. Abhay Nene",
+      "role": "Senior Consultant, Spine Surgery"
+    }
+  ],
+  "review_notes": [
+    "Document says the Parel profile reports NABH, NABL and JCI accreditation information; included all three, please confirm before launch.",
+    "Document gives no payment terms or estimate timing, so estimate_note is omitted. Airport pickup is not explicitly stated, only travel arrangement help."
+  ]
+}

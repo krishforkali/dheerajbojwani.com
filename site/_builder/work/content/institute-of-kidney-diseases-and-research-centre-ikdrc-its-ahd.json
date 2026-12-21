@@ -1,0 +1,83 @@
+{
+  "name": "Institute of Kidney Diseases Ahmedabad",
+  "short": "IKDRC-ITS",
+  "accreditations": [],
+  "specialities": ["kidney", "urology", "robotic", "liver", "cancer", "gi"],
+  "tagline": "Kidney Transplant | Dialysis Care | Robotic Urology",
+  "lede": "IKDRC-ITS is a kidney, urology and transplantation institute on the Civil Hospital Campus in Asarwa, Ahmedabad, with 400 beds and a service founded in 1981.",
+  "about": "The Institute of Kidney Diseases and Research Centre (IKDRC-ITS) is on the Civil Hospital Campus in Asarwa, Ahmedabad, and was established in 1981. It has 400 indoor beds for nephrology, urology and transplantation. Its sister institute is the Dr. H. L. Trivedi Institute of Transplantation Sciences.",
+  "why": [
+    "400 indoor beds for nephrology, urology and transplantation.",
+    "Reports 8,182 kidney transplants cumulatively, including 502 during 2025.",
+    "Reports 691 robotic kidney transplants and a Da Vinci Xi robotic urology platform.",
+    "Nearly 100-bed haemodialysis unit, peritoneal dialysis, CRRT, SLED and online HDF.",
+    "Dedicated paediatric nephrology and paediatric urology services.",
+    "Critical care with ventilation, CRRT, SLED and plasmapheresis for transplant patients."
+  ],
+  "facts": [
+    "Send records for specialist review before travel",
+    "Check current Indian medical visa rules",
+    "Arrange interpreter support in advance",
+    "Plan a stay near the campus for recovery",
+    "Follow-up plan agreed before you fly home"
+  ],
+  "cards": [
+    "Send records for review; a preliminary plan is advised before you buy tickets.",
+    "Confirm arrival, admission and transport details before you travel.",
+    "Confirm the Indian medical visa and attendant documents before travel.",
+    "Arrange interpreter support in advance for consent and transplant counselling.",
+    "Choose accommodation by distance, lifts, cooking facilities and caregiver needs.",
+    "Leave with discharge records and a defined follow-up plan."
+  ],
+  "faq": [
+    [
+      "Can my medical reports be reviewed before I travel to Ahmedabad?",
+      "Patients should arrange specialist review of their records before travelling, especially for transplantation, advanced kidney disease and complex urological surgery. This helps identify the right specialist and investigations."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested from the available records. The final amount may change after examination, extra investigations, changes in treatment, complications or a longer hospital stay."
+    ],
+    [
+      "Does IKDRC-ITS provide kidney transplantation?",
+      "Yes. It offers living-related and deceased-donor kidney transplantation. The institute's website reports more than 8,000 kidney transplants overall, with nephrology, surgery, critical care and follow-up working together."
+    ],
+    [
+      "Does IKDRC-ITS perform robotic kidney transplantation?",
+      "The institute reports more than 690 robotic kidney transplants among its achievements. Suitability for each patient must be assessed by the transplant team."
+    ],
+    [
+      "Is robotic urological surgery available?",
+      "Yes, for selected conditions. The urology service has a Da Vinci Xi robotic platform. The right approach depends on the diagnosis, anatomy, previous treatment and surgeon assessment."
+    ],
+    [
+      "Does the institute provide dialysis and renal replacement therapy?",
+      "Yes. It describes haemodialysis, peritoneal dialysis, online HDF, SLED and CRRT, with plasmapheresis for suitable critically ill patients."
+    ],
+    [
+      "Can international patients receive liver transplantation?",
+      "The institute has an abdominal organ transplantation programme that includes liver transplantation. Eligibility, donor assessment and Indian transplant requirements are checked case by case."
+    ],
+    [
+      "Can follow-up continue after I return home?",
+      "Agree the follow-up plan with the treating team before you leave. Take complete discharge records, prescriptions, reports and clear follow-up instructions for your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Pranjal Ramanlal Modi", "role": "Director & HOD, Urology & Transplant"},
+    {"name": "Dr. Pankaj R. Shah", "role": "Professor & Head, Nephrology"},
+    {"name": "Dr. Syed Jamal Rizvi", "role": "Professor & Head, Urology Unit 1"},
+    {"name": "Dr. Suresh Kumar", "role": "Professor, Urology"},
+    {"name": "Dr. Himanshu V. Patel", "role": "Professor, Nephrology & Transplant"},
+    {"name": "Dr. Kinnari Vala", "role": "Paediatric Nephrology & Transplant"},
+    {"name": "Dr. Dinesh Gera", "role": "Professor, Paediatric Nephrology"},
+    {"name": "Dr. Geeta Parikh", "role": "Professor & Head (I/C), Critical Care"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "No accreditations are stated in the document, so none are listed.",
+    "Document supports only 5 distinct speciality keys (kidney, urology, robotic, liver, cancer); gi added as the closest sixth for abdominal transplant.",
+    "Document describes no hospital international-patient desk (pickup, visa, interpreters), so facts and cards are guidance only. Dr. Vivek Kute is named but has no photo."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Narayana Hospital Gurugram",
+  "short": "Narayana Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "liver",
+    "neuro",
+    "kidney",
+    "gi"
+  ],
+  "tagline": "Cardiac Sciences | Cancer | Liver Transplant",
+  "lede": "A multi-speciality hospital in DLF Phase III, Sector 24, part of the Narayana Health network. Narayana Hospital Gurugram offers cardiac, cancer, transplant, neuro and GI care with international patient coordination.",
+  "about": "Narayana Hospital Gurugram is a multi-speciality hospital in the DLF Phase III / Sector 24 area, within the Narayana Health network. It offers tertiary and super-speciality care in cardiac sciences, oncology, neurosciences, gastroenterology, nephrology, urology and orthopaedics. The international patient team supports you before travel, during treatment and after you return home.",
+  "why": [
+    "Part of the Narayana Health network, with cardiac sciences and cancer care as major strengths.",
+    "Adult cardiac surgery, heart transplant evaluation and interventional cardiology.",
+    "Medical, surgical and radiation oncology, with HIPEC and robotic surgery for selected cancers.",
+    "Liver and kidney transplant services backed by anaesthesia and critical care.",
+    "Neurosciences, gastroenterology, nephrology, urology and orthopaedics in one hospital.",
+    "Pre-travel evaluation and treatment planning for overseas patients."
+  ],
+  "facts": [
+    "Medical opinion and planning before travel",
+    "Visa-related coordination",
+    "Language help, requested in advance",
+    "Airport transfers and accommodation planning",
+    "Follow-up with your treating team"
+  ],
+  "cards": [
+    "Begin medical consultation and treatment planning before you travel.",
+    "Airport transfers and travel-related arrangements.",
+    "Visa-related coordination and hospital documents for your application.",
+    "Interpreter assistance, requested before arrival.",
+    "Accommodation planning near the hospital for you and your attendant.",
+    "Follow-up coordinated with the treating team after discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Yes. Narayana Health international patient pathways let you begin medical consultation and treatment planning before you travel. This helps for complex cancer, transplant, cardiac, neurological and major surgical cases."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. An estimate can generally be prepared from your records and proposed treatment. The final amount may change after examination, extra investigations, a change in plan, a longer stay or complications."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "The international patient services offer help with travel and visa-related coordination. Confirm the current documentation rules and obtain the hospital documents before you submit your visa application."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "International patient coordination can help with airport transfers and accommodation planning. Confirm arrangements before arrival, especially if you have restricted mobility or need direct admission."
+    ],
+    [
+      "Are interpreters available?",
+      "Support can help coordinate language needs. Please request an interpreter in advance, especially when consent, surgery or post-operative instructions will be discussed."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, robotic and minimally invasive surgery is available for selected procedures, including GI, surgical oncology and urology. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides liver and kidney transplantation with surgical, medical and critical-care support. Eligibility and donor-recipient suitability need detailed evaluation and compliance with Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. Follow-up can be coordinated with the treating team after discharge. Before leaving India, collect discharge summaries, reports, prescriptions, imaging and a written follow-up plan for your local physician."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Gaurav Mahajan",
+      "role": "Director, Adult Cardiac Surgery",
+      "note": "Heart transplantation and aortic surgery"
+    },
+    {
+      "name": "Dr. Sanjay Kumar Goja",
+      "role": "Director, GI Onco & Liver Transplant",
+      "note": "HPB oncology and robotic surgery"
+    },
+    {
+      "name": "Dr. Hemant Madan",
+      "role": "Senior Director, Adult Cardiology"
+    },
+    {
+      "name": "Dr. Debashish Chaudhary",
+      "role": "Clinical Lead, Surgical Oncology",
+      "note": "Robotic surgery and HIPEC"
+    },
+    {
+      "name": "Dr. Sukrit Singh Sethi",
+      "role": "Director, Medical Gastroenterology"
+    },
+    {
+      "name": "Dr. Tarun Raina Ramman",
+      "role": "Assoc. Director, Paed. Heart Surgery"
+    },
+    {
+      "name": "Dr. Sanjay Kumar Yadav",
+      "role": "Consultant, Liver Transplant & HPB"
+    },
+    {
+      "name": "Dr. Pooja P. Mallya",
+      "role": "Consultant, Paed. Haemato-Oncology"
+    }
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Doc does not state beds, JCI, NABH or NABL, so numbers are omitted and accreditations is empty.",
+    "Doc gives no estimate turnaround or payment terms."
+  ]
+}

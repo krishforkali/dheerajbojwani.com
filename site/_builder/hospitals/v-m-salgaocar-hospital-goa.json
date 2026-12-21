@@ -1,0 +1,148 @@
+{
+  "slug": "v-m-salgaocar-hospital-goa-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GOA/V. M. SALGAOCAR HOSPITAL",
+  "city": "Goa",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/1.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "V. M. Salgaocar Hospital Chicalim Goa, photo 1"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "V. M. Salgaocar Hospital Chicalim Goa, photo 2"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "V. M. Salgaocar Hospital Chicalim Goa, photo 3"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "V. M. Salgaocar Hospital Chicalim Goa, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 5,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Prakash Sharma",
+    "Dr. S. R. Khandeparkar",
+    "Dr. Sanjay B. Altekar",
+    "Dr. Sharmad Kudchadker",
+    "Dr. Wilfred D'Sa"
+  ],
+  "name": "V. M. Salgaocar Hospital Chicalim Goa",
+  "short": "V. M. Salgaocar Hospital",
+  "accreditations": [],
+  "specialities": [
+    "ortho",
+    "urology",
+    "kidney",
+    "gi",
+    "cancer",
+    "neuro"
+  ],
+  "tagline": "Orthopaedics | Urology | Dialysis",
+  "lede": "A private multispeciality hospital in Chicalim, South Goa, established in 1981 and close to Dabolim Airport. V. M. Salgaocar Hospital offers surgical, renal, orthopaedic and emergency care.",
+  "about": "V. M. Salgaocar Hospital (Salgaocar Medical Research Centre) is a private multispeciality hospital off Airport Road, Chicalim, Goa, established in 1981. It offers orthopaedics, urology, nephrology and dialysis, gastroenterology, neurosurgery, surgical oncology, ENT and pulmonology, with 24x7 emergency care. It is about 1 km from Dabolim Airport. Confirm language support and other international services with the hospital.",
+  "why": [
+    "Private multispeciality hospital established in 1981 in Chicalim, South Goa.",
+    "Located approximately 1 km from Dabolim Airport, which helps patients with limited mobility.",
+    "Orthopaedics, urology, gastroenterology, neurosurgery and surgical oncology under one roof.",
+    "Nephrology services with a dedicated dialysis unit.",
+    "24x7 Accident & Emergency, an ICU, operating theatres and a 24x7 pharmacy.",
+    "16-slice spiral CT scanner, ultrasound and echocardiography, with 24-hour pathology and radiology."
+  ],
+  "facts": [
+    "Preliminary report-based opinion in exceptional cases",
+    "Confirm visa and invitation letter with the hospital",
+    "Ask about interpreters before arrival",
+    "Arrange stay near Chicalim or Dabolim",
+    "Plan follow-up with the treating specialist"
+  ],
+  "cards": [
+    "In exceptional cases, a preliminary opinion can be given from your reports.",
+    "Near Dabolim Airport; arrange your airport-to-hospital transfer in advance.",
+    "Confirm the visa and invitation-letter process with the hospital first.",
+    "Ask about interpreter support before you arrive.",
+    "Stay in Chicalim, Dabolim or Vasco da Gama; one relative may stay with you.",
+    "Agree follow-up with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Contact the hospital in advance. It states that, in exceptional circumstances, preliminary advice can be given from reports if a patient cannot attend. Final diagnosis and treatment planning need a clinical evaluation."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The hospital states that tentative estimates can be obtained through its billing department. The final amount depends on your condition, investigations, medicines, consumables and length of stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the current medical-visa and invitation-letter process directly with the hospital before travelling. Also check the latest official Indian visa rules for your nationality."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The hospital is in Chicalim, close to Dabolim Airport. Arrange your airport transfer and stay in advance, for example in Chicalim, Dabolim or Vasco da Gama. One relative may stay with an admitted patient."
+    ],
+    [
+      "Are interpreters available?",
+      "Ask for language assistance before you arrive and confirm what interpreter support is currently available. You and your attendant should clearly understand consent, medicines and aftercare advice."
+    ],
+    [
+      "Is minimally invasive surgery available?",
+      "The hospital lists general and laparoscopic surgery among its services. Whether laparoscopic surgery suits you depends on your diagnosis, anatomy, previous operations and the surgeon's assessment."
+    ],
+    [
+      "Does the hospital treat kidney patients?",
+      "The hospital provides nephrology and dialysis services and has a dedicated dialysis unit. Send recent renal records and dialysis history before travelling and confirm your dialysis arrangements."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with your specialist before discharge. Leave with discharge summaries, operative and pathology reports, prescriptions, imaging and clear instructions for the hospital and your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Prakash Sharma",
+      "role": "Consultant Urologist"
+    },
+    {
+      "name": "Dr. Sanjay B. Altekar",
+      "role": "Consultant Gastroenterologist"
+    },
+    {
+      "name": "Dr. Wilfred D'Sa",
+      "role": "Consultant Orthopaedic Surgeon"
+    },
+    {
+      "name": "Dr. S. R. Khandeparkar",
+      "role": "Consultant Orthopaedic Surgeon"
+    },
+    {
+      "name": "Dr. Sharmad Kudchadker",
+      "role": "Consultant Urologist",
+      "note": "Urology and renal transplantation"
+    }
+  ],
+  "estimate_note": "The hospital states that tentative estimates are available through its billing department and are not the final expense. For planned surgery, procedure charges and an admission deposit are payable under its admission policy.",
+  "review_notes": [
+    "Bed count conflicts (about 100 now, older sources higher), so no bed number is used. Accreditation not stated in the doc.",
+    "Condition table names Dr. Shailesh M. Kamat and Dr. Antonio Figueiredo, who have no photos; the specialist directory is not public per the doc."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Apollo Hospitals Greams Road Chennai",
+  "short": "Apollo Hospitals",
+  "accreditations": [],
+  "specialities": ["cardiac", "cancer", "robotic", "neuro", "ortho", "liver"],
+  "tagline": "Cardiac Sciences | Cancer Care | Robotic Surgery",
+  "lede": "Apollo Hospitals Greams Road is the flagship Chennai hospital of the Apollo network, with 60+ departments and a dedicated international patient service.",
+  "about": "Apollo Hospitals Greams Road, established in 1983, is the flagship Chennai hospital of the Apollo network, at 21, Greams Lane, Off Greams Road, Chennai 600006. It reports 60+ departments and internationally trained specialists. The international patient team supports you before travel, during treatment and after you return home.",
+  "why": [
+    "60+ departments at the Greams Road hospital, established in 1983.",
+    "Chennai robotic programme reports 8,000+ robotic surgeries and 11 robotic systems.",
+    "Cancer care covers surgical, medical and radiation oncology, plus proton therapy at Apollo Proton Cancer Centre.",
+    "Liver, kidney and multi-organ transplant programmes with dedicated transplant ICUs.",
+    "Critical care includes ventilation, renal replacement therapy and ECMO.",
+    "Pre-arrival consultation, cost estimation, visa facilitation and interpretation for international patients."
+  ],
+  "facts": [
+    "Pre-arrival consultation and record review",
+    "Visa facilitation for eligible patients",
+    "Language interpretation on request",
+    "Help with hotel and accommodation",
+    "Post-hospitalisation care and follow-up plan"
+  ],
+  "cards": [
+    "Submit your records for a preliminary review before you travel.",
+    "Help with airport pickup and treatment coordination.",
+    "Visa facilitation for eligible international patients.",
+    "Interpreter support, requested before arrival.",
+    "Assistance with accommodation near the hospital.",
+    "Post-hospitalisation care, fit-to-fly certificate where needed."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. Apollo's international patient services provide pre-arrival consultation and assessment of your medical history. You can submit records for a preliminary review before travelling. The plan can change after examination in Chennai."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The international patient services provide cost estimation based on your medical information and proposed treatment. The final amount may change after examination, extra investigations, a change in treatment or complications."
+    ],
+    [
+      "Does Apollo help with medical visa documents?",
+      "Yes. The services include visa facilitation for eligible international patients. Please also check the current visa requirements with the relevant Government of India authorities before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Assistance with airport pickup and accommodation can be provided. Please tell the team your arrival details and accommodation needs in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpretation is part of the international patient support services. Request the language you need before arrival so consultations can be coordinated."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. Apollo Chennai has a multi-platform robotic programme, including the da Vinci platform, across selected specialities. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Apollo Chennai?",
+      "Apollo Chennai has liver, kidney and other solid-organ transplant programmes. Donor and recipient suitability need detailed evaluation and must follow Indian regulations. Living-donor patients should send both sets of records."
+    ],
+    [
+      "Can I follow up after returning home?",
+      "Apollo's international services include post-hospitalisation support and follow-up planning. Agree the follow-up method with your treating specialist before you leave Chennai."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Robert Mao", "role": "Consultant, Cardiology", "note": "Over 35 years of experience"},
+    {"name": "Dr. Rakesh Jalali", "role": "Consultant, Oncology", "note": "Over 35 years of experience"},
+    {"name": "Dr. Y Vijayachandra Reddy", "role": "Interventional Cardiology", "note": "Over 27 years of experience"},
+    {"name": "Dr. Mohammed Rehan Sayeed", "role": "Cardiothoracic & Vascular Surgery", "note": "Over 27 years of experience"},
+    {"name": "Dr. Ari G Chacko", "role": "Consultant, Neurosurgery", "note": "Over 35 years of experience"},
+    {"name": "Dr. Arun Kannan", "role": "Consultant, Orthopaedics", "note": "Over 16 years of experience"},
+    {"name": "Dr. N Ragavan", "role": "Consultant, Urology", "note": "Over 30 years of experience"},
+    {"name": "Dr. Kumud Kumar Dhital", "role": "Heart & Lung Transplantation", "note": "Over 25 years of experience"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "No accreditations (JCI/NABH/NABL) are stated in the document, so none are listed.",
+    "Dr. Ari G Chacko is listed at Apollo Proton Cancer Centre, not Greams Road. Dr. Rakesh Jalali is also at Apollo Proton Cancer Centre."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Sancheti Institute for Orthopaedics Pune",
+  "short": "Sancheti Institute",
+  "accreditations": [],
+  "specialities": ["ortho", "spine", "robotic", "neuro", "cancer", "kidney"],
+  "tagline": "Joint Replacement | Spine | Rehabilitation",
+  "lede": "A specialised 300+ bed orthopaedic hospital in Shivajinagar, Pune, with care dating back to 1965. Explore joint replacement, spine, trauma and rehabilitation at Sancheti Institute.",
+  "about": "Sancheti Institute for Orthopaedics & Rehabilitation (SIOR) is a specialised orthopaedic hospital in Shivajinagar, Pune, with a history dating to 1965. It has 300+ beds, 52+ orthopaedic specialists and 24/7 emergency and trauma care. The hospital states it has treated 2,000+ international patients from 130+ countries.",
+  "why": [
+    "Specialised orthopaedic hospital, with care established in Pune in 1965.",
+    "300+ beds and 52+ orthopaedic specialists.",
+    "Dedicated 50-bed Joint Replacement Centre, established in 2008.",
+    "Departments for spine, hip, knee, shoulder, hand, foot and ankle, paediatric orthopaedics and trauma.",
+    "Minimally invasive and robotic techniques for selected orthopaedic procedures.",
+    "Dedicated physiotherapy and rehabilitation services with 24/7 emergency and trauma care."
+  ],
+  "facts": [
+    "Record review and virtual consultation before travel",
+    "Visa support and invitation documentation",
+    "Translators, including during the hospital stay",
+    "Accommodation assistance and a 24/7 medical concierge",
+    "Post-operative follow-up support"
+  ],
+  "cards": [
+    "Preliminary record review and virtual consultation, with a care plan and estimate.",
+    "Airport reception and local transportation can be coordinated.",
+    "Medical visa support and invitation documentation.",
+    "Translators can accompany patients from admission through discharge.",
+    "Accommodation assistance, with a 24/7 medical concierge service.",
+    "Post-operative follow-up support after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Yes. The international patient services provide preliminary medical record review and virtual consultation. This helps you understand whether your condition suits treatment at the institute before booking flights."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Yes. The international team states it can provide treatment information, estimated costs and expected length of stay after reviewing your records. The final amount may change after examination or complications."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. The international patient services include medical visa support and invitation documentation. Patients and attendants should confirm current visa requirements before travelling."
+    ],
+    [
+      "Does Sancheti arrange airport pickup and accommodation?",
+      "The international patient information states that airport reception, local transportation and accommodation assistance can be coordinated. Confirm the exact arrangements before arrival."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language and translation help is available, and full-time translators can accompany international patients from admission through discharge. Request your language before arrival."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected orthopaedic procedures. Suitability depends on your diagnosis, anatomy, severity of disease and the surgeon's advice."
+    ],
+    [
+      "Can patients with complex trauma be treated at Sancheti?",
+      "Yes. Sancheti has dedicated trauma and orthopaedic surgical services, with emergency care, intensive care and rehabilitation. The pathway depends on the injury and the reconstruction required."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Yes. The international patient services include post-operative follow-up support. Agree the communication method, rehabilitation plan and schedule with your team before discharge."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr_Parag_Sancheti", "role": "Chairman; Knee Surgeon", "note": "More than three decades of experience"},
+    {"name": "Dr_Kailash_Patil", "role": "Knee & Hip Surgeon"},
+    {"name": "Dr_Rajeev_Joshi", "role": "Hip Replacement Surgeon", "note": "More than three decades of experience"},
+    {"name": "Dr_Ajay_Kothari", "role": "Spine Surgeon"},
+    {"name": "Dr_Chetan_Pradhan", "role": "HOD, Trauma Department"},
+    {"name": "Dr_Altaf_Warid", "role": "Head, Hand & Upper Limb Surgery"},
+    {"name": "Dr_Sandeep_Patwardhan", "role": "Paediatric Orthopaedic Surgeon"},
+    {"name": "Dr_Yogesh_Panchwagh", "role": "Orthopaedic Oncology Specialist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Orthopaedic institute: cancer key reflects orthopaedic oncology only; kidney (dialysis support only) and neuro are weakly supported; closest keys chosen.",
+    "No accreditation or prices in source."
+  ]
+}

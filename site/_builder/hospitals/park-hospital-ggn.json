@@ -1,0 +1,172 @@
+{
+  "slug": "park-hospital-gurugram-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GURUGRAM/PARK HOSPITAL, GURUGRAM",
+  "city": "Gurugram",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/5.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/6.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Park Hospital Gurugram, photo 1"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Park Hospital Gurugram, photo 2"
+      },
+      {
+        "file": "infra/7.webp",
+        "focus": 0.4,
+        "alt": "Park Hospital Gurugram, photo 3"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Park Hospital Gurugram, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Anshu Kumar Sharma",
+    "Dr. Anup Kumar Panigrahi",
+    "Dr. Asif Mattoo",
+    "Dr. Geetanand Rao",
+    "Dr. Himanshu Sharma",
+    "Dr. Isha Shukla",
+    "Dr. Joginder Singh Duhan",
+    "Dr. Lalit Kumar Kurrey",
+    "Dr. Manish Rawat",
+    "Dr. Rajat Chhabra",
+    "Dr. Rashi Krishna",
+    "Dr. Sameer Kakar",
+    "Dr. Srinivas Bannoth",
+    "Dr. Surjeet Kumar",
+    "Dr. Ubaid Ali",
+    "Dr. Vaseem Shaikh"
+  ],
+  "name": "Park Hospital Gurugram",
+  "short": "Park Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "kidney",
+    "ortho",
+    "neuro",
+    "cardiac",
+    "robotic"
+  ],
+  "tagline": "Cancer Care | Kidney Transplant | Ortho",
+  "lede": "A multispeciality hospital in Sector 47, Gurugram with 275+ beds and 30+ specialties. Park Hospital Gurugram supports international patients before, during and after treatment.",
+  "about": "Park Hospital Gurugram is a multispeciality hospital in Q Block, South City 2, Sohna Road, Sector 47, Gurugram, established in 2012. It lists 275+ beds, 95+ ICU beds and 30+ specialties, with 24/7 emergency services. The international patient team reviews your reports before you travel and supports you through treatment and follow-up.",
+  "why": [
+    "275+ beds, 95+ ICU beds and 30+ specialties at the Sector 47 hospital.",
+    "Cancer care with surgical oncology and medical oncology teams.",
+    "Renal sciences and kidney transplant services, plus bone marrow transplant services.",
+    "Robotic-assisted surgery for selected urology, gynaecology, GI, colorectal, bariatric and thoracic cases.",
+    "Hip and knee replacement, including robotic knee replacement for selected patients.",
+    "Reports reviewed before travel, with a preliminary plan, cost estimate and expected stay."
+  ],
+  "facts": [
+    "Report review and second opinion before travel",
+    "Medical visa assistance",
+    "Language assistance, request in advance",
+    "Accommodation support for patient and attendant",
+    "Remote follow-up after you return home"
+  ],
+  "cards": [
+    "Send reports for specialist review and a preliminary plan before travelling.",
+    "Travel coordination, including airport transfer arrangements.",
+    "Medical visa assistance. Check current rules for your nationality.",
+    "Language assistance. Request your language before arrival.",
+    "Accommodation support for the patient and attendant.",
+    "Post-treatment follow-up and remote communication with your team."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Yes. Park Hospitals has an international-patient pathway where medical records are reviewed before travel. Second-opinion and treatment-planning support is available for appropriate patients."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. You receive an estimate based on your records and the proposed plan. The final amount may change after examination, extra investigations, complications, a longer stay or a change in treatment."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Medical visa assistance is part of the international-patient services. Please check the current Indian medical visa and attendant rules for your nationality before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Travel and accommodation assistance is available. Confirm the exact arrangements before arrival. Most international patients arrive at Delhi airport and travel by road to the hospital."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language assistance is available for international patients. Please request your language before you arrive so interpretation support can be arranged."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures in urology, gynaecology, colorectal, GI, bariatric, thoracic and general surgery. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Park Hospital?",
+      "The hospital provides kidney transplant services and lists bone marrow transplantation. Eligibility and donor and recipient suitability need detailed assessment and must follow Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. Post-treatment support is provided, and remote communication with your treating team can be discussed. Agree the follow-up schedule and method before you leave Gurugram."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Surjeet Kumar",
+      "role": "Director, Renal Sciences & Transplant"
+    },
+    {
+      "name": "Dr. Manish Rawat",
+      "role": "Director, Neuro Sciences"
+    },
+    {
+      "name": "Dr. Srinivas Bannoth",
+      "role": "Surgical Oncology",
+      "note": "MBBS, MS General Surgery, MCh Surgical Oncology"
+    },
+    {
+      "name": "Dr. Geetanand Rao",
+      "role": "Consultant, Medical Oncology"
+    },
+    {
+      "name": "Dr. Sameer Kakar",
+      "role": "Orthopaedics & Joint Replacement",
+      "note": "21+ years of experience"
+    },
+    {
+      "name": "Dr. Himanshu Sharma",
+      "role": "Orthopaedics & Joint Replacement",
+      "note": "17+ years of experience"
+    },
+    {
+      "name": "Dr. Asif Mattoo",
+      "role": "Consultant, Cardiac Sciences"
+    },
+    {
+      "name": "Dr. Anup Kumar Panigrahi",
+      "role": "Director, Laparoscopic Surgery"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No accreditations stated in the document. Group data lists six operating theatres for this facility; not used in text."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "care-hospitals-hyderabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Haidrabaad/CARE HOSPITALS",
+  "city": "Hyderabad",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Building_Evening.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Hospital_Building_Day.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Hospital_Building_Day.jpg",
+        "focus": 0.4,
+        "alt": "CARE Hospitals HITEC City Hyderabad, photo 1"
+      },
+      {
+        "file": "infra/Hospital_Building_Evening.jpg",
+        "focus": 0.4,
+        "alt": "CARE Hospitals HITEC City Hyderabad, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Building_Day.jpg",
+        "focus": 0.4,
+        "alt": "CARE Hospitals HITEC City Hyderabad, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Building_Evening.jpg",
+        "focus": 0.4,
+        "alt": "CARE Hospitals HITEC City Hyderabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Ajay_Chanakya_Vallabhaneni",
+    "Dr_Anand_Sagar_Ragate",
+    "Dr_Arun_Reddy_M",
+    "Dr_Ashok_Raju_Gottemukkala",
+    "Dr_B_Aravind_Reddy",
+    "Dr_Bhoopal_Naik",
+    "Dr_Chanakya_Kishore_Kammaripalli",
+    "Dr_Haritha_Koganti",
+    "Dr_J_AL_Ranganath",
+    "Dr_K_Vamshi_Krishna",
+    "Dr_Kandra_Prasanth_Reddy",
+    "Dr_Karunakar_Reddy",
+    "Dr_Mahidhar_Valeti",
+    "Dr_Mannem_Manoj_Kumar",
+    "Dr_Praveen_Adusumilli",
+    "Dr_Praveen_Goparaju",
+    "Dr_Rahul_Reddy_Levaka",
+    "Dr_Ramu_Damuluri",
+    "Dr_Ravi_Raju_Chigullapally",
+    "Dr_Sharath_Babu_N",
+    "Dr_Sushanth_Kulkarni",
+    "Dr_V_Raja_Manohar_Acharyulu"
+  ],
+  "name": "CARE Hospitals HITEC City Hyderabad",
+  "short": "CARE Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "ortho",
+    "neuro",
+    "liver",
+    "kidney"
+  ],
+  "tagline": "Cancer Care | Cardiac Sciences | Transplants",
+  "lede": "A tertiary-care multispeciality hospital in HITEC City, Hyderabad. CARE Hospitals HITEC City offers cancer, cardiac, orthopaedic, neuro, liver and kidney care with international patient coordination.",
+  "about": "CARE Hospitals HITEC City is a tertiary-care multispeciality hospital in the HITEC City technology corridor of western Hyderabad, Telangana. It has approximately 220 beds, multiple operating theatres and substantial critical-care capacity, with MRI, CT and PET-CT diagnostics. The international patient team reviews your records before you travel and coordinates treatment planning and follow-up.",
+  "why": [
+    "Approximately 220 beds with multiple operating theatres and substantial critical-care capacity.",
+    "Multidisciplinary cancer care across surgical, medical and radiation oncology.",
+    "Minimally invasive and robotic surgery for selected procedures.",
+    "Liver and renal transplant-related services with multidisciplinary and critical-care teams.",
+    "MRI, CT and PET-CT diagnostics supported by pathology and laboratory services.",
+    "Pre-travel record review and specialist consultation for international patients."
+  ],
+  "facts": [
+    "Record review and second opinion before travel",
+    "Help with hospital documents for medical travel",
+    "Interpreters can be requested in advance",
+    "Accommodation planning near HITEC City",
+    "Follow-up agreed before you leave"
+  ],
+  "cards": [
+    "Specialist consultation and record review before you book flights.",
+    "Airport transport coordinated, depending on your needs.",
+    "Hospital documents for medical travel; check current visa rules.",
+    "Language support can be coordinated; request it in advance.",
+    "Hotel or serviced apartment planning near the hospital.",
+    "Follow-up method and schedule agreed with your specialist."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. International patients can arrange medical-record review and specialist consultation before travelling. This is advisable before booking flights for complex cancer, transplant, cardiac, neurological, orthopaedic or major surgical treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested based on your records and proposed treatment. The final amount may change after examination, extra investigations, complications, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "International patient coordination can help with the hospital documents needed for medical travel. Please also check the current Indian medical visa and attendant visa rules for your nationality."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The team can help with airport transport and accommodation planning, depending on the services you need. Tell them your requirements before you arrive, including any mobility or oxygen needs."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance can be coordinated. Ask for an interpreter in advance, especially for consent discussions, medication instructions, postoperative counselling and discharge planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, robotic and minimally invasive approaches are available for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage, the proposed procedure and your surgeon's advice."
+    ],
+    [
+      "Does the hospital treat cancer beyond surgery?",
+      "Yes. Multidisciplinary cancer care can include surgical, medical and radiation oncology, with chemotherapy, targeted therapy and immunotherapy, depending on your diagnosis and treatment plan."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up should be agreed with your treating specialist before discharge. Settle the communication method, investigations, medication plan and coordination with your local doctor before you fly home."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Ajay_Chanakya_Vallabhaneni",
+      "role": "Surgical Oncology & Robotic Surgery",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Ashok_Raju_Gottemukkala",
+      "role": "Orthopaedics",
+      "note": "Clinical Director & Senior Consultant"
+    },
+    {
+      "name": "Dr_Praveen_Adusumilli",
+      "role": "Medical & Hemato Oncology",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Anand_Sagar_Ragate",
+      "role": "Liver Transplant & HPB Surgery"
+    },
+    {
+      "name": "Dr_Praveen_Goparaju",
+      "role": "Spine Surgery"
+    },
+    {
+      "name": "Dr_J_AL_Ranganath",
+      "role": "Nephrology & Renal Transplant",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Chanakya_Kishore_Kammaripalli",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr_Arun_Reddy_M",
+      "role": "Neurosurgery and Epilepsy"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No accreditations stated in the document, so none listed.",
+    "Bed count given as approximately 220; reconfirm before launch."
+  ]
+}

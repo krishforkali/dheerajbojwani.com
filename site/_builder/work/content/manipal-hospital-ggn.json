@@ -1,0 +1,55 @@
+{
+  "name": "Manipal Hospital Gurugram",
+  "short": "Manipal Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "robotic", "ortho", "gi", "urology", "neuro"],
+  "tagline": "Cancer Care | Robotic Surgery | Orthopaedics",
+  "lede": "A multi-speciality hospital in Palam Vihar, Gurugram, part of the Manipal Hospitals network. Manipal Hospital Gurugram offers cancer, robotic surgery, orthopaedic, GI and urology care for international patients.",
+  "about": "Manipal Hospital, Gurugram is a multi-speciality hospital in Palam Vihar, Gurugram, Haryana, and part of the Manipal Hospitals network. It covers cancer care, cardiac sciences, neurosciences, orthopaedics, spine, gastroenterology, hepatology, urology, nephrology and critical care. International patient coordination helps with appointments, treatment planning, travel and follow-up planning.",
+  "why": [
+    "Multi-speciality hospital in Palam Vihar, part of the Manipal Hospitals network.",
+    "Surgical, medical and radiation oncology with multidisciplinary cancer treatment planning.",
+    "Robotic and minimally invasive surgery for selected oncology, urology and GI procedures.",
+    "Orthopaedic and joint replacement services, including robotic joint replacement.",
+    "Gastroenterology, hepatology and GI surgery for liver, pancreatic and biliary conditions.",
+    "Pre-travel consultation and medical record review, where applicable."
+  ],
+  "facts": [
+    "Pre-travel record review where applicable",
+    "Help with visa-related coordination",
+    "Language assistance, request in advance",
+    "Accommodation coordination near the hospital",
+    "Follow-up planned with the treating team"
+  ],
+  "cards": [
+    "Send records for specialist review and a preliminary plan before you travel.",
+    "Help with appointments, airport transfer and treatment planning.",
+    "Visa-related coordination and hospital documentation; check current rules.",
+    "Language assistance, requested before arrival.",
+    "Accommodation coordination for the patient and attendant.",
+    "Follow-up planned with the treating team after discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Yes. International patients can begin consultation and treatment planning before travelling, where a pre-travel specialist review is available. It helps for complex cancer, cardiac, neurological, orthopaedic, GI and urological cases."],
+    ["Can I get an approximate treatment cost in advance?", "An estimate can be discussed or prepared from your records and the proposed treatment. The final amount may change after examination, extra investigations, a change in treatment, complications or a longer stay."],
+    ["Does the hospital help with medical visa documents?", "You can seek help with travel and visa-related coordination through the international patient services. Confirm the current requirements and get the hospital documents before you submit your visa application."],
+    ["Is airport pickup and accommodation arranged?", "International patient coordination can help with airport transfer and accommodation planning. Confirm these before arrival, especially if you have limited mobility or need direct admission."],
+    ["Are interpreters available?", "Language assistance can be coordinated to suit your needs. If you need a specific language, ask before arrival, especially for consent, surgery and aftercare discussions."],
+    ["Is robotic surgery available?", "Yes, for selected procedures, including surgical oncology, urology and GI surgery. Suitability depends on your diagnosis, anatomy, disease stage, previous treatment, health and your surgeon's advice."],
+    ["Can transplant patients be treated at Manipal Hospital?", "The hospital provides urology and renal sciences services relevant to transplant care. Recipient and, where relevant, donor evaluation is needed, and eligibility must follow Indian transplant regulations."],
+    ["Can I follow up after returning to my home country?", "Follow-up can be planned with the treating team after discharge. Before leaving India, collect your discharge summary, reports, imaging, prescriptions and a documented follow-up plan for your local doctor."]
+  ],
+  "doctors": [
+    {"name": "Dr. Sandeep Kumar Mohan", "role": "Surgical Oncology", "note": "Intuitive Robotics certified console surgeon"},
+    {"name": "Dr. Sanjay Khanna", "role": "Gastroenterology & HPB Sciences", "note": "Co-Chairman, GI and HPB Institute"},
+    {"name": "Dr. Vikrant Setia", "role": "Neurosurgery & Neurointervention", "note": "Consultant"},
+    {"name": "Dr. Arif Akhtar", "role": "Urology, Robotics & Renal Transplant", "note": "Principal Consultant"},
+    {"name": "Dr. Sanjay Kapoor", "role": "Robotic Joint Replacement", "note": "More than two decades of experience"},
+    {"name": "Dr. Gurdeep Avinash Ratra", "role": "Orthopaedics & Joint Replacement", "note": "Consultant"},
+    {"name": "Dr. Vikas Choudhary", "role": "Radiation Oncology", "note": "HOD & Consultant"},
+    {"name": "Dr. Brajesh Kumar Mishra", "role": "Cardiology", "note": "HOD & Consultant"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document lists no accreditation, bed count or OT numbers, so none shown.", "Dr. Ashwani Kumar Sharma (Vice Chairman, Cancer Centre) has no photo, so was left out; skeleton _photo_names also includes a non-doctor entry 'MANIPAL HOSPITAL, GURUGRAM'."]
+}

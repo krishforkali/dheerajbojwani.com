@@ -1,0 +1,82 @@
+{
+  "name": "Medicover Hospitals Hitech City Hyderabad",
+  "short": "Medicover Hospitals",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "ortho", "spine", "gi", "neuro"],
+  "tagline": "Oncology | Cardiac Care | Orthopaedics",
+  "lede": "Medicover Hospitals Hitech City is a private multispeciality hospital in HITEC City, Hyderabad, with cancer, cardiac, orthopaedic, spine and neuro care and support for international patients.",
+  "about": "Medicover Hospitals Hitech City is a private multispeciality hospital in HITEC City, Hyderabad, Telangana. It offers oncology, cardiac sciences, neurosciences, gastroenterology, orthopaedics, spine care, urology and nephrology, with minimally invasive and selected robotic-assisted surgery and critical care. The international patient team can review your records before you travel and coordinate your treatment plan.",
+  "why": [
+    "Cancer care covers surgical, medical and radiation oncology, with treatment planned by several specialists.",
+    "Minimally invasive and selected robotic-assisted surgery is offered in urology, oncology, orthopaedics and GI.",
+    "Orthopaedic care includes primary and revision hip and knee replacement and arthroscopy.",
+    "Neurosurgery has dedicated brain and spine operating facilities and Neuro ICU support.",
+    "Nephrology and renal transplant services are listed, with suitability assessed case by case.",
+    "HITEC City location has hotels, serviced accommodation and transport nearby."
+  ],
+  "facts": [
+    "Record review and specialist opinion before travel",
+    "Visa support process to be confirmed with hospital",
+    "Interpreter support, requested before arrival",
+    "Stays around HITEC City, Madhapur and Kondapur",
+    "Follow-up agreed with your treating specialist"
+  ],
+  "cards": [
+    "Specialists review your records; a preliminary estimate can be prepared.",
+    "Airport transfer to be confirmed with the hospital before travel.",
+    "Ask the hospital about visa support and invitation documents.",
+    "Interpreters can be requested before you arrive.",
+    "Hotels and serviced apartments around HITEC City and Madhapur.",
+    "Follow-up discussed with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. You can request a pre-travel review of your medical records and a specialist assessment. This is useful for complex cancer, cardiac, neurological, orthopaedic, gastrointestinal and surgical cases."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be prepared from your records and proposed treatment. The final amount can change after examination, repeat investigations, a change in plan, complications or a longer hospital stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Please ask the hospital about its current process for medical visa support and any invitation documents. Check the latest Indian visa rules for yourself and your attendant before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Please confirm airport transfer, accommodation and admission coordination with the hospital before you travel. Do not assume they are included in a treatment estimate."
+    ],
+    [
+      "Are interpreters available?",
+      "Please request interpreter support before you arrive. This matters most for informed consent, medicine instructions, post-operative advice and discharge planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, robotic-assisted surgery is available for selected procedures and specialties. Suitability depends on your diagnosis, anatomy, disease stage, previous treatment, general health and the surgeon's advice."
+    ],
+    [
+      "Can patients with kidney failure or transplant needs be treated?",
+      "Medicover provides nephrology and renal transplant services. Transplant patients need detailed recipient and, where relevant, donor evaluation, and must meet Indian medical and regulatory requirements."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Discuss follow-up with your treating specialist before discharge. Take your discharge summary, operative and pathology reports, imaging, medicine list and instructions so your local doctor can continue care."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr_Anil_Krishna_G", "role": "Interventional Cardiology", "note": "Chairman & Managing Director, Medicover India"},
+    {"name": "Dr_Ravi_Chander_Veligeti", "role": "Surgical Oncology", "note": "More than 23 years of experience"},
+    {"name": "Dr_Sunil_Apsingi", "role": "Arthroscopy & Joint Replacement", "note": "More than 24 years of experience"},
+    {"name": "Dr_Krishna_Kiran", "role": "Hip & Knee Replacement", "note": "More than 20 years of experience"},
+    {"name": "Dr_Surya_Prakash_Rao_V", "role": "Orthopaedic & Spine Surgery", "note": "More than 30 years of experience"},
+    {"name": "Dr_Vamsidhar_Reddy_V", "role": "Gastroenterology & Hepatology", "note": "More than 23 years of experience"},
+    {"name": "Dr_Aneel_Kumar_P", "role": "Neurosurgery", "note": "More than 16 years of experience"},
+    {"name": "Dr_Arun_Kumar_Dindi", "role": "Nephrology & Renal Transplantation", "note": "More than 15 years of experience"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Source gives no bed count and no accreditations. International services (visa, pickup) are described as to be confirmed with the hospital.",
+    "Dr Sampath Kumar listed with 50+ years of experience (looks doubtful), so left out."
+  ]
+}

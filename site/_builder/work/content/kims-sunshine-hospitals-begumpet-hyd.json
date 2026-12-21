@@ -1,0 +1,55 @@
+{
+  "name": "KIMS Sunshine Hospitals Begumpet Hyderabad",
+  "short": "KIMS Sunshine Hospitals",
+  "accreditations": [],
+  "specialities": ["ortho", "cardiac", "spine", "robotic", "neuro", "cancer"],
+  "tagline": "Joint Replacement | Cardiac Care | Transplants",
+  "lede": "A private tertiary and quaternary-care hospital in Begumpet, Hyderabad, part of the KIMS Hospitals network. KIMS Sunshine Hospitals offers orthopaedic, cardiac, spine, neuro and cancer care.",
+  "about": "KIMS Sunshine Hospitals, Begumpet is a private tertiary and quaternary-care multispeciality hospital in Hyderabad, Telangana, and part of the KIMS Hospitals network. It lists specialist teams across cardiac sciences, heart and lung transplantation, orthopaedics, neurosciences, oncology, renal sciences and robotic sciences. The international patient pathway covers record review, appointments and estimates.",
+  "why": [
+    "Orthopaedic and joint replacement team led by its Managing Director and Chief Joint Replacement Surgeon.",
+    "Robotic and minimally invasive surgery for selected procedures, including knee surgery.",
+    "Interventional cardiology team headed by the Head of Cardiology.",
+    "Dedicated programmes for heart and lung transplantation and organ transplantation.",
+    "Oncology covering surgical, medical, radiation and paediatric oncology, plus haematology and BMT.",
+    "Intensive-care support for major surgery, transplantation and complex medical cases."
+  ],
+  "facts": [
+    "Record review and preliminary opinion before travel",
+    "Visa support procedure confirmed with the hospital",
+    "Interpreter support requested before arrival",
+    "Accommodation near Begumpet; confirm in advance",
+    "Discharge summary and follow-up plan provided"
+  ],
+  "cards": [
+    "Specialist teams review your records before you travel.",
+    "Airport transfer to be confirmed with the hospital in advance.",
+    "Confirm visa support and required documents with the hospital.",
+    "Request interpreter support before you arrive.",
+    "Accommodation around Begumpet and central Hyderabad; confirm in advance.",
+    "Follow-up discussed before discharge; take your reports home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Hyderabad?", "Yes. International patients can request pre-travel medical-record review so the right KIMS specialist or multidisciplinary team can assess the case. This is useful for complex cancer, cardiac, transplant, orthopaedic and major surgical cases."],
+    ["Can I get an approximate treatment cost in advance?", "A preliminary estimate can be requested from your records and proposed treatment. The final amount may change after examination, extra investigations, a change in plan, complications or a longer hospital stay."],
+    ["Does the hospital help with medical visa documents?", "Contact the hospital about current visa-support procedures and the documents required. Patients and attendants should also verify current Indian medical visa requirements before travelling."],
+    ["Is airport pickup and accommodation arranged?", "International patient coordination can help with practical arrangements around treatment. Confirm airport transfers, accommodation and admission with the hospital in advance rather than assuming they are in the estimate."],
+    ["Are interpreters available?", "If you need language assistance, request interpreter support before arrival. Clear communication matters most for informed consent, medication instructions, postoperative counselling and discharge planning."],
+    ["Is robotic surgery available?", "Yes. The hospital provides robotic and minimally invasive surgical services for selected procedures. Suitability depends on your diagnosis, anatomy, previous treatment, disease stage and your surgeon's recommendation."],
+    ["Can transplant patients be treated here?", "The Begumpet hospital has services covering heart and lung transplantation, organ transplantation and renal sciences. Eligibility and donor or recipient suitability need detailed evaluation under Indian regulations."],
+    ["Can I continue follow-up after returning home?", "Agree follow-up with your treating specialist before discharge. Take your discharge summary, operative and pathology reports, imaging, medication list and instructions so care can continue with your local physician."]
+  ],
+  "doctors": [
+    {"name": "Dr_A_V_Gurava_Reddy", "role": "Joint Replacement Surgery", "note": "Managing Director, Chief Joint Replacement Surgeon"},
+    {"name": "Dr_Sridhar_Kasturi", "role": "Interventional Cardiology", "note": "HOD of Cardiology"},
+    {"name": "Dr_Kushal_Hippalgaonkar", "role": "Orthopaedics, Knee Surgery", "note": "Executive Director"},
+    {"name": "Dr_Mohd_Habeeb_Ur_Rahman", "role": "Cardiothoracic & Vascular Surgery", "note": "Consultant"},
+    {"name": "Dr_G_Ananta_Ram", "role": "Neuro and Interventional Radiology", "note": "HOD & Senior Consultant"},
+    {"name": "Dr_A_Dinakar", "role": "Orthopaedic Spine Surgery"},
+    {"name": "Dr_Tarun_Jayakumar", "role": "Orthopaedic Trauma & Robotic Joints", "note": "Consultant"},
+    {"name": "Dr_Shailender_Singh", "role": "Interventional Cardiology", "note": "Senior Interventional Cardiologist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["No bed count or accreditations stated in the document, so none given.", "Document names no oncology, liver or transplant doctors, so the doctor list is skewed to orthopaedics and cardiology."]
+}

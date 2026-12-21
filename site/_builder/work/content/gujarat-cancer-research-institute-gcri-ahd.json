@@ -1,0 +1,82 @@
+{
+  "name": "GCRI Cancer Hospital Ahmedabad",
+  "short": "GCRI",
+  "accreditations": [],
+  "specialities": ["cancer", "ent", "gi", "womens", "urology", "neuro"],
+  "tagline": "Surgical Oncology | Radiation | BMT",
+  "lede": "Gujarat Cancer & Research Institute (GCRI) is a dedicated cancer centre in Asarwa, Ahmedabad, established in 1972 and recognised as a Regional Cancer Centre by the Government of India.",
+  "about": "Gujarat Cancer & Research Institute (GCRI) is within the Civil Hospital Campus in Asarwa, Ahmedabad. Established in 1972, it is an autonomous institute managed by the Government of Gujarat and Gujarat Cancer Society, affiliated with B. J. Medical College. Its newer building has 590 beds for adult and paediatric cancer patients.",
+  "why": [
+    "Dedicated cancer centre, established in 1972 and a Regional Cancer Centre of the Government of India.",
+    "Newer building with 590 beds for adult and paediatric cancer patients.",
+    "Four modular operation theatres plus 15 additional operation theatres.",
+    "Surgical, medical, paediatric, radiation and gynaecological oncology under one institute.",
+    "Onco-pathology offers histopathology, cytology, immunohistochemistry and flow cytometry.",
+    "Bone-marrow transplant services within medical and paediatric oncology."
+  ],
+  "facts": [
+    "Records can be sent for pre-travel review",
+    "Visa help to be confirmed with GCRI",
+    "Interpretation to be requested before arrival",
+    "Accommodation planned for treatment and recovery",
+    "Follow-up plan agreed before discharge"
+  ],
+  "cards": [
+    "Send pathology, imaging and treatment records for review.",
+    "Plan airport transport and admission; confirm with GCRI.",
+    "Check Indian medical visa rules; confirm any hospital documents.",
+    "Request interpretation before arrival and confirm availability.",
+    "Plan accommodation near the hospital for repeat visits.",
+    "Obtain pathology, imaging and a written follow-up plan at discharge."
+  ],
+  "faq": [
+    [
+      "Can my cancer reports be reviewed before I travel to Ahmedabad?",
+      "Confirm with GCRI whether your records can be reviewed before travel. Sending pathology, imaging and previous treatment records in advance helps identify the right oncology department."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, pathology review or a change in treatment."
+    ],
+    [
+      "Does GCRI assist with medical visa documentation?",
+      "Confirm the current visa-related help directly with GCRI. Medical visa and attendant requirements should also be checked against current Government of India rules."
+    ],
+    [
+      "Can accommodation and transportation be arranged?",
+      "Confirm available help with accommodation and transport before arrival. For longer cancer treatment, plan accommodation for both treatment and post-discharge recovery."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language assistance before arrival and confirm it can be provided. Clear communication matters for consent, chemotherapy counselling, radiation planning and discharge instructions."
+    ],
+    [
+      "Is minimally invasive or endoscopic cancer treatment available?",
+      "GCRI provides selected minimally invasive and endoscopic oncology procedures. Suitability depends on the cancer type, anatomy, stage and the treating specialist's advice."
+    ],
+    [
+      "Can patients needing bone-marrow transplantation be treated at GCRI?",
+      "GCRI has bone-marrow-transplant services within its medical and paediatric oncology programme. Eligibility needs detailed evaluation of diagnosis, previous treatment and clinical condition."
+    ],
+    [
+      "Can I continue follow-up after returning to my home country?",
+      "Discuss the follow-up plan with your GCRI team before discharge. Take pathology reports, treatment records, imaging, prescriptions and a written plan to coordinate with your local oncologist."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Shashank J. Pandya", "role": "Director, Surgical Oncology", "note": "Director, GCRI and Professor"},
+    {"name": "Dr. Mohit Sharma", "role": "Head, Surgical Oncology", "note": "Professor and Head of department"},
+    {"name": "Dr. Umank B. Tripathi", "role": "Head & Neck Surgical Oncology"},
+    {"name": "Dr. Amol Bhardwaj", "role": "Gastro Oncology"},
+    {"name": "Dr. Harsha P. Panchal", "role": "Medical & Paediatric Oncology", "note": "Professor and Head"},
+    {"name": "Dr. Ankita R. Parikh", "role": "Head, Radiation Oncology", "note": "Interests: IMRT and advanced brachytherapy"},
+    {"name": "Dr. Bijal Patel", "role": "Head, Gynaecological Oncology"},
+    {"name": "Dr. Sandip A. Shah", "role": "Bone Marrow Transplant Services", "note": "In-charge, BMT services"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Only cancer is truly supported; other speciality keys (ent, gi, womens, urology, neuro) are closest matches via head and neck, gastro, gynae, uro and neuro oncology.",
+    "Document gives no accreditations and says international services must be confirmed with GCRI."
+  ]
+}

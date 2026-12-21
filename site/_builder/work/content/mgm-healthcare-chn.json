@@ -1,0 +1,55 @@
+{
+  "name": "MGM Healthcare Chennai",
+  "short": "MGM Healthcare",
+  "accreditations": [],
+  "specialities": ["cardiac", "liver", "cancer", "neuro", "ortho", "kidney"],
+  "tagline": "Heart & Lung Transplant | Liver | Neuro",
+  "lede": "A 400-bed quaternary-care multispeciality hospital in Aminjikarai, Chennai with 100 ICU beds. Explore heart, lung and liver transplant, cancer and neurosciences at MGM Healthcare Chennai.",
+  "about": "MGM Healthcare Chennai is a 400-bed quaternary-care hospital at Nelson Manickam Road, Aminjikarai. It lists 100 ICU beds, 250+ doctors, 30+ departments, 12 Centres of Excellence, 12 operation theatres and 24x7 emergency care. The international team supports medical opinions, visa, travel, accommodation and language assistance.",
+  "why": [
+    "400 beds, 100 ICU beds and 250+ doctors across 30+ departments.",
+    "12 Centres of Excellence, including cardiac sciences, liver transplant and HPB surgery, and neurosurgery.",
+    "Dedicated heart and lung transplant, liver transplant and multi-organ abdominal transplant programmes.",
+    "ICU areas for neuro, surgical, cardiothoracic, paediatric and transplant patients, with ECMO and dialysis.",
+    "Cancer services across surgical, medical and radiation oncology, plus haematology, BMT and nuclear medicine.",
+    "Russian and Arabic cultural support officers; other languages on request."
+  ],
+  "facts": [
+    "Medical opinion and timeline before travel",
+    "Visa assistance and invitation letter",
+    "Russian and Arabic support officers",
+    "Hotel booking and airport pickup and drop",
+    "Video follow-up for most conditions"
+  ],
+  "cards": [
+    "Send records for a medical opinion and preliminary timeline before you travel.",
+    "Travel arrangements and airport pickup and drop from Chennai airport.",
+    "Visa documentation help and an invitation letter.",
+    "Russian and Arabic support officers; other languages on request.",
+    "Hotels from budget to luxury, plus post-discharge accommodation.",
+    "Video consultations for follow-up; in-person review if needed."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Chennai?", "Yes. The hospital gives international patients access to medical opinions and pre-travel consultation, so your records can be reviewed before you plan the journey. This helps most with complex treatment."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The hospital states you can request an estimate based on your diagnosis and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in plan."],
+    ["Does MGM Healthcare help with medical visa documents?", "Yes. The international team assists with the medical visa process and can provide a visa invitation letter. Please still confirm current Indian visa requirements through official channels."],
+    ["Is airport pickup and accommodation arranged?", "Yes. The international services can assist with travel arrangements, airport pickup and drop, and hotel accommodation. Please share your travel details in advance."],
+    ["Are interpreters available?", "Yes. The hospital provides language assistance and names Russian and Arabic cultural support officers. Other languages may be arranged on request, subject to availability."],
+    ["Is robotic or minimally invasive surgery available?", "Yes, for selected procedures. The hospital describes minimally invasive and robotic procedures within cardiac and other surgical programmes. Suitability depends on your diagnosis, anatomy and surgeon's advice."],
+    ["Can transplant patients be treated at MGM Healthcare?", "Yes. The hospital has programmes for heart and lung, liver and multi-organ or abdominal transplantation. Eligibility and donor and recipient suitability need detailed evaluation under Indian regulations."],
+    ["Can I follow up after returning to my home country?", "Yes. The hospital states video consultations can be used for follow-up in most conditions, with in-person review arranged if needed. Agree the schedule with your team before you leave."]
+  ],
+  "doctors": [
+    {"name": "Dr_K_R_Balakrishnan", "role": "Chairman, Cardiac Sciences", "note": "More than 30 years of experience"},
+    {"name": "Dr_Thiagarajan_Srinivasan", "role": "Director, Liver and HPB Surgery", "note": "Leads liver transplant programme"},
+    {"name": "Dr_Suresh_Rao_KG", "role": "Co-Director, Heart & Lung Transplant", "note": "Nearly 30 years of experience"},
+    {"name": "Dr_Kailash_A_Jain", "role": "Director, Cardiothoracic Surgery", "note": "More than 20 years of experience"},
+    {"name": "Dr_Govindaraj_A_B", "role": "Director, Orthopaedics", "note": "More than 3,000 joint replacements"},
+    {"name": "Dr_Karunakaran_S", "role": "Director, Spine Surgery"},
+    {"name": "Dr_Roopesh_Kumar_V_R", "role": "Director, Neurosurgery"},
+    {"name": "Dr_V_Chandrasekaran", "role": "Clinical Lead, Nephrology"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document does not state NABH, JCI or NABL accreditation, so none listed.", "Robotic surgery details are general; no robotic system is named in the document."]
+}

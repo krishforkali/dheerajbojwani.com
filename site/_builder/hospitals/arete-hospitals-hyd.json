@@ -1,0 +1,159 @@
+{
+  "slug": "arete-hospitals-hyderabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Haidrabaad/ARETE HOSPITALS",
+  "city": "Hyderabad",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Building_KIMS_Arete.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Waiting_Lounge.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Main_Lobby.jpg",
+        "focus": 0.4,
+        "alt": "Arete Hospitals Gachibowli Hyderabad, photo 1"
+      },
+      {
+        "file": "infra/Patient_Room.jpg",
+        "focus": 0.4,
+        "alt": "Arete Hospitals Gachibowli Hyderabad, photo 2"
+      },
+      {
+        "file": "infra/Reception_Nurse_Station.jpg",
+        "focus": 0.4,
+        "alt": "Arete Hospitals Gachibowli Hyderabad, photo 3"
+      },
+      {
+        "file": "infra/Waiting_Lounge.jpg",
+        "focus": 0.4,
+        "alt": "Arete Hospitals Gachibowli Hyderabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Dhanunjay_Reddy",
+    "Dr_Ramakrishna_Chowdhary_Y",
+    "Dr_Raveesh_Sunkara",
+    "Dr_Samar_Sen_Popuri",
+    "Dr_Sandeep_Reddy_Koppula",
+    "Dr_Srinivas_Juluri",
+    "Dr_Venkatesh_Reddy_Raya"
+  ],
+  "name": "Arete Hospitals Gachibowli Hyderabad",
+  "short": "Arete Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "gi",
+    "neuro",
+    "spine",
+    "cardiac",
+    "kidney"
+  ],
+  "tagline": "Oncology | Gastro Sciences | Neurosciences",
+  "lede": "Arete Hospitals in Gachibowli, Hyderabad is a multi-speciality quaternary-care hospital of around 250 beds with institutes for oncology, gastrosciences, neurosciences, cardiac and renal care.",
+  "about": "Arete Hospitals is a multi-speciality quaternary-care hospital of around 250 beds in the Gachibowli and HITEC City area of Hyderabad, Telangana. It runs institutes for oncology, gastrosciences, neurosciences, cardiac sciences, renal sciences, bone and joint care, pulmonary and sleep disorders, and women and child care. Confirm international-patient arrangements with the hospital before you travel.",
+  "why": [
+    "Around 250 beds in a multi-speciality quaternary-care hospital.",
+    "Institute of Oncology with medical, radiation and surgical oncology.",
+    "Gastro Sciences covers medical and surgical gastroenterology and bariatric or metabolic surgery.",
+    "Advanced endoscopy including EUS, ERCP, EMR, ESD and POEM.",
+    "Neurosurgery uses neuronavigation, operating microscopy, intraoperative neuromonitoring and O-ARM.",
+    "Renal Sciences combines nephrology and urology, with anaesthesia for liver and renal transplants."
+  ],
+  "facts": [
+    "Ask the hospital for a pre-travel record review",
+    "Confirm visa and invitation support with the hospital",
+    "Request interpreter support before arrival",
+    "Accommodation near Gachibowli and Financial District",
+    "Follow-up agreed with your treating specialist"
+  ],
+  "cards": [
+    "Request a records review and preliminary opinion from the hospital team.",
+    "Confirm airport transfer with the patient-coordination team before arrival.",
+    "Confirm the visa and attendant documentation process with the hospital.",
+    "Request interpreter support and confirm your language before arrival.",
+    "Accommodation near Gachibowli suits repeat visits and recovery.",
+    "Agree a follow-up plan and take your discharge records home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Request a pre-travel review directly from Arete's international or appointment team. Sending the diagnosis, imaging, pathology and previous treatment records helps identify the right specialist and any extra investigations."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate based on your records. The final amount can change after examination, extra investigations, a change in plan, complications or a longer admission."
+    ],
+    [
+      "Does Arete help with medical visa documents?",
+      "Confirm the current medical-visa and attendant-documentation process with Arete and the Indian authorities before travelling. Get any hospital invitation or supporting documents before you make travel plans."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm airport transfer and accommodation with the patient-coordination team before you arrive. Choose accommodation by expected treatment length, your mobility and caregiver needs."
+    ],
+    [
+      "Are interpreters available?",
+      "If you need language assistance, request interpreter support before arrival and confirm your language is available. Consent, medication and counselling should be clear to you and your attendant."
+    ],
+    [
+      "Is minimally invasive or robotic surgery available?",
+      "Yes. Arete offers minimally invasive approaches in selected specialties, including robotic knee replacement and robotic gynaecological surgery. Suitability depends on diagnosis, anatomy, stage and your surgeon's advice."
+    ],
+    [
+      "Does the hospital provide cancer treatment beyond surgery?",
+      "Yes. The Institute of Oncology includes medical oncology, radiation oncology and surgical oncology. The right combination depends on cancer type, stage, pathology and your overall condition."
+    ],
+    [
+      "Can complex gastrointestinal and pancreatic patients be treated?",
+      "The Gastro Sciences programme includes medical and surgical gastroenterology, with EUS and ERCP. It also addresses liver disease, pancreatic disorders and gastrointestinal cancers."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Srinivas_Juluri",
+      "role": "Director of Oncology"
+    },
+    {
+      "name": "Dr_Venkatesh_Reddy_Raya",
+      "role": "Gastroenterology & Hepatology",
+      "note": "DM in Medical Gastroenterology; EUS fellowship"
+    },
+    {
+      "name": "Dr_Ramakrishna_Chowdhary_Y",
+      "role": "HOD, Neurosurgery"
+    },
+    {
+      "name": "Dr_Raveesh_Sunkara",
+      "role": "Senior Consultant, Neurosurgery"
+    },
+    {
+      "name": "Dr_Sandeep_Reddy_Koppula",
+      "role": "HOD, Internal Medicine"
+    },
+    {
+      "name": "Dr_Samar_Sen_Popuri",
+      "role": "Senior Consultant, Internal Medicine"
+    },
+    {
+      "name": "Dr_Dhanunjay_Reddy",
+      "role": "Cardiology / Interventional Cardiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document says the hospital lists no separate radiation oncologist; confirm the radiotherapy pathway.",
+    "Dr Dhanunjay Reddy's designation is marked in the doc as to be reconfirmed.",
+    "Document gives no confirmed international-services details; wording says confirm with hospital. No accreditation stated."
+  ]
+}

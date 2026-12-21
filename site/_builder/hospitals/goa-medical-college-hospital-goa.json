@@ -1,0 +1,174 @@
+{
+  "slug": "goa-medical-college-hospital-bambolim-goa-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GOA/GOA MEDICAL COLLEGE & HOSPITAL",
+  "city": "Goa",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/4.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Goa Medical College & Hospital Bambolim, photo 1"
+      },
+      {
+        "file": "infra/1.webp",
+        "focus": 0.4,
+        "alt": "Goa Medical College & Hospital Bambolim, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Goa Medical College & Hospital Bambolim, photo 3"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Goa Medical College & Hospital Bambolim, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Aditya M.",
+    "Dr. Amar Prabhudessai",
+    "Dr. Ankita Borkar",
+    "Dr. Anupama Borkar",
+    "Dr. Deepa Karmali",
+    "Dr. Guruprasad Naik",
+    "Dr. J. P. Tiwari",
+    "Dr. Jagannath Kolwalkar",
+    "Dr. Jinendra Kumar",
+    "Dr. Joseema Colaco",
+    "Dr. Madhumohan Prabhudessai",
+    "Dr. Nilesh Talwadkar",
+    "Dr. Ponraj Sundaram",
+    "Dr. Prashant Lawande",
+    "Dr. Ritam Naique Dessai",
+    "Dr. Rohit",
+    "Dr. Shirish Borkar",
+    "Dr. Varun Pai Kakode",
+    "Dr. Venkatesh Malali",
+    "Dr. Venkatesh Sawant"
+  ],
+  "name": "Goa Medical College & Hospital Bambolim",
+  "short": "Goa Medical College",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "neuro",
+    "kidney",
+    "urology",
+    "ortho"
+  ],
+  "tagline": "Cardiology | Oncology | Nephrology",
+  "lede": "Goa Medical College & Hospital in Bambolim is a state-run tertiary-care teaching hospital founded in 1842. It has super-speciality departments in cardiology, nephrology, neurosciences, urology and oncology.",
+  "about": "Goa Medical College & Hospital is a state-run tertiary-care teaching hospital in Bambolim, Goa, affiliated with Goa University. Its origins go back to 1842 and it is a major referral centre for Goa. It has 24x7 emergency services and departments such as cardiology, CVTS, nephrology, neurosurgery and oncology. Confirm admission and visa arrangements with the hospital before travel.",
+  "why": [
+    "State-run tertiary-care teaching hospital in Bambolim, with origins in 1842.",
+    "Super-speciality departments include cardiology, nephrology, neurology, neurosurgery, CVTS and urology.",
+    "Medical oncology and radiation oncology services are both listed.",
+    "Nephrology wards, dialysis facilities and kidney transplant-related services.",
+    "24x7 emergency services with ICU and cardiac critical-care facilities.",
+    "Radiology offers CT and MRI; robotic knee replacement has been reported."
+  ],
+  "facts": [
+    "Contact the relevant department before travel",
+    "Confirm visa documents with the hospital",
+    "Arrange language assistance in advance",
+    "Confirm accommodation help; do not assume it",
+    "Discuss follow-up with the department"
+  ],
+  "cards": [
+    "Contact the relevant department with a medical summary and reports.",
+    "Confirm directly whether airport transfer help is available.",
+    "Confirm the visa and documentation procedure with the hospital.",
+    "Arrange language assistance in advance for consent and discharge advice.",
+    "Options around Bambolim, Panaji and Dona Paula may suit longer stays.",
+    "Agree follow-up with the treating department before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Contact the relevant GMC department before travelling with a medical summary and reports. For complex cases, confirm whether a pre-travel specialist review can be arranged."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "You can ask for information on applicable charges. GMC says charges for non-resident and private-ward patients come from the Medical Superintendent's office. Final cost can change."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the current procedure and any documents needed from GMC before you travel. Check visa rules against current Government of India requirements."
+    ],
+    [
+      "Does GMC arrange airport pickup and accommodation?",
+      "Do not assume private-hospital style pickup and accommodation packages. Confirm with GMC whether any help is available, or arrange transport and stay yourself."
+    ],
+    [
+      "Are interpreters available?",
+      "Tell the hospital your language need before the consultation or admission and confirm what help can be given. This matters for consent, medicines and discharge advice."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic surgery, including robotic knee replacement, has been performed at GMC. Availability depends on the procedure, so confirm it is currently offered and suits your case."
+    ],
+    [
+      "Can transplant patients be treated at GMC?",
+      "GMC provides kidney-related transplant services and is listed among Goa's registered kidney transplant centres. Recipient and donor suitability and Indian regulations apply."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with the treating department before discharge. You may need contact with the GMC team and coordinated follow-up with a physician in your home country."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Guruprasad Naik",
+      "role": "Chief Consultant, Cardiology"
+    },
+    {
+      "name": "Dr. Amar Prabhudessai",
+      "role": "Associate Professor, Cardiology"
+    },
+    {
+      "name": "Dr. Shirish Borkar",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Ponraj Sundaram",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. J. P. Tiwari",
+      "role": "Nephrology"
+    },
+    {
+      "name": "Dr. Madhumohan Prabhudessai",
+      "role": "Urology"
+    },
+    {
+      "name": "Dr. Deepa Karmali",
+      "role": "Medical Oncology"
+    },
+    {
+      "name": "Dr. Varun Pai Kakode",
+      "role": "Neurology"
+    }
+  ],
+  "estimate_note": "GMC publishes hospital charges and lists a registration fee of 250 rupees for foreign nationals. Treatment charges for non-resident and private-ward patients are obtained from the Medical Superintendent's office. Please confirm charges before you travel.",
+  "review_notes": [
+    "Bed count conflicts (1,500+ stated vs 1,411 as of May 2023), so omitted. No accreditations stated. Public hospital: international services not offered as a package.",
+    "Doc has no stated estimate timing; estimate_note uses published fee info only."
+  ]
+}

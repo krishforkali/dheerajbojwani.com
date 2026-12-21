@@ -1,0 +1,158 @@
+{
+  "slug": "jain-hospital-gurugram-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GURUGRAM/JAIN HOSPITAL, GURUGRAM",
+  "city": "Gurugram",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Jain Hospital Gurugram, photo 1"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Jain Hospital Gurugram, photo 2"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Jain Hospital Gurugram, photo 3"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Jain Hospital Gurugram, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhishek Jain",
+    "Dr. Anshita Jain",
+    "Dr. Astha Jain",
+    "Dr. Parveen Malik",
+    "Dr. R. K. Jain",
+    "Dr. Reena Jain"
+  ],
+  "name": "Jain Hospital Gurugram",
+  "short": "Jain Hospital",
+  "accreditations": [],
+  "specialities": [
+    "ortho",
+    "gi",
+    "cardiac",
+    "womens",
+    "eye",
+    "paeds"
+  ],
+  "tagline": "Orthopaedics | Laparoscopic Surgery | Multispeciality",
+  "lede": "A multispeciality hospital with facilities in Sector 14 and Sector 46, Gurugram. Jain Hospital Gurugram covers orthopaedics, laparoscopic surgery, gastroenterology, cardiology, women's health, paediatrics and eye care.",
+  "about": "Jain Hospital is a multispeciality hospital in Gurugram with facilities in Sector 14 and Sector 46. Its published services include orthopaedics, general medicine, general and laparoscopic surgery, gastroenterology, cardiology, paediatrics, obstetrics and gynaecology and ophthalmology. The Sector 46 facility is publicly described as a 35-bed hospital.",
+  "why": [
+    "Multispeciality care with facilities in Sector 14 and Sector 46, Gurugram.",
+    "Orthopaedic services covering fractures, joint replacement, ligament reconstruction and arthroscopy.",
+    "General and laparoscopic surgery for selected abdominal and gastrointestinal conditions.",
+    "Gastroenterology and cardiology services for evaluation and management.",
+    "Obstetrics, gynaecology and paediatric care under the same hospital name.",
+    "Gurugram location with access to Indira Gandhi International Airport in Delhi."
+  ],
+  "facts": [
+    "Send reports for a pre-travel review",
+    "Confirm visa documents with the hospital",
+    "Language support, request before arrival",
+    "Confirm accommodation help with the hospital",
+    "Agree follow-up with your specialist"
+  ],
+  "cards": [
+    "Send recent reports before travel so the right department can be identified.",
+    "Confirm airport transfer arrangements with the hospital before arrival.",
+    "Confirm the visa documentation process with the hospital.",
+    "Request language assistance before you arrive.",
+    "Confirm accommodation help with the hospital for you and your attendant.",
+    "Follow-up is agreed with your treating specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Ask Jain Hospital about pre-travel specialist consultation or record review. Sending recent reports can help identify the right department and show whether extra investigations are likely."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a preliminary written estimate based on your diagnosis and records. The final amount may change after examination, extra investigations, a change in plan, complications or a longer stay."
+    ],
+    [
+      "Does Jain Hospital help with medical visa documents?",
+      "Confirm the current medical visa documentation process directly with the hospital. Also check the applicable requirements through official Indian government sources, as rules can change."
+    ],
+    [
+      "Can Jain Hospital arrange airport pickup and accommodation?",
+      "Confirm the current airport transfer and accommodation help directly with the hospital. Indira Gandhi International Airport in Delhi is the main airport for patients travelling to Gurugram."
+    ],
+    [
+      "Are interpreters available?",
+      "Ask for language assistance before arrival. If the hospital cannot provide an interpreter, arrange help yourself so consent, medicine instructions and aftercare advice are clearly understood."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Do not assume it is. Jain Hospital provides laparoscopic surgery. If robotic surgery is recommended, confirm the exact procedure, system and surgeon with the hospital before you travel."
+    ],
+    [
+      "Does Jain Hospital provide cancer treatment beyond surgery?",
+      "Confirm the oncology services at your chosen Gurugram facility. Patients needing medical or radiation oncology, targeted therapy or immunotherapy may need referral to another oncology centre."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Discuss follow-up with your treating specialist before discharge. Take home a complete discharge summary, prescriptions, investigation reports, operative records and clear follow-up instructions."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Abhishek Jain",
+      "role": "Orthopaedics, Bone & Joint",
+      "note": "Consultant"
+    },
+    {
+      "name": "Dr. Parveen Malik",
+      "role": "General Medicine",
+      "note": "Senior Physician"
+    },
+    {
+      "name": "Dr. R. K. Jain",
+      "role": "Ophthalmology, Eye Surgeon",
+      "note": "30+ years after postgraduate qualification"
+    },
+    {
+      "name": "Dr. Reena Jain",
+      "role": "Obstetrics & Gynaecology",
+      "note": "28 years of experience"
+    },
+    {
+      "name": "Dr. Anshita Jain",
+      "role": "Paediatrics",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr. Astha Jain",
+      "role": "Gynaecology & Gynae Endoscopy",
+      "note": "Consultant"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document says to confirm international services, robotic surgery, cancer and transplant with hospital; wording kept cautious.",
+    "Only 6 specialities loosely supported (paeds used); no cancer, neuro or transplant programme stated."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "noble-hospitals-research-centre-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/NOBLE HOSPITALS & RESEARCH CENTRE, PUNE",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/01_exterior_main_building.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "../../Gallery Photos/Pune/Noble Hospitals & Research Centre, Hadapsar/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "../../Gallery Photos/Pune/Noble Hospitals & Research Centre, Hadapsar/1.webp",
+        "focus": 0.4,
+        "alt": "Noble Hospitals & Research Centre Pune, photo 1"
+      },
+      {
+        "file": "../../Gallery Photos/Pune/Noble Hospitals & Research Centre, Hadapsar/2.webp",
+        "focus": 0.4,
+        "alt": "Noble Hospitals & Research Centre Pune, photo 2"
+      },
+      {
+        "file": "infra/02_corridor.jpg",
+        "focus": 0.4,
+        "alt": "Noble Hospitals & Research Centre Pune, photo 3"
+      },
+      {
+        "file": "../../Gallery Photos/Pune/Noble Hospitals & Research Centre, Hadapsar/3.webp",
+        "focus": 0.4,
+        "alt": "Noble Hospitals & Research Centre Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Abhijit_Suryakant_Ranaware",
+    "Dr_Aniket_M_Patil",
+    "Dr_Avinash_Ignatius",
+    "Dr_Bhange_Shashikant",
+    "Dr_Dileep_Mane",
+    "Dr_Milind_Dadarao_Mane",
+    "Dr_Namrata_Bhandari",
+    "Dr_R_Chandrashekhar",
+    "Dr_Rakesh_Sudhir_Shinde",
+    "Dr_Reema_Y_Kashiva",
+    "Dr_Shashikant_Asabe",
+    "Dr_Suhas_Shantaram_Khaire",
+    "Dr_Suraj_Goyanka",
+    "Dr_Vikram_Satav",
+    "Dr_Vishal_Chaudhari",
+    "Dr_Vishal_Dagdusaheb_Pawar",
+    "Dr_Z_A_Khan"
+  ],
+  "name": "Noble Hospitals & Research Centre Pune",
+  "short": "Noble Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "kidney",
+    "neuro",
+    "ortho",
+    "cancer",
+    "cardiac",
+    "gi"
+  ],
+  "tagline": "Neurosciences | Nephrology | Orthopaedics",
+  "lede": "A multispeciality hospital in Hadapsar, Pune. Explore neurosciences, kidney and transplant care, orthopaedics, cancer and cardiac care at Noble Hospitals & Research Centre.",
+  "about": "Noble Hospitals & Research Centre is a multispeciality hospital in Hadapsar, Pune, Maharashtra. It offers cardiology, neurosciences, oncology, nephrology, urology, gastroenterology, orthopaedics, spine surgery and pulmonology, with intensive-care and emergency services. Patients can ask the team to review their records before travel and to plan treatment, estimate and follow-up.",
+  "why": [
+    "Multispeciality care in Hadapsar, Pune, with departments working together in one hospital.",
+    "Neurosciences led by Dr. R. Chandrashekhar for brain and spine disorders, including brain tumours.",
+    "Orthopaedic team with shoulder surgery, joint replacement and robotic joint replacement.",
+    "Kidney-transplant programme involving nephrology, urology and supporting specialists.",
+    "Intensive-care and emergency services, with an ICU team led by Dr. Z. A. Khan.",
+    "Dedicated programmes in cardiac sciences, gastro sciences, oncology and minimally invasive surgery."
+  ],
+  "facts": [
+    "Pre-travel record review; confirm with hospital",
+    "Visa documents to be confirmed with the hospital",
+    "Interpreter support to be requested before arrival",
+    "Stay near Hadapsar; confirm help with the hospital",
+    "Follow-up plan agreed with your doctor before discharge"
+  ],
+  "cards": [
+    "Send your reports for specialist review and a preliminary opinion before you travel.",
+    "Airport transfer and admission needs are agreed in advance with the team.",
+    "Medical and attendant visa documents are confirmed with the hospital.",
+    "Request an interpreter before arrival for consultations and consent talks.",
+    "Accommodation in and around Hadapsar suits patients and attendants.",
+    "A written follow-up plan and full records help your local doctor continue care."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Patients should ask the hospital and the relevant specialist for a record review before travel. This helps clarify the likely diagnosis, the proposed treatment and the investigations needed after arrival."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested from your available records. The final amount may change after examination, extra tests, complications, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Please confirm the hospital's current arrangements for medical visa documents and any supporting letters for the patient and attendant. Check current official visa rules before you travel."
+    ],
+    [
+      "Does Noble Hospitals arrange airport pickup and accommodation?",
+      "Please confirm the current airport transport and accommodation help with the hospital or its international patient coordinator before you travel. Accommodation in and around Hadapsar can be considered."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language assistance before arrival and confirm that your language can be arranged for consultations, consent discussions and discharge instructions."
+    ],
+    [
+      "Is robotic or minimally invasive surgery available?",
+      "The hospital offers laparoscopic and minimally invasive surgery, and the orthopaedic team includes robotic joint replacement. Suitability depends on your diagnosis, anatomy and the surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Noble Hospitals?",
+      "The hospital has a kidney-transplant programme involving nephrology and urology teams. Eligibility and donor-recipient suitability need detailed evaluation and must follow Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Agree the follow-up plan with your specialist before discharge. Take your records, prescriptions, reports and a written follow-up plan to share with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_R_Chandrashekhar",
+      "role": "Director, Neurosciences",
+      "note": "Brain and spine disorders, including brain tumours"
+    },
+    {
+      "name": "Dr_Vishal_Chaudhari",
+      "role": "HOD, Orthopaedics"
+    },
+    {
+      "name": "Dr_Avinash_Ignatius",
+      "role": "HOD, Nephrology"
+    },
+    {
+      "name": "Dr_Aniket_M_Patil",
+      "role": "Consultant, Robotic Joint Replacement"
+    },
+    {
+      "name": "Dr_Bhange_Shashikant",
+      "role": "HOD, Urology"
+    },
+    {
+      "name": "Dr_Suraj_Goyanka",
+      "role": "Consultant Haematologist",
+      "note": "9+ years of experience"
+    },
+    {
+      "name": "Dr_Z_A_Khan",
+      "role": "Director, ICU & Critical Care"
+    },
+    {
+      "name": "Dr_Dileep_Mane",
+      "role": "Chairman & Chief Consultant, Medicine"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Source document gives no bed count, accreditation, doctor experience (except one) or prices; none were added.",
+    "Document says hospital support for visa, airport pickup and accommodation should be confirmed with the hospital; wording kept cautious."
+  ]
+}

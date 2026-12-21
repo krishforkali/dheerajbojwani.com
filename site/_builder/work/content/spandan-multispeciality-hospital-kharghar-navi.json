@@ -1,0 +1,57 @@
+{
+  "name": "Spandan Hospital Kharghar Navi Mumbai",
+  "short": "Spandan Hospital",
+  "accreditations": [],
+  "specialities": ["cardiac", "ortho", "urology", "cancer", "womens", "spine"],
+  "tagline": "Cardiology | Urology | Orthopaedics",
+  "lede": "An integrated multispeciality hospital in Kharghar, Navi Mumbai, with 24×7 outpatient, inpatient and emergency services, an ICU and a well-equipped operation theatre at Spandan Multispeciality Hospital.",
+  "about": "Spandan Multispeciality Hospital is at Plot No. 127, behind Gram Vikas Bhavan, Sector 21, Kharghar, Navi Mumbai. It describes 24×7 services, an intensive care unit and a well-equipped operation theatre. Departments include cardiology, orthopaedics, urology, paediatrics, nephrology, neurology and cancer surgery. Overseas patients should confirm pre-travel support with the hospital.",
+  "why": [
+    "Integrated multispeciality hospital in Kharghar with 24×7 outpatient, inpatient and emergency services.",
+    "Intensive care unit and a well-equipped operation theatre for hospital-based treatment.",
+    "Cardiology services including angioplasty, valvuloplasty and pacemaker-related care.",
+    "Urology and uro-oncology, with a urosurgeon and uro-oncosurgeon on the team.",
+    "Orthopaedic services covering joints, spine, sports medicine and bones.",
+    "General and laparoscopic surgery, cancer surgery, paediatrics and obstetrics and gynaecology."
+  ],
+  "facts": [
+    "Records review: confirm with hospital before travel",
+    "Medical visa: confirm documents with hospital",
+    "Interpreter: request your language in advance",
+    "Stay: accommodation near Kharghar is practical",
+    "Follow-up plan agreed with your specialist"
+  ],
+  "cards": [
+    "Contact the relevant Spandan specialist to confirm they can review your records first.",
+    "Confirm airport and local transport arrangements with the hospital before arrival.",
+    "Confirm whether visa invitation or supporting documents can be provided for your case.",
+    "Request interpreter support before arrival and confirm availability.",
+    "Stay close to Kharghar for frequent visits, with lift access and space for a carer.",
+    "Keep discharge records and agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Navi Mumbai?", "Contact the hospital and the relevant specialist to confirm whether your records can be reviewed before travel. This helps most for cancer, urology, cardiac, orthopaedic, neurological and other complex cases."],
+    ["Can I get an approximate treatment cost in advance?", "Request a written, case-specific estimate based on your records. Ask about separate charges for implants, procedures, ICU care, medicines, investigations and rehabilitation. The final amount may change after examination."],
+    ["Does the hospital help with medical visa documents?", "Confirm directly whether visa invitation or supporting documents can be provided for your case. Also check current Indian visa requirements through the official channels before you travel."],
+    ["Is airport pickup and accommodation arranged?", "Confirm transport and accommodation arrangements with the hospital before arrival. For surgery, repeated consultations or rehabilitation, accommodation close to the Kharghar hospital may be more practical."],
+    ["Are interpreters available?", "Request interpreter support in your language before arrival and confirm availability. Clear communication matters for consent, medication instructions, treatment decisions and discharge counselling."],
+    ["Is minimally invasive surgery available?", "Yes. Spandan lists laparoscopic surgery among its treatment services and offers selected minimally invasive procedures. Suitability depends on your diagnosis, anatomy, previous treatment and your surgeon's recommendation."],
+    ["Can transplant patients be treated here?", "Organ transplantation is not identified as a major programme in the available information. Confirm whether your requirement can be managed at Spandan or whether referral to a dedicated transplant centre is needed."],
+    ["Can I continue follow-up after returning home?", "Agree a follow-up plan with your specialist before leaving India. Keep discharge summaries, prescriptions, reports and imaging so care can be coordinated with the hospital and your local physician."]
+  ],
+  "doctors": [
+    {"name": "Dr. Rahul Zalse", "role": "Urosurgeon & Uro-Oncosurgeon"},
+    {"name": "Dr. Sagar Tandel", "role": "Interventional Cardiologist"},
+    {"name": "Dr. Umesh Shelke", "role": "Orthopaedic Surgeon"},
+    {"name": "Dr. Shruti Ugran", "role": "Laparoscopic Gynaecologist"},
+    {"name": "Dr. Surekha Chaudhari", "role": "Infertility Specialist, Gynaecologist"},
+    {"name": "Dr. Sujay Bhirud", "role": "Paediatrician & Neonatologist"},
+    {"name": "Dr. Shreeja Nair", "role": "Chest Physician"},
+    {"name": "Dr. Sandeep Girkar", "role": "ENT Consultant"}
+  ],
+  "costs": null,
+  "review_notes": [
+    "Source says public information focuses on clinical services, not an international-patient programme; copy is phrased as 'confirm with hospital'. No accreditation, bed or OT numbers in source.",
+    "Transplant not a defining programme; cancer pathway beyond surgery needs confirming."
+  ]
+}

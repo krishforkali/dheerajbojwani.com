@@ -1,0 +1,177 @@
+{
+  "slug": "hcg-hospitals-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/HCG HOSPITALS, AHMEDABAD",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "HCG Hospitals Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "HCG Hospitals Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "HCG Hospitals Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "HCG Hospitals Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhishek Dudhatra",
+    "Dr. Bharat Prajapati",
+    "Dr. Biplab Mishra",
+    "Dr. Chirag Panchal",
+    "Dr. D.G. Vijay",
+    "Dr. Daxesh Patel",
+    "Dr. Devendra Parikh",
+    "Dr. Dushyant Mandlik",
+    "Dr. Hemang Bakshi",
+    "Dr. Jagdish Kothari",
+    "Dr. Kalpana Kothari",
+    "Dr. Kaumilkumar Patel",
+    "Dr. Kaustubh Patel",
+    "Dr. Kinjal Jani",
+    "Dr. Kshitij Domadia",
+    "Dr. Ruby Patel",
+    "Dr. Samir Batham",
+    "Dr. Shirish Alurkar",
+    "Dr. Steffi Alphonso"
+  ],
+  "name": "HCG Hospitals Ahmedabad",
+  "short": "HCG",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "robotic",
+    "gi",
+    "urology",
+    "ortho",
+    "neuro"
+  ],
+  "tagline": "Cancer Care | Robotic Surgery | BMT",
+  "lede": "HCG Hospitals Ahmedabad, at Mithakhali Six Road, Ellisbridge, offers surgical, medical and radiation oncology with robotic surgery and a dedicated international patient care team.",
+  "about": "HCG Hospitals, Ahmedabad is a multispeciality hospital at Mithakhali Six Road, Ellisbridge, Ahmedabad. Its cancer programme covers surgical, medical and radiation oncology, haemato-oncology, bone-marrow transplantation, nuclear medicine and radiology. A dedicated international patient care team supports you from enquiry through treatment and follow-up.",
+  "why": [
+    "Surgical, medical and radiation oncology with haematology, BMT and nuclear medicine.",
+    "Multidisciplinary model in which specialists develop personalised treatment plans.",
+    "HCG Aastha Cancer Centre has the da Vinci Xi robotic system for selected procedures.",
+    "Radiation technologies listed include TrueBeam and TomoTherapy.",
+    "Diagnostics include PET-CT, MRI with tomosynthesis, CT, digital mammography and endoscopy.",
+    "Selected patients may be evaluated for HIPEC and PIPAC."
+  ],
+  "facts": [
+    "Virtual consultation and estimate before travel",
+    "Medical visa help and invitation letters",
+    "Interpretation incl. Arabic, French and Bengali",
+    "Complimentary airport pickup; nearby stay advice",
+    "Video follow-up consultations"
+  ],
+  "cards": [
+    "Virtual consultation and specialist review before you travel.",
+    "Complimentary airport pickup and drop-off.",
+    "Visa assistance, invitation letters and FRRO guidance.",
+    "Interpretation including Arabic, French and Bengali.",
+    "Nearby accommodation recommended; currency exchange help.",
+    "Video follow-up with your treating doctor via the care team."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Ahmedabad?",
+      "Yes. HCG provides virtual consultations and pre-travel specialist review. The international patient team coordinates the consultation and helps decide whether further investigations or travel are needed."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Yes. HCG provides estimated treatment expenditure from your available medical information. The final amount may change after examination, extra investigations, complications or a change in plan."
+    ],
+    [
+      "Does HCG assist with medical visa documentation?",
+      "Yes. HCG provides medical visa assistance and invitation letters for eligible patients and attendants. The team also helps with related documentation and FRRO guidance where applicable."
+    ],
+    [
+      "Does HCG arrange airport pickup and accommodation?",
+      "Yes. HCG provides complimentary airport pickup and drop-off for international patients and can recommend nearby accommodation. The team can also help with local transport."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpretation can be arranged, including Arabic, French and Bengali. Request your language before arrival."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. HCG Ahmedabad has a da Vinci Xi programme. Suitability depends on your diagnosis, anatomy, disease stage and the surgeon's recommendation."
+    ],
+    [
+      "Can international patients receive BMT treatment at HCG?",
+      "HCG has a bone marrow transplantation programme with specialised haematology and BMT care. Eligibility needs detailed medical assessment and depends on your diagnosis and condition."
+    ],
+    [
+      "Can I follow up with HCG after returning to my home country?",
+      "Yes. International patients can continue follow-up through video consultations with their treating doctors. The care team helps coordinate appointments."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Jagdish Kothari",
+      "role": "GI Surgical Oncology & Robotic",
+      "note": "Robotic GI cancer surgery"
+    },
+    {
+      "name": "Dr. Kinjal Jani",
+      "role": "Radiation Oncology",
+      "note": "Director and Head of Radiation Oncology"
+    },
+    {
+      "name": "Dr. Devendra Parikh",
+      "role": "Thoracic & Oesophageal Oncology"
+    },
+    {
+      "name": "Dr. Daxesh Patel",
+      "role": "Head & Neck Oncology",
+      "note": "MS (ENT), MCh Head & Neck Surgery"
+    },
+    {
+      "name": "Dr. Shirish Alurkar",
+      "role": "Medical Oncology"
+    },
+    {
+      "name": "Dr. Abhishek Dudhatra",
+      "role": "Haematology & BMT",
+      "note": "DNB Haematology, BMT fellowship"
+    },
+    {
+      "name": "Dr. Kalpana Kothari",
+      "role": "Gynaecologic Oncology"
+    },
+    {
+      "name": "Dr. Hemang Bakshi",
+      "role": "Urology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Source text has no bed count and no accreditations, so none are stated.",
+    "Doctor experience years are garbled in the source, so no experience notes are used."
+  ]
+}

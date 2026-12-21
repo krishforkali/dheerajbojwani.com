@@ -1,0 +1,82 @@
+{
+  "name": "Mangal Prabhu Multispeciality Hospital Navi Mumbai",
+  "short": "Mangal Prabhu Hospital",
+  "accreditations": [],
+  "specialities": ["womens", "ortho", "cancer", "urology", "kidney", "ent"],
+  "tagline": "Maternity & Paediatrics | Orthopaedics | Cancer Care",
+  "lede": "A multispeciality hospital in Sanpada, Navi Mumbai. Explore maternity, paediatric, orthopaedic, cancer, urology and dialysis care at Mangal Prabhu Multispeciality Hospital Navi Mumbai.",
+  "about": "Mangal Prabhu Multispeciality Hospital is a multispeciality hospital in Sanpada, Navi Mumbai, Maharashtra. It lists maternity, NICU and PICU, orthopaedics, general surgery, urology, ENT, cancer care, dialysis and emergency and trauma services. Modular operating theatres, ICU, a 24x7 laboratory, digital X-ray and ECG support these services. International patients should confirm record review and travel support with the hospital.",
+  "why": [
+    "Multispeciality medical and surgical care within one hospital in Sanpada, Navi Mumbai.",
+    "Maternity and obstetric services, including support for high-risk pregnancies.",
+    "NICU and PICU support for newborns and children needing specialist monitoring.",
+    "Orthopaedics covers arthroscopy, joint replacement, spine surgery, trauma and fracture care.",
+    "Cancer care and chemotherapy, dialysis, urology and ENT are among the listed services.",
+    "Modular operating theatres, ICU, 24x7 laboratory, emergency and trauma care."
+  ],
+  "facts": [
+    "Confirm record review with the hospital before travel",
+    "Confirm visa documents with the hospital",
+    "Request interpreter support before arrival",
+    "Ask the hospital about accommodation near Sanpada",
+    "Agree a follow-up plan before you leave India"
+  ],
+  "cards": [
+    "Ask the hospital and specialist whether your records can be reviewed before travel.",
+    "Confirm airport or local transport arrangements with the hospital.",
+    "Confirm whether visa supporting documents can be provided for your case.",
+    "Request interpreter support for your language before you arrive.",
+    "Accommodation near Sanpada and Juinagar may suit frequent hospital visits.",
+    "Agree a follow-up plan with your treating specialist before leaving India."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Contact the hospital and the relevant specialist to confirm whether your records can be reviewed before travel. This is useful for cancer, orthopaedic surgery, kidney disease, complex surgery and maternity cases."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Request a written, case-specific estimate based on your records. The final amount may change after examination, extra investigations, complications, a longer stay or a change of plan. Ask what is included and excluded."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Confirm with the hospital whether invitation or supporting documents can be provided for your case. Also check the current Indian visa rules through official channels before you travel."
+    ],
+    [
+      "Does Mangal Prabhu arrange airport pickup and accommodation?",
+      "Confirm transport and accommodation with the hospital before arrival. Accommodation near Sanpada or Juinagar may be practical if you need surgery, dialysis, chemotherapy or repeated visits."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support for your language before arrival and confirm it is available. Clear communication matters for consent, medication instructions and discharge counselling."
+    ],
+    [
+      "Is minimally invasive surgery available?",
+      "The hospital lists general surgery and orthopaedic surgery, with arthroscopic and minimally invasive approaches for selected conditions. Suitability depends on your diagnosis, anatomy and surgeon's advice."
+    ],
+    [
+      "Does the hospital provide cancer treatment beyond surgery?",
+      "The hospital lists cancer care and chemotherapy. Confirm the exact oncology services for your diagnosis, including radiation therapy and pathology, or whether referral to a dedicated cancer centre is advisable."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree a follow-up plan with your specialist before leaving India. Keep discharge summaries, prescriptions, operative and pathology reports and imaging so care can continue with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Tushar Jadhav", "role": "Surgical Oncology", "note": "16 years of listed experience"},
+    {"name": "Dr. Sachin Kurukalikar", "role": "Orthopaedic Surgery", "note": "Hip and knee replacement, spine surgery"},
+    {"name": "Dr. Ashish Dhande", "role": "Urology", "note": "14 years of listed experience"},
+    {"name": "Dr. Amar Vilas Kulkarni", "role": "Nephrology", "note": "9 years of listed experience"},
+    {"name": "Dr. Anuja Tungenwar", "role": "Obstetrics & Gynaecology", "note": "22 years of listed experience"},
+    {"name": "Dr. Samir Kale", "role": "Neurosurgery", "note": "12 years of listed experience"},
+    {"name": "Dr. Rishi Bhargav", "role": "Cardiology", "note": "12 years of listed experience"},
+    {"name": "Dr. Amol Bobde", "role": "Paediatrics & Neonatology", "note": "11 years of listed experience"}
+  ],
+  "estimate_note": "Request the estimate in writing. It should state what is included and what may be extra, such as ICU days, implants, chemotherapy, dialysis sessions or a longer stay. The final amount can change after examination and investigations.",
+  "costs": null,
+  "review_notes": [
+    "Document does not state beds, accreditations, or any confirmed international-patient services; all support items are written as 'confirm with hospital'.",
+    "Doc says major transplantation is not a defining programme; no transplant claimed."
+  ]
+}

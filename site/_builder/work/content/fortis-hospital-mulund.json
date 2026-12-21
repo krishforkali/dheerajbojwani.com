@@ -1,0 +1,55 @@
+{
+  "name": "Fortis Hospital Mulund Mumbai",
+  "short": "Fortis Hospital Mulund",
+  "accreditations": ["jci", "nabh"],
+  "specialities": ["liver", "kidney", "cancer", "cardiac", "robotic", "neuro"],
+  "tagline": "Transplants | Cancer Care | Robotic Surgery",
+  "lede": "A 400-bed multi-speciality quaternary-care hospital at Mulund West, Mumbai. Fortis Hospital Mulund has dedicated transplant programmes and a 24x7 International Patient Unit.",
+  "about": "Fortis Hospital Mulund is a 400-bed multi-speciality quaternary-care hospital on Mulund-Goregaon Link Road, Mulund West, Mumbai. It lists 275+ specialists, 108 ICU beds, a da Vinci Xi robotic system and in-house kidney, liver, heart and bone-marrow transplant teams. A dedicated 24x7 International Patient Unit is the single point of contact for overseas patients.",
+  "why": [
+    "400 beds, 275+ specialists and 108 ICU beds across transplant, surgical and specialised units.",
+    "Programmes for kidney, liver, heart, bowel, pancreas and bone-marrow transplantation.",
+    "da Vinci Xi robotic system; the hospital reports 500+ robotic surgeries.",
+    "Elekta Versa HD linear accelerator supporting IMRT, IGRT, VMAT, SRS, SBRT and more.",
+    "3 Tesla MRI, two cath labs, a dedicated stroke unit and 24x7 dialysis.",
+    "24x7 International Patient Unit as a single point of contact; JCI and NABH listed by Fortis."
+  ],
+  "facts": [
+    "Second opinion and online doctor consultation",
+    "Visa and FRRO help; invitation letter once confirmed",
+    "Language interpreter support, requested in advance",
+    "Guest houses, serviced apartments and hotels",
+    "Teleconsultations, rehabilitation and follow-up"
+  ],
+  "cards": [
+    "Record review and second opinion before travel, plus online doctor consultation.",
+    "Airport pickup and drop through the International Patient Unit.",
+    "Medical visa and FRRO help, and an invitation letter once treatment is confirmed.",
+    "Language interpreters, requested before arrival.",
+    "Nearby guest houses, serviced apartments and hotels, to your budget.",
+    "Teleconsultations, rehabilitation and post-treatment follow-up."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. Fortis offers international-patient second-opinion services, and your medical information can be reviewed before you travel. This helps clarify the likely treatment pathway and specialist before you book flights."],
+    ["Can I get an approximate treatment cost in advance?", "Fortis can give treatment-related financial information based on the proposed plan and your records. The final amount can change after examination, extra investigations or a longer stay. Ask for a written estimate."],
+    ["Does the hospital help with medical visa documents?", "Yes. The international-patient services include visa and FRRO assistance. After treatment is confirmed, Fortis can provide a visa invitation letter for medical travel."],
+    ["Is airport pickup and accommodation arranged?", "Yes. Airport pickup and drop can be arranged. Accommodation for patients and attendants can include nearby guest houses, serviced apartments and hotels, depending on your needs and budget."],
+    ["Are interpreters available?", "Yes. Language-interpreter support is listed among the international-patient services. Request the language you need before you arrive, especially for consent discussions and postoperative instructions."],
+    ["Is robotic surgery available?", "Yes. The hospital has a robotic-surgery programme using the da Vinci Xi system for selected procedures, including urology and oncology. Suitability depends on your diagnosis, anatomy and your surgeon's advice."],
+    ["Can transplant patients be treated here?", "Yes. The hospital lists liver, kidney, heart, bowel, pancreas and bone-marrow transplant programmes with dedicated transplant ICUs. Eligibility and donor suitability need detailed evaluation and must follow Indian regulations."],
+    ["Can I continue follow-up after returning home?", "Yes. Fortis lists teleconsultations, rehabilitation and post-treatment follow-up among its international services. Agree the schedule and method with your treating specialist before you leave."]
+  ],
+  "doctors": [
+    {"name": "Dr. Aditya J. Nanavati", "role": "Director, Liver Transplant", "note": "Profile states 800+ liver transplants"},
+    {"name": "Dr. Atul Limaye", "role": "Director, Cardiology & TAVI Services"},
+    {"name": "Dr. Avanish Saklani", "role": "Director, Surgical Oncology"},
+    {"name": "Dr. Pankaj Maheshwari", "role": "Director, Urology"},
+    {"name": "Dr. Subhaprakash Sanyal", "role": "Director, Hemato-Oncology & BMT"},
+    {"name": "Dr. Jayesh Sardhara", "role": "Director, Neurosurgery"},
+    {"name": "Dr. Kaushal Malhan", "role": "Director, Orthopaedics"},
+    {"name": "Dr. Haresh Dodeja", "role": "Director, Nephrology"}
+  ],
+  "estimate_note": "Fortis can give treatment-related financial information based on your proposed plan and records. The hospital's international pages state that 100% payment is required before surgery, procedures or investigations. Please confirm the payment terms for your case before you travel.",
+  "costs": null,
+  "review_notes": ["Specialities include robotic, which is listed as a programme in the document.", "Document lists many more doctors than photos allow; some listed doctors (e.g. Dr. Vikram Raut, Dr. Charudatt Vaity) have photos but were not selected."]
+}

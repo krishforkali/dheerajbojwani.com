@@ -1,0 +1,55 @@
+{
+  "name": "Sri Ramachandra Medical Centre Chennai",
+  "short": "Sri Ramachandra Medical Centre",
+  "accreditations": ["jci", "nabh", "nabl"],
+  "specialities": ["cancer", "kidney", "liver", "cardiac", "neuro", "ortho"],
+  "tagline": "Cancer Care | Organ Transplant | Cardiac Care",
+  "lede": "An 800+ bed academic multispeciality medical centre in Porur, Chennai. Sri Ramachandra Medical Centre offers cancer, transplant, cardiac and neuro care with a dedicated international patient team.",
+  "about": "Sri Ramachandra Medical Centre (SRMC) is a large multispeciality academic medical centre in Porur, Chennai, affiliated with Sri Ramachandra Institute of Higher Education and Research. It lists 800+ beds, 150+ ICU beds and 24x7 emergency services. The International Patients Care & Services team supports you from airport arrival through treatment and discharge.",
+  "why": [
+    "800+ beds and 150+ dedicated ICU beds, with 40,000+ inpatients treated each year.",
+    "Accredited by JCI, NABH, NABL and AABB, according to the hospital's own information.",
+    "Surgical, medical, radiation and paediatric oncology, with a Multispecialty Tumor Board.",
+    "Transplants include kidney (since 1995) and liver (since 2015), plus stem-cell transplant services.",
+    "128-slice CT, 3T MRI and PET-CT in a Centre of Excellence in Radiology and Imaging Sciences.",
+    "Cardiovascular and thoracic surgery centre reports more than 13,000 open-heart surgeries."
+  ],
+  "facts": [
+    "Free medical opinion and estimate from your reports",
+    "Letter of Invitation for visa planning",
+    "English, Arabic, Bengali and others on request",
+    "Deluxe and suite rooms with a companion bed",
+    "Follow-up agreed with your team before you leave"
+  ],
+  "cards": [
+    "Complimentary medical opinion and treatment estimate after review of your reports.",
+    "Support from airport pickup through hospital discharge.",
+    "Letter of Invitation for treatment and help with immigration formalities.",
+    "Translators for English, Arabic, Bengali and other languages on request.",
+    "Deluxe and suite rooms with a companion bed, plus support for outside stays.",
+    "Follow-up plan agreed before departure, with discharge records for your local doctor."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Chennai?", "Yes. The International Patients Care & Services team receives your reports before arrival. The appropriate senior consultant reviews them and a medical opinion and treatment estimate follow. The plan can change after examination in Chennai."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. SRMC states it provides treatment estimation based on the records you send. The final amount can change after examination, extra investigations or a change in the treatment plan."],
+    ["Does SRMC help with medical visa documents?", "Yes. The team can prepare a Letter of Invitation for treatment to support visa planning. It also assists with immigration and police-reporting formalities where needed. Check current Indian visa rules for your nationality."],
+    ["Is airport pickup and accommodation arranged?", "The team supports your journey from airport pickup through discharge. In-hospital rooms are air-conditioned deluxe and suite rooms with a companion bed. Confirm your own transfer and stay arrangements before you travel."],
+    ["Are interpreters available?", "Yes. SRMC translators support English, Arabic, Bengali and other languages on request. Tell the team which language you need before you arrive."],
+    ["What diagnostic technology does SRMC have?", "The Centre of Excellence in Radiology and Imaging Sciences includes a 128-slice CT, 3T MRI, additional 1.5T MRI systems and advanced PET-CT. Some tests may be repeated after you arrive."],
+    ["Can transplant patients be treated at SRMC?", "SRMC lists kidney and liver transplantation among its programmes, with dedicated liver intensive-care facilities. Eligibility depends on detailed medical, donor and recipient assessment and Indian regulatory requirements."],
+    ["Can I continue follow-up after returning home?", "Agree follow-up arrangements with your treating team before you leave. Take discharge summaries, prescriptions, reports and a clear follow-up plan so SRMC and your local physician can stay in touch."]
+  ],
+  "doctors": [
+    {"name": "Dr_Ramesh_S", "role": "Cardiac Care Center", "note": "20 years of experience"},
+    {"name": "Dr_Periyasamy_T", "role": "Cardiovascular & Thoracic Surgery"},
+    {"name": "Dr_Jagadesh_Chandra_Bose_S", "role": "Surgical Oncology"},
+    {"name": "Dr_Shanthi_Vijayaraghavan", "role": "Hepatology"},
+    {"name": "Dr_Naveen_Ravel", "role": "Medical Oncology"},
+    {"name": "Dr_Manikantan_S", "role": "Nephrology"},
+    {"name": "Dr_Visvanathan_K", "role": "Neurosurgery"},
+    {"name": "Dr_Sriram_K", "role": "Professor, Urology", "note": "25 years of experience"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["No prices in the document."]
+}

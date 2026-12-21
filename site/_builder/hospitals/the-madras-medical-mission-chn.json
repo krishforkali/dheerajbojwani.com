@@ -1,0 +1,167 @@
+{
+  "slug": "the-madras-medical-mission-chennai-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Chennai/THE MADRAS MEDICAL MISSION, CHENNAI",
+  "city": "Chennai",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Facade.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Patient_Room.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/International_Patients_Ward_Corridor.jpg",
+        "focus": 0.4,
+        "alt": "The Madras Medical Mission Chennai, photo 1"
+      },
+      {
+        "file": "infra/Patient_Waiting_Corridor.jpg",
+        "focus": 0.4,
+        "alt": "The Madras Medical Mission Chennai, photo 2"
+      },
+      {
+        "file": "infra/Waiting_Lounge.jpg",
+        "focus": 0.4,
+        "alt": "The Madras Medical Mission Chennai, photo 3"
+      },
+      {
+        "file": "infra/Patient_Room.jpg",
+        "focus": 0.4,
+        "alt": "The Madras Medical Mission Chennai, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Anindya_Ghosh",
+    "Dr_C_Arumugam",
+    "Dr_J_Ezhilan",
+    "Dr_Jacob_Jamesraj",
+    "Dr_K_Latchumana_Dhas",
+    "Dr_Mullasari_Ajit_Sankardas",
+    "Dr_Rajan_S",
+    "Dr_Ravi_Agarwal",
+    "Dr_Sivakumar_K",
+    "Dr_Sreeja_Pavithran",
+    "Dr_V_M_Kurian",
+    "Dr_Vijayanand_P",
+    "Dr_Vijit_Koshy_Cherian"
+  ],
+  "name": "The Madras Medical Mission Chennai",
+  "short": "Madras Medical Mission",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "kidney",
+    "liver",
+    "gi",
+    "cancer",
+    "neuro"
+  ],
+  "tagline": "Cardiac Care | Heart Transplant | Organ Transplant",
+  "lede": "A tertiary-care multispeciality hospital in Mogappair, Chennai, established in 1982. The Madras Medical Mission is known for cardiac surgery, transplantation and paediatric heart care.",
+  "about": "The Madras Medical Mission (MMM) is a tertiary-care multispeciality hospital in Mogappair, Chennai, established in 1982. It has 7 dedicated cardiac operation theatres, 4 cardiac cath labs and 132 intensive-care beds. The international patient service helps with appointments, visas, airport pickup, accommodation and interpreters.",
+  "why": [
+    "Over 40 years of service, with 60,000+ cardiac surgeries and 135,000+ cardiac interventions.",
+    "7 cardiac operation theatres and 4 advanced cath labs; adult cath labs do 6,000+ procedures a year.",
+    "Heart and lung transplant programme, and kidney, liver, pancreas and small-bowel transplantation.",
+    "Paediatric cardiac surgery programme performs about 350 to 400 corrective surgeries a year.",
+    "132 intensive-care beds, plus a 16-bed CCU and a 36-bed cardiac ICU.",
+    "128-slice CT, cardiac CT and CT angiography in the radiology department."
+  ],
+  "facts": [
+    "Pre-arrival consultation and treatment planning",
+    "Immigration formalities and visa support",
+    "Professional interpreters",
+    "Relatives' accommodation and airport pickup",
+    "Follow-up consultations scheduled before discharge"
+  ],
+  "cards": [
+    "Pre-arrival medical consultation and treatment planning from your records.",
+    "Airport pickup, local transport and help with air tickets.",
+    "Help with immigration formalities and visa support.",
+    "Professional interpreters; request your language in advance.",
+    "Short or long-term accommodation for relatives, to suit your budget.",
+    "Follow-up consultations can be scheduled before you are discharged."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Chennai?",
+      "Yes. The international patient service includes pre-arrival medical consultation, treatment planning and specialist appointment coordination. This helps before you book flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. MMM states a cost estimate can be provided before elective or planned procedures. The final amount can change with actual services, investigations, clinical decisions and length of stay."
+    ],
+    [
+      "Does MMM help with medical visa documents?",
+      "Yes. The international patient service assists with immigration formalities and visa support, as well as other travel arrangements. Check current visa rules for your nationality before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. MMM states it can coordinate airport pickups and local transport, and help with short or long-term accommodation for relatives according to preference and budget."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Professional interpreter support is part of the international patient service. Tell the team which language you need before you arrive."
+    ],
+    [
+      "What cardiac programmes does MMM offer?",
+      "The Institute of Cardio Vascular Diseases covers adult and paediatric cardiology, structural heart disease, electrophysiology and cardiac surgery, including CABG, valve surgery and congenital heart surgery."
+    ],
+    [
+      "Can transplant patients be treated at MMM?",
+      "Yes. MMM describes kidney, liver, pancreas and small-bowel transplantation, and heart and lung transplantation. Eligibility needs detailed donor and recipient evaluation under Indian requirements."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with your treating team before discharge. MMM states follow-up consultations can be scheduled before discharge and you receive information for continuity of care."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Mullasari_Ajit_Sankardas",
+      "role": "Chairman, Cardiology"
+    },
+    {
+      "name": "Dr_Rajan_S",
+      "role": "Chairman, Cardiac Surgery"
+    },
+    {
+      "name": "Dr_V_M_Kurian",
+      "role": "Director, Cardiac Surgery"
+    },
+    {
+      "name": "Dr_Vijit_Koshy_Cherian",
+      "role": "Director, Heart Transplant"
+    },
+    {
+      "name": "Dr_Jacob_Jamesraj",
+      "role": "Director, Off-Pump Cardiac Surgery"
+    },
+    {
+      "name": "Dr_K_Latchumana_Dhas",
+      "role": "Director, Catheterization Laboratory"
+    },
+    {
+      "name": "Dr_Sivakumar_K",
+      "role": "Director, Paediatric Cardiology"
+    },
+    {
+      "name": "Dr_Ravi_Agarwal",
+      "role": "Director, Paediatric Cardiac Surgery"
+    }
+  ],
+  "estimate_note": "MMM states that advance payment is welcome but not mandatory, and that the full estimated amount is payable at admission. Request a written estimate and confirm what is and is not included before you travel.",
+  "review_notes": [
+    "Document gives no accreditation, so none shown.",
+    "All photographed doctors are cardiac or related; non-cardiac specialists are not named in the document."
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "star-multi-speciality-hospitals-financial-district-hyderabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Haidrabaad/STAR MULTI-SPECIALITY HOSPITALS, FINANCIAL DISTRICT, HYDERABAD",
+  "city": "Hyderabad",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/01_exterior_building_entrance.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/03_entrance_lobby.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/04_reception_corridor.jpg",
+        "focus": 0.4,
+        "alt": "Star Hospitals Financial District Hyderabad, photo 1"
+      },
+      {
+        "file": "infra/05_ward.jpg",
+        "focus": 0.4,
+        "alt": "Star Hospitals Financial District Hyderabad, photo 2"
+      },
+      {
+        "file": "infra/06_patient_room.jpg",
+        "focus": 0.4,
+        "alt": "Star Hospitals Financial District Hyderabad, photo 3"
+      },
+      {
+        "file": "infra/07_patient_room_2.jpg",
+        "focus": 0.4,
+        "alt": "Star Hospitals Financial District Hyderabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_B_Santosh_Kumar",
+    "Dr_Dandu_Satya_Bhaskara_Raju",
+    "Dr_G_Jyothsna",
+    "Dr_Gopichand_Mannam",
+    "Dr_Hariram_Vuppaladadhiam",
+    "Dr_M_Rajgopal_Acharya",
+    "Dr_Nagaraju_Pujari",
+    "Dr_Praveen_Mereddy",
+    "Dr_Rahul_Katta_Ramanjaneya",
+    "Dr_Ramesh_Gudapati",
+    "Dr_S_Raghuram_Reddy",
+    "Dr_Sainath_Bhethanabhotla",
+    "Dr_Shashi_Kanth_G",
+    "Dr_Singam_Bhargava_Reddy",
+    "Dr_Sreekanth_Yerram",
+    "Dr_Srinivasa_Reddy_G",
+    "Dr_Veda_Prakash_G",
+    "Dr_Vipin_Goel",
+    "Dr_Y_Rami_Reddy"
+  ],
+  "name": "Star Hospitals Financial District Hyderabad",
+  "short": "Star Hospitals",
+  "accreditations": [
+    "nabh"
+  ],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "liver",
+    "gi",
+    "ortho",
+    "kidney"
+  ],
+  "tagline": "Liver Transplant | Oncology | Cardiac Care",
+  "lede": "Star Multi-Speciality Hospitals at Nanakramguda, Financial District is a NABH-accredited private hospital in Hyderabad with 300 sanctioned beds and care for international patients.",
+  "about": "Star Multi-Speciality Hospitals is a private multispeciality hospital at Survey No. 74, Nanakramguda, Financial District, Hyderabad. It is NABH accredited, with 300 sanctioned beds in its published accreditation scope. It offers cardiac, GI, liver, transplant, cancer, orthopaedic and neuro care, with PET imaging, 3D mammography and a TrueBeam STx linear accelerator.",
+  "why": [
+    "NABH-accredited facility; published accreditation scope lists 300 sanctioned beds.",
+    "Liver transplantation and HPB surgery, with dedicated liver intensive care for seriously ill patients.",
+    "Oncology brings together surgical, medical and radiation oncology and haematology with BMT.",
+    "TrueBeam STx linear accelerator is listed for radiation treatment.",
+    "PET imaging, AI-integrated MRI, 3D mammography and FibroScan are listed diagnostics.",
+    "Selected robotic and minimally invasive procedures in urology, GI, oncology and orthopaedics."
+  ],
+  "facts": [
+    "Record review and specialist opinion before travel",
+    "Visa help to be confirmed with the hospital",
+    "Interpreter support, requested in advance",
+    "Stays around Financial District and Gachibowli",
+    "Follow-up agreed with your treating specialist"
+  ],
+  "cards": [
+    "Specialists review your records; a preliminary estimate can be prepared.",
+    "Airport transfer to be confirmed in writing with the hospital.",
+    "Ask the coordination team which visa help is available for your case.",
+    "Language support, requested before you arrive.",
+    "Accommodation guidance around Financial District and Gachibowli.",
+    "Follow-up discussed with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. You can submit your medical records for preliminary specialist review and treatment planning. This is useful before booking flights for complex cancer, transplant, cardiac, gastrointestinal, orthopaedic or neurological treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can generally be prepared from your records and proposed treatment. The final amount can change after examination, new investigations, a change in plan, complications or a longer hospital stay."
+    ],
+    [
+      "Does Star Hospitals help with medical visa documents?",
+      "Please contact the international patient coordination team to confirm the visa help available for your case. Check the current Indian visa rules for yourself and your attendant before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "You can discuss airport transfer and accommodation with the coordination team before arrival. Ask for the services and arrangements to be confirmed in writing for your treatment plan and length of stay."
+    ],
+    [
+      "Are interpreters available?",
+      "Please request language assistance in advance if you or your attendant do not understand English, Hindi or the language the treating team uses. This matters for consent, medicine instructions and discharge advice."
+    ],
+    [
+      "What radiation treatment technology is listed?",
+      "The hospital's radiation oncology programme lists a TrueBeam STx linear accelerator for selected radiation treatment pathways. Whether it suits you depends on your cancer type, stage and treatment aim."
+    ],
+    [
+      "Can transplant patients be treated at Star Hospitals?",
+      "Star Hospitals offers liver transplantation and renal transplantation, supported by hepatology, nephrology, surgical and critical-care teams. Eligibility and donor and recipient suitability need detailed evaluation under Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Discuss follow-up with your treating specialist before discharge. Take your discharge summary, prescriptions, operative and pathology reports, imaging and instructions so your local doctor can stay in touch with Hyderabad."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Ramesh_Gudapati",
+      "role": "Interventional Cardiology",
+      "note": "Senior Consultant & HOD"
+    },
+    {
+      "name": "Dr_M_Rajgopal_Acharya",
+      "role": "HPB & Liver Transplant Surgery",
+      "note": "14 years of listed experience"
+    },
+    {
+      "name": "Dr_Vipin_Goel",
+      "role": "Surgical Oncology",
+      "note": "Senior Consultant & Head"
+    },
+    {
+      "name": "Dr_Sainath_Bhethanabhotla",
+      "role": "Medical Oncology",
+      "note": "Senior Consultant & Head"
+    },
+    {
+      "name": "Dr_Gopichand_Mannam",
+      "role": "Cardiothoracic Surgery",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Shashi_Kanth_G",
+      "role": "Orthopaedics & Joint Replacement",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Y_Rami_Reddy",
+      "role": "Gastroenterology",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Singam_Bhargava_Reddy",
+      "role": "Urology & Robotic Surgery",
+      "note": "Senior Consultant"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Source gives 300 sanctioned beds only as the NABH accreditation scope. International services (visa, pickup) are described as to be confirmed with the hospital.",
+    "Source says to reconfirm each doctor is currently consulting at Nanakramguda."
+  ]
+}

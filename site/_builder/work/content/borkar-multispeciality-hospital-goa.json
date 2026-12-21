@@ -1,0 +1,82 @@
+{
+  "name": "Borkar Multispeciality Hospital Goa",
+  "short": "Borkar Hospital",
+  "accreditations": [],
+  "specialities": ["urology", "kidney", "ortho", "gynae", "gi", "ent"],
+  "tagline": "Laparoscopic Surgery | Urology | Nephrology",
+  "lede": "Borkar Multispeciality Hospital is a private hospital on Abade Faria Road, Margao, South Goa. It offers surgical, urology, nephrology, orthopaedic and women's health care, with 24-hour emergency services.",
+  "about": "Borkar Multispeciality Hospital is a private multispeciality hospital on Abade Faria Road, near Damodar Sal, Margao, Goa. It covers general and laparoscopic surgery, gynaecology, urology, nephrology with dialysis, orthopaedics, ENT, ophthalmology and paediatrics. International patients should confirm services such as visa help and airport pickup with the hospital before travel.",
+  "why": [
+    "Private multispeciality hospital on Abade Faria Road, Margao, South Goa.",
+    "General and laparoscopic surgery, with GI surgery specialists listed.",
+    "Urology team with laparoscopic urology and laser stone treatment listed.",
+    "Nephrology specialists and dialysis services are listed.",
+    "Orthopaedic services include knee and hip replacement and trauma surgery.",
+    "24-hour emergency services, laboratory, diagnostics and pharmacy."
+  ],
+  "facts": [
+    "Ask the hospital about pre-travel report review",
+    "Confirm visa documentation with the hospital",
+    "Request interpreter help in advance",
+    "Confirm accommodation help with the hospital",
+    "Agree follow-up plan before discharge"
+  ],
+  "cards": [
+    "Ask whether your records can be reviewed before travel for a preliminary opinion.",
+    "Confirm airport transport directly; it should not be assumed.",
+    "Confirm visa invitation and attendant documentation with the hospital.",
+    "Request interpreter support in advance and confirm your language.",
+    "Margao and nearby South Goa areas can reduce travel time to the hospital.",
+    "Agree a follow-up plan with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Ask the hospital or the proposed specialist whether your records can be reviewed before travel. This is useful for patients considering surgery or complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm directly with Borkar Multispeciality Hospital whether a visa invitation or supporting documents can be provided for the patient and attendant."
+    ],
+    [
+      "Does Borkar Hospital arrange airport pickup and accommodation?",
+      "Confirm airport transport and accommodation help before you travel. These should not be assumed unless the hospital confirms them."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support in advance and confirm whether your language can be accommodated. Consent discussions and aftercare advice should be clearly understood."
+    ],
+    [
+      "Is laparoscopic or minimally invasive surgery available?",
+      "Yes. The hospital provides laparoscopic surgery and has specialists with minimally invasive experience. Suitability depends on your diagnosis, anatomy and the surgeon's advice."
+    ],
+    [
+      "Can kidney or transplant patients be treated here?",
+      "The hospital provides nephrology and dialysis services. For transplantation, confirm that a transplant programme and team are currently available before you travel."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree a follow-up plan with your treating specialist before discharge. Where suitable, follow-up can be coordinated with your local doctor after you return home."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Neeraj Atmaram Borkar", "role": "Medical Director, Obs & Gynae", "note": "Laparoscopic surgery and fertility care"},
+    {"name": "Dr. Gautam Kamat", "role": "General & Laparoscopic Surgeon", "note": "More than 15 years of experience"},
+    {"name": "Dr. Sharmad Kudchadkar", "role": "Urologist", "note": "Laparoscopic urology and stone laser treatment"},
+    {"name": "Dr. Sindhu Mallik Arjun", "role": "Consultant Nephrologist"},
+    {"name": "Dr. Amol Narkhede", "role": "Orthopaedic Surgeon", "note": "Knee and hip replacement, trauma surgery"},
+    {"name": "Dr. Sanyam Santosh Falari", "role": "GI Surgeon"},
+    {"name": "Dr. Raghuram Bhat", "role": "Nephrologist"},
+    {"name": "Dr. Venkatesh Vassanta Molio", "role": "Internal Medicine", "note": "About 30 years in practice"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "No accreditations, bed count or international-desk services are stated; the document says to confirm these with the hospital.",
+    "Photo-backed doctors not shown (all have roles in doc): Madhuja Sawaikar, Sunny Kamath, Ketan Naik, Ranjit Souza, Prasad Hegde, Rajesh Kambli, Ravina Borkar."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "MGM New Bombay Hospital Vashi Navi Mumbai",
+  "short": "MGM New Bombay Hospital",
+  "accreditations": ["jci", "nabh"],
+  "specialities": ["cancer", "cardiac", "kidney", "spine", "neuro", "robotic"],
+  "tagline": "Cancer Care | Cardiac Sciences | Kidney Transplant",
+  "lede": "A multispecialty tertiary-care hospital in Vashi, Navi Mumbai with 35+ specialities and 100+ doctors. Explore cancer, cardiac, kidney, spine and neurosciences care at MGM New Bombay Hospital Vashi.",
+  "about": "MGM New Bombay Hospital is a multispecialty tertiary-care hospital at Plot No. 35, Sector 3, Vashi, Navi Mumbai. It lists 35+ specialities and super-specialities and 100+ qualified doctors, with a PET/CT, radiation oncology, cath lab, dialysis and a 24x7 emergency and trauma centre. A dedicated international-patient service assists from pre-travel review to follow-up.",
+  "why": [
+    "35+ specialities and super-specialities with 100+ qualified doctors.",
+    "JCI and NABH accreditation highlighted on the hospital's website.",
+    "Cancer care with a tumour board, Siemens PET-CT and Varian radiotherapy.",
+    "Kidney transplant programme with live-donor and cadaveric transplantation.",
+    "Da Vinci robotic system for selected gynaecological, urological, thoracic and GI procedures.",
+    "24x7 emergency and trauma centre and a 36-bed critical-care unit."
+  ],
+  "facts": [
+    "Tele or video consultation before you travel",
+    "Visa and travel arrangements facilitated",
+    "Request language support before arrival",
+    "Hotel booking and caregiver-stay rooms",
+    "Telemedicine follow-up after you return home"
+  ],
+  "cards": [
+    "Medical history analysed by the hospital team, with tele or video consultation.",
+    "Airport pickup and drop, plus local transport assistance.",
+    "The international team facilitates visa and travel arrangements.",
+    "Tell the International Patient Care team your language needs before arrival.",
+    "Hotel booking near the hospital and suites with caregiver stay facilities.",
+    "Follow-up with your doctors through telemedicine after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Yes. The international-patient team analyses your medical history and advises on treatment plans and alternatives. Tele-consultation and video consultation with treating doctors are available before you travel."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "The pathway includes pre-departure evaluation and treatment planning. Request a written estimate from your records. The final amount may change after examination, extra investigations, complications or a longer stay."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. The international-patient service states that it facilitates visa and travel arrangements. Still check the latest Indian medical-visa and attendant requirements before you travel."
+    ],
+    [
+      "Does MGM New Bombay Hospital arrange airport pickup and accommodation?",
+      "Yes. After travel dates are confirmed, the international team can organise local transport and accommodation or hotel booking. It also provides pickup and drop at the international airport."
+    ],
+    [
+      "Are interpreters available?",
+      "Tell the International Patient Care team your language needs before arrival so communication support can be considered. Consent, medication and counselling should be clearly understood by you and your attendant."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. The surgical-oncology programme lists a Da Vinci system for selected gynaecological, urological, thoracic and gastrointestinal operations. Suitability depends on your diagnosis and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at MGM New Bombay Hospital?",
+      "The nephrology department runs a kidney-transplant programme covering live-donor and cadaveric transplantation, evaluation and lifelong follow-up. Eligibility needs detailed medical, compatibility and regulatory evaluation in India."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. The service states you can connect with your doctors through telemedicine after returning home. Agree the exact follow-up schedule and method with your treating team before departure."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Nikhil Patil", "role": "Interventional Cardiology", "note": "15+ years of listed experience"},
+    {"name": "Dr. Vikas Bachelal Gupta", "role": "Surgical Oncology"},
+    {"name": "Dr. Nilesh Madhukar Lokeshwar", "role": "Medical Oncology"},
+    {"name": "Dr. Rahul Vishwasrao Kadam", "role": "Orthopaedics & Joint Replacement"},
+    {"name": "Dr. Pravin Pandurang Padalkar", "role": "Orthopaedics - Spine Surgery", "note": "Minimally invasive and revision spine surgery"},
+    {"name": "Dr. V. K. Subramaniyam", "role": "Urology"},
+    {"name": "Dr. Vikas Sakharam Bharati", "role": "Nephrology"},
+    {"name": "Dr. Bijin Krishna Acharya", "role": "Neurosurgery"}
+  ],
+  "estimate_note": "Request the estimate in writing and ask how long the quote stays valid. For cancer, ask for surgery to be priced separately from chemotherapy or radiation. For transplant, ask about donor and recipient evaluation, admission and medicines separately.",
+  "costs": null,
+  "review_notes": [
+    "Bed count conflicts in the document (400 and 420 in different records), so no bed number is used.",
+    "Document also mentions AACI accreditation, which is not in the allowed list; only JCI and NABH included. Document says tele/video consult, airport pickup and visa help are stated by the hospital."
+  ]
+}

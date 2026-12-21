@@ -1,0 +1,176 @@
+{
+  "slug": "healthway-hospital-old-goa-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GOA/HEALTHWAY HOSPITAL, OLD GOA",
+  "city": "Goa",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/3433.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Healthway Hospital Old Goa, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "Healthway Hospital Old Goa, photo 2"
+      },
+      {
+        "file": "infra/unnamed.webp",
+        "focus": 0.4,
+        "alt": "Healthway Hospital Old Goa, photo 3"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Healthway Hospital Old Goa, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Ajeya Nilkanth Mundhekar",
+    "Dr. Amit Kalangutkar",
+    "Dr. Farook Sayed",
+    "Dr. Gajanan Panandikar",
+    "Dr. Harish Peshwe",
+    "Dr. Madhumohan R. Prabhudesai",
+    "Dr. Mahendra S. Kudchadkar",
+    "Dr. Nikhil Niranjan Sontakke",
+    "Dr. Nilesh B. Talwadker",
+    "Dr. Pankaj Naik",
+    "Dr. Pawan P. Rane",
+    "Dr. Sambprassad Nadkarni",
+    "Dr. Sanat Bhatkar",
+    "Dr. Sanjay Altekar",
+    "Dr. Shital Shashikant Lengade",
+    "Dr. Sindhu Mallik Arjun",
+    "Dr. Vishal Atmaram Dubhashi",
+    "Dr. Vishal Vishnu Sawant"
+  ],
+  "name": "Healthway Hospital Old Goa",
+  "short": "Healthway Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "neuro",
+    "gi",
+    "kidney",
+    "ortho",
+    "urology"
+  ],
+  "tagline": "Cardiac Care | Neuro & GI | Kidney Care",
+  "lede": "A private tertiary-care and super-speciality hospital in Ella, Old Goa. Healthway Hospital Old Goa offers cardiac, neuro, gastro, kidney, orthopaedic and urology care, with an international patient pathway.",
+  "about": "Healthway Hospital Super Speciality Unit is a private tertiary-care hospital at Ella Village, Kadamba Plateau, Tiswadi Taluka, Old Goa. It has a 7-theatre operating complex, a cardiac catheterisation laboratory, 24x7 emergency care and CT, MRI, ultrasound, Doppler and mammography. The international patient team reviews your queries before you travel and assists with estimates, visa invitation letters and accommodation.",
+  "why": [
+    "Private tertiary-care and super-speciality hospital with multiple specialities under one roof.",
+    "7-theatre operating complex with emergency and critical-care services.",
+    "Cardiac catheterisation laboratory and 24x7 interventional cardiac services.",
+    "CT, MRI, ultrasound, Doppler and mammography on site.",
+    "Interventional neurology services listed, including mechanical thrombectomy and carotid stenting.",
+    "Nephrology and kidney-transplant services through its nephrology and urology teams."
+  ],
+  "facts": [
+    "Pre-travel review of your medical queries",
+    "Invitation-letter help for patient and attendant",
+    "Request language help before you arrive",
+    "Twin-sharing and deluxe stay options",
+    "Agreed with your specialist before discharge"
+  ],
+  "cards": [
+    "Specialists review your medical queries before you travel.",
+    "Confirm airport pickup availability with the team before arrival.",
+    "Medical-visa invitation letter help for patient and attendant.",
+    "Request the language help you need before you arrive.",
+    "Accommodation options including twin-sharing and deluxe categories.",
+    "Follow-up plan agreed with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Yes. Healthway has an international patient pathway where medical queries are submitted for specialist review before travel. This helps clarify the right department and treatment pathway before you book flights."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The hospital states it can give an approximate cost estimate and expected length of stay from your medical information. The final amount may change after examination, extra tests, complications or a change in plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Healthway states it can assist with a medical-visa invitation letter for the patient and attendant where applicable. Please check current Indian visa requirements before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The hospital assists with accommodation for international patients, with twin-sharing and deluxe options. Please confirm whether airport pickup is available for your arrival, and any charges, before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Please request language assistance before you arrive and confirm what the hospital can arrange for your language. Consent, medicine and aftercare instructions should be clear to both patient and attendant."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Please confirm robotic surgery with the relevant specialist. Healthway provides general and laparoscopic surgery, and the right approach depends on your diagnosis, anatomy and the surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated at Healthway Hospital?",
+      "The hospital provides kidney-transplant services through its nephrology and urology teams. Suitability of donor and recipient needs detailed medical, compatibility and regulatory evaluation in India."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your treating specialist before discharge. Take your discharge summary, prescriptions, operative and pathology reports and imaging home, and share them with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Ajeya Nilkanth Mundhekar",
+      "role": "Interventional Cardiology",
+      "note": "Coronary angiography and angioplasty"
+    },
+    {
+      "name": "Dr. Sanat Bhatkar",
+      "role": "Interventional Neurology & Stroke",
+      "note": "Stroke and acute neurological emergencies"
+    },
+    {
+      "name": "Dr. Harish Peshwe",
+      "role": "Gastroenterology & Hepatology"
+    },
+    {
+      "name": "Dr. Madhumohan R. Prabhudesai",
+      "role": "Urology & Kidney Transplant Surgery"
+    },
+    {
+      "name": "Dr. Shital Shashikant Lengade",
+      "role": "Nephrology & Transplant Medicine"
+    },
+    {
+      "name": "Dr. Sambprassad Nadkarni",
+      "role": "Orthopaedic & Trauma Surgery",
+      "note": "Former Associate Professor, Goa Medical College"
+    },
+    {
+      "name": "Dr. Farook Sayed",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Nilesh B. Talwadker",
+      "role": "General & Laparoscopic Surgery"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document says 206 beds in current academic information but older website pages show different figures, so no bed count is used.",
+    "No accreditation is stated in the document, so accreditations is empty.",
+    "Document does not state airport pickup, interpreters or online follow-up as services; wording says to confirm with the hospital."
+  ]
+}

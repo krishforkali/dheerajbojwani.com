@@ -1,0 +1,58 @@
+{
+  "name": "Nanavati Max Hospital Mumbai",
+  "short": "Nanavati Max",
+  "accreditations": [],
+  "specialities": ["cancer", "robotic", "ortho", "spine", "neuro", "liver"],
+  "tagline": "Cancer Care | Robotic Surgery | Transplants",
+  "lede": "A super-speciality hospital in Vile Parle West, Mumbai, with 608+ beds and 55+ specialities. Nanavati Max Super Speciality Hospital has a dedicated international patient pathway.",
+  "about": "Nanavati Max Super Speciality Hospital is a private tertiary and quaternary-care hospital on S.V. Road, Vile Parle (West), Mumbai, established in 1950. Its international profile lists 608+ beds, 600+ doctors and 55+ specialities, with 3 Tesla MRI and cardiac-capable PET-CT. The international patient team supports record review, estimates, visa invitation, travel and follow-up.",
+  "why": [
+    "608+ beds, 600+ doctors and 55+ specialities listed in the international profile.",
+    "Cancer care with a tumour-board model and surgery, chemotherapy, radiotherapy and immunotherapy on site.",
+    "Robotic surgery programmes for selected oncology, urology, GI and thoracic procedures.",
+    "Liver and kidney transplant programmes with a dedicated Organ Transplant ICU.",
+    "Robotic joint replacement and spine surgery led by senior orthopaedic teams.",
+    "3 Tesla MRI, cardiac-capable PET-CT, nuclear medicine and interventional radiology."
+  ],
+  "facts": [
+    "Pre-travel report review and second opinion",
+    "Visa invitation for patient and attendant",
+    "Interpreter support, requested in advance",
+    "Lodging help; Wi-Fi and dietary support",
+    "Remote follow-up with the treating team"
+  ],
+  "cards": [
+    "Specialists review your records and give a preliminary opinion before you travel.",
+    "Airport pickup and direct admission can be coordinated.",
+    "Official visa invitation for the patient and attendants.",
+    "Interpreter support; request your language before arrival.",
+    "Lodging assistance; Wi-Fi, international calling and dietary support.",
+    "Follow-up continues through the treating specialists after discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. Nanavati Max provides pre-travel report review and second-opinion pathways. This is advisable before booking flights for complex treatment. Send the biopsy, imaging, previous treatment records and medication list."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The international patient team provides an estimated expenditure based on your records. The final amount may change after examination, extra tests, complications or a change in treatment plan."],
+    ["Does the hospital help with medical visa documents?", "The hospital states that its international team assists with visa formalities and can provide an official visa invitation for patients and attendants. Check current official visa rules for your nationality."],
+    ["Is airport pickup and accommodation arranged?", "The hospital's planning information states that airport pickup and lodging assistance can be coordinated. Tell the team early if you have limited mobility or oxygen needs."],
+    ["Are interpreters available?", "Yes. Language interpretation is listed among international patient facilities. Request your language before you arrive so consent talks and medicine advice are clearly understood."],
+    ["Is robotic surgery available?", "Yes, for selected procedures including oncology and general surgery. Suitability depends on your diagnosis, anatomy, stage of disease and your surgeon's advice."],
+    ["Can transplant patients be treated here?", "The hospital has liver and kidney transplant programmes and a dedicated Organ Transplant ICU. Eligibility and donor-recipient suitability need detailed evaluation and must follow Indian regulations."],
+    ["Can I continue follow-up after returning home?", "Yes. The hospital states follow-up can continue through communication with its specialists after discharge. Agree the method with your treating team before you fly home."]
+  ],
+  "doctors": [
+    {"name": "Prof. (Dr.) Pradeep B. Bhosale", "role": "Chairman, Robotic Joint Replacement", "note": "Hip and knee surgery"},
+    {"name": "Dr. Ganesh Nagarajan", "role": "Vice Chairman, HPB & GI Surgery", "note": "22+ years of experience"},
+    {"name": "Dr. Mihir Bapat", "role": "Vice Chairman, Orthopaedics & Spine"},
+    {"name": "Dr. Hemant B. Tongaonkar", "role": "Urologic & Gynaecologic Oncosurgery"},
+    {"name": "Dr. Devendra Chaukar", "role": "Head & Neck Oncology"},
+    {"name": "Dr. Samir R. Shah", "role": "Hepatology & Liver Intensive Care"},
+    {"name": "Dr. Rajan Shah", "role": "Principal Director, Neurosurgery"},
+    {"name": "Dr. Jatin Kothari", "role": "Nephrology & Renal Transplant"}
+  ],
+  "estimate_note": "The hospital notes that cancer treatment cost varies with drugs and cycles, radiation technique, robotic or other surgery, implants, room category, length of stay and tests. Ask for a written estimate that lists inclusions, exclusions and possible variables.",
+  "costs": null,
+  "review_notes": [
+    "Document says public pages carry older bed counts than the 608+ in the international profile; 608+ used, please confirm.",
+    "No accreditation (JCI/NABH/NABL) stated in the document, so none listed."
+  ]
+}

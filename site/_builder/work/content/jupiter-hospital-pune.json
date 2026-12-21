@@ -1,0 +1,55 @@
+{
+  "name": "Jupiter Hospital Pune",
+  "short": "Jupiter Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "ortho", "neuro", "robotic", "spine", "liver"],
+  "tagline": "Cancer Care | Robotic Surgery | Transplants",
+  "lede": "A tertiary-care multispeciality hospital in Baner, Pune, established in 2007. Jupiter Hospital Pune offers oncology, robotic surgery, orthopaedics, neurosciences and organ transplant services for international patients.",
+  "about": "Jupiter Hospital Pune is a tertiary-care multispeciality hospital in Baner, Pune, established in 2007. It offers oncology, da Vinci robotic surgery, robotic-assisted knee replacement, spine care, neurosciences, nephrology and liver and renal transplant services. Imaging includes 3 Tesla MRI and PET-CT. It provides services for international patients.",
+  "why": [
+    "Tertiary-care multispeciality hospital in Baner, Pune, established in 2007.",
+    "Oncology with surgical, medical and radiation oncology, supported by CT, MRI and PET imaging.",
+    "Da Vinci robotic system for selected urological, GI, thoracic and colorectal procedures.",
+    "Robotic-assisted knee replacement and minimally invasive spine surgery.",
+    "Liver and renal transplantation with HPB, nephrology and critical-care support.",
+    "3 Tesla MRI with DTI, PET-CT with PET/MRI fusion, neuronavigation and neuromonitoring."
+  ],
+  "facts": [
+    "Case review and tentative estimate before visit",
+    "Medical visa assistance letter",
+    "Interpreter support on request",
+    "Hotels, guest houses and serviced apartments",
+    "Online follow-up by phone, video or email"
+  ],
+  "cards": [
+    "Share your history and reports for a medical opinion before you travel.",
+    "Arrival assistance and transport to the hospital, arranged in advance.",
+    "Medical visa assistance letter after passport details of patient and attendant.",
+    "Interpreter support, requested before arrival.",
+    "Help with hotels, guest houses and serviced apartments.",
+    "Consultations after discharge by phone, video or email."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Pune?", "Yes. The hospital describes medical-opinion and case-review pathways. You can share your medical history and reports as part of appointment planning. Some investigations may be repeated after you arrive."],
+    ["Can I get an approximate treatment cost in advance?", "The hospital states a tentative estimate can be given from your case study and medical history before your visit. The final amount may change after examination, extra investigations or a change in plan."],
+    ["Does the hospital help with medical visa documents?", "Yes. The hospital states it provides medical visa assistance letters after receiving passport details of the patient and attendant. Please verify current Indian visa requirements before you travel."],
+    ["Is accommodation arranged?", "The team can assist with lodging, including hotels, guest houses and serviced apartments, according to your needs. Share your arrival and stay requirements in advance."],
+    ["Are interpreters available?", "Request language assistance before you arrive and confirm that interpreter support is available for your language. Consent, medication and discharge instructions should be clear to you and your attendant."],
+    ["Is robotic surgery available at Jupiter Hospital Pune?", "Yes, for selected procedures. The hospital uses the da Vinci Surgical System, and also offers robotic-assisted knee replacement. Suitability depends on your diagnosis, anatomy and your surgeon's advice."],
+    ["Can transplant patients be treated here?", "The hospital lists kidney and liver transplantation among its Pune services. Eligibility and donor and recipient suitability need detailed medical evaluation and must follow Indian regulations."],
+    ["Can I follow up after returning home?", "Yes. The hospital states you can continue consultations after discharge by phone, video or email. Agree the follow-up plan with your treating team before leaving Pune."]
+  ],
+  "doctors": [
+    {"name": "Dr_Bipin_Vibhute", "role": "Liver Transplant & HPB Surgery", "note": "Programme Director"},
+    {"name": "Dr_Pramod_V_Lokhande", "role": "Spine Surgery", "note": "Spine surgeon for 24 years"},
+    {"name": "Dr_Nirmal_Dhumane", "role": "Orthopaedics & Joint Replacement"},
+    {"name": "Dr_Chirag_Surendra_Bhirud", "role": "Surgical Oncology"},
+    {"name": "Dr_Mahesh_Kumar_Kothlapur", "role": "Neurosurgery", "note": "Leads the neurosurgery department"},
+    {"name": "Dr_Shailesh_T_Kakde", "role": "Nephrology", "note": "13 years of experience"},
+    {"name": "Dr_Sweta_Lunkad", "role": "Haematology & BMT"},
+    {"name": "Dr_Nitin_Patki", "role": "Cardiology", "note": "35 years of experience"}
+  ],
+  "estimate_note": "The hospital states a tentative estimate can be provided from your case study and medical history before the visit. The final amount may change after examination, extra investigations, complications or a change in treatment plan.",
+  "costs": null,
+  "review_notes": ["No accreditation stated in the document, so none listed.", "Doc says to reconfirm doctor information before publication."]
+}

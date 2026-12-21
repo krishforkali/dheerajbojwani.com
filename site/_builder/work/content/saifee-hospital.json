@@ -1,0 +1,58 @@
+{
+  "name": "Saifee Hospital Mumbai",
+  "short": "Saifee Hospital",
+  "accreditations": ["nabh", "nabl"],
+  "specialities": ["cancer", "robotic", "kidney", "urology", "gi", "ortho"],
+  "tagline": "Cancer Care | Robotic Surgery | Kidney Care",
+  "lede": "A multi-speciality hospital on Maharshi Karve Marg in South Mumbai. Saifee Hospital offers oncology, robotic surgery, renal transplant surgery, cardiac and neuro services under one roof.",
+  "about": "Saifee Hospital is a multi-speciality hospital at 15/17 Maharshi Karve Marg, Mumbai 400004. It lists NABH and NABL accreditation, a 24-hour pharmacy and blood bank, nuclear medicine, and a robotic surgery programme using the Da Vinci system. International patients should confirm record review, visa and travel support with the hospital before they travel.",
+  "why": [
+    "NABH and NABL accreditation listed by the hospital.",
+    "Robotic surgery programme with the Da Vinci system for selected procedures.",
+    "Oncology, onco-surgery and head and neck onco-surgery services.",
+    "Renal transplant surgery supported by nephrology, urology and dialysis services.",
+    "Liver and HPB, gastrointestinal, bariatric and minimal-access surgery services.",
+    "Imaging, pathology, nuclear medicine, a 24-hour pharmacy and blood bank."
+  ],
+  "facts": [
+    "Send records; ask the hospital about review",
+    "Confirm visa support with the hospital",
+    "Request language help before consultation",
+    "Confirm accommodation with the hospital",
+    "Agree follow-up with your specialist at discharge"
+  ],
+  "cards": [
+    "Send your reports to the specialist; confirm what review the hospital offers.",
+    "Confirm airport transfer with the hospital before you arrive.",
+    "Confirm visa support with the hospital; check current Indian rules.",
+    "Request language assistance before your consultation or admission.",
+    "Confirm accommodation arrangements before arrival; South Mumbai location.",
+    "Agree your follow-up schedule and contact method before discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Ask the hospital and the proposed specialist whether your reports can be reviewed before travel and which documents they need. Sending records in advance helps check whether the expertise matches your case."],
+    ["Can I get an approximate treatment cost in advance?", "A preliminary estimate may be possible after a specialist reviews your clinical information. The final amount can change after examination, repeat tests, a changed plan, complications or a longer stay."],
+    ["Does the hospital help with medical visa documents?", "Confirm the current visa-support process directly with the hospital before you travel. Also check the Indian medical and attendant visa rules against current Government of India requirements."],
+    ["Is airport pickup and accommodation arranged?", "Confirm these arrangements with the hospital or your medical-travel coordinator before arrival. Do not assume airport transport or accommodation is included in a treatment estimate."],
+    ["Are interpreters available?", "Request language assistance before your consultation or admission. This matters most for informed consent, medicine instructions, surgical counselling and discharge planning."],
+    ["Is robotic surgery available?", "Yes. Saifee Hospital lists robotic surgery and the Da Vinci Surgical System. Procedures are performed selectively, and suitability depends on your diagnosis, anatomy and surgeon's assessment."],
+    ["Can kidney-transplant patients be treated here?", "The hospital lists renal transplant surgery and nephrology. Suitability needs detailed assessment of the recipient and any donor, and must meet regulatory requirements in India."],
+    ["Can I continue follow-up after returning home?", "Discuss this with your specialist before discharge. Leave Mumbai with your discharge summary, prescriptions, reports, imaging, follow-up schedule and how to contact the treating team."]
+  ],
+  "doctors": [
+    {"name": "Dr. Imran Hamzawala", "role": "Chief, Robotic Surgery Programme", "note": "Gynaecological oncology"},
+    {"name": "Dr. Gaurang Shah", "role": "Head of Urology", "note": "Kidney transplantation, robotic surgery"},
+    {"name": "Dr. Kamran Khan", "role": "Surgical Oncology"},
+    {"name": "Dr. Sanket Mehta", "role": "Onco Surgeon; HIPEC"},
+    {"name": "Dr. Taher Abbas Mithi", "role": "Section Chief, Minimal Access Surgery"},
+    {"name": "Dr. Anup Ramani", "role": "Urology & Uro-Oncology"},
+    {"name": "Dr. Shakir Kapadia", "role": "Head of Orthopaedics"},
+    {"name": "Dr. Hemal Shah", "role": "Head of Nephrology"}
+  ],
+  "estimate_note": "The hospital's published tariff information notes additional charges for doctors, monitoring, special equipment, medicines, consumables and investigations. Ask for a written estimate that states inclusions, exclusions and what happens if your stay is longer.",
+  "costs": null,
+  "review_notes": [
+    "Document says the public website does not confirm a standard international patient service (record review, visa, airport, interpreter, follow-up), so those items are worded as 'confirm with hospital'.",
+    "No bed count or operating-theatre count in the document; Dr. Ali Zamir Khan (thoracic) has a photo but was not in the top eight."
+  ]
+}

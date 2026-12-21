@@ -1,0 +1,81 @@
+{
+  "name": "ApexCare Multispeciality Hospital Goa",
+  "short": "ApexCare Hospital",
+  "accreditations": [],
+  "specialities": ["ortho", "maternity", "gynae", "urology", "cardiac", "paeds"],
+  "tagline": "Orthopaedics | Women's Health | Urology",
+  "lede": "ApexCare Multispeciality Hospital is a private hospital in Altinho, Panaji, Goa. It offers medical, surgical, orthopaedic, women's health, paediatric, urology and cardiology services.",
+  "about": "ApexCare Multispeciality Hospital is a private multispeciality hospital in Altinho, Panaji, Goa. It lists general medicine, general surgery, orthopaedics, obstetrics and gynaecology, paediatrics, urology, cardiology and oncology, with CT, ultrasound, X-ray, bone densitometry and pathology. International patients should confirm the doctor, procedure and support services with the hospital before travel.",
+  "why": [
+    "Private multispeciality hospital in Altinho, Panaji, Goa.",
+    "Departments include medicine, surgery, orthopaedics, obstetrics and gynaecology, and paediatrics.",
+    "Urology and cardiology services are listed alongside oncology.",
+    "CT scan, ultrasound and X-ray are listed as diagnostic imaging.",
+    "Bone densitometry and pathology support are listed.",
+    "Emergency and casualty services are listed."
+  ],
+  "facts": [
+    "Confirm report review with the hospital",
+    "Confirm visa paperwork help with the hospital",
+    "Request interpreter help in advance",
+    "Confirm accommodation help with the hospital",
+    "Agree follow-up with your doctor before discharge"
+  ],
+  "cards": [
+    "Ask the hospital to confirm records review and a preliminary opinion before travel.",
+    "Confirm airport transport directly; it should not be assumed.",
+    "Confirm visa and attendant documentation help directly, and check official rules.",
+    "Request language assistance in advance if you need it.",
+    "Accommodation in Panaji or nearby suits repeated hospital visits.",
+    "Agree follow-up with your treating doctor and collect discharge records."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Confirm directly with ApexCare whether your reports can be reviewed before travel and whether a preliminary specialist consultation can be arranged. This is advisable for complex conditions."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm directly with ApexCare whether medical visa or attendant documentation help is currently available. Check current Indian visa requirements through official government sources."
+    ],
+    [
+      "Does ApexCare arrange airport pickup and accommodation?",
+      "Confirm directly whether airport transport or accommodation help is available. Do not assume these services are included. Accommodation in Panaji or nearby may suit repeated visits."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter or language assistance in advance if you need it. Patients and attendants should clearly understand the diagnosis, consent, medicines and aftercare advice."
+    ],
+    [
+      "Is robotic surgery available?",
+      "A robotic surgery programme should not be assumed at ApexCare. If you need minimally invasive surgery, confirm that the procedure, surgeon and equipment are currently available."
+    ],
+    [
+      "Can transplant patients be treated at ApexCare?",
+      "Do not assume ApexCare has an organ transplant programme. Patients needing kidney, liver, heart or other transplants should be assessed at an authorised transplant centre."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your treating doctor before discharge. Collect discharge records, prescriptions, reports, imaging and follow-up instructions for your local physician."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Deepak Kumar Tripathy", "role": "Senior Consultant, Gynaecology"},
+    {"name": "Dr. Sumeet Kaushik", "role": "Consultant, Orthopaedics"},
+    {"name": "Dr. Pyarilal Tripathy", "role": "Consultant, Obstetrics & Gynaecology"},
+    {"name": "Dr. Shivani Vaidya", "role": "Consultant, Obstetrics & Gynaecology"},
+    {"name": "Dr. Rajat Sharma", "role": "Consultant, Obstetrics & Gynaecology"},
+    {"name": "Dr. Ziaul Haque", "role": "Consultant, Medicine"},
+    {"name": "Dr. Priyadarshi Sahoo", "role": "Consultant, Anaesthesiology"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Document is cautious: international services, ICU, oncology programme and robotics all marked 'confirm with hospital'.",
+    "Dr. Jeetan Patel (General and Paediatric Surgery) is in the document but has no photo. No accreditations stated."
+  ]
+}

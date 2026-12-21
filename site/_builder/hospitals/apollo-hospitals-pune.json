@@ -1,0 +1,180 @@
+{
+  "slug": "apollo-hospitals-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/APOLLO HOSPITALS PUNE",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "../../Gallery Photos/Pune/Apollo Hospitals, Swargate/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "../../Gallery Photos/Pune/Apollo Hospitals, Swargate/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/01_exterior_building_swargate.jpg",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Pune, photo 1"
+      },
+      {
+        "file": "../../Gallery Photos/Pune/Apollo Hospitals, Swargate/3.webp",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Pune, photo 2"
+      },
+      {
+        "file": "infra/02_patient_room.jpg",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Pune, photo 3"
+      },
+      {
+        "file": "../../Gallery Photos/Pune/Apollo Hospitals, Swargate/1.webp",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Aditya_Kulkarni",
+    "Dr_Ashish_Chugh",
+    "Dr_Ashwin_Rajbhoj",
+    "Dr_Chetan_Mhaske",
+    "Dr_Ishant_Rege",
+    "Dr_Ketan_Vartak",
+    "Dr_Nachiket_Dubale",
+    "Dr_Naresh_Munot",
+    "Dr_Nikhil_Rathi",
+    "Dr_Rajesh_Parasnis",
+    "Dr_Reshma_Puranik",
+    "Dr_Sachin_Gandhi",
+    "Dr_Smruti_Hindaria",
+    "Dr_Snita_Sinukumar",
+    "Dr_Sudhir_Jadhav",
+    "Dr_Sunil_Jawale",
+    "Dr_Suyog_Doshi",
+    "Dr_Vibha_Bafna",
+    "Dr_Vidita_Powle"
+  ],
+  "name": "Apollo Hospitals Pune",
+  "short": "Apollo Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "neuro",
+    "ortho",
+    "kidney",
+    "robotic"
+  ],
+  "tagline": "Cardiac | Oncology | Neurosciences",
+  "lede": "A 400-bed quaternary-care hospital at Swargate, central Pune, part of the Apollo Hospitals Group. Explore cardiac, cancer, neuro, orthopaedic, kidney and robotic care at Apollo Hospitals Pune.",
+  "about": "Apollo Hospitals Pune is a 400-bed quaternary-care hospital on Shankar Sheth Road, Mahatma Phule Peth, Swargate, Pune, and part of the Apollo Hospitals Group. It offers 24x7 emergency, trauma and intensive care, with integrated diagnostics and transplant pathways. The international patient team supports medical opinions, visa help, airport arrangements, accommodation, interpretation and follow-up.",
+  "why": [
+    "400-bed quaternary-care hospital in central Swargate with connectivity to major areas of Pune.",
+    "Part of the Apollo Hospitals Group, with access to its Centres of Excellence pathways.",
+    "Cardiac sciences, oncology, neurosciences, orthopaedics, nephrology, urology and pulmonology under one roof.",
+    "Robotic and minimally invasive surgery across selected GI, urological and bariatric procedures.",
+    "Liver and kidney transplant pathways through the Apollo transplant network.",
+    "24x7 emergency, trauma and critical-care services with integrated diagnostic services."
+  ],
+  "facts": [
+    "Medical opinion through International Patient Services",
+    "Visa assistance from the international team",
+    "Language assistance, requested in advance",
+    "Accommodation planning near Swargate",
+    "Follow-up coordination after you return home"
+  ],
+  "cards": [
+    "Pre-travel medical opinion and treatment planning, with estimated cost and stay.",
+    "Airport arrangements through the international patient team.",
+    "Help with visa-related requirements; confirm current rules before travel.",
+    "Language assistance coordinated by the international team.",
+    "Accommodation assistance around Swargate and central Pune.",
+    "Follow-up coordination once you are back home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Yes. The international patient services provide pathways for medical opinions and treatment planning before travel. Submit your medical records and imaging in advance, especially for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "The international patient services can help with treatment planning and estimated costs based on your medical information. The final amount may change after examination, extra tests, complications or a change in plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international patient services assist with visa-related requirements. Patients and attendants should still confirm the current documentation requirements before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The international patient services can help with airport arrangements and accommodation planning. Confirm the exact services you need before arrival."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance can be coordinated through the international patient services. Ask for interpretation support in your language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures within the surgical programmes, including robotic-assisted GI, urological and bariatric surgery. Suitability depends on your diagnosis, anatomy and your surgeon's recommendation."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital works with Apollo transplant programmes covering kidney and liver transplantation. Eligibility and donor-recipient suitability need detailed evaluation and compliance with Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. The international patient services include follow-up coordination. Agree the method and schedule with your treating team before discharge."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Rajesh_Parasnis",
+      "role": "Orthopaedics & Spine Surgery",
+      "note": "20+ years of experience"
+    },
+    {
+      "name": "Dr_Ketan_Vartak",
+      "role": "Urology",
+      "note": "28+ years of experience"
+    },
+    {
+      "name": "Dr_Ashish_Chugh",
+      "role": "Neurosciences & Neurosurgery",
+      "note": "25+ years of experience"
+    },
+    {
+      "name": "Dr_Snita_Sinukumar",
+      "role": "Surgical Oncology",
+      "note": "11+ years of experience"
+    },
+    {
+      "name": "Dr_Sunil_Jawale",
+      "role": "Nephrology & Renal Sciences",
+      "note": "24+ years of experience"
+    },
+    {
+      "name": "Dr_Naresh_Munot",
+      "role": "Interventional Cardiology"
+    },
+    {
+      "name": "Dr_Sudhir_Jadhav",
+      "role": "General, Robotic & Bariatric Surgery",
+      "note": "15+ years of experience"
+    },
+    {
+      "name": "Dr_Nachiket_Dubale",
+      "role": "Gastroenterology & Hepatology",
+      "note": "13+ years of experience"
+    }
+  ],
+  "estimate_note": "The international patient services can provide an estimated cost and stay once your records are reviewed. A written estimate is a planning document, and the final amount can change with extra investigations, complications or a change in treatment.",
+  "review_notes": [
+    "Document does not state NABH/JCI accreditation, so none listed.",
+    "Document gives no price or payment terms; cost table omitted."
+  ]
+}

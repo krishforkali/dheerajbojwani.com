@@ -1,0 +1,176 @@
+{
+  "slug": "marengo-cims-hospital-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/MARENGO CIMS HOSPITAL",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Marengo CIMS Hospital Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Marengo CIMS Hospital Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Marengo CIMS Hospital Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/1.webp",
+        "focus": 0.4,
+        "alt": "Marengo CIMS Hospital Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Abhishek Jain",
+    "Dr. Ajay Naik",
+    "Dr. Amit D. Trivedi",
+    "Dr. Darshan Ramkrishna Bhansali",
+    "Dr. Devang Bhavsar",
+    "Dr. Deven Zaveri",
+    "Dr. Dhaval Naik",
+    "Dr. Dhiren Shah",
+    "Dr. Gaurav Patel",
+    "Dr. Hemant Menghani",
+    "Dr. Hitesh Desai",
+    "Dr. Manish Gandhi",
+    "Dr. Manu Sharma",
+    "Dr. Mukesh N. Sharma",
+    "Dr. Nishant H. Sanghavi",
+    "Dr. Noopur Patel",
+    "Dr. Rajeevkumar N. Bansal",
+    "Dr. Siddharth Mavani",
+    "Dr. Tejas Patel",
+    "Dr. Yashodhar Shah",
+    "Dr. Yesha Patel"
+  ],
+  "name": "Marengo CIMS Hospital Ahmedabad",
+  "short": "Marengo CIMS",
+  "accreditations": [
+    "jci",
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "liver",
+    "kidney",
+    "neuro",
+    "ortho"
+  ],
+  "tagline": "Cardiac Sciences | Cancer Care | Transplants",
+  "lede": "Marengo CIMS Hospital is a 500-bed multi-super-speciality hospital in Sola, Ahmedabad, with a dedicated International Patient Services team.",
+  "about": "Marengo CIMS Hospital is a 500-bed multi-super-speciality hospital off Science City Road, Sola, Ahmedabad. It states that it is accredited by JCI, NABH and NABL. The international patient team handles medical-opinion review, estimates, visa help, airport transfers, hotel assistance and follow-up coordination.",
+  "why": [
+    "500 beds, with JCI, NABH and NABL accreditation as stated by the hospital.",
+    "24x7 cardiac emergency support, three cath labs and dedicated cardiac critical care.",
+    "Cancer programme with surgical, medical, radiation and paediatric oncology plus bone marrow transplant.",
+    "Transplant programme covering heart, kidney, liver, lung and bone marrow.",
+    "Critical care with ECMO, CRRT, IABP and transplant and oncology critical care.",
+    "Single point of contact for non-medical coordination during your stay."
+  ],
+  "facts": [
+    "Pre-travel medical opinion from shared reports",
+    "Visa assistance and supporting documents",
+    "Interpretation services available",
+    "Hotel reservation help and attendant stay options",
+    "Post-discharge appointment scheduling support"
+  ],
+  "cards": [
+    "Share reports and case history; specialists assess before you travel.",
+    "Airport pickup and drop assistance, plus a single point of contact.",
+    "Visa assistance and supporting documentation; FRRO and extension help.",
+    "Interpretation services; request your language before arrival.",
+    "Hotel reservation help to suit your preference and budget.",
+    "Help with scheduling future appointments after discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Ahmedabad?",
+      "Yes. International Patient Services runs a pre-travel medical-opinion pathway. Share your reports, case history, previous treatment and current status so the right specialist consultation can be coordinated."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Yes. After the treatment plan is discussed, the team can arrange a quotation or estimated cost. The final amount may change after examination, extra investigations or a longer stay."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. Visa assistance and supporting documentation are listed among its services. Confirm current Indian visa requirements and make sure your own application complies with them."
+    ],
+    [
+      "Does Marengo CIMS arrange airport pickup and accommodation?",
+      "Yes. International Patient Services lists airport pickup and drop assistance and hotel reservation assistance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Interpretation services are listed among the international patient facilities. Request the language you need before you arrive."
+    ],
+    [
+      "What critical care support is available?",
+      "The critical-care department reports ECMO, CRRT, advanced ventilation, transplant critical care, oncology critical care, IABP support and 24-hour invasive haemodynamic monitoring."
+    ],
+    [
+      "Can transplant patients be treated at Marengo CIMS?",
+      "Yes. Services include heart, kidney, liver, lung and bone marrow transplantation. Eligibility and donor and recipient suitability need detailed evaluation under Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Yes. The international patient team assists with future appointment scheduling after discharge. Agree with your treating team how reports and communication will be handled."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Dhiren Shah",
+      "role": "Director, Consultant Cardiac Surgeon"
+    },
+    {
+      "name": "Dr. Gaurav Patel",
+      "role": "Clinical Director, Transplant Surgeon"
+    },
+    {
+      "name": "Dr. Siddharth Mavani",
+      "role": "Director, Nephrology & Kidney Tx"
+    },
+    {
+      "name": "Dr. Mukesh N. Sharma",
+      "role": "Director, Neurointervention & Stroke"
+    },
+    {
+      "name": "Dr. Ajay Naik",
+      "role": "Interventional Cardiologist"
+    },
+    {
+      "name": "Dr. Manish Gandhi",
+      "role": "Sr. Consultant, GI & HPB Surgery"
+    },
+    {
+      "name": "Dr. Nishant H. Sanghavi",
+      "role": "Consultant Surgical Oncologist"
+    },
+    {
+      "name": "Dr. Manu Sharma",
+      "role": "Senior Joint Replacement Surgeon"
+    }
+  ],
+  "estimate_note": "After the specialist advises a treatment plan, the International Patient Services team can arrange a quotation or estimated cost of treatment and hotel stay where required. International cards and wire transfer are accepted. Ask for a written estimate with inclusions, exclusions and possible variables.",
+  "review_notes": []
+}

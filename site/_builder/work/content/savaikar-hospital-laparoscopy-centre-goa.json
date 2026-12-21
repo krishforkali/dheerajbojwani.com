@@ -1,0 +1,82 @@
+{
+  "name": "Savaikar Hospital & Laparoscopy Centre Goa",
+  "short": "Savaikar Hospital",
+  "accreditations": [],
+  "specialities": ["urology", "ortho", "kidney", "cardiac", "womens", "ent"],
+  "tagline": "Laparoscopic Surgery | Trauma | Urology",
+  "lede": "A 50-bed private multispeciality hospital in Warkhandem, Ponda, Goa. Savaikar Hospital & Laparoscopy Centre Goa offers laparoscopic surgery, trauma, urology, kidney and orthopaedic care.",
+  "about": "Savaikar Hospital & Laparoscopy Centre is at Warkhandem, Ponda, Goa 403401. It grew from a five-bed nursing home started in 1978 into a 50-bed hospital with a modular operating theatre, 24-hour emergency help and an 8-bed ICU. It has a kidney-stone and prostate clinic and a panel of specialists across surgery, orthopaedics, urology, nephrology and more.",
+  "why": [
+    "50-bed hospital that grew from a five-bed nursing home started in 1978.",
+    "Laparoscopic and minimal-access surgery for hernia, gallbladder stones and appendicitis.",
+    "8-bed ICU with ventilators, invasive monitoring, BIPAP and dialysis-related bedside support.",
+    "24-hour emergency help and trauma and fracture care.",
+    "Kidney-stone and prostate clinic with urology, nephrology and dialysis support.",
+    "Modular operating theatre and a multi-speciality panel including ENT, neurology and gynaecology."
+  ],
+  "facts": [
+    "Written estimate from your records on request",
+    "Confirm visa documents with the hospital",
+    "Request interpreter support in advance",
+    "Stay in Ponda or nearby central Goa",
+    "Follow-up planned with your treating specialist"
+  ],
+  "cards": [
+    "Send your records to request a written estimate and opinion.",
+    "Confirm airport transport with the hospital before travelling.",
+    "Confirm with the hospital whether visa invitation papers can be given.",
+    "Request interpreter support in advance.",
+    "Accommodation in Ponda or central Goa; confirm help before travel.",
+    "Follow-up agreed with your specialist, with your local doctor if needed."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Please send your records to the hospital and ask for the right specialist and a preliminary treatment plan. The plan can still change after examination and tests in Goa."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "You can request a written estimate based on your medical records and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Please confirm directly with Savaikar Hospital whether a medical-visa invitation or supporting papers can be given for the patient and attendant. Also check current Indian visa rules."
+    ],
+    [
+      "Does Savaikar Hospital arrange airport pickup and accommodation?",
+      "Please confirm whether airport transport and accommodation help are available before you travel. Do not assume them unless the hospital confirms. Ponda and nearby central Goa may be practical places to stay."
+    ],
+    [
+      "Are interpreters available?",
+      "Please request interpreter support in advance and confirm whether your language can be accommodated. Consent, medicine and aftercare instructions should be clear to both patient and attendant."
+    ],
+    [
+      "What laparoscopic surgery does the hospital offer?",
+      "The hospital highlights minimal-access surgery for conditions such as hernia, gallbladder stones and appendicitis, led by founder Dr. Pralhad Savaikar. Ask whether a laparoscopic approach suits your exact diagnosis."
+    ],
+    [
+      "Can patients with kidney disease be treated here?",
+      "The hospital offers nephrology, renal support and dialysis-related care, and a kidney-stone and prostate clinic. Please confirm Dr. Shital Shashikant Lengade's availability and the renal services you need."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree a follow-up plan with your treating specialist before discharge. Where suitable, follow-up can be coordinated with your local doctor after you return home."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Pralhad Savaikar", "role": "General & Laparoscopic Surgeon", "note": "Founder of the hospital"},
+    {"name": "Dr. Sharmad Kudchadkar", "role": "Urologist & Uro-Oncologist", "note": "Laparoscopic urology and uro-oncology"},
+    {"name": "Dr. Shane D'Silva", "role": "Orthopaedic Surgeon", "note": "Trauma surgery; knee and hip replacement"},
+    {"name": "Dr. Rewa Dubhashi", "role": "Gynaecology & Infertility Specialist"},
+    {"name": "Dr. Shital Shashikant Lengade", "role": "Nephrologist & Transplant Physician"},
+    {"name": "Dr. Safal S. Shetty", "role": "Neurologist", "note": "DM Neurology, NIMHANS; stroke work"},
+    {"name": "Dr. Parag Sawant", "role": "ENT and Head & Neck Surgeon", "note": "Fellowship in cochlear implant surgery"},
+    {"name": "Dr. Megha Savaikar", "role": "Anaesthesia & Critical Care"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "No accreditation is stated in the document, so accreditations is empty.",
+    "Document does not state that the hospital has an international patient desk; visa, airport and interpreter wording says to confirm with the hospital."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "aditya-birla-memorial-hospital-pune-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/PUNE/ADITYA BIRLA MEMORIAL HOSPITAL, PUNE",
+  "city": "Pune",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/01_exterior_main_building.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/04_waiting_area_lobby.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/02_exterior_campus_view.jpg",
+        "focus": 0.4,
+        "alt": "Aditya Birla Memorial Hospital Pune, photo 1"
+      },
+      {
+        "file": "infra/03_frontage_signboard.jpg",
+        "focus": 0.4,
+        "alt": "Aditya Birla Memorial Hospital Pune, photo 2"
+      },
+      {
+        "file": "infra/05_corridor_waiting.jpg",
+        "focus": 0.4,
+        "alt": "Aditya Birla Memorial Hospital Pune, photo 3"
+      },
+      {
+        "file": "infra/01_exterior_main_building.jpg",
+        "focus": 0.4,
+        "alt": "Aditya Birla Memorial Hospital Pune, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Annapoorna_Ajit_Kalia",
+    "Dr_Girish_Vasudeo_Kumthekar",
+    "Dr_Jagdish_Namdev_Shinde",
+    "Dr_Nayan_Odedra",
+    "Dr_Rajesh_Surendra_Badani",
+    "Dr_Rajiv_Bundashah_Sethi",
+    "Dr_Rakesh_Ranjan",
+    "Dr_Ravikumar_Narayan_Wategaonkar"
+  ],
+  "name": "Aditya Birla Memorial Hospital Pune",
+  "short": "Aditya Birla Memorial Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "robotic",
+    "cardiac",
+    "neuro",
+    "kidney",
+    "liver"
+  ],
+  "tagline": "Oncology | Robotic Surgery | Cardiac Care",
+  "lede": "A 500-bed quaternary-care multispeciality hospital in Chinchwad, Pune. Explore oncology, robotic surgery, cardiac, neuro and transplant care at Aditya Birla Memorial Hospital Pune, with international patient support.",
+  "about": "Aditya Birla Memorial Hospital Pune is a 500-bed quaternary-care multispeciality hospital at Aditya Birla Hospital Marg, Chinchwad, Pune 411033. It runs a digital, paperless and film-less environment with oncology, cardiac, neuro, nephrology and liver services and the Da Vinci X robotic system. The international patient team offers remote consultations and treatment opinions before you travel and supports you after treatment.",
+  "why": [
+    "500-bed quaternary-care multispeciality hospital with a digital, paperless and film-less environment.",
+    "Surgical, medical and radiation oncology with PET-CT, nuclear medicine, brachytherapy and a bone marrow transplant unit.",
+    "Da Vinci X robotic system for selected urology, oncology, gynaecology, GI and general surgery.",
+    "Cardiac sciences covering diagnostics, interventional cardiology, electrophysiology and surgery.",
+    "Liver and renal transplantation services, with nephrology, hepatology and critical-care support.",
+    "Dedicated critical care with 24/7 monitoring and advanced life-support capabilities."
+  ],
+  "facts": [
+    "Remote consultations and treatment opinions",
+    "Visa documents to be confirmed with the hospital",
+    "Language interpretation on request",
+    "Accommodation assistance near the hospital",
+    "Post-operative rehabilitation and follow-up"
+  ],
+  "cards": [
+    "Remote consultation and treatment opinion before you travel.",
+    "Airport pickup and appointment scheduling.",
+    "Check visa and attendant paperwork with the hospital in advance.",
+    "Language interpretation, requested before arrival.",
+    "Accommodation assistance in or around Chinchwad and Pimpri.",
+    "Post-operative rehabilitation and follow-up planning."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Yes. The hospital lists remote consultations and treatment opinions among its international patient services. Send your medical records and imaging before travel so the right specialist and treatment pathway can be identified."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The international patient services include cost estimates based on the medical information available. The final amount may change after examination, extra investigations, complications, a change in plan or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Please confirm the current medical visa and attendant documentation process with the hospital and the relevant Indian authorities before you travel. Arrange any hospital paperwork needed for the visa in advance."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Airport pickup and accommodation assistance are listed among the international patient services. Confirm these arrangements in advance to match your treatment and travel schedule."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpretation is listed among the international patient services. Ask for your language before arrival so communication can be planned."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. The hospital uses the Da Vinci X system for urological, oncological, gynaecological, gastrointestinal and general surgery. Suitability depends on your diagnosis, anatomy and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides liver and renal transplantation related services. Eligibility and donor-recipient suitability need detailed evaluation under Indian regulations. Confirm that your specific transplant is currently performed here."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with your treating specialist before discharge. It may include scheduled consultations, review of investigations and contact with your local physician. Post-operative rehabilitation is also listed."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Rajiv_Bundashah_Sethi",
+      "role": "Senior Director, Cardiac Sciences"
+    },
+    {
+      "name": "Dr_Rakesh_Ranjan",
+      "role": "Senior Director, Neurosurgery"
+    },
+    {
+      "name": "Dr_Rajesh_Surendra_Badani",
+      "role": "Assoc. Director, Cardiac Sciences",
+      "note": "Interventional cardiology and electrophysiology"
+    },
+    {
+      "name": "Dr_Annapoorna_Ajit_Kalia",
+      "role": "Senior Consultant, Interv. Cardiology",
+      "note": "About 10 years as a consultant at the hospital"
+    },
+    {
+      "name": "Dr_Ravikumar_Narayan_Wategaonkar",
+      "role": "Consultant, Medical Oncology"
+    },
+    {
+      "name": "Dr_Jagdish_Namdev_Shinde",
+      "role": "Assoc. Director, Radiation Oncology"
+    },
+    {
+      "name": "Dr_Girish_Vasudeo_Kumthekar",
+      "role": "HOD, Nephrology & Renal Transplant",
+      "note": "20 years of clinical experience"
+    },
+    {
+      "name": "Dr_Nayan_Odedra",
+      "role": "Consultant, Robotic Urology"
+    }
+  ],
+  "estimate_note": "A written estimate is a planning document and the final bill can differ. Costs vary with the procedure, room category, length of stay, ICU needs, implants and medicines. Ask what is included and what can change before you travel.",
+  "review_notes": [
+    "Document does not state NABH/JCI accreditation, so none listed.",
+    "Document does not say the hospital issues visa invitation letters; visa FAQ kept cautious.",
+    "Doctor names in _photo_names use underscores; used exactly."
+  ]
+}

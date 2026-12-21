@@ -1,0 +1,177 @@
+{
+  "slug": "paras-health-gurugram-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GURUGRAM/PARAS HEALTH, GURUGRAM",
+  "city": "Gurugram",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/5.jfif",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.jfif",
+        "focus": 0.4,
+        "alt": "Paras Health Gurugram, photo 1"
+      },
+      {
+        "file": "infra/4.jfif",
+        "focus": 0.4,
+        "alt": "Paras Health Gurugram, photo 2"
+      },
+      {
+        "file": "infra/6.jfif",
+        "focus": 0.4,
+        "alt": "Paras Health Gurugram, photo 3"
+      },
+      {
+        "file": "infra/5.jfif",
+        "focus": 0.4,
+        "alt": "Paras Health Gurugram, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Amit Bhushan Sharma",
+    "Dr. Ankur Garg",
+    "Dr. Anurag Khaitan",
+    "Dr. Arvind Mehra",
+    "Dr. Bharat B. Kukreti",
+    "Dr. Indu Bansal Aggarwal",
+    "Dr. M. V. Padma Srivastava",
+    "Dr. Mandeep Singh",
+    "Dr. Meenakshi Sharma",
+    "Dr. Nagesh Chandra",
+    "Dr. Niranjan Naik",
+    "Dr. P. N. Gupta",
+    "Dr. R. Ranga Rao",
+    "Dr. Rajnish Monga",
+    "Dr. Sushant Srivastava",
+    "Dr. V. Anand Naik",
+    "Dr. V. S. Mehta",
+    "Dr. Vaibhaw Kumar",
+    "Dr. Vivek Logani"
+  ],
+  "name": "Paras Health Gurugram",
+  "short": "Paras Health",
+  "accreditations": [
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "neuro",
+    "liver",
+    "ortho",
+    "robotic"
+  ],
+  "tagline": "Cancer Care | Liver & GI | Robotic Surgery",
+  "lede": "A 300-bed multispeciality hospital in Sushant Lok, Sector 43, serving Gurugram since 2006. Paras Health Gurugram offers cancer, cardiac, neuro, liver transplant and robotic surgery services.",
+  "about": "Paras Health Gurugram is the flagship hospital of the Paras Health network, at C-1, Sushant Lok-1, Sector 43. It lists 300 beds, 110+ doctors and 36 specialities and sub-specialities, with HUGO RAS robotic surgery, 3.0-Tesla MRI and a 128-slice CT. Pre-travel assessment and treatment planning are available for overseas patients.",
+  "why": [
+    "300 beds, 110+ doctors and 36 specialities and sub-specialities, serving Gurugram since 2006.",
+    "Cancer care with medical, surgical and radiation oncology and haemato-oncology.",
+    "HUGO RAS robotic surgery for selected urology, GI, gynaecology and oncology cases.",
+    "Liver transplant and GI surgery, plus renal sciences and critical care.",
+    "3.0-Tesla MRI, 128-slice CT, a linear accelerator and an NABL-accredited laboratory.",
+    "Pre-travel assessment and treatment planning for overseas patients."
+  ],
+  "facts": [
+    "Pre-travel record review and planning",
+    "Visa support to confirm with the hospital",
+    "Interpreter support, requested in advance",
+    "Airport and accommodation help, to confirm",
+    "Follow-up agreed before discharge"
+  ],
+  "cards": [
+    "Pre-travel medical record review and specialist consultation where available.",
+    "Airport transfer from Delhi to Gurugram, arranged before arrival.",
+    "Visa support process confirmed with the international patient team.",
+    "Interpreter support, requested before arrival.",
+    "Accommodation assistance for the patient and attendant.",
+    "Follow-up schedule agreed with your specialist before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "You can ask Paras Health for pre-travel medical record review and specialist consultation where available. This helps before booking flights for complex cancer, transplant, cardiac or neurosurgical care."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be prepared from your records and proposed plan. The final amount can change after examination, repeat investigations, complications, a longer stay or a change in treatment."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Please confirm the visa support process with the international patient team. Also check the Indian government visa rules that apply to your nationality and treatment."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Confirm airport transfer and accommodation arrangements with the hospital before you arrive. Most overseas patients land at Indira Gandhi International Airport, Delhi, then travel by road to Gurugram."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support before you arrive and confirm your language can be supported. Consent talks, medication instructions and discharge counselling should be clear to you and your attendant."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. The hospital lists the HUGO RAS system, with uses in urology, GI, general surgery, gynaecology and oncology. Suitability depends on your diagnosis, anatomy, disease stage and surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital has liver transplant and GI surgery expertise as well as renal sciences. Suitability needs detailed assessment of the recipient and any donor, including medical, compatibility and regulatory checks."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your treating specialist before discharge. Leave with your discharge summary, operative and pathology reports, imaging, prescriptions and a clear follow-up schedule for your local doctor."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. R. Ranga Rao",
+      "role": "Chairman, Medical Oncology"
+    },
+    {
+      "name": "Dr. Ankur Garg",
+      "role": "Group Director, Liver Transplant & GI",
+      "note": "Liver transplant and hepatobiliary surgery"
+    },
+    {
+      "name": "Dr. Niranjan Naik",
+      "role": "Vice Chairman, Surgical Oncology",
+      "note": "Robotic console surgeon certification"
+    },
+    {
+      "name": "Dr. Amit Bhushan Sharma",
+      "role": "Sr Director, Interventional Cardiology"
+    },
+    {
+      "name": "Dr. Nagesh Chandra",
+      "role": "Director, Neurosurgery"
+    },
+    {
+      "name": "Dr. Arvind Mehra",
+      "role": "Senior Director & HOD, Orthopaedics"
+    },
+    {
+      "name": "Dr. P. N. Gupta",
+      "role": "Director & HOD, Nephrology"
+    },
+    {
+      "name": "Dr. Rajnish Monga",
+      "role": "Chairman, Gastroenterology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Doc is vague on international services (says to confirm with the hospital), so facts and cards use cautious wording.",
+    "Doc mentions both HUGO RAS and Da Vinci pathways; only HUGO RAS is named as installed."
+  ]
+}

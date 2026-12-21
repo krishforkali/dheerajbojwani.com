@@ -1,0 +1,58 @@
+{
+  "name": "P. D. Hinduja Hospital Mumbai",
+  "short": "Hinduja Hospital",
+  "accreditations": ["nabh", "nabl"],
+  "specialities": ["cancer", "cardiac", "robotic", "neuro", "ortho", "liver"],
+  "tagline": "Cancer Care | Cardiac Care | Robotic Surgery",
+  "lede": "A 520-bed multi-speciality hospital in Mahim, Mumbai, with 300+ consultants. P. D. Hinduja Hospital & Medical Research Centre has a dedicated international patient services team.",
+  "about": "P. D. Hinduja Hospital & Medical Research Centre is a multi-speciality tertiary-care hospital in Mahim, Mumbai. Its healthcare journey began in 1951, and it lists 520 beds, 300+ consultants and 15 operating theatres. The international team reviews your reports, gives a plan and cost estimate, and helps with visa, travel and post-treatment support.",
+  "why": [
+    "520 beds, 300+ consultants and 15 operating theatres listed in its international profile.",
+    "Reports patients treated from 59 countries.",
+    "Medical, radiation and surgical oncology, plus bone marrow transplantation, PET-CT and SPECT-CT.",
+    "da Vinci Xi robotic system with Motion Table, Drop-in Probe Ultrasound and AirSeal.",
+    "Renal transplantation and a liver-transplant programme in the HPB surgery team.",
+    "NABH, NABL, CAP and ISO accreditations listed by the hospital."
+  ],
+  "facts": [
+    "Report review, treatment plan and cost estimate",
+    "Medical-visa invitation letter for eligible patients",
+    "Translation and interpretation assistance",
+    "Airport pickup and accommodation assistance",
+    "Post-treatment support for international patients"
+  ],
+  "cards": [
+    "Your reports are reviewed and the right team of doctors is recommended.",
+    "Airport pickup and transport help; direct admission can be coordinated.",
+    "Help with medical-visa requirements and an invitation letter.",
+    "Interpretation support; request your language before travel.",
+    "Help arranging accommodation for patient and attendants.",
+    "Post-treatment support after you return to your home country."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Mumbai?", "Yes. You share your medical reports and condition with the international team, which recommends the right team of doctors. A virtual consultation can be arranged if the doctor needs more information."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. The international team provides a treatment plan and cost estimate from your medical information. The final amount may change after examination, extra investigations, a changed plan or a longer stay."],
+    ["Does the hospital help with medical visa documents?", "Yes. The international patient service assists with medical-visa requirements and can issue a medical-visa invitation letter for eligible patients. Check current Indian visa rules before you travel."],
+    ["Is airport pickup and accommodation arranged?", "The hospital states its international team can assist with airport pickup, transportation and accommodation for overseas patients. Tell the team early about any mobility or oxygen needs."],
+    ["Are interpreters available?", "Yes. Translation and interpretation assistance is part of the international patient support. Tell the team which language you need before you travel."],
+    ["Is robotic surgery available?", "Yes. The hospital has a da Vinci Xi system for selected colorectal, general, gynaecological, urological, oncological, thyroid and head-and-neck procedures. Your surgeon decides if it suits your case."],
+    ["Can transplant patients be treated here?", "The hospital lists renal transplantation and bone marrow or peripheral blood stem-cell transplantation. Suitability needs detailed specialist evaluation and must follow Indian transplant regulations."],
+    ["Can I continue follow-up after returning home?", "The international patient service includes post-treatment support. Before you leave, agree the follow-up schedule, investigations and communication method with your treating team."]
+  ],
+  "doctors": [
+    {"name": "Dr. Sanjay Agarwala", "role": "Orthopaedics & Traumatology", "note": "Robotic-assisted joint replacement"},
+    {"name": "Dr. Murad E. Lala", "role": "Section Head, Surgical Oncology"},
+    {"name": "Dr. Sudeep Shah", "role": "Gastroenterology Surgery", "note": "Lead surgeon, liver-transplant programme"},
+    {"name": "Dr. B. K. Misra", "role": "Neurosurgery & Gamma Knife"},
+    {"name": "Dr. C. K. Ponde", "role": "Section Head, Cardiology"},
+    {"name": "Dr. (Prof.) Vijay Patil", "role": "Medical Oncology"},
+    {"name": "Dr. Ganesh Bakshi", "role": "Uro-Oncology"},
+    {"name": "Dr. Ayan Kumar Dey", "role": "Nephrology & Transplant Physician"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Document gives no timing or payment terms for estimates, so estimate_note left empty.",
+    "Hospital lists CAP and ISO as well; only NABH and NABL are supported by the site badges."
+  ]
+}

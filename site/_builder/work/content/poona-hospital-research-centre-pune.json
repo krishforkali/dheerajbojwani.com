@@ -1,0 +1,82 @@
+{
+  "name": "Poona Hospital & Research Centre Pune",
+  "short": "Poona Hospital",
+  "accreditations": [],
+  "specialities": ["cardiac", "neuro", "cancer", "ortho", "kidney", "gi"],
+  "tagline": "Cardiac Sciences | Neurosciences | Oncology",
+  "lede": "A 250-bed multispeciality tertiary-care hospital in Sadashiv Peth, central Pune. Explore cardiac, neuro, cancer, orthopaedic, kidney and digestive care at Poona Hospital & Research Centre.",
+  "about": "Poona Hospital & Research Centre is a 250-bed multispeciality tertiary-care hospital at 27 Sadashiv Peth, near Alka Talkies, Pune. It offers cardiac sciences, neurosciences, oncology, nephrology, gastroenterology, orthopaedics and urology, with 3 Tesla MRI, 64-slice CT and 24x7 emergency and trauma care. Patients can plan their consultation, estimate and follow-up before travelling.",
+  "why": [
+    "250 beds as stated by the hospital, in central Pune near Alka Talkies.",
+    "Cardiac sciences, neurosciences, oncology, nephrology, gastroenterology, orthopaedics and urology.",
+    "3 Tesla MRI, 64-slice CT, digital radiography and digital mammography.",
+    "24x7 Emergency & Trauma services with critical-care support.",
+    "Nephrology and haemodialysis services for patients with advanced kidney disease.",
+    "General, laparoscopic and minimally invasive surgery among the listed services."
+  ],
+  "facts": [
+    "Pre-travel record review; confirm with hospital",
+    "Visa documents to be confirmed with the hospital",
+    "Language help to be requested before arrival",
+    "Stay in central Pune; confirm help with the hospital",
+    "Follow-up plan agreed with your doctor before discharge"
+  ],
+  "cards": [
+    "Send your reports for specialist review and a preliminary opinion before you travel.",
+    "Airport transfer and admission needs are agreed in advance with the team.",
+    "Medical and attendant visa documents are confirmed with the hospital.",
+    "Request language assistance before arrival for consultations and consent talks.",
+    "Hotels and serviced apartments in central Pune suit patients and attendants.",
+    "A written follow-up plan and full records help your local doctor continue care."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Pune?",
+      "Patients should ask the relevant department or specialist for a record review before travel. This helps clarify the likely diagnosis, the investigations needed and the proposed treatment before you book flights."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested from your available records. The final amount may change after examination, extra investigations, a change in plan, complications or a longer stay."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Please confirm the hospital's current arrangements for medical visa documents and any invitation or supporting letters for the patient and attendant. Check current official visa rules."
+    ],
+    [
+      "Does Poona Hospital arrange airport pickup and accommodation?",
+      "Please confirm with the hospital or your international patient coordinator which airport transport and accommodation help is available. These should ideally be settled before arrival."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language assistance before you travel and confirm that your language can be arranged for consultations, consent discussions and discharge instructions."
+    ],
+    [
+      "Is minimally invasive surgery available?",
+      "The hospital offers laparoscopic and minimally invasive surgery for selected procedures. Suitability depends on your diagnosis, anatomy, complexity of disease and the surgeon's advice."
+    ],
+    [
+      "Can patients with kidney disease receive treatment at the hospital?",
+      "Yes. The hospital provides nephrology and haemodialysis services. The right renal treatment depends on your kidney function, underlying disease and overall condition."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Agree the follow-up plan with your specialist before discharge. Take your records, prescriptions, reports and a written follow-up plan to share with your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr_Sushil_Patkar", "role": "Senior Consultant Neurosurgeon", "note": "Practising in Pune since 1994"},
+    {"name": "Dr_Ashish_Trivedi", "role": "Consultant Cardiologist"},
+    {"name": "Dr_Ishwar_Zanwar", "role": "Consultant Cardiologist"},
+    {"name": "Dr_Nilesh_Bhandari", "role": "Consultant Neurologist"},
+    {"name": "Dr_Sujit_R_Kadrekar", "role": "Consultant Orthopaedic Surgeon"},
+    {"name": "Dr_Vinay_Thorat", "role": "Consultant Gastroenterologist"},
+    {"name": "Dr_Suhas_Mondhe", "role": "Consultant Nephrologist"},
+    {"name": "Dr_Jaydeep_Date", "role": "Consultant Urologist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Source gives no accreditation, prices or stated visa, pickup or interpreter services; wording kept as 'confirm with hospital'.",
+    "Document lists no oncology doctor; oncology is described as a team service only."
+  ]
+}

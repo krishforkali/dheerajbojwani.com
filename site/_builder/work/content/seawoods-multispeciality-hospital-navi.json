@@ -1,0 +1,57 @@
+{
+  "name": "Seawoods Multispeciality Hospital Navi Mumbai",
+  "short": "Seawoods Hospital",
+  "accreditations": [],
+  "specialities": ["ortho", "robotic", "cancer", "gi", "cardiac", "spine"],
+  "tagline": "Robotic Knee | Cancer Care | GI",
+  "lede": "Seawoods Multispeciality Hospital in Nerul, Navi Mumbai, offers robotic total knee replacement, orthopaedics, oncology with a multidisciplinary cancer board, and 24/7 emergency and trauma care.",
+  "about": "Seawoods Multispeciality Hospital is at Plot No. 21, Sector-48, Seawoods, Nerul, Navi Mumbai. It promotes robotic total knee replacement using the ROSA Knee System and an oncology service with a multidisciplinary cancer board. It has in-house X-ray, blood test and ultrasound services. Overseas patients should confirm pre-travel support with the hospital.",
+  "why": [
+    "Robotic total knee replacement using the ROSA Knee System, listed as a key advanced service.",
+    "Orthopaedic surgeons with 32 and 17 years of experience in joint replacement.",
+    "Oncology with a multidisciplinary cancer board of medical, radiation and surgical oncologists.",
+    "Cancer services include chemotherapy, immunotherapy, IMRT, IGRT and brachytherapy.",
+    "Gastroenterology with advanced endoscopy including ERCP and endoscopic ultrasound.",
+    "24/7 emergency and trauma care, with in-house X-ray, blood test and ultrasound services."
+  ],
+  "facts": [
+    "Records review: confirm with hospital before travel",
+    "Medical visa: confirm documents with hospital",
+    "Interpreter: request your language in advance",
+    "Stay: choose accommodation near Seawoods or Nerul",
+    "Follow-up plan agreed with your specialist"
+  ],
+  "cards": [
+    "The oncology service states it offers expert second opinions on cancer treatment plans.",
+    "Confirm airport transport and arrival arrangements with the hospital before you travel.",
+    "Confirm whether the hospital can provide visa invitation or supporting documents.",
+    "Request interpreter support before arrival for consultations and consent discussions.",
+    "Stay close to the hospital in Seawoods or Nerul, with lift access and space for a carer.",
+    "Agree your follow-up plan and keep discharge records before returning home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Navi Mumbai?", "Contact the hospital to confirm that the proposed specialist can review your reports before travel. For complex treatment, a preliminary opinion before you buy flights helps clarify the likely treatment pathway."],
+    ["Can I get an approximate treatment cost in advance?", "Request a written, case-specific estimate before travelling. The hospital states it offers transparent pricing for selected services such as robotic total knee replacement. The final amount may change after examination or investigations."],
+    ["Does the hospital help with medical visa documents?", "Confirm directly whether visa invitation or supporting documents are available for your case. Also check current Indian government visa rules before you travel."],
+    ["Is airport pickup and accommodation arranged?", "Confirm transport and accommodation arrangements with the hospital before arrival. Choose a stay with convenient access to the hospital in Seawoods or Nerul if you expect repeat consultations or follow-up."],
+    ["Are interpreters available?", "Request interpreter support in your language before arrival and confirm availability for consultations, consent discussions and postoperative counselling."],
+    ["Is robotic surgery available?", "Yes, for selected procedures. The hospital promotes robotic total knee replacement using the ROSA Knee System. Suitability depends on your diagnosis, severity of joint disease, anatomy and your surgeon's recommendation."],
+    ["Does the hospital provide cancer treatment beyond surgery?", "Yes. The oncology programme describes a multidisciplinary cancer board and options including chemotherapy, targeted therapy, immunotherapy, hormonal therapy, radiation and surgical oncology, depending on cancer type and stage."],
+    ["Can transplant patients be treated here?", "Published information lists nephrology and kidney-transplant expertise. Confirm that a full transplant programme is available for your case before travelling. Donor and recipient suitability need detailed medical and regulatory evaluation."]
+  ],
+  "doctors": [
+    {"name": "Dr. Sanjay Dhar", "role": "Orthopaedic & Robotic Joint Surgeon", "note": "32 years of experience"},
+    {"name": "Dr. Gaurav Kanade", "role": "Orthopaedic & Robotic Joint Surgeon", "note": "17 years of experience"},
+    {"name": "Dr. Rohan Gala", "role": "Spine Surgeon and Pain Specialist", "note": "13 years of experience"},
+    {"name": "Dr. Amol Chaudhari", "role": "Laparoscopic & Robotic Surgeon"},
+    {"name": "Dr. Dipak Ahire", "role": "Gastroenterologist & Hepatologist", "note": "13 years of experience"},
+    {"name": "Dr. Rakesh Tirmale", "role": "Interventional Cardiologist", "note": "18 years of experience"},
+    {"name": "Dr. Rishi Bhargava", "role": "Interventional Cardiologist"},
+    {"name": "Dr. Sachin Naik", "role": "Nephrologist"}
+  ],
+  "costs": null,
+  "review_notes": [
+    "Source gives no confirmed international services (visa, pickup, interpreters); copy is phrased as 'confirm with hospital'. No accreditation or bed numbers in source.",
+    "Source says transplant programme must be confirmed; Dr. Sanjeev Jadhav (cardiothoracic) and Dr. Mayur Mhatre (neurosurgeon) have photos but were not featured."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Jehangir Hospital Pune",
+  "short": "Jehangir Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "ortho", "cardiac", "neuro", "robotic", "kidney"],
+  "tagline": "Cancer Care | Joint Replacement | Cardiac Care",
+  "lede": "A multispeciality tertiary-care hospital on Sassoon Road, Pune, established in 1946. Jehangir Hospital Pune offers cancer, orthopaedic, cardiac and transplant care with an international patient team.",
+  "about": "Jehangir Hospital Pune is a multispeciality tertiary-care hospital at 32 Sassoon Road, Pune, established in 1946. It describes 350+ beds, 759+ doctors and 62+ specialities, with 3 Tesla MRI, CT and critical-care services. The international patient team supports consultant selection, estimates, visa help, accommodation and follow-up.",
+  "why": [
+    "350+ beds, 759+ doctors and 62+ specialities in one hospital, established in 1946.",
+    "Cancer care with medical and surgical oncology, chemotherapy, immunotherapy and targeted therapy.",
+    "Robotic-assisted joint replacement and other selected robotic and minimally invasive procedures.",
+    "Kidney, liver, cornea and bone marrow transplant programmes with critical-care support.",
+    "CT, 3 Tesla MRI, ultrasound, laboratory and pathology services on site.",
+    "Cardiac, neurosciences, spine, nephrology, urology and gastroenterology services."
+  ],
+  "facts": [
+    "Records reviewed before you travel",
+    "Visa-related assistance",
+    "Interpreter support on request",
+    "Accommodation support near the hospital",
+    "Post-discharge follow-up arranged"
+  ],
+  "cards": [
+    "Send your records for specialist review and a preliminary plan before travel.",
+    "Arrival planning and airport transfer, requested in advance.",
+    "Assistance with visa-related formalities.",
+    "Language interpretation, requested before arrival.",
+    "Help arranging a stay near the hospital for patient and attendant.",
+    "Follow-up agreed with your treating team before you leave Pune."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Pune?", "Yes. The international patient team helps identify the right consultant and plan treatment before arrival. Send your medical records in advance for review. Some tests may be repeated after you arrive."],
+    ["Can I get an approximate treatment cost in advance?", "The team can help with an estimate based on the medical information you send. The final amount may change after examination, extra tests, complications or a change in the treatment plan."],
+    ["Does the hospital help with medical visa documents?", "International patient services include help with visa-related formalities. Please confirm the current documentation and invitation requirements before you travel."],
+    ["Is airport pickup and accommodation arranged?", "Services include help with arrival planning and accommodation. Tell the team your airport transfer and stay needs in advance so they can be arranged."],
+    ["Are interpreters available?", "Yes. Language interpretation is part of the international patient support services. Request your language before you arrive so arrangements can be made."],
+    ["Is robotic surgery available?", "Yes, for selected procedures, including robotic-assisted orthopaedic and gynaecological surgery. Suitability depends on your diagnosis, anatomy and your surgeon's advice. Confirm availability for your procedure."],
+    ["Can transplant patients be treated at Jehangir Hospital?", "The hospital has kidney, liver, cornea and bone marrow transplant programmes. Eligibility and donor and recipient suitability need detailed medical evaluation and must follow Indian regulations."],
+    ["Can I follow up after returning home?", "You can discuss post-discharge follow-up with your treating team before leaving Pune. The method and frequency are agreed with your specialist and coordinated with your local doctor."]
+  ],
+  "doctors": [
+    {"name": "Dr_Ashish_Arbat", "role": "Robotic Joint Replacement Surgeon"},
+    {"name": "Dr_Chaitanyanand_Koppiker", "role": "Breast Onco-Surgeon"},
+    {"name": "Dr_Anshu_Sachdev", "role": "Robotic Hip & Knee Surgeon"},
+    {"name": "Dr_Ambrish_Mathesul", "role": "Orthopaedic & Spine Surgeon"},
+    {"name": "Dr_Ajit_Mehta", "role": "Cardiologist"},
+    {"name": "Dr_Chetan_Bhole", "role": "Cardiology & Electrophysiology"},
+    {"name": "Dr_Dilip_Kiyawat", "role": "Neurosurgeon"},
+    {"name": "Dr_Sanjay_Piplani", "role": "Onco Physician"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["No accreditation stated in the document, so none listed.", "Doc gives 350-bed and 350+ beds; used 350+."]
+}

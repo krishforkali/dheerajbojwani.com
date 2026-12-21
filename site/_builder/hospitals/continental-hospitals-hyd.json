@@ -1,0 +1,185 @@
+{
+  "slug": "continental-hospitals-hyderabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Haidrabaad/CONTINENTAL HOSPITALS, HYDERABAD",
+  "city": "Hyderabad",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/Hospital_Building_Gachibowli.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/Hospital_Building_Side_View.jpg",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/Hospital_Facade_Signage.jpg",
+        "focus": 0.4,
+        "alt": "Continental Hospitals Hyderabad, photo 1"
+      },
+      {
+        "file": "infra/Hospital_Tower_Nanakramguda.jpg",
+        "focus": 0.4,
+        "alt": "Continental Hospitals Hyderabad, photo 2"
+      },
+      {
+        "file": "infra/Hospital_Building_Side_View.jpg",
+        "focus": 0.4,
+        "alt": "Continental Hospitals Hyderabad, photo 3"
+      },
+      {
+        "file": "infra/Hospital_Facade_Signage.jpg",
+        "focus": 0.4,
+        "alt": "Continental Hospitals Hyderabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr_Abhinav_Thaduri",
+    "Dr_Amol_R_Jadhav",
+    "Dr_Chakradhar_Reddy_N",
+    "Dr_Dhiraj_Gopal_Agrawal",
+    "Dr_Gk_Sudhakar_Reddy",
+    "Dr_Guru_N_Reddy",
+    "Dr_Harish_N_L",
+    "Dr_Hrishikesh_Sarkar",
+    "Dr_K_V_Shivanand_Reddy",
+    "Dr_Kiran_Kumar_Matta",
+    "Dr_L_Sasidhar_Reddy",
+    "Dr_M_K_Singh",
+    "Dr_N_Ravindranathan",
+    "Dr_P_Jagannath",
+    "Dr_Pavan_Kumar_Jonnada",
+    "Dr_Pradeep_K_Reddy",
+    "Dr_S_K_Gupta",
+    "Dr_Samuel_Sandeep_D",
+    "Dr_Sree_Rama_Chandra_Sekhar_Susarla",
+    "Dr_T_Rajeshwari_Reddy",
+    "Dr_Vignesh_Sayeerajan",
+    "Dr_Vineet_Sakhireddy",
+    "Dr_Viswanath_Muppa"
+  ],
+  "name": "Continental Hospitals Hyderabad",
+  "short": "Continental Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "liver",
+    "gi",
+    "neuro",
+    "kidney",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Liver & GI | Neurosciences",
+  "lede": "A tertiary and quaternary-care multispeciality hospital in Gachibowli, Hyderabad. Continental Hospitals offers cancer, liver and gastro, neuro, kidney and orthopaedic care with international patient support.",
+  "about": "Continental Hospitals is a tertiary and quaternary-care multispeciality hospital in the Financial District area of Gachibowli, western Hyderabad, Telangana. It offers multidisciplinary cancer care, robotic and minimally invasive surgery, transplantation and critical care, with CT, MRI and PET-CT diagnostics. The international patient team supports record review before travel and follow-up planning.",
+  "why": [
+    "Continental Cancer Centre offers surgical, medical and radiation oncology working together.",
+    "Liver and renal transplant services with multidisciplinary and critical-care teams.",
+    "Robotic and minimally invasive surgery for selected procedures.",
+    "Dedicated neurosurgery centre for minimally invasive endoscopic neurosurgery (C-MEN).",
+    "CT, MRI and PET-CT diagnostics with pathology, nuclear medicine and interventional services.",
+    "Pre-travel specialist consultation and record review for international patients."
+  ],
+  "facts": [
+    "Record review and second opinion before travel",
+    "Help with hospital documents for medical travel",
+    "Interpreters can be requested before arrival",
+    "Accommodation planning near Gachibowli",
+    "Follow-up agreed before you leave"
+  ],
+  "cards": [
+    "Specialist consultation and record review before you book flights.",
+    "Airport transport coordinated, depending on the service you need.",
+    "Hospital documents for medical travel; check current visa rules.",
+    "Language support can be coordinated; request it before arrival.",
+    "Hotel or serviced apartment planning near Gachibowli.",
+    "Follow-up method and schedule agreed with your specialist."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Yes. International patients can arrange specialist consultation and medical-record review before travelling. This is advisable before booking flights for complex cancer, transplant, cardiac, neurological, orthopaedic or major surgical treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be prepared from your records and proposed treatment. The final amount may change after examination, extra investigations, complications, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "International patient coordination can help with the hospital documents needed for medical travel. Please also check the current Indian medical visa and attendant visa rules for your nationality."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The team can help with airport transport and accommodation planning, depending on the service you need. Tell them your requirements before you arrive so arrangements can be made."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance can be coordinated. Ask for an interpreter before arrival, especially for consent discussions, medication instructions, postoperative counselling and discharge planning."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, robotic and minimally invasive approaches are available for selected procedures and specialities. Suitability depends on your diagnosis, anatomy, disease stage, the procedure and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides transplant-related services including liver and renal transplantation, with specialist and critical-care teams. Eligibility and donor or recipient suitability need detailed evaluation under Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up should be agreed with your treating specialist before discharge. Settle the communication method, investigations, medication plan and coordination with your local physician before you fly home."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_Guru_N_Reddy",
+      "role": "Gastroenterology & Liver Diseases",
+      "note": "Founder & Chairman"
+    },
+    {
+      "name": "Dr_P_Jagannath",
+      "role": "Surgical Oncology",
+      "note": "Director, Continental Cancer Centre"
+    },
+    {
+      "name": "Dr_L_Sasidhar_Reddy",
+      "role": "HPB & Liver Transplantation",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Hrishikesh_Sarkar",
+      "role": "Minimally Invasive Neurosurgery",
+      "note": "Director, C-MEN"
+    },
+    {
+      "name": "Dr_S_K_Gupta",
+      "role": "Clinical Haematology & BMT",
+      "note": "Head of Department"
+    },
+    {
+      "name": "Dr_K_V_Shivanand_Reddy",
+      "role": "Neurosurgery (Brain & Spine)",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Gk_Sudhakar_Reddy",
+      "role": "Orthopaedic Surgery",
+      "note": "Senior Consultant"
+    },
+    {
+      "name": "Dr_Sree_Rama_Chandra_Sekhar_Susarla",
+      "role": "Nephrology & Transplant Physician",
+      "note": "Senior Consultant"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No bed count or accreditations stated in the document, so none given.",
+    "Photo name Dr_Gk_Sudhakar_Reddy matches Dr. G. K. Sudhakar Reddy in the document."
+  ]
+}

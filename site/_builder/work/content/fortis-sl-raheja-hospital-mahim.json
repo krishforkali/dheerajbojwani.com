@@ -1,0 +1,82 @@
+{
+  "name": "Fortis SL Raheja Hospital Mahim",
+  "short": "Fortis SL Raheja Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "kidney", "cardiac", "ortho", "neuro", "gi"],
+  "tagline": "Diabetic Foot | Cancer Care | Kidney Transplant",
+  "lede": "A multispeciality tertiary-care hospital in Mahim West, Mumbai, open since 1981. Fortis SL Raheja Hospital offers a dedicated international patient pathway from first enquiry to follow-up.",
+  "about": "Fortis SL Raheja Hospital, a Fortis Associate, is a multispeciality tertiary-care hospital at Raheja Rugnalaya Marg, Mahim West, Mumbai. It began functioning in November 1981 and lists 46 ICU beds and 7 operating theatres, with a Diabetic Foot Unit and kidney transplantation services. The international patient team supports medical review, visa help, travel and follow-up.",
+  "why": [
+    "Dedicated Diabetic Foot Unit with limb-salvage surgery and peripheral vascular interventions.",
+    "Cancer care across medical, surgical and haemato-oncology, with bone-marrow transplantation.",
+    "Kidney transplantation and renal care, backed by nephrology and dialysis services.",
+    "46 ICU beds, NICU and PICU facilities, a blood bank and round-the-clock ambulance support.",
+    "AI-enabled digital PET-CT and 3 Tesla MRI launched in June 2025, plus CT, Doppler and 2D Echo.",
+    "Advanced Cath Lab and interventional cardiology, including structural-heart procedures."
+  ],
+  "facts": [
+    "Medical-record review and virtual consultations",
+    "Visa and FRRO help; invitation letter once confirmed",
+    "Interpreters; request your language before arrival",
+    "Guest houses, serviced apartments and hotels nearby",
+    "Follow-up and teleconsultation after treatment"
+  ],
+  "cards": [
+    "Share your records for a pre-travel medical opinion and virtual consultation.",
+    "Airport pickup and drop, hospital visits and cab services can be coordinated.",
+    "Visa and FRRO assistance, with an invitation letter after treatment is confirmed.",
+    "Language interpreters, requested before you arrive.",
+    "Nearby guest houses, serviced apartments and hotels for patient and attendant.",
+    "Follow-up and teleconsultation support after you return home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Mumbai?",
+      "Yes. The international patient pathway supports pre-travel medical opinions, record review and virtual consultations. This helps you identify the right specialist and proposed treatment before booking flights."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The international services include help with cost estimates. The final amount may change after examination, extra investigations, a change in treatment or a longer stay. Ask for a written estimate listing inclusions and exclusions."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. Fortis states its services include visa and FRRO assistance, and that a visa invitation letter can be provided after treatment at the hospital has been confirmed."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. The service can coordinate airport pickup and drop and help arrange accommodation for patient and attendant, including nearby guest houses, serviced apartments and hotels."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpreter support is listed among the international patient services. Please request the language you need before you arrive, especially for consent discussions and treatment instructions."
+    ],
+    [
+      "What are the diabetic foot services?",
+      "The hospital has a dedicated Diabetic Foot Unit offering wound management, limb-salvage surgery and peripheral vascular interventions. Dr. Arun Bal is Director of Diabetic Foot Surgery."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides kidney transplantation and renal care with nephrology and dialysis services. Eligibility and donor-recipient suitability need detailed medical evaluation and must follow Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. The international patient pathway includes follow-up and teleconsultation support. Agree the schedule and method with your specialist before you leave Mumbai."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Arun Bal", "role": "Director, Diabetic Foot Surgery"},
+    {"name": "Dr. Suresh Advani", "role": "Senior Consultant, Medical Oncology", "note": "More than five decades of oncology experience"},
+    {"name": "Dr. Haresh G. Mehta", "role": "Director, Interventional Cardiology"},
+    {"name": "Dr. Avinash Deo", "role": "Senior Consultant, Medical Oncology", "note": "More than 35 years of clinical experience"},
+    {"name": "Dr. Vikram Raut", "role": "Liver Transplant & HPB Surgery"},
+    {"name": "Dr. B. R. Ramesh Rao", "role": "Head, Department of Nephrology"},
+    {"name": "Dr. Vinay Dhir", "role": "Director, Gastroenterology"},
+    {"name": "Dr. Shreedhar Archik", "role": "Orthopaedic & Joint Replacement"}
+  ],
+  "estimate_note": "Fortis states that international services include cost estimates and billing help. Accepted payment modes are cash, bank transfer, international card and online payment, and 100% payment is required before surgery, procedures or investigations. Please reconfirm the current terms for your case before you travel.",
+  "costs": null,
+  "review_notes": [
+    "Bed count conflicts in the document (170 operational beds on the specialty listing vs 210 beds on the international page), so beds are omitted.",
+    "Document gives no accreditation (JCI/NABH/NABL) statement, so accreditations is empty."
+  ]
+}

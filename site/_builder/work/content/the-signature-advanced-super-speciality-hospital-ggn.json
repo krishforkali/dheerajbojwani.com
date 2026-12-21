@@ -1,0 +1,116 @@
+{
+  "name": "The Signature Hospital Gurugram",
+  "short": "The Signature Hospital",
+  "accreditations": [],
+  "specialities": [
+    "liver",
+    "kidney",
+    "cancer",
+    "gi",
+    "ortho",
+    "neuro"
+  ],
+  "tagline": "Liver Transplant | Kidney Care | Oncology",
+  "lede": "A super-speciality hospital in Sector 37D, Gurugram with 150+ beds and 40+ ICU beds. The Signature Hospital Gurugram offers liver and kidney transplant services, oncology and GI surgery.",
+  "about": "The Signature Advanced Super Speciality Hospital is in Sector 37D, next to Sector 10, Gurugram, and has operated since 2019 as part of the Park Hospitals network. It lists 150+ beds, 40+ ICU beds, 30+ specialties and 24-hour emergency and trauma care. International patients can use the Park Hospitals pathway for record review, estimates and follow-up.",
+  "why": [
+    "150+ beds, 40+ ICU beds and 30+ specialties, part of Park Hospitals.",
+    "Liver transplant and GI surgery team led by Dr. Na. SelvaKumar, with 3,000+ liver transplants listed.",
+    "Renal sciences and kidney transplant services with dedicated nephrology and transplant surgeons.",
+    "Oncology listed among major services, supported by interventional radiology and critical care.",
+    "General and laparoscopic surgery, orthopaedics, joint replacement, neurosciences and cardiac sciences.",
+    "24-hour emergency and trauma care with modern operation theatres and ICUs."
+  ],
+  "facts": [
+    "Record review via Park Hospitals international pathway",
+    "Medical visa assistance",
+    "Language support, request before arrival",
+    "Travel and accommodation coordination",
+    "Post-treatment follow-up"
+  ],
+  "cards": [
+    "Send reports for review and treatment planning before you travel.",
+    "Travel coordination. Most patients arrive via Delhi airport.",
+    "Medical visa assistance. Check current rules for your nationality.",
+    "Language support. Request your language before arrival.",
+    "Accommodation coordination near Sector 37D and Sector 10.",
+    "Post-treatment follow-up, agreed with your team before you leave."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Gurugram?",
+      "Yes. The hospital is part of Park Hospitals, whose international pathway includes medical record review and treatment planning support. Use it to clarify the right specialist and likely plan before booking flights."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can be discussed from your records and proposed plan. The final amount may change after examination, extra investigations, complications, a longer stay or a change in treatment."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. International patient support through Park Hospitals includes medical visa assistance. Please check the current Indian medical visa and attendant rules for your nationality before travelling."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Travel and accommodation coordination is available through the international pathway. Confirm the exact arrangements before arrival. Most patients arrive at Delhi airport, then travel by road to Sector 37D."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language assistance is available through the international pathway. Please request interpreter support for your language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic-assisted surgery is offered within the Park Hospitals programme for selected procedures. Confirm that your exact procedure is performed at The Signature Hospital and ask about your surgeon's experience."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital has liver transplant and GI surgery services and renal sciences with kidney transplant. Eligibility and donor and recipient suitability need detailed medical and regulatory evaluation."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Yes. Park Hospitals international support includes post-treatment follow-up. Agree the method and timing of consultations and tests with your treating team before leaving Gurugram."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Na. SelvaKumar",
+      "role": "Director, GI & Liver Transplant",
+      "note": "20+ years of experience"
+    },
+    {
+      "name": "Dr. Surjeet Kumar",
+      "role": "Director, Renal Sciences & Transplant"
+    },
+    {
+      "name": "Dr. Ravi Kumar Sabu",
+      "role": "Consultant, Liver Transplant",
+      "note": "8+ years of experience"
+    },
+    {
+      "name": "Dr. Nitin Arora",
+      "role": "Director, Laparoscopic Surgery"
+    },
+    {
+      "name": "Dr. Suyash Rawat",
+      "role": "Sr Consultant, Laparoscopic Surgery",
+      "note": "14+ years of experience"
+    },
+    {
+      "name": "Dr. Bhupender Khatri",
+      "role": "Orthopaedics & Joint Replacement"
+    },
+    {
+      "name": "Dr. Hitesh Kumar",
+      "role": "Consultant, Neuro Sciences"
+    },
+    {
+      "name": "Prof. Dr. Rohit Sarin",
+      "role": "Director, Respiratory Medicine",
+      "note": "35+ years of experience"
+    }
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Display name shortened to fit 50 chars. International services come from the wider Park Hospitals pathway; document asks patients to confirm what applies at this hospital. No accreditations stated."
+  ]
+}

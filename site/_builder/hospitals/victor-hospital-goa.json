@@ -1,0 +1,173 @@
+{
+  "slug": "victor-hospital-goa-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/GOA/VICTOR HOSPITAL",
+  "city": "Goa",
+  "doctors_dir": "Doctors",
+  "images": {
+    "hero": {
+      "file": "infra/2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "Victor Hospital Margao Goa, photo 1"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "Victor Hospital Margao Goa, photo 2"
+      },
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Victor Hospital Margao Goa, photo 3"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Victor Hospital Margao Goa, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Amey Velingkar",
+    "Dr. Amol Narkhede",
+    "Dr. Eugene D'Souza",
+    "Dr. Farida Hathiari",
+    "Dr. Jose F. Alvares",
+    "Dr. L. Srinivas",
+    "Dr. Madhuja Sawaiker",
+    "Dr. Mukesh Singh",
+    "Dr. Nikita N. Shet Kanekar",
+    "Dr. Pawan Rajurkar",
+    "Dr. Prithi Araujo",
+    "Dr. Rajas Virginkar",
+    "Dr. Robert Da Costa",
+    "Dr. Shreeram Dhakankar",
+    "Dr. Sujit Lugun",
+    "Dr. Victor Coelho"
+  ],
+  "name": "Victor Hospital Margao Goa",
+  "short": "Victor Hospital",
+  "accreditations": [
+    "nabh"
+  ],
+  "specialities": [
+    "cardiac",
+    "ortho",
+    "robotic",
+    "neuro",
+    "gi",
+    "kidney"
+  ],
+  "tagline": "Cardiac Care | Robotic Joints | Dialysis",
+  "lede": "A private multispeciality hospital in Malbhat, Margao, operating since 2003 and NABH accredited. Victor Hospital has a dedicated international-patient team and robotic hip and knee replacement.",
+  "about": "Victor Hospital is a private multispeciality hospital at Old Station Road, Malbhat, Margao, Goa, operating since 2003. It is NABH accredited and recognised as a Medical Value Travel Facilitator. It covers cardiology, neurosciences, orthopaedics, urology and nephrology, with 24x7 emergency care. A dedicated international-patient team helps with appointments, accommodation and insurance coordination.",
+  "why": [
+    "Private multispeciality hospital operating since 2003, NABH accredited.",
+    "Cardiac care with a cath lab the hospital describes as South Goa's only one for emergency cardiac care.",
+    "Robotic hip and knee replacement, including what the hospital says is Goa's first ROSA robotic knee system.",
+    "Neuro-spine care supported by neuro-navigation technology for selected complex cases.",
+    "Dialysis centre that the hospital states provides 1,200+ monthly sessions.",
+    "24x7 emergency and trauma care, with a 3D-4K laparoscopic system for minimally invasive surgery."
+  ],
+  "facts": [
+    "Records reviewed by the international-patient team",
+    "Appointment coordination; confirm visa support",
+    "Request an interpreter before arrival",
+    "Accommodation arrangements can be assisted",
+    "Follow-up agreed with your specialist"
+  ],
+  "cards": [
+    "The international-patient team can discuss pre-travel record review.",
+    "Single point of contact for appointments; confirm airport transfer needs.",
+    "Confirm the medical visa process and attendant documents with the team.",
+    "Request language assistance in advance; confirm your language.",
+    "Accommodation arrangements can be assisted; confirm options and charges.",
+    "Follow-up with the Goa team and a local doctor may be possible."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Yes. You can discuss pre-travel medical-record review and appointment coordination with the international-patient team. This is useful before booking flights for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate may be given from the medical information available. The final amount can change after examination, extra investigations, complications or a change in the treatment plan."
+    ],
+    [
+      "Does the hospital assist with travel and medical coordination?",
+      "Yes. The hospital describes a dedicated international-patient team, appointment coordination and help with international medical-assistance and insurance requirements. Confirm the exact services for your case."
+    ],
+    [
+      "Is accommodation arranged?",
+      "The hospital states accommodation arrangements can be assisted through its international-patient services. Confirm the options, location and charges before arrival. Airport transfer should also be agreed in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Request language assistance before arrival and confirm whether an interpreter for your language can be arranged."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures, mainly robotic hip and knee replacement. Suitability depends on your diagnosis, anatomy, medical condition and the surgeon's recommendation."
+    ],
+    [
+      "Can international patients receive cardiac treatment?",
+      "The hospital provides cardiology and interventional cardiac services, including catheter-based procedures and a cath lab. Get a specialist review to confirm your cardiac condition can be treated there."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your specialist before discharge. Depending on treatment, ongoing contact with the Goa team and coordination with a local doctor may be possible."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Pawan Rajurkar",
+      "role": "Joint Reconstruction & Orthopaedics",
+      "note": "Hip, knee and shoulder joint replacement"
+    },
+    {
+      "name": "Dr. Sujit Lugun",
+      "role": "Consultant Interventional Cardiologist"
+    },
+    {
+      "name": "Dr. Jose F. Alvares",
+      "role": "Senior Consultant Gastroenterologist"
+    },
+    {
+      "name": "Dr. Victor Coelho",
+      "role": "Consultant Urologist"
+    },
+    {
+      "name": "Dr. Shreeram Dhakankar",
+      "role": "Orthopaedic & Joint Replacement"
+    },
+    {
+      "name": "Dr. Madhuja Sawaiker",
+      "role": "Senior Consultant Urologist"
+    },
+    {
+      "name": "Dr. Prithi Araujo",
+      "role": "Senior Consultant Physician"
+    },
+    {
+      "name": "Dr. Robert Da Costa",
+      "role": "Consultant, Chest & Critical Care"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Doc gives no estimate timing or payment terms, so estimate_note is empty. Medical Value Travel Facilitator and Nursing Excellence recognitions are in the doc but not shown.",
+    "Doc names Dr. Franzil Miranda (radiology) with no photo; 16 photos exist and only 8 are used."
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "ahmedabad-institute-of-medical-services-aims-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/AHMEDABAD INSTITUTE OF MEDICAL SERVICES (AIMS), AHMEDABAD",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "AIMS Hospital Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/5.webp",
+        "focus": 0.4,
+        "alt": "AIMS Hospital Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/6.webp",
+        "focus": 0.4,
+        "alt": "AIMS Hospital Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/4.webp",
+        "focus": 0.4,
+        "alt": "AIMS Hospital Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Darshan Patel",
+    "Dr. Disha Popat",
+    "Dr. Gunjan Shah",
+    "Dr. Maulik P. Patel",
+    "Dr. Niket Shah",
+    "Dr. Rushikesh Ghadhavi",
+    "Dr. Shreya Butala",
+    "Dr. Soham Shah",
+    "Dr. Varun Sibal"
+  ],
+  "name": "AIMS Hospital Ahmedabad",
+  "short": "AIMS",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "ortho",
+    "neuro",
+    "gi",
+    "urology",
+    "womens"
+  ],
+  "tagline": "Cardiac Care | Orthopaedics | Neurosciences",
+  "lede": "Ahmedabad Institute of Medical Services (AIMS) in Paldi, Ahmedabad is a multispecialty hospital offering medical and surgical care. Specialist review of your reports helps match your diagnosis to the right team.",
+  "about": "Ahmedabad Institute of Medical Services (AIMS) is a multispecialty healthcare facility in Paldi, Ahmedabad, Gujarat. It offers general medicine, general surgery, orthopaedics, cardiac care, neurosciences, gastrointestinal care, urology, women's health and critical care. Treatment is planned after diagnosis-specific specialist assessment.",
+  "why": [
+    "Multispecialty hospital in Paldi, Ahmedabad with medical and surgical services.",
+    "Cardiac, orthopaedic, neurosciences, gastrointestinal, urology and women's health teams.",
+    "Hospital-based inpatient and critical-care support for seriously ill patients.",
+    "Diagnostic investigations arranged to match your condition and treatment plan.",
+    "Rehabilitation and physiotherapy support during recovery after surgery or illness.",
+    "Records can be sent before travel so the right specialist team can be identified."
+  ],
+  "facts": [
+    "Pre-travel review of your medical records",
+    "Visa assistance to be confirmed with the hospital",
+    "Interpreter support to be requested in advance",
+    "Accommodation planned to suit your recovery stay",
+    "Follow-up agreed with the treating team"
+  ],
+  "cards": [
+    "Send reports and imaging before travel for specialist review.",
+    "Airport transfer and arrival help; confirm in advance.",
+    "Medical visa and attendant paperwork; confirm what is offered.",
+    "Request interpreter support before you arrive.",
+    "Plan stay near the hospital for recovery and attendant needs.",
+    "Agree a follow-up plan with your team before leaving Ahmedabad."
+  ],
+  "faq": [
+    [
+      "Can my medical reports be reviewed before I travel to Ahmedabad?",
+      "Patients should ask AIMS whether pre-travel record review and specialist consultation are available. This is useful before booking flights for complex treatment. Send reports, imaging and previous treatment records."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "Request a written preliminary estimate based on your records. The final amount may change after examination, additional investigations, complications or a change in the treatment plan."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Confirm with AIMS what help is currently available for medical visa and attendant documentation. Please also check the current Indian visa rules for your nationality before you travel."
+    ],
+    [
+      "Can airport pickup and accommodation be arranged?",
+      "Confirm in advance whether airport transport, accommodation coordination or other arrival help is available for your journey. Plan accommodation for your recovery period as well as the hospital stay."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter support before arrival and confirm that your language can be covered. Consent, medication and discharge advice should be clearly understood by you and your attendant."
+    ],
+    [
+      "Is minimally invasive or robotic surgery available?",
+      "Confirm whether your procedure can be done by a robotic, laparoscopic or other minimally invasive approach. Suitability depends on your diagnosis, anatomy and the treating surgeon's recommendation."
+    ],
+    [
+      "Can complex or transplant patients be treated at AIMS?",
+      "Confirm that the specific transplant or complex treatment programme is available before travelling. Eligibility needs detailed medical assessment and, where applicable, donor, recipient and regulatory evaluation."
+    ],
+    [
+      "How long should I stay in Ahmedabad after surgery?",
+      "It varies with the procedure and your recovery. Ask for both the expected inpatient stay and the recommended recovery period after discharge before you book a return flight."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Gunjan Shah",
+      "role": "General Medicine & Cardiology",
+      "note": "MBBS, MD (General Medicine), DM (Cardiology)"
+    },
+    {
+      "name": "Dr. Rushikesh Ghadhavi",
+      "role": "Neurosurgery",
+      "note": "MCh and DNB (Neurosurgery)"
+    },
+    {
+      "name": "Dr. Soham Shah",
+      "role": "General Surgery & CVTS",
+      "note": "MS (General Surgery), MCh (CVTS)"
+    },
+    {
+      "name": "Dr. Niket Shah",
+      "role": "Orthopaedics",
+      "note": "DNB (Orthopaedics)"
+    },
+    {
+      "name": "Dr. Shreya Butala",
+      "role": "Gastroenterology",
+      "note": "DM (Gastroenterology)"
+    },
+    {
+      "name": "Dr. Darshan Patel",
+      "role": "Urology",
+      "note": "MS (Urology), DNB (Urology)"
+    },
+    {
+      "name": "Dr. Disha Popat",
+      "role": "Obstetrics & Gynaecology",
+      "note": "MS, DNB (Obstetrics & Gynaecology)"
+    },
+    {
+      "name": "Dr. Maulik P. Patel",
+      "role": "Critical Care Medicine",
+      "note": "IDCCM (Critical Care Medicine)"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document gives no bed count, accreditations, technology or named international services; it says to confirm these with AIMS.",
+    "Dr. Varun Sibal (Cardiology) is in the document but has no photo, so he is left out."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "apollo-hospitals-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/APOLLO HOSPITALS AHMEDABAD",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/1.jpg",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/2.jfif",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/3.jfif",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/2.jfif",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/1.jpg",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/3.jfif",
+        "focus": 0.4,
+        "alt": "Apollo Hospitals Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Akash Shah",
+    "Dr. Chirag A. Shah",
+    "Dr. Chirag Desai",
+    "Dr. Daria Singh",
+    "Dr. Dhruv B. Patel",
+    "Dr. Haresh Patel",
+    "Dr. Jay Prakash Neema",
+    "Dr. Kavita Parihar",
+    "Dr. Krunal Soni",
+    "Dr. Lt. Gen. Velu Nair",
+    "Dr. Manjulata Anchalia",
+    "Dr. Sameer Dani",
+    "Dr. Shravan Bohra",
+    "Dr. Somesh Desai",
+    "Dr. Sucheta Mudgerikar",
+    "Dr. Sudhir Adalti",
+    "Dr. Swati Upadhayay",
+    "Dr. Utpal Shah",
+    "Dr. Vipul Worah"
+  ],
+  "name": "Apollo Hospitals Ahmedabad",
+  "short": "Apollo Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "neuro",
+    "ortho",
+    "kidney",
+    "liver"
+  ],
+  "tagline": "Cardiac Sciences | Cancer Care | Transplants",
+  "lede": "Apollo Hospitals Ahmedabad is a multispeciality hospital at GIDC Bhat, established in 2003. Explore cardiac, cancer, neuro, orthopaedic and transplant care with international patient support.",
+  "about": "Apollo Hospitals International Ltd., Ahmedabad is at Plot No. 1A, Ahmedabad-Gandhinagar Road, GIDC Bhat, Ahmedabad. Established in 2003, its international profile lists 276+ beds, 30+ doctors and 13+ specialties. The international patient team covers record review, cost estimates, visa help, airport pickup, accommodation and interpretation.",
+  "why": [
+    "Multispeciality hospital established in 2003 with an international profile of 276+ beds.",
+    "Cardiac sciences, neurosciences, orthopaedics, cancer, emergency medicine and solid organ transplant.",
+    "Cancer care covers surgery, chemotherapy, immunotherapy, targeted therapy, advanced radiation and BMT.",
+    "Transplant services listed include kidney, liver, heart, lung, pancreas and multi-organ.",
+    "Critical care includes ECMO/ECPR, renal replacement therapy and neuro-critical care.",
+    "Robotic surgery for selected cancer, urology, gynaecology, colorectal and orthopaedic procedures."
+  ],
+  "facts": [
+    "Medical record review and treatment planning",
+    "Visa assistance with documentation",
+    "Language interpretation on request",
+    "Airport pickup and accommodation help",
+    "Follow-up planned with your treating specialist"
+  ],
+  "cards": [
+    "Submit records for specialist review and treatment planning.",
+    "Help with airport pickup and arrival arrangements.",
+    "Assistance with medical visa requirements.",
+    "Language interpretation; request it before arrival.",
+    "Accommodation help; hotel or serviced apartment near the hospital.",
+    "Follow-up and records planned before you go home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Ahmedabad?",
+      "Yes. Apollo provides international patient assistance for medical coordination and treatment planning. Submit your available records before travelling, particularly for complex cases."
+    ],
+    [
+      "Can I obtain an approximate treatment cost in advance?",
+      "An estimated expenditure can be discussed from your medical information and proposed treatment. The final amount may change after examination, extra investigations, complications or a change in plan."
+    ],
+    [
+      "Does the hospital assist with medical visa documentation?",
+      "Yes. Apollo's international patient services include help with visa-related requirements. Please check the current documentation rules before you travel."
+    ],
+    [
+      "Does Apollo Hospitals Ahmedabad arrange airport pickup and accommodation?",
+      "Yes. International patient services include help with airport pickup and accommodation. Tell the team your requirements in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language interpretation is part of Apollo's international patient support. Request your language before arrival."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage and the treating surgeon's recommendation."
+    ],
+    [
+      "Can transplant patients be treated at Apollo Hospitals Ahmedabad?",
+      "Apollo lists kidney, liver, heart, lung, pancreas and selected multi-organ transplant services. Eligibility and donor suitability need detailed evaluation and compliance with Indian regulations."
+    ],
+    [
+      "Can I follow up after returning to my home country?",
+      "Follow-up should be discussed with your specialist before discharge. Take full records, prescriptions and follow-up instructions, and coordinate with your local physician."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sameer Dani",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Utpal Shah",
+      "role": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+      "name": "Dr. Sudhir Adalti",
+      "role": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+      "name": "Dr. Jay Prakash Neema",
+      "role": "Radiation Oncology",
+      "note": "MD (Radiotherapy)"
+    },
+    {
+      "name": "Dr. Haresh Patel",
+      "role": "Nephrology & Kidney Transplant"
+    },
+    {
+      "name": "Dr. Somesh Desai",
+      "role": "Neurosciences"
+    },
+    {
+      "name": "Dr. Krunal Soni",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Chirag Desai",
+      "role": "Gastroenterology & Hepatology",
+      "note": "Surgical gastroenterology specialist"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Doctor experience years are garbled in the source text, so no experience notes are used.",
+    "No accreditations stated. The document gives 276+ beds for the current international profile."
+  ]
+}

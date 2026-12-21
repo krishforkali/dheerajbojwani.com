@@ -1,0 +1,55 @@
+{
+  "name": "Artemis Hospital Gurugram",
+  "short": "Artemis Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "liver", "ortho", "neuro", "kidney", "robotic"],
+  "tagline": "Cancer Care | Transplantation | Robotic Surgery",
+  "lede": "A multi-speciality tertiary-care hospital in Sector 51, Gurugram, with 750+ beds and 14 Centres of Excellence. Artemis Hospital Gurugram has a dedicated international patient service.",
+  "about": "Artemis Hospital is a multi-speciality and tertiary-care hospital in Sector 51, Gurugram, Haryana, established in 2007. It describes its campus as having 750+ beds, 40+ specialties and 14 Centres of Excellence. The international patient team supports overseas patients with opinions, treatment planning, travel, accommodation, language support and follow-up.",
+  "why": [
+    "750+ beds, 40+ specialties and 14 Centres of Excellence on one Gurugram campus.",
+    "Medical, surgical and radiation oncology working together on cancer treatment plans.",
+    "Liver and kidney transplant services backed by specialist teams and critical care.",
+    "Robotic and minimally invasive surgery for selected urological, GI and gynaecological procedures.",
+    "Orthopaedic, joint replacement and spine services alongside neurosurgery and neurology.",
+    "Pre-travel medical evaluation so treatment planning can begin before you fly."
+  ],
+  "facts": [
+    "Records reviewed before you travel",
+    "Visa and travel coordination support",
+    "Language support, request in advance",
+    "Accommodation planning near the hospital",
+    "Follow-up coordinated after you return home"
+  ],
+  "cards": [
+    "Send reports for specialist review and a preliminary plan before you travel.",
+    "Travel coordination and airport transfers for international patients.",
+    "Help with visa-related coordination; check current Indian visa rules.",
+    "Language support, with interpreters requested before arrival.",
+    "Help planning accommodation for the patient and attendant.",
+    "Follow-up coordinated with your treating team after discharge."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Yes. International patients can begin medical evaluation and treatment planning before travelling. Pre-travel review is useful for complex cancer, transplant, cardiac, neurological, orthopaedic and major surgical cases."],
+    ["Can I get an approximate treatment cost in advance?", "Yes. You can request an estimate based on your records and the proposed plan. The final amount may change after examination, extra investigations, a change in treatment, complications or a longer stay."],
+    ["Does the hospital help with medical visa documents?", "Artemis provides help with travel and visa-related coordination. Patients and attendants should check the current Indian medical visa requirements and obtain all documents before travelling."],
+    ["Is airport pickup and accommodation arranged?", "The international patient service can help with travel coordination, airport transfers and accommodation planning. Share your arrival details, appointment, mobility needs and expected length of stay in advance."],
+    ["Are interpreters available?", "Language support is available, subject to the language needed and arrangements. If you need a specific interpreter, ask before arrival, especially for consent and aftercare instructions."],
+    ["Is robotic surgery available?", "Yes. Artemis has robotic and minimally invasive surgery for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage, previous treatment, general health and the surgeon's advice."],
+    ["Can transplant patients be treated at Artemis Hospital?", "Yes. Artemis has liver and kidney transplant services with specialist teams and critical care. Recipient and, where relevant, donor evaluation is needed, and eligibility must follow Indian regulations."],
+    ["Can I follow up after returning to my home country?", "Yes. Follow-up can be coordinated with the treating team after discharge. Before leaving India, collect your discharge summary, reports, prescriptions, follow-up schedule and team contact instructions."]
+  ],
+  "doctors": [
+    {"name": "Dr. Shyam Sunder Mahansaria", "role": "GI Surgery & Liver Transplantation", "note": "Consultant"},
+    {"name": "Dr. Parveen Yadav", "role": "Surgical Oncology & Thoracic Surgery", "note": "Chairperson"},
+    {"name": "Dr. Tapan Singh Chauhan", "role": "Surgical Oncology", "note": "Associate Chief"},
+    {"name": "Dr. Hemant Sharma", "role": "Robotic Joint Replacement & Sports", "note": "Chairperson"},
+    {"name": "Dr. Rajiv Yadav", "role": "Urology & Robotic Surgery", "note": "Chairperson"},
+    {"name": "Dr. Varun Mittal", "role": "Kidney Transplant & Uro-Oncology", "note": "Head, Kidney Transplant"},
+    {"name": "Dr. Pawan Goyal", "role": "Neurosurgery", "note": "Consultant"},
+    {"name": "Dr. D. K. Jhamb", "role": "Cardiology (Unit IV)", "note": "Chief"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document gives no accreditation, so none listed.", "Doc lists 13 doctors; first photo name starts with '. ' (. Dr. Hari Goyal), not used."]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Rainbow Children's Hospital Hyderabad",
+  "short": "Rainbow Children's Hospital",
+  "accreditations": ["jci", "nabh"],
+  "specialities": ["paeds", "neonatal", "cardiac", "cancer", "neuro", "maternity"],
+  "tagline": "Paediatrics | Neonatal ICU | Heart Institute",
+  "lede": "Rainbow Children's Hospital & BirthRight is a children's and women's healthcare network in Hyderabad. Its Banjara Hills flagship has 250+ beds and Level 3 and 4 NICU care.",
+  "about": "Rainbow Children's Hospital & BirthRight is a children's, newborn and women's healthcare network in Hyderabad. The Banjara Hills flagship was established in 1999, has 250+ beds and is listed as NABH and JCI accredited. The Hyderabad network has seven hospitals and one outpatient clinic, and the international patient team supports families from first enquiry to follow-up.",
+  "why": [
+    "Banjara Hills flagship, established 1999, lists 250+ beds and tertiary and quaternary paediatric care.",
+    "Level 3 and Level 4 NICU and PICU care for seriously ill newborns and children.",
+    "Rainbow Children's Heart Institute offers paediatric cardiology and cardiac surgery.",
+    "Paediatric haematology-oncology and BMT; the hospital states it has treated 1,400+ paediatric cancer cases.",
+    "Paediatric liver and kidney transplant services are listed for selected children.",
+    "BirthRight offers obstetrics, gynaecology, maternity and fertility services."
+  ],
+  "facts": [
+    "Free medical opinion and report review",
+    "Visa invitation letters and visa assistance",
+    "Interpreter services for non-English speakers",
+    "Hotel, guesthouse and attendant stay help",
+    "Online follow-up consultations"
+  ],
+  "cards": [
+    "Free medical opinion, report review and cost-estimate support before travel.",
+    "Airport pickup and drop, ticketing support and local SIM and forex help.",
+    "Visa invitation letters and help with medical visa paperwork.",
+    "Interpreters for non-English-speaking families, requested in advance.",
+    "Hotel or guesthouse booking and attendant stay help, by budget.",
+    "Online follow-up consultations after treatment."
+  ],
+  "faq": [
+    [
+      "Can my child's reports be reviewed before we travel to Hyderabad?",
+      "Yes. Rainbow's international patient service offers pre-arrival medical opinion and report review. Families can upload available reports, which helps identify the right specialist and the likely treatment pathway."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. Cost-estimate support is part of the pre-arrival services. The final amount can change after examination, repeat investigations, a change in treatment, complications or a longer admission."
+    ],
+    [
+      "Does Rainbow help with medical visa documents?",
+      "Yes. Once treatment arrangements are confirmed, Rainbow can issue a visa requisition or invitation letter for the Indian Embassy. It needs passport details for the patient and the medical attendant."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Yes. Rainbow lists airport pickup and drop, hotel or guesthouse booking and attendant stay help. Please confirm the arrangements and the accommodation location before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Interpreter services are available for non-English-speaking international patients and families. Please request the language you need before you arrive."
+    ],
+    [
+      "What is the Rainbow Children's Heart Institute?",
+      "It is a specialised unit at Banjara Road No. 10 offering paediatric cardiology, cardiothoracic surgery, cardiac imaging, cardiac catheterisation, electrophysiology and fetal cardiac services."
+    ],
+    [
+      "Does Rainbow provide paediatric transplantation?",
+      "Yes. Paediatric liver and kidney transplantation are listed for selected children. Eligibility needs detailed specialist and regulatory evaluation, including records for the child and any donor."
+    ],
+    [
+      "Can my child's follow-up continue after returning home?",
+      "Yes. Online follow-up consultations are offered after treatment. Take the discharge summary, reports, prescriptions and follow-up plan with you, and agree the review schedule before you leave India."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr_Krishnan_Ganapathy_Subramaniam", "role": "Paediatric Cardiothoracic Surgery", "note": "Director, 20 years of experience"},
+    {"name": "Dr_Nageswara_Rao_Koneti", "role": "Chief Paediatric Cardiologist", "note": "Rainbow Children's Heart Institute"},
+    {"name": "Dr_Ramesh_Konanki", "role": "Paediatric Neurology", "note": "Director of Neurosciences"},
+    {"name": "Dr_Dinesh_Kumar_Chirla", "role": "Director, Intensive Care Services", "note": "32 years of experience"},
+    {"name": "Dr_Mettu_Srinivas_Reddy", "role": "Liver Transplantation & HPB Surgery", "note": "Group Director, Banjara Hills"},
+    {"name": "Dr_Harish_Jayaram", "role": "Paediatric Surgery & Urology"},
+    {"name": "Dr_Kapil_Bhagwatrao_Sachane", "role": "Neonatology & Paediatric ICU"},
+    {"name": "Dr_Satya_Prasad_Vvr", "role": "Paediatric Nephrology"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Accreditations and 250+ beds are for the Banjara Hills flagship only. Source says the Hyderabad network has seven hospitals.",
+    "Photo list has 21 names; 8 used. Agent note mentioned 7 photos, which did not match this skeleton."
+  ]
+}

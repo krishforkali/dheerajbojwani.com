@@ -1,0 +1,79 @@
+{
+  "name": "Aster Hospital Margao Goa",
+  "short": "Aster Hospital",
+  "accreditations": [],
+  "specialities": ["cancer", "gynae", "urology", "ortho", "cardiac", "paeds"],
+  "tagline": "Oncology Daycare | Gynaecology | Urology",
+  "lede": "Aster Hospital is a private multispeciality hospital at Monte Hill, Margao, South Goa. Sunrise Oncology Centre operates from its premises, alongside surgical, gynaecology, urology and orthopaedic services.",
+  "about": "Aster Hospital is a private multispeciality hospital on Chapel Road, next to Holy Spirit Church, Monte Hill, Margao, Goa 403601. Sunrise Oncology Centre operates from the premises and offers chemotherapy, immunotherapy, targeted therapy and supportive cancer care. International patients should confirm the specialist, procedure and support services with the hospital before travel.",
+  "why": [
+    "Private multispeciality hospital at Monte Hill, Margao, South Goa.",
+    "Sunrise Oncology Centre operates from the hospital premises.",
+    "Oncology services include chemotherapy, immunotherapy and targeted therapy.",
+    "The oncology centre states it has operated in Margao since November 2018.",
+    "The centre has a six-bedded ward and infusion facilities.",
+    "Gynaecology, urology, orthopaedic and laparoscopic surgery specialists are listed."
+  ],
+  "facts": [
+    "Confirm report review with the hospital",
+    "Confirm visa paperwork help with the hospital",
+    "Request interpreter help before arrival",
+    "Confirm accommodation help with the hospital",
+    "Agree follow-up with your doctor before discharge"
+  ],
+  "cards": [
+    "Ask the hospital to confirm records review and a preliminary opinion before travel.",
+    "Confirm airport transport directly; it should not be assumed.",
+    "Confirm visa and attendant documentation help, and check official rules.",
+    "Request interpreter assistance before you arrive.",
+    "Hotels or serviced apartments near Margao can suit longer stays.",
+    "Agree follow-up with your specialist and collect discharge records."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Goa?",
+      "Contact Aster Hospital and the relevant specialist to confirm whether your reports can be reviewed before travel and a preliminary consultation arranged. This is advisable for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Request a written estimate based on your records and proposed treatment. The final amount may change after examination, extra investigations, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm directly with Aster Hospital whether medical visa or attendant documentation help is available. Check current Indian visa rules through official government sources."
+    ],
+    [
+      "Does Aster Hospital arrange airport pickup and accommodation?",
+      "Confirm directly with the hospital whether airport transport or accommodation help is available. These services should not be assumed to be included."
+    ],
+    [
+      "Are interpreters available?",
+      "Request interpreter or language assistance before arrival if you need it. You and your attendant should clearly understand the diagnosis, consent forms, medicines and aftercare advice."
+    ],
+    [
+      "Does the hospital provide cancer treatment beyond surgery?",
+      "Sunrise Oncology Centre operates from the premises and offers chemotherapy, immunotherapy, targeted therapy and supportive care. Confirm whether surgery, radiation or advanced imaging need referral."
+    ],
+    [
+      "Can transplant patients be treated at Aster Hospital?",
+      "Do not assume organ transplantation is performed at Aster Hospital, Margao. Patients needing liver, kidney or other transplants should confirm an authorised transplant centre first."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree follow-up with your treating specialist before discharge. Collect discharge records, prescriptions, reports, imaging and follow-up instructions for your local doctor."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. Vishal Vishwanath Gude", "role": "Gynaecology / Women's Health"},
+    {"name": "Dr. Rajendra Nerli", "role": "Urology"},
+    {"name": "Dr. Sandep Fowkar", "role": "Orthopaedics"},
+    {"name": "Dr. Judith Da Costa Das", "role": "Laparoscopic / General Surgery"},
+    {"name": "Dr. Sujoy Arun Das", "role": "General Surgery"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Dr. Teresa Ferreira has a photo but is not named in the document, so she is excluded. Document lists oncologists Dr. Vijay V. Sharnangat and Dr. Bharat Bhosale (no photos).",
+    "Bed count conflicts (about 50 in listings, older records differ), so omitted. No accreditations stated; many services marked 'confirm with hospital'."
+  ]
+}

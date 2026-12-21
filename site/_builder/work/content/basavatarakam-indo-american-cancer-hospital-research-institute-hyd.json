@@ -1,0 +1,113 @@
+{
+  "name": "Basavatarakam Cancer Hospital Hyderabad",
+  "short": "Basavatarakam Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "gi",
+    "ent",
+    "urology",
+    "pulmo",
+    "paeds"
+  ],
+  "tagline": "Cancer Care | Radiation | Bone Marrow",
+  "lede": "Basavatarakam Indo-American Cancer Hospital & Research Institute in Banjara Hills, Hyderabad is a dedicated cancer hospital of more than 500 beds, open since 2000.",
+  "about": "Basavatarakam Indo-American Cancer Hospital & Research Institute is a dedicated cancer-care hospital at Road No. 10, Banjara Hills, Hyderabad. Inaugurated in 2000 as a not-for-profit trust hospital, it has more than 500 beds, nine operation theatres and six linear accelerators. A senior medical oncologist coordinates international-patient admissions, treatment and discharge.",
+  "why": [
+    "Dedicated cancer hospital with more than 500 beds, inaugurated in 2000.",
+    "Surgical, medical and radiation oncology within one institution.",
+    "Six linear accelerators, plus Tomotherapy, Versa HD, brachytherapy and IORT.",
+    "PET-CT with cyclotron, SPECT and whole-body DOTANOC PET imaging.",
+    "Dedicated bone marrow transplantation unit and paediatric oncology services.",
+    "Tumor Board review for complex cases and nine operation theatres."
+  ],
+  "facts": [
+    "Records review by oncology team before travel",
+    "Confirm visa support with the hospital",
+    "Request language support before arrival",
+    "Accommodation near Banjara Hills",
+    "Follow-up plan agreed before discharge"
+  ],
+  "cards": [
+    "Submit records for specialist review; complex cases go to the Tumor Board.",
+    "Discuss airport transport with the coordination team before arrival.",
+    "Confirm visa support and supporting documents with the hospital.",
+    "Request language assistance before arrival.",
+    "Accommodation in Banjara Hills suits radiotherapy and chemotherapy visits.",
+    "A senior medical oncologist monitors international admissions through discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Hyderabad?",
+      "Contact the international-patient or oncology coordination team about a preliminary specialist review of your records. This is valuable before booking flights for complex cancer treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "A preliminary estimate can be requested from your diagnosis, records and proposed treatment. The final cost may change after examination, pathology review, extra investigations or changes in treatment."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Confirm the visa-related help the hospital can give before you travel. Also verify current Indian medical-visa requirements for you and your attendant."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Discuss airport transport and accommodation with the coordination team before arrival. Confirm the exact arrangements and costs in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "If you need support in a language other than those routinely used by your team, request it before arrival. This matters for consent, chemotherapy instructions and discharge advice."
+    ],
+    [
+      "Is advanced radiation treatment available?",
+      "Yes. The hospital has six linear accelerators and techniques such as Tomotherapy, Versa HD, RapidArc/VMAT, image-guided radiation, brachytherapy and intraoperative radiotherapy. The right technique depends on cancer type and stage."
+    ],
+    [
+      "Can international patients undergo bone marrow transplantation?",
+      "The hospital has a dedicated bone marrow transplantation programme. Leukaemia, lymphoma and myeloma patients need detailed haematology assessment and, where relevant, donor assessment before transplant is considered."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Discuss follow-up with the treating team before discharge. Take your discharge summaries, pathology reports, imaging, treatment details, prescriptions and instructions so your local doctor can continue care."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr_T_Subramanyeshwar_Rao",
+      "role": "Medical Director, Surgical Oncology"
+    },
+    {
+      "name": "Dr_Deleep_Kumar_Gudipudi",
+      "role": "HOD, Radiation Oncology"
+    },
+    {
+      "name": "Dr_Senthil_J_Rajappa",
+      "role": "Consultant, Medical Oncology"
+    },
+    {
+      "name": "Dr_Sujit_C_Patnaik",
+      "role": "Surgical Oncology (GI & Thoracic)"
+    },
+    {
+      "name": "Dr_Chandra_C_K_Naidu",
+      "role": "Surgical Oncology (Breast)"
+    },
+    {
+      "name": "Dr_Sompalli_Sreerama_Krishnaiah",
+      "role": "Paediatric Oncology"
+    },
+    {
+      "name": "Dr_Hemant_Kumar_Onkar_Nemade",
+      "role": "Surgical Oncology (Head & Neck)"
+    },
+    {
+      "name": "Dr_Rakesh_M_Sharma",
+      "role": "Surgical Oncology (Uro-Oncology)"
+    }
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": [
+    "Cancer-only hospital: only 'cancer' is directly supported; gi, ent, urology, pulmo, paeds chosen as closest (GI, head-and-neck, urological, lung and paediatric oncology).",
+    "No accreditation stated. Display name shortened from the long official name to fit 50 characters."
+  ]
+}

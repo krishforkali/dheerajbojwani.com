@@ -1,0 +1,173 @@
+{
+  "slug": "zydus-hospitals-ahmedabad-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/AHMEDABAD/ZYDUS HOSPITALS",
+  "city": "Ahmedabad",
+  "doctors_dir": "Doctor",
+  "images": {
+    "hero": {
+      "file": "infra/2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "infra/3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "infra/2.webp",
+        "focus": 0.4,
+        "alt": "Zydus Hospitals Ahmedabad, photo 1"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Zydus Hospitals Ahmedabad, photo 2"
+      },
+      {
+        "file": "infra/1.png",
+        "focus": 0.4,
+        "alt": "Zydus Hospitals Ahmedabad, photo 3"
+      },
+      {
+        "file": "infra/3.webp",
+        "focus": 0.4,
+        "alt": "Zydus Hospitals Ahmedabad, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [
+    "Dr. Akanksha Garg",
+    "Dr. Anand Khakhar",
+    "Dr. Bhavesh Roy",
+    "Dr. Himanshu Sharma",
+    "Dr. Jatin Bhojani",
+    "Dr. Mahesh D. Patel",
+    "Dr. Maulik Patwa",
+    "Dr. Mithun Shah",
+    "Dr. Nidhi Jain",
+    "Dr. Raj Patel",
+    "Dr. Raman Patel",
+    "Dr. Rohit Dominic Jawahar Rebello",
+    "Dr. Samir Nanavati",
+    "Dr. Sandeep Agarwala",
+    "Dr. Satish Patel",
+    "Dr. Tejas Thakker",
+    "Dr. Yash Patel",
+    "Dr. Yatin Desai"
+  ],
+  "name": "Zydus Hospitals Ahmedabad",
+  "short": "Zydus Hospitals",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "liver",
+    "kidney",
+    "ortho",
+    "robotic"
+  ],
+  "tagline": "Cancer Care | Cardiac Sciences | Transplants",
+  "lede": "A 550-bed super-speciality hospital at Sola, S.G. Highway, Ahmedabad. Explore cancer, cardiac, transplant, orthopaedic and robotic surgery care at Zydus Hospitals, with a Foreign Patients Desk.",
+  "about": "Zydus Hospitals is a 550-bed super-speciality hospital on 16 floors and two basement levels, on Zydus Hospitals Road near Sola Bridge, S.G. Highway, Ahmedabad. It offers cardiac sciences, cancer care, neurosciences, orthopaedics, spine, nephrology and GI surgery, with liver, kidney, heart and bone marrow transplant programmes. A dedicated Foreign Patients Desk assists overseas patients and their relatives.",
+  "why": [
+    "550 beds across 16 floors and two basement levels, with many specialities under one roof.",
+    "Zydus Cancer Hospital with surgical, medical and radiation oncology, plus a tumour-board model.",
+    "Liver, kidney, heart and bone marrow transplant programmes.",
+    "Da Vinci Xi robotic programme reporting more than 2,000 robotic surgeries.",
+    "32-slice PET-CT, Gamma Camera SPECT and radiation therapy for cancer care.",
+    "24x7 critical care with ECMO support, renal-replacement therapy and transplant ICU."
+  ],
+  "facts": [
+    "Treatment and cost information from the desk",
+    "Visa and invitation documentation help",
+    "Language translators on request",
+    "Accommodation for patients and relatives",
+    "Follow-up agreed with the treating team"
+  ],
+  "cards": [
+    "Share your medical information for treatment and cost information before you travel.",
+    "Transportation and ambulance services where required.",
+    "Help with the visa process and invitation documentation.",
+    "Language translators; request your language before arrival.",
+    "Accommodation arrangements for patients and relatives.",
+    "Follow-up plan and records agreed with the treating team before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Ahmedabad?",
+      "Yes. The International Relations Department assists overseas patients with treatment information. You can share your medical information before travelling so the right consultation pathway can be planned."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "Yes. The Foreign Patients Desk provides information on treatment costs. The final amount may change after examination, extra investigations, a change in treatment or a longer stay."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "Yes. The international patient service assists with the visa process and invitation documentation. Please also verify current Indian medical visa requirements before you travel."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The international patient service assists with transportation and accommodation for overseas patients and accompanying relatives. Confirm your arrival arrangements with the desk in advance."
+    ],
+    [
+      "Are interpreters available?",
+      "Yes. Language translation is listed among the Foreign Patients Desk services. Please request your language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. The Da Vinci Xi system is used in selected GI, thoracic, urological, gynaecological and head-and-neck surgery, and Stryker Mako for selected hip and knee replacement."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Yes. The hospital lists liver, kidney, heart and bone marrow transplantation. Eligibility and donor and recipient suitability need detailed evaluation and compliance with Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Agree the follow-up plan with your treating team before discharge. Take your records, prescriptions and reports, and confirm how communication will continue after you return home."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sandeep Agarwala",
+      "role": "Cardiac Surgeon, Heart Transplant",
+      "note": "Leads the ECMO, VAD and heart-transplant programme"
+    },
+    {
+      "name": "Dr. Bhavesh Roy",
+      "role": "Senior Interventional Cardiologist"
+    },
+    {
+      "name": "Dr. Mahesh D. Patel",
+      "role": "Surgical Oncologist",
+      "note": "GI and thoracic cancer surgery, robotic surgery"
+    },
+    {
+      "name": "Dr. Mithun Shah",
+      "role": "Medical Oncologist"
+    },
+    {
+      "name": "Dr. Anand Khakhar",
+      "role": "Liver Transplant / Hepatobiliary"
+    },
+    {
+      "name": "Dr. Yatin Desai",
+      "role": "Orthopaedics & Joint Replacement"
+    },
+    {
+      "name": "Dr. Akanksha Garg",
+      "role": "Bone Marrow Transplant & Haematology"
+    },
+    {
+      "name": "Dr. Raman Patel",
+      "role": "Senior Gynaecologist & Robotic Surgeon"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "Document does not state NABH/JCI/NABL accreditation, so none is listed. Airport pickup is not explicitly stated; only transportation help."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "SPES Superspeciality Hospital Gurugram",
+  "short": "SPES Hospital",
+  "accreditations": [],
+  "specialities": ["neuro", "spine", "ortho", "urology", "gi", "womens"],
+  "tagline": "Neuro & Spine | Critical Care | Ortho",
+  "lede": "A 100-bed hospital in Sector 11, Gurugram. SPES Superspeciality Hospital Gurugram focuses on neurology, neurosurgery, spine surgery and 24x7 critical care, alongside orthopaedics and urology.",
+  "about": "SPES Superspeciality Hospital is a 24-hour hospital at 369/20, Shanti Nagar, Beri Wala Road, near Rajiv Chowk, Sector 11, Gurugram. It states 100 beds, a high-tech laboratory and 24x7 emergency and ICU services. Overseas patients should send reports for review and confirm the treating doctor and facility before travel.",
+  "why": [
+    "100-bed hospital in Sector 11, Gurugram, stated by SPES.",
+    "Neurology, neurosurgery and spine surgery are central to its clinical profile.",
+    "24x7 emergency care and ICU or critical-care services.",
+    "Orthopaedics and joint replacement, including hip and knee procedures.",
+    "Urology and general and laparoscopic surgery services.",
+    "Obstetrics and gynaecology, paediatrics and neonatology, ENT and plastic surgery in one hospital."
+  ],
+  "facts": [
+    "Send reports for review; ask for a written estimate",
+    "Confirm visa invitation process with the hospital",
+    "Request language assistance before arrival",
+    "Arrange transport and stay near Sector 11",
+    "Agree follow-up plan with your specialist"
+  ],
+  "cards": [
+    "Ask SPES to review your records and name the specialist for your case.",
+    "Plan arrival via Delhi airport and confirm transfers with the hospital.",
+    "Confirm the visa invitation process with SPES and check current official rules.",
+    "Request language assistance before you arrive.",
+    "Stay in Sector 11 or central Gurugram for easy access to the hospital.",
+    "Agree your follow-up schedule and discharge papers before flying home."
+  ],
+  "faq": [
+    ["Can my reports be reviewed before I travel to Gurugram?", "Ask SPES to review your records before travel, especially for neurosurgery, spine, orthopaedic or surgical cases. A review helps identify the right specialist and what tests may be repeated after arrival."],
+    ["Can I get an approximate treatment cost in advance?", "Request a written preliminary estimate based on your records. The final cost can change after examination, extra investigations, a change in treatment, complications or a longer hospital or ICU stay."],
+    ["Does the hospital help with medical visa documents?", "Please confirm the current visa invitation and documentation process directly with SPES before you travel. Also check the current official Indian visa requirements for you and your attendant."],
+    ["Can SPES help with airport transfer and accommodation?", "Ask the admissions or international patient team about current airport transfer and accommodation help. Delhi airport is the main international gateway for Gurugram."],
+    ["Are interpreters available?", "Request language assistance before you arrive if you or your attendant are not comfortable in English or Hindi. Make sure consent, medicines and discharge advice are clearly understood."],
+    ["Is minimally invasive or laparoscopic surgery available?", "SPES lists general and laparoscopic surgery. Suitability depends on your diagnosis, anatomy and surgeon's advice. If you want robotic surgery, confirm that the exact procedure is offered at the Gurugram hospital."],
+    ["Does SPES treat brain and spine conditions?", "Yes. Neurology, neurosurgery and spine surgery are its main emphasis, supported by 24x7 ICU care. Send your CT or MRI images in advance and confirm which specialist will manage your case."],
+    ["Can I continue follow-up after returning home?", "Discuss follow-up with your treating specialist before discharge. Leave with a full discharge summary, prescriptions, reports and a clear follow-up schedule, and share them with your local doctor."]
+  ],
+  "doctors": [
+    {"name": "Dr. Saurabh Sharma", "role": "Neurosurgeon", "note": "MBBS, MS, MCh (Neurosurgery)"},
+    {"name": "Dr. Saurabh Chachan", "role": "Orthopaedic & Joint Replacement", "note": "MBBS, MS (Orthopaedics), MRCS (UK)"},
+    {"name": "Dr. Rohit Arora", "role": "Consultant, Orthopaedics"},
+    {"name": "Dr. Rakesh Mittal", "role": "General & Laparoscopic Surgeon"},
+    {"name": "Dr. Shekh Sajadahamad", "role": "Gastrointestinal Surgeon"},
+    {"name": "Dr. Neha Mehta", "role": "Gynaecologist & IVF Specialist"},
+    {"name": "Dr. Nehal Dhadhuk", "role": "Consultant, Obstetrics & Gynaecology"},
+    {"name": "Dr. Sachin Jain", "role": "Paediatrician & Neonatologist"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document does not confirm an international patient desk, visa or transfer services; cards and FAQ are worded as 'confirm with hospital'. Condition table names different doctors (e.g. Nikunj Mittal) than the listed doctors with photos; also SPES has a Greater Noida site, so confirm doctors consult in Gurugram."]
+}

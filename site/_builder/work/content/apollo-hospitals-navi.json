@@ -1,0 +1,79 @@
+{
+  "name": "Apollo Hospitals Navi Mumbai",
+  "short": "Apollo Hospitals",
+  "accreditations": [],
+  "specialities": ["cancer", "cardiac", "neuro", "ortho", "gi", "robotic"],
+  "tagline": "Cancer Care | Cardiac Sciences | Neurosciences",
+  "lede": "A multi-speciality tertiary-care hospital in CBD Belapur, Navi Mumbai. Explore cancer, cardiac, neuro, orthopaedic and transplant care at Apollo Hospitals Navi Mumbai, with international patient support.",
+  "about": "Apollo Hospitals Navi Mumbai is a multi-speciality tertiary-care hospital at Plot No. 13, Parsik Hill Road, Sector 23, CBD Belapur, Navi Mumbai. Its profile lists 500+ beds and 13+ specialities, with cancer, cardiac, neuro, orthopaedic and transplant services. The international patient programme supports overseas patients from the first enquiry through treatment and follow-up.",
+  "why": [
+    "Multi-speciality hospital with 500+ beds and 13+ specialities listed in its profile.",
+    "Multidisciplinary cancer care with surgical, medical and radiation oncology and tumour-board planning.",
+    "Oncology technology includes TrueBeam radiation, PET-CT and digital mammography.",
+    "Robotic and minimally invasive surgery for selected procedures, including robotic spine surgery.",
+    "Kidney and liver transplant services backed by critical care with ECMO/ECPR and renal replacement.",
+    "Apollo's international programme assists patients from 150+ countries, from first query to follow-up."
+  ],
+  "facts": [
+    "Specialist review of your records before travel",
+    "Visa-related documentation support",
+    "Interpreter support, requested in advance",
+    "Help with accommodation near CBD Belapur",
+    "Follow-up planned before you leave"
+  ],
+  "cards": [
+    "Send your records for specialist review before you book travel.",
+    "Help coordinating your arrival, with airport transport to be confirmed.",
+    "Support with visa-related documentation; check current rules first.",
+    "Interpreter support for patients and attendants, requested in advance.",
+    "Stay in or around CBD Belapur, Nerul or Seawoods, planned for recovery.",
+    "Follow-up agreed with your treating team before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel to Navi Mumbai?",
+      "Yes. Apollo's international-patient services can facilitate enquiries and specialist consultation before travel. Send your medical records for review before booking flights, especially for complex treatment."
+    ],
+    [
+      "Can I get an approximate treatment cost in advance?",
+      "An estimate can be prepared from your medical information and the proposed treatment. The final amount may change after examination, extra investigations, complications or a change in the treatment plan."
+    ],
+    [
+      "Does the hospital help with medical visa documents?",
+      "International-patient services can assist with the medical-travel process. Please confirm the current visa documentation support with the hospital before you apply."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The team can help coordinate your arrival and stay. Confirm airport transport and accommodation help for your case before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Language assistance may be available depending on the language and arrangements. Request an interpreter before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes, for selected procedures. Suitability depends on your diagnosis, anatomy, disease stage and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "The hospital provides kidney and liver transplant services. Eligibility and donor or recipient suitability need detailed evaluation and must follow Indian regulations."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Follow-up can be discussed with the treating team before discharge. Agree the communication method, tests, medicines and when an in-person return may be needed."
+    ]
+  ],
+  "doctors": [
+    {"name": "Dr. M V Reddy", "role": "Cardiac Sciences", "note": "30+ years of experience"},
+    {"name": "Dr. Krupal Reddy", "role": "Cardiac Sciences", "note": "DM (Cardiology), interventional cardiology fellowship"},
+    {"name": "Dr. Sudhir Adalti", "role": "Cardiac Surgery", "note": "MCh (Cardiothoracic & Vascular Surgery)"},
+    {"name": "Dr. Mahendra Pal", "role": "Oncology / Uro-Oncology", "note": "HBNI Fellowship in Uro-Oncology"},
+    {"name": "Dr. Irphan Shmshuddin Shaikh", "role": "Orthopaedics", "note": "Includes robotic joint replacement"},
+    {"name": "Dr. Himanshu Sharma", "role": "Urology", "note": "DNB (Urology), robotic surgery fellowship"},
+    {"name": "Dr. Amey Sonavane", "role": "Gastroenterology & Hepatology", "note": "Clinical and transplant hepatology fellowship"},
+    {"name": "Dr. Ravindra Nikalji", "role": "Nephrology & Transplants"}
+  ],
+  "estimate_note": "",
+  "costs": null,
+  "review_notes": ["Document gives no accreditations, bed/doctor counts are from Apollo profile (45+ doctors looks low for 500+ beds, not used).", "Document hedges on visa, airport pickup and accommodation help; wording kept cautious. No payment terms or prices."]
+}
