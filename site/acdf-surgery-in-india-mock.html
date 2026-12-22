@@ -677,6 +677,270 @@ if (/(^|\.)dheerajbojwani\.com$/.test(location.hostname)) {
 .ds-ht{min-width:0}
 .ds-ht .ds-kick{margin:0 0 8px}
 .ds-ht h2 span,.ds-cta h2 span{color:#F5C518}
+/* ===== Mobile / tablet responsive fixes ===== */
+html,body{max-width:100%;overflow-x:clip}
+.sf-ov>*,.ds-two>*,.ds-trio>*,.ds-conds>*,.ds-types>*,.ds-body>*,.sfe-r2>*,.sfe-r3>*,.ac-cols>*,.ds-head>*,.ds-ctaGrid>*{min-width:0}
+.sf-enq,.sf-enq form,.sf-enq input,.sf-enq select,.sf-enq textarea{max-width:100%;box-sizing:border-box}
+.sf-enq select,.sf-enq input,.sf-enq textarea{min-width:0;width:100%}
+.ds-tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+img,svg,video{max-width:100%}
+@media(max-width:1099px){.ds-refs li{font-size:13px!important}}
+@media(max-width:900px){
+.sf-ov{grid-template-columns:minmax(0,1fr)!important}
+.ds-two,.ds-trio,.ds-conds,.ds-types,.ds-duo,.ds-steps,.ds-stats,.ds-journey{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:999px){
+.ds-head h2,.ds-ht h2,.ds-head--c h2,.ds-cta h2{white-space:normal!important;font-size:clamp(22px,3.6vw,30px)!important;line-height:1.2!important;max-width:none!important}
+.ds-head{align-items:flex-start}
+.ds-head--c{align-items:center!important}
+}
+@media(max-width:700px){
+.ds-head h2,.ds-ht h2,.ds-head--c h2,.ds-cta h2{font-size:clamp(22px,6.2vw,28px)!important}
+.ds-tbl .hi{display:block;margin:0 0 6px}
+.sfe-r2{grid-template-columns:1fr!important}
+.sfe-r2:first-of-type{grid-template-columns:1fr 1fr!important}
+}
+.ds--navy .ds-kick{color:#fce798}
+@media(max-width:700px){
+.ds-head{gap:12px}
+.ds-head--c{align-items:center!important}
+.ds-ht .ds-kick,.ds-kick{font-size:11.5px;letter-spacing:.12em}
+.ds-body p,.ds-prose p,.ds-prose li,.ds-card p,.ds-steps li,.ds-steps p,.ds-type p,.ds-glass p,.ds-cost li,.ds-faq details p,.ds-note,.ds-key,.ds-callout p,.ds-alert p{font-size:16px!important;line-height:1.65!important}
+.ds-key{font-size:17px!important}
+.ds-note--blue{margin-top:28px!important}
+.ds-faq summary{padding:20px 60px 20px 18px!important;font-size:16px}
+.ds-faq summary::after{right:16px!important}
+.ds-faq details p{padding:0 18px 20px!important}
+.ds-refs{padding:4px 0!important}
+.ds-refs li{white-space:normal!important;font-size:13.5px!important;padding:12px 0 12px 30px!important;text-indent:-30px!important;overflow:visible}
+.ds-acc summary{grid-template-columns:44px minmax(0,1fr) auto}
+.ds-acc .acc-t{font-size:0;gap:0}
+.ds-acc>p,.ds-stack .ds-acc>p{padding:0 16px 18px!important}
+.ds-trio .ds-card>p{min-height:0}
+.ds-cta{padding:48px 0!important}
+.ds-ctaBtns{flex-direction:column;align-items:stretch}
+.ds-ctaBtns .n-btn,.ds-ctaWa{width:100%;justify-content:center;box-sizing:border-box}
+.ds-tbl th,.ds-tbl td{padding:12px 14px;font-size:14.5px}
+}
+@media(max-width:380px){
+.mk-w,.sf-w{padding-left:14px;padding-right:14px}
+.ds-head h2,.ds-ht h2{font-size:21px!important}
+}
+/* ===== Mobile layout v2 (facts box, tiles, stacked tables, action bar) ===== */
+.mb-bar{display:none}
+@media(max-width:700px){
+/* At a glance: compact list like a native settings table */
+#facts .ac-ftW{border-radius:16px;border:1px solid #DCE6EF;overflow:hidden}
+#facts .ac-ft thead{display:block!important}
+#facts .ac-ft thead tr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#123b5d}
+#facts .ac-ft thead th{display:none}
+#facts .ac-ft thead th:first-child{display:block;padding:0!important;background:none;font-size:0!important}
+#facts .ac-ft thead th:first-child::before{content:"Treatment parameters & facts";font-size:11.5px;letter-spacing:.08em}
+#facts .ac-ft thead tr::after{content:"12 Total";flex:none;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-size:11.5px;font-weight:700}
+#facts .ac-ft tbody tr{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:2px;padding:12px 14px!important}
+#facts .ac-ft tbody tr+tr{border-top:1px solid #E6EDF4}
+#facts .ac-ft tbody th{grid-column:1;grid-row:1;display:flex!important;align-items:center;padding:0!important;font-size:15px;line-height:1.3;white-space:normal}
+#facts .ac-ft tbody th i{flex:none;width:30px!important;height:30px!important;margin-right:12px!important}
+#facts .ac-ft tbody td{grid-column:1/-1;grid-row:2;padding:0 0 0 42px!important;font-size:14px!important;line-height:1.45;color:#475569}
+#facts .ac-ft tbody td.ac-ftC{display:block!important;grid-column:2;grid-row:1;padding:0!important;text-align:right!important}
+#facts .ac-pill{padding:4px 10px;font-size:11.5px}
+/* Conditions: two-column tiles */
+.ds-conds{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.ds-cond{flex-direction:column;gap:10px!important;padding:14px!important;background:#F6F9FC!important;border:1px solid #DCE6EF!important;border-radius:14px!important}
+.ds-cond>svg{width:38px!important;height:38px!important;padding:8px!important}
+.ds-cond b{font-size:14.5px!important;line-height:1.3}
+.ds-cond span{font-size:13px!important;line-height:1.45}
+/* Tables: stacked rows */
+.ds-tw{overflow:visible}
+.ds-tbl,.ds-tbl tbody{display:block;width:100%}
+.ds-tbl thead{display:none}
+.ds-tbl tr{display:block;padding:14px 0;border-bottom:1px solid #DCE6EF}
+.ds-tbl td,.ds-tbl th{display:block;padding:0!important;border:0!important;background:none!important}
+.ds-tbl td:first-child{margin-bottom:4px;font-size:15.5px!important;font-weight:700;color:#123b5d}
+.ds-tbl td+td{font-size:14.5px!important;line-height:1.5;color:#475569}
+.ds-tbl .hi{display:inline-block!important;width:30px!important;height:30px!important;margin:0 10px 0 0!important;vertical-align:middle}
+#s13 .ds-tbl td+td{padding-left:40px!important}
+.ds-tbl td,.ds-tbl th{width:auto!important;min-width:0!important;max-width:none!important;white-space:normal!important}
+#s7 .ds-tbl tr:last-child:nth-child(odd),#s9 .ds-tbl tr:last-child:nth-child(odd){grid-column:1/-1}
+#facts .ac-pill.ac-c1,#facts tbody th i.ac-c1{background:#E6F0FA!important;color:#1E5AA8!important}
+#facts .ac-ft tbody th,#facts .ac-ft tbody td{width:auto!important}
+#facts .ac-ft tbody th{font-size:14.5px}
+#facts .ac-pill{padding:4px 9px;font-size:11px}
+/* Diagnostics + implants: two-column tiles */
+#s7 .ds-tbl tbody,#s9 .ds-tbl tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#s7 .ds-tbl tr,#s9 .ds-tbl tr{display:flex;flex-direction:column;padding:13px 12px;background:#fff;border:1px solid #DCE6EF;border-radius:12px}
+#s7 .ds-tbl td:first-child,#s9 .ds-tbl td:first-child{font-size:14.5px!important;line-height:1.3}
+#s7 .ds-tbl td+td,#s9 .ds-tbl td+td{font-size:13px!important;line-height:1.45}
+/* Cards: icon beside heading */
+.ds-card:has(>.ds-i),.ds-glass:has(>.ds-i){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center}
+.ds-card>*,.ds-glass>*{grid-column:1/-1}
+.ds-card>.ds-i,.ds-glass>.ds-i{grid-column:1;margin:0!important}
+.ds-card>.ds-i svg,.ds-glass>.ds-i svg{width:26px!important;height:26px!important}
+.ds-card:has(>.ds-i)>h3,.ds-glass:has(>.ds-i)>h3{grid-column:2;margin:0!important}
+.ds-card>p:first-of-type,.ds-glass>p:first-of-type{margin-top:10px!important}
+/* Bottom action bar replaces floating buttons */
+.fl-btn{display:none!important}
+.mb-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.2fr;padding-bottom:env(safe-area-inset-bottom);background:#123b5d;box-shadow:0 -6px 20px rgba(18,59,93,.18)}
+.mb-bar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:54px;font:700 13.5px/1.1 Inter,sans-serif;text-decoration:none;color:#fff}
+.mb-bar svg{width:18px;height:18px;flex:none}
+.mb-bar .mb-wa{background:#1fa855}
+.mb-bar .mb-go{background:#fce798;color:#123b5d}
+body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+}
+@media(max-width:350px){.ds-conds,#s7 .ds-tbl tbody,#s9 .ds-tbl tbody{grid-template-columns:1fr!important}.mb-bar a{font-size:12.5px;gap:5px}}
+.ds-shots span em{display:block;margin-bottom:4px;font-style:normal;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B07A00}
+@media(max-width:700px){
+.ac-figIn,.ac-figWide{overflow:visible!important}
+.ac-figIn img,.ac-figWide img{min-width:0!important;width:100%!important}
+.ds-shots{display:block!important;position:relative;margin:0 0 36px!important}
+.ds-shots::before{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:2px;margin-left:-1px;background:#123b5d;border-radius:2px}
+.ds-shots li{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);align-items:center;column-gap:8px;margin:0 0 20px}
+.ds-shots li:last-child{margin-bottom:0}
+.ds-shots li::before{content:attr(data-n);grid-column:2;grid-row:1;justify-self:center;z-index:1;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#123b5d;color:#fce798;font-size:14px;font-weight:800;box-shadow:0 0 0 4px #fff}
+.ds-shots img{grid-row:1;grid-column:1;border:1px solid #DCE6EF;border-radius:12px!important;background:#fff}
+.ds-shots span{grid-row:1;grid-column:3;padding:0!important;font-size:13.5px!important;line-height:1.4;font-weight:700}
+.ds-shots li:nth-child(even) img{grid-column:3}
+.ds-shots li:nth-child(even) span{grid-column:1;text-align:right}
+.ds-shots span em{font-size:11px;margin-bottom:3px;color:#1E5AA8}
+}
+@media(max-width:700px){
+#overview .sf-ov>div:first-child{display:flex;flex-direction:column}
+#overview .sf-ov>div:first-child>*{order:2}
+#overview .sf-ov>div:first-child>.sf-h{order:0}
+#overview .sf-ov>div:first-child>.ac-figIn{order:1;margin:4px 0 20px!important;padding:6px!important;border-radius:14px}
+#overview .ac-figIn img{border-radius:10px}
+#overview .ac-figIn figcaption{display:none}
+}
+@media(max-width:700px){#enquiry{display:none!important}}
+@media(max-width:700px){.ds-head>.ds-i{display:none!important}}
+@media(max-width:700px){
+#s9 .ds-types{gap:10px!important}
+#s9 .ds-type{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center;padding:13px 14px!important;background:#fff!important;border:1px solid #DCE6EF!important;border-radius:12px!important;box-shadow:none!important}
+#s9 .ds-type .ds-tag{grid-column:1;margin:0!important;font-size:11px;padding:3px 9px}
+#s9 .ds-type h3{grid-column:2;margin:0!important;font-size:16px!important}
+#s9 .ds-type p{grid-column:1/-1;margin:6px 0 0!important;font-size:14px!important;line-height:1.5!important}
+#s9 .ds-two--fig{display:flex!important;flex-direction:column;gap:16px;margin-top:22px!important}
+#s9 .ds-two--fig>div:first-child{display:contents}
+#s9 .ds-fig{order:1;padding:12px;background:#fff;border:1px solid #DCE6EF;border-radius:12px}
+#s9 .ds-fig img{border:0!important;box-shadow:none!important;border-radius:8px!important}
+#s9 .ds-fig figcaption{font-size:12.5px;margin-top:8px}
+#s9 .ds-two--fig>div:last-child{order:2;padding:14px;background:#fff;border:1px solid #DCE6EF;border-radius:12px}
+#s9 .ds-sub{margin:0 0 8px!important;font-size:16px!important}
+#s9 .ds-tw{margin:0!important}
+#s9 .ds-tbl{display:table!important;width:100%;border-collapse:collapse}
+#s9 .ds-tbl thead{display:table-header-group!important}
+#s9 .ds-tbl tbody{display:table-row-group!important}
+#s9 .ds-tbl tr{display:table-row!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important}
+#s9 .ds-tbl th,#s9 .ds-tbl td{display:table-cell!important;padding:8px 6px 8px 0!important;border-bottom:1px solid #E3EAF2!important;vertical-align:top;font-size:13px!important;line-height:1.4!important;margin:0!important}
+#s9 .ds-tbl th{font-size:11.5px!important;color:#64748b;font-weight:600;border-bottom:1.5px solid #123b5d!important}
+#s9 .ds-tbl td:first-child{width:44%!important;font-weight:700;color:#123b5d}
+#s9 .ds-tbl td+td{color:#334155}
+#s9 .ds-note--blue{order:3;margin:0!important;padding:12px 14px!important;background:#FFF8E1;border-left:3px solid #123b5d!important;border-radius:0 10px 10px 0;font-size:14px!important;line-height:1.55!important;color:#334155!important}
+}
+/* ===== Mobile v3: unify every section with the card system used in Overview / At a Glance / Procedure / Types ===== */
+@media(max-width:700px){
+.mk .ds,.ds{padding:40px 0!important}
+.ds-head{margin-bottom:20px!important}
+.ds-body p,.ds-prose p,.ds-lede{font-size:15px!important;line-height:1.6!important}
+.ds-body>*+*{margin-top:16px}
+/* generic card */
+.ds-card,.ds--alt .ds-card,.ds-stack .ds-acc{padding:14px!important;background:#fff!important;border:1px solid #DCE6EF!important;border-radius:12px!important;box-shadow:none!important}
+.ds-card h3{font-size:16px!important;line-height:1.3!important}
+.ds-card p,.ds-card li{font-size:14.5px!important;line-height:1.55!important}
+.ds-card>.ds-i{width:34px!important;height:34px!important;border-radius:10px!important}
+.ds-card>.ds-i svg{width:20px!important;height:20px!important}
+.ds-duo,.ds-trio{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+/* notes and key lines: pale yellow box */
+.ds-note,.ds-key{margin:0!important;padding:12px 14px!important;background:#FFF8E1;border:0!important;border-left:3px solid #123b5d!important;border-radius:0 10px 10px 0;font-size:14px!important;line-height:1.55!important;font-weight:500!important;color:#334155!important;max-width:none!important}
+/* alerts: pale blue card */
+.ds-alert{display:grid!important;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:14px!important;border-radius:12px!important}
+.ds-alert .ds-i{width:32px!important;height:32px!important;border-radius:9px!important}
+.ds-alert .ds-i svg{width:20px!important;height:20px!important}
+.ds-alert h3{font-size:15.5px!important;margin:0 0 4px!important}
+.ds-alert p{font-size:14px!important;line-height:1.55!important}
+/* figures */
+.ds-fig{padding:10px;background:#fff;border:1px solid #DCE6EF;border-radius:12px}
+.ds-fig img{border:0!important;box-shadow:none!important;border-radius:8px!important}
+.ds-fig figcaption{font-size:12.5px!important;margin-top:8px!important}
+/* tables -> compact two-column table inside a card (same as Types section) */
+#s6 .ds-tw,#s7 .ds-tw,#s12 .ds-tw,#s13 .ds-tw{margin:0!important;padding:6px 14px 2px;background:#fff;border:1px solid #DCE6EF;border-radius:12px;overflow:visible}
+#s6 .ds-tbl,#s7 .ds-tbl,#s12 .ds-tbl,#s13 .ds-tbl{display:table!important;width:100%;border-collapse:collapse}
+#s6 .ds-tbl thead,#s7 .ds-tbl thead,#s12 .ds-tbl thead,#s13 .ds-tbl thead{display:table-header-group!important}
+#s6 .ds-tbl tbody,#s7 .ds-tbl tbody,#s12 .ds-tbl tbody,#s13 .ds-tbl tbody{display:table-row-group!important;gap:0!important}
+#s6 .ds-tbl tr,#s7 .ds-tbl tr,#s12 .ds-tbl tr,#s13 .ds-tbl tr{display:table-row!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important;grid-column:auto!important}
+#s6 .ds-tbl th,#s7 .ds-tbl th,#s12 .ds-tbl th,#s13 .ds-tbl th,#s6 .ds-tbl td,#s7 .ds-tbl td,#s12 .ds-tbl td,#s13 .ds-tbl td{display:table-cell!important;padding:9px 8px 9px 0!important;border:0!important;border-bottom:1px solid #E3EAF2!important;vertical-align:top;font-size:13px!important;line-height:1.4!important;margin:0!important}
+#s6 .ds-tbl tr:last-child td,#s7 .ds-tbl tr:last-child td,#s12 .ds-tbl tr:last-child td,#s13 .ds-tbl tr:last-child td{border-bottom:0!important}
+#s6 .ds-tbl th,#s7 .ds-tbl th,#s12 .ds-tbl th,#s13 .ds-tbl th{font-size:11.5px!important;color:#64748b!important;font-weight:600!important;border-bottom:1.5px solid #123b5d!important;background:none!important}
+#s6 .ds-tbl td:first-child,#s7 .ds-tbl td:first-child,#s12 .ds-tbl td:first-child,#s13 .ds-tbl td:first-child{width:44%!important;font-size:13.5px!important;font-weight:700;color:#123b5d}
+#s6 .ds-tbl td+td,#s7 .ds-tbl td+td,#s12 .ds-tbl td+td,#s13 .ds-tbl td+td{color:#334155!important;padding-left:0!important}
+#s13 .ds-tbl .hi{display:block!important;width:26px!important;height:26px!important;padding:3px!important;margin:0 0 5px!important;border-radius:7px!important}
+/* conditions -> single list card like At a Glance */
+.ds-conds{display:block!important;background:#fff;border:1px solid #DCE6EF;border-radius:12px;overflow:hidden}
+.ds-cond{flex-direction:row!important;align-items:center!important;gap:12px!important;padding:12px 14px!important;background:none!important;border:0!important;border-radius:0!important;border-bottom:1px solid #E6EDF4!important}
+.ds-cond:last-child{border-bottom:0!important}
+.ds-cond>svg{width:34px!important;height:34px!important;padding:7px!important}
+.ds-cond b{font-size:15px!important}
+.ds-cond span{font-size:13.5px!important}
+/* stats */
+.ds-stats{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+.ds-stat{padding:14px!important;background:#fff!important;border:1px solid #DCE6EF!important;border-radius:12px!important;box-shadow:none!important;text-align:left!important}
+.ds-stat b{font-size:24px!important;line-height:1.1!important;margin:0 0 6px!important}
+.ds-stat span{font-size:14px!important;line-height:1.5!important}
+.ds-stat i{font-size:12px!important;margin-top:6px!important}
+/* recovery timeline -> card with vertical line */
+.ds-time{display:block!important;position:relative;padding:6px 14px!important;background:#fff;border:1px solid #DCE6EF;border-radius:12px}
+.ds-time::before{display:none!important}
+.ds-time li{display:grid!important;grid-template-columns:34px minmax(0,1fr);column-gap:12px;align-items:start;padding:11px 0!important;margin:0!important;text-align:left!important;border-bottom:1px solid #E6EDF4;position:relative}
+.ds-time li:last-child{border-bottom:0}
+.ds-time li .ds-i{grid-row:1/3;width:34px!important;height:34px!important;margin:0!important;box-shadow:none!important}
+.ds-time li .ds-i svg{width:18px!important;height:18px!important}
+.ds-time li b{font-size:15px!important;margin:0!important}
+.ds-time li span{font-size:13.5px!important;line-height:1.45!important}
+.ds-duo--after{gap:14px!important}
+/* why India (navy) */
+.ds-why{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;margin-top:16px!important}
+.ds-glass{padding:14px!important;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:12px!important}
+.ds-glass h3{font-size:15.5px!important;line-height:1.3!important}
+.ds-glass p{font-size:14px!important;line-height:1.55!important}
+.ds-glass>.ds-i svg{width:22px!important;height:22px!important}
+/* cost */
+.ds-cost .ds-card h3{display:flex;align-items:center;gap:10px;margin:0 0 6px!important;padding:0 0 10px!important;border-bottom:1.5px solid #123b5d!important}
+.ds-cost .ds-card h3 .ds-i{width:30px!important;height:30px!important;margin:0!important}
+.ds-cost li{padding:8px 0!important;font-size:14px!important}
+/* choosing: callout as card */
+.ds-callout{display:block!important;padding:14px!important;background:#fff!important;border:1px solid #DCE6EF!important;border-radius:12px!important}
+.ds-callout>.ds-i{display:none!important}
+.ds-callout p{font-size:14.5px!important;line-height:1.6!important}
+/* journey: numbered cards */
+.ds-journey{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+.ds-journey li{display:block!important;position:relative;padding:0!important;margin:0!important}
+.ds-journey li::before,.ds-journey li::after{display:none!important}
+.ds-jn{position:absolute;top:14px;right:14px;z-index:1;display:grid!important;place-items:center;width:28px!important;height:28px!important;margin:0!important;font-size:13px!important;box-shadow:none!important}
+.ds-journey .ds-card{padding-right:52px!important}
+/* references */
+.ds-refs{padding:4px 14px!important;background:#fff!important;border:1px solid #DCE6EF!important;border-radius:12px!important}
+.ds-refs li{font-size:13px!important;padding:10px 0 10px 28px!important;text-indent:-28px!important}
+.ds-refs li:last-child{border-bottom:0!important}
+/* faq */
+.ds-faq{background:#fff!important;border:1px solid #DCE6EF;border-radius:12px!important}
+.ds-faq summary{padding:15px 52px 15px 14px!important;font-size:15px!important}
+.ds-faq summary::after{right:12px!important}
+.ds-faq details p{padding:0 14px 15px!important;font-size:14.5px!important}
+}
+@media(max-width:700px){
+.ds-stack .ds-acc{padding:0!important}
+.ds-acc summary{min-height:0!important;padding:12px 14px!important}
+.ds-stack .ds-acc h3{font-size:16px!important}
+.ds-body>.ds-note,.ds-body>p.ds-note,.ds-body>.ds-key{margin-top:14px!important}
+.ds-card>.ds-i,.ds-card .ds-i{display:grid!important;place-items:center}
+.ds-card .ds-i.t1{background:#E1EDF9!important;color:#1E5AA8!important}
+.ds-card .ds-i.t2{background:#FFEFC2!important;color:#946200!important}
+.ds-card .ds-i.t3{background:#DDF3E5!important;color:#15803D!important}
+#s13 .ds-tbl .hi{display:none!important}
+.ds-journey .ds-card{padding-right:14px!important}
+.ds-journey .ds-card h3{padding-right:36px}
+.ds-refs li{padding-left:26px!important;text-indent:-26px!important}
+}
 #s3 .ds-head h2,#s4 .ds-head h2,#s5 .ds-head h2,#s6 .ds-head h2,#s7 .ds-head h2,#s8 .ds-head h2,#s9 .ds-head h2,#s10 .ds-head h2,#s11 .ds-head h2,#s12 .ds-head h2,#s13 .ds-head h2,#s14 .ds-head h2,#s15 .ds-head h2,#s16 .ds-head h2,#s17 .ds-head h2,#s18 .ds-head h2,#s20 .ds-head h2,#s21 .ds-head h2{max-width:none;white-space:nowrap;font-size:clamp(11px,3vw,32px)}
 #s3 .ds-head,#s4 .ds-head,#s5 .ds-head,#s6 .ds-head,#s7 .ds-head,#s8 .ds-head,#s9 .ds-head,#s10 .ds-head,#s11 .ds-head,#s12 .ds-head,#s13 .ds-head,#s14 .ds-head,#s15 .ds-head,#s16 .ds-head,#s17 .ds-head,#s18 .ds-head,#s20 .ds-head,#s21 .ds-head{min-width:0}
 .sfe-h,.sfe-go{background:#fce798!important;color:#123b5d!important;box-shadow:none!important}
@@ -738,7 +1002,7 @@ if(x.trim()==="Message sent!"){f.reset();try{grecaptcha.reset()}catch(_){}m.text
 <tr><td>Blood tests and medical assessment</td><td>Anaesthetic fitness and optimisation</td></tr>
 <tr><td>Cardiac and respiratory evaluation</td><td>Assess risk when clinically indicated</td></tr>
 </tbody></table></div><div class="ds-prose"><p>Cord signal changes on MRI can influence recovery expectations. Prior operations require assessment of existing fusion, implants and adjacent levels. Patients with pre-existing hoarseness, swallowing problems or anterior neck surgery may need ENT assessment, especially before revision.</p></div></div></div></section>
-<section id="s8" class="ds ds--plain "><div class="mk-w"><header class="ds-head"><i class="ds-i t3 ds-i--lg"><svg viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><use href="#hx-s8"/></svg></i><div class="ds-ht"><p class="ds-kick">Procedure</p><h2>How Is <span>ACDF Performed?</span></h2></div></header><div class="ds-body"><ul class="ds-shots"><li><img src="assets/acdf/acdf-step-1.webp" width="346" height="310" alt="Illustration of a small horizontal incision at the front of the neck" loading="lazy" decoding="async"><span>Step 1: small incision at the front of the neck.</span></li><li><img src="assets/acdf/acdf-step-2.webp" width="346" height="310" alt="Illustration of surgical instruments removing a herniated cervical disc and bone spurs" loading="lazy" decoding="async"><span>Steps 3–4: removal of the damaged disc and decompression.</span></li><li><img src="assets/acdf/acdf-step-3.webp" width="346" height="310" alt="Illustration of an interbody fusion cage filled with bone graft placed in the disc space" loading="lazy" decoding="async"><span>Step 5: interbody implant placed in the disc space.</span></li><li><img src="assets/acdf/acdf-step-4.webp" width="346" height="310" alt="Illustration of an anterior cervical plate fixed with four screws over the fusion cage" loading="lazy" decoding="async"><span>Step 6: plate and screws for additional stabilisation.</span></li></ul><ol class="ds-steps"><li><b>Anterior cervical approach</b><p>Under general anaesthesia, the surgeon reaches the cervical spine through a small incision at the front or side of the neck, protecting nearby structures.</p></li><li><b>Identification of the affected level</b><p>Intraoperative imaging helps confirm the intended spinal level.</p></li><li><b>Removal of the damaged disc</b><p>The affected disc, relevant fragments and compressive bone spurs are removed.</p></li><li><b>Spinal cord and nerve root decompression</b><p>The surgeon creates sufficient space for the affected neurological structures.</p></li><li><b>Placement of an interbody implant</b><p>A cage or structural graft maintains disc height and supports bone fusion and alignment.</p></li><li><b>Additional stabilisation</b><p>A plate with screws or integrated fixation may be used according to bone quality, number of levels and stability requirements.</p></li><li><b>Closure and monitoring</b><p>After wound closure, the team monitors breathing, swallowing, neurological function and pain. Decompression occurs during surgery; biological fusion develops over subsequent months.</p></li></ol></div></div></section>
+<section id="s8" class="ds ds--plain "><div class="mk-w"><header class="ds-head"><i class="ds-i t3 ds-i--lg"><svg viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><use href="#hx-s8"/></svg></i><div class="ds-ht"><p class="ds-kick">Procedure</p><h2>How Is <span>ACDF Performed?</span></h2></div></header><div class="ds-body"><ul class="ds-shots"><li data-n="1"><img src="assets/acdf/acdf-step-1.webp" width="346" height="310" alt="Illustration of a small horizontal incision at the front of the neck" loading="lazy" decoding="async"><span><em>Step 1</em>Small incision at the front of the neck.</span></li><li data-n="3"><img src="assets/acdf/acdf-step-2.webp" width="346" height="310" alt="Illustration of surgical instruments removing a herniated cervical disc and bone spurs" loading="lazy" decoding="async"><span><em>Steps 3–4</em>Removal of the damaged disc and decompression.</span></li><li data-n="5"><img src="assets/acdf/acdf-step-3.webp" width="346" height="310" alt="Illustration of an interbody fusion cage filled with bone graft placed in the disc space" loading="lazy" decoding="async"><span><em>Step 5</em>Interbody implant placed in the disc space.</span></li><li data-n="6"><img src="assets/acdf/acdf-step-4.webp" width="346" height="310" alt="Illustration of an anterior cervical plate fixed with four screws over the fusion cage" loading="lazy" decoding="async"><span><em>Step 6</em>Plate and screws for additional stabilisation.</span></li></ul><ol class="ds-steps"><li><b>Anterior cervical approach</b><p>Under general anaesthesia, the surgeon reaches the cervical spine through a small incision at the front or side of the neck, protecting nearby structures.</p></li><li><b>Identification of the affected level</b><p>Intraoperative imaging helps confirm the intended spinal level.</p></li><li><b>Removal of the damaged disc</b><p>The affected disc, relevant fragments and compressive bone spurs are removed.</p></li><li><b>Spinal cord and nerve root decompression</b><p>The surgeon creates sufficient space for the affected neurological structures.</p></li><li><b>Placement of an interbody implant</b><p>A cage or structural graft maintains disc height and supports bone fusion and alignment.</p></li><li><b>Additional stabilisation</b><p>A plate with screws or integrated fixation may be used according to bone quality, number of levels and stability requirements.</p></li><li><b>Closure and monitoring</b><p>After wound closure, the team monitors breathing, swallowing, neurological function and pain. Decompression occurs during surgery; biological fusion develops over subsequent months.</p></li></ol></div></div></section>
 <section id="s9" class="ds ds--alt "><div class="mk-w"><header class="ds-head"><i class="ds-i t1 ds-i--lg"><svg viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><use href="#hx-s9"/></svg></i><div class="ds-ht"><p class="ds-kick">Types</p><h2>Types of ACDF Surgery and Cervical <span>Fusion Implants</span></h2></div></header><div class="ds-body"><div class="ds-types"><article class="ds-type"><span class="ds-tag">1 level</span><h3>Single-Level ACDF</h3><p>One symptomatic disc is removed and the corresponding segment fused, often for focal herniation or degeneration.</p></article><article class="ds-type"><span class="ds-tag">2 levels</span><h3>Two-Level ACDF</h3><p>Two disc spaces are treated when both contribute to neurological compression or instability.</p></article><article class="ds-type"><span class="ds-tag">3+ levels</span><h3>Multilevel ACDF</h3><p>Three or more levels may require surgery. Longer fusion constructs demand particular attention to alignment, swallowing and non-union risks.</p></article><article class="ds-type"><span class="ds-tag">Fusion + disc</span><h3>Hybrid Cervical Surgery</h3><p>Selected patients receive fusion at one level and artificial disc replacement at another where motion preservation is appropriate.</p></article></div><div class="ds-two ds-two--fig"><div><figure class="ds-fig "><img src="assets/acdf/acdf-post-surgery.webp" width="792" height="494" alt="Illustrated side view of the cervical spine after ACDF with a titanium plate, screws, interbody cage with bone graft and restored disc height" loading="lazy" decoding="async"><figcaption><b>After surgery:</b> Interbody fusion cage with bone graft, anterior plate and screws, and restored disc space height.</figcaption></figure><p class="ds-note ds-note--blue">Implant choice should reflect anatomy, bone quality and clinical evidence rather than brand recognition or price alone. Ask for the implant details and documentation before returning home.</p></div><div><h3 class="ds-sub">Commonly used implant options</h3><div class="ds-tw"><table class="ds-tbl"><thead><tr><th>Implant or fixation</th><th>Considerations</th></tr></thead><tbody>
 <tr><td>PEEK cage</td><td>Radiolucent interbody material</td></tr>
 <tr><td>Titanium cage</td><td>Multiple designs, including porous surfaces</td></tr>
@@ -817,6 +1081,8 @@ document.querySelectorAll('footer .dir>div>h4').forEach(function(h){var d=h.pare
 function t(){if(!matchMedia('(max-width:599px)').matches)return;var o=d.classList.toggle('open');h.setAttribute('aria-expanded',o)}
 h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
 </script>
+<nav class="mb-bar" aria-label="Quick contact"><a href="tel:+919860755000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 3.5 9 8.5 7 10.5c1.3 2.8 3.7 5.2 6.5 6.5l2-2 5 2.5-1 3.5c-9 1-18-8-17-17z"/></svg>Call Expert</a><a class="mb-wa" href="https://api.whatsapp.com/send?phone=919860755000&amp;text=Hello%2C%0A%0AI%20want%20a%20medical%20opinion%20for%20ACDF%20surgery%20in%20India.%0A%0AThank%20you" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>WhatsApp</a><a class="mb-go" href="#enquiry">Get Free Opinion</a></nav>
 <script>document.querySelectorAll('details.ds-more').forEach(function(d){var b=document.createElement('button');b.type='button';b.className='ds-less';b.textContent='Read less';b.onclick=function(){d.open=false;var s=d.querySelector('summary');if(s)s.focus({preventScroll:false})};d.appendChild(b)})</script>
+<script>if(matchMedia('(max-width:700px)').matches)document.querySelectorAll('a[href="#enquiry"]').forEach(function(a){a.href='/contact-dheerajbojwani.html'})</script>
 </body>
 </html>
