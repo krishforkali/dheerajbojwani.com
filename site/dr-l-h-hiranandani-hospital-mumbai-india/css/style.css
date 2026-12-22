@@ -592,3 +592,21 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .rail-sticky .sf-enq form{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
   .rail-sticky .sf-enq textarea{flex:1 1 auto;min-height:84px;max-height:200px}
 }
+
+/* form fields grow to use the height; message box is half its old height */
+@media (min-width:1080px){
+  .rail-sticky .sf-enq form{justify-content:space-between}
+  .rail-sticky .sf-enq form>input,.rail-sticky .sf-enq form>.sfe-r2,.rail-sticky .sf-enq form>.sfe-r3{flex:1 1 0;min-height:44px;max-height:96px}
+  .rail-sticky .sf-enq form>input{height:auto}
+  .rail-sticky .sf-enq .sfe-r2>div,.rail-sticky .sf-enq .sfe-r3>div{display:flex}
+  .rail-sticky .sf-enq .sfe-r2 input,.rail-sticky .sf-enq .sfe-r2 select,.rail-sticky .sf-enq .sfe-r3 input{flex:1 1 auto;height:auto;min-height:44px}
+  .rail-sticky .sf-enq .sfe-go{height:48px}
+  .rail-sticky .sf-enq form>textarea{flex:0 0 auto;height:100px;min-height:0;max-height:none}
+}
+
+/* breadcrumb stays on one line on phones; long hospital name is trimmed */
+@media (max-width:719.98px){
+  .crumbs{flex-wrap:nowrap;gap:5px;padding:12px 16px;font-size:.76rem;white-space:nowrap}
+  .crumbs>a,.crumbs>span[aria-hidden]{flex:none}
+  .crumbs>span[aria-current]{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis}
+}
