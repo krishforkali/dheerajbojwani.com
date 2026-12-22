@@ -118,13 +118,23 @@ var mysticky2=new stickynote({
   </div>
 </section>
 
+<nav class="sf-nav" aria-label="On this page"><div class="sf-nw"><ul><li><a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Overview</a></li><li><a href="#specialities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><rect x="8.5" y="4" width="7" height="3" rx="1.2"/><rect x="8" y="9" width="8" height="3" rx="1.2"/><rect x="8" y="14" width="8" height="3" rx="1.2"/><rect x="8.5" y="19" width="7" height="2.5" rx="1"/></svg>Treatments</a></li><li><a href="#cost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.5-.9-1.5-1.4-2.6-1.4-1.6 0-2.7.9-2.7 2.1 0 2.9 5.6 1.5 5.6 4.3 0 1.2-1.2 2.1-2.8 2.1-1.2 0-2.3-.6-2.8-1.6M12 6.5v1.3M12 16.9v1.3"/></svg>Cost</a></li><li><a href="#surgeons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4v6a5 5 0 0 0 10 0V3h-2M9 14v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="12" r="2"/></svg>Surgeons</a></li><li><a href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Patient stories</a></li><li><a href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg>FAQ</a></li></ul></div></nav>
+
 <div class="page">
 
 <!-- ============ MAIN CONTENT ============ -->
 <main id="main" class="maincontent">
 
   <!-- OVERVIEW -->
-  <section class="facts svc-facts" aria-labelledby="facts-title">
+  <section class="prose-block about is-first" id="about" aria-labelledby="about-title">
+    <p class="eyebrow">Trust and Overview</p>
+    <h2 id="about-title" class="h-sec">About <span>Dr. L H Hiranandani Hospital Mumbai</span></h2>
+    <p>Dr. L H Hiranandani Hospital is a multispeciality hospital at Hill Side Avenue, Hiranandani Gardens, Powai, Mumbai, established in 2004. Its strengths include liver and kidney transplantation, cancer care, cardiac sciences, neurosciences and orthopaedics, with critical-care support. A relationship manager supports international patients from admission to discharge.</p>
+    <figure class="wide"><img src="images/about.jpg" alt="Dr. L H Hiranandani Hospital Mumbai interior" width="795" height="386"></figure>
+    
+  </section>
+
+  <section class="facts svc-facts after-about" aria-labelledby="facts-title">
     <p class="eyebrow">Overview</p>
     <h2 id="facts-title" class="h-sec">International Patient Services</h2>
     <dl class="fact-grid">
@@ -135,15 +145,6 @@ var mysticky2=new stickynote({
       <div class="fact"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-building"/></svg></span><dt>Stay</dt><dd>Attendant stay near the hospital during ICU admission</dd></div>
       <div class="fact"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-refresh"/></svg></span><dt>After Treatment</dt><dd>Follow-up planned with the treating specialist</dd></div>
     </dl>
-    
-  </section>
-
-  <!-- ABOUT -->
-  <section class="prose-block about" aria-labelledby="about-title">
-    <p class="eyebrow">Trust and Overview</p>
-    <h2 id="about-title" class="h-sec">About <span>Dr. L H Hiranandani Hospital Mumbai</span></h2>
-    <p>Dr. L H Hiranandani Hospital is a multispeciality hospital at Hill Side Avenue, Hiranandani Gardens, Powai, Mumbai, established in 2004. Its strengths include liver and kidney transplantation, cancer care, cardiac sciences, neurosciences and orthopaedics, with critical-care support. A relationship manager supports international patients from admission to discharge.</p>
-    <figure class="wide"><img src="images/about.jpg" alt="Dr. L H Hiranandani Hospital Mumbai interior" width="795" height="386"></figure>
     
   </section>
 
@@ -216,28 +217,33 @@ var mysticky2=new stickynote({
   <!-- COST -->
   <section class="cost" id="cost" aria-labelledby="cost-title">
     <p class="eyebrow">Treatment Cost</p>
-    <h2 id="cost-title" class="h-sec">Treatment Cost <span>Estimates</span></h2>
-    <p class="sec-intro">Dr. L H Hiranandani Hospital Mumbai prepares a personalised written estimate for each patient after its specialists review your reports. A good estimate should show:</p><ul class="checks"><li>Surgeon, anaesthesia and operating-theatre charges.</li><li>Room category and the expected number of inpatient days.</li><li>ICU or critical-care days, if they are needed.</li><li>Implants, devices and special medicines.</li><li>Investigations and pre-operative tests.</li></ul><p class="cost-note"><b>Please note:</b> The hospital describes the Request a Quote amount as an approximate estimate that can change after physical evaluation. Its admission information states that 100% of the estimated hospitalisation bill is payable before admission, with a security deposit for cashless patients. Please reconfirm payment terms before you travel.</p><p><a class="btn btn-primary" href="#enquiry" data-open-enquiry>Request a Cost Estimate &rarr;</a></p>
+    <h2 id="cost-title" class="h-sec">Treatment Cost <span>Estimates</span> for Dr. L H Hiranandani Hospital Mumbai</h2>
+    <p class="sec-intro">Indicative ranges compiled from published third-party estimates. They are not a hospital quote.</p><table class="cost-table"><thead><tr><th scope="col">Treatment</th><th scope="col">Estimated Cost</th></tr></thead><tbody><tr><th scope="row">Liver Transplant</th><td>US$28,000 &ndash; 40,000</td></tr>
+<tr><th scope="row">Kidney Transplant</th><td>US$12,000 &ndash; 20,000</td></tr>
+<tr><th scope="row">Breast Cancer Surgery</th><td>US$3,500 &ndash; 6,500</td></tr>
+<tr><th scope="row">Heart Valve Replacement</th><td>US$6,500 &ndash; 11,000</td></tr>
+<tr><th scope="row">Knee Replacement (One Knee)</th><td>US$3,500 &ndash; 5,500</td></tr>
+</tbody></table><p class="cost-note"><b>Please note:</b> these costs are estimates only. The exact cost is confirmed after your medical opinion, and depends on your diagnosis, the treatment plan, the room category and the length of your stay.</p>
   </section>
 
   <!-- DOCTORS -->
-  <section class="doctors" aria-labelledby="doc-title">
+  <section class="doctors" id="surgeons" aria-labelledby="doc-title">
     <p class="eyebrow">Specialists</p>
     <h2 id="doc-title" class="h-sec">Leading Specialists at Dr. L H Hiranandani Hospital Mumbai</h2>
     
-    <ul class="doc-feat"><li class="doc-card"><img src="images/doctors/prashantha-srikantha-rao.jpg" alt="Dr. Prashantha Srikantha Rao" width="320" height="256"><div><h3>Dr. Prashantha Srikantha Rao</h3><p class="doc-d doc-role">Director, Liver Transplant</p><p class="doc-q">Profile states 1,200+ liver transplants</p></div></li>
-<li class="doc-card"><img src="images/doctors/a-v-ganesh-kumar.jpg" alt="Dr. A. V. Ganesh Kumar" width="320" height="256"><div><h3>Dr. A. V. Ganesh Kumar</h3><p class="doc-d doc-role">Director, Cardiac Heart Centre</p><p class="doc-q">Has headed cardiology since 2004</p></div></li>
+    <ul class="doc-feat"><li class="doc-card"><img src="images/doctors/prashantha-srikantha-rao.jpg" alt="Dr. Prashantha Srikantha Rao" width="320" height="256"><div><h3>Dr. Prashantha Srikantha Rao</h3><p class="doc-d doc-role">Director, Liver Transplant</p><p class="doc-q">Profile states 1,200+ liver transplants</p><a class="doc-prof" href="/Gastroenterology-Doctors-and-Surgeons-India.html">View profile &rsaquo;</a></div></li>
+<li class="doc-card"><img src="images/doctors/a-v-ganesh-kumar.jpg" alt="Dr. A. V. Ganesh Kumar" width="320" height="256"><div><h3>Dr. A. V. Ganesh Kumar</h3><p class="doc-d doc-role">Director, Cardiac Heart Centre</p><p class="doc-q">Has headed cardiology since 2004</p><a class="doc-prof" href="/Cardiology-Doctors-and-Surgeons-India.html">View profile &rsaquo;</a></div></li>
 </ul>
     <p class="eyebrow doc-eyebrow">Doctors</p>
     <h3 class="doc-sub">Best Doctors at Dr. L H Hiranandani Hospital Mumbai</h3>
     <div class="doc-row" role="region" aria-label="Doctors at Dr. L H Hiranandani Hospital Mumbai" >
       <button type="button" class="doc-btn doc-prev" aria-label="Previous doctors">&lsaquo;</button>
-      <ul class="doc-circles"><li class="doc-c"><img src="images/doctors/prashantha-srikantha-rao.jpg" alt="Dr. Prashantha Srikantha Rao" width="320" height="256"><b>Dr. Prashantha Srikantha Rao</b><span>Director, Liver Transplant</span></li>
-<li class="doc-c"><img src="images/doctors/a-v-ganesh-kumar.jpg" alt="Dr. A. V. Ganesh Kumar" width="320" height="256"><b>Dr. A. V. Ganesh Kumar</b><span>Director, Cardiac Heart Centre</span></li>
-<li class="doc-c"><img src="images/doctors/vinayak-gangadhar-nikam.jpg" alt="Dr. Vinayak Gangadhar Nikam" width="320" height="256"><b>Dr. Vinayak Gangadhar Nikam</b><span>Senior Consultant, Liver Transplant</span></li>
+      <ul class="doc-circles"><li class="doc-c"><img src="images/doctors/vinayak-gangadhar-nikam.jpg" alt="Dr. Vinayak Gangadhar Nikam" width="320" height="256"><b>Dr. Vinayak Gangadhar Nikam</b><span>Senior Consultant, Liver Transplant</span></li>
 <li class="doc-c"><img src="images/doctors/geeta-malkan-billa.jpg" alt="Dr. Geeta Malkan Billa" width="320" height="256"><b>Dr. Geeta Malkan Billa</b><span>Director, Gastroenterology</span></li>
 <li class="doc-c"><img src="images/doctors/sachin-bhonsle.jpg" alt="Dr. Sachin Bhonsle" width="320" height="256"><b>Dr. Sachin Bhonsle</b><span>Chief Joint Replacement Surgeon</span></li>
 <li class="doc-c"><img src="images/doctors/praveen-s-kammar.jpg" alt="Dr. Praveen S. Kammar" width="320" height="256"><b>Dr. Praveen S. Kammar</b><span>Consultant, Onco Surgery</span></li>
+<li class="doc-c"><img src="images/doctors/pradeep-kumar-singh.jpg" alt="Dr. Pradeep Kumar Singh" width="320" height="256"><b>Dr. Pradeep Kumar Singh</b><span>Senior Consultant, Spine Surgery</span></li>
+<li class="doc-c"><img src="images/doctors/sachin-gandhi.jpg" alt="Dr. Sachin Gandhi" width="320" height="256"><b>Dr. Sachin Gandhi</b><span>Consultant, Neurosurgery</span></li>
 </ul>
       <button type="button" class="doc-btn doc-next" aria-label="Next doctors">&rsaquo;</button>
     </div>
@@ -249,9 +255,10 @@ var mysticky2=new stickynote({
   </section>
 
   <!-- CASE STUDIES -->
-  <section class="cases" aria-labelledby="cases-title">
+  <section class="cases" id="stories" aria-labelledby="cases-title">
     <div class="cases-head">
-      <h2 id="cases-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-message"/></svg></span><span class="gal-t">Our Patients: <span class="acc-w">Case Studies</span></span></h2>
+      <p class="eyebrow">Patient Case Studies</p>
+      <h2 id="cases-title" class="gal-h"><span class="ico"><svg class="ci" aria-hidden="true"><use href="#i-message"/></svg></span><span class="gal-t">Our Patients: <span class="acc-w">Case Studies</span> &ndash; Dr. L H Hiranandani Hospital Mumbai</span></h2>
     </div>
     
     <ul class="case-grid">
@@ -323,7 +330,7 @@ var mysticky2=new stickynote({
   <!-- FAQ -->
   <section class="faq" id="faq" aria-labelledby="faq-title">
     <p class="eyebrow">FAQ</p>
-    <h2 id="faq-title" class="h-sec">Frequently Asked <span>Questions</span></h2>
+    <h2 id="faq-title" class="h-sec">Frequently Asked <span>Questions</span> for Dr. L H Hiranandani Hospital Mumbai</h2>
     <div class="faq-list">
       <details><summary>Can my reports be reviewed before I travel to Mumbai?</summary><p>Yes. You can submit your medical reports through the hospital&#x27;s Ask the Expert pathway. An audio-video consultation with an expert can be arranged before you travel to discuss a detailed treatment plan.</p></details>
       <details><summary>Can I get an approximate treatment cost in advance?</summary><p>Yes. The hospital has a Request a Quote facility that gives an approximate estimate from the information you send. The final estimate may change after you are physically evaluated.</p></details>
@@ -378,6 +385,7 @@ var mysticky2=new stickynote({
   <button type="button" class="ab ab-enq" data-open-enquiry><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Enquire</button>
 </div>
 
+<script>(function(){var nv=document.querySelector(".sf-nav");function sh(){if(!nv)return;var b=document.querySelector(".bcx"),r=nv.getBoundingClientRect().height,z=r/nv.offsetHeight||1;b.style.setProperty("--navh",nv.offsetHeight+"px");b.style.setProperty("--avail",((innerHeight-r)/z)+"px")}sh();addEventListener("resize",sh);addEventListener("load",sh);var l=[].slice.call(document.querySelectorAll(".sf-nav a"));if(!("IntersectionObserver" in window))return;var m={};l.forEach(function(a){m[a.getAttribute("href").slice(1)]=a});var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){l.forEach(function(a){a.classList.remove("on")});var a=m[x.target.id];if(a){a.classList.add("on");var u=a.parentNode.parentNode;u.scrollTo({left:a.offsetLeft-u.clientWidth/2+a.offsetWidth/2,behavior:"smooth"})}}})},{rootMargin:"-45% 0px -50% 0px"});Object.keys(m).forEach(function(k){var e=document.getElementById(k);if(e)io.observe(e)})})();</script>
 </div><!-- ends .bcx -->
 
 <!-- ============ SITE FOOTER (same as acdf-surgery-in-india.html) ============ -->

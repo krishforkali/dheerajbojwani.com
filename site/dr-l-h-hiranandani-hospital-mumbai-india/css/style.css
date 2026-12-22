@@ -538,3 +538,44 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 /* keep the enquiry form floating at every browser zoom / window height */
 @media (min-width:1080px){.rail-sticky{position:sticky}}
+
+/* tighter hand-off from Overview to "Trust and Overview" */
+.svc-facts{padding-bottom:0}
+.svc-facts+.about .eyebrow{margin-top:36px}
+@media (max-width:719.98px){.svc-facts+.about .eyebrow{margin-top:30px}}
+
+/* enquiry card: navy header flush with the top edge */
+.rail-sticky .sf-enq{--ep:16px;padding:0 var(--ep) var(--ep);overflow:hidden}
+.rail-sticky .sf-enq .sfe-h{margin:0 calc(var(--ep) * -1) 14px;border-radius:0;background:#123B5D;color:#fff;padding:14px}
+@media (max-height:760px){.rail-sticky .sf-enq{--ep:12px}.rail-sticky .sf-enq .sfe-h{margin-bottom:10px;padding:10px 12px}}
+
+/* enquiry form: centred in the viewport, equal space above and below, while it stays pinned */
+@media (min-width:1080px){
+  .rail-sticky{top:0;min-height:100vh;min-height:100dvh;box-sizing:border-box;padding:24px 0;display:flex;flex-direction:column;justify-content:center;overflow:visible;max-height:none}
+}
+
+/* layout option: About first, services box below the About image */
+.about.is-first{padding-top:44px}
+.about.is-first .eyebrow{margin-top:0}
+.svc-facts.after-about{padding-top:48px;padding-bottom:0}
+.svc-facts.after-about .eyebrow{margin-top:0}
+.cases-head{display:block}
+.cases-head .gal-h{min-width:0;max-width:100%}
+.cases-head .gal-t{min-width:0;flex:1 1 0;overflow-wrap:break-word}
+
+/* ---------- sticky section menu (same design as spinal-fusion-surgery-India-low-cost-advantages.html) ---------- */
+.bcx{--navh:52px}
+.sf-nav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #d3e2ee;box-shadow:0 6px 18px rgba(18,59,93,.06);border-top:6px solid #f5c518}
+.sf-nw{max-width:1280px;margin:0 auto;padding:0 24px}
+.sf-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.sf-nav ul::-webkit-scrollbar{display:none}
+.sf-nav a{display:inline-flex;align-items:center;gap:7px;padding:15px 10px;font:700 14px/1.2 var(--text);color:#334155;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+.sf-nav a svg{flex:none;width:18px;height:18px;color:#64748B;transition:color .15s}
+.sf-nav a:hover,.sf-nav a.on{color:#123b5d;border-bottom-color:#f5c518}
+.sf-nav a:hover svg,.sf-nav a.on svg{color:#f5c518}
+@media(max-width:599px){.sf-nw{padding:0 16px}.sf-nav a{gap:6px;padding:13px 11px}.sf-nav a svg{width:16px;height:16px}}
+#about,#specialities,#cost,#surgeons,#stories,#faq{scroll-margin-top:60px}
+/* form sits in the middle of the space under the menu: equal gap above and below */
+@media (min-width:1080px){
+  .rail-sticky{top:var(--navh);min-height:calc(100vh - var(--navh));min-height:calc(100dvh - var(--navh));min-height:var(--avail,calc(100vh - var(--navh)))}
+}
