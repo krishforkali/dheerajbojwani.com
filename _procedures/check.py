@@ -12,6 +12,9 @@ HERE = Path(__file__).resolve().parent
 SITE = HERE.parent / "site"
 
 
+CITE = re.compile(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]")   # owner: no bracket numbers on the page
+
+
 def norm(t):
     t = html.unescape(re.sub(r"<[^>]+>", " ", t))
     return re.sub(r"[^a-z0-9%]+", "", t.lower())
@@ -79,6 +82,12 @@ def overflow(page, width):
 
 def check(slug):
     doc = json.loads((HERE / "content" / f"{slug}.json").read_text(encoding="utf-8"))
+    cfg_file = HERE / "pages" / f"{slug}.json"
+    new = json.loads(cfg_file.read_text(encoding="utf-8")).get("advantages") if cfg_file.exists() else None
+    if new:                                        # owner-approved wording replaces the PDF text
+        for sec in doc["sections"]:
+            if "advantages" in sec["title"].lower():
+                sec["blocks"] = [{"t": "p", "x": x} for x in new]
     page = SITE / "spine-surgery" / slug / "index.html"
     if not page.exists():
         return [f"page not built: {page}"], []
@@ -86,7 +95,7 @@ def check(slug):
     main = text[text.index("<main>"): text.index("</main>")]
     flat, fails, waits = norm(main), [], []
 
-    missing = [s for s in source_strings(doc) if norm(s) and norm(s) not in flat]
+    missing = [s for s in source_strings(doc) if norm(CITE.sub("", s)) and norm(CITE.sub("", s)) not in flat]
     fails += [f"source text not on page: {s[:90]}" for s in missing[:8]]
     fails += [f"reference link missing: [{r['n']}]" for r in doc["refs"] if html.escape(r["url"]) not in main]
     for f in (HERE / "pages" / f"{slug}.json", HERE / "prompts" / "scenes" / f"{slug}.json"):

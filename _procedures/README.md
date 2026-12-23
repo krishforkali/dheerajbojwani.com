@@ -65,3 +65,6 @@ For each slug: PASS or FAIL, images waiting, anything you were unsure about.
 ## Changing the design (stronger model, not during batches)
 Edit `site/acdf-surgery-in-india-mock.html`, run `tools/extract_template.py`, then `build.py` and `check.py`
 for all pages. Page-only fixes go in `site/assets/procedure/pages.css`.
+
+## Owner-approved wording
+`"advantages": [..]` in `pages/<slug>.json` replaces that one section. Only add it when the owner asks. Keep the word count, promise no outcomes, list only services the PDF names.

@@ -1,22 +1,75 @@
 {
  "publish": false,
  "short_name": "Posterior Cervical Instrumented Fusion",
- "fact_pills": ["Back of neck", "Stabilise + fuse", "Instability", "Individually planned", "General", "Several hours",
-                "Several days", "Screws + rods", "Several weeks", "Months to a year+", "Several weeks", "Spine surgeon"],
+ "fact_pills": [
+  "Back of neck",
+  "Stabilise + fuse",
+  "Instability",
+  "Individually planned",
+  "General",
+  "Several hours",
+  "Several days",
+  "Screws + rods",
+  "Several weeks",
+  "Months to a year+",
+  "Several weeks",
+  "Spine surgeon"
+ ],
  "images": {
-  "hero": {"alt": "Illustration of the back of the cervical spine stabilised with screws and connecting rods"},
-  "surgical": {"alt": "Illustrated surgical view from behind the neck showing screws in the cervical vertebrae connected by two rods with bone graft", "caption": "Surgical view from the back of the neck: screw and rod fixation with bone graft."},
-  "before": {"alt": "Illustrated side view of an unstable cervical spine with one vertebra slipped forward", "caption": "Before surgery: an unstable segment with a vertebra slipped out of alignment."},
-  "after": {"alt": "Illustrated side view of the cervical spine realigned and held by screws and a rod at the back", "caption": "After surgery: alignment held by screws and rods while bone fuses."},
-  "step-1": {"alt": "Illustration of a midline incision at the back of the neck"},
-  "step-2": {"alt": "Illustration of screws being placed in the cervical vertebrae from behind"},
-  "step-3": {"alt": "Illustration of compressed nerves being released from behind"},
-  "step-4": {"alt": "Illustration of rods connecting the screws with bone graft placed alongside"}
+  "hero": {
+   "alt": "Illustration of the back of the cervical spine stabilised with screws and connecting rods"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view from behind the neck showing screws in the cervical vertebrae connected by two rods with bone graft",
+   "caption": "Surgical view from the back of the neck: screw and rod fixation with bone graft."
+  },
+  "before": {
+   "alt": "Illustrated side view of an unstable cervical spine with one vertebra slipped forward",
+   "caption": "Before surgery: an unstable segment with a vertebra slipped out of alignment."
+  },
+  "after": {
+   "alt": "Illustrated side view of the cervical spine realigned and held by screws and a rod at the back",
+   "caption": "After surgery: alignment held by screws and rods while bone fuses."
+  },
+  "step-1": {
+   "alt": "Illustration of a midline incision at the back of the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of screws being placed in the cervical vertebrae from behind"
+  },
+  "step-3": {
+   "alt": "Illustration of compressed nerves being released from behind"
+  },
+  "step-4": {
+   "alt": "Illustration of rods connecting the screws with bone graft placed alongside"
+  }
  },
  "step_shots": [
-  {"first_step": 2, "label": "Step 2", "caption": "Access from the back of the neck."},
-  {"first_step": 3, "label": "Step 3", "caption": "Screws placed in the vertebrae."},
-  {"first_step": 4, "label": "Step 4", "caption": "Nerves released when needed."},
-  {"first_step": 5, "label": "Step 5", "caption": "Rods connected and bone graft placed."}
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Access from the back of the neck."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Screws placed in the vertebrae."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Nerves released when needed."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Rods connected and bone graft placed."
+  }
+ ],
+ "advantages": [
+  "Told your neck needs screws and rods? You need not face this journey alone. Dr Dheeraj Bojwani Consultants supports patients from Africa, the Middle East, Europe, Central Asia, North America, Australia and Asia throughout.",
+  "Before you travel, send us your MRI, CT and reports. We coordinate their review, arrange specialist second opinions and help you choose a suitable spine centre. We help you get clear answers on fusion levels, implant options, expected recovery and whether further surgery is needed, with all advice coming from qualified treating specialists.",
+  "We arrange personalised estimates that clarify implants, hospital stay, rehabilitation and possible extra costs, so you know exactly what to expect. We assist with medical visas for you and your attendant, airport transfers, accommodation, appointments, interpretation, admission and discharge. If walking is difficult, we plan mobility support following your medical advice.",
+  "During your stay, we help you communicate with your treating team. Before you fly home, we assist with reviews, records, travel clearance and follow-up plans, and afterwards we endeavour to keep you connected with your specialists. Have questions? Send us your query today and let us gently guide you, step by step."
  ]
 }

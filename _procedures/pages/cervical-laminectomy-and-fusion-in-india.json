@@ -1,22 +1,75 @@
 {
  "publish": false,
  "short_name": "Cervical Laminectomy and Fusion",
- "fact_pills": ["Back of neck", "Decompress + stabilise", "Multilevel myelopathy", "C3–C7", "General", "Several hours",
-                "Several days", "Screws + rods", "6–12 weeks", "Months to a year+", "Several weeks", "Spine surgeon"],
+ "fact_pills": [
+  "Back of neck",
+  "Decompress + stabilise",
+  "Multilevel myelopathy",
+  "C3–C7",
+  "General",
+  "Several hours",
+  "Several days",
+  "Screws + rods",
+  "6–12 weeks",
+  "Months to a year+",
+  "Several weeks",
+  "Spine surgeon"
+ ],
  "images": {
-  "hero": {"alt": "Illustration of the back of the cervical spine after laminectomy, with screws and rods on both sides"},
-  "surgical": {"alt": "Illustrated surgical view from behind the neck showing the laminae removed, the spinal cord decompressed and screws connected by rods", "caption": "Surgical view from the back of the neck: decompressed spinal cord with screw and rod fixation."},
-  "before": {"alt": "Illustrated side view of the cervical spine with the spinal cord compressed at several levels", "caption": "Before surgery: the spinal cord is compressed at several levels."},
-  "after": {"alt": "Illustrated side view of the cervical spine after laminectomy and fusion with screws and a rod at the back", "caption": "After surgery: the canal is wider and screws and rods support the spine."},
-  "step-1": {"alt": "Illustration of a midline incision at the back of the neck"},
-  "step-2": {"alt": "Illustration of screws placed in the cervical vertebrae from behind"},
-  "step-3": {"alt": "Illustration of the laminae being removed to free the spinal cord"},
-  "step-4": {"alt": "Illustration of rods connecting the screws with bone graft alongside"}
+  "hero": {
+   "alt": "Illustration of the back of the cervical spine after laminectomy, with screws and rods on both sides"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view from behind the neck showing the laminae removed, the spinal cord decompressed and screws connected by rods",
+   "caption": "Surgical view from the back of the neck: decompressed spinal cord with screw and rod fixation."
+  },
+  "before": {
+   "alt": "Illustrated side view of the cervical spine with the spinal cord compressed at several levels",
+   "caption": "Before surgery: the spinal cord is compressed at several levels."
+  },
+  "after": {
+   "alt": "Illustrated side view of the cervical spine after laminectomy and fusion with screws and a rod at the back",
+   "caption": "After surgery: the canal is wider and screws and rods support the spine."
+  },
+  "step-1": {
+   "alt": "Illustration of a midline incision at the back of the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of screws placed in the cervical vertebrae from behind"
+  },
+  "step-3": {
+   "alt": "Illustration of the laminae being removed to free the spinal cord"
+  },
+  "step-4": {
+   "alt": "Illustration of rods connecting the screws with bone graft alongside"
+  }
  },
  "step_shots": [
-  {"first_step": 2, "label": "Step 2", "caption": "Incision at the back of the neck."},
-  {"first_step": 3, "label": "Step 3", "caption": "Screws placed in the vertebrae."},
-  {"first_step": 4, "label": "Step 4", "caption": "Laminae removed to free the spinal cord."},
-  {"first_step": 5, "label": "Step 5", "caption": "Rods connected and bone graft placed."}
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Incision at the back of the neck."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Screws placed in the vertebrae."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Laminae removed to free the spinal cord."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Rods connected and bone graft placed."
+  }
+ ],
+ "advantages": [
+  "Living with unsteady walking, weakening hands or constant worry is not easy, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether you travel from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia.",
+  "Before you travel, simply send us your MRI, CT and reports. We arrange specialist second opinions, help you compare suitable spine centres and explain the proposed decompression, fixation levels, alternatives and rehabilitation clearly. You receive personalised quotations showing implant and monitoring inclusions, so you can plan your hospital stay, accommodation and budget with confidence.",
+  "When you arrive, we help with airport transfers, appointments, language support, admission and discharge. We also assist with medical visas for you and your attendant, accessible accommodation, mobility transport and rehabilitation coordination, so you and your family can focus entirely on recovery.",
+  "Throughout your stay, we help you communicate with your treating team, organise postoperative reviews, gather your medical records and prepare for a safe return; clinical decisions and travel clearance always rest with your doctors. Once you are home, we endeavour to keep you connected with your specialists and local healthcare professionals. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
  ]
 }

@@ -15,6 +15,7 @@ TPL = HERE / "template"
 PREFIX = "../../"
 DOMAIN = "https://www.dheerajbojwani.com"
 esc = lambda t: html.escape(t, quote=True)
+CITE = re.compile(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]")   # owner: no bracket numbers on the page
 
 SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the",
          "to", "versus", "vs", "with"}
@@ -158,7 +159,7 @@ class Page:
                         f'aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>{esc(t)}</li>'
                         for t in ("Specialist opinions", "NABH- / JCI-accredited options", "Individualised planning"))
         return (f'<section class="sf-hero3 sf-hbk"><div class="sf-w sf-h3Grid"><div class="sf-h3Txt">'
-                f'<p class="sf-h3Kick">{esc(title_case(self.doc["series"].lower()).replace("/", "•"))}</p>'
+                f'<p class="sf-h3Kick">{esc(title_case(self.doc["series"].split("/")[0].strip().lower()))}</p>'
                 f'<h1>{h1}</h1><p class="sf-h3Sub">{esc(sub)}</p><p class="sf-h3Btns">'
                 f'<a class="n-btn gold" href="#enquiry">Request an Opinion<i class="ar">&rarr;</i></a>'
                 f'<a class="sf-h3Wa" href="{wa}" target="_blank" rel="noopener">WhatsApp Us</a></p>'
@@ -319,7 +320,8 @@ class Page:
         return self.section("s18", "plain", "Your journey", sec, f'{prose(lead)}<ol class="ds-journey">{items}</ol>')
 
     def advantages(self, sec):
-        text = paras(sec["blocks"])
+        # "advantages" in pages/<slug>.json = wording the owner approved in place of the PDF text
+        text = self.cfg.get("advantages") or paras(sec["blocks"])
         body = p(text[0], "ds-lede") + prose([{"t": "p", "x": x} for x in text[1:-1]]) + p(text[-1], "ds-key")
         return self.section("s19", "alt", "Our support", sec, body)
 
@@ -328,7 +330,7 @@ class Page:
         qs = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(re.sub(r"^[0-9]+[.] *", "", h))}</summary>'
                      f'{"".join(p(x) for x in paras(bs))}</details>' for i, (h, bs) in enumerate(groups))
         return (f'<section id="s20" class="ds ds--plain "><div class="mk-w"><header class="ds-head ds-head--c">'
-                f'<p class="ds-kick">FAQ</p><h2>Frequently Asked <span>Questions</span> <small>About {esc(self.short)}</small></h2>'
+                f'<p class="ds-kick">FAQ&#39;s</p><h2>Frequently Asked <span>Questions</span> <small>About {esc(self.short)}</small></h2>'
                 f'</header><div class="ds-faq">{qs}</div></div></section>\n')
 
     def cta(self, sec):
@@ -336,14 +338,14 @@ class Page:
         heading = self.cfg.get("headings", {}).get(str(sec["n"])) or two_tone(sec["title"], self.short)
         note = p(text[-1], "ds-ctaNote") if len(text) > 1 else ""
         return (f'<section id="s21" class="ds-cta"><div class="mk-w ds-ctaGrid">'
-                f'<p class="ds-kick" style="justify-content:center;color:#fff;margin:0 0 12px">Free Opinion</p>'
+                f'<p class="ds-kick" style="justify-content:center;color:#fff;margin:0 0 12px">Expert Opinion</p>'
                 f'<h2>{heading}</h2>{"".join(p(x) for x in (text[:-1] or text))}<p class="ds-ctaBtns">'
                 f'<a class="n-btn gold" href="#enquiry">Request an Opinion<i class="ar">&rarr;</i></a>'
                 f'<a class="ds-ctaWa" href="{self.wa_link()}" target="_blank" rel="noopener">WhatsApp Us</a></p>'
                 f'{note}</div></section>\n')
 
     def refs(self, sec):
-        items = "".join(f'<li>[{r["n"]}] {esc(r["text"])} <a href="{esc(r["url"])}" target="_blank" '
+        items = "".join(f'<li>{esc(r["text"])} <a href="{esc(r["url"])}" target="_blank" '
                         f'rel="noopener nofollow">View reference</a></li>\n' for r in self.doc["refs"])
         out = self.section("s22", "plain", "References", sec,
                            f'<ol class="ds-refs" style="--rows:{(len(self.doc["refs"]) + 1) // 2}">\n{items}</ol>')
@@ -407,6 +409,7 @@ class Page:
     def build(self):
         top = (TPL / "top.html").read_text(encoding="utf-8").replace("{{HEAD}}", self.head())
         bottom = (TPL / "bottom.html").read_text(encoding="utf-8")
+        bottom = bottom.replace("Free Opinion", "Expert Opinion")
         for old in ("ACDF%20surgery", "Cervical%20Spine%20Surgery"):
             bottom = bottom.replace(old, quote(f"{self.short} surgery"))
         sections = self.doc["sections"]
@@ -423,6 +426,7 @@ class Page:
             body.append(self.render(s))
         main = (f'<main>\n{crumb}\n<div class="mk">\n{self.hero()}{"".join(self.render(s) for s in first)}'
                 f'<div class="mk-body ds-root"><div class="ds-wrap">{"".join(body)}</div></div></div>\n</main>')
+        main = CITE.sub("", main)
         top = top.replace('href="assets/procedure/procedure.css" rel="stylesheet">',
                           'href="assets/procedure/procedure.css" rel="stylesheet">\n'
                           '<link href="assets/procedure/pages.css" rel="stylesheet">\n'

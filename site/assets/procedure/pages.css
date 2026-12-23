@@ -77,3 +77,15 @@
 #s20 .ds-head--c .ds-kick{margin:0!important;justify-content:center}
 #s20 .ds-head--c h2{margin:0!important;line-height:1.2}
 #s20 .ds-head--c h2 small{display:block;margin-top:8px;font-size:max(16px,.55em);line-height:1.4;font-weight:600;color:#48607D;white-space:normal}
+
+/* Equal space above and below every section. */
+.ds .ds-body>:last-child,.ds .ds-body>:last-child>:last-child,.ds .ds-body>:last-child>:last-child>:last-child{margin-bottom:0!important}
+/* the small label's capitals sit about 6px inside its line, so trim the top by that much */
+@media (min-width:768px){.ds-wrap>section.ds{padding-top:54px!important;padding-bottom:60px!important}}
+@media (min-width:768px){.ds-wrap>section#s17{padding-bottom:56px!important}.ds-wrap>section#s22{padding-bottom:52px!important}}
+
+/* references carry no [n] any more, so no hanging indent */
+#s22 .ds-refs li{padding-left:0!important;text-indent:0!important}
+
+/* closing box buttons: same rectangle shape as the hero buttons */
+#s21 .ds-ctaBtns .n-btn,#s21 .ds-ctaWa{border-radius:10px!important}

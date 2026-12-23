@@ -164,3 +164,43 @@
   window.addEventListener("load", fit);              /* again once pictures have their size */
   if (document.fonts) document.fonts.ready.then(fit);
 })();
+
+/* Every section gets the same VISIBLE space below its content as above it. Padding alone is not
+   enough: a last row or paragraph often carries extra invisible space of its own. */
+(function () {
+  var sections = document.querySelectorAll(".ds-wrap>section.ds");
+  function edges(s) {
+    var top = Infinity, bottom = -Infinity;
+    function add(r, t, b) { if (!r.width || !r.height) return; if (t) top = Math.min(top, r.top); if (b) bottom = Math.max(bottom, r.bottom); }
+    [].forEach.call(s.querySelectorAll("*"), function (e) {
+      if (e.closest(".rm-cut:not(.rm-open),details:not([open])>:not(summary),.sr,svg")) return;
+      var c = getComputedStyle(e);
+      if (c.visibility === "hidden" || c.position === "absolute") return;
+      var r = e.getBoundingClientRect();
+      function line(side) { return parseFloat(c["border" + side + "Width"]) && !/transparent|, 0\)/.test(c["border" + side + "Color"]); }
+      var box = c.backgroundColor !== "rgba(0, 0, 0, 0)" || /IMG|BUTTON|SUMMARY/.test(e.tagName);
+      add(r, box || line("Top"), box || line("Bottom"));
+      [].forEach.call(e.childNodes, function (n) {
+        if (n.nodeType !== 3 || !n.textContent.trim()) return;
+        var g = document.createRange(); g.selectNodeContents(n);
+        [].forEach.call(g.getClientRects(), function (x) { add(x, true, true); });
+      });
+    });
+    var box = s.getBoundingClientRect();
+    return { above: top - box.top, below: box.bottom - bottom };
+  }
+  function fit() {
+    [].forEach.call(sections, function (s) {
+      s.style.removeProperty("padding-bottom");
+      var g = edges(s);
+      if (!isFinite(g.above) || !isFinite(g.below)) return;
+      var pad = parseFloat(getComputedStyle(s).paddingBottom) + g.above - g.below;
+      s.style.setProperty("padding-bottom", Math.max(0, Math.round(pad)) + "px", "important");
+    });
+  }
+  function later() { setTimeout(fit, 0); }          /* after the other layout scripts */
+  later();
+  window.addEventListener("load", later);
+  window.addEventListener("resize", later);
+  if (document.fonts) document.fonts.ready.then(later);
+})();
