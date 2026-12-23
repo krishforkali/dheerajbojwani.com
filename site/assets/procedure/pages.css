@@ -89,3 +89,6 @@
 
 /* closing box buttons: same rectangle shape as the hero buttons */
 #s21 .ds-ctaBtns .n-btn,#s21 .ds-ctaWa{border-radius:10px!important}
+
+/* owner: the Advantages heading is 30px (not auto-shrunk) */
+@media (min-width:900px){#s19 .ds-head h2{font-size:30px!important;letter-spacing:-1.1px!important}}
