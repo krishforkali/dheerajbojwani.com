@@ -7,3 +7,73 @@
 .ds-head h2,.sf-h h2{white-space:normal!important;overflow:visible!important;text-wrap:balance}
 /* hero ticks must wrap, not run under the picture */
 .sf-h3Ticks{flex-wrap:wrap}
+
+/* Card rows must fill the width whatever the number of cards in the PDF. */
+@media (min-width:768px){
+  /* icon beside its heading, not alone above it */
+  .ds-card:has(>.ds-i),.ds-glass:has(>.ds-i){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;align-content:start}
+  .ds-card:has(>.ds-i)>*,.ds-glass:has(>.ds-i)>*{grid-column:1/-1}
+  .ds-card:has(>.ds-i)>.ds-i,.ds-glass:has(>.ds-i)>.ds-i{grid-column:1;margin:0!important}
+  .ds-card:has(>.ds-i)>h3,.ds-glass:has(>.ds-i)>h3{grid-column:2;margin:0!important}
+  .ds-card:has(>.ds-i)>h3+p,.ds-glass:has(>.ds-i)>h3+p{margin-top:12px!important}
+}
+@media (min-width:768px) and (max-width:1100px){
+  .ds-time{display:flex!important;flex-wrap:wrap}
+  .ds-time>li{flex:1 1 28%;min-width:0}
+}
+@media (min-width:1101px){
+  .ds-time{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+}
+
+/* Read more (added by pages.js) */
+.rm{grid-column:1/-1;margin-top:12px}
+.rm>p:first-child{margin-top:0!important}
+.rm-cut:not(.rm-open){max-height:var(--rm);overflow:hidden}
+.rm-btn{grid-column:1/-1;justify-self:start;align-self:start;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0;background:none;border:0;cursor:pointer;font:inherit;font-size:15px;font-weight:800;color:#1E5AA8}
+.rm-btn[hidden]{display:none}
+.rm-btn::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.rm-btn[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+.ds-why .rm-btn{color:#FCE798}
+/* headings centred in the shared height set by pages.js */
+@media (min-width:768px){.ds-why h3,.ds-types h3,.ds-journey h3,#s11 .ds-duo h3{display:flex;align-items:center}}
+
+/* NEVER one card alone in a row: rows of 3, ending in pairs when the count needs it
+   (4 = 2+2, 5 = 3+2, 7 = 3+2+2). Works for any number of cards. */
+@media (min-width:768px){
+  .ds-why,.ds-types,#s11 .ds-duo{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important}
+    .ds-why>*,  .ds-types>*,  #s11 .ds-duo>*{grid-column:span 2;min-width:0}
+    .ds-why:has(>:nth-child(3n+2):last-child)>:nth-last-child(-n+2),  .ds-types:has(>:nth-child(3n+2):last-child)>:nth-last-child(-n+2),  #s11 .ds-duo:has(>:nth-child(3n+2):last-child)>:nth-last-child(-n+2){grid-column:span 3}
+    .ds-why:has(>:nth-child(3n+1):last-child)>:nth-last-child(-n+4),  .ds-types:has(>:nth-child(3n+1):last-child)>:nth-last-child(-n+4),  #s11 .ds-duo:has(>:nth-child(3n+1):last-child)>:nth-last-child(-n+4){grid-column:span 3}
+    .ds-why>:only-child,  .ds-types>:only-child,  #s11 .ds-duo>:only-child{grid-column:1/-1}
+}
+/* section header: label on top, icon level with the heading, both aligned with the content below */
+@media (min-width:768px){
+  .ds-head:not(.ds-head--c){display:grid!important;grid-template-columns:48px minmax(0,1fr);column-gap:14px;row-gap:10px;align-items:center}
+  .ds-head:not(.ds-head--c)>.ds-ht{display:contents}
+  .ds-head:not(.ds-head--c) .ds-kick{grid-column:1/-1;grid-row:1;margin:0}
+  .ds-head:not(.ds-head--c)>.ds-i{grid-column:1;grid-row:2;width:48px;height:48px;margin:0}
+  .ds-head:not(.ds-head--c)>.ds-i svg{width:28px;height:28px}
+  .ds-head:not(.ds-head--c) h2{grid-column:2;grid-row:2;margin:0;min-width:0}
+}
+/* Lists that cannot make a full 3 x 3: two stacked columns, read down the left then the right. */
+@media (min-width:768px){
+  .ds-conds.ds-conds--2{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(var(--rows),auto);grid-auto-flow:column}
+}
+/* closing note under a two-column block spans the whole width */
+#s9 .ds-body>.ds-note{max-width:none!important;width:100%;margin-top:28px}
+
+/* Why India when the points do not divide by 3: one row each, heading left, text right. */
+@media (min-width:768px){
+  .ds-why.ds-why.ds-why--rows{display:block!important}
+  .ds-why.ds-why--rows>.ds-glass.ds-glass{display:grid!important;grid-template-columns:30px minmax(0,1fr) minmax(0,2.1fr);column-gap:18px;align-items:start;align-content:start;padding:24px 0!important;border-top:1px solid rgba(255,255,255,.28)}
+  .ds-why.ds-why--rows>.ds-glass>.ds-i{grid-column:1;grid-row:1}
+  .ds-why.ds-why--rows>.ds-glass>h3{grid-column:2;grid-row:1;display:block;min-height:0;margin:0!important;padding-right:14px}
+  .ds-why.ds-why--rows>.ds-glass>p{grid-column:3;margin:0 0 10px!important}
+  .ds-why.ds-why--rows>.ds-glass>p:last-child{margin-bottom:0!important}
+}
+
+/* FAQ title: short main line, procedure name on its own smaller line */
+#s20 .ds-head--c{display:flex!important;flex-direction:column;align-items:center;text-align:center;gap:10px}
+#s20 .ds-head--c .ds-kick{margin:0!important;justify-content:center}
+#s20 .ds-head--c h2{margin:0!important;line-height:1.2}
+#s20 .ds-head--c h2 small{display:block;margin-top:8px;font-size:max(16px,.55em);line-height:1.4;font-weight:600;color:#48607D;white-space:normal}

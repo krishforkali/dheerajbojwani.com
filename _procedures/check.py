@@ -2,7 +2,7 @@
 
 Usage:  python _procedures/check.py [<slug> ...]
 Checks: every sentence of the source is on the page, reference links, local files,
-        duplicate ids, sideways scrolling at 320 / 375 / 768 / 1440 px (needs Chrome or Edge).
+        duplicate ids, half-empty or uneven card rows, sideways scrolling at 320 / 375 / 768 / 1440 px (needs Chrome or Edge).
 Missing images are listed as WAIT (not a failure) until you add them.
 """
 import html, json, re, shutil, subprocess, sys, tempfile
@@ -50,6 +50,21 @@ def overflow(page, width):
         'bad.push(e.tagName+"."+e.getAttribute("class"))}'
         'for(const e of d.querySelectorAll(".ds-refs li,.sf-h3Txt h1,.ds-head h2,.ac-ft td"))'
         'if(e.clientWidth&&e.scrollWidth>e.clientWidth+2)bad.push("CUT-OFF "+e.textContent.slice(0,30))\n;'
+        'if(d.documentElement.clientWidth>=700)'
+        'for(const g of d.querySelectorAll(".ds-types,.ds-why,.ds-duo,.ds-journey,.ds-time,.ds-stats,.ds-trio")){'
+        'const k=[...g.children].map(c=>c.getBoundingClientRect()).filter(r=>r.width);if(!k.length)continue;'
+        'const top=Math.max(...k.map(r=>r.top)),end=Math.max(...k.filter(r=>r.top>top-5).map(r=>r.right));'
+        'if(g.getBoundingClientRect().right-end>60)bad.push("GAP "+g.className+" in "+g.closest("section").id)}\n;'
+        'if(d.documentElement.clientWidth>=700)'
+        'for(const g of d.querySelectorAll(".ds-types,.ds-why,.ds-journey,#s11 .ds-duo,#s5 .ds-duo")){'
+        'const rows={};if(!g.querySelector(".rm-cut"))continue;for(const i of g.children){const c=i.querySelector(".ds-card")||i,'
+        'm=c.querySelector(".rm");if(!m||!m.querySelector(".rm-cut,p"))continue;'
+        'const b=m.getBoundingClientRect().bottom;'
+        '(rows[Math.round(i.getBoundingClientRect().top)]||=[]).push(b)}'
+        'if(Object.values(rows).some(r=>Math.max(...r)-Math.min(...r)>8))bad.push("UNEVEN cards in "+g.closest("section").id)}\n;'
+        'if(d.documentElement.clientWidth>=1200)'
+        'for(const h of d.querySelectorAll(".ds-head:not(.ds-head--c) h2,#facts h2"))'
+        'if(h.offsetHeight>parseFloat(d.defaultView.getComputedStyle(h).lineHeight)*1.5)bad.push("TWO-LINE "+h.textContent.slice(0,40))\n;'
         'document.title="W="+w+";"+bad.slice(0,4).join(",")},1500)</script>', encoding="utf-8")
     with tempfile.TemporaryDirectory() as profile:
         out = subprocess.run(
@@ -93,7 +108,7 @@ def check(slug):
             if got is None:
                 fails.append(f"could not measure width {width}px")
             elif got > width or bad:
-                fails.append(f"sideways overflow at {width}px (page is {got}px) {bad}")
+                fails.append(f"layout problem at {width}px (page is {got}px) {bad}")
     else:
         fails.append("no Chrome/Edge found, mobile check skipped")
     return fails, waits

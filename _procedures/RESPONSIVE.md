@@ -33,3 +33,12 @@ For a batch, look at the first page, any page that failed, and one page in ten.
 - Phone breakpoint: `max-width: 767px`. Two columns from `900px`.
 - Buttons and links: at least 44px tall on phones. Body text: at least 13px.
 - After any CSS change run `check.py` for **all** pages.
+
+## Card groups (handled automatically, do not fix per page)
+- `pages.css` makes card rows fill the width for any number of cards.
+- `pages.js` cuts long card text at one level (max 4 lines) with "Read more", so cards end level.
+- A new kind of card section: add its selector to `GROUPS` in `pages.js`.
+- `pages.js` keeps section headings on one line on desktop (smaller text, minimum 22px).
+- No card is ever alone in a row (CSS in `pages.css`), and the section icon sits level with the heading.
+- Side-by-side columns (`.ds-two`) end level: trailing paragraphs of the longer side go under Read more.
+- Why India: 3 or 6 points show as cards (as ACDF); other counts show as rows (heading left, text right).

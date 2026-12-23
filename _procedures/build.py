@@ -218,7 +218,9 @@ class Page:
             cards += (f'<div class="ds-cond"><svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">'
                       f'<use href="#{ic}"/></svg><div><b>{esc(r[0])}</b><span>{esc(r[1])}</span></div></div>')
         notes = "".join(p(x, "ds-note") for x in paras(sec["blocks"]))
-        return self.section("s4", "plain", "Conditions", sec, f'<div class="ds-conds">{cards}</div>{notes}')
+        n = len(t["rows"])                                    # 3 columns only when the rows come out full
+        layout = 'class="ds-conds"' if n % 3 == 0 else f'class="ds-conds ds-conds--2" style="--rows:{(n + 1) // 2}"'
+        return self.section("s4", "plain", "Conditions", sec, f'<div {layout}>{cards}</div>{notes}')
 
     def candidate(self, sec):
         lead, groups = split(sec["blocks"])
@@ -242,12 +244,14 @@ class Page:
     def types(self, sec):
         lead, groups = split(sec["blocks"])
         fig, t = self.figure("after", 792, 494), table(sec["blocks"])
+        note = ""
         if t and groups and table(groups[-1][1]) is t:       # table sits after the last type (doc 006 shape)
             last_h, last_bs = groups[-1]
             i = last_bs.index(t)
             groups[-1] = (last_h, last_bs[:i])
             after = last_bs[i + 1:]
-            side = tbl(t) + "".join(p(x) for x in paras(after))
+            side = tbl(t)
+            note = "".join(p(x, "ds-note") for x in paras(after))   # full width, under both columns
             cards, extra = groups, []
         else:                                                # table first, notes under h3 (doc 007 shape)
             side = tbl(t) if t else ""
@@ -259,7 +263,7 @@ class Page:
             body += f'<div class="ds-types">{arts}</div>'
         body += (f'<div class="ds-two ds-two--fig"><div>{fig}'
                  + "".join(f'<h3 class="ds-sub">{esc(title_case(h))}</h3>{"".join(p(x) for x in paras(bs))}' for h, bs in extra)
-                 + f"</div><div>{side}</div></div>")
+                 + f"</div><div>{side}</div></div>{note}")
         return self.section("s9", "alt", "Types and implants", sec, body)
 
     def complex_(self, sec):
@@ -284,7 +288,7 @@ class Page:
         cards = "".join(f'<div class="ds-glass"><i class="ds-i t4 ">{self.icon("s15", i)}</i><h3>{esc(title_case(h))}</h3>'
                         f'{"".join(p(x) for x in paras(bs))}</div>' for i, (h, bs) in enumerate(groups))
         return self.section("s15", "navy", "Why India", sec,
-                            "".join(p(x, "ds-lede") for x in paras(lead)) + f'<div class="ds-why">{cards}</div>')
+                            "".join(p(x, "ds-lede") for x in paras(lead)) + f'<div class="ds-why{"" if len(groups) % 3 == 0 else " ds-why--rows"}">{cards}</div>')
 
     def cost(self, sec):
         t = table(sec["blocks"])
@@ -324,7 +328,7 @@ class Page:
         qs = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(re.sub(r"^[0-9]+[.] *", "", h))}</summary>'
                      f'{"".join(p(x) for x in paras(bs))}</details>' for i, (h, bs) in enumerate(groups))
         return (f'<section id="s20" class="ds ds--plain "><div class="mk-w"><header class="ds-head ds-head--c">'
-                f'<p class="ds-kick">FAQ</p><h2>Frequently Asked <span>Questions</span> About {esc(self.short)}</h2>'
+                f'<p class="ds-kick">FAQ</p><h2>Frequently Asked <span>Questions</span> <small>About {esc(self.short)}</small></h2>'
                 f'</header><div class="ds-faq">{qs}</div></div></section>\n')
 
     def cta(self, sec):
@@ -421,7 +425,8 @@ class Page:
                 f'<div class="mk-body ds-root"><div class="ds-wrap">{"".join(body)}</div></div></div>\n</main>')
         top = top.replace('href="assets/procedure/procedure.css" rel="stylesheet">',
                           'href="assets/procedure/procedure.css" rel="stylesheet">\n'
-                          '<link href="assets/procedure/pages.css" rel="stylesheet">')
+                          '<link href="assets/procedure/pages.css" rel="stylesheet">\n'
+                          '<script src="assets/procedure/pages.js" defer></script>')
         page = top + main + bottom
 
         used = set(re.findall(r'href="#([\w-]+)"', page))
