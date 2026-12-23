@@ -1,0 +1,127 @@
+{
+  "page": "posterior-cervical-instrumented-fusion-in-india",
+  "save_images_to": "_procedures/incoming/posterior-cervical-instrumented-fusion-in-india/",
+  "then_run": "python _procedures/tools/prepare_images.py posterior-cervical-instrumented-fusion-in-india",
+  "images": [
+    {
+      "file": "hero.png",
+      "purpose": "top banner image",
+      "size": "900x900",
+      "aspect_ratio": "1.00:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Posterior (back-of-neck) view of the human cervical spine C2 to T1. Lateral mass screws in C3 to C6 on both sides joined by two vertical titanium rods, with laminae and spinous processes intact. Background: flat warm off-white #F5F1E8. No text, letters, numbers or labels anywhere in the image.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [],
+      "medical_checks": [
+        "Two rods, one each side",
+        "Screws in lateral masses; laminae intact"
+      ]
+    },
+    {
+      "file": "surgical.png",
+      "purpose": "wide labelled surgical view",
+      "size": "1560x650",
+      "aspect_ratio": "2.40:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Wide surgical view from behind the neck: skin and muscle gently held open by retractors, lateral mass screws at C3 to C6 and two connecting rods, bone graft chips over the joints, spinous processes intact in the midline. Background: very pale blue-white #F7FAFC. Add thin black leader lines ending in a dot, with these exact labels in a clean sans-serif, spelled exactly and no other text: Lateral Mass Screws; Connecting Rod; Bone Graft; Spinous Process; Cervical Vertebrae (C3-C6).",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [
+        "Lateral Mass Screws",
+        "Connecting Rod",
+        "Bone Graft",
+        "Spinous Process",
+        "Cervical Vertebrae (C3-C6)"
+      ],
+      "medical_checks": [
+        "Each label points to the correct structure",
+        "No screw near the midline"
+      ]
+    },
+    {
+      "file": "before.png",
+      "purpose": "labelled side view before surgery",
+      "size": "736x494",
+      "aspect_ratio": "1.49:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Side (sagittal cut-away) view of the cervical spine, front of body on the left, with one vertebra slipped forward over the one below, narrowing the canal and pressing the spinal cord, soft red highlight at that level. Background: very pale blue-white #F7FAFC. Add thin black leader lines ending in a dot, with these exact labels in a clean sans-serif, spelled exactly and no other text: Slipped Vertebra; Damaged Disc; Narrowed Spinal Canal; Compressed Spinal Cord.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [
+        "Slipped Vertebra",
+        "Damaged Disc",
+        "Narrowed Spinal Canal",
+        "Compressed Spinal Cord"
+      ],
+      "medical_checks": [
+        "Forward slip at ONE level",
+        "Cord compressed only at that level"
+      ]
+    },
+    {
+      "file": "after.png",
+      "purpose": "labelled side view after surgery",
+      "size": "792x494",
+      "aspect_ratio": "1.60:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Side view of the same cervical spine after surgery, front of body on the left: vertebrae realigned in a natural curve, screws and a titanium rod along the back at the lateral masses, bone graft bridging the joints, spinal cord free. Background: very pale blue-white #F7FAFC. Add thin black leader lines ending in a dot, with these exact labels in a clean sans-serif, spelled exactly and no other text: Restored Alignment; Screws; Rod; Bone Graft.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [
+        "Restored Alignment",
+        "Screws",
+        "Rod",
+        "Bone Graft"
+      ],
+      "medical_checks": [
+        "No front plate or cage",
+        "Implants are at the BACK of the spine"
+      ]
+    },
+    {
+      "file": "step-1.png",
+      "purpose": "small step picture",
+      "size": "346x310",
+      "aspect_ratio": "1.12:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Back of a patient's neck and upper shoulders seen from behind, hair tied up, one short neat vertical midline incision line marked over the lower cervical spine. Skin intact and clean. Background: pure white. No text, letters, numbers or labels anywhere in the image.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [],
+      "medical_checks": [
+        "Incision is on the BACK of the neck, in the midline",
+        "No face visible"
+      ]
+    },
+    {
+      "file": "step-2.png",
+      "purpose": "small step picture",
+      "size": "346x310",
+      "aspect_ratio": "1.12:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Close posterior view of cervical vertebrae exposed by two retractors, a surgeon's screwdriver placing a small titanium polyaxial screw into the lateral mass at the side of a vertebra; screws already placed on the levels above on both sides. Background: pure white. No text, letters, numbers or labels anywhere in the image.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [],
+      "medical_checks": [
+        "Screws enter the lateral masses at the sides, never the midline or spinal canal",
+        "Posterior view (spinous processes visible)"
+      ]
+    },
+    {
+      "file": "step-3.png",
+      "purpose": "small step picture",
+      "size": "346x310",
+      "aspect_ratio": "1.12:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Close posterior view: a fine instrument carefully removing a small window of bone to release a compressed nerve root on one side, screws already in place. Background: pure white. No text, letters, numbers or labels anywhere in the image.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [],
+      "medical_checks": [
+        "Only a small window of bone removed",
+        "Nerve root exits sideways from the cord"
+      ]
+    },
+    {
+      "file": "step-4.png",
+      "purpose": "small step picture",
+      "size": "346x310",
+      "aspect_ratio": "1.12:1",
+      "prompt": "Professional medical textbook illustration, clean semi-realistic digital painting with fine dark-brown outlines and soft shading. Cream-ivory bone, pale blue-grey discs, warm yellow nerves, soft orange-yellow spinal cord, brushed silver titanium implants, natural muted skin and muscle. Calm and educational, no blood, no gore. Centred subject with generous margin. Close posterior view of two titanium rods being locked into the screws on both sides, with bone graft chips laid along the prepared joint surfaces. Background: pure white. No text, letters, numbers or labels anywhere in the image.",
+      "negative_prompt": "photograph, 3D render, cartoon, blood, gore, open raw wound, patient face, watermark, logo, signature, sparkle mark, extra or fused vertebrae, floating screws, screws entering the spinal cord, misspelled or gibberish text",
+      "labels_to_proofread": [],
+      "medical_checks": [
+        "Two rods, each connected to every screw on its side",
+        "Spinous processes intact"
+      ]
+    }
+  ]
+}

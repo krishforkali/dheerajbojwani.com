@@ -1,0 +1,77 @@
+{
+ "hero": {
+  "scene": "Posterior (back-of-neck) view of the human cervical spine C2 to T1. Lateral mass screws in C3 to C6 on both sides joined by two vertical titanium rods, with laminae and spinous processes intact.",
+  "checks": [
+   "Two rods, one each side",
+   "Screws in lateral masses; laminae intact"
+  ]
+ },
+ "surgical": {
+  "scene": "Wide surgical view from behind the neck: skin and muscle gently held open by retractors, lateral mass screws at C3 to C6 and two connecting rods, bone graft chips over the joints, spinous processes intact in the midline.",
+  "labels": [
+   "Lateral Mass Screws",
+   "Connecting Rod",
+   "Bone Graft",
+   "Spinous Process",
+   "Cervical Vertebrae (C3-C6)"
+  ],
+  "checks": [
+   "Each label points to the correct structure",
+   "No screw near the midline"
+  ]
+ },
+ "before": {
+  "scene": "Side (sagittal cut-away) view of the cervical spine, front of body on the left, with one vertebra slipped forward over the one below, narrowing the canal and pressing the spinal cord, soft red highlight at that level.",
+  "labels": [
+   "Slipped Vertebra",
+   "Damaged Disc",
+   "Narrowed Spinal Canal",
+   "Compressed Spinal Cord"
+  ],
+  "checks": [
+   "Forward slip at ONE level",
+   "Cord compressed only at that level"
+  ]
+ },
+ "after": {
+  "scene": "Side view of the same cervical spine after surgery, front of body on the left: vertebrae realigned in a natural curve, screws and a titanium rod along the back at the lateral masses, bone graft bridging the joints, spinal cord free.",
+  "labels": [
+   "Restored Alignment",
+   "Screws",
+   "Rod",
+   "Bone Graft"
+  ],
+  "checks": [
+   "No front plate or cage",
+   "Implants are at the BACK of the spine"
+  ]
+ },
+ "step-1": {
+  "scene": "Back of a patient's neck and upper shoulders seen from behind, hair tied up, one short neat vertical midline incision line marked over the lower cervical spine. Skin intact and clean.",
+  "checks": [
+   "Incision is on the BACK of the neck, in the midline",
+   "No face visible"
+  ]
+ },
+ "step-2": {
+  "scene": "Close posterior view of cervical vertebrae exposed by two retractors, a surgeon's screwdriver placing a small titanium polyaxial screw into the lateral mass at the side of a vertebra; screws already placed on the levels above on both sides.",
+  "checks": [
+   "Screws enter the lateral masses at the sides, never the midline or spinal canal",
+   "Posterior view (spinous processes visible)"
+  ]
+ },
+ "step-3": {
+  "scene": "Close posterior view: a fine instrument carefully removing a small window of bone to release a compressed nerve root on one side, screws already in place.",
+  "checks": [
+   "Only a small window of bone removed",
+   "Nerve root exits sideways from the cord"
+  ]
+ },
+ "step-4": {
+  "scene": "Close posterior view of two titanium rods being locked into the screws on both sides, with bone graft chips laid along the prepared joint surfaces.",
+  "checks": [
+   "Two rods, each connected to every screw on its side",
+   "Spinous processes intact"
+  ]
+ }
+}

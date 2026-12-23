@@ -1,0 +1,9 @@
+/* Fixes for generated pages only. procedure.css is regenerated from the ACDF page; this file is not. */
+/* Real references are long: let them wrap (the ACDF no-wrap rule cut "View reference" off). */
+#s22 .ds-refs li{white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere}
+#s22 .ds-refs a{text-decoration:underline;white-space:nowrap}
+@media (min-width:900px){#s22 .ds-refs{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(var(--rows),auto)!important;grid-auto-flow:column!important}}
+/* Some procedure names are very long: headings must wrap, never cut off. */
+.ds-head h2,.sf-h h2{white-space:normal!important;overflow:visible!important;text-wrap:balance}
+/* hero ticks must wrap, not run under the picture */
+.sf-h3Ticks{flex-wrap:wrap}
