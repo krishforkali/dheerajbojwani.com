@@ -1,0 +1,155 @@
+{
+  "slug": "apollo-adlux-hospital-angamaly-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/APOLLO ADLUX HOSPITAL",
+  "city": "Angamaly",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "4.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "4.webp",
+        "focus": 0.4,
+        "alt": "Apollo Adlux Hospital Angamaly, photo 1"
+      },
+      {
+        "file": "2.webp",
+        "focus": 0.4,
+        "alt": "Apollo Adlux Hospital Angamaly, photo 2"
+      },
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "Apollo Adlux Hospital Angamaly, photo 3"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Apollo Adlux Hospital Angamaly, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Apollo Adlux Hospital Angamaly",
+  "short": "Apollo Adlux Hospital",
+  "accreditations": [
+    "nabh"
+  ],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "neuro",
+    "kidney",
+    "gi",
+    "ortho"
+  ],
+  "tagline": "Cardiac Sciences | Oncology | Transplantation",
+  "lede": "A 300-bed NABH accredited Apollo hospital at Karukutty, Angamaly, near Cochin International Airport. Explore care at Apollo Adlux Hospital.",
+  "about": "Apollo Adlux Hospital is a 300-bed NABH accredited hospital at Karukutty, Angamaly, in Ernakulam District, Kerala, near Cochin International Airport. The international patient pathway includes pre-travel medical opinions, visa assistance, cost guidance, interpreter services and accommodation coordination.",
+  "why": [
+    "300-bed hospital with more than 34 multispecialty departments.",
+    "Located near Cochin International Airport, which shortens the road journey.",
+    "3 Tesla MRI and 128-slice CT imaging support diagnosis.",
+    "NABH accredited clinical, emergency, diagnostic and rehabilitation services.",
+    "Cardiac, cancer, neurology, kidney, liver and orthopaedic programmes.",
+    "International team helps with visa invitation, interpreters and stay."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Interpreter and language support",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Interpreter or language support; ask in advance.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Language support is available for international patients. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic surgery is listed among the hospital's strengths. Whether it suits your case depends on your diagnosis and your surgeon's recommendation."
+    ],
+    [
+      "How far is the hospital from the airport?",
+      "The hospital is near Cochin International Airport, which reduces the road journey after your flight. Share your flight details so that pickup can be discussed."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Bobby Varkey Maramattom",
+      "role": "Neurology"
+    },
+    {
+      "name": "Dr. Mishall Prasannan",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Rinett Sebastian",
+      "role": "Cardiothoracic Surgery"
+    },
+    {
+      "name": "Dr. Arvind P. Vijayan",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Harsha Jeevan",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Manoj Ayyappath",
+      "role": "Gastroenterology & Hepatology"
+    },
+    {
+      "name": "Dr. P. Roy John",
+      "role": "Urology"
+    },
+    {
+      "name": "Dr. Ajay J. Kattakkayam",
+      "role": "Pulmonology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

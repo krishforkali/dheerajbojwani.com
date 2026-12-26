@@ -1,0 +1,89 @@
+.cases-head{display:block}
+.cases-head .gal-h{min-width:0;max-width:100%}
+.cases-head .gal-t{min-width:0;flex:1 1 0;overflow-wrap:break-word}
+
+/* ---------- sticky section menu (same design as spinal-fusion-surgery-India-low-cost-advantages.html) ---------- */
+.bcx{--navh:52px}
+.sf-nav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #d3e2ee;box-shadow:0 6px 18px rgba(18,59,93,.06);border-top:6px solid #f5c518}
+.sf-nw{max-width:1280px;margin:0 auto;padding:0 24px}
+.sf-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.sf-nav ul::-webkit-scrollbar{display:none}
+.sf-nav a{display:inline-flex;align-items:center;gap:7px;padding:15px 10px;font:700 14px/1.2 var(--text);color:#334155;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+.sf-nav a svg{flex:none;width:18px;height:18px;color:#64748B;transition:color .15s}
+.sf-nav a:hover,.sf-nav a.on{color:#123b5d;border-bottom-color:#f5c518}
+.sf-nav a:hover svg,.sf-nav a.on svg{color:#f5c518}
+@media(max-width:599px){.sf-nw{padding:0 16px}.sf-nav a{gap:6px;padding:13px 11px}.sf-nav a svg{width:16px;height:16px}}
+#about,#specialities,#cost,#surgeons,#stories,#faq{scroll-margin-top:60px}
+/* form sits in the middle of the space under the menu: equal gap above and below */
+@media (min-width:1080px){
+  .rail-sticky{top:var(--navh);min-height:calc(100vh - var(--navh));min-height:calc(100dvh - var(--navh));min-height:var(--avail,calc(100vh - var(--navh)))}
+}
+
+/* text runs the full width of the content column */
+.prose-block p,.faq-list details>p,.cost-note{max-width:none}
+.faq-list details>p{padding-right:24px}
+
+/* enquiry form: slim fields, natural height, centred under the menu (equal space above and below) */
+@media (min-width:1080px){
+  .rail-sticky{padding:12px 0;justify-content:center}
+  .rail-sticky .sf-enq{flex:0 0 auto}
+  .rail-sticky .sf-enq form{display:flex;flex-direction:column;gap:8px}
+  .rail-sticky .sf-enq input,.rail-sticky .sf-enq select{flex:0 0 auto;height:38px;border-radius:10px}
+  .rail-sticky .sf-enq form>textarea{flex:0 0 auto;height:106px;min-height:0;resize:none;border-radius:10px}
+  .rail-sticky .sf-enq .sfe-go{height:44px}
+  .rail-sticky .sf-enq .sfe-msg:empty{display:none}
+}
+@media (min-width:1080px) and (max-height:760px){
+  .rail-sticky .sf-enq input,.rail-sticky .sf-enq select{height:36px}
+  .rail-sticky .sf-enq form>textarea{padding-top:9px;padding-bottom:9px}
+  .rail-sticky .sf-enq .sfe-go{height:40px}
+}
+
+/* globe and plane in the hero label */
+.hero-pill .pill-ic{width:22px;height:22px;flex:none;vertical-align:middle;margin-right:4px;color:#f5c451}
+
+/* breadcrumb stays on one line on phones; long hospital name is trimmed */
+@media (max-width:719.98px){
+  .crumbs{flex-wrap:nowrap;gap:5px;padding:12px 16px;font-size:.76rem;white-space:nowrap}
+  .crumbs>a,.crumbs>span[aria-hidden]{flex:none}
+  .crumbs>span[aria-current]{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis}
+}
+
+/* one photo only: no arrows or dots */
+.slider:has(.slide:only-child) button,.slider:has(.slide:only-child) .dots{display:none}
+
+/* hero buttons and badges: rectangle, same corners as the enquiry buttons */
+.hero-contact .chip-btn,.hero-acc li,.hero-pill{border-radius:12px}
+
+/* consultants card and planning card */
+.dbc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:48px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(12,35,64,.08);overflow:hidden}
+.dbc-text{padding:24px 28px}
+.dbc h2{font:800 1.25rem/1.3 var(--display);letter-spacing:-.01em;color:var(--navy)}
+.dbc p{margin-top:8px;color:var(--muted);font-size:.95rem;line-height:1.6}
+.dbc ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.dbc li{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:var(--navy)}
+.dbc li .dbc-ic{width:20px;height:20px;flex:none;color:#c97f06}
+.dbc-img{width:100%;height:100%;min-height:200px;object-fit:cover;object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}
+.cta-band.cta-card{border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(12,35,64,.08);padding:26px 28px;margin-top:22px}
+.cta-card h2 span{color:#c97f06}
+@media (min-width:720px){
+  .cta-band.cta-card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:center}
+  .cta-card>div:first-child{display:contents}
+  .cta-card h2{grid-area:1/1}
+  .cta-card .cta-actions{grid-area:1/2;flex-wrap:nowrap}
+  .cta-card .cta-actions .btn{padding-left:16px;padding-right:16px;white-space:nowrap}
+  .cta-card .cta-trust{grid-area:2/1/3/3}
+}
+.cta-trust{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cta-trust li{display:flex;align-items:center;gap:7px;font-weight:600;font-size:.82rem;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.cta-trust .ci{width:16px;height:16px;color:#14867a}
+.cta-trust li.cta-faces{border:0;padding:0;gap:0}
+.cta-faces img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);margin-right:-8px}
+.cta-faces img:last-of-type{margin-right:8px}
+@media (max-width:719.98px){
+  .dbc{grid-template-columns:1fr}
+  .dbc-text{padding:20px}
+  .dbc ul{grid-template-columns:1fr}
+  .dbc-img{order:-1;height:180px;min-height:0;-webkit-mask-image:none;mask-image:none}
+  .cta-band.cta-card{padding:22px 20px}
+}

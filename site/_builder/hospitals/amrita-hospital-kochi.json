@@ -1,0 +1,153 @@
+{
+  "slug": "amrita-hospital-kochi-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/AMRITA HOSPITAL",
+  "city": "Kochi",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "3.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "1.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "Amrita Hospital Kochi, photo 1"
+      },
+      {
+        "file": "4.webp",
+        "focus": 0.4,
+        "alt": "Amrita Hospital Kochi, photo 2"
+      },
+      {
+        "file": "5.webp",
+        "focus": 0.4,
+        "alt": "Amrita Hospital Kochi, photo 3"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Amrita Hospital Kochi, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Amrita Hospital Kochi",
+  "short": "Amrita Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "neuro",
+    "robotic",
+    "ortho",
+    "kidney"
+  ],
+  "tagline": "Cancer Care | Organ Transplant | Robotic Surgery",
+  "lede": "A large teaching and referral hospital at Ponekkara, Kochi. Explore cancer, cardiac, transplant, neuroscience and robotic care at Amrita Hospital.",
+  "about": "Amrita Hospital is a multispeciality hospital at Ponekkara, AIMS P.O., Kochi, Kerala. Its strengths include cancer care, cardiac sciences, organ transplantation, neurosciences, robotic surgery and orthopaedics. Overseas patients can share reports and ask about a second opinion before they travel.",
+  "why": [
+    "Cancer, cardiac, neuroscience, orthopaedic, kidney and paediatric care on one campus.",
+    "Organ transplantation is among the hospital's major strengths.",
+    "Advanced Centre for Robotic Surgery used across several departments.",
+    "Head and neck, gynaecological and urological cancer surgery specialists.",
+    "Telemedicine and second-opinion facilities for some patients before travel.",
+    "Plastic and reconstructive surgery alongside complex cancer treatment."
+  ],
+  "facts": [
+    "Share reports for review before travel",
+    "Check medical visa documents early",
+    "Confirm language support in advance",
+    "Plan accommodation before arrival",
+    "Agree follow-up before you leave"
+  ],
+  "cards": [
+    "Share your reports for an opinion before you plan travel.",
+    "Confirm airport or station pickup before you book flights.",
+    "Check current medical visa rules and hospital documents.",
+    "Tell us your language needs so support can be checked.",
+    "Plan a stay near the hospital for you and your attendant.",
+    "Agree a follow-up method with your doctor before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Send your medical records, scans and treatment history in advance. They can be shared with the relevant specialist for a preliminary opinion."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Ask for a written estimate after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Do I need a medical visa?",
+      "Most overseas patients need an Indian medical visa, and attendants need an attendant visa. Check the current rules and which hospital letter is required."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Please confirm this in advance. Share your travel dates and attendant details so that pickup and stay options can be checked."
+    ],
+    [
+      "Are interpreters available?",
+      "Please ask before you travel. Tell us your preferred language so that interpreter support can be checked with the hospital."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The hospital has an Advanced Centre for Robotic Surgery that works with several departments. Whether it suits you depends on your diagnosis and your surgeon's advice."
+    ],
+    [
+      "Can transplant patients be treated here?",
+      "Organ transplantation is one of the hospital's strengths. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Subramania Iyer",
+      "role": "Plastic & Reconstructive Surgery"
+    },
+    {
+      "name": "Dr. Sudheer O. V.",
+      "role": "Robotic & GI Surgery"
+    },
+    {
+      "name": "Dr. K. V. Sanjeevan",
+      "role": "Urology & Renal Transplantation"
+    },
+    {
+      "name": "Dr. Ginil Kumar Pooleri",
+      "role": "Uro-Oncology & Robotic Surgery"
+    },
+    {
+      "name": "Dr. Krishnakumar Thankappan",
+      "role": "Head & Neck Surgery and Oncology"
+    },
+    {
+      "name": "Dr. Jai Thilak",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Ashok Pillai",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Priya Bhati",
+      "role": "Gynaecologic Oncology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

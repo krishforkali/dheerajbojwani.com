@@ -1,0 +1,153 @@
+{
+  "slug": "renai-medicity-kochi-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/RENAI MEDICITY",
+  "city": "Kochi",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "4.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "4.webp",
+        "focus": 0.4,
+        "alt": "Renai Medicity Kochi, photo 1"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Renai Medicity Kochi, photo 2"
+      },
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "Renai Medicity Kochi, photo 3"
+      },
+      {
+        "file": "5.webp",
+        "focus": 0.4,
+        "alt": "Renai Medicity Kochi, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Renai Medicity Kochi",
+  "short": "Renai Medicity",
+  "accreditations": [],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "kidney",
+    "gi",
+    "neuro",
+    "urology"
+  ],
+  "tagline": "Oncology | Kidney Transplant | Cardiology",
+  "lede": "A multispeciality hospital at Palarivattom, Kochi, with more than 35 specialty departments. Explore cancer, heart and kidney care at Renai Medicity.",
+  "about": "Renai Medicity is a multispecialty and super-specialty hospital at Palarivattom, Kochi, Kerala, with more than 35 specialty departments. Its international patient programme includes second opinions, a help desk, visa and ticket assistance, airport pickup and drop and help with accommodation planning.",
+  "why": [
+    "More than 35 specialty and super-specialty departments.",
+    "Second-opinion pathway for international patients.",
+    "International patient help desk with visa and ticket assistance.",
+    "Renal transplantation and urology care.",
+    "Cardiology and cardiothoracic surgery programmes.",
+    "Neurosurgery and minimally invasive surgery."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Confirm language support in advance",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Tell us your language needs so support can be checked.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Please ask before you travel. Tell us your preferred language so that interpreter support can be checked with the hospital."
+    ],
+    [
+      "Is there an international help desk?",
+      "Yes. The hospital has an international patient help desk that supports second opinions, visa and ticket matters and travel planning."
+    ],
+    [
+      "Is kidney transplant available?",
+      "Renal transplantation is among the hospital's strengths. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. P. Subramaniam",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Sandeep Kumar Behera",
+      "role": "Surgical Oncology"
+    },
+    {
+      "name": "Dr. Sanjay Antony Thuruthel",
+      "role": "Medical Oncology"
+    },
+    {
+      "name": "Dr. Renjukumar B. C.",
+      "role": "Interventional Cardiology"
+    },
+    {
+      "name": "Dr. Joseph John K.",
+      "role": "Gastroenterology & Hepatobiliary"
+    },
+    {
+      "name": "Dr. Ganesh V. L.",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Jay B. Pattam",
+      "role": "Interventional Cardiology"
+    },
+    {
+      "name": "Dr. Roja Joseph",
+      "role": "Medical Oncology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

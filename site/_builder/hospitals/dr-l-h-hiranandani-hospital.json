@@ -173,5 +173,7 @@
   "review_notes": [
     "Document gives no bed or OT counts, no accreditation, and no explicit interpreter service (only 'tell us your language').",
     "Doctor Dr. Raghuprasad Varma (spine) appears in the document but has no photo in _photo_names."
-  ]
+  ],
+  "facts_after_about": true,
+  "cases_at_name": true
 }

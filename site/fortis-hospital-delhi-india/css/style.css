@@ -538,3 +538,30 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 /* keep the enquiry form floating at every browser zoom / window height */
 @media (min-width:1080px){.rail-sticky{position:sticky}}
+
+/* tighter hand-off from Overview to "Trust and Overview" */
+.svc-facts{padding-bottom:0}
+.svc-facts+.about .eyebrow{margin-top:36px}
+@media (max-width:719.98px){.svc-facts+.about .eyebrow{margin-top:30px}}
+
+/* enquiry card: navy header flush with the top edge */
+.rail-sticky .sf-enq{--ep:16px;padding:0 var(--ep) var(--ep);overflow:hidden}
+.rail-sticky .sf-enq .sfe-h{margin:0 calc(var(--ep) * -1) 14px;border-radius:0;background:#123B5D;color:#fff;padding:14px}
+@media (max-height:760px){.rail-sticky .sf-enq{--ep:12px}.rail-sticky .sf-enq .sfe-h{margin-bottom:10px;padding:10px 12px}}
+
+/* enquiry form: centred in the viewport, equal space above and below, while it stays pinned */
+@media (min-width:1080px){
+  .rail-sticky{top:0;min-height:100vh;min-height:100dvh;box-sizing:border-box;padding:24px 0;display:flex;flex-direction:column;justify-content:center;overflow:visible;max-height:none}
+}
+
+/* layout option: About first, services box below the About image */
+.about.is-first{padding-top:44px}
+.about.is-first .eyebrow{margin-top:0}
+.svc-facts.after-about{padding-top:48px;padding-bottom:0}
+.svc-facts.after-about .eyebrow{margin-top:0}
+
+/* Health Icons speciality marks */
+.spec-grid figcaption .ico .ci{width:22px;height:22px}
+.hero-pill .ci{width:18px;height:18px}
+
+.hero-pill .pill-ic{width:22px;height:22px;flex:none;vertical-align:middle;margin-right:4px;color:#f5c451}

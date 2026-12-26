@@ -6,6 +6,7 @@ Output: ../<slug>/ (index.html, css/, images/, jquery.min.js, stickynote.js)"""
 import json, re, shutil, sys, html, hashlib
 from pathlib import Path
 from PIL import Image
+import fixes
 
 HERE = Path(__file__).parent
 SITE = HERE.parent
@@ -72,26 +73,43 @@ def build(key):
     out = SITE / d["slug"]; img = out / "images"
     (img / "doctors").mkdir(parents=True, exist_ok=True)
     shutil.copytree(BASE / "css", out / "css", dirs_exist_ok=True)
+    with open(out / "css" / "style.css", "a", encoding="utf-8") as fh: fh.write("\n" + (HERE / "extra.css").read_text(encoding="utf-8"))
     for f in ("jquery.min.js", "stickynote.js"): shutil.copy2(BASE / f, out / f)
     src = Path(d["src"]); name = d["name"]
     ims = d["images"]
+    doc = HERE / "work" / f"{key}.txt"
+    has_photo = lambda k: (HERE / "pool" / SPECS[k]["image"]).exists()
+    d["specialities"] = fixes.order_specialities(d["specialities"], doc.read_text(encoding="utf-8") if doc.exists() else "", has_photo)
+    # drop repeated photos and photos that show another organisation
+    kept = []
+    for n_, s_ in enumerate(ims["slides"], 1):
+        if n_ not in fixes.BAD_SLIDES.get(d["slug"], []) and not any(fixes.same_photo(src / s_["file"], src / k_["file"]) for k_ in kept): kept.append(s_)
+    ims["slides"] = kept
 
     def chk(rel, ratio, minw, what):
         w_, h_ = Image.open(src / rel).size
         eff = int(min(w_, h_ * ratio))  # width that survives the crop
         if eff < minw: need(d["slug"], f"{what} `{rel}` ({w_}x{h_}) gives only {eff}px after cropping - send a larger/wider photo (>= {minw}px after crop)")
-    chk(ims["hero"]["file"], 1, 600, "Hero image"); chk(ims["about"]["file"], 2.06, 700, "About image")
+    generic = d.get("no_photos")  # no usable photos of this hospital: general pictures, no gallery
+    if not generic:
+     chk(ims["hero"]["file"], 1, 600, "Hero image"); chk(ims["about"]["file"], 2.06, 700, "About image")
     for s_ in ims["slides"]: chk(s_["file"], 1.434, 800, "Slider image")
     if len(ims["slides"]) < 4: need(d["slug"], f"Only {len(ims['slides'])} slider images - need 4")
-    used = {ims["hero"]["file"], ims["about"]["file"]} | {x["file"] for x in ims["slides"]}
+    used = set() if generic else {ims["hero"]["file"], ims["about"]["file"]} | {x["file"] for x in ims["slides"]}
     unused = [p.name for p in (src / "infra").glob("*") if f"infra/{p.name}" not in used and p.suffix.lower() in (".jpg", ".jpeg", ".webp", ".png", ".jfif")]
     if unused: need(d["slug"], "Unused infra photos (low priority, e.g. too small or duplicate): " + ", ".join(sorted(unused)))
-    ho = crop(src / ims["hero"]["file"], img / "hero.jpg", 640, 640, ims["hero"]["focus"])
-    crop(src / ims["about"]["file"], img / "about.jpg", 795, 386, ims["about"]["focus"])
+    if generic:
+        crop(HERE / "shared" / generic["hero"], img / "hero.jpg", 640, 640, 0.3)
+        crop(HERE / "shared" / generic["about"], img / "about.jpg", 795, 386, 0.4)
+    else:
+        crop(src / ims["hero"]["file"], img / "hero.jpg", 640, 640, ims["hero"]["focus"])
+        crop(src / ims["about"]["file"], img / "about.jpg", 795, 386, ims["about"]["focus"])
     # international-patients section: per-hospital choice, else deterministic pick from the pool
-    intl = CAT["intl"]; avail = [x for x in intl if (HERE / "shared" / x["file"]).exists()] or intl[:1]
+    intl = CAT["intl"]; intl = intl + [dict(x, file=p.name, alt=CAT["intl_alt"].get(p.name, x["alt"])) for x in intl for p in sorted((HERE / "shared").glob(x["file"][:-4] + "-*.jpg"))]; avail = [x for x in intl if (HERE / "shared" / x["file"]).exists()] or intl[:1]
     want = d.get("intl_image")
     it = next((x for x in intl if x["file"] == want and (HERE / "shared" / want).exists()), None) or avail[int(hashlib.md5(d["slug"].encode()).hexdigest(), 16) % len(avail)]
+    if it["file"] == "intl-general.jpg" and any("womens.jpg" in (SPECS[k]["image"], SPECS[k].get("fallback")) for k in d["specialities"]):
+        it = avail[1 + int(hashlib.md5(d["slug"].encode()).hexdigest(), 16) % (len(avail) - 1)]  # same picture is already in the grid
     shutil.copy2(HERE / "shared" / it["file"], img / it["file"])
     why = d.get("why") or pick(CAT["why"], d["slug"], 6)
     why_items = "".join(f"<li>{E(x)}</li>\n" for x in why)
@@ -112,6 +130,15 @@ def build(key):
     if not costs and d.get("cost_treatments"):
         flat = {n: [n, v] for lst in CAT["treatments"].values() for n, v in lst}
         costs = [flat[n] for n in d["cost_treatments"]]
+    if not costs and not d.get("no_cost_table"):  # auto table: up to 5 indicative rows drawn round-robin from this hospital's own specialities
+        pools = [list(CAT["treatments"].get(k, [])) for k in d["specialities"]]
+        costs, seen, i = [], set(), 0
+        while len(costs) < 5 and any(pools):
+            pl = pools[i % len(pools)]
+            while pl and pl[0][0] in seen: pl.pop(0)
+            if pl:
+                n, v = pl.pop(0); seen.add(n); costs.append([n, v])
+            i += 1
     cost_rows = ""
     facts = d.get("facts") or CAT["facts_default"]
     cards = d.get("cards") or CAT["cards_default"]
@@ -124,28 +151,35 @@ def build(key):
         assert re.fullmatch(r"US\$[\d,]+ \u2013 [\d,]+", row[1]), f"cost must be a range 'US$a \u2013 b': {row[1]!r}"
         cost_rows += f'<tr><th scope="row">{E(row[0])}</th><td>{row[1].replace(" \u2013 "," &ndash; ")}</td></tr>\n'
     if costs:
-        cost_body = ('<p class="sec-intro">Indicative cost ranges to help you plan. They are not a hospital quote.</p>'
+        cost_body = ('<p class="sec-intro">Indicative ranges compiled from published third-party estimates. They are not a hospital quote.</p>'
             '<table class="cost-table"><thead><tr><th scope="col">Treatment</th><th scope="col">Estimated Cost</th></tr></thead>'
             f'<tbody>{cost_rows}</tbody></table>'
-            '<p class="cost-note"><b>Please note:</b> these costs are estimates only. The exact cost is confirmed after your medical opinion, and depends on your diagnosis, the treatment plan, the room category and the length of your stay.</p>')
+            '<p class="cost-note"><b>Please note:</b> these costs are estimates only. The exact cost is confirmed after your medical opinion, and depends on your diagnosis, the treatment plan, the room category and the length of your stay.'+'</p>')
     else:  # no verified prices: keep the section, show how the estimate works, no numbers
         inc = d.get("estimate_includes") or ["Surgeon, anaesthesia and operating-theatre charges.", "Room category and the expected number of inpatient days.",
               "ICU or critical-care days, if they are needed.", "Implants, devices and special medicines.", "Investigations and pre-operative tests."]
         note = d.get("estimate_note") or "The exact cost is confirmed after your medical opinion. It depends on your diagnosis, the treatment plan, the room category and the length of your stay."
-        cost_body = (f'<p class="sec-intro">{E(name)} prepares a personalised written estimate for each patient after its specialists review your reports. A good estimate should show:</p>'
+        cost_body = (f'<p class="sec-intro">' + ("Charges at a government or municipal hospital are set by the hospital. Ask it to confirm the current charges for overseas patients. A written estimate should show:" if d.get("no_cost_table") else f"{E(name)} prepares a personalised written estimate for each patient after its specialists review your reports. A good estimate should show:") + '</p>'
             '<ul class="checks">' + "".join(f"<li>{E(x)}</li>" for x in inc) + "</ul>"
             f'<p class="cost-note"><b>Please note:</b> {E(note)}</p>'
             '<p><a class="btn btn-primary" href="#enquiry" data-open-enquiry>Request a Cost Estimate &rarr;</a></p>')
 
     spec_items = ""
+    borrowed = set()  # stand-in photos already used on this page
     for k in d["specialities"]:
         label, icon, f = SPECS[k]["label"], SPECS[k]["icon"], SPECS[k]["image"]
         if not (HERE / "pool" / f).exists():
             WARN.append(f"{d['slug']}: missing pool image {f} ({k}); using placeholder")
             need(d["slug"], f"Speciality image `pool/{f}` ({SPECS[k]['label']}) is missing - placeholder shown")
-            shutil.copy2(HERE / "pool" / SPECS[k].get("fallback", "cardiac.jpg"), img / f)
+            stand_in = SPECS[k].get("fallback")
+            if stand_in and stand_in not in borrowed and stand_in not in [SPECS[x]["image"] for x in d["specialities"]]:
+                borrowed.add(stand_in); shutil.copy2(HERE / "pool" / stand_in, img / f)
+            else:
+                fixes.plain_tile(img / f)
         else:
-            shutil.copy2(HERE / "pool" / f, img / f)
+            stem = f[:-4]
+            versions = [HERE / "pool" / f] + sorted((HERE / "pool").glob(stem + "-*.jpg"))
+            shutil.copy2(versions[int(hashlib.md5((d["slug"] + k).encode()).hexdigest(), 16) % len(versions)], img / f)
         w, h = Image.open(img / f).size
         spec_items += (f'<li><figure><img src="images/{f}" alt="{E(label)} at {E(name)}" width="{w}" height="{h}">'
                        f'<figcaption><span class="ico"><svg class="ci" aria-hidden="true"><use href="#{icon}"/></svg></span>{E(label)}</figcaption></figure></li>\n')
@@ -153,27 +187,48 @@ def build(key):
 
     docs = []
     dl = [x if isinstance(x, dict) else {"name": x} for x in d["doctors"]]
-    for dd in dl[: max(d["featured_count"], d["circle_count"])]:
+    dl, surgeons = fixes.feature(dl)
+    spec_h, doc_h = fixes.headings(name, d["city"], surgeons)
+    nf = d["featured_count"]; nc = max(0, min(6, len(dl) - nf))
+    for dd in dl[: nf + nc]:
         dn = dd["name"]; fn = slugify(dn.replace("Dr.", "")) + ".jpg"
         ddir = src / d["doctors_dir"] if d.get("doctors_dir") else None
         sp_ = next((p for p in ddir.iterdir() if p.stem == dn), None) if ddir and ddir.exists() else None
         if sp_ is None:
             need(d["slug"], f"Doctor photo missing: {dn} - add `{dn}.jpg` (500x500 px or larger) to the Doctor folder")
-            crop(HERE / "shared" / "doctor-placeholder.jpg", img / "doctors" / fn, 320, 256, 0.05)
+            fixes.initials_card(dn.replace("_", " "), img / "doctors" / fn)
         else:
             if min(Image.open(sp_).size) < 300:
                 need(d["slug"], f"Doctor photo low resolution: {dn} ({'x'.join(map(str, Image.open(sp_).size))}) - send a 500x500 px or larger photo")
-            crop(sp_, img / "doctors" / fn, 320, 256, 0.05)
+            if dd.get("box"):  # hand-set crop for a photo the automatic crop cuts badly
+                Image.open(sp_).convert("RGB").crop(dd["box"]).save(img / "doctors" / fn, "JPEG", quality=90)
+            else:
+                crop(sp_, img / "doctors" / fn, 320, 256, 0.05)
         docs.append((re.sub(r"^Dr\s","Dr. ",dn.replace("_"," ")).lstrip(". ").strip(), fn, dd.get("role", d["doctor_role"]), dd.get("note", "")))
-    prof = d.get("profile_url", "")
+    DIRS = [("cardi", "Cardiology"), ("onco|cancer|radiat|haemato|hemato", "Oncology"), ("spine", "Spine-Surgeons-and-Doctors"), ("ortho|joint|knee|arthro|trauma", "Orthopedics"),
+            ("neuro", "Neurology"), ("nephro|kidney|renal|urolog|dialysis", "Nephrology"), ("gastro|hepat|liver|digest", "Gastroenterology"), ("bariatric|obes", "Obesity"),
+            ("fertil|ivf", "IVF"), ("gyn|obstet|matern|women", "Gynecology"), ("eye|ophth|retina|cornea", "Opthalamology"), ("\\bent\\b|otolaryn|ear nose", "ENT"),
+            ("paed|pedia|neonat|child", "Pediatrics"), ("laparo|minimal|robot", "Minimal-Acess"), ("vascular", "Vascular"), ("diabet|endocrin", "Diabetes")]
+    SPEC_DIR = {"cardiac": "Cardiology", "cancer": "Oncology", "ortho": "Orthopedics", "neuro": "Neurology", "kidney": "Nephrology", "gi": "Gastroenterology", "spine": "Spine-Surgeons-and-Doctors",
+                "liver": "Gastroenterology", "bariatric": "Obesity", "urology": "Nephrology", "womens": "Gynecology", "gynae": "Gynecology", "maternity": "Gynecology", "highrisk": "Gynecology",
+                "fertility": "IVF", "eye": "Opthalamology", "pulmo": "General", "robotic": "Minimal-Acess", "ent": "ENT", "paeds": "Pediatrics", "neonatal": "Pediatrics"}
+    def prof_url(role):
+        r = role.lower()
+        for pat, nm in DIRS:
+            if re.search(pat, r): return f"/{nm}-Doctors-and-Surgeons-India.html" if not nm.endswith("Doctors") else f"/{nm}-India.html"
+        return f"/{SPEC_DIR.get(d['specialities'][0], 'General')}-Doctors-and-Surgeons-India.html"
+    def prof_href(role):
+        u = prof_url(role).replace("Spine-Surgeons-and-Doctors-Doctors-and-Surgeons-India", "Spine-Surgeons-and-Doctors-India")
+        assert (HERE.parent / u.lstrip("/")).exists(), u
+        return u
     feat = "".join(
         f'<li class="doc-card"><img src="images/doctors/{fn}" alt="{E(n)}" width="320" height="256"><div><h3>{E(n)}</h3>'
         f'<p class="doc-d doc-role">{E(r)}</p>' + (f'<p class="doc-q">{E(nt)}</p>' if nt else "")
-        + (f'<a class="doc-prof" href="{prof}">View profile &rsaquo;</a>' if prof else "") + "</div></li>\n"
-        for n, fn, r, nt in docs[: d["featured_count"]])
+        + f'<a class="doc-prof" href="{prof_href(r)}">View profile &rsaquo;</a>' + "</div></li>\n"
+        for n, fn, r, nt in docs[:nf])
     circ = "".join(
         f'<li class="doc-c"><img src="images/doctors/{fn}" alt="{E(n)}" width="320" height="256"><b>{E(n)}</b><span>{E(r)}</span></li>\n'
-        for n, fn, r, nt in docs[: d["circle_count"]])
+        for n, fn, r, nt in docs[nf: nf + nc])
 
     slides = dots = ""
     for i, s in enumerate(ims["slides"]):
@@ -181,11 +236,29 @@ def build(key):
         slides += f'<li class="slide" id="slide-{i}"><img src="images/slide-{i+1}.jpg" alt="{E(s["alt"])}" width="{w}" height="{h}"{"" if i==0 else " loading=lazy"}></li>\n'
         dots += f'<button type="button" class="dot" aria-label="Show image {i+1}"' + (' aria-current="true"' if i == 0 else "") + "></button>"
 
+    shutil.copyfile(HERE / "shared" / "consultant-care.jpg", img / "consultant.jpg")
+    faces = "".join(f'<img src="images/doctors/{fn}" alt="" width="30" height="30" loading="lazy">' for _, fn, _, _ in docs[:3])
     t = (HERE / "template.html").read_text(encoding="utf-8")
     rep = {"NAME": E(name), "NAME_URL": re.sub(r"\s", "%20", name), "SHORT": E(d["short"]), "CITY": E(d["city"]),
            "SLUG": d["slug"], "SPEC_ITEMS": spec_items, "TREAT_OPTIONS": treat, "DOC_FEAT": feat,
-           "DOC_CIRCLES": circ, "WHY_ITEMS": why_items, "ABOUT": E(about), "FAQ_ITEMS": faq_items, "FAQ_JSON": faq_json.replace("</", "<\\/"), **{f"F{i+2}": E(x) for i, x in enumerate(facts)}, **{f"C{i+1}": E(x) for i, x in enumerate(cards)}, "ACC": acc, "TAGLINE": tagline, "LEDE": E(lede), "COST_BODY": cost_body, "INTL_IMG": it["file"], "INTL_ALT": E(it["alt"]), "INTL_TEXT": E(it["text"]), "SLIDES": slides, "DOTS": dots}
+           "DOC_CIRCLES": circ, "WHY_ITEMS": why_items, "ABOUT": E(about), "FAQ_ITEMS": faq_items, "FAQ_JSON": faq_json.replace("</", "<\\/"), **{f"F{i+2}": E(x) for i, x in enumerate(facts)}, **{f"C{i+1}": E(x) for i, x in enumerate(cards)}, "ACC": acc, "TAGLINE": tagline, "LEDE": E(lede), "COST_BODY": cost_body, "SPEC_H": E(spec_h), "DOC_H": E(doc_h), "CASES_AT": f" at {E(name)}" if d.get("cases_at_name") else "", "INTL_IMG": it["file"], "INTL_ALT": E(it["alt"]), "INTL_TEXT": E(it["text"]), "SLIDES": slides, "DOTS": dots, "CTA_FACES": faces}
     for k, v in rep.items(): t = t.replace("{{" + k + "}}", v)
+    if d.get("facts_after_about", True):  # per-hospital layout option: About first, then the services box under the About image
+        fm = re.search(r'\s*(<section class="facts svc-facts".*?</section>)', t, re.S)
+        am = re.search(r'\s*(<section class="prose-block about".*?</section>)', t, re.S)
+        if fm and am and fm.start() < am.start():
+            facts_html = fm.group(1).replace('class="facts svc-facts"', 'class="facts svc-facts after-about"', 1)
+            about_html = am.group(1).replace('class="prose-block about"', 'class="prose-block about is-first"', 1)
+            t = t[:fm.start()] + "\n  " + about_html + "\n\n  " + facts_html + t[am.end():]
+    if not circ: t = re.sub(r'\s*<p class="eyebrow doc-eyebrow">.*?</script>', "", t, count=1, flags=re.S)
+    if generic:
+        t = re.sub(r'\s*<section class="photos".*?</section>', "", t, count=1, flags=re.S)
+        t = t.replace(f'alt="{E(name)} building"', 'alt="Patients and doctors at a hospital in India"').replace(f'alt="{E(name)} interior"', 'alt="Patient care at a hospital in India"')
+    if not docs:
+        t = re.sub(r'\s*<section class="doctors".*?</section>', "", t, count=1, flags=re.S)
+        t = re.sub(r'<li><a href="#surgeons">.*?</li>', "", t, count=1, flags=re.S)
+    if not docs: t = re.sub(r'\s*<li class="cta-faces">.*?</li>', "", t, count=1)
+    t = fixes.reword(t)
     assert "{{" not in t, re.findall(r"\{\{\w+\}\}", t)
     (out / "index.html").write_text(t, encoding="utf-8", newline="")
     print("built", out)

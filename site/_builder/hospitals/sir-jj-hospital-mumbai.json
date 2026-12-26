@@ -1,0 +1,124 @@
+{
+  "slug": "sir-jj-hospital-mumbai-india",
+  "city": "Mumbai",
+  "doctors_dir": null,
+  "name": "Sir J.J. Group of Hospitals Mumbai",
+  "short": "J.J. Hospital",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "neuro",
+    "kidney",
+    "urology",
+    "ortho",
+    "eye"
+  ],
+  "tagline": "Heart Surgery | Neurosurgery | Kidney Care",
+  "lede": "The government teaching hospital group attached to Grant Government Medical College in South Mumbai. Explore its specialist departments.",
+  "about": "Sir J.J. Group of Hospitals is the teaching hospital group of Grant Government Medical College, established in 1845, at J.J. Marg, Nagpada, Mumbai. It is a government institution with super-speciality departments that include cardiology, cardiovascular and thoracic surgery, neurology, neurosurgery, nephrology and urology.",
+  "why": [
+    "Attached to Grant Government Medical College, established in 1845.",
+    "Cardiovascular and thoracic surgery department since 1961.",
+    "Department covers bypass, valve, aortic, vascular and chest surgery.",
+    "Neurology, neurosurgery, nephrology and urology departments.",
+    "Plastic surgery, paediatric surgery and interventional radiology.",
+    "Government teaching hospital in South Mumbai."
+  ],
+  "facts": [
+    "Share reports for review before travel",
+    "Check medical visa documents early",
+    "Confirm language support in advance",
+    "Plan accommodation before arrival",
+    "Agree follow-up before you leave"
+  ],
+  "cards": [
+    "Share your reports for an opinion before you plan travel.",
+    "Confirm airport or station pickup before you book flights.",
+    "Check current medical visa rules and hospital documents.",
+    "Tell us your language needs so support can be checked.",
+    "Plan a stay near the hospital for you and your attendant.",
+    "Agree a follow-up method with your doctor before discharge."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Send your medical records, scans and treatment history in advance. They can be shared with the relevant specialist for a preliminary opinion."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Ask for a written estimate after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Do I need a medical visa?",
+      "Most overseas patients need an Indian medical visa, and attendants need an attendant visa. Check the current rules and which hospital letter is required."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "The hospital's public information does not describe a pickup or accommodation service for international patients. Arrange both before you travel."
+    ],
+    [
+      "Are interpreters available?",
+      "Please ask before you travel. Tell us your preferred language so that interpreter support can be checked with the hospital."
+    ],
+    [
+      "Is heart surgery offered?",
+      "Yes. The cardiovascular and thoracic surgery department performs bypass, valve, aortic and children's heart operations. A specialist must review your case first."
+    ],
+    [
+      "Is this a private hospital?",
+      "No. It is a government teaching hospital. Procedures, payment and services for foreign nationals should be confirmed with the hospital before travelling."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Ashish Bhiwapurkar",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Manoj Muralidhar Joshi",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Suraj Wasudeo Nagre",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Amrin Sheikh",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Shruti Sudhir Dube",
+      "role": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+      "name": "Dr. Ravi Chauhan",
+      "role": "Dean, Ophthalmology"
+    }
+  ],
+  "review_notes": [
+    "Built from official web pages, no source document: check before publishing.",
+    "No hospital photos: general pictures used.",
+    "Doctor names from the CVTS faculty list (Nov 2025) and the official homepage. Bed count left out: the official site gives two figures."
+  ],
+  "images": {
+    "slides": []
+  },
+  "no_photos": {
+    "hero": "intl-africa.jpg",
+    "about": "intl-centralasia.jpg"
+  },
+  "src": "D:/dheerajbojwani-site/site/_builder",
+  "intl_image": "intl-eastafrica.jpg",
+  "featured_count": 2,
+  "circle_count": 4,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "estimate_note": "",
+  "costs": null
+}

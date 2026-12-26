@@ -1,0 +1,156 @@
+{
+  "slug": "aster-medcity-kochi-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/ASTER MEDCITY",
+  "city": "Kochi",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "1.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "6.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "1.webp",
+        "focus": 0.4,
+        "alt": "Aster Medcity Kochi, photo 1"
+      },
+      {
+        "file": "4.webp",
+        "focus": 0.4,
+        "alt": "Aster Medcity Kochi, photo 2"
+      },
+      {
+        "file": "5.webp",
+        "focus": 0.4,
+        "alt": "Aster Medcity Kochi, photo 3"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Aster Medcity Kochi, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Aster Medcity Kochi",
+  "short": "Aster Medcity",
+  "accreditations": [
+    "jci",
+    "nabh"
+  ],
+  "specialities": [
+    "cancer",
+    "robotic",
+    "neuro",
+    "cardiac",
+    "ortho",
+    "liver"
+  ],
+  "tagline": "Cancer Care | Robotic Surgery | Transplants",
+  "lede": "An 800-bed JCI and NABH accredited quaternary-care hospital on a 40-acre waterfront campus in Kochi. Explore specialist care at Aster Medcity.",
+  "about": "Aster Medcity is an 800-bed quaternary-care hospital on a 40-acre waterfront campus at South Chittoor, Cheranelloor, Kochi, providing care since 2013. It is accredited by JCI and NABH. International coordinators help with second opinions, cost estimates, visa, airport transfers, translators and accommodation.",
+  "why": [
+    "800-bed facility with 700 inpatient and 100 daycare beds.",
+    "Accredited by JCI and NABH.",
+    "Robotic surgery programme with 5,000+ procedures reported by the hospital.",
+    "Liver, kidney, bone marrow and multi-organ transplant programmes.",
+    "3.0 Tesla MRI, 256-slice CT and PET-CT imaging.",
+    "Dedicated critical care with advanced support including ECMO."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Interpreter and language support",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Interpreter or language support; ask in advance.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Language support is available for international patients. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Yes. The hospital's robotic programme covers selected GI, liver, urological, gynaecological, orthopaedic, transplant and cancer procedures. Suitability depends on your case."
+    ],
+    [
+      "Are transplants performed here?",
+      "The hospital has liver, kidney and multi-organ transplant programmes. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Jem Kalathil",
+      "role": "Surgical Oncology"
+    },
+    {
+      "name": "Dr. Arun R. Warrier",
+      "role": "Medical Oncology"
+    },
+    {
+      "name": "Dr. Mathew Jacob",
+      "role": "HPB & Multi-Organ Transplant Surgery"
+    },
+    {
+      "name": "Dr. Kishore T. A.",
+      "role": "Uro-Oncology & Transplant Surgery"
+    },
+    {
+      "name": "Dr. Shyam Sundar S.",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Vijaya Mohan S.",
+      "role": "Orthopaedic Surgery"
+    },
+    {
+      "name": "Dr. Renjith K. R.",
+      "role": "Orthopaedics, Spine Surgery"
+    },
+    {
+      "name": "Dr. Rajiv C.",
+      "role": "Interventional Cardiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

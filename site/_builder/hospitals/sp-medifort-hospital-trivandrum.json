@@ -1,0 +1,153 @@
+{
+  "slug": "sp-medifort-hospital-trivandrum-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/SP Medifort Hospital",
+  "city": "Trivandrum",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "5.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "6.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "SP Medifort Hospital Trivandrum, photo 1"
+      },
+      {
+        "file": "5.webp",
+        "focus": 0.4,
+        "alt": "SP Medifort Hospital Trivandrum, photo 2"
+      },
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "SP Medifort Hospital Trivandrum, photo 3"
+      },
+      {
+        "file": "2.webp",
+        "focus": 0.4,
+        "alt": "SP Medifort Hospital Trivandrum, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "SP Medifort Hospital Trivandrum",
+  "short": "SP Medifort",
+  "accreditations": [],
+  "specialities": [
+    "cardiac",
+    "cancer",
+    "ortho",
+    "spine",
+    "neuro",
+    "kidney"
+  ],
+  "tagline": "Cardiac | Oncology | Orthopaedics",
+  "lede": "A 475-bed hospital at Eanchakkal, Thiruvananthapuram, opened in 2024. Explore cardiac, cancer, orthopaedic and neuro care at SP Medifort.",
+  "about": "SP Medifort Hospital is at Eanchakkal, Thiruvananthapuram, Kerala, established in 2024. It lists 475 beds, 170 ICU beds and more than 50 medical specialties. Its international patient pathway covers medical coordination, visa and travel help, airport pickup, accommodation and language assistance.",
+  "why": [
+    "475 beds, including 170 ICU beds.",
+    "More than 50 medical specialties.",
+    "New hospital established in 2024.",
+    "Orthopaedics, spine and neurosurgery services.",
+    "Surgical and medical oncology specialists.",
+    "International patient desk with language assistance."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Interpreter and language support",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Interpreter or language support; ask in advance.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Language support is available for international patients. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Can I get a second opinion before travelling?",
+      "Yes. You can share reports for review before travel, which is useful for cancer, major orthopaedic, spine, transplant and complex abdominal surgery."
+    ],
+    [
+      "Is kidney transplant available?",
+      "Renal transplantation is among the hospital's strengths. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Girish Menon",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Vikraman C. S.",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Chandramohan K.",
+      "role": "Surgical Oncology"
+    },
+    {
+      "name": "Dr. Manorama Devi K. Rajan",
+      "role": "Neurology"
+    },
+    {
+      "name": "Dr. Sasikumar N. P.",
+      "role": "Urology"
+    },
+    {
+      "name": "Dr. Boben Thomas",
+      "role": "Medical Oncology"
+    },
+    {
+      "name": "Dr. Beena Unnikrishnan",
+      "role": "Nephrology"
+    },
+    {
+      "name": "Dr. Shifas Babu M.",
+      "role": "Cardiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

@@ -1,468 +1,523 @@
 {
-  "specialities": {
-    "cardiac": {
-      "label": "Cardiac Sciences",
-      "icon": "i-heart",
-      "image": "cardiac.jpg"
-    },
-    "cancer": {
-      "label": "Cancer Treatment",
-      "icon": "i-activity",
-      "image": "cancer.jpg"
-    },
-    "ortho": {
-      "label": "Orthopaedics",
-      "icon": "i-pulse",
-      "image": "orthopaedics.jpg"
-    },
-    "neuro": {
-      "label": "Neurosciences",
-      "icon": "i-scan",
-      "image": "neurosciences.jpg"
-    },
-    "kidney": {
-      "label": "Kidney Care",
-      "icon": "i-drop",
-      "image": "kidney.jpg"
-    },
-    "gi": {
-      "label": "GI and Digestive Care",
-      "icon": "i-stetho",
-      "image": "gi.jpg"
-    },
-    "spine": {
-      "label": "Spine Surgery",
-      "icon": "i-pulse",
-      "image": "spine.jpg"
-    },
-    "liver": {
-      "label": "Liver Transplant",
-      "icon": "i-flask",
-      "image": "liver.jpg"
-    },
-    "bariatric": {
-      "label": "Bariatric Surgery",
-      "icon": "i-utensils",
-      "image": "bariatric.jpg"
-    },
-    "urology": {
-      "label": "Urology",
-      "icon": "i-drop",
-      "image": "urology.jpg"
-    },
-    "womens": {
-      "label": "Women's Health and IVF",
-      "icon": "i-female",
-      "image": "womens.jpg"
-    },
-    "eye": {
-      "label": "Eye Care",
-      "icon": "i-search",
-      "image": "eye.jpg"
-    },
-    "pulmo": {
-      "label": "Lung and Chest Care",
-      "icon": "i-waves",
-      "image": "pulmo.jpg"
-    },
-    "robotic": {
-      "label": "Robotic Surgery",
-      "icon": "i-scissors",
-      "image": "robotic.jpg"
-    },
-    "ent": {
-      "label": "ENT and Head-Neck",
-      "icon": "i-smile",
-      "image": "ent.jpg"
-    },
-    "maternity": {
-      "label": "Maternity and Delivery",
-      "icon": "i-female",
-      "image": "maternity.jpg",
-      "fallback": "womens.jpg"
-    },
-    "highrisk": {
-      "label": "High-Risk Pregnancy",
-      "icon": "i-shield",
-      "image": "highrisk.jpg",
-      "fallback": "womens.jpg"
-    },
-    "neonatal": {
-      "label": "NICU and Newborn Care",
-      "icon": "i-smile",
-      "image": "neonatal.jpg",
-      "fallback": "womens.jpg"
-    },
-    "paeds": {
-      "label": "Paediatrics and PICU",
-      "icon": "i-smile",
-      "image": "paeds.jpg",
-      "fallback": "womens.jpg"
-    },
-    "fertility": {
-      "label": "Fertility and IVF",
-      "icon": "i-female",
-      "image": "fertility.jpg",
-      "fallback": "womens.jpg"
-    },
-    "gynae": {
-      "label": "Gynaecology and Laparoscopy",
-      "icon": "i-female",
-      "image": "gynae.jpg",
-      "fallback": "womens.jpg"
-    }
+ "specialities": {
+  "cardiac": {
+   "label": "Cardiac Sciences",
+   "icon": "hi-cardiac",
+   "image": "cardiac.jpg"
   },
-  "why": [
-    "Experienced medical specialists.",
-    "Multispecialty treatment facilities.",
-    "Advanced diagnostic and surgical infrastructure.",
-    "Multidisciplinary treatment planning.",
-    "International patient coordination.",
-    "Assistance with travel and accommodation, where available.",
-    "Dedicated team for international patient enquiries.",
-    "Online second opinion before you travel.",
-    "Clear treatment plan and estimate before you commit.",
-    "Interpreter support, where available.",
-    "Guidance on medical visa documentation.",
-    "Follow-up care guidance after you return home.",
-    "Specialists across several departments under one roof.",
-    "Modern operation theatres and intensive care units.",
-    "Support for family members travelling with the patient.",
-    "Coordinated care from first opinion to discharge."
-  ],
-  "intl": [
-    {
-      "file": "intl-general.jpg",
-      "alt": "International patients speaking with doctors at a hospital in India",
-      "text": "We guide patients from countries such as Bangladesh, Iraq, Uzbekistan, Kenya, Nigeria, Ethiopia and Oman who are considering India for advanced treatment."
-    },
-    {
-      "file": "intl-africa.jpg",
-      "alt": "African family consulting a doctor at a hospital in India",
-      "text": "Families from Nigeria, Kenya, Tanzania, Uganda, Ghana and Zimbabwe travel to India for specialist treatment and a trusted second opinion."
-    },
-    {
-      "file": "intl-gulf.jpg",
-      "alt": "Middle Eastern patient meeting a surgeon at a hospital in India",
-      "text": "Patients from Iraq, Oman, Yemen, Kuwait, Saudi Arabia and the UAE choose India for advanced treatment with interpreter support."
-    },
-    {
-      "file": "intl-centralasia.jpg",
-      "alt": "Central Asian patient with an interpreter and doctor at a hospital in India",
-      "text": "Patients from Uzbekistan, Kazakhstan, Tajikistan, Kyrgyzstan and Turkmenistan come to India for planned surgery and follow-up care."
-    },
-    {
-      "file": "intl-southasia.jpg",
-      "alt": "South Asian patient and relative with a doctor at a hospital in India",
-      "text": "Patients from Bangladesh, Nepal, Sri Lanka, Maldives and Afghanistan travel to India for treatment that is not easily available at home."
-    },
-    {
-      "file": "intl-eastafrica.jpg",
-      "alt": "East African patient reviewing reports with a specialist in India",
-      "text": "Patients from Ethiopia, Sudan, Somalia, Rwanda, Malawi and Zambia send their reports first and travel once the plan is clear."
-    }
-  ],
-  "taglines": [
-    "Expert Doctors | Advanced Treatments | International Patient Assistance",
-    "Specialist Care | Modern Facilities | Dedicated Patient Coordination",
-    "Experienced Specialists | Trusted Treatment Plans | Support from First Opinion to Follow-Up",
-    "Multispecialty Care | Clear Estimates | Help for Patients Travelling to India",
-    "Online Second Opinion | Expert Surgeons | Travel and Visa Guidance",
-    "Leading Doctors | Advanced Diagnostics | Care for International Patients"
-  ],
-  "ledes": [
-    "Looking for advanced medical treatment in India? Explore specialist consultations, modern treatment facilities and coordinated international patient services at {NAME}.",
-    "Planning treatment in {CITY}? {NAME} offers specialist care, a clear treatment plan and one team to guide international patients from first opinion to follow-up.",
-    "Considering India for surgery or a second opinion? Share your reports and learn how {NAME} supports patients travelling from abroad.",
-    "{NAME} brings experienced doctors, modern facilities and international patient support together in {CITY}. Send your reports to get started.",
-    "Travelling to India for treatment? Find doctors, treatment options and patient services at {NAME}, with guidance before, during and after your stay.",
-    "From online opinion to discharge and follow-up, {NAME} helps international patients plan treatment in {CITY} with confidence."
-  ],
-  "accreditation": {
-    "jci": "JCI",
-    "nabh": "NABH",
-    "nabl": "NABL"
+  "cancer": {
+   "label": "Cancer Treatment",
+   "icon": "hi-cancer",
+   "image": "cancer.jpg"
   },
-  "treatments": {
-    "cardiac": [
-      [
-        "Heart Valve Replacement",
-        "US$6,500 – 11,000"
-      ],
-      [
-        "Pacemaker Implantation",
-        "US$3,500 – 6,500"
-      ],
-      [
-        "Heart Bypass Surgery (CABG)",
-        "US$5,000 – 9,000"
-      ],
-      [
-        "Coronary Angioplasty (Stent)",
-        "US$3,000 – 5,500"
-      ],
-      [
-        "ASD / VSD Closure",
-        "US$3,500 – 6,000"
-      ]
-    ],
-    "cancer": [
-      [
-        "Breast Cancer Surgery",
-        "US$3,500 – 6,500"
-      ],
-      [
-        "Radiotherapy (IMRT Course)",
-        "US$3,500 – 7,000"
-      ],
-      [
-        "Prostate Cancer Surgery",
-        "US$4,500 – 8,500"
-      ],
-      [
-        "Bone Marrow Transplant",
-        "US$18,000 – 30,000"
-      ],
-      [
-        "Chemotherapy (Per Cycle)",
-        "US$600 – 1,800"
-      ]
-    ],
-    "ortho": [
-      [
-        "Knee Replacement (One Knee)",
-        "US$3,500 – 5,500"
-      ],
-      [
-        "Hip Replacement",
-        "US$4,000 – 6,500"
-      ],
-      [
-        "ACL Reconstruction",
-        "US$2,500 – 4,200"
-      ],
-      [
-        "Shoulder Arthroscopy",
-        "US$3,000 – 5,000"
-      ]
-    ],
-    "neuro": [
-      [
-        "Brain Tumour Surgery",
-        "US$6,000 – 12,000"
-      ],
-      [
-        "Deep Brain Stimulation",
-        "US$18,000 – 30,000"
-      ],
-      [
-        "Aneurysm Coiling / Clipping",
-        "US$8,000 – 15,000"
-      ],
-      [
-        "Epilepsy Surgery",
-        "US$9,000 – 16,000"
-      ]
-    ],
-    "kidney": [
-      [
-        "Kidney Transplant",
-        "US$12,000 – 20,000"
-      ],
-      [
-        "Kidney Stone Surgery (RIRS)",
-        "US$1,800 – 3,200"
-      ],
-      [
-        "Dialysis Access Surgery",
-        "US$800 – 2,000"
-      ]
-    ],
-    "gi": [
-      [
-        "Gallbladder Removal (Laparoscopic)",
-        "US$1,500 – 2,800"
-      ],
-      [
-        "Hernia Repair",
-        "US$1,500 – 3,000"
-      ],
-      [
-        "Whipple Surgery",
-        "US$8,000 – 14,000"
-      ],
-      [
-        "Colorectal Surgery",
-        "US$3,500 – 7,000"
-      ]
-    ],
-    "spine": [
-      [
-        "Spinal Fusion Surgery",
-        "US$5,000 – 9,500"
-      ],
-      [
-        "Lumbar Disc Surgery (Microdiscectomy)",
-        "US$3,000 – 5,500"
-      ],
-      [
-        "Endoscopic Spine Surgery",
-        "US$3,500 – 6,000"
-      ],
-      [
-        "Scoliosis Correction",
-        "US$9,000 – 16,000"
-      ]
-    ],
-    "liver": [
-      [
-        "Liver Transplant",
-        "US$28,000 – 40,000"
-      ],
-      [
-        "Liver Resection",
-        "US$7,000 – 12,000"
-      ]
-    ],
-    "bariatric": [
-      [
-        "Gastric Sleeve Surgery",
-        "US$4,000 – 6,500"
-      ],
-      [
-        "Gastric Bypass Surgery",
-        "US$4,500 – 7,500"
-      ]
-    ],
-    "urology": [
-      [
-        "Prostate Surgery (TURP / HoLEP)",
-        "US$2,500 – 4,500"
-      ],
-      [
-        "Kidney Stone Surgery (PCNL)",
-        "US$2,000 – 3,800"
-      ]
-    ],
-    "womens": [
-      [
-        "IVF Cycle",
-        "US$2,500 – 4,500"
-      ],
-      [
-        "Hysterectomy (Laparoscopic)",
-        "US$2,200 – 4,000"
-      ],
-      [
-        "Fibroid Removal",
-        "US$2,000 – 3,800"
-      ]
-    ],
-    "eye": [
-      [
-        "Cataract Surgery (One Eye)",
-        "US$500 – 1,200"
-      ],
-      [
-        "LASIK Eye Surgery",
-        "US$700 – 1,400"
-      ],
-      [
-        "Retina Surgery",
-        "US$1,800 – 3,500"
-      ]
-    ],
-    "pulmo": [
-      [
-        "Lung Lobectomy",
-        "US$6,000 – 10,000"
-      ],
-      [
-        "Thoracic Surgery (VATS)",
-        "US$3,500 – 6,000"
-      ]
-    ],
-    "robotic": [
-      [
-        "Robotic Prostatectomy",
-        "US$8,000 – 13,000"
-      ],
-      [
-        "Robotic Knee Replacement",
-        "US$5,000 – 8,000"
-      ],
-      [
-        "Robotic Hysterectomy",
-        "US$4,000 – 6,500"
-      ]
-    ],
-    "ent": [
-      [
-        "Cochlear Implant",
-        "US$15,000 – 25,000"
-      ],
-      [
-        "Sinus Surgery (FESS)",
-        "US$1,800 – 3,200"
-      ],
-      [
-        "Thyroidectomy",
-        "US$2,500 – 4,500"
-      ],
-      [
-        "Tonsillectomy",
-        "US$800 – 1,600"
-      ]
-    ]
+  "ortho": {
+   "label": "Orthopaedics",
+   "icon": "hi-ortho",
+   "image": "orthopaedics.jpg"
   },
-  "facts_default": [
-    "Share reports before travelling",
-    "Guidance on relevant documentation",
-    "Interpreter support where available",
-    "Nearby accommodation arrangements",
-    "Follow-up once you are back home"
+  "neuro": {
+   "label": "Neurosciences",
+   "icon": "hi-neuro",
+   "image": "neurosciences.jpg"
+  },
+  "kidney": {
+   "label": "Kidney Care",
+   "icon": "hi-kidney",
+   "image": "kidney.jpg"
+  },
+  "gi": {
+   "label": "GI and Digestive Care",
+   "icon": "hi-gi",
+   "image": "gi.jpg"
+  },
+  "spine": {
+   "label": "Spine Surgery",
+   "icon": "hi-spine",
+   "image": "spine.jpg"
+  },
+  "liver": {
+   "label": "Liver Transplant",
+   "icon": "hi-liver",
+   "image": "liver.jpg"
+  },
+  "bariatric": {
+   "label": "Bariatric Surgery",
+   "icon": "hi-bariatric",
+   "image": "bariatric.jpg"
+  },
+  "urology": {
+   "label": "Urology",
+   "icon": "hi-urology",
+   "image": "urology.jpg"
+  },
+  "womens": {
+   "label": "Women's Health and IVF",
+   "icon": "hi-womens",
+   "image": "womens.jpg"
+  },
+  "eye": {
+   "label": "Eye Care",
+   "icon": "hi-eye",
+   "image": "eye.jpg"
+  },
+  "pulmo": {
+   "label": "Lung and Chest Care",
+   "icon": "hi-pulmo",
+   "image": "pulmo.jpg"
+  },
+  "robotic": {
+   "label": "Robotic Surgery",
+   "icon": "hi-robotic",
+   "image": "robotic.jpg"
+  },
+  "ent": {
+   "label": "ENT and Head-Neck",
+   "icon": "hi-ent",
+   "image": "ent.jpg"
+  },
+  "maternity": {
+   "label": "Maternity and Delivery",
+   "icon": "hi-maternity",
+   "image": "maternity.jpg",
+   "fallback": "womens.jpg"
+  },
+  "highrisk": {
+   "label": "High-Risk Pregnancy",
+   "icon": "hi-highrisk",
+   "image": "highrisk.jpg",
+   "fallback": "womens.jpg"
+  },
+  "neonatal": {
+   "label": "NICU and Newborn Care",
+   "icon": "hi-neonatal",
+   "image": "neonatal.jpg",
+   "fallback": "womens.jpg"
+  },
+  "paeds": {
+   "label": "Paediatrics and PICU",
+   "icon": "hi-paeds",
+   "image": "paeds.jpg",
+   "fallback": "womens.jpg"
+  },
+  "fertility": {
+   "label": "Fertility and IVF",
+   "icon": "hi-fertility",
+   "image": "fertility.jpg",
+   "fallback": "womens.jpg"
+  },
+  "gynae": {
+   "label": "Gynaecology and Laparoscopy",
+   "icon": "hi-gynae",
+   "image": "gynae.jpg",
+   "fallback": "womens.jpg"
+  }
+ },
+ "why": [
+  "Experienced medical specialists.",
+  "Multispecialty treatment facilities.",
+  "Advanced diagnostic and surgical infrastructure.",
+  "Multidisciplinary treatment planning.",
+  "International patient coordination.",
+  "Assistance with travel and accommodation, where available.",
+  "Dedicated team for international patient enquiries.",
+  "Online second opinion before you travel.",
+  "Clear treatment plan and estimate before you commit.",
+  "Interpreter support, where available.",
+  "Guidance on medical visa documentation.",
+  "Follow-up care guidance after you return home.",
+  "Specialists across several departments under one roof.",
+  "Modern operation theatres and intensive care units.",
+  "Support for family members travelling with the patient.",
+  "Coordinated care from first opinion to discharge."
+ ],
+ "intl_alt": {
+  "intl-africa-2.jpg": "African family at a hospital reception desk in India",
+  "intl-centralasia-2.jpg": "Central Asian patient and relative speaking with a doctor in a hospital room in India",
+  "intl-eastafrica-2.jpg": "East African patient in a wheelchair with a nurse in a hospital garden in India",
+  "intl-gulf-2.jpg": "Middle Eastern family with a patient and doctor in a hospital room in India",
+  "intl-southasia-2.jpg": "South Asian family with doctors and nurses outside a hospital in India"
+ },
+ "intl": [
+  {
+   "file": "intl-general.jpg",
+   "alt": "A family being welcomed at an airport in India by a hospital care team",
+   "text": "We guide patients from countries such as Bangladesh, Iraq, Uzbekistan, Kenya, Nigeria, Ethiopia and Oman who are considering India for advanced treatment."
+  },
+  {
+   "file": "intl-africa.jpg",
+   "alt": "African family consulting a doctor at a hospital in India",
+   "text": "Families from Nigeria, Kenya, Tanzania, Uganda, Ghana and Zimbabwe travel to India for specialist treatment and a trusted second opinion."
+  },
+  {
+   "file": "intl-gulf.jpg",
+   "alt": "Middle Eastern patient meeting a surgeon at a hospital in India",
+   "text": "Patients from Iraq, Oman, Yemen, Kuwait, Saudi Arabia and the UAE choose India for advanced treatment with interpreter support."
+  },
+  {
+   "file": "intl-centralasia.jpg",
+   "alt": "Central Asian couple walking with a doctor and interpreter at a hospital in India",
+   "text": "Patients from Uzbekistan, Kazakhstan, Tajikistan, Kyrgyzstan and Turkmenistan come to India for planned surgery and follow-up care."
+  },
+  {
+   "file": "intl-southasia.jpg",
+   "alt": "South Asian grandmother and child at a hospital help desk in India",
+   "text": "Patients from Bangladesh, Nepal, Sri Lanka, Maldives and Afghanistan travel to India for treatment that is not easily available at home."
+  },
+  {
+   "file": "intl-eastafrica.jpg",
+   "alt": "East African patient in a video consultation with a doctor in India",
+   "text": "Patients from Ethiopia, Sudan, Somalia, Rwanda, Malawi and Zambia send their reports first and travel once the plan is clear."
+  }
+ ],
+ "taglines": [
+  "Expert Doctors | Advanced Treatments | International Patient Assistance",
+  "Specialist Care | Modern Facilities | Dedicated Patient Coordination",
+  "Experienced Specialists | Trusted Treatment Plans | Support from First Opinion to Follow-Up",
+  "Multispecialty Care | Clear Estimates | Help for Patients Travelling to India",
+  "Online Second Opinion | Expert Surgeons | Travel and Visa Guidance",
+  "Leading Doctors | Advanced Diagnostics | Care for International Patients"
+ ],
+ "ledes": [
+  "Looking for advanced medical treatment in India? Explore specialist consultations, modern treatment facilities and coordinated international patient services at {NAME}.",
+  "Planning treatment in {CITY}? {NAME} offers specialist care, a clear treatment plan and one team to guide international patients from first opinion to follow-up.",
+  "Considering India for surgery or a second opinion? Share your reports and learn how {NAME} supports patients travelling from abroad.",
+  "{NAME} brings experienced doctors, modern facilities and international patient support together in {CITY}. Send your reports to get started.",
+  "Travelling to India for treatment? Find doctors, treatment options and patient services at {NAME}, with guidance before, during and after your stay.",
+  "From online opinion to discharge and follow-up, {NAME} helps international patients plan treatment in {CITY} with confidence."
+ ],
+ "accreditation": {
+  "jci": "JCI",
+  "nabh": "NABH",
+  "nabl": "NABL"
+ },
+ "treatments": {
+  "cardiac": [
+   [
+    "Heart Valve Replacement",
+    "US$6,500 – 11,000"
+   ],
+   [
+    "Pacemaker Implantation",
+    "US$3,500 – 6,500"
+   ],
+   [
+    "Heart Bypass Surgery (CABG)",
+    "US$5,000 – 9,000"
+   ],
+   [
+    "Coronary Angioplasty (Stent)",
+    "US$3,000 – 5,500"
+   ],
+   [
+    "ASD / VSD Closure",
+    "US$3,500 – 6,000"
+   ]
   ],
-  "cards_default": [
-    "Share reports before travelling.",
-    "Travel coordination and airport transfers.",
-    "Help with relevant documentation.",
-    "Interpreter support where available.",
-    "Nearby stay arrangements.",
-    "Follow-up after returning home."
+  "cancer": [
+   [
+    "Breast Cancer Surgery",
+    "US$3,500 – 6,500"
+   ],
+   [
+    "Radiotherapy (IMRT Course)",
+    "US$3,500 – 7,000"
+   ],
+   [
+    "Prostate Cancer Surgery",
+    "US$4,500 – 8,500"
+   ],
+   [
+    "Bone Marrow Transplant",
+    "US$18,000 – 30,000"
+   ],
+   [
+    "Chemotherapy (Per Cycle)",
+    "US$600 – 1,800"
+   ]
   ],
-  "faq_default": [
-    [
-      "How Can I Consult a {{SHORT}} Doctor from Another Country?",
-      "Share your medical reports through the Quick Enquiry form, WhatsApp or email. Your case is reviewed and an opinion is arranged from the appropriate specialist before you travel."
-    ],
-    [
-      "How Do I Get a Treatment Cost Estimate?",
-      "Send your diagnosis, scans and previous treatment records. After the medical team reviews them, you receive a proposed treatment plan with an estimate. The final cost depends on clinical evaluation."
-    ],
-    [
-      "Does {{SHORT}} Provide Medical Visa Assistance?",
-      "International patient assistance includes guidance on the documents needed for a medical visa. The visa itself is issued by the Indian mission in your country."
-    ],
-    [
-      "Can I Get an Online Second Opinion?",
-      "Yes. You can share your reports before travelling and receive a specialist opinion online, so you can decide on treatment before you make travel plans."
-    ],
-    [
-      "Is Airport Pickup Available?",
-      "Travel coordination and airport transfers can be arranged, where available. Tell us your travel dates and we will confirm the arrangements."
-    ],
-    [
-      "Can My Family Member Accompany Me?",
-      "Most patients travel with a family member or attendant. Let us know how many people are travelling so that accommodation and visa guidance can be arranged accordingly."
-    ],
-    [
-      "How Long Should I Stay in India?",
-      "The length of stay depends on the treatment and your recovery. Your specialist will advise on this after reviewing your reports and again after evaluation in hospital."
-    ],
-    [
-      "Can I Continue Follow-Up After Returning Home?",
-      "Yes. Post-treatment follow-up is part of the service, including discharge instructions and guidance on follow-up care once you are back home."
-    ]
+  "ortho": [
+   [
+    "Knee Replacement (One Knee)",
+    "US$3,500 – 5,500"
+   ],
+   [
+    "Hip Replacement",
+    "US$4,000 – 6,500"
+   ],
+   [
+    "ACL Reconstruction",
+    "US$2,500 – 4,200"
+   ],
+   [
+    "Shoulder Arthroscopy",
+    "US$3,000 – 5,000"
+   ]
   ],
-  "about_default": "{{NAME}} offers specialist consultations, modern treatment facilities and coordinated services for patients travelling to India from overseas. From your first online opinion to follow-up after you return home, one team helps you through each step."
+  "neuro": [
+   [
+    "Brain Tumour Surgery",
+    "US$6,000 – 12,000"
+   ],
+   [
+    "Deep Brain Stimulation",
+    "US$18,000 – 30,000"
+   ],
+   [
+    "Aneurysm Coiling / Clipping",
+    "US$8,000 – 15,000"
+   ],
+   [
+    "Epilepsy Surgery",
+    "US$9,000 – 16,000"
+   ]
+  ],
+  "kidney": [
+   [
+    "Kidney Transplant",
+    "US$12,000 – 20,000"
+   ],
+   [
+    "Kidney Stone Surgery (RIRS)",
+    "US$1,800 – 3,200"
+   ],
+   [
+    "Dialysis Access Surgery",
+    "US$800 – 2,000"
+   ]
+  ],
+  "gi": [
+   [
+    "Gallbladder Removal (Laparoscopic)",
+    "US$1,500 – 2,800"
+   ],
+   [
+    "Hernia Repair",
+    "US$1,500 – 3,000"
+   ],
+   [
+    "Whipple Surgery",
+    "US$8,000 – 14,000"
+   ],
+   [
+    "Colorectal Surgery",
+    "US$3,500 – 7,000"
+   ]
+  ],
+  "spine": [
+   [
+    "Spinal Fusion Surgery",
+    "US$5,000 – 9,500"
+   ],
+   [
+    "Lumbar Disc Surgery (Microdiscectomy)",
+    "US$3,000 – 5,500"
+   ],
+   [
+    "Endoscopic Spine Surgery",
+    "US$3,500 – 6,000"
+   ],
+   [
+    "Scoliosis Correction",
+    "US$9,000 – 16,000"
+   ]
+  ],
+  "liver": [
+   [
+    "Liver Transplant",
+    "US$28,000 – 40,000"
+   ],
+   [
+    "Liver Resection",
+    "US$7,000 – 12,000"
+   ]
+  ],
+  "bariatric": [
+   [
+    "Gastric Sleeve Surgery",
+    "US$4,000 – 6,500"
+   ],
+   [
+    "Gastric Bypass Surgery",
+    "US$4,500 – 7,500"
+   ]
+  ],
+  "urology": [
+   [
+    "Prostate Surgery (TURP / HoLEP)",
+    "US$2,500 – 4,500"
+   ],
+   [
+    "Kidney Stone Surgery (PCNL)",
+    "US$2,000 – 3,800"
+   ]
+  ],
+  "womens": [
+   [
+    "IVF Cycle",
+    "US$2,500 – 4,500"
+   ],
+   [
+    "Hysterectomy (Laparoscopic)",
+    "US$2,200 – 4,000"
+   ],
+   [
+    "Fibroid Removal",
+    "US$2,000 – 3,800"
+   ]
+  ],
+  "eye": [
+   [
+    "Cataract Surgery (One Eye)",
+    "US$500 – 1,200"
+   ],
+   [
+    "LASIK Eye Surgery",
+    "US$700 – 1,400"
+   ],
+   [
+    "Retina Surgery",
+    "US$1,800 – 3,500"
+   ]
+  ],
+  "pulmo": [
+   [
+    "Lung Lobectomy",
+    "US$6,000 – 10,000"
+   ],
+   [
+    "Thoracic Surgery (VATS)",
+    "US$3,500 – 6,000"
+   ]
+  ],
+  "robotic": [
+   [
+    "Robotic Prostatectomy",
+    "US$8,000 – 13,000"
+   ],
+   [
+    "Robotic Knee Replacement",
+    "US$5,000 – 8,000"
+   ],
+   [
+    "Robotic Hysterectomy",
+    "US$4,000 – 6,500"
+   ]
+  ],
+  "ent": [
+   [
+    "Cochlear Implant",
+    "US$15,000 – 25,000"
+   ],
+   [
+    "Sinus Surgery (FESS)",
+    "US$1,800 – 3,200"
+   ],
+   [
+    "Thyroidectomy",
+    "US$2,500 – 4,500"
+   ],
+   [
+    "Tonsillectomy",
+    "US$800 – 1,600"
+   ]
+  ],
+  "maternity": [
+   [
+    "Normal Delivery",
+    "US$800 – 1,800"
+   ],
+   [
+    "Caesarean Delivery",
+    "US$1,500 – 3,000"
+   ]
+  ],
+  "highrisk": [
+   [
+    "High-Risk Pregnancy Delivery Package",
+    "US$2,500 – 5,000"
+   ]
+  ],
+  "neonatal": [
+   [
+    "NICU Care (Per Day)",
+    "US$150 – 400"
+   ]
+  ],
+  "paeds": [
+   [
+    "Paediatric Surgery",
+    "US$1,500 – 4,500"
+   ]
+  ],
+  "fertility": [
+   [
+    "IVF Cycle",
+    "US$2,500 – 4,500"
+   ],
+   [
+    "IUI Cycle",
+    "US$250 – 600"
+   ]
+  ],
+  "gynae": [
+   [
+    "Hysterectomy (Laparoscopic)",
+    "US$2,200 – 4,000"
+   ],
+   [
+    "Fibroid Removal",
+    "US$2,000 – 3,800"
+   ]
+  ]
+ },
+ "facts_default": [
+  "Share reports before travelling",
+  "Guidance on relevant documentation",
+  "Interpreter support where available",
+  "Nearby accommodation arrangements",
+  "Follow-up once you are back home"
+ ],
+ "cards_default": [
+  "Share reports before travelling.",
+  "Travel coordination and airport transfers.",
+  "Help with relevant documentation.",
+  "Interpreter support where available.",
+  "Nearby stay arrangements.",
+  "Follow-up after returning home."
+ ],
+ "faq_default": [
+  [
+   "How Can I Consult a {{SHORT}} Doctor from Another Country?",
+   "Share your medical reports through the Quick Enquiry form, WhatsApp or email. Your case is reviewed and an opinion is arranged from the appropriate specialist before you travel."
+  ],
+  [
+   "How Do I Get a Treatment Cost Estimate?",
+   "Send your diagnosis, scans and previous treatment records. After the medical team reviews them, you receive a proposed treatment plan with an estimate. The final cost depends on clinical evaluation."
+  ],
+  [
+   "Does {{SHORT}} Provide Medical Visa Assistance?",
+   "International patient assistance includes guidance on the documents needed for a medical visa. The visa itself is issued by the Indian mission in your country."
+  ],
+  [
+   "Can I Get an Online Second Opinion?",
+   "Yes. You can share your reports before travelling and receive a specialist opinion online, so you can decide on treatment before you make travel plans."
+  ],
+  [
+   "Is Airport Pickup Available?",
+   "Travel coordination and airport transfers can be arranged, where available. Tell us your travel dates and we will confirm the arrangements."
+  ],
+  [
+   "Can My Family Member Accompany Me?",
+   "Most patients travel with a family member or attendant. Let us know how many people are travelling so that accommodation and visa guidance can be arranged accordingly."
+  ],
+  [
+   "How Long Should I Stay in India?",
+   "The length of stay depends on the treatment and your recovery. Your specialist will advise on this after reviewing your reports and again after evaluation in hospital."
+  ],
+  [
+   "Can I Continue Follow-Up After Returning Home?",
+   "Yes. Post-treatment follow-up is part of the service, including discharge instructions and guidance on follow-up care once you are back home."
+  ]
+ ],
+ "about_default": "{{NAME}} offers specialist consultations, modern treatment facilities and coordinated services for patients travelling to India from overseas. From your first online opinion to follow-up after you return home, one team helps you through each step."
 }

@@ -136,7 +136,13 @@
     },
     {
       "name": "Dr_Vimalraj_Velayutham",
-      "role": "Senior Surgeon, HPB and Transplant"
+      "role": "Senior Surgeon, HPB and Transplant",
+      "box": [
+        0,
+        45,
+        144,
+        160
+      ]
     },
     {
       "name": "Dr_Chezhian_Subash",

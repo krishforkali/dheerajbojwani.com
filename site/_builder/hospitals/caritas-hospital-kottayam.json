@@ -1,0 +1,156 @@
+{
+  "slug": "caritas-hospital-kottayam-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/CARITAS HOSPITAL",
+  "city": "Kottayam",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "3.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "6.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "Caritas Hospital Kottayam, photo 1"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Caritas Hospital Kottayam, photo 2"
+      },
+      {
+        "file": "2.webp",
+        "focus": 0.4,
+        "alt": "Caritas Hospital Kottayam, photo 3"
+      },
+      {
+        "file": "5.webp",
+        "focus": 0.4,
+        "alt": "Caritas Hospital Kottayam, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Caritas Hospital Kottayam",
+  "short": "Caritas Hospital",
+  "accreditations": [
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "cardiac",
+    "neuro",
+    "gi",
+    "kidney",
+    "ortho"
+  ],
+  "tagline": "Cancer Care | Cardiac Sciences | Neurosciences",
+  "lede": "A 655-bed hospital at Thellakom, Kottayam, established in 1962. Explore cancer, cardiac, neuroscience and kidney care at Caritas Hospital.",
+  "about": "Caritas Hospital and Institute of Health Sciences at Thellakom, Kottayam, Kerala, was established in 1962. It lists 655 beds, 134 ICUs, 12 operating theatres and 200+ doctors. International patients are offered medical opinion, treatment estimates, visa help, airport pickup, language support and telemedicine.",
+  "why": [
+    "655 beds, 134 ICUs and 12 operating theatres.",
+    "200+ doctors across a broad network of Centres of Excellence.",
+    "Caring for patients since 1962.",
+    "NABH accreditation, with NABL recognition for molecular diagnostics.",
+    "Cancer, cardiac, neuro, gastro, renal transplant and orthopaedic care.",
+    "Telemedicine support for international patients."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Interpreter and language support",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Interpreter or language support; ask in advance.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Language support is available for international patients. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Is robotic surgery available?",
+      "Robotic surgery is listed among the hospital's strengths. Whether it suits your case depends on your diagnosis and your surgeon's recommendation."
+    ],
+    [
+      "Is kidney transplant available?",
+      "Renal transplantation is one of the hospital's strengths. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Johny K. Joseph",
+      "role": "Radiation Oncology"
+    },
+    {
+      "name": "Dr. Johny Joseph",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Jomin George",
+      "role": "Spine Surgery"
+    },
+    {
+      "name": "Dr. Alex Muttathupadom",
+      "role": "Orthopaedics"
+    },
+    {
+      "name": "Dr. Deepak Devarajan",
+      "role": "Neurology"
+    },
+    {
+      "name": "Dr. Tom Kurian",
+      "role": "Gastroenterology"
+    },
+    {
+      "name": "Dr. Vandana G Hari",
+      "role": "Clinical Haematology"
+    },
+    {
+      "name": "Dr. Joby K. Thomas",
+      "role": "Interventional Cardiology"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}

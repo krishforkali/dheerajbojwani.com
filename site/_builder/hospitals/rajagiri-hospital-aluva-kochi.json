@@ -1,0 +1,157 @@
+{
+  "slug": "rajagiri-hospital-aluva-kochi-india",
+  "src": "D:/Downloads/image close/HOSPITAL IMAGES/Kerala/RAJAGIRI HOSPITAL",
+  "city": "Kochi",
+  "doctors_dir": null,
+  "images": {
+    "hero": {
+      "file": "2.webp",
+      "focus": 0.3
+    },
+    "about": {
+      "file": "3.webp",
+      "focus": 0.5
+    },
+    "slides": [
+      {
+        "file": "2.webp",
+        "focus": 0.4,
+        "alt": "Rajagiri Hospital Aluva Kochi, photo 1"
+      },
+      {
+        "file": "3.webp",
+        "focus": 0.4,
+        "alt": "Rajagiri Hospital Aluva Kochi, photo 2"
+      },
+      {
+        "file": "4.webp",
+        "focus": 0.4,
+        "alt": "Rajagiri Hospital Aluva Kochi, photo 3"
+      },
+      {
+        "file": "6.webp",
+        "focus": 0.4,
+        "alt": "Rajagiri Hospital Aluva Kochi, photo 4"
+      }
+    ]
+  },
+  "featured_count": 2,
+  "circle_count": 6,
+  "doctor_role": "Consultant",
+  "profile_url": "",
+  "_photo_names": [],
+  "_nophoto_ok": true,
+  "name": "Rajagiri Hospital Aluva Kochi",
+  "short": "Rajagiri Hospital",
+  "accreditations": [
+    "jci",
+    "nabh",
+    "nabl"
+  ],
+  "specialities": [
+    "cancer",
+    "gi",
+    "liver",
+    "kidney",
+    "cardiac",
+    "neuro"
+  ],
+  "tagline": "Liver Care | GI Surgery | Oncology",
+  "lede": "A 570-bed quaternary-care hospital at Chunangamvely, Aluva, with JCI, NABH and NABL accreditation. Explore specialist care at Rajagiri Hospital.",
+  "about": "Rajagiri Hospital is a private quaternary-care hospital at Chunangamvely, Aluva, Ernakulam, Kerala, established in 2014, with a reported 570 beds. It holds JCI, NABH and NABL accreditation and is on a 40-acre campus. International support includes translation, airport pickup, visa and accommodation help.",
+  "why": [
+    "570-bed quaternary-care hospital established in 2014.",
+    "JCI, NABH and NABL accreditation.",
+    "Centre of excellence in gastrointestinal sciences.",
+    "Liver care, HPB surgery and multi-organ transplantation.",
+    "40-acre campus with access to Cochin International Airport.",
+    "Neurosurgery, spine, cardiology and rehabilitation services."
+  ],
+  "facts": [
+    "Medical opinion before you travel",
+    "Medical visa assistance",
+    "Interpreter and language support",
+    "Accommodation assistance",
+    "Follow-up after you return home"
+  ],
+  "cards": [
+    "Share your reports for a medical opinion before travel.",
+    "Help with airport pickup and travel arrangements.",
+    "Help with medical visa documents; confirm current rules.",
+    "Interpreter or language support; ask in advance.",
+    "Help with accommodation for you and your attendant.",
+    "Agree a follow-up plan before you fly home."
+  ],
+  "faq": [
+    [
+      "Can my reports be reviewed before I travel?",
+      "Yes. Send your medical records, scans and treatment history in advance so that a specialist can review them and suggest next steps."
+    ],
+    [
+      "Can I get a treatment cost estimate?",
+      "Yes, after your records are reviewed. The final amount may change after examination, extra tests or a change in the treatment plan."
+    ],
+    [
+      "Is medical visa help available?",
+      "The international patient service helps with visa documentation. The visa itself is issued by the Indian mission in your country."
+    ],
+    [
+      "Is airport pickup and accommodation arranged?",
+      "Help with airport transfer and accommodation is offered to international patients. Confirm the exact arrangements before you book flights."
+    ],
+    [
+      "Are interpreters available?",
+      "Language support is available for international patients. Tell the team your preferred language before you arrive."
+    ],
+    [
+      "Is liver care a speciality here?",
+      "Yes. Hepatology, HPB surgery and liver transplantation are among the hospital's strengths. A specialist must review your reports first."
+    ],
+    [
+      "Are transplants performed here?",
+      "The hospital has liver and multi-organ transplant surgeons. Donor and recipient suitability need detailed evaluation and approval under Indian law."
+    ],
+    [
+      "Can I continue follow-up after returning home?",
+      "Ask your treating team for a discharge summary and a follow-up plan before you leave, including how to share later reports."
+    ]
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Joseph George",
+      "role": "GI, HPB & Transplant Surgery"
+    },
+    {
+      "name": "Dr. Jagath Lal Gangadharan",
+      "role": "Neurosurgery"
+    },
+    {
+      "name": "Dr. Ameer S. Theruvath",
+      "role": "Spine Surgery"
+    },
+    {
+      "name": "Dr. Gopakumar C. Valiathan",
+      "role": "GI & HPB Surgery"
+    },
+    {
+      "name": "Dr. Cyriac Abby Philips",
+      "role": "Hepatology"
+    },
+    {
+      "name": "Dr. John Menachery",
+      "role": "Hepatology"
+    },
+    {
+      "name": "Dr. Suresh Davis",
+      "role": "Cardiology"
+    },
+    {
+      "name": "Dr. Gasnafar Hussain C.P.",
+      "role": "GI & Multi-Organ Transplant Surgery"
+    }
+  ],
+  "estimate_note": "",
+  "review_notes": [
+    "No doctor photos supplied: initials cards shown."
+  ]
+}
