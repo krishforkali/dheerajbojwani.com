@@ -1,0 +1,69 @@
+{
+ "publish": false,
+ "short_name": "Selective Dorsal Rhizotomy",
+ "fact_pills": [
+  "SDR",
+  "Selected children",
+  "Lower spine",
+  "Less leg stiffness",
+  "General",
+  "Usually several hours",
+  "Several days+",
+  "Supervised",
+  "Months of therapy",
+  "Allow several weeks",
+  "Not normally needed",
+  "Child brain + rehab"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the lower back opened to show the nerve rootlets"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of sensory nerve rootlets being tested beside the spinal cord tip",
+   "caption": "Surgical view: sensory rootlets are tested before any are divided."
+  },
+  "before": {
+   "alt": "Illustrated view of the lower spinal cord with overactive nerve reflexes",
+   "caption": "Before surgery: overactive reflexes keep the leg muscles tight."
+  },
+  "after": {
+   "alt": "Illustrated view of the lower spinal cord with some sensory rootlets divided",
+   "caption": "After surgery: selected sensory rootlets are divided."
+  },
+  "step-1": {
+   "alt": "Illustration of a child lying face down with the back marked"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened covering of the spinal nerves"
+  },
+  "step-3": {
+   "alt": "Illustration of nerve rootlets being tested with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the covering of the spinal nerves being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Child positioned for surgery."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Nerve rootlets reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Rootlets tested and selected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Covering and wound closed."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Septostomy",
+ "fact_pills": [
+  "Join fluid spaces",
+  "Trapped ventricle",
+  "Small skull opening",
+  "General",
+  "Variable",
+  "Often several days",
+  "None for septostomy",
+  "Days to weeks",
+  "Allow several weeks",
+  "Endoscopy surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope reaching a trapped ventricle"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of a new window in the septum between the ventricles",
+   "caption": "Surgical view: a window joins the two fluid spaces."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with one trapped, swollen ventricle",
+   "caption": "Before surgery: one ventricle is trapped and swollen."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with both ventricles joined and balanced",
+   "caption": "After surgery: the fluid spaces are joined and balanced."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point marked on the forehead"
+  },
+  "step-2": {
+   "alt": "Illustration of an endoscope reaching the swollen ventricle"
+  },
+  "step-3": {
+   "alt": "Illustration of a small balloon widening the new window"
+  },
+  "step-4": {
+   "alt": "Illustration of the small closed wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry route planned on images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Endoscope guided to the ventricle."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Window made in the septum."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Incision closed."
+  }
+ ]
+}

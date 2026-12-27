@@ -1,0 +1,771 @@
+{
+ "source": "Neuro_096_Corpus_Callosotomy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 096",
+ "title": "Corpus Callosotomy Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of corpus callosotomy surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A child who repeatedly falls without warning during seizures may sustain facial injuries, fractures or head trauma despite taking several antiseizure medicines. When seizures spread rapidly between both sides of the brain and a single safely removable focus cannot be identified, corpus callosotomy may be considered."
+    },
+    {
+     "t": "p",
+     "x": "Corpus callosotomy is a disconnective epilepsy operation that interrupts selected nerve fibres linking the cerebral hemispheres. Its principal purpose is to reduce the spread of seizure activity, especially seizures that cause sudden falls. It does not remove the underlying epileptic network and is usually a palliative treatment rather than a cure."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Corpus callosotomy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Procedure",
+       "Partial or complete disconnection of the corpus callosum"
+      ],
+      [
+       "Principal indication",
+       "Disabling drug-resistant drop attacks in selected patients"
+      ],
+      [
+       "Treatment objective",
+       "Reduce seizure spread, falls and associated injuries"
+      ],
+      [
+       "Approach",
+       "Open microsurgical disconnection; selected laser-assisted approaches"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours; varies with anatomy and technique"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days; longer with neurological or medical needs"
+      ],
+      [
+       "Early rehabilitation",
+       "Mobility, communication and swallowing assessment as indicated"
+      ],
+      [
+       "Recovery",
+       "Several weeks or longer; individual rehabilitation requirements vary"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks, with flexibility for reassessment and travel clearance"
+      ],
+      [
+       "Treating specialists",
+       "Epilepsy neurosurgeon and adult or paediatric epileptologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative and depend on baseline disability and recovery."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the corpus callosum and seizure spread",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The corpus callosum is a broad bundle of white matter connecting corresponding and non-corresponding regions of the two cerebral hemispheres. Other pathways also connect brain regions; callosotomy cannot isolate all epileptic activity."
+    },
+    {
+     "t": "p",
+     "x": "Atonic seizures cause abrupt loss of muscle tone. Tonic seizures cause sudden stiffening and may also precipitate falls. Other seizure types can produce drop attacks, so the term describes a clinical event rather than one specific electrical pattern. Disconnecting callosal pathways may interrupt rapid bilateral synchronisation. It does not reverse an underlying genetic disorder, restore lost development automatically or necessarily prevent focal seizures that remain within one hemisphere."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with corpus callosotomy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Drug-resistant atonic drop attacks",
+       "Reduce abrupt falls and trauma"
+      ],
+      [
+       "Tonic seizures causing falls",
+       "Limit bilateral spread and disabling collapse"
+      ],
+      [
+       "Lennox-Gastaut syndrome (LGS)",
+       "Reduce selected injurious seizures within a broader treatment plan"
+      ],
+      [
+       "Other developmental and epileptic encephalopathies",
+       "Reduce severe bilateral seizure manifestations when appropriate"
+      ],
+      [
+       "Multifocal or diffuse epilepsy",
+       "Palliative seizure reduction when focal resection is unsuitable"
+      ],
+      [
+       "Rapidly spreading focal seizures",
+       "Consider disconnection if no safer effective focal treatment exists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A diagnosis of LGS alone is not an indication. Some patients with an apparently generalised EEG have a focal structural cause amenable to resection. A multidisciplinary evaluation should investigate that possibility before committing to a palliative procedure."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drug resistance is generally established after two appropriately selected, tolerated and adequately used antiseizure medication schedules fail to achieve sustained seizure freedom. The ILAE recommends timely surgical evaluation once drug resistance is identified, including patients with epileptic encephalopathies [1]. Callosotomy becomes particularly relevant when repeated injurious falls remain a major problem despite appropriate treatment, seizure activity involves both hemispheres, and a focal potentially curative operation is unsuitable. Both children and adults may be assessed. The team considers baseline mobility, communication, feeding, developmental level, other illnesses, anaesthetic fitness and realistic goals."
+    },
+    {
+     "t": "p",
+     "x": "Surgery may be deferred if events are not confirmed as epileptic, medicines have not been adequately evaluated, active infection or unstable illness increases risk, or another treatment offers a more appropriate balance of benefits and harms. Consent should reflect the patient's decision-making capacity, with legally appropriate guardian involvement and assent where possible."
+    },
+    {
+     "t": "p",
+     "x": "A prolonged convulsive seizure, repeated seizures without recovery, serious injury or breathing difficulty needs emergency local care rather than overseas treatment planning."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Optimised antiseizure medicines",
+       "Syndrome-specific treatment, interaction review and rescue planning"
+      ],
+      [
+       "Ketogenic dietary therapy",
+       "Selected drug-resistant epilepsy under specialist nutritional supervision"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "Palliative treatment when avoiding intracranial disconnection is important"
+      ],
+      [
+       "Focal resection or ablation",
+       "A localised epileptogenic region can be treated with acceptable functional risk"
+      ],
+      [
+       "Hemispheric disconnection",
+       "Severe drug-resistant epilepsy arising predominantly from one diseased hemisphere"
+      ],
+      [
+       "Other neuromodulation",
+       "Selected patients after age, indication, device access and evidence review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The October 2026 AES/CNS guideline conditionally favours callosotomy over VNS for adults and children with resistant drop attacks, LGS or developmental and epileptic encephalopathies. Evidence certainty is very low; VNS remains reasonable when procedural safety is prioritised [2]. VNS also entails implanted hardware, programming and eventual battery replacement. A protective helmet or supervised mobility may help reduce injuries during ongoing treatment but does not treat the epileptic mechanism."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Presurgical evaluation identifies the disabling seizure network and alternative targets [3]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Seizure history, diary and home videos",
+       "Identify falls, injuries, frequency and different seizure types"
+      ],
+      [
+       "Inpatient video-EEG monitoring",
+       "Correlate habitual events with electrical patterns and evaluate bilateral spread"
+      ],
+      [
+       "Epilepsy-protocol brain MRI",
+       "Identify structural lesions and define callosal and neighbouring anatomy"
+      ],
+      [
+       "Neuropsychological or developmental assessment",
+       "Document baseline learning, communication and adaptive skills"
+      ],
+      [
+       "Functional and mobility assessment",
+       "Record gait, self-care, hand use and rehabilitation requirements"
+      ],
+      [
+       "Genetic or metabolic evaluation",
+       "Clarify a possible underlying syndrome when indicated"
+      ],
+      [
+       "PET, SPECT or additional EEG studies",
+       "Investigate potentially localisable seizures in selected cases"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Review nutrition, respiratory status, medicines and operative fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Intracranial EEG is not routinely required solely to perform callosotomy but may be appropriate if non-invasive studies suggest an alternative focal surgical target. Baseline developmental and caregiver assessments help evaluate postoperative change."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is corpus callosotomy performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Preparation: The team confirms the planned disconnection, medication and rescue plan."
+    },
+    {
+     "t": "p",
+     "x": "Surgical access: During open surgery under general anaesthesia, the neurosurgeon creates a cranial opening and uses a microsurgical approach between the hemispheres. Nearby veins, arteries and functional brain tissue are carefully protected."
+    },
+    {
+     "t": "p",
+     "x": "Callosal disconnection: The planned portion of the callosal fibre bundle is interrupted under direct visualisation. The extent depends on whether an anterior, complete or staged operation has been agreed. Closure and monitoring: After the operation, the team assesses consciousness, movement, speech, swallowing and seizure activity. Postoperative imaging may help evaluate the disconnection and exclude unexpected complications. The patient may require closer observation or intensive care depending on the clinical course."
+    },
+    {
+     "t": "p",
+     "x": "Antiseizure treatment generally continues. Clinical improvement is assessed by comparing habitual seizure patterns and functional status over subsequent months rather than relying on a single early postoperative observation [4]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of corpus callosotomy and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Anterior callosotomy",
+       "Disconnection of approximately the anterior two-thirds; posterior fibres remain intact"
+      ],
+      [
+       "Complete callosotomy",
+       "Disconnection along the full callosal extent; may improve control of drop attacks but affects more interhemispheric communication"
+      ],
+      [
+       "Staged callosotomy",
+       "Anterior disconnection followed by possible completion if disabling seizures persist"
+      ],
+      [
+       "Posterior callosotomy",
+       "Selected alternative targeting posterior fibres; evidence and indications are more limited"
+      ],
+      [
+       "Laser-assisted callosotomy",
+       "Thermal disconnection using image-guided laser treatment at specialised centres"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Open callosotomy ordinarily requires no permanent neurostimulator. The decision about extent should account for language, independence, existing neurological impairment and the relative importance of preventing falls. A staged strategy allows reassessment but can require another anaesthetic, admission and recovery period. Evidence does not establish a single optimal approach for every patient [2,5]."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-resolution MRI, neuronavigation and operating microscopy support identification of the corpus callosum and nearby structures. Diffusion imaging may help visualise fibre pathways and assess the extent of disconnection, although imaging findings do not substitute for clinical outcomes."
+    },
+    {
+     "t": "p",
+     "x": "MRI-guided laser interstitial thermal therapy (LITT) uses monitored heating to interrupt targeted fibres without a conventional open craniotomy. It requires specialised equipment and experienced teams. An individual-patient-data review included 948 patients from 72 studies, of whom only 90 had laser treatment [7]. The imbalance and non-randomised evidence limit claims of equivalence or superiority."
+    },
+    {
+     "t": "p",
+     "x": "The 2026 AES/CNS guideline found insufficient evidence to specify a preferred callosotomy technique, including LITT [2]. A device's regulatory status for thermal ablation does not itself demonstrate superiority for epilepsy disconnection. Confirm the exact platform, approved indication and local availability before arranging treatment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, staged and revision callosotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Persistent drop attacks after partial disconnection may warrant MRI review, repeat seizure classification and consideration of completing the callosotomy. An apparent recurrence can represent a different seizure type, altered medication exposure or incomplete disconnection; further surgery is not automatic."
+    },
+    {
+     "t": "p",
+     "x": "Patients with previous cranial operations, anatomical abnormalities or significant feeding and respiratory difficulties may need additional planning. Prior operative notes and original imaging are essential. If focal seizures become more apparent after disconnection, a new evaluation may occasionally identify a treatable focus."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success is best defined before surgery: fewer injurious falls, reduced seizure severity, fewer emergency visits or improved participation in daily life. Freedom from drop attacks differs from freedom from every seizure type."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Chan et al., 2018/2019 [5]",
+       "58 studies; 1,742 patients. At reported follow-up, 55.3% were free of drop attacks and 18.8% free of all seizures. Follow-up varied."
+      ],
+      [
+       "Wu et al., 2023 [6]",
+       "49 studies; 1,644 patients followed at least one year. Pooled drop-attack freedom was 61.86%; overall seizure freedom was 12.38%."
+      ],
+      [
+       "Ye et al., 2021 [8]",
+       "Paediatric comparison included 425 callosotomy and 108 VNS patients. Atonic seizure control favoured callosotomy, but reoperation and disconnection risks were greater."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Complete disconnection was associated with better drop-attack freedom than anterior disconnection in pooled observational evidence [5,6]. These reviews overlap in underlying cohorts, and differences in selection, definitions and follow-up limit direct comparison. They are not personal probabilities or evidence of a particular hospital's performance. Improvements in development, behaviour and caregiver burden are possible but not guaranteed."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of corpus callosotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful surgical planning and postoperative neurological observation help manage risks. Temporary fatigue, headache, reduced speech, weakness or difficulty initiating movement may occur. Some patients require swallowing assessment or additional assistance with walking and everyday tasks during recovery."
+    },
+    {
+     "t": "p",
+     "x": "Disconnection syndrome refers to difficulties integrating information or actions between the hemispheres. Problems with coordination of both hands, communication or processing sensory information may occur. Symptoms can improve, but some deficits may persist, particularly when more extensive disconnection is performed. The impact depends on pre-existing abilities and the individual's brain organisation."
+    },
+    {
+     "t": "p",
+     "x": "Other material risks include bleeding, infection, stroke or vascular injury, brain swelling, cerebrospinal fluid leakage, worsening seizures, blood clots and anaesthesia-related complications. Serious complications can cause permanent disability or death. The specialist should explain expected functional trade-offs, alternatives and plans for managing complications. New neurological deterioration or breathing problems require emergency assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological checks, seizure observation, pain control and feeding assessment"
+      ],
+      [
+       "First week",
+       "Wound review, assisted mobilisation, communication and swallowing assessment as needed"
+      ],
+      [
+       "Weeks 2–6",
+       "Gradual return to daily routines; rehabilitation and medication review"
+      ],
+      [
+       "Following months",
+       "Seizure diary review, developmental or functional reassessment and long-term treatment planning"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy may address weakness, balance and safe transfers. Occupational therapy can support hand coordination and self-care; speech and language therapy can assess communication and swallowing. School or workplace reintegration should be planned around actual ability, not a predetermined date. Continue seizure precautions and protective equipment until the treating team advises otherwise."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local care for new weakness, worsening drowsiness, severe headache with vomiting, breathing difficulty, prolonged seizures or repeated seizures without recovery. Fever, wound redness or drainage needs prompt review. During a seizure, protect the patient from injury, time the event and avoid restraint or placing objects in the mouth. Follow the rescue plan and seek emergency assistance for a convulsive seizure lasting five minutes or longer [9]."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for corpus callosotomy surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Specialised epilepsy care: Selected Indian neuroscience centres publicly list callosotomy as part of comprehensive epilepsy surgery services [10,11]. Access to teams with adult and paediatric expertise can help families explore whether injurious seizures require disconnection, focal surgery or non-surgical management. Actual experience and scheduling should be verified with the proposed team."
+    },
+    {
+     "t": "p",
+     "x": "Integrated evaluation: Video-EEG monitoring, epilepsy-protocol MRI, developmental assessment and specialist review are important for identifying the most suitable treatment. Patients with LGS or complex developmental disabilities may benefit from coordinated neurology, neurosurgery, anaesthesia, rehabilitation and nutritional services. Ask whether the same team can address associated feeding or respiratory concerns."
+    },
+    {
+     "t": "p",
+     "x": "Cost and treatment choices: India may offer comparatively affordable care for some families, but comparisons should include monitoring, rehabilitation, possible intensive care and attendant accommodation rather than the operating fee alone. A less expensive quotation is not necessarily the most appropriate option. Discuss partial versus complete disconnection and VNS separately, including potential future procedures or hardware costs."
+    },
+    {
+     "t": "p",
+     "x": "Continuity and international access: Advance record review can reduce unnecessary travel and clarify appointment requirements. Selected hospitals have international patient services and formal quality accreditation; verify current status and relevant clinical capabilities rather than relying on a badge. A family travelling with a child may require accessible accommodation, safe transport and support with feeding, mobility or communication. Early planning with the home neurologist helps prevent interruptions in medication supply or rescue care."
+    },
+    {
+     "t": "p",
+     "x": "The most useful treatment destination is one that can deliver a clinically justified operation and a practical rehabilitation pathway. If seizures or injuries become acutely unsafe, seek local emergency treatment first."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of corpus callosotomy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on the planned extent and approach, duration of video-EEG monitoring, imaging, anaesthetic complexity, inpatient care and rehabilitation. Laser treatment, if available and indicated, may have distinct equipment and consumable charges. Staged surgery can require a separate admission and quotation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Items requiring separate confirmation"
+     ],
+     "rows": [
+      [
+       "Surgeon, anaesthetist and theatre fees",
+       "Additional monitoring, advanced investigations or revision"
+      ],
+      [
+       "Specified inpatient room and routine nursing",
+       "Intensive care and extended admission"
+      ],
+      [
+       "Standard postoperative investigations",
+       "Unplanned treatment and specialist consultations"
+      ],
+      [
+       "Routine inpatient medicines",
+       "Long-term antiseizure medicines and rescue supplies"
+      ],
+      [
+       "Initial rehabilitation assessment",
+       "Extended therapy, accommodation and travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written quotation that states currency, validity, exclusions and the policy for unexpected care. We assist with obtaining a personalised estimate after specialist evaluation; no fixed treatment price is appropriate for every patient."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a multidisciplinary epilepsy surgery programme with experience in disconnective operations and the patient's age group. Ask how seizure types were confirmed, why resection is unsuitable, how the extent of disconnection was selected and what functional risks are anticipated. Request information on seizure monitoring, neuroanaesthesia, intensive care, emergency imaging and rehabilitation. Verify professional credentials and accreditation; neither guarantees an individual outcome."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical arrangements"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share EEG recordings, MRI files, medication trials, seizure diary and developmental reports"
+      ],
+      [
+       "Arrival and assessment",
+       "Confirm diagnosis, fitness, consent, treatment options and written estimate"
+      ],
+      [
+       "Hospital stay",
+       "Arrange caregiver presence where permitted, medication continuity and communication support"
+      ],
+      [
+       "Discharge and local recovery",
+       "Obtain wound, seizure rescue and rehabilitation instructions; attend follow-up"
+      ],
+      [
+       "Return home",
+       "Travel only after treating-team clearance; arrange local neurology and therapy appointments"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Carry sufficient prescribed medicines in original packaging with supporting prescriptions, subject to travel regulations. The home team should receive operative details, imaging and a clear plan for further treatment."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning corpus callosotomy in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Caring for a loved one facing unpredictable drop attacks is exhausting, and you should not have to plan corpus callosotomy abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we gather MRI images, EEG reports, seizure recordings and treatment history for specialist review and second opinions with epilepsy teams, checking whether callosotomy or an alternative fits best rather than assuming surgery is necessary. We obtain personalised written estimates comparing diagnostic admissions, disconnection technique, hospital care, rehabilitation and staged-operation coverage so your family can plan clearly with reduced logistical uncertainty."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and attendants with medical visa documentation, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation, subject to individual needs and provider availability. A dedicated contact keeps communication smooth with your treating team while you focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange follow-up review, medical records and fitness-to-travel assessment, facilitating handover to your local neurologist and therapists with seizure safety and functional independence central. Clinical decisions, medication changes, emergency care and clearance rest with doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is corpus callosotomy a cure for epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. It aims primarily to limit seizure spread and reduce injurious events. Some patients become seizure-free, but most continue to need epilepsy care."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can it stop sudden falls?"
+    },
+    {
+     "t": "p",
+     "x": "It may substantially reduce or eliminate epileptic drop attacks. Falls caused by other medical or mobility problems will not necessarily improve."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is it suitable for Lennox-Gastaut syndrome?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients with disabling resistant seizures may benefit. A syndrome diagnosis alone does not establish suitability; the team evaluates seizure types and alternatives."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can adults undergo this surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, selected adults may be considered. Existing language, cognition, independence and medical fitness are especially relevant to the risk assessment."
+    },
+    {
+     "t": "h3",
+     "x": "5. What is the difference between partial and complete surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Partial surgery preserves some callosal connections. Complete surgery interrupts more fibres and may better control falls, but functional trade-offs require individual review."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is VNS a better alternative?"
+    },
+    {
+     "t": "p",
+     "x": "It may be preferred when avoiding intracranial surgery is important. Callosotomy may offer stronger drop-attack control in selected patients, with different risks [2]."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will the two sides of the brain stop working together entirely?"
+    },
+    {
+     "t": "p",
+     "x": "No. Callosal communication is interrupted to the planned extent, but other pathways remain. Some tasks involving both hemispheres may become difficult."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can speech or walking worsen?"
+    },
+    {
+     "t": "p",
+     "x": "Temporary or lasting difficulties are possible. Baseline assessment and early therapy help the team recognise changes and plan support."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can medicines be stopped after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Do not stop or reduce medicines independently. Any changes depend on seizure control, underlying epilepsy and the treating neurologist's assessment."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can laser treatment replace open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Laser disconnection is an option at selected specialised centres. Comparative evidence remains limited, and equipment availability must be confirmed."
+    },
+    {
+     "t": "h3",
+     "x": "11. What if drop attacks return?"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews seizure recordings, medication and imaging. Completion surgery or another treatment may be considered if clinically justified."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can my family travel home?"
+    },
+    {
+     "t": "p",
+     "x": "Travel depends on wound healing, neurological stability, seizure safety, mobility and medical clearance. Allow flexibility for additional observation or rehabilitation."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for corpus callosotomy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your seizure history, medication trials, EEG reports, MRI images and information about injuries or daily support needs through dheerajbojwani.com. We facilitate specialist opinions, individualised treatment estimates and travel planning. Final recommendations depend on clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; not a substitute for individual medical advice. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Corpus Callosotomy Surgery in India | Patient Guide",
+  "H1": "Corpus Callosotomy Surgery in India for International Patients",
+  "URL slug": "/corpus-callosotomy-surgery-in-india/",
+  "Primary keyword": "Corpus callosotomy surgery in India",
+  "Secondary keywords": "Corpus callosotomy cost in India; drop attack epilepsy surgery; disconnective epilepsy surgery",
+  "Search intent": "Clinical education, treatment comparison and international consultation",
+  "Meta description": "Explore corpus callosotomy in India, patient selection, drop attack outcomes, risks, recovery, personalised costs and international patient support.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Use verified provider information."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE expert consensus. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 2,
+   "text": "Jobst BC et al. AES/CNS epilepsy surgery clinical practice guideline. Epilepsy Currents, October 2026.",
+   "url": "https://doi.org/10.1177/15357597261465347"
+  },
+  {
+   "n": 3,
+   "text": "Seminars in epileptology: Presurgical epilepsy evaluation. Epileptic Disorders, 2025.",
+   "url": "https://doi.org/10.1002/epd2.70105"
+  },
+  {
+   "n": 4,
+   "text": "Cleveland Clinic. Corpus callosotomy: procedure, side effects and risks. Reviewed 2024.",
+   "url": "https://my.clevelandclinic.org/health/treatments/11546-corpus-callosotomy"
+  },
+  {
+   "n": 5,
+   "text": "Chan AY et al. Rates and predictors of seizure outcome after corpus callosotomy: meta-analysis. J Neurosurg, 2018/2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29999448/"
+  },
+  {
+   "n": 6,
+   "text": "Wu X et al. Long-term follow-up seizure outcomes after corpus callosotomy: systematic review and meta-analysis. Brain Behav, 2023.",
+   "url": "https://doi.org/10.1002/brb3.2964"
+  },
+  {
+   "n": 7,
+   "text": "Stereotactic Laser Ablation vs Open Corpus Callosotomy: systematic review and individual patient data meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40719433/"
+  },
+  {
+   "n": 8,
+   "text": "Ye VC et al. Atonic seizures in children: meta-analysis comparing corpus callosotomy to vagus nerve stimulation. Childs Nerv Syst, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32529546/"
+  },
+  {
+   "n": 9,
+   "text": "CDC. First aid for seizures. 2024.",
+   "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html"
+  },
+  {
+   "n": 10,
+   "text": "Deenanath Mangeshkar Hospital. Epilepsy monitoring and surgery service.",
+   "url": "https://www.dmhospital.org/specialty-details/Epilepsy-Monitoring-AND-Surgery"
+  },
+  {
+   "n": 11,
+   "text": "CIIMS Nagpur. Department of Neurosurgery: epilepsy surgery services.",
+   "url": "https://ciimsnagpur.com/department-of-neurosurgery/"
+  }
+ ]
+}

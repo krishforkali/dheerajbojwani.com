@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Skull Base Meningioma Surgery",
+ "fact_pills": [
+  "From brain coverings",
+  "Relieve pressure",
+  "Skull base sites",
+  "Skull or nose route",
+  "General",
+  "Often several hours",
+  "Often 3–7 days",
+  "Several weeks",
+  "Several weeks",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a skull base meningioma being lifted out with fine instruments"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the skull base with cranial nerves and an artery beside the cleared area",
+   "caption": "Surgical view: nerves and an artery beside the cleared area."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a meningioma at the skull base pressing on the brain and cranial nerves",
+   "caption": "Before surgery: the meningioma presses on the brain and nerves."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared skull base and the replaced bone with plates",
+   "caption": "After surgery: the skull base is cleared and pressure relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned curved incision and skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of a meningioma exposed through a skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a meningioma"
+  },
+  "step-4": {
+   "alt": "Illustration of the dura stitched and the bone flap fixed with plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tailored incision and opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour reached through the opening."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from nearby tissue."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Dura closed and skull reconstructed."
+  }
+ ]
+}

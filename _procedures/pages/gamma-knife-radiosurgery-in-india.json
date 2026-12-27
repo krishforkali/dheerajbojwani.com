@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Gamma Knife Radiosurgery",
+ "fact_pills": [
+  "No skull cut",
+  "Inside the skull",
+  "Frame or mask",
+  "Usually awake",
+  "Often one session",
+  "Several hours",
+  "Often outpatient",
+  "Often a few days",
+  "Time for review",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of gamma beams meeting inside the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated cross-section of the head with gamma beams meeting at one point",
+   "caption": "Treatment view: gamma beams meet at one small point."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a deep target",
+   "caption": "Before treatment: the target lies deep in the brain."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a smaller target",
+   "caption": "After treatment: the target can shrink slowly over time."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a head frame"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan on a brain scan"
+  },
+  "step-3": {
+   "alt": "Illustration of a patient under the gamma beams"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head frame fitted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Dose planned on scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Gamma radiation delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Frame removed, patient checked."
+  }
+ ]
+}

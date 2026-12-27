@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Focused Ultrasound Pallidothalamic Tractotomy",
+ "fact_pills": [
+  "Advanced Parkinson's",
+  "Movement pathway",
+  "Ultrasound with MRI",
+  "Usually awake",
+  "Several hours",
+  "Often overnight",
+  "No hardware",
+  "Second side later",
+  "Weeks to months",
+  "No fixed stay",
+  "Movement disorder team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of focused ultrasound beams entering the brain inside an MRI scanner"
+  },
+  "surgical": {
+   "alt": "Illustrated cross-section of the brain with ultrasound beams meeting at a deep tract",
+   "caption": "Treatment view: sound waves meet at one small deep spot."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with overactive movement signals",
+   "caption": "Before treatment: abnormal signals disturb movement."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a small treated spot",
+   "caption": "After treatment: a small treated spot calms the signals."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a helmet at an MRI scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of a patient's hand being checked"
+  },
+  "step-3": {
+   "alt": "Illustration of ultrasound beams meeting in the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient sitting up after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned, helmet fitted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Movement checked while awake."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ultrasound treats the target."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient observed afterwards."
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "source": "Neuro_103_Responsive_Neurostimulation_RNS_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 103",
+ "title": "Responsive Neurostimulation (RNS) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of responsive neurostimulation for epilepsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For people living with drug-resistant focal epilepsy, seizures may persist despite several appropriate medicines. When seizures arise from both temporal lobes or from brain tissue essential for speech or movement, removing the responsible region may involve unacceptable functional risks."
+    },
+    {
+     "t": "p",
+     "x": "Responsive neurostimulation (RNS) is an implanted treatment that monitors electrical activity at selected brain sites and delivers brief stimulation when programmed patterns are detected. Its purpose is to reduce seizure burden without routinely removing brain tissue. It is an adjunctive therapy, not a guaranteed cure or substitute for antiseizure medicines."
+    },
+    {
+     "t": "p",
+     "x": "For international patients considering India, the first priority is comprehensive epilepsy evaluation. Routine commercial availability and Indian authorisation of the specific RNS system have not been verified. We facilitate specialist opinions on appropriate, accessible treatment options before you make travel commitments."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "RNS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Responsive neurostimulation (brain-responsive stimulation)"
+      ],
+      [
+       "Primary objective",
+       "Reduce disabling focal seizures"
+      ],
+      [
+       "Established US indication",
+       "Adults with drug-resistant focal epilepsy arising from one or two identified foci [1]"
+      ],
+      [
+       "Approach",
+       "Skull-mounted neurostimulator with intracranial recording and stimulation leads"
+      ],
+      [
+       "Anaesthesia",
+       "Generally general anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours may be needed; depends on lead placement and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Short inpatient observation when uncomplicated; individual assessment required"
+      ],
+      [
+       "Initial recovery",
+       "Days to several weeks, depending on wound healing and neurological status"
+      ],
+      [
+       "Therapy adjustment",
+       "Repeated specialist review and programming over months or longer"
+      ],
+      [
+       "International stay",
+       "No fixed itinerary; depends on assessment, access and continuity of care"
+      ],
+      [
+       "Treating specialists",
+       "Epileptologist and functional or epilepsy neurosurgeon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding focal epilepsy and closed-loop stimulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A focal seizure begins in a network within one cerebral hemisphere. Some focal seizures progress to bilateral convulsions."
+    },
+    {
+     "t": "p",
+     "x": "RNS uses electrocorticography (ECoG), a recording of electrical signals from electrodes in or on the brain. The device monitors its selected contacts and responds when activity meets clinician-defined detection criteria. Stimulation is intended to modify abnormal activity and seizure networks. Detection does not necessarily mean a clinical seizure has occurred, and not every seizure is detected or interrupted."
+    },
+    {
+     "t": "p",
+     "x": "Unlike scheduled stimulation, this feedback-based system responds to recorded patterns. Longer-term changes in network excitability may also contribute to benefit, although the mechanism is not fully understood. The system samples limited regions rather than continuously recording the entire brain."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with responsive neurostimulation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential purpose or limitation"
+     ],
+     "rows": [
+      [
+       "Drug-resistant unilateral focal epilepsy",
+       "Target a well-defined focus when removal or ablation is unsuitable"
+      ],
+      [
+       "Bilateral mesial temporal epilepsy",
+       "Treat two independently active temporal targets while avoiding bilateral destructive surgery"
+      ],
+      [
+       "Seizures near eloquent cortex",
+       "Consider stimulation where resection threatens language, motor or other essential functions"
+      ],
+      [
+       "Persistent focal seizures after surgery",
+       "Reassess residual or alternative seizure sources"
+      ],
+      [
+       "MRI-negative focal epilepsy",
+       "Consider only when sufficient localisation has been established by other tests"
+      ],
+      [
+       "Generalised epilepsy or childhood epilepsy",
+       "Investigational or off-label use depending on jurisdiction and indication; not routine adult focal indication"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "RNS does not treat psychogenic non-epileptic events."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for RNS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The International League Against Epilepsy (ILAE) defines drug resistance in terms of unsuccessful adequate trials of two appropriately selected and tolerated medication schedules to achieve sustained seizure freedom [2]. Referral for epilepsy surgery assessment is recommended once drug resistance is established, rather than after indefinite additional medication trials [3]."
+    },
+    {
+     "t": "p",
+     "x": "The original US FDA approval is for patients aged 18 years or older with frequent disabling focal-onset seizures, failure of at least two antiseizure medicines and no more than two localised seizure foci [1]. A resectable focus should still be evaluated for potentially curative treatment. RNS may be reasonable where the risks of resection are unacceptable or bilateral independent foci are confirmed."
+    },
+    {
+     "t": "p",
+     "x": "Suitability also depends on operative fitness, infection risk, other implants, the ability to use monitoring equipment with assistance if necessary, and access to a clinician trained in the specific system. High surgical risk and certain implanted brain stimulation devices are contraindications under manufacturer labelling [4]."
+    },
+    {
+     "t": "p",
+     "x": "A convulsion lasting five minutes or more, repeated seizures without recovery, severe injury or breathing difficulty requires emergency local care. Follow your prescribed rescue plan rather than arranging overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to RNS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Antiseizure medicine optimisation",
+       "Confirm appropriate choice, dose, adherence and interactions; continue useful medicines"
+      ],
+      [
+       "Ketogenic dietary therapy",
+       "Selected patients under specialist nutritional and medical supervision"
+      ],
+      [
+       "Resective epilepsy surgery",
+       "Localised source that can be removed with acceptable functional risk"
+      ],
+      [
+       "Laser interstitial thermal therapy",
+       "Selected accessible focal targets where image-guided ablation is suitable and available"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "Stimulation outside the skull when a discrete intracranial target is unsuitable or other factors favour VNS"
+      ],
+      [
+       "Anterior thalamic deep brain stimulation (DBS)",
+       "Selected adult drug-resistant focal epilepsy; network-based stimulation"
+      ],
+      [
+       "Corpus callosotomy",
+       "Selected disabling drop attacks; interrupts interhemispheric seizure spread"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Device therapies should not displace an appropriate resection simply because they are newer. Direct randomised comparisons between RNS and other implanted treatments remain limited"
+    },
+    {
+     "t": "p",
+     "x": "[5]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before RNS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Seizure history and diary",
+       "Distinguish disabling clinical events and establish baseline frequency and severity"
+      ],
+      [
+       "Medication records",
+       "Document appropriate trials, adverse effects and adherence"
+      ],
+      [
+       "Long-term video-EEG",
+       "Confirm seizure classification and correlate symptoms with electrical onset"
+      ],
+      [
+       "Epilepsy-protocol MRI",
+       "Identify structural abnormalities and plan safe targeting"
+      ],
+      [
+       "PET, ictal SPECT or MEG when indicated",
+       "Provide complementary localisation when findings are unclear"
+      ],
+      [
+       "Neuropsychological evaluation",
+       "Assess memory, language, attention, mood and functional goals"
+      ],
+      [
+       "Functional MRI or other mapping",
+       "Clarify important brain functions near possible targets"
+      ],
+      [
+       "Stereo-EEG or subdural recordings",
+       "Investigate uncertain onset or network organisation when necessary"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Review bleeding risk, infection, medicines, implants and general fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary epilepsy conference interprets the findings together. Invasive EEG is not mandatory for every RNS candidate, but discordant or bilateral findings may require additional evaluation. Any supervised medicine reduction during monitoring must be directed by the clinical team."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is responsive neurostimulation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team first determines which brain sites need recording and stimulation, using the available imaging and electrical findings."
+    },
+    {
+     "t": "p",
+     "x": "During implantation, the surgeon places depth electrodes or surface strip electrodes at the planned targets. A small neurostimulator sits within the skull beneath the scalp and connects to the selected leads. Image guidance and appropriate operative checks help confirm placement and recording function. RNS does not ordinarily require removing the epileptic region."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, staff assess neurological function, wound condition, pain and seizure activity. During early follow-up, clinicians review recorded signals and establish detection settings; stimulation can be enabled and refined as appropriate. Adjustment is individualised over repeated visits. Patients are taught how to collect and transmit device data and maintain a clinical seizure diary. Recording and uploading data is not equivalent to emergency monitoring."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of RNS leads and system components",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Component or configuration",
+      "Purpose and practical considerations"
+     ],
+     "rows": [
+      [
+       "Depth lead",
+       "Records and stimulates selected deeper structures, such as mesial temporal targets"
+      ],
+      [
+       "Cortical strip lead",
+       "Contacts the brain surface at a chosen cortical seizure region"
+      ],
+      [
+       "One-focus configuration",
+       "Targets a single onset region with a suitable electrode arrangement"
+      ],
+      [
+       "Two-focus configuration",
+       "May address separate localised onset zones, including bilateral temporal regions"
+      ],
+      [
+       "Cranial neurostimulator",
+       "Processes recorded signals and provides programmed stimulation; battery replacement eventually required"
+      ],
+      [
+       "Home data collection equipment",
+       "Transfers selected recordings for clinical review; does not independently modify treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Lead choice is determined by the seizure onset network and safe anatomical access. Patients need model-specific documentation and compatible support for the lifetime of the device."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Chronic intracranial recordings may provide information on patterns of epileptic activity over time and occasionally assist further localisation or later surgical decisions."
+    },
+    {
+     "t": "p",
+     "x": "The RNS-320 is MR Conditional under specified manufacturer requirements; the older RNS-300M is MR Unsafe [4]. MRI eligibility depends on the complete implanted system and scan conditions, not just the brand name."
+    },
+    {
+     "t": "p",
+     "x": "The NAUTILUS study investigated responsive thalamic stimulation for drug-resistant idiopathic generalised epilepsy in participants aged 12 years and older [6]. This research should not be confused with the established adult focal indication. In November 2026, the manufacturer reported ongoing FDA review work for generalised epilepsy, an adolescent focal epilepsy evidence study and a submission for remote programming [7]. These developments are not evidence of regulatory approval. A 2026 paediatric review also describes emerging outcomes, but heterogeneous and largely non-randomised evidence limits conclusions [8]. Confirm current jurisdiction-specific authorisations before any proposed use."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, revision and long-term implant care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Persistent seizures after implantation prompt a structured review of seizure classification, lead recordings, clinical response, device function and medicines. A detection count alone cannot demonstrate that therapy is working. Some patients may need a different target, an additional localisation study or consideration of resection if new information identifies a safe surgical option."
+    },
+    {
+     "t": "p",
+     "x": "Prior craniotomy, altered skull anatomy, scarring and other implanted devices can complicate placement and revision. Infection, hardware failure, lead movement or battery depletion may require an additional operation. Generator life depends on the model and individual settings. Manufacturer estimates for the RNS-320 approach eleven years at medium settings, but actual duration varies [9]."
+    },
+    {
+     "t": "p",
+     "x": "Families should discuss who will perform replacements and manage urgent hardware problems before the first implant."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "RNS success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The principal outcome is a reduction in seizure frequency compared with the pretreatment baseline. A responder generally experiences at least a 50% reduction. Neither measure equals sustained seizure freedom."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clinical evidence",
+      "Reported outcomes and interpretation"
+     ],
+     "rows": [
+      [
+       "Randomised pivotal trial, 191 adults [10]",
+       "During the blinded phase, seizure frequency decreased by 37.9% with active stimulation versus 17.3% with sham stimulation (p=0.012)."
+      ],
+      [
+       "Pivotal trial open-label follow-up [10]",
+       "Median reduction reached 44% at one year and 53% at two years; no continuing sham comparison."
+      ],
+      [
+       "Prospective nine-year follow-up [11]",
+       "Median reduction 75%, responder rate 73%, and 35% achieved at least 90% reduction at year nine."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The long-term study followed adults previously enrolled in prospective trials. It provides useful evidence that benefit may increase over time, but the uncontrolled design, continued clinical care and follow-up limitations prevent attributing every change to stimulation alone. These statistics describe groups, not an individual forecast. A median reduction of 75% does not mean that 75% of patients were cured."
+    },
+    {
+     "t": "p",
+     "x": "Some patients obtain little benefit. An appropriate comparison with alternative therapies must account for differences in candidate selection and outcome definitions [5]."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of responsive neurostimulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful targeting, infection prevention and postoperative observation help manage the risks of implantation. Temporary scalp discomfort, swelling, headache or fatigue may occur during recovery. Follow-up programming aims to balance seizure reduction with tolerability. Some stimulation-related sensations or symptoms may require adjustment."
+    },
+    {
+     "t": "p",
+     "x": "Potential surgical and device-related complications include infection, bleeding within the skull, injury to brain tissue, neurological deficits, wound problems, lead damage and anaesthesia-related complications. Some may have lasting consequences or require revision or removal. Serious complications can be life-threatening. Ongoing seizures, including the risk of sudden unexpected death in epilepsy (SUDEP), remain important even with an implanted device."
+    },
+    {
+     "t": "p",
+     "x": "MRI restrictions, prohibited treatments such as diathermy and transcranial magnetic stimulation, and interactions with electromagnetic equipment require model-specific advice [4]. Patients must inform healthcare professionals about the implant before other procedures. Device monitoring does not replace prescribed rescue treatment or emergency assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Practical priorities"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Observe neurological status, seizure activity and wound; mobilise with assistance when appropriate"
+      ],
+      [
+       "First weeks",
+       "Attend wound review; follow instructions on bathing, lifting, work and physical activity"
+      ],
+      [
+       "Early programming",
+       "Learn data collection and diary recording; attend appointments for detection and stimulation adjustments"
+      ],
+      [
+       "Following months",
+       "Assess seizure trends, adverse effects, mood, cognition and daily function"
+      ],
+      [
+       "Long-term",
+       "Maintain device checks, battery surveillance, medication review and emergency plan"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The treating team determines when travel, work and exercise are appropriate; continue medicines as prescribed. Driving remains subject to seizure history, medical assessment and applicable local law. Protect the implant area as instructed and seek advice before activities with head injury risk."
+    },
+    {
+     "t": "p",
+     "x": "Fever with wound redness or drainage, worsening headache, new weakness, confusion, repeated vomiting, or prolonged or clustered seizures require urgent local assessment. A device alert or loss of function warrants prompt contact with the implant team; emergency symptoms require emergency services."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for epilepsy assessment when considering RNS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India may be a suitable destination for comprehensive drug-resistant epilepsy assessment, even where a particular implant is not accessible. Selected multidisciplinary programmes offer prolonged video-EEG, dedicated epilepsy imaging, invasive localisation and surgical evaluation. Official service information from an Indian comprehensive epilepsy centre documents stereo-EEG and multidisciplinary presurgical assessment [12]. These capabilities can help determine whether stimulation is actually necessary."
+    },
+    {
+     "t": "p",
+     "x": "An international second opinion may clarify whether seizures arise from a single safely treatable region, bilateral temporal structures or a wider network. A carefully chosen resection, medication adjustment or locally available neuromodulation option may provide a better fit than importing a highly specialised implant."
+    },
+    {
+     "t": "p",
+     "x": "Importantly, the manufacturer describes commercial RNS access through comprehensive epilepsy centres in the United States [9]. We have not verified routine Indian commercial supply, Indian device authorisation or a complete RNS programming and replacement pathway. US FDA approval does not grant Indian permission. Do not purchase an implantation package or travel on the assumption that the device can be provided. Any exceptional access would require lawful authorisation, confirmed supply and a documented clinical follow-up arrangement."
+    },
+    {
+     "t": "p",
+     "x": "India's potential affordability for diagnostic evaluation and established epilepsy treatments should be assessed through itemised quotations, alongside quality, accreditation and continuity of care. Where RNS remains preferable, the appropriate next step may be referral to an authorised programme in another jurisdiction rather than implantation in India."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of RNS in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No confirmed Indian RNS package or numerical price can responsibly be quoted. Costs should first be separated into epilepsy evaluation and any independently verified treatment pathway. If lawful implant access is established, obtain a written estimate covering the exact model and all necessary care."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Clarify before committing"
+     ],
+     "rows": [
+      [
+       "Diagnostic assessment",
+       "Consultations, MRI, prolonged EEG, selected invasive investigations and cognitive evaluation"
+      ],
+      [
+       "Device and implantation",
+       "Generator, leads, accessories, surgical and anaesthetic charges, lawful supply or import requirements"
+      ],
+      [
+       "Hospital care",
+       "Ward, monitoring, imaging, medicines and treatment of complications"
+      ],
+      [
+       "Long-term management",
+       "Programming, data equipment, consumables, future generator replacement and potential revision"
+      ],
+      [
+       "International expenses",
+       "Flights, accommodation, attendant, insurance and follow-up travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask which services are excluded, whether equipment can be supported locally and whether warranties apply across borders. A lower initial quote may be misleading if repeated international visits are required for routine adjustments."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for an epilepsy programme with multidisciplinary case conferences, expertise in focal seizure localisation, functional mapping, stereotactic surgery and neuropsychological evaluation."
+    },
+    {
+     "t": "p",
+     "x": "For RNS specifically, verify legal device access, implant training, model-compatible programmers, technical support, infection management and emergency neurosurgical care. Establish which clinician will manage recordings and stimulation after discharge and who can replace the generator. Request the proposed implant model and written MRI precautions."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your RNS-related treatment journey",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "What to arrange"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send EEG, MRI, seizure diary, medicine trials and previous operative reports; obtain a specialist review"
+      ],
+      [
+       "Treatment selection",
+       "Confirm whether further diagnostic testing, established surgery or referral to another jurisdiction is appropriate"
+      ],
+      [
+       "If implantation is proposed",
+       "Verify lawful access, exact model, written estimate and compatible follow-up before booking travel"
+      ],
+      [
+       "Discharge and return",
+       "Obtain medical summary, implant card, medication and rescue plan, wound review and flight clearance"
+      ],
+      [
+       "At home",
+       "Maintain specialist appointments, data uploads as instructed and battery follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not rely on remote data transmission for emergency alerts or assume that remote programming is available."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning RNS-related care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring responsive neurostimulation abroad raises practical access questions, and you should not have to navigate them alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we organise original MRI images, recorded seizure descriptions, video-EEG summaries, previous surgery details and medicines tried for second opinions comparing a focal intervention, VNS, DBS, continued medical therapy or further tests. Because RNS is a specialised proprietary system, we check essential access, home programming and replacement early, obtaining personalised written estimates and focusing on feasible diagnostic or treatment alternatives rather than unverified packages if implantation cannot be confirmed."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive for confirmed appointments in India, we assist patients and attendants with medical visa documentation, airport transfers, accommodation, interpretation, admission, discharge and recommended rehabilitation. A dedicated contact supports communication with your clinical team so your family can focus on care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up review, medical documentation, fitness-to-travel discussions and communication between your local neurologist and Indian specialists for a sustainable ongoing care plan. Clinical decisions and clearance always rest with doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does RNS cure epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "It generally reduces seizure burden rather than curing epilepsy. Some individuals achieve extended seizure-free periods, but these cannot be predicted or promised."
+    },
+    {
+     "t": "h3",
+     "x": "2. How is RNS different from DBS?"
+    },
+    {
+     "t": "p",
+     "x": "RNS detects selected brain electrical patterns and responds with stimulation. Conventional epilepsy DBS stimulates a network target according to programmed schedules."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is RNS routinely available in India?"
+    },
+    {
+     "t": "p",
+     "x": "Routine commercial availability and Indian authorisation have not been verified. Obtain a written access and support confirmation before planning implantation."
+    },
+    {
+     "t": "h3",
+     "x": "4. Do I need to stop antiseizure medicines?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. RNS is adjunctive. Any changes must be planned by your treating neurologist."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does RNS remove part of the brain?"
+    },
+    {
+     "t": "p",
+     "x": "No routine resection is required for implantation, although intracranial surgery is necessary to position the electrodes."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can RNS treat seizures from both temporal lobes?"
+    },
+    {
+     "t": "p",
+     "x": "Selected adults with two confirmed temporal seizure foci may be eligible if other clinical and regulatory criteria are met."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can children receive RNS?"
+    },
+    {
+     "t": "p",
+     "x": "Paediatric use is an evolving research and off-label area. The established US focal indication is for adults; local rules and specialist review are essential."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I have MRI after implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Only if your specific system and scan conditions permit it. The RNS-320 is MR Conditional; the RNS-300M is MR Unsafe."
+    },
+    {
+     "t": "h3",
+     "x": "9. How soon will seizures improve?"
+    },
+    {
+     "t": "p",
+     "x": "Benefit varies and may build with repeated programming over months or years. Some patients do not respond adequately."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will the device need replacement?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, the generator will eventually require replacement if therapy continues. Battery duration depends on model and settings."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can my neurologist program it remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Data uploads are not the same as remote programming. Confirm authorised technology, compatible equipment and a trained clinician before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion without travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can facilitate review of available epilepsy records; the specialist may request further investigations or an in-person examination."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for RNS-related epilepsy care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your seizure history, medication records, EEG reports and original MRI images through dheerajbojwani.com. We facilitate a specialist assessment of appropriate treatment options, including whether a verified referral pathway for RNS exists. Final recommendations depend on clinical assessment and lawful availability."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational, not individual medical advice. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Responsive Neurostimulation (RNS): India Assessment & Options",
+  "H1": "Responsive Neurostimulation (RNS) in India for International Patients",
+  "URL slug": "/responsive-neurostimulation-rns-in-india/",
+  "Primary keyword": "Responsive neurostimulation in India",
+  "Secondary keywords": "RNS epilepsy treatment; RNS availability India; responsive neurostimulation cost",
+  "Search intent": "Eligibility, outcomes, availability, alternatives and specialist assessment",
+  "Meta description": "Learn about RNS for drug-resistant epilepsy, evidence, implant risks, Indian availability limitations and personalised specialist assessment.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Educational page; no unverified service offer."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US FDA. NeuroPace RNS System, PMA P100026, 2013.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P100026"
+  },
+  {
+   "n": 2,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19889013/"
+  },
+  {
+   "n": 3,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE consensus, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 4,
+   "text": "NeuroPace. RNS System prescribing and safety information.",
+   "url": "https://www.neuropace.com/safety/"
+  },
+  {
+   "n": 5,
+   "text": "Responsive neurostimulation and anterior thalamic deep brain stimulation in focal drug-resistant epilepsy: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109750/"
+  },
+  {
+   "n": 6,
+   "text": "ClinicalTrials.gov. RNS System NAUTILUS Study, NCT05147571.",
+   "url": "https://clinicaltrials.gov/study/NCT05147571"
+  },
+  {
+   "n": 7,
+   "text": "NeuroPace. Regulatory pipeline update, 12 November 2026.",
+   "url": "https://investors.neuropace.com/news/news-details/2026/NeuroPace-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Revised-Full-Year-Guidance/default.aspx"
+  },
+  {
+   "n": 8,
+   "text": "Samanta D et al. Responsive neurostimulation in pediatric drug-resistant epilepsy: systematic review and meta-analysis. Seizure, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42462375/"
+  },
+  {
+   "n": 9,
+   "text": "NeuroPace. RNS System patient information and availability.",
+   "url": "https://www.neuropace.com/patients/neuropace-rns-system/"
+  },
+  {
+   "n": 10,
+   "text": "Heck CN et al. Two-year seizure reduction: final results of the RNS System pivotal trial. Epilepsia, 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24621228/"
+  },
+  {
+   "n": 11,
+   "text": "Nair DR et al. Nine-year prospective efficacy and safety of brain-responsive neurostimulation. Neurology, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32690786/"
+  },
+  {
+   "n": 12,
+   "text": "Amrita Hospital Kochi. Advanced Centre for Epilepsy: clinical services.",
+   "url": "https://www.amritahospitals.org/kochi/department/centres-of-excellences/neurosciences/amrita-advanced-centre-epilepsy"
+  }
+ ]
+}

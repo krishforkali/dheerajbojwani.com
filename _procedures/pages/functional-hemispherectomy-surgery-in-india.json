@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Functional Hemispherectomy",
+ "fact_pills": [
+  "One-sided epilepsy",
+  "Seizure freedom",
+  "Removal + isolation",
+  "General",
+  "Several hours",
+  "Often about one week",
+  "Intensive monitoring",
+  "Weeks to months+",
+  "Several weeks+",
+  "Epilepsy + rehab team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain during functional hemispherectomy"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of divided connections inside the diseased half of the brain",
+   "caption": "Surgical view: connections of the diseased half are divided."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with seizures from one half",
+   "caption": "Before surgery: seizures start from one half of the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the diseased half disconnected",
+   "caption": "After surgery: the diseased half is disconnected from the healthy half."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed brain during surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of brain connections being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Side and area confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Affected half reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Connections divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Surgical site closed."
+  }
+ ]
+}

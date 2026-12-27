@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Brain Abscess Drainage",
+ "fact_pills": [
+  "Control infection",
+  "Guided aspiration",
+  "Usually general",
+  "One to several hours",
+  "Days to weeks+",
+  "Often six–eight weeks",
+  "Weeks to months",
+  "No fixed duration",
+  "Brain + infection team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a guided needle draining a brain abscess"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a cannula draining pus from a brain abscess",
+   "caption": "Surgical view: a thin tube drains the pus from the abscess."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with an abscess and swelling",
+   "caption": "Before surgery: the abscess swells and presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a collapsed abscess",
+   "caption": "After surgery: the abscess is drained and swelling falls."
+  },
+  "step-1": {
+   "alt": "Illustration of image guidance used on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of pus being drawn out with a syringe"
+  },
+  "step-4": {
+   "alt": "Illustration of the small wound being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Safe route planned on images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Pus removed for testing."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small wound closed."
+  }
+ ]
+}

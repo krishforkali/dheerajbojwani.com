@@ -1,0 +1,802 @@
+{
+ "source": "Neuro_203_Intracerebral_Cell_Transplantation_for_Traumatic_Brain_Injury_AKUUGO.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 203",
+ "title": "Intracerebral Cell Transplantation for Traumatic Brain Injury (AKUUGO): International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intracerebral cell transplantation for traumatic brain injury",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A traumatic brain injury (TBI) can leave persistent weakness of an arm or leg, difficulty walking and dependence on assistance long after the original accident. For people whose motor recovery has plateaued, research into cell-based interventions seeks to improve remaining neurological function rather than simply compensate for disability."
+    },
+    {
+     "t": "p",
+     "x": "AKUUGO (vandefitemcel, formerly SB623) is a specific processed donor bone marrow-derived cell product implanted into brain tissue through stereotactic neurosurgery. Japan granted conditional, time-limited approval on 31 July 2024 for chronic motor paralysis following TBI [1,2]. This is a narrowly defined application, not a cure for brain injury."
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, we could not verify Indian marketing authorisation or routine availability of AKUUGO. This guide explains the research, regulatory conditions and established care pathways. It does not offer unapproved transplantation or suggest travelling for an experimental procedure."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "AKUUGO: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Product",
+       "AKUUGO (vandefitemcel); development code SB623"
+      ],
+      [
+       "Cell origin",
+       "Modified allogeneic bone marrow-derived mesenchymal stromal cells"
+      ],
+      [
+       "Treatment objective",
+       "Improvement of persistent motor paresis attributable to TBI"
+      ],
+      [
+       "Approach",
+       "Stereotactic intracerebral implantation near injured tissue"
+      ],
+      [
+       "Anaesthesia",
+       "Determined by the specialist team and authorised protocol"
+      ],
+      [
+       "Operating time and hospital stay",
+       "Individualised; no validated universal estimates"
+      ],
+      [
+       "Recovery",
+       "Neurosurgical recovery followed by prolonged motor assessment and rehabilitation"
+      ],
+      [
+       "Japan",
+       "Conditional seven-year approval; post-marketing monitoring required"
+      ],
+      [
+       "India",
+       "Product-specific authorisation and availability unverified"
+      ],
+      [
+       "International stay",
+       "No standard AKUUGO package; follow-up and travel clearance must be arranged individually"
+      ],
+      [
+       "Specialist team",
+       "Functional neurosurgery, neurorehabilitation, neurology and cell-product specialists"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding traumatic brain injury and the biological rationale",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Head trauma can damage the brain's cortex, deep white matter and connecting fibres. The motor cortex initiates voluntary movement, while descending pathways transmit instructions to the muscles. Damage may cause hemiparesis (weakness on one side), reduced coordination and altered muscle tone. Diffuse axonal injury can disrupt widespread networks even when a single lesion does not explain the full disability."
+    },
+    {
+     "t": "p",
+     "x": "During the months following TBI, recovery can involve resolution of swelling, relearning and adaptation of surviving circuits. Chronic deficits may reflect permanent tissue loss, altered connections or secondary musculoskeletal problems. Spasticity, contractures and pain can further restrict use of a limb."
+    },
+    {
+     "t": "p",
+     "x": "SB623 cells originate from adult donor marrow and are modified during manufacturing. They are not transplanted mature motor neurons. Proposed mechanisms include release of signalling molecules that support surviving tissue and neural plasticity. These biological hypotheses do not establish reconstruction of destroyed brain tissue in humans [1,8]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and symptoms relevant to AKUUGO",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Relevance to cell transplantation"
+     ],
+     "rows": [
+      [
+       "Stable weakness after focal TBI",
+       "Target population for evaluation under Japanese authorised use"
+      ],
+      [
+       "Chronic difficulty grasping or releasing objects",
+       "Motor impairment may be measured alongside practical hand function"
+      ],
+      [
+       "Persistent lower-limb paresis",
+       "Walking ability and balance require separate assessment"
+      ],
+      [
+       "Predominantly cognitive or behavioural difficulties",
+       "No established AKUUGO indication for these symptoms"
+      ],
+      [
+       "Spasticity and fixed joint contracture",
+       "Require dedicated management; cell implantation is not a contracture release"
+      ],
+      [
+       "Acute brain injury, haemorrhage or swelling",
+       "Emergency treatment; not the approved chronic indication"
+      ],
+      [
+       "Paralysis from stroke or spinal cord injury",
+       "Different disease mechanisms; do not extrapolate the Japanese TBI approval"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who may be an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Specialists evaluate stable motor impairment, imaging findings, previous rehabilitation and the risks of intracranial surgery. The Japanese regulatory assessment describes moderate to severe motor deficits persisting at least six months and a Glasgow Outcome Scale-Extended (GOS-E) score of 3–6 [1]. Actual selection requires the current local prescribing instructions and individual evaluation."
+    },
+    {
+     "t": "p",
+     "x": "STEMTRA enrolled adults aged 18–75, at least one year after injury, with motor deficits linked to a focal lesion visible on imaging [5,6]. These research criteria should not be treated as automatic eligibility for commercial administration or as proof of effectiveness in children, older adults or patients with predominantly diffuse injury."
+    },
+    {
+     "t": "p",
+     "x": "Uncontrolled seizures, infection, bleeding risks, severe medical instability, unsuitable anatomy and inability to undergo necessary follow-up may affect suitability. An inability to participate in rehabilitation requires practical assessment, not an assumption that transplantation will overcome it. Decision-making capacity, supported consent and caregiver involvement deserve particular attention after brain injury."
+    },
+    {
+     "t": "p",
+     "x": "Sudden new weakness, deteriorating consciousness, severe headache or prolonged seizures require immediate local emergency assessment. Do not wait for overseas consultation."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and established alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A rehabilitation physician can identify treatable contributors to limited movement even years after injury. A personalised plan may improve mobility, comfort and independence without intracranial intervention. Treatment priorities should reflect the person's meaningful goals and ability to practise safely."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Established option",
+      "Purpose and considerations"
+     ],
+     "rows": [
+      [
+       "Physiotherapy",
+       "Task-oriented training, balance, endurance and gait practice"
+      ],
+      [
+       "Occupational therapy",
+       "Hand use, dressing, transfers, adaptive devices and home modifications"
+      ],
+      [
+       "Spasticity treatment",
+       "Targeted stretching, orthoses, medication or selected injections under specialist care [10]"
+      ],
+      [
+       "Orthopaedic assessment",
+       "Evaluate fixed shortening, painful joints and deformity"
+      ],
+      [
+       "Speech and cognitive rehabilitation",
+       "Address communication, attention, memory and daily organisation"
+      ],
+      [
+       "Neurosurgical evaluation",
+       "Investigate treatable hydrocephalus or skull reconstruction needs when relevant"
+      ],
+      [
+       "Assistive technology",
+       "Wheelchairs, walking aids and environmental adaptations to improve safety"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A change in motor examination does not automatically remove the need for assistive devices or caregiver support. Continue existing treatment while exploring evidence for cell products."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before transplantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Assessment must distinguish weakness caused by the brain lesion from peripheral nerve injury, joint disease or medication effects."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and functional examination",
+       "Strength, sensation, tone, coordination and voluntary movement"
+      ],
+      [
+       "Brain MRI and previous CT",
+       "Identify injury pattern, cavities, scarring and relevant anatomy"
+      ],
+      [
+       "Fugl-Meyer Motor Scale (FMMS)",
+       "Baseline standardised motor impairment measurement"
+      ],
+      [
+       "Gait, hand function and daily activity tests",
+       "Establish practical abilities separately from impairment scores"
+      ],
+      [
+       "Neuropsychology and communication assessment",
+       "Consent, learning capacity and rehabilitation needs"
+      ],
+      [
+       "Seizure history and EEG when indicated",
+       "Evaluate epilepsy and perioperative risk"
+      ],
+      [
+       "Blood tests and anaesthesia review",
+       "Assess coagulation, infection and systemic fitness"
+      ],
+      [
+       "Previous surgical records",
+       "Review cranioplasty, hardware and prior complications"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Families should provide original scans, injury dates and documented progress rather than only a brief diagnosis. Medication changes, especially anticoagulant and antiseizure therapy, require instructions from the treating clinicians."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intracerebral cell implantation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The procedure involves delivery of a regulated living cell preparation into selected brain tissue. It is not an intravenous stem cell infusion, and it cannot be performed safely in an ordinary outpatient injection clinic."
+    },
+    {
+     "t": "h3",
+     "x": "Preoperative planning"
+    },
+    {
+     "t": "p",
+     "x": "The specialist reviews imaging and neurological findings to determine whether a safe, appropriate target exists. The cell-product team confirms identity, quality release, transport conditions and traceability. Consent addresses the specific product, expected benefit, alternatives and uncertainties."
+    },
+    {
+     "t": "h3",
+     "x": "Stereotactic implantation"
+    },
+    {
+     "t": "p",
+     "x": "Image guidance supports controlled access through a small skull opening. A dedicated delivery system places the preparation in brain tissue associated with the injury according to authorised instructions. The surgical team protects nearby structures and monitors the patient's condition."
+    },
+    {
+     "t": "h3",
+     "x": "Observation and follow-up"
+    },
+    {
+     "t": "p",
+     "x": "After closure, the team checks neurological status, wound condition and imaging as indicated. Serial clinical assessment and rehabilitation measure recovery. Post-marketing surveillance is particularly important because the existing trials cannot exclude uncommon or delayed adverse effects [1]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of cell interventions and important distinctions",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "What patients should understand"
+     ],
+     "rows": [
+      [
+       "AKUUGO (SB623)",
+       "Defined donor-derived product and stereotactic procedure with conditional approval in Japan"
+      ],
+      [
+       "Autologous marrow cell infusions",
+       "Different composition, processing and route; not interchangeable with vandefitemcel"
+      ],
+      [
+       "Neural progenitor transplantation",
+       "Distinct research strategies using cells with neural differentiation potential"
+      ],
+      [
+       "Intrathecal or intravenous mesenchymal cells",
+       "Different biological exposure and evidence; no inference of equivalence"
+      ],
+      [
+       "Exosomes or cell-derived secretions",
+       "Emerging research approaches, not established substitutes for the authorised product"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The label 'stem cell treatment' describes a broad family of interventions. Source, processing, potency testing, route, target disease and clinical oversight all affect the evidence and safety. A clinic's claim to use a similar cell type does not demonstrate that its treatment matches the studied product."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies, recent developments and regulatory status",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Japan's approval was conditional and limited to seven years. Initial shipment restrictions addressed manufacturing comparability. A partial-change approval on 8 December 2025 revised these restrictions; the authorised indication and continued assessment remain important [1–3]."
+    },
+    {
+     "t": "p",
+     "x": "In November 2026, the manufacturer reported a second post-marketing administration on 27 October, following the first on 2 October 2026 [4]. These announcements demonstrate early clinical use in Japan, not independently verified long-term functional benefit."
+    },
+    {
+     "t": "p",
+     "x": "A 2025 exploratory analysis investigated implantation location in a small subgroup of STEMTRA participants. Results suggested that lesion anatomy may influence response, but require confirmation [7]. A 2026 review discusses several cell-based research approaches and outstanding translational questions [8]. Neither establishes an optimal individual transplantation strategy."
+    },
+    {
+     "t": "p",
+     "x": "No product-specific Indian approval was identified in the public information reviewed [9,11]. Japan's authorisation does not confer permission elsewhere. Trial registration or hospital accreditation alone does not establish marketing approval."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex injuries, previous surgery and ongoing disability",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many survivors have multiple injury sites, epilepsy, cognitive difficulties or prior decompressive craniectomy. Previous skull reconstruction may require imaging review, and an unreconstructed skull defect may prevent suitable stereotactic surgery."
+    },
+    {
+     "t": "p",
+     "x": "Where contracture or severe spasticity is the principal obstacle to limb use, improving a neurological score might have little practical effect unless those problems are addressed. Patients with mixed central and peripheral injury may require additional investigations to clarify which deficit is potentially modifiable."
+    },
+    {
+     "t": "p",
+     "x": "There is no established repeat-implantation pathway for a poor response. A second operation introduces further risk, and the available controlled evidence does not support promising cumulative improvement from repeated treatment. Worsening symptoms need diagnosis rather than an automatic recommendation for more cells."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "International clinical outcomes and evidence limitations",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The phase II STEMTRA study was a randomised, blinded, sham-controlled trial. Of 63 randomised participants, 61 underwent surgery and were analysed (46 treated and 15 controls). The primary endpoint was the motor score at 24 weeks [5,6]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "STEMTRA, 2021 [5]",
+       "Adjusted mean motor-score improvement: 8.3 points with SB623 versus 2.3 with control; difference 6.0 points (95% CI 0.3–11.8; p=0.040)."
+      ],
+      [
+       "Follow-up analysis, 2024 [6]",
+       "Motor gains persisted through 48 weeks. Functional and daily activity differences at 48 weeks did not reach statistical significance."
+      ],
+      [
+       "Targeting analysis, 2025 [7]",
+       "Small retrospective subgroup suggested potential location-dependent responses; exploratory rather than confirmatory."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The FMMS assesses motor impairment, not whether a person can independently cook, walk outdoors or return to employment. The wide confidence interval, small control group and restricted eligibility limit prediction for an individual. Later analyses concern the same trial, not separate confirmations. Larger controlled and post-marketing data are needed to clarify durability, clinically meaningful independence and uncommon harms. No universal success percentage is justified."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intracerebral cell transplantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, regulated product quality, careful surgical planning and postoperative observation are essential. Temporary scalp discomfort, headache or fatigue may accompany recovery. Changes in neurological function should be assessed promptly rather than attributed automatically to treatment."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include intracranial bleeding, infection, seizures, brain swelling, new neurological deficits, anaesthesia-related problems and, in severe cases, permanent disability or death. Donor-derived cells introduce additional concerns about immune responses, contamination and unexpected biological effects, including uncertain long-term growth behaviour."
+    },
+    {
+     "t": "p",
+     "x": "In STEMTRA, adverse events were reported in all 46 treated participants and 14 of 15 controls; no deaths occurred during the reported trial [5,6]. The sample was too small to establish the frequency of rare events. Patients should discuss surveillance, emergency arrangements and responsibilities for reporting adverse events. Any new neurological deterioration needs urgent assessment. Approval under a time-limited framework does not mean all safety questions are resolved."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical care objectives, not a guaranteed AKUUGO timetable"
+     ],
+     "rows": [
+      [
+       "Immediately after surgery",
+       "Neurological observation, pain management and early complication assessment"
+      ],
+      [
+       "Initial inpatient and outpatient period",
+       "Wound review, safe transfers and return to supervised movement as cleared"
+      ],
+      [
+       "Following weeks",
+       "Re-establish personalised rehabilitation and assess fatigue, tone and mobility"
+      ],
+      [
+       "Around six months",
+       "Structured reassessment of motor impairment and meaningful functional goals"
+      ],
+      [
+       "Around one year and beyond",
+       "Continued clinical monitoring, rehabilitation and any required product surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A rehabilitation team should adapt exercises to attention, endurance and falls risk. Families may benefit from training in safe transfers, positioning and use of equipment. Do not judge response solely from early postoperative changes or stop therapy because gains appear slow."
+    },
+    {
+     "t": "p",
+     "x": "Emergency warning signs include new weakness, severe or worsening headache, repeated vomiting, confusion, seizure or declining alertness. Fever and wound redness or leakage require prompt assessment. Seek local emergency care for acute neurological change, chest pain or breathlessness."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for established chronic TBI care?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary assessment rather than an unverified implant offer"
+    },
+    {
+     "t": "p",
+     "x": "International patients with longstanding brain injury may seek a second opinion from neurology, neurosurgery and physical medicine specialists in India. This may identify treatable issues, such as epilepsy, painful spasticity or an unresolved structural complication. Appropriate specialist assessment may reveal that another intervention is more relevant than cell transplantation."
+    },
+    {
+     "t": "h3",
+     "x": "Rehabilitation matched to functional goals"
+    },
+    {
+     "t": "p",
+     "x": "A programme should address strength, walking, hand function, communication, cognition and safe participation in daily life. For patients with multiple disabilities, coordination across disciplines is particularly important. Before choosing a centre, confirm staff experience, therapy intensity, accessible accommodation and the family's ability to continue the plan after discharge."
+    },
+    {
+     "t": "h3",
+     "x": "Comparing quality, accessibility and costs"
+    },
+    {
+     "t": "p",
+     "x": "Written quotations can help compare assessment, rehabilitation, assistive equipment and necessary medical interventions. Potential affordability should be evaluated alongside travel expenses, caregiver time and continuity of care. Accreditation is one quality indicator, not evidence that a centre is authorised to deliver AKUUGO or that a treatment is effective."
+    },
+    {
+     "t": "h3",
+     "x": "Research and regulatory safeguards"
+    },
+    {
+     "t": "p",
+     "x": "India has a framework for stem cell research and clinical oversight [11]. Patients considering any research participation should independently verify the product, permissions, ethics review, trial status and eligibility. Do not make travel bookings on the basis of an advertised stem cell package or testimonial. We recommend continuing appropriate care locally while obtaining a specialist opinion."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified AKUUGO treatment quotation in India. A price for a generic stem cell procedure would not be a reliable estimate for this product. Request written itemisation for established services actually recommended by qualified clinicians."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential cost category",
+      "Clarify in writing"
+     ],
+     "rows": [
+      [
+       "Specialist assessment",
+       "Neurological, surgical and rehabilitation consultations"
+      ],
+      [
+       "Diagnostic tests",
+       "Imaging, functional testing and additional evaluations"
+      ],
+      [
+       "Established rehabilitation",
+       "Therapy sessions, nursing support and mobility devices"
+      ],
+      [
+       "Indicated surgery",
+       "Separate procedure, anaesthesia, inpatient and complication costs"
+      ],
+      [
+       "Travel and follow-up",
+       "Attendant, accessible transport, accommodation and ongoing local care"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For a legitimately authorised study, obtain the participant information sheet explaining study-funded items, routine care expenses and injury-related provisions. Payment does not establish legitimacy or guarantee access. No experimental package price is offered here."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the appropriate specialist and facility",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek experience with chronic brain injury, stereotactic surgery when relevant, neurorehabilitation and the management of neurological complications. Ask who will measure functional outcomes, how goals will be agreed and what support is available if complications occur."
+    },
+    {
+     "t": "p",
+     "x": "For a cell intervention, request product-specific regulatory documentation, institutional permission, quality and traceability procedures and emergency capabilities. Confirm who provides ongoing surveillance. Avoid centres that claim to treat many unrelated neurological disorders using the same cells, guarantee restored movement or pressure families into advance payment."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your chronic TBI care journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share original brain imaging, the injury and surgical history, medication list, seizure history, rehabilitation reports and current functional abilities. Obtain medical clearance, especially where seizures, swallowing impairment or limited mobility complicate flying."
+    },
+    {
+     "t": "p",
+     "x": "Arrange an accessible room, wheelchair assistance, safe transfers and an attendant if needed. Confirm the treatment plan after clinical examination. Discuss whether local rehabilitation could achieve similar goals without international travel."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain an updated neurological assessment, medication instructions, rehabilitation plan and emergency contact arrangements. Ask the treating team about flight fitness, thrombosis precautions and the timing of follow-up. Identify a clinician in your home country who can maintain continuity."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning chronic TBI care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with chronic neurological disability after traumatic brain injury places heavy emotional and practical demands on families, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your injury records, MRI and CT scans, treatment history and rehabilitation assessments for specialist review. We help clarify the cause of continuing disability, evaluate established care and understand what emerging research can and cannot show, never offering unverified AKUUGO implantation in India or promising improvement from cellular therapy, while providing hospital comparisons, personalised written quotations and realistic stay estimates for clinically appropriate Indian care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission and discharge coordination, plus physiotherapy, occupational therapy and mobility support recommended by your medical team. A dedicated contact eases hospital communication so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up appointments, medical records, home-rehabilitation planning and safe departure preparations. Clinical decisions and travel clearance always rest with your doctors, and we endeavour to keep your local clinicians connected with Indian specialists afterwards. Have reports ready? Send us your query today, and let us guide every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about AKUUGO",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is AKUUGO a stem cell cure for traumatic brain injury?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is a particular processed cell product with limited evidence for improving chronic motor impairment, not curing all TBI consequences."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it approved in India?"
+    },
+    {
+     "t": "p",
+     "x": "Indian authorisation and routine availability could not be independently verified. Japanese approval is jurisdiction-specific."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does it use my own cells?"
+    },
+    {
+     "t": "p",
+     "x": "No. Vandefitemcel is derived from donor bone marrow cells processed under defined manufacturing conditions."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can it restore normal walking?"
+    },
+    {
+     "t": "p",
+     "x": "Individual recovery is uncertain. Controlled evidence has not established reliable restoration of independent walking."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can it improve memory or speech?"
+    },
+    {
+     "t": "p",
+     "x": "These are not established indications. Cognitive and communication difficulties require specialist assessment and rehabilitation."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can newly injured patients receive it?"
+    },
+    {
+     "t": "p",
+     "x": "The Japanese indication concerns chronic motor paresis. Acute brain injury requires immediate local medical care."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is an infusion of marrow cells the same treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. The product, manufacturing process, route and clinical evidence differ."
+    },
+    {
+     "t": "h3",
+     "x": "8. How long does improvement take?"
+    },
+    {
+     "t": "p",
+     "x": "The trial assessed motor function at 24 weeks, with follow-up at 48 weeks. Individual recovery cannot be scheduled precisely."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I still need rehabilitation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Continued individualised rehabilitation is important for function, mobility and safety."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is repeat transplantation possible?"
+    },
+    {
+     "t": "p",
+     "x": "Evidence does not establish routine repeat treatment or greater benefit with additional doses."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I join the original STEMTRA trial?"
+    },
+    {
+     "t": "p",
+     "x": "The study is completed. New studies would require separate verification of status and eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion without travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Records and scans can support preliminary specialist review; final recommendations may require in-person assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for chronic traumatic brain injury",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your imaging, discharge summaries, functional assessments and rehabilitation history with us for coordination of a qualified specialist opinion. We can help clarify established options and appropriate next steps. This educational guide does not replace individual medical advice or advertise unapproved transplantation. Clinical and regulatory review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "AKUUGO for Chronic Traumatic Brain Injury: Evidence & India Status",
+  "H1": "Intracerebral Cell Transplantation for Traumatic Brain Injury (AKUUGO): International Patient Guide",
+  "URL slug": "/neurosurgery/akuugo-traumatic-brain-injury-cell-therapy-india-st atus/",
+  "Primary keyword": "AKUUGO traumatic brain injury",
+  "Secondary keywords": "SB623 cell transplantation; vandefitemcel; chronic TBI cell therapy India status",
+  "Search intent": "Emerging treatment evidence, approval status and established alternatives",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no Offer schema",
+  "Meta description": "Explore AKUUGO for chronic traumatic brain injury, Japan's conditional approval, clinical trial findings, risks and unverified availability in India."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "PMDA. Akuugo (vandefitemcel) review and deliberation report, 2024.",
+   "url": "https://www.pmda.go.jp/files/000275128.pdf"
+  },
+  {
+   "n": 2,
+   "text": "MHLW. Regenerative medicine products: approval summary, AKUUGO.",
+   "url": "https://www.mhlw.go.jp/content/11121000/6-3.sannkou.pdf#page=58"
+  },
+  {
+   "n": 3,
+   "text": "MHLW. Partial-change approval notice, 9 December 2025.",
+   "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9606&dataType=1&pageNo=1"
+  },
+  {
+   "n": 4,
+   "text": "SanBio. Second post-marketing administration announcement, November 2026.",
+   "url": "https://www.sanbio.com/pdf/news/news_20261116_en.pdf"
+  },
+  {
+   "n": 5,
+   "text": "Kawabori et al. Cell Therapy for Chronic TBI: Interim Analysis of the Randomized Controlled STEMTRA Trial. Neurology, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33397772/"
+  },
+  {
+   "n": 6,
+   "text": "Okonkwo et al. Mesenchymal Stromal Cell Implants for Chronic Motor Deficits After Traumatic Brain Injury. Neurology, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39231380/"
+  },
+  {
+   "n": 7,
+   "text": "Kawabori et al. Relationship Between Location of Cell Transplantation and Recovery. Neurotrauma Reports, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39990703/"
+  },
+  {
+   "n": 8,
+   "text": "Stem Cell Therapy for Traumatic Brain Injury: Translational Mechanisms, Biomarkers, and Clinical Trials. Stem Cell Reviews and Reports, 2026.",
+   "url": "https://link.springer.com/article/10.1007/s12015-026-11175-9"
+  },
+  {
+   "n": 9,
+   "text": "CDSCO. Approved new drugs directory (not exhaustive proof of absence).",
+   "url": "https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs"
+  },
+  {
+   "n": 10,
+   "text": "MSKTC. Spasticity After Traumatic Brain Injury.",
+   "url": "https://msktc.org/tbi/factsheets/spasticity"
+  },
+  {
+   "n": 11,
+   "text": "ICMR and DBT. National Guidelines for Stem Cell Research, 2017.",
+   "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Guidelines_for_stem_cell_research_2017.pdf"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Recurrent Brain Tumour Surgery",
+ "fact_pills": [
+  "Diagnosis + control",
+  "Symptoms or regrowth",
+  "Repeat craniotomy",
+  "Usually general",
+  "Often several hours",
+  "Several days",
+  "Early MRI or CT",
+  "Weeks to months",
+  "Several weeks+",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of recurrent brain tumour surgery: a reopened skull shows the brain and the area of repeat removal"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a repeat craniotomy showing scarred dura, the previous cavity and recurrent tumour at its edge",
+   "caption": "Surgical view: recurrent tumour at the edge of the previous cavity."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with recurrent tumour beside a previous surgical cavity and surrounding swelling",
+   "caption": "Before surgery: tumour has returned beside the previous cavity."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after repeat surgery showing the new cavity, repaired dura and replaced bone flap",
+   "caption": "After surgery: the repeat cavity, repaired dura and replaced bone flap."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned incision marked along a previous scar on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of scar tissue being separated during repeat surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of recurrent tumour being removed from the edge of the previous cavity"
+  },
+  "step-4": {
+   "alt": "Illustration of the dura stitched and the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Incision planned around the earlier wound."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Careful access through scar tissue."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Accessible recurrent tumour removed."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Dura and skull reconstructed."
+  }
+ ]
+}

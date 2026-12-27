@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Reoperation for Recurrent Glioblastoma",
+ "fact_pills": [
+  "Grade 4 recurrence",
+  "Removal or diagnosis",
+  "Repeat craniotomy",
+  "General or awake",
+  "Often several hours",
+  "Several days",
+  "When status permits",
+  "Several weeks+",
+  "Several weeks+",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of recurrent glioblastoma surgery through a reopened skull opening"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a repeat craniotomy showing the old cavity beside recurrent tumour",
+   "caption": "Surgical view: recurrent tumour beside the old cavity."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with recurrent tumour beside an old surgical cavity and new swelling",
+   "caption": "Before surgery: tumour has returned beside the old cavity."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after repeat surgery showing an enlarged cavity below the bone flap and plates",
+   "caption": "After surgery: an enlarged cavity below the replaced bone flap."
+  },
+  "step-1": {
+   "alt": "Illustration of a healed scar on a shaved head being reviewed for repeat surgery"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments reopening an earlier bone flap"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing recurrent tumour beside the old cavity"
+  },
+  "step-4": {
+   "alt": "Illustration of the dura stitched and the bone flap fixed with plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Earlier incision reviewed for planning."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Earlier bone flap carefully reopened."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Recurrent tumour removed within safe limits."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Wound closed and bone flap fixed."
+  }
+ ]
+}

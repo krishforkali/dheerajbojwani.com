@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Selective Peripheral Denervation",
+ "fact_pills": [
+  "Cervical dystonia",
+  "Neck nerve surgery",
+  "Calm certain muscles",
+  "Usually general",
+  "Often several hours",
+  "Plan several days",
+  "Several weeks",
+  "Allow several weeks",
+  "Not routine",
+  "Movement + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of surgery on the small nerves at the side of the neck"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of neck nerves with selected small branches divided",
+   "caption": "Surgical view: selected small nerve branches are divided."
+  },
+  "before": {
+   "alt": "Illustrated back view of the neck with an overactive muscle and nerve",
+   "caption": "Before surgery: overactive nerves tighten the neck muscles."
+  },
+  "after": {
+   "alt": "Illustrated back view of the neck with relaxed muscles and a balanced head",
+   "caption": "After surgery: the treated muscles are calmer."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut being marked on the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of small neck nerves being tested"
+  },
+  "step-3": {
+   "alt": "Illustration of selected nerve branches being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of the neck wound being closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery plan marked on the neck."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerve branches identified."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Selected branches divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed."
+  }
+ ]
+}

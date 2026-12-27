@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Normal Pressure Hydrocephalus Surgery",
+ "fact_pills": [
+  "Symptomatic NPH",
+  "Older adults",
+  "VP shunt",
+  "LP or VA shunt",
+  "Usually general",
+  "Variable",
+  "Often several days",
+  "Walking with help",
+  "Weeks and months",
+  "Allow several weeks",
+  "Brain + rehab team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a shunt draining the enlarged fluid spaces of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of a ventricular catheter and programmable valve behind the ear",
+   "caption": "Surgical view: an adjustable valve controls the fluid drainage."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with enlarged ventricles and stretched fibres",
+   "caption": "Before surgery: large ventricles stretch the leg fibres."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a shunt and relieved ventricles",
+   "caption": "After surgery: the shunt drains fluid and relieves the fibres."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient check before surgery with a checklist"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter being placed through a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of a valve being placed behind the ear"
+  },
+  "step-4": {
+   "alt": "Illustration of a valve being adjusted with an external tool"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient assessed and marked."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Catheter placed in the ventricle."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Valve connected to the tubing."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Valve setting adjusted outside."
+  }
+ ]
+}

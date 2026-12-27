@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Carpal Tunnel Release",
+ "fact_pills": [
+  "Pressed wrist nerve",
+  "Relieve pressure",
+  "Open or endoscopic",
+  "Often local",
+  "Often under an hour",
+  "Usually day surgery",
+  "Gentle finger movement",
+  "Weeks to months",
+  "Time for wound review",
+  "Hand or nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of carpal tunnel release in the palm"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the median nerve after the wrist ligament is divided",
+   "caption": "Surgical view: the ligament is divided and the nerve is freed."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the wrist with a pinched median nerve",
+   "caption": "Before surgery: a tight ligament presses the median nerve."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the wrist with a divided ligament and wider tunnel",
+   "caption": "After surgery: the wider tunnel gives the nerve more room."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the palm"
+  },
+  "step-2": {
+   "alt": "Illustration of the wrist ligament seen in surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of the wrist ligament being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of stitches in the palm"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Affected hand confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tight ligament reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ligament divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed and protected."
+  }
+ ]
+}

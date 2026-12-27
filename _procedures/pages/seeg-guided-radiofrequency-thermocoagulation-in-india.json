@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "SEEG-Guided Radiofrequency Thermocoagulation",
+ "fact_pills": [
+  "SEEG-guided RFTC",
+  "Resistant epilepsy",
+  "Existing electrodes",
+  "Fewer seizures",
+  "General for electrodes",
+  "Depends on targets",
+  "Days to two weeks+",
+  "Temporary electrodes",
+  "Variable",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with depth electrodes and one heated target"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode making a small heat lesion in the seizure focus",
+   "caption": "Surgical view: selected contacts make a small heat lesion."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with recording electrodes and a mapped seizure spot",
+   "caption": "Before treatment: electrodes show where the seizures start."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a small treated lesion and no electrodes",
+   "caption": "After treatment: a small lesion remains and the electrodes are out."
+  },
+  "step-1": {
+   "alt": "Illustration of brain activity on a monitor"
+  },
+  "step-2": {
+   "alt": "Illustration of a cable being joined to an electrode"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode heating a small area"
+  },
+  "step-4": {
+   "alt": "Illustration of small dressings placed on the scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Seizure activity recorded."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Electrode connected for treatment."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Heat applied through the contacts."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Electrodes out and sites covered."
+  }
+ ]
+}

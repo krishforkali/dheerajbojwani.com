@@ -1,0 +1,867 @@
+{
+ "source": "Neuro_017_Laser_Interstitial_Thermal_Therapy_for_Brain_Tumours_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 017",
+ "title": "Laser Interstitial Thermal Therapy (LITT) for Brain Tumours in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of laser interstitial thermal therapy for brain tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Deep or recurrent brain tumours may cause seizures, weakness, speech changes or headaches. When conventional surgery threatens important neurological pathways, alternative approaches deserve evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Laser interstitial thermal therapy (LITT) is a minimally invasive neurosurgical procedure that destroys selected abnormal tissue using controlled laser-generated heat. A specialist introduces a slender applicator through a small opening in the skull and monitors treatment using magnetic resonance imaging (MRI). Unlike open removal, the treated tissue remains inside the brain and changes over time as it heals."
+    },
+    {
+     "t": "p",
+     "x": "LITT does not universally replace craniotomy, radiotherapy or cancer medication. We facilitate specialist opinions about ablation and alternatives."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "LITT for brain tumours: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Laser interstitial thermal therapy (MRI-guided laser ablation)"
+      ],
+      [
+       "Principal objective",
+       "Local thermal destruction of selected intracranial lesions"
+      ],
+      [
+       "Common applications",
+       "Selected gliomas, recurrent metastases and symptomatic radiation necrosis"
+      ],
+      [
+       "Approach",
+       "Image-guided placement through a small cranial opening"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia"
+      ],
+      [
+       "Procedure duration",
+       "Often several hours, including imaging and preparation"
+      ],
+      [
+       "Hospitalisation",
+       "Often one to three days; longer if clinically necessary"
+      ],
+      [
+       "Initial recovery",
+       "Days to several weeks, depending on neurological condition"
+      ],
+      [
+       "Planning stay in India",
+       "Allow sufficient time for pathology, observation and clearance; often several weeks"
+      ],
+      [
+       "Treating specialists",
+       "Stereotactic neurosurgeon, neuroanaesthetist, neuroradiologist and neuro-oncology team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates vary, especially with substantial swelling or pre-existing disability. The LAANTERN registry reported a 32.4-hour median admission [1]."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the brain lesion and thermal ablation",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumour location and neurological function"
+    },
+    {
+     "t": "p",
+     "x": "Gliomas arise within brain tissue and may infiltrate beyond the visible MRI boundary. Metastases spread from cancers elsewhere in the body and often form more clearly defined lesions. Both can produce swelling. Deep regions such as the thalamus and basal ganglia may be difficult to reach safely."
+    },
+    {
+     "t": "h3",
+     "x": "How controlled heat affects tissue"
+    },
+    {
+     "t": "p",
+     "x": "Laser energy creates a local thermal injury that destroys cells within the treated volume. MRI-based temperature maps and software estimates of thermal damage guide the surgeon, but do not define microscopic tumour margins. Blood flow, nearby fluid spaces and lesion shape may influence heat distribution. Protecting motor, language and visual pathways may require limiting the ablation."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation necrosis is not active cancer"
+    },
+    {
+     "t": "p",
+     "x": "Following radiotherapy, particularly stereotactic radiosurgery, injured brain tissue can form an enlarging lesion resembling recurrent cancer. This radiation necrosis may cause neurological symptoms and require treatment even when no viable cancer is present. Both processes can coexist. Imaging and sometimes biopsy are necessary to distinguish them [2]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with LITT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential role of laser ablation"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed unresectable glioblastoma",
+       "Selected local cytoreduction with biopsy and subsequent oncology treatment; evidence remains limited"
+      ],
+      [
+       "Recurrent glioblastoma or high-grade glioma",
+       "Focal salvage treatment when conventional resection is unsuitable"
+      ],
+      [
+       "Selected deep-seated lower-grade gliomas",
+       "Individual assessment; long-term comparative evidence is limited"
+      ],
+      [
+       "Recurrent brain metastasis after radiosurgery",
+       "Local treatment of a suitable lesion, with tissue diagnosis when needed"
+      ],
+      [
+       "Symptomatic radiation necrosis",
+       "Additional option for selected patients with persistent symptoms or steroid dependence"
+      ],
+      [
+       "Other focal intracranial lesions",
+       "Uncommon, diagnosis-dependent indications requiring specialist justification"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Diffuse infiltration, widespread metastases or large symptomatic masses may require alternative treatment. Epilepsy is a separate LITT indication."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for LITT?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The best candidates usually have a defined target that can be reached through a safe trajectory and treated without unacceptable heating of nearby structures. The team considers lesion volume, shape, neurological function, expected survival, prior treatments, MRI compatibility and the patient's priorities. Deep or previously treated lesions may be suitable when conventional resection carries excessive risk."
+    },
+    {
+     "t": "p",
+     "x": "LITT may be unsuitable when substantial immediate pressure relief is needed, when disease is extensive or when a safe trajectory or thermal boundary cannot be established. Uncontrolled bleeding disorders, incompatible implanted devices, medical instability or inability to tolerate MRI and anaesthesia require careful assessment. Severe swelling may make ablation particularly hazardous."
+    },
+    {
+     "t": "p",
+     "x": "For a newly diagnosed glioma amenable to safe resection, maximal safe removal remains an important standard [3]. Decisions for metastases should include systemic disease status and available oncological treatments [4]."
+    },
+    {
+     "t": "h3",
+     "x": "When urgent local care is necessary"
+    },
+    {
+     "t": "p",
+     "x": "A first seizure, rapidly worsening weakness, sudden speech difficulty, severe headache with vomiting, or reduced consciousness requires immediate local assessment. Do not wait for an overseas opinion or flight."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to LITT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be preferable"
+     ],
+     "rows": [
+      [
+       "Open or minimally invasive craniotomy",
+       "Accessible lesion, major mass effect or need for substantial tissue and immediate decompression"
+      ],
+      [
+       "Stereotactic biopsy alone",
+       "Diagnosis required but cytoreduction is unlikely to add sufficient benefit"
+      ],
+      [
+       "Radiotherapy or stereotactic radiosurgery",
+       "Appropriate tumour type, size and previous radiation exposure"
+      ],
+      [
+       "Systemic cancer treatment",
+       "Tumour-specific chemotherapy, targeted therapy or immunotherapy as indicated"
+      ],
+      [
+       "Corticosteroids",
+       "Temporary management of symptomatic oedema under medical supervision"
+      ],
+      [
+       "Bevacizumab",
+       "Selected symptomatic radiation necrosis resistant to corticosteroids [2]"
+      ],
+      [
+       "Observation and supportive care",
+       "Stable lesions, limited expected benefit from intervention or patient preference"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Radiation necrosis may respond to medication. The 2026 EANO consensus considers LITT an additional option [2]. Established local and systemic treatments remain central for metastases [4]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before LITT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines target, oedema, mass effect and surrounding anatomy"
+      ],
+      [
+       "Diffusion and susceptibility MRI",
+       "Assesses tissue characteristics, haemorrhage and important structural relationships"
+      ],
+      [
+       "Perfusion MRI or amino acid PET when appropriate",
+       "May help differentiate recurrence from radiation-related change"
+      ],
+      [
+       "Diffusion tractography when indicated",
+       "Estimates proximity to major white matter pathways; not a guarantee of functional safety"
+      ],
+      [
+       "Previous radiation plans and serial MRI",
+       "Clarify earlier dose distribution, progression and treatment effects"
+      ],
+      [
+       "Histology and molecular testing",
+       "Confirms diagnosis and relevant markers such as IDH and MGMT in gliomas"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Documents speech, strength, cognition, seizures and independence"
+      ],
+      [
+       "Blood tests, coagulation and anaesthetic review",
+       "Evaluates procedural fitness and bleeding risk"
+      ],
+      [
+       "MRI safety screening",
+       "Checks implants and compatibility of monitoring equipment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Enhancement alone cannot establish recurrence. Biopsy samples may miss heterogeneous areas; neuropathology needs the clinical history and molecular testing requirements. Do not independently stop steroids, antiseizure drugs or anticoagulants."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is MRI-guided laser ablation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews imaging, functional anatomy, ablation goals and biopsy requirements during consent."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and image-guided access"
+    },
+    {
+     "t": "p",
+     "x": "Under anaesthesia, image guidance supports applicator placement through a small cranial opening."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Tissue sampling when indicated"
+    },
+    {
+     "t": "p",
+     "x": "When needed, biopsy precedes thermal treatment to confirm the diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – MRI-monitored thermal treatment"
+    },
+    {
+     "t": "p",
+     "x": "The laser applicator delivers controlled energy within the lesion. MRI temperature monitoring helps the team evaluate the evolving treatment zone and avoid excessive heating near protected structures. Some targets require more than one treatment position."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Completion and postoperative observation"
+    },
+    {
+     "t": "p",
+     "x": "Imaging evaluates the treated region and possible immediate complications. The applicator is removed and the small wound closed. Neurological status, pain and swelling are monitored; additional care is arranged if needed."
+    },
+    {
+     "t": "p",
+     "x": "Treatment requires trained specialists and an appropriately equipped MRI environment [5]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of LITT and associated techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or treatment design",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Single-trajectory ablation",
+       "May suit a compact target that can be adequately covered"
+      ],
+      [
+       "Multiple-trajectory ablation",
+       "May address selected irregular lesions; increased complexity and access risks"
+      ],
+      [
+       "Biopsy with same-session ablation",
+       "Obtains tissue before heat treatment; suitability must be established beforehand"
+      ],
+      [
+       "Salvage ablation",
+       "Targets focal recurrence or radiation injury after earlier therapy"
+      ],
+      [
+       "Combined or staged treatment",
+       "Selected patients may need resection, laser ablation or other modalities in a coordinated plan"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Commercial platforms include NeuroBlate and Visualase. Device designs differ in energy delivery, cooling, positioning and temperature-monitoring software. Selection depends on indication, MRI compatibility, lesion characteristics and expertise. No permanent laser implant is ordinarily needed."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments in LITT",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Image guidance and device regulation"
+    },
+    {
+     "t": "p",
+     "x": "Navigation and MRI thermometry combine anatomical and temperature information. Thermal damage estimates can be affected by artefacts and heat transfer near vessels or fluid spaces."
+    },
+    {
+     "t": "p",
+     "x": "In the United States, the FDA has cleared specific NeuroBlate and Visualase systems through its 510(k) pathway [6,7]. Device clearance is not proof of a survival advantage in glioblastoma or authorisation in India. Verify the exact device model, local licensing, clinical indication and MRI configuration before agreeing to treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Emerging research"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 phase I study evaluated a non-cooled laser fibre in 14 patients with grade 4 glioma, addressing feasibility and safety rather than comparative survival [8]. Research also investigates whether transient changes in the blood-brain barrier following ablation could help drug delivery or immune responses. These combinations remain investigational, not established glioblastoma immunotherapy."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrent lesions and repeat ablation",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Previously irradiated tumours"
+    },
+    {
+     "t": "p",
+     "x": "After radiosurgery, treatment depends on whether recurrence or radiation injury predominates. Advanced imaging and biopsy may reduce uncertainty but can miss components of mixed lesions."
+    },
+    {
+     "t": "h3",
+     "x": "Tumours near critical pathways"
+    },
+    {
+     "t": "p",
+     "x": "Deep lesions are not automatically safe targets. Their relationship to the internal capsule, visual pathways, brainstem or major vessels may constrain thermal coverage. Deliberately incomplete ablation can be necessary to preserve function. Extensive oedema, large lesions and obstructed cerebrospinal fluid circulation may favour conventional decompression."
+    },
+    {
+     "t": "h3",
+     "x": "Progression after previous ablation"
+    },
+    {
+     "t": "p",
+     "x": "Serial MRI and neurological assessment distinguish expected inflammation from possible progression. Repeat ablation requires reassessment of cumulative injury, alternatives and likely benefit."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "LITT success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Meaningful outcomes include symptom relief, local lesion control, preserved independence, reduced steroid use and survival. These are separate endpoints, and thermal coverage on MRI is not equivalent to eradication of malignant cells."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "EMITT randomised trial, July 2026 [9]",
+       "26 analysed adults with newly diagnosed unresectable GBM; median survival 7.8 months with biopsy plus LITT versus 4.8 months with biopsy alone. Trial stopped early; sample size and baseline imbalances prevent definitive conclusions."
+      ],
+      [
+       "LAANTERN registry, September 2026 [1]",
+       "787 patients across 25 US centres, including radiation necrosis in the metastatic cohort. Median hospital stay 32.4 hours. Among 121 recurrent GBM patients, median survival after LITT was 0.9 years; observational design limits comparison with other treatments."
+      ],
+      [
+       "Radiation necrosis cohort, 2023 [10]",
+       "90 patients with biopsy-confirmed radiation necrosis after radiosurgery; median time to steroid cessation 13 days. Lesion progression cumulative incidence at one year was 19%. No randomised control group."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Registry cohorts overlap. Pathology, lesion size, previous therapy, function and subsequent treatment influence outcomes. Ablation does not replace indicated postoperative oncology care. No universal success percentage is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of LITT",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, careful target planning and continuous intraoperative observation support safer thermal treatment. A smaller cranial opening may reduce wound-related burden, although the brain intervention itself remains significant. Temporary headache, fatigue, nausea or changes in neurological symptoms can occur during recovery."
+    },
+    {
+     "t": "p",
+     "x": "Swelling around the treated region can develop or worsen over subsequent days. The treating team may prescribe corticosteroids, arrange imaging and monitor function. Thermal injury to nearby pathways can result in weakness, language or vision impairment, which may persist."
+    },
+    {
+     "t": "p",
+     "x": "Bleeding, infection, seizures, blood clots, anaesthetic complications and incomplete treatment are also possible. Severe oedema or haemorrhage may require urgent surgery; life-threatening complications and death can occur."
+    },
+    {
+     "t": "p",
+     "x": "Your individual risk depends on anatomy, prior radiation, lesion size and overall health. Temperature monitoring cannot eliminate all risks. Discuss the planned safety boundaries and what additional treatment would be available if symptoms worsen. Early recognition of neurological changes and access to emergency assessment are essential."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological checks, wound care, imaging as indicated and monitoring of swelling"
+      ],
+      [
+       "First week",
+       "Medication review, supported mobilisation and monitoring for delayed symptoms"
+      ],
+      [
+       "Weeks 2–4",
+       "Clinical and pathology review, gradual activity and oncology planning"
+      ],
+      [
+       "Following months",
+       "Serial MRI, rehabilitation and disease-specific treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fatigue or neurological difficulties may require physiotherapy, occupational or speech therapy. Driving requires medical clearance under applicable rules. Early enhancement and swelling need specialist interpretation. Follow the prescribed steroid taper."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New seizures, worsening weakness or speech changes, escalating headache with vomiting, drowsiness, chest pain or breathlessness require urgent emergency assessment. Fever, wound discharge and increasing wound discomfort warrant prompt clinical review. Seek local emergency care rather than returning to India during an acute complication."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for LITT for brain tumours?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist evaluation before choosing a technique"
+    },
+    {
+     "t": "p",
+     "x": "India has tertiary neurosurgical and oncology services where patients can seek opinions about difficult-to-access tumours or lesions that have progressed following radiotherapy. A multidisciplinary review can assess whether laser ablation, conventional surgery, radiosurgery or medication is justified. For patients who have already undergone multiple treatments, reviewing the original diagnosis and imaging is especially valuable."
+    },
+    {
+     "t": "h3",
+     "x": "Confirming specialist infrastructure"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian centres publicly list LITT among their neurosurgical facilities. For example, Amrita Hospital, Faridabad lists LITT, intraoperative MRI and neurocritical care on its official department page [11]. This listing does not confirm a particular device, current operating schedule or eligibility for your tumour. Before travel, obtain written confirmation of the platform, authorisation, relevant experience and ability to manage delayed oedema or emergency decompression."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "India may offer a financially accessible pathway for some patients seeking complex neuro-oncology care. However, imported disposable applicators, specialist MRI time and subsequent radiotherapy can significantly affect expenditure. Compare complete treatment pathways rather than assuming laser surgery is cheaper than conventional surgery."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated cancer treatment and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "A suitable centre should provide neuropathology, molecular testing, neuro-oncology, radiation oncology and rehabilitation. Ask whether additional treatment can safely be delivered in your home country to avoid extended travel or interruption of care. A coordinated second opinion may also identify an alternative available closer to home. Timely local treatment takes priority when neurological function is deteriorating. Travel is appropriate only if your clinical condition and confirmed treatment arrangements allow it."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of LITT in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Laser system availability, disposable applicators, number of targets, biopsy, MRI use, anaesthesia, inpatient monitoring and previous treatment complexity influence the estimate. Additional oncology treatment and unexpected prolonged admission may increase total expenditure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential quote inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Neurosurgical and anaesthesia fees",
+       "Additional specialist consultations and investigations"
+      ],
+      [
+       "MRI-guided procedure and specified applicator",
+       "Extra applicators or repeat procedures"
+      ],
+      [
+       "Routine admission and observation",
+       "Extended intensive care or emergency surgery"
+      ],
+      [
+       "Biopsy, if specified",
+       "Molecular testing and external pathology review"
+      ],
+      [
+       "Standard postoperative medication",
+       "Long-term medicines, radiotherapy and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate specifying the proposed platform and the scope of ablation. Include accommodation, companion expenses, insurance and home-country follow-up in your financial planning. We assist with obtaining personalised estimates after specialist review, not a guaranteed package price."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek experience in stereotactic procedures and the proposed platform. Ask about safe thermal coverage, unreliable monitoring and delayed swelling. Confirm MRI-compatible anaesthesia, neuropathology, neurocritical care and immediate access to conventional neurosurgery. Verify current accreditation through the relevant directory [12]. Accreditation alone does not demonstrate procedure-specific expertise. Seek a second opinion if a large lesion is offered ablation without discussion of decompression alternatives."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your LITT treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share DICOM MRI images, pathology, molecular results, radiotherapy plans, operative records, medications and seizure history. Confirm travel suitability, device access, preliminary treatment and expected stay before booking."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm diagnosis, suitability, alternatives and consent. An attendant may help with medicines and symptom monitoring. Arrange accessible accommodation near the hospital."
+    },
+    {
+     "t": "h3",
+     "x": "Return and continuing treatment"
+    },
+    {
+     "t": "p",
+     "x": "Request operative and ablation reports, images, pathology, steroid plan, emergency instructions and oncology recommendations. Obtain fitness-to-fly clearance and arrange local follow-up, scan interpretation and subsequent cancer therapy."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning LITT in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dealing with a recurrent or difficult-to-access brain tumour—where conflicting opinions arise and a new enhancing lesion might represent cancer or radiation injury—creates hard choices, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your original imaging, pathology, radiation history and present neurological symptoms for specialist review so you only travel when clinically appropriate. We help compare suitable teams offering laser ablation against conventional resection or non-surgical alternatives, requesting confirmation of the proposed device and relevant clinical capabilities. If recommended treatment is unavailable or your case is unsuitable for LITT, we coordinate discussion of appropriate alternatives, alongside itemised written estimates clarifying MRI use, biopsy, disposables, postoperative care, anticipated hospital stay and potential oncology treatment so you can plan realistically."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, comfortable accommodation, appointments, interpretation where needed, hospital admission, discharge and rehabilitation. A dedicated contact facilitates communication with your treating team throughout your stay so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange postoperative reviews and complete medical documentation so you return with a clear, practical ongoing plan. Clinical decisions and travel clearance always remain with your treating doctors. Once home, we endeavour to keep specialists and local clinicians connected. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about LITT for brain tumours",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is LITT the same as laser removal of a brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "No. LITT destroys targeted tissue with heat; it does not extract the entire lesion. The treated region changes over time and requires imaging follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can LITT cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No established cure is provided by LITT. Glioblastoma infiltrates beyond visible boundaries, and additional oncology treatment is generally necessary."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can deep brain tumours always be treated using LITT?"
+    },
+    {
+     "t": "p",
+     "x": "No. Nearby functional pathways, vessels, lesion shape and expected swelling may make thermal treatment unsuitable."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is radiation necrosis a returning tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Radiation necrosis is tissue injury, although active tumour can coexist. Specialist imaging and sometimes biopsy help clarify the diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will a biopsy be necessary?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the diagnosis and clinical history. Tissue may be obtained immediately before ablation when further pathological confirmation is needed."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is the laser left inside the brain?"
+    },
+    {
+     "t": "p",
+     "x": "Normally no. The applicator is withdrawn after treatment, and the small access wound is closed."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can LITT be performed after previous radiosurgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected patients with recurrent metastases or symptomatic radiation injury. The prior radiation plan and current imaging are important."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I still require chemotherapy or radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Subsequent therapy depends on pathology, previous treatment and the neuro-oncology plan. Ablation alone does not address systemic cancer or infiltrative disease."
+    },
+    {
+     "t": "h3",
+     "x": "9. Why might MRI look worse after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Expected swelling and enhancement can enlarge the treated area initially. Serial imaging and neurological evaluation help distinguish healing changes from progression."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is LITT safer than craniotomy?"
+    },
+    {
+     "t": "p",
+     "x": "Not for every patient. The smaller access route offers potential advantages, but thermal injury and swelling remain important risks. Some lesions need open decompression."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly back home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual medical clearance, considering swelling, seizures, neurological function, wound healing and the ability to obtain care during travel."
+    },
+    {
+     "t": "h3",
+     "x": "12. Is LITT available throughout India?"
+    },
+    {
+     "t": "p",
+     "x": "No nationwide availability should be assumed. Confirm the exact platform, current authorisation, treating team's experience and case acceptance before travelling."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for LITT in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share MRI images, pathology and prior treatment records for a specialist opinion on deep or recurrent tumours or radiation necrosis. We facilitate assessment of alternatives, availability and an individual estimate before travel."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "LITT for Brain Tumours in India – Laser Ablation & Cost",
+  "H1": "Laser Interstitial Thermal Therapy (LITT) for Brain Tumours in India for International Patients",
+  "URL slug": "/neurosurgery/litt-for-brain-tumours-in-india/",
+  "Primary keyword": "LITT for brain tumours in India",
+  "Secondary keywords": "MRI-guided laser brain tumour ablation; laser interstitial thermal therapy India; LITT for radiation necrosis; LITT for recurrent glioblastoma",
+  "Search intent": "Clinical suitability, available treatment, costs and second opinion",
+  "Meta description": "Explore LITT for brain tumours in India, eligibility, laser ablation outcomes, risks, cost factors and international patient treatment planning.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "LAANTERN prospective multicentre brain tumour analysis. J Clin Oncol, September 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42607280/"
+  },
+  {
+   "n": 2,
+   "text": "EANO consensus statement on radiation necrosis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42423280/"
+  },
+  {
+   "n": 3,
+   "text": "EANS–EANO guidelines on extent of resection in gliomas, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 4,
+   "text": "ASCO–SNO–ASTRO guideline: treatment for brain metastases, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34932393/"
+  },
+  {
+   "n": 5,
+   "text": "Johns Hopkins Medicine. Laser interstitial thermal therapy: patient guide.",
+   "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/laser-interstitial-thermal-therapy"
+  },
+  {
+   "n": 6,
+   "text": "US FDA. NeuroBlate 510(k) record K231061.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231061"
+  },
+  {
+   "n": 7,
+   "text": "US FDA. Visualase 510(k) record K211269.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211269"
+  },
+  {
+   "n": 8,
+   "text": "Non-cooled laser fibre in grade 4 glioma: phase I trial, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43067989/"
+  },
+  {
+   "n": 9,
+   "text": "EMITT randomised trial: biopsy with LITT versus biopsy alone, July 2026.",
+   "url": "https://doi.org/10.1016/j.lanepe.2026.101696"
+  },
+  {
+   "n": 10,
+   "text": "Chan et al. LITT for biopsy-proven radiation necrosis. Neurooncol Adv, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37114245/"
+  },
+  {
+   "n": 11,
+   "text": "Amrita Hospital, Faridabad: neurosurgery facilities.",
+   "url": "https://www.amritahospitals.org/faridabad/department/centres-of-excellences/neurosciences/neurosurgery"
+  },
+  {
+   "n": 12,
+   "text": "NABH official healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  }
+ ]
+}

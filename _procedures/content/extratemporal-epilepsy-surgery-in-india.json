@@ -1,0 +1,837 @@
+{
+ "source": "Neuro_094_Extratemporal_Epilepsy_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 094",
+ "title": "Extratemporal Epilepsy Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of extratemporal epilepsy surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated episodes of involuntary movement, sudden falls, unusual sensations, visual disturbances or impaired awareness can arise from seizure-generating networks outside the temporal lobe. Some patients continue experiencing disabling seizures despite carefully selected antiseizure medicines. Frequent seizures can disrupt daily life and increase injury risk."
+    },
+    {
+     "t": "p",
+     "x": "Extratemporal epilepsy surgery encompasses operations designed to remove, disconnect or, in selected circumstances, ablate a seizure-generating region outside the temporal lobe. Unlike a standard temporal resection, the extent and location of treatment are usually highly individualised. The aim is to achieve the greatest safe improvement in seizure control while preserving essential neurological functions."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment of surgical targets, further monitoring and alternatives before travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Extratemporal epilepsy surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal indication",
+       "Drug-resistant focal epilepsy arising outside the temporal lobe"
+      ],
+      [
+       "Common regions",
+       "Frontal, parietal, occipital and insular cortex"
+      ],
+      [
+       "Objective",
+       "Seizure freedom where feasible, with preservation of function"
+      ],
+      [
+       "Approach",
+       "Tailored resection, selected disconnection or focal ablation"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; selected functional mapping may involve awake participation"
+      ],
+      [
+       "Operating time",
+       "Often several hours; depends on location and mapping requirements"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days after resection; longer for staged monitoring or complications"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; neurological rehabilitation may extend this period"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks or longer if invasive evaluation is needed"
+      ],
+      [
+       "Specialist",
+       "Epilepsy neurosurgeon working with a multidisciplinary epilepsy team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These timelines are indicative, not guaranteed. Diagnostic admissions may be separate from definitive treatment; some patients will not proceed to an operation."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding extratemporal seizure networks",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seizures may spread rapidly from their cortical origin through connected brain networks, producing misleading symptoms."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Region",
+      "Possible seizure manifestations"
+     ],
+     "rows": [
+      [
+       "Frontal lobe",
+       "Brief motor episodes, asymmetric posturing, nocturnal hypermotor seizures"
+      ],
+      [
+       "Parietal lobe",
+       "Tingling, altered body perception, sensory or spatial symptoms"
+      ],
+      [
+       "Occipital lobe",
+       "Flashes of light, visual distortions or transient visual loss"
+      ],
+      [
+       "Insula",
+       "Throat or chest sensations, unpleasant internal sensations, autonomic symptoms"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Symptoms alone cannot reliably identify the origin. Deep insular seizures may resemble temporal or frontal epilepsy. The seizure onset zone identified by recordings is also not necessarily identical to the entire epileptogenic region that must be treated for seizure freedom. Functional anatomy and the pattern of spread both matter [3,4]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with extratemporal epilepsy surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Underlying condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Focal cortical dysplasia",
+       "Treat malformed seizure-generating cortex when safely localised"
+      ],
+      [
+       "Low-grade epilepsy-associated tumour",
+       "Remove tumour and relevant epileptogenic tissue within an appropriate oncology plan"
+      ],
+      [
+       "Cavernous malformation",
+       "Treat a structural source of seizures following vascular risk assessment"
+      ],
+      [
+       "Remote injury or encephalomalacia",
+       "Address a well-defined seizure network associated with scarred tissue"
+      ],
+      [
+       "Selected tuberous sclerosis cases",
+       "Identify and treat a dominant epileptogenic tuber or network"
+      ],
+      [
+       "MRI-negative focal epilepsy",
+       "Target a convincingly localised epileptogenic region despite no visible lesion"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A structural finding may be incidental. Multiple abnormalities require careful localisation; removing an incidental lesion may not help."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drug-resistant epilepsy is generally recognised when two appropriately selected, adequately tried and tolerated medication regimens have failed to achieve lasting seizure freedom [1]. International expert consensus supports timely referral for surgical evaluation once drug resistance is established [2]. Referral can benefit patients even when resection is ultimately unsuitable."
+    },
+    {
+     "t": "p",
+     "x": "Candidates need a defined target and plausible safe treatment strategy. Assessment includes neurological, cognitive and psychiatric health, comorbidities and patient priorities. In children, developmental trajectory and the consequences of ongoing seizures are particularly important."
+    },
+    {
+     "t": "p",
+     "x": "An uncertain diagnosis, independent widespread seizure sources or overlap with indispensable functional tissue may make resection unsuitable. The 2026 AES/CNS guideline conditionally favours resective or ablative treatment over medical therapy in drug-resistant neocortical epilepsy from age two, but rates the supporting evidence as very low certainty. It is not a blanket recommendation for every extratemporal syndrome [5]."
+    },
+    {
+     "t": "p",
+     "x": "A prolonged convulsive seizure reaching five minutes, repeated seizures without recovery or breathing difficulty requires emergency local care; do not arrange overseas travel instead [9]."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Medication optimisation",
+       "Inadequate previous trials, diagnostic uncertainty or ongoing treatment needs"
+      ],
+      [
+       "Ketogenic dietary therapy",
+       "Selected drug-resistant epilepsy under specialist dietary supervision"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "When resection is unsuitable; generally aims to reduce seizure burden"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Selected drug-resistant focal epilepsy; requires device follow-up"
+      ],
+      [
+       "Responsive neurostimulation (RNS)",
+       "Selected patients with defined seizure targets, subject to local availability"
+      ],
+      [
+       "Focal thermal ablation",
+       "Small, well-localised targets where thermal treatment is appropriate"
+      ],
+      [
+       "Palliative disconnection",
+       "Specific disabling seizure patterns or extensive unilateral disease"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A resective strategy may offer a chance of seizure freedom, while neuromodulation usually aims to decrease frequency or severity. Their outcomes are not interchangeable. Availability and authorised indications for implanted devices vary by country; long-term programming and maintenance must be considered before international travel."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Phase one usually combines a detailed clinical history, video-EEG, dedicated structural MRI and cognitive assessment. Further tests are selected to resolve disagreements or clarify the suspected seizure network [3,4]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Seizure history and video",
+       "Establish habitual seizure sequence, duration and recovery pattern"
+      ],
+      [
+       "Prolonged video-EEG",
+       "Correlate clinical events with electrical activity"
+      ],
+      [
+       "Epilepsy-protocol MRI",
+       "Detect subtle dysplasia, tumours or scars; expert re-review may help"
+      ],
+      [
+       "FDG-PET",
+       "Identify regional metabolic abnormalities supporting localisation"
+      ],
+      [
+       "Ictal SPECT",
+       "Assess seizure-related perfusion changes when feasible"
+      ],
+      [
+       "MEG or EEG source imaging",
+       "Provide supplementary localisation information in selected cases"
+      ],
+      [
+       "Neuropsychological testing",
+       "Assess cognition, behaviour, language and functional baseline"
+      ],
+      [
+       "Functional MRI and tract imaging",
+       "Help plan around critical functions and white matter pathways"
+      ],
+      [
+       "Intracranial EEG",
+       "Test a defined localisation hypothesis when surface studies are inadequate"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Establish fitness, medication plan and individual perioperative risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Functional MRI may help determine language dominance, but does not establish every safe resection boundary [10]. Stereo-EEG (SEEG) samples selected deep and superficial regions; subdural electrodes may help when extensive surface functional mapping is required. Neither method records the entire brain. A multidisciplinary conference evaluates whether the findings converge sufficiently to support treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is extratemporal epilepsy surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Planning: the team reviews recordings, imaging, the target and functional trade-offs. If invasive monitoring is necessary, it may involve a separate admission and a period of recording habitual seizures. A definitive operation is only planned once sufficient evidence is available."
+    },
+    {
+     "t": "p",
+     "x": "Access and mapping: the surgeon reaches the target through a cranial opening, using navigation and monitoring as appropriate. Selected patients undergo electrical stimulation mapping, sometimes with awake language or task testing, to assess essential functional regions."
+    },
+    {
+     "t": "p",
+     "x": "Treatment: the surgeon removes or disconnects the agreed epileptogenic tissue within safe limits. Tissue may be sent for pathological analysis. In selected restricted targets, image-guided ablation may be considered instead of open removal."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, the team monitors neurological function, seizures, wound recovery and medication administration. Imaging and pathology results help guide further care."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of extratemporal epilepsy surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Focal frontal resection",
+       "Tailored removal of a localised frontal epileptogenic region; motor and executive functions matter"
+      ],
+      [
+       "Parietal or occipital resection",
+       "Targets defined posterior cortex; sensory, spatial and visual functions constrain treatment"
+      ],
+      [
+       "Insular or operculo-insular resection",
+       "Treats selected deep seizure networks; requires careful vascular and functional assessment"
+      ],
+      [
+       "Lesionectomy with tailored resection",
+       "Removes a causative lesion, sometimes with adjacent epileptogenic cortex if safe"
+      ],
+      [
+       "Regional disconnection",
+       "Separates selected epileptogenic pathways; anatomy determines suitability"
+      ],
+      [
+       "Image-guided focal ablation",
+       "Destroys restricted tissue without a broad open resection; evidence varies by indication"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A lesionectomy targets a structural abnormality; a tailored extratemporal resection is defined by the clinical seizure network."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Advanced MRI processing can reveal subtle structural abnormalities that were missed on earlier scans. Multimodal imaging may help clinicians construct a three-dimensional view of the suspected seizure network and important pathways. Robotic stereotactic guidance may assist accurate SEEG placement but does not interpret recordings or decide the surgical target [4]."
+    },
+    {
+     "t": "p",
+     "x": "Electrocorticography, stimulation mapping, navigation and motor monitoring provide complementary information. Awake mapping is selective."
+    },
+    {
+     "t": "p",
+     "x": "Laser interstitial thermal therapy and SEEG-guided radiofrequency thermocoagulation may be considered for selected focal targets. The 2026 guideline identifies limited direct evidence for ablation in neocortical epilepsy; selection remains individual [5]. A device's regulatory authorisation does not demonstrate equal effectiveness across all seizure locations. Confirm indication, availability and experience with the proposed technology in India before arranging travel."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, MRI-negative and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A normal MRI does not exclude an operable focus. Expert review, additional imaging and intracranial recording may identify a target, but the probability of success is generally less predictable when no structural explanation is visible."
+    },
+    {
+     "t": "p",
+     "x": "Perirolandic epilepsy involves regions close to primary movement and sensation areas. Insular epilepsy presents additional challenges because of deep anatomy and neighbouring vessels. Language-dominant and posterior cortical surgery may affect communication, reading, vision or spatial skills. A limited treatment, an alternative therapy or acceptance of a defined functional trade-off may be appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Persistent seizures require reassessment for residual or new seizure sources, disease progression and non-epileptic events. Revision surgery is considered only when a new target can be justified and the cumulative risk is acceptable."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Results vary substantially by location, lesion type, ability to treat the epileptogenic network and follow-up duration. Engel class I usually denotes freedom from disabling seizures, not necessarily freedom from every aura or medication independence."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Englot et al., 2012 [6]",
+       "Meta-analysis of 21 frontal lobe surgery studies (1,199 patients), with at least four years' follow-up: 45.1% achieved Engel class I. Identifiable lesions and more complete lesion removal were favourable predictors."
+      ],
+      [
+       "MRI-negative extratemporal cohort, 2013 [7]",
+       "Among 60 selected surgical patients, estimated two-year seizure freedom was 36% overall and 42% in the MRI-negative subgroup. This was a retrospective cohort, not a prediction for all patients with normal MRI."
+      ],
+      [
+       "AES/CNS guideline, 2026 [5]",
+       "Two observational resection studies (446 participants, mostly children) found 255 (57.2%) achieved Engel IA at one year. No randomised comparison with optimal medication was identified for neocortical resection."
+      ],
+      [
+       "Kerezoudis et al., 2022 [8]",
+       "Review of 19 studies (204 insular cases): seizure freedom in 60% of children and 69% of adults at median 29 months. Neurological deficits occurred in 43% of cases (10% permanent)."
+      ],
+      [
+       "Calafiore et al., 2026 [12]",
+       "Individual data from 363 patients in 26 studies: reported 66% seizure-free survival (Engel I at last follow-up); multilobar and left-sided resections had less favourable outcomes. This is not a fixed-time rate."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Different populations, endpoints and follow-up periods prevent a single universal success estimate. Individual counselling should address seizure reduction, independence, cognition, quality of life and possible functional loss. Recurrence can occur years later, so ongoing epilepsy care remains important."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of extratemporal epilepsy surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, functional mapping where indicated, careful planning and postoperative monitoring help the treating team balance seizure control with preservation of neurological function. Headache, fatigue, scalp discomfort and temporary changes in speech, strength or attention can occur during recovery. Rehabilitation may support improvement, although some neurological changes can persist."
+    },
+    {
+     "t": "p",
+     "x": "Risks depend on the treated region. Operations near motor, sensory, visual or language pathways may cause weakness, altered sensation, visual field loss or communication difficulties; changes in behaviour, thinking or executive skills are also possible. Intracranial monitoring itself carries bleeding and infection risks. Surgery can lead to infection, haemorrhage, stroke, swelling, cerebrospinal fluid leakage, seizures and anaesthetic complications. Serious complications may cause permanent disability or death."
+    },
+    {
+     "t": "p",
+     "x": "Seizures may persist or recur despite treatment, and further intervention may be considered."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "First few days",
+       "Neurological checks, seizure observation, pain control and assisted mobility"
+      ],
+      [
+       "Early weeks",
+       "Wound review, rest, gradual activity and medication adherence"
+      ],
+      [
+       "Subsequent weeks",
+       "Targeted physiotherapy, occupational or speech therapy when indicated"
+      ],
+      [
+       "Longer term",
+       "Seizure diary review, cognitive follow-up, school or work reintegration"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Return to driving depends on the applicable jurisdiction, seizure status and visual or neurological fitness. Avoid unsupervised swimming, heights and hazardous machinery until your specialist advises otherwise. Do not reduce antiseizure medication independently."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent medical care for new weakness, severe or worsening headache, fever with wound changes, confusion, breathing problems or prolonged or repeated seizures without recovery. Families should understand the prescribed rescue plan and local emergency arrangements [9]. Flight clearance depends on seizure stability, neurological recovery, wound condition and the treating team's assessment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for extratemporal epilepsy surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Comprehensive epilepsy programmes India has established specialist epilepsy services that offer evaluation and tailored extratemporal procedures. Official institutional descriptions confirm that extratemporal resection and lesionectomy are performed in selected programmes [11]. Patients should confirm whether the proposed team has experience with their particular cortical region and age group."
+    },
+    {
+     "t": "p",
+     "x": "Access to staged investigations Some Indian epilepsy programmes provide prolonged video-EEG, dedicated imaging review, cognitive testing and invasive monitoring. A coordinated pathway may allow the same multidisciplinary team to review investigations and perform treatment if recommended. Not every centre has access to all tests, awake mapping, ablation or neuromodulation. We encourage advance confirmation of the necessary facilities, especially when a normal MRI or a deep seizure focus makes localisation challenging."
+    },
+    {
+     "t": "p",
+     "x": "Individualised financial and recovery planning Patients may find treatment estimates that suit their budget, but meaningful comparison must include diagnostic admissions, potential invasive evaluation, surgery and rehabilitation. An apparently inexpensive operation may not represent the complete treatment pathway. Assess hospital accreditation and emergency support independently rather than assuming every service meets the same standards."
+    },
+    {
+     "t": "p",
+     "x": "For families travelling with children, language-appropriate developmental assessment, educational support and accommodation near the hospital may matter as much as the procedure itself. Timely specialist access and a coordinated follow-up plan can help reduce avoidable travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of extratemporal epilepsy surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written quotation"
+     ],
+     "rows": [
+      [
+       "Presurgical evaluation",
+       "Consultations, MRI, video-EEG, PET and cognitive assessment"
+      ],
+      [
+       "Invasive monitoring",
+       "Electrode costs, implantation, recording admission and removal"
+      ],
+      [
+       "Definitive operation",
+       "Surgical and anaesthetic fees, mapping and operating facilities"
+      ],
+      [
+       "Hospital stay",
+       "Ward, intensive care, medicines, imaging and pathology"
+      ],
+      [
+       "Additional treatment",
+       "Unplanned care, prolonged admission, rehabilitation or repeat procedures"
+      ],
+      [
+       "Non-medical expenses",
+       "Visa, flights, attendant stay, local transport and meals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A staged investigation may conclude that surgery is unsafe or unlikely to help. Ask whether the diagnostic package is payable separately even when no resection follows. Request a personalised estimate specifying inclusions, exclusions and arrangements for additional treatment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for an epilepsy-focused neurosurgical team with experience in your suspected anatomical region, not merely general brain surgery. Ask how cases are discussed with epileptologists, neuroradiologists, neuropsychologists and rehabilitation professionals. For MRI-negative epilepsy, clarify the team's method for selecting patients for invasive recording and deciding when not to operate."
+    },
+    {
+     "t": "p",
+     "x": "Discuss the expected neurological and cognitive effects and request outcome data with clear definitions and adequate follow-up for comparable cases. Confirm access to monitoring, intensive care, postoperative imaging and emergency seizure management. Verify paediatric anaesthesia and developmental support for children."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Recommended preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send original MRI DICOM files, EEG records, seizure videos and medication history"
+      ],
+      [
+       "Initial opinion",
+       "Identify further tests, possible alternatives and likely number of admissions"
+      ],
+      [
+       "In India",
+       "Confirm diagnosis, seizure network and functional risk through specialist evaluation"
+      ],
+      [
+       "Treatment decision",
+       "Review the multidisciplinary recommendation, consent and written estimate"
+      ],
+      [
+       "Discharge",
+       "Obtain operative report, pathology, imaging, medication list and emergency plan"
+      ],
+      [
+       "Home follow-up",
+       "Arrange treating-team travel clearance and local epilepsy specialist review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Carry adequate prescribed medication with original packaging and documentation. Discuss time-zone changes and rescue treatment with your doctor. Allow flexibility for staged monitoring."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning extratemporal epilepsy surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Navigating extratemporal epilepsy outside the temporal lobe can feel uncertain, and you should not have to plan assessment or surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we gather original scans, EEG reports, seizure recordings and medication trials to evaluate whether a focal extratemporal source is suspected, arranging second opinions and discussing further tests where diagnosis is unclear rather than assuming surgery. We identify suitable epilepsy programmes, obtain personalised estimates separating diagnostic monitoring from definitive surgery, planned admissions and rehabilitation, and adapt support if neuromodulation or medical management is advised."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your accompanying family with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and rehabilitation. A dedicated contact conveys practical concerns to your clinical team, though we cannot guarantee visa approval, treatment availability or clinical outcomes."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate postoperative review, medical records, fitness-to-travel assessment and a clear medication and seizure emergency plan, particularly after staged monitoring or ongoing seizures, while linking your local clinician with Indian specialists. Clinical decisions and clearance always rest with doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. How is extratemporal epilepsy different from temporal lobe epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "Its seizures originate outside the temporal lobe; localisation and safe surgical boundaries often require different investigations."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can frontal seizures occur mainly during sleep?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Some frontal seizure patterns are nocturnal, but sleep-related events also have other causes requiring evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can surgery help when MRI is normal?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, if other investigations convincingly establish a treatable focus and the expected benefits justify the risks."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is SEEG compulsory before surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is used selectively when non-invasive findings leave important questions about localisation or function unresolved."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can surgery near the motor cortex be performed safely?"
+    },
+    {
+     "t": "p",
+     "x": "Selected cases may be treated with mapping and monitoring, but permanent weakness remains a material risk."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will occipital surgery affect vision?"
+    },
+    {
+     "t": "p",
+     "x": "It may cause visual field loss. The anticipated effect should be discussed and assessed before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is removing a visible lesion sufficient?"
+    },
+    {
+     "t": "p",
+     "x": "Not always. The epileptogenic network can extend beyond a lesion, and nearby functional tissue may limit resection."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is laser treatment better than open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally superior. Target size, location, evidence, safety and local expertise determine suitability."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I still need epilepsy medicines?"
+    },
+    {
+     "t": "p",
+     "x": "Usually medication continues initially. Any later adjustment must be supervised by your epilepsy specialist."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can children undergo extratemporal surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when appropriately selected. Paediatric evaluation considers development, learning, seizure burden and functional risks."
+    },
+    {
+     "t": "h3",
+     "x": "11. What if seizures continue after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Specialist reassessment may identify medication options, a residual focus, neuromodulation or other appropriate care."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate record-based opinions, but definitive suitability depends on examination and appropriate investigations."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for extratemporal epilepsy surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI data, EEG reports, seizure diary, prior medication trials and cognitive assessments through dheerajbojwani.com. We facilitate specialist review and a personalised estimate if treatment is appropriate. The treating team makes the final recommendation with your informed consent."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only, not individual medical advice. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Extratemporal Epilepsy Surgery in India | Patient Guide",
+  "H1": "Extratemporal Epilepsy Surgery in India for International Patients",
+  "URL slug": "/extratemporal-epilepsy-surgery-in-india/",
+  "Primary keyword": "Extratemporal epilepsy surgery in India",
+  "Secondary keywords": "Extratemporal epilepsy surgery cost in India; frontal lobe epilepsy surgery; MRI-negative epilepsy surgery",
+  "Search intent": "Clinical education, treatment comparison and international consultation",
+  "Meta description": "Explore extratemporal epilepsy surgery in India, seizure localisation, surgical outcomes, risks, personalised costs and international patient support.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Use verified provider information."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy: ILAE consensus proposal. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19889013/"
+  },
+  {
+   "n": 2,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE expert consensus. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 3,
+   "text": "Baumgartner C et al. Presurgical epilepsy evaluation and epilepsy surgery. F1000Research, 2019.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820825/"
+  },
+  {
+   "n": 4,
+   "text": "Seminars in epileptology: Presurgical epilepsy evaluation. Epileptic Disorders, 2025.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12747706/"
+  },
+  {
+   "n": 5,
+   "text": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline. October 2026.",
+   "url": "https://doi.org/10.1177/15357597261465347"
+  },
+  {
+   "n": 6,
+   "text": "Englot DJ et al. Rates and predictors of long-term seizure freedom after frontal lobe epilepsy surgery: systematic review and meta-analysis. J Neurosurg, 2012.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22304450/"
+  },
+  {
+   "n": 7,
+   "text": "See SJ et al. Surgical outcomes in patients with extratemporal epilepsy and subtle or normal MRI findings. Neurosurgery, 2013.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23615090/"
+  },
+  {
+   "n": 8,
+   "text": "Kerezoudis P et al. Insular epilepsy surgery: institutional review and patient-level meta-analysis. J Neurosurg, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34450581/"
+  },
+  {
+   "n": 9,
+   "text": "CDC. First aid for seizures. 2024.",
+   "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/"
+  },
+  {
+   "n": 10,
+   "text": "Szaflarski JP et al. AAN guideline: use of fMRI in the presurgical evaluation of patients with epilepsy. Neurology, 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28077494/"
+  },
+  {
+   "n": 11,
+   "text": "King Edward Memorial Hospital. Neurology: epilepsy surgery programme (Indian service availability).",
+   "url": "https://www.kem.edu/public/neurology"
+  },
+  {
+   "n": 12,
+   "text": "Calafiore R et al. Surgical outcomes for extratemporal lobe epilepsy: systematic review and meta-analysis. Epilepsy Res, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42155179/"
+  }
+ ]
+}

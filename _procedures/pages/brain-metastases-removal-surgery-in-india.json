@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brain Metastases Removal Surgery",
+ "fact_pills": [
+  "Removal + diagnosis",
+  "Symptoms or pressure",
+  "Guided craniotomy",
+  "Usually general",
+  "Often several hours",
+  "Several days",
+  "MRI within 48 hours",
+  "Several weeks+",
+  "Several weeks",
+  "Brain + cancer team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of brain metastases removal surgery: a skull opening shows the brain and the cavity left after removal"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a brain metastasis on the brain surface with nearby vessels, seen through a skull opening",
+   "caption": "Surgical view: a brain metastasis close to nearby vessels."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a round brain metastasis surrounded by swelling",
+   "caption": "Before surgery: a metastasis with swelling in the surrounding brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the resection cavity and the replaced bone flap",
+   "caption": "After surgery: the cavity where tumour was removed, with the bone flap replaced."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned scalp incision and skull opening marked on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a brain metastasis exposed through a skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments working in the cavity after tumour removal"
+  },
+  "step-4": {
+   "alt": "Illustration of the dura stitched and the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Incision and skull opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Metastasis exposed through the opening."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour removed with microsurgical tools."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Brain covering closed, bone flap replaced."
+  }
+ ]
+}

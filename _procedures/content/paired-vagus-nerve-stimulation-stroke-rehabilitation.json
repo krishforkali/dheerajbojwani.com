@@ -1,0 +1,818 @@
+{
+ "source": "Neuro_212_Paired_Vagus_Nerve_Stimulation_for_Stroke_Rehabilitation_Vivistim.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 212",
+ "title": "Paired Vagus Nerve Stimulation for Stroke Rehabilitation (Vivistim): International Patient Guide",
+ "subtitle": "Clinical treatment and evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of paired vagus nerve stimulation for stroke rehabilitation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Years after an ischaemic stroke, difficulty opening the hand, reaching or using both arms can affect independence in dressing, eating and household tasks."
+    },
+    {
+     "t": "p",
+     "x": "Paired vagus nerve stimulation (VNS) combines an implanted electrical stimulation system with structured upper-limb rehabilitation. Vivistim is a device developed specifically for this purpose. Brief stimulation is coordinated with selected movements during therapy to support activity-dependent changes in the nervous system."
+    },
+    {
+     "t": "p",
+     "x": "The US Food and Drug Administration (FDA) approved Vivistim on 27 August 2021 for a defined chronic ischaemic stroke population with substantial arm impairment. [1] It is not a cure for stroke or a substitute for rehabilitation. As of 21 December 2026, Indian device-specific authorisation and routine availability could not be independently verified. This guide supports informed specialist assessment, not an offer of implantation in India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Paired VNS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Device",
+       "Vivistim Paired VNS System"
+      ],
+      [
+       "Clinical objective",
+       "Improve arm and hand motor function with rehabilitation"
+      ],
+      [
+       "US-approved population",
+       "Chronic ischaemic stroke with moderate to severe upper-limb motor deficits"
+      ],
+      [
+       "Implant location",
+       "Left cervical vagus nerve and chest pulse generator"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia for implantation"
+      ],
+      [
+       "Operating duration",
+       "Variable; depends on anatomy and surgical assessment"
+      ],
+      [
+       "Hospitalisation",
+       "Trial participants discharged within 48 hours; individual care may differ [5]"
+      ],
+      [
+       "Rehabilitation",
+       "Pivotal trial: 18 supervised sessions over six weeks, then home practice [2]"
+      ],
+      [
+       "International stay",
+       "Depends on lawful device access, wound review, therapy and local follow-up"
+      ],
+      [
+       "Specialist team",
+       "Stroke neurologist, rehabilitation physician, trained implanting surgeon, occupational and physical therapists"
+      ],
+      [
+       "India availability",
+       "Not independently confirmed; verify before travel or payment"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding stroke-related motor impairment and neuroplasticity",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Interrupted blood flow damages brain tissue in ischaemic stroke. Injury to motor pathways can cause weakness, abnormal muscle tone and loss of selective finger control. Sensory loss may interfere with awareness of hand position."
+    },
+    {
+     "t": "p",
+     "x": "The vagus nerve carries signals between the brainstem and organs throughout the body. Stimulation can influence neural systems involved in attention and learning. Pairing this input with purposeful movement is intended to strengthen the neural activity associated with that task, rather than directly contracting the arm muscles."
+    },
+    {
+     "t": "p",
+     "x": "Neuroplasticity means surviving neural networks can adapt, not that destroyed tissue is replaced. Practice in different situations helps assess whether gains transfer into daily activities."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for paired VNS rehabilitation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Role of paired VNS"
+     ],
+     "rows": [
+      [
+       "Chronic ischaemic stroke with moderate to severe arm impairment",
+       "Population covered by US approval, subject to individual assessment"
+      ],
+      [
+       "Persistent difficulty reaching, grasping or releasing",
+       "Relevant functional goals when some useful voluntary movement remains"
+      ],
+      [
+       "Haemorrhagic stroke",
+       "Outside the US-approved indication; efficacy cannot be assumed"
+      ],
+      [
+       "Acute or recent stroke",
+       "Not an acute stroke treatment; follow emergency and early rehabilitation pathways"
+      ],
+      [
+       "Severe complete arm paralysis without voluntary movement",
+       "Not well represented in the pivotal trial; benefit is uncertain"
+      ],
+      [
+       "Isolated walking, speech or cognitive impairment",
+       "No established Vivistim indication for these deficits"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Swallowing, balance, cognition, mood and communication deficits need separate assessment and rehabilitation."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for paired VNS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The pivotal trial studied adults aged 22 to 80 with unilateral supratentorial ischaemic stroke, residual voluntary wrist or finger movement and baseline Fugl-Meyer upper-extremity scores of 20 to 50 out of 66. [2,4] These research criteria help interpret the evidence; they are not interchangeable with the complete approved product label."
+    },
+    {
+     "t": "p",
+     "x": "Assess capacity for repeated practice, surgical fitness and barriers such as pain, contracture or fatigue. Adapt assessment for communication difficulties rather than excluding patients solely because of aphasia."
+    },
+    {
+     "t": "p",
+     "x": "Previous left-sided or bilateral cervical vagotomy is a contraindication. Cardiac conduction disorders, existing implanted electronics, respiratory problems, previous neck surgery and pre-existing voice or swallowing impairment require particular attention. Pregnancy and several neurological populations have insufficient safety evidence. [6]"
+    },
+    {
+     "t": "p",
+     "x": "New facial droop, sudden arm weakness, speech disturbance, severe sudden headache or loss of balance requires emergency local assessment. Never wait to arrange international treatment for suspected new stroke."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to paired VNS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Rehabilitation remains essential whether or not an implant is considered. The best programme is based on current abilities and personally relevant activities, not a device name. [7,8]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Rehabilitation option",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Task-specific occupational and physical therapy",
+       "Repeated practice of functional actions, graded to ability"
+      ],
+      [
+       "Constraint-induced movement therapy",
+       "Selected patients with adequate active wrist and finger movement; not suitable for everyone"
+      ],
+      [
+       "Functional or neuromuscular electrical stimulation",
+       "Selected muscle activation and functional training under specialist supervision"
+      ],
+      [
+       "Spasticity and pain management",
+       "Address excessive tone, joint pain or stiffness that prevents participation"
+      ],
+      [
+       "Adaptive techniques and assistive equipment",
+       "Support independence even when motor impairment persists"
+      ],
+      [
+       "Transcutaneous VNS",
+       "Non-implanted stimulation under investigation; not equivalent to Vivistim"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Treat pain and contracture when these limit practice. Stroke prevention, including prescribed medicines and risk-factor management, continues independently."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before implantation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Stroke history and original CT/MRI",
+       "Establish stroke type, location, timing and other relevant pathology"
+      ],
+      [
+       "Neurological examination",
+       "Distinguish weakness, sensory loss, incoordination and spasticity"
+      ],
+      [
+       "Fugl-Meyer upper-extremity assessment (FMA-UE)",
+       "Quantify motor impairment and establish a reproducible baseline"
+      ],
+      [
+       "Functional testing, e.g. WMFT or ARAT",
+       "Examine performance of actual arm and hand tasks"
+      ],
+      [
+       "Occupational therapy interview",
+       "Define priorities such as eating, dressing or reaching for a cup"
+      ],
+      [
+       "Joint movement, shoulder and pain assessment",
+       "Identify mechanical barriers to training"
+      ],
+      [
+       "ECG and cardiac review as indicated",
+       "Evaluate conduction or rhythm risks before nerve stimulation"
+      ],
+      [
+       "Medication, anaesthesia and device review",
+       "Assess bleeding risks, interactions and suitability for surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Assess voice and swallowing if affected by stroke or previous surgery. The implanting team and stroke clinician must coordinate antithrombotic treatment; never interrupt it independently. Document baseline function."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is paired vagus nerve stimulation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The pathway consists of an implant operation followed by programmed rehabilitation. Implantation alone is not the treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Implantation and initial observation"
+    },
+    {
+     "t": "p",
+     "x": "Under general anaesthesia, a trained surgeon places an electrode lead around the left vagus nerve in the neck and connects it to a small implanted pulse generator in the chest. The team checks device integrity and monitors heart rate, breathing, wound condition and neurological status. The operation does not require opening the skull. [5,6]"
+    },
+    {
+     "t": "h3",
+     "x": "Supervised movement training"
+    },
+    {
+     "t": "p",
+     "x": "After wound review and clearance, therapists select tasks such as reaching, grasping and releasing. Stimulation is coordinated with selected movements; exercises progress according to ability."
+    },
+    {
+     "t": "h3",
+     "x": "Home practice and review"
+    },
+    {
+     "t": "p",
+     "x": "A prescribed home programme follows supervised sessions. The patient or trained caregiver uses the device's authorised activation method according to professional instructions. The team reviews functional progress, stimulation tolerance and equipment performance. Patients should not change programmed settings themselves or improvise with other stimulation devices."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of vagus nerve stimulation and device components",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology or component",
+      "Important distinction"
+     ],
+     "rows": [
+      [
+       "Implantable pulse generator",
+       "Provides programmed stimulation; requires long-term battery and device management"
+      ],
+      [
+       "Cervical electrode lead",
+       "Transfers stimulation to the left vagus nerve"
+      ],
+      [
+       "External clinical programming system",
+       "Allows trained clinicians to configure therapy and therapists to coordinate stimulation"
+      ],
+      [
+       "Patient activation accessory",
+       "Supports prescribed home practice after training"
+      ],
+      [
+       "Epilepsy or depression VNS",
+       "Different indication and treatment pattern; not automatically interchangeable"
+      ],
+      [
+       "Transcutaneous auricular or cervical VNS",
+       "Uses skin electrodes; evidence and device approvals are separate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timing matters. Ordinary stimulators or epilepsy implants cannot be assumed to reproduce the tested protocol. Confirm model, accessories, programming expertise and manufacturer support."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research is investigating how stimulation timing, therapy dose and patient characteristics influence learning. Non-invasive VNS is attractive because it avoids implant surgery, but studies use differing devices, stimulation sites and rehabilitation schedules. The December 2026 systematic review of invasive and transcutaneous VNS reported positive pooled motor effects alongside considerable heterogeneity across trials. [9] It does not establish that the approaches are clinically interchangeable."
+    },
+    {
+     "t": "p",
+     "x": "The 2026 American Heart Association/American Stroke Association guideline states that VNS combined with intensive task-directed practice may be considered for eligible people with upper-limb hemiparesis (Class 2b, Level B-R). [7] The recommendation is permissive rather than a requirement for every stroke survivor."
+    },
+    {
+     "t": "p",
+     "x": "Research must clarify patient selection, therapy dose and long-term value. US approval does not extend to other devices or jurisdictions."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, previous surgery and device revision",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Previous neck surgery complicates assessment. Pacemakers and defibrillators require interaction checks. Document baseline voice and swallowing difficulties."
+    },
+    {
+     "t": "p",
+     "x": "If progress is limited, reassess pain, fatigue, contracture, sensation, original injury, practice and device records before considering another operation."
+    },
+    {
+     "t": "p",
+     "x": "A depleted battery, damaged lead, infection or malfunction can necessitate replacement or removal. Revision carries additional risks from scar tissue around the nerve and adjacent structures. Patients should know who will provide device interrogation, replacement and emergency support after they return home. Device support is a long-term responsibility, not merely a component of the initial admission."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Paired VNS success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "VNS-REHAB randomised pivotal trial, 2021 (108 participants) [2]",
+       "After six weeks of supervised therapy, average FMA-UE improvement was 5.0 points with active VNS versus 2.4 with control; difference 2.6 points."
+      ],
+      [
+       "Same trial, 90-day response [2]",
+       "At least six points of FMA-UE improvement occurred in 23/53 (47%) active versus 13/55 (24%) control participants. Both groups received implanted devices and rehabilitation."
+      ],
+      [
+       "Two-year follow-up, 2026 [4]",
+       "Among 49 participants with available data, mean FMA-UE gain from baseline was 7.51 points. Both original groups received active therapy by then; no continuing randomised comparison."
+      ],
+      [
+       "Cochrane review, March 2026 [3]",
+       "Ten trials, 547 participants: very low certainty about short-term motor and activity benefits across varied invasive and non-invasive methods."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The pivotal trial was manufacturer-funded. Longer-term follow-up suggests gains can persist in selected participants, but incomplete follow-up and crossover limit causal conclusions. The six-point responder threshold measures motor impairment, not complete independence. Ask your therapist which changes would matter in your daily routine, and whether they are plausible given your current abilities."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of paired vagus nerve stimulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful surgical preparation and monitoring help manage risk. Temporary neck or chest discomfort, bruising, cough or voice changes may occur. Some patients experience stimulation discomfort or swallowing difficulties. Adjustments require professional review."
+    },
+    {
+     "t": "p",
+     "x": "Implantation can cause infection, bleeding, nerve or blood vessel injury and vocal cord weakness or paralysis, which may persist. Anaesthetic and cardiac complications, including clinically important slowing of the heart, can occur. Device malfunction, lead damage or infection may require further surgery. Rare severe complications can be life-threatening. [5,6]"
+    },
+    {
+     "t": "p",
+     "x": "Vivistim is MR Conditional, not unrestricted MRI-safe. The exact implant configuration and current manufacturer conditions must be checked before scanning. Shortwave, microwave and therapeutic ultrasound diathermy are prohibited because they can cause serious tissue injury even when the device is off. Tell every clinician about the implant. [6]"
+    },
+    {
+     "t": "p",
+     "x": "Benefits vary; some patients may not improve despite completing the programme. The treatment decision should reflect both realistic functional goals and willingness to accept long-term device care."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Observe wounds, voice, swallowing and cardiovascular status"
+      ],
+      [
+       "Initial postoperative days",
+       "Wound care and recovery; avoid strain as advised"
+      ],
+      [
+       "Around 10 days in the implantation study [5]",
+       "Rehabilitation commenced after postoperative assessment; timing may vary"
+      ],
+      [
+       "Six supervised weeks in pivotal trial [2]",
+       "Repeated personalised arm and hand training, three sessions weekly"
+      ],
+      [
+       "Following months",
+       "Prescribed home exercises, functional reassessment and device reviews"
+      ],
+      [
+       "Long term",
+       "Maintain practice, monitor device function and manage stroke risk factors"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Adapt practice to pain, fatigue and ability; caregivers should not force movements. Ask about bathing, lifting and driving after surgery. Carry device identification."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for breathing difficulty, rapidly expanding neck swelling, sudden neurological symptoms, collapse or chest pain. Fever, wound discharge, persistent new hoarseness, painful stimulation or difficulty swallowing requires prompt medical assessment. If malfunction is suspected, stop the session and contact the treating team according to the device instructions. Do not wait for an overseas consultation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for specialist stroke rehabilitation?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "International patients may seek an integrated assessment from stroke neurology, rehabilitation medicine, occupational therapy and physiotherapy teams in India. A specialist can identify whether the major barrier to arm use is motor weakness, pain, spasticity, reduced sensation or difficulty planning movement. These findings matter more than the availability of any one technology."
+    },
+    {
+     "t": "h3",
+     "x": "Evidence-based rehabilitation options"
+    },
+    {
+     "t": "p",
+     "x": "A structured programme may combine repetitive functional practice, individualised strengthening, management of muscle tone and compensatory techniques. Where indicated, speech and swallowing therapy, psychological support and mobility training can address other consequences of stroke. Established interventions remain appropriate while the eligibility and access questions surrounding paired VNS are investigated. [7,8]"
+    },
+    {
+     "t": "h3",
+     "x": "Confirming device-specific access"
+    },
+    {
+     "t": "p",
+     "x": "The Indian medical device regulatory framework requires appropriate authorisation. [10] We have not independently confirmed a valid Indian authorisation for Vivistim or a centre providing the complete approved therapy pathway. Availability of epilepsy VNS or other stimulation equipment does not establish availability of paired VNS for stroke. A patient should request written evidence of lawful access, trained implanting and rehabilitation professionals, programming support and maintenance arrangements before booking travel."
+    },
+    {
+     "t": "h3",
+     "x": "Practical value and continuity"
+    },
+    {
+     "t": "p",
+     "x": "An intensive rehabilitation programme may be useful when equivalent local services are difficult to access. Costs should be compared against the entire course of treatment, including accommodation, attendant needs and outpatient therapy. Consider whether a local programme would provide better continuity without the disruption of international travel. Verify hospital quality credentials and staff expertise directly; accreditation alone cannot establish suitability for this treatment. Agree on functional goals and outcome measures with the team before beginning rehabilitation, and plan for home-country follow-up from the outset."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of paired VNS and stroke rehabilitation for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No verified Indian Vivistim package can be quoted. Where lawful access exists, budget for implantation and rehabilitation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential cost component",
+      "Clarify in writing"
+     ],
+     "rows": [
+      [
+       "Specialist assessments and investigations",
+       "Additional cardiac, voice or swallowing evaluation"
+      ],
+      [
+       "Implant, surgery and anaesthesia",
+       "Exact device model, accessories, lawful supply and warranty"
+      ],
+      [
+       "Hospital care",
+       "Additional observation, complications or revision"
+      ],
+      [
+       "Programming and therapy sessions",
+       "Number of sessions, reassessments and home-training support"
+      ],
+      [
+       "Long-term device care",
+       "Battery replacement, technical support and follow-up"
+      ],
+      [
+       "Travel and accommodation",
+       "Attendant, accessibility, insurance and extended stay"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For conventional rehabilitation, request a separate quote showing treatment intensity and professional supervision. Compare the total care pathway rather than the initial admission charge. Do not pay a deposit for an implant whose availability and legal status are unconfirmed."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a stroke rehabilitation team with expertise in chronic upper-limb motor impairment and objective functional assessment. If implantation is proposed, request documented device-specific training, anaesthetic and cardiac monitoring capabilities, access to urgent surgery and trained therapists who can deliver the paired protocol."
+    },
+    {
+     "t": "p",
+     "x": "Confirm programming, maintenance, response assessment and home-country support. Seek an independent opinion if a provider promises complete recovery or recommends surgery without evaluating residual movement."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your stroke rehabilitation journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Send your original stroke imaging and reports, medication list, rehabilitation assessments, information about existing implants and a summary of current daily activities. Confirm your clinical stability, treatment objectives and realistic duration of stay. Obtain a written plan for conventional rehabilitation or a documented, lawful device-specific pathway if one is proposed."
+    },
+    {
+     "t": "h3",
+     "x": "During your stay"
+    },
+    {
+     "t": "p",
+     "x": "Arrange accessible accommodation, transport and attendant support where needed. The rehabilitation team should establish a baseline, agree meaningful objectives and reassess progress. Ensure you have a clear point of contact for new symptoms and understand which activities can be practised independently."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain individual fitness-to-travel clearance, taking account of mobility, recent surgery, recurrent stroke risk and the demands of a long flight. [11] Carry discharge records, therapy assessments, any implant identification and programming records, and a written follow-up plan. Confirm a local rehabilitation clinician and, if implanted, qualified device support before departure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning stroke rehabilitation with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Stroke recovery affects the entire family, bringing difficult questions about therapy intensity, recovery potential and extended stays abroad, yet you should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical records for specialist second opinions comparing conventional rehabilitation programmes against device-assisted interventions. Where paired vagus nerve stimulation is considered, we encourage confirming the exact indication, regulatory authorisation and long-term device support; we never offer unverified implantation or imply US approval guarantees local access, while arranging personalised written estimates comparing therapy schedules, clinical services and expected follow-up for appropriate care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation where required, and hospital admission and discharge arrangements. A dedicated contact stays alongside you throughout your rehabilitation journey to support clinical team communication so your family can focus calmly on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise follow-up appointments, complete medical records and safe return preparations. Surgical decisions, rehabilitation goals and travel clearance always remain with qualified doctors, and we endeavour to connect your specialists with local clinicians afterwards to preserve recovery continuity. Have questions or reports ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about paired VNS",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does Vivistim cure paralysis after stroke?"
+    },
+    {
+     "t": "p",
+     "x": "No. It may improve selected arm movements when paired with rehabilitation. It does not reverse the original brain injury or guarantee independence."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can it help many years after a stroke?"
+    },
+    {
+     "t": "p",
+     "x": "The evidence concerns chronic stroke. A specialist assesses residual movement and therapy potential rather than assuming the elapsed time alone determines eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is it brain surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. The implant involves the vagus nerve in the neck and a generator in the chest, not a craniotomy. It still involves operative and anaesthetic risks."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is it approved for haemorrhagic stroke?"
+    },
+    {
+     "t": "p",
+     "x": "The FDA indication is chronic ischaemic stroke. Benefits for haemorrhagic stroke are not established under that approval."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can it improve walking or speech?"
+    },
+    {
+     "t": "p",
+     "x": "The approved purpose concerns arm and hand motor impairment. Other deficits need their own rehabilitation assessment."
+    },
+    {
+     "t": "h3",
+     "x": "6. How much supervised therapy is required?"
+    },
+    {
+     "t": "p",
+     "x": "The pivotal study used 18 sessions over six weeks before home practice. Individual programmes should be prescribed by a trained team."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is non-invasive ear stimulation the same?"
+    },
+    {
+     "t": "p",
+     "x": "No. It uses a different delivery method; the evidence and regulatory status are separate."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I have MRI after implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Only when the exact device configuration meets the current manufacturer MRI conditions and the imaging team confirms safety."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I stop my stroke prevention medicines?"
+    },
+    {
+     "t": "p",
+     "x": "No. Continue prescribed treatment unless your clinician directs a change. Implantation does not prevent another stroke."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if rehabilitation does not improve my hand?"
+    },
+    {
+     "t": "p",
+     "x": "The team reassesses barriers, function and device performance. An implant cannot guarantee response; adaptive strategies may still improve daily independence."
+    },
+    {
+     "t": "h3",
+     "x": "11. Is Vivistim available in India?"
+    },
+    {
+     "t": "p",
+     "x": "Indian authorisation and routine access were not independently verified. Confirm both with relevant authorities and the manufacturer before planning treatment."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a specialist opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Reports and functional assessments support preliminary review; eligibility and travel fitness require individual clinical evaluation."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for stroke rehabilitation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your stroke reports, rehabilitation history and functional priorities with us for coordination of a specialist opinion about established rehabilitation and relevant device-assisted options. This educational guide does not advertise Vivistim implantation in India or replace individual medical assessment. Qualified clinical and regulatory review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Vivistim Paired VNS for Stroke: Evidence and Rehabilitation",
+  "H1": "Paired Vagus Nerve Stimulation for Stroke Rehabilitation (Vivistim): International Patient Guide",
+  "URL slug": "/neurosurgery/paired-vagus-nerve-stimulation-stroke-rehabilitatio n/",
+  "Primary keyword": "Paired vagus nerve stimulation for stroke rehabilitation",
+  "Secondary keywords": "Vivistim stroke therapy; chronic ischaemic stroke arm rehabilitation; Vivistim availability in India",
+  "Search intent": "Clinical evidence, rehabilitation options, eligibility and access",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; no unverified commercial offer markup",
+  "Meta description": "Learn about Vivistim paired VNS, stroke arm rehabilitation, clinical outcomes, safety, regulatory status and specialist assessment for international patients."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US FDA. Vivistim System, PMA P210007, approval 27 August 2021.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210007"
+  },
+  {
+   "n": 2,
+   "text": "Dawson et al. VNS-REHAB randomised pivotal trial. Lancet, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33894832/"
+  },
+  {
+   "n": 3,
+   "text": "Everard et al. Vagus nerve stimulation to improve post-stroke motor function and activity. Cochrane, March 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41823357/"
+  },
+  {
+   "n": 4,
+   "text": "Two-year retention of benefits after paired VNS in stroke. Neurology, 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13382849/"
+  },
+  {
+   "n": 5,
+   "text": "Implantation experience from the VNS-REHAB trial. J Clin Neurosci, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36182812/"
+  },
+  {
+   "n": 6,
+   "text": "Vivistim. Manufacturer MRI and safety information, accessed December 2026.",
+   "url": "https://www.vivistim.com/mri-safety-information/"
+  },
+  {
+   "n": 7,
+   "text": "Richards et al. AHA/ASA adult stroke rehabilitation and recovery guideline. Stroke, 2026.",
+   "url": "https://doi.org/10.1161/STR.0000000000000536"
+  },
+  {
+   "n": 8,
+   "text": "NICE. Stroke rehabilitation in adults, NG236, 2023.",
+   "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+   "n": 9,
+   "text": "Invasive and transcutaneous VNS for upper-limb recovery after stroke: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43076839/"
+  },
+  {
+   "n": 10,
+   "text": "CDSCO. Indian medical device regulatory framework.",
+   "url": "https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book. Medical tourism. 2026 edition.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

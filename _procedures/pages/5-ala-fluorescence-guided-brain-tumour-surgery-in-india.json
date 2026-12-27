@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Fluorescence-Guided Brain Tumour Surgery",
+ "fact_pills": [
+  "5-ALA guided removal",
+  "High-grade gliomas",
+  "Craniotomy",
+  "Oral agent before",
+  "General or awake",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks",
+  "Neuro-oncology team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of fluorescence-guided brain tumour surgery: blue light makes the tumour glow pink"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view under blue-violet light with the tumour glowing pink against the surrounding brain",
+   "caption": "Surgical view: under blue light the tumour glows pink."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a brain tumour that has blurred borders and surrounding swelling",
+   "caption": "Before surgery: the tumour has blurred borders and swelling."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing a cavity below the replaced bone flap and titanium plates",
+   "caption": "After surgery: a cavity below the replaced bone flap."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned scalp incision and skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain surface exposed under normal light"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing pink glowing tumour under blue light"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap being fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Planned incision and skull opening."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Brain exposed under normal light."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Glowing tumour removed within safe limits."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Bone flap fixed back in place."
+  }
+ ]
+}

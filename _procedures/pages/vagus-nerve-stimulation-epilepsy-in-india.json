@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Vagus Nerve Stimulation",
+ "fact_pills": [
+  "VNS",
+  "Fewer seizures",
+  "Neck lead + generator",
+  "Usually general",
+  "One to two hours",
+  "Same day or overnight",
+  "Days to weeks",
+  "After early recovery",
+  "Regular device checks",
+  "Time for checks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a lead on the vagus nerve joined to a generator in the chest"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of electrodes wrapped around the left vagus nerve",
+   "caption": "Surgical view: soft electrodes wrap around the left vagus nerve."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head and chest with brain seizures",
+   "caption": "Before surgery: seizures continue in the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head and chest with a generator joined to the vagus nerve",
+   "caption": "After surgery: mild pulses travel along the vagus nerve to the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of planned cuts on the neck and chest"
+  },
+  "step-2": {
+   "alt": "Illustration of the vagus nerve between the neck vessels"
+  },
+  "step-3": {
+   "alt": "Illustration of electrodes being wrapped around the vagus nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator being placed under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Neck and chest cuts planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Left vagus nerve reached."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lead placed on the nerve."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

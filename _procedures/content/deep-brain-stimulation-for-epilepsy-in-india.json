@@ -1,0 +1,778 @@
+{
+ "source": "Neuro_104_Deep_Brain_Stimulation_for_Epilepsy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 104",
+ "title": "Deep Brain Stimulation for Epilepsy in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of deep brain stimulation for epilepsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some patients have seizure networks that are too extensive, bilateral or closely related to essential brain functions for removal to be a suitable option. Deep brain stimulation (DBS) offers a different strategy: modifying electrical activity within a network involved in seizure propagation."
+    },
+    {
+     "t": "p",
+     "x": "For selected adults with drug-resistant focal epilepsy, electrodes implanted in the anterior nuclei of the thalamus (ANT) deliver electrical pulses from a programmable generator. The aim is to reduce seizure frequency and severity rather than remove an epileptic focus or promise a cure. Treatment usually continues alongside antiseizure medicines."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist evaluation before international patients travel to India, including assessment of whether resection, ablation, neuromodulation or continued medical care is preferable."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Epilepsy DBS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Established target",
+       "Bilateral anterior nuclei of the thalamus (ANT)"
+      ],
+      [
+       "Principal objective",
+       "Reduce disabling drug-resistant focal seizures"
+      ],
+      [
+       "Approach",
+       "Stereotactic brain electrode placement and implanted pulse generator"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or selected awake techniques, depending on the plan"
+      ],
+      [
+       "Operating time",
+       "Several hours; may involve staged procedures"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days if uncomplicated; longer when necessary"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks, depending on neurological status and wound healing"
+      ],
+      [
+       "Programming",
+       "Initial activation and repeated adjustments over months or longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow time for evaluation, implantation, wound review and initial programming; confirm individually"
+      ],
+      [
+       "Treating specialists",
+       "Epileptologist, functional neurosurgeon and trained DBS programming team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning descriptions, not guaranteed timelines. Continued specialist access is essential after discharge."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding seizure networks and thalamic stimulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Focal seizures originate within networks in one cerebral hemisphere and may spread to other regions, sometimes producing bilateral convulsions. The thalamus is a deep brain structure that helps coordinate communication between different cortical and subcortical regions. Its anterior nucleus participates in circuits involving the hippocampus and other limbic structures."
+    },
+    {
+     "t": "p",
+     "x": "ANT stimulation aims to alter the activity of these interconnected networks. It is not designed to destroy the stimulated tissue. Its exact therapeutic mechanisms remain incompletely understood, and stimulation does not necessarily interrupt each individual seizure. Conventional ANT-DBS typically delivers pulses according to a clinician-programmed schedule rather than waiting to detect a particular seizure pattern."
+    },
+    {
+     "t": "p",
+     "x": "The target differs from those commonly selected for Parkinson's disease or tremor; experience with movement disorder DBS alone does not establish expertise in epilepsy stimulation."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for epilepsy DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential role or limitation"
+     ],
+     "rows": [
+      [
+       "Drug-resistant focal epilepsy",
+       "Established principal indication for ANT-DBS in selected adults"
+      ],
+      [
+       "Multifocal focal-onset epilepsy",
+       "Network modulation may be considered when safe focal removal is unsuitable"
+      ],
+      [
+       "Persistent focal seizures after resection",
+       "Reassess for residual removable focus or neuromodulation"
+      ],
+      [
+       "Persistent seizures after VNS",
+       "ANT-DBS may be considered after reviewing the diagnosis and response"
+      ],
+      [
+       "Lennox-Gastaut syndrome",
+       "Centromedian thalamic stimulation is a distinct, developing approach with limited trial evidence [7]"
+      ],
+      [
+       "Other generalised epilepsies",
+       "Target-specific evidence and regulatory status must be evaluated; not routine ANT indications"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for epilepsy DBS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drug resistance generally means failure of two appropriately chosen and adequately used medication schedules to achieve sustained seizure freedom. ILAE consensus supports timely surgical evaluation once resistance is established [1]. Evaluation is not the same as eligibility for implantation."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA-approved ANT-DBS indication applies to adults with focal-onset seizures, with or without progression to bilateral convulsions, refractory to at least three antiseizure medicines. Evidence supporting that indication involved patients averaging at least six seizures monthly over the previous three months, without intervals exceeding 30 days [2]. This is a US regulatory framework, not an Indian authorisation."
+    },
+    {
+     "t": "p",
+     "x": "Candidates need realistic expectations, suitable medical fitness and capacity for continuing device management. Uncontrolled infection, significant bleeding risk, untreated severe psychiatric problems or an uncertain epilepsy diagnosis may require further evaluation or deferral. If seizures are safely resectable, potentially seizure-free outcomes deserve discussion before DBS."
+    },
+    {
+     "t": "p",
+     "x": "A prolonged convulsive seizure lasting five minutes or repeated seizures without recovery require emergency local care and the prescribed rescue plan. Do not travel to seek emergency treatment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to epilepsy DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Medication optimisation",
+       "Review seizure classification, adherence, interactions and tolerability"
+      ],
+      [
+       "Dietary therapy",
+       "Selected patients under specialist medical and dietetic supervision"
+      ],
+      [
+       "Resective epilepsy surgery",
+       "A safely removable seizure-generating region offers potential seizure freedom"
+      ],
+      [
+       "Laser ablation",
+       "Selected well-localised targets where technology is suitable and available"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "Alternative implanted therapy that avoids brain electrode placement"
+      ],
+      [
+       "Responsive neurostimulation (RNS)",
+       "Selected focal epilepsy with defined targets, where legally accessible"
+      ],
+      [
+       "Corpus callosotomy",
+       "Selected patients with severe injurious drop attacks"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Choice requires a balanced discussion of surgical risk, potential seizure reduction, cognition, psychiatric health, maintenance and local access. No direct comparison establishes a universally superior neuromodulation device [3]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed seizure history and diary",
+       "Identify disabling events, frequency, severity and baseline injuries"
+      ],
+      [
+       "Medication and treatment history",
+       "Confirm appropriate treatment trials and prior surgical or device response"
+      ],
+      [
+       "Prolonged video-EEG",
+       "Confirm epileptic events and determine onset patterns"
+      ],
+      [
+       "Epilepsy-protocol MRI",
+       "Identify structural disease and assess options for focal treatment"
+      ],
+      [
+       "High-resolution targeting MRI and CT",
+       "Support stereotactic planning and anatomical localisation"
+      ],
+      [
+       "PET, SPECT or invasive EEG when indicated",
+       "Clarify seizure localisation when non-invasive findings are discordant"
+      ],
+      [
+       "Neuropsychological and psychiatric assessment",
+       "Document memory, mood, behaviour and decision-making needs"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Evaluate bleeding, infection, existing implants and general fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary conference considers all findings. Invasive EEG is not automatically necessary for DBS itself but may help establish whether a potentially curative resection is possible. Baseline mood and memory measures also support subsequent assessment of stimulation effects. Bring original scans."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is deep brain stimulation for epilepsy performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The surgical team plans bilateral electrode positions using detailed brain imaging and stereotactic navigation. In the operating theatre, electrodes are inserted through small skull openings into the selected thalamic targets. Imaging and other appropriate checks help the team assess placement."
+    },
+    {
+     "t": "p",
+     "x": "The implanted pulse generator is usually positioned beneath the skin of the upper chest and connected to the brain leads by extensions beneath the skin. Implantation may occur in one operation or in stages. The team monitors neurological function, seizures, wound healing and hardware position afterwards."
+    },
+    {
+     "t": "p",
+     "x": "Stimulation is generally activated after early recovery, at a time chosen by the treating team. The clinician selects contacts and adjusts stimulation according to tolerability and seizure patterns. Benefits may develop gradually; an early lack of improvement does not necessarily predict the final outcome [3]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of DBS targets and implant components",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Target or component",
+      "Purpose and considerations"
+     ],
+     "rows": [
+      [
+       "Anterior thalamic nucleus (ANT)",
+       "Best-established target for adult drug-resistant focal epilepsy"
+      ],
+      [
+       "Centromedian nucleus (CM)",
+       "Investigated for Lennox-Gastaut syndrome and other distributed seizure networks"
+      ],
+      [
+       "Hippocampal or pulvinar targets",
+       "Specialised or investigational strategies; not equivalent to established ANT therapy"
+      ],
+      [
+       "Directional or conventional leads",
+       "May allow different stimulation field configurations; model-specific evidence matters"
+      ],
+      [
+       "Non-rechargeable generator",
+       "Requires replacement when battery capacity becomes insufficient"
+      ],
+      [
+       "Rechargeable generator",
+       "Requires regular patient or caregiver charging; eventual replacement still possible"
+      ],
+      [
+       "Patient controller",
+       "Enables approved device functions within clinician-defined limits"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Device choice should consider the intended target, compatibility, authorisation, battery management, MRI restrictions and the ability to service it in the patient's home country."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Improved MRI visualisation, stereotactic planning and postoperative lead reconstruction can support anatomical targeting. Directional stimulation may help shape the electrical field around selected contacts, but superior long-term seizure outcomes are not established for every lead or platform. Some newer generators can record selected local electrical signals; sensing capability alone does not make the system an approved seizure-responsive device."
+    },
+    {
+     "t": "p",
+     "x": "Research is exploring stimulation guided by brain signals, connectivity-based target selection and alternative thalamic nuclei. A 2026 systematic review found differences across reported targets but cautioned against ranking them because populations and study methods varied [8]."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA expanded a particular DBS system's indication to adult refractory focal epilepsy in April 2018 [2]. Approval for movement disorders does not automatically extend to epilepsy, other targets, children or adaptive stimulation. The precise Indian regulatory status and proposed model must be confirmed before implantation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex epilepsy and revision DBS surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Patients with prior brain surgery, implanted VNS or unusual anatomy may need tailored imaging, trajectory planning and device compatibility checks. Previous unsuccessful surgery does not automatically exclude DBS, although potentially treatable residual seizure sources should be reconsidered."
+    },
+    {
+     "t": "p",
+     "x": "When benefit decreases, review seizure classification, medicine changes, diary reliability, device settings, battery condition, lead location and electrical integrity before assuming the system has failed. Revision may be necessary for lead displacement, hardware damage or infection. Generator replacement is usually less extensive than initial lead implantation but still requires surgery. Removing or switching off the device does not reverse a permanent surgical complication."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "SANTE randomised trial, 110 adults, 2010 [4]",
+       "At the final blinded month, median seizure reductions were 40.4% with active stimulation and 14.5% without stimulation."
+      ],
+      [
+       "SANTE five-year follow-up, 2015 [5]",
+       "Median seizure frequency fell 69% from baseline; serious device-related adverse events were reported in 34% by five years."
+      ],
+      [
+       "SANTE extended follow-up, 2021 [6]",
+       "Median seizure reduction at seven years was 75%; the most severe focal-to-bilateral convulsions fell 71%."
+      ],
+      [
+       "FRANCE randomised study, 61 adults after VNS failure, 2026 [9]",
+       "At 12 months, median severe seizure reduction was 44% with DBS versus 6% with medical treatment; the comparison did not reach statistical significance (p = 0.09)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Long-term SANTE results are uncontrolled after the blinded phase, with treatment changes and participant attrition. They cannot establish an individual probability of seizure freedom. The FRANCE study provides additional controlled evidence but its primary result was inconclusive."
+    },
+    {
+     "t": "p",
+     "x": "For alternative targets, the small ESTEL randomised trial in Lennox-Gastaut syndrome did not show a statistically significant benefit for its diary-based primary endpoint, although EEG-recorded outcomes favoured stimulation [7]. A 2026 review of 86 reports (1,713 patients) estimated a 66% responder rate, defined as a reduction of at least 50% in seizures, and 14% study-defined seizure freedom across heterogeneous targets [8]. These pooled figures are not direct comparisons or personal forecasts."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of deep brain stimulation for epilepsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, careful planning and postoperative monitoring help manage the risks of implanting and maintaining a brain stimulation system. Temporary scalp or chest discomfort, swelling and fatigue may occur. Some stimulation-related symptoms can improve with adjustment; changes in mood, memory or seizure pattern should be discussed promptly with the team."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include intracranial bleeding, infection, neurological injury, anaesthetic problems, seizures around surgery and hardware displacement or failure. Some complications can result in permanent disability or death. Infection may require device removal, and future generator replacement or lead revision can expose patients to additional surgical risks."
+    },
+    {
+     "t": "p",
+     "x": "Depression, suicidal thoughts and memory difficulties warrant careful assessment before and after implantation. Persistent seizures still carry risks of injury, status epilepticus and sudden unexpected death in epilepsy (SUDEP); DBS does not eliminate those risks. MRI and other procedures require model-specific safety checks. Certain forms of therapeutic diathermy are contraindicated [2,3]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "Early inpatient recovery",
+       "Neurological observations, seizure management and wound checks"
+      ],
+      [
+       "First several weeks",
+       "Wound review, gradual activity and initial programming as directed"
+      ],
+      [
+       "Following months",
+       "Adjust stimulation, record seizures and monitor mood, memory and battery status"
+      ],
+      [
+       "Long-term follow-up",
+       "Review medication, device function, safety precautions and replacement needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid strenuous activity until the surgeon clears it. Continue prescribed medicines and seizure precautions; driving depends on local legal requirements and clinical advice, not the presence of a DBS implant. Discuss workplace hazards, bathing, swimming and sleep safety. Rehabilitation or psychological support may be useful when disability or mood symptoms interfere with daily life."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local emergency assessment for new weakness, severe headache, confusion, prolonged seizures, fever with wound changes or suicidal intent. Do not wait for an overseas programming appointment. Obtain treating-team approval before air travel and carry the implant identification card and rescue medication plan."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for deep brain stimulation for epilepsy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A coordinated epilepsy and functional neurosurgery programme can help patients who have tried several medicines and need a broader assessment of their treatment options. In India, selected tertiary services provide stereotactic DBS alongside epilepsy investigation. Jaslok Hospital in Mumbai, for example, specifically lists anterior thalamic DBS for refractory epilepsy when resection is unsuitable [10]. This is evidence of a reported service, not an endorsement or confirmation of a particular implant's availability."
+    },
+    {
+     "t": "p",
+     "x": "A useful second opinion may identify a focal treatment, further video-EEG monitoring or a different neuromodulation approach rather than confirm DBS automatically. Multidisciplinary review is particularly important when prior surgery or VNS has not provided adequate relief. Ask whether the centre has expertise in programming for epilepsy as well as implantation, and access to psychiatric support and emergency care."
+    },
+    {
+     "t": "p",
+     "x": "For international families, obtaining a coordinated evaluation and written estimate may make treatment planning more manageable. Compare accredited facilities using current accreditation scope, clinical capability, implant support and continuity of care rather than advertised savings or rankings. A lower initial cost does not establish clinical quality or lifetime affordability."
+    },
+    {
+     "t": "p",
+     "x": "Before booking travel, confirm the target, model, lawful device access, potential waiting time and arrangements for programming and replacement in your home country. The ability to obtain ongoing care is central to deciding whether overseas implantation is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of deep brain stimulation for epilepsy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends heavily on the chosen implant system and the complexity of the evaluation and operation. Request an itemised written estimate that separates initial treatment from continuing device expenses."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Presurgical evaluation",
+       "Video-EEG, MRI, additional localisation and specialist consultations"
+      ],
+      [
+       "Implant and surgery",
+       "Leads, extensions, generator, theatre, anaesthesia and imaging"
+      ],
+      [
+       "Inpatient care",
+       "Room, monitoring, medicines and additional care if complications arise"
+      ],
+      [
+       "Programming and maintenance",
+       "Activation, repeated adjustments, charging equipment, future generator replacement and revision"
+      ],
+      [
+       "Travel and living expenses",
+       "Flights, accommodation, attendant, insurance and possible return visits"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask about quote validity, exclusions, cross-border warranty, servicing and alternative device options. A personalised estimate requires a clinical plan; neither price nor length of stay can be guaranteed."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek an epilepsy service with joint neurologist and neurosurgeon assessment, high-quality imaging, video-EEG and neuropsychological support. Confirm experience with the proposed thalamic target, stereotactic implantation and epilepsy-specific programming. Ask how electrode placement is checked, how complications are managed and how seizures and mood are monitored over time."
+    },
+    {
+     "t": "p",
+     "x": "Verify accreditation, implant documentation, emergency services and availability of compatible programmers. Arrange a named local follow-up clinician before implantation rather than assuming that an overseas team can manage the device remotely."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your epilepsy DBS treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical arrangements"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send EEG, original MRI, seizure diary, medication trials and previous operative or device reports"
+      ],
+      [
+       "Specialist evaluation",
+       "Discuss candidacy, alternatives, device model, cost and expected stay"
+      ],
+      [
+       "In India",
+       "Complete indicated testing, obtain informed consent and follow the admission plan"
+      ],
+      [
+       "Before departure",
+       "Arrange wound review, programming as appropriate, medical summary, device card and fitness-to-fly review"
+      ],
+      [
+       "After returning home",
+       "Maintain seizure records, medication, programming appointments and battery surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Confirm the emergency rescue plan and carry sufficient prescribed medicine in its original packaging. Remote consultations do not replace urgent treatment or in-person device servicing when needed."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning epilepsy DBS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering deep brain stimulation for drug-resistant epilepsy abroad involves long-term planning, and you should not have to manage it alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we organise seizure recordings, video-EEG findings, imaging and prior medicines or devices for second opinions comparing DBS with a resective operation, VNS or further investigation. We obtain personalised written estimates detailing the proposed implant, included programming visits and future maintenance expenses, encouraging families to plan compatible specialist and technical support at home early and communicating any device or service uncertainties openly rather than assuming availability."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive for confirmed care, we assist patients and attendants with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and recommended rehabilitation. A dedicated contact streamlines communication with your treating team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate review appointments, medical documents, fitness-to-travel assessment and ongoing communication between Indian specialists and your local neurologist for practical long-term care. Clinical decisions and clearance rest with qualified doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about epilepsy DBS",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does DBS cure epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "Its principal purpose is seizure reduction. Some people experience seizure-free intervals, but permanent seizure freedom cannot be promised."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is epilepsy DBS the same as Parkinson's DBS?"
+    },
+    {
+     "t": "p",
+     "x": "The basic hardware may be similar, but the brain targets, clinical indications, programming and outcome measures differ."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can I stop antiseizure medicines after DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Not routinely. DBS is adjunctive, and any medication change must be directed by your epileptologist."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is DBS suitable for generalised epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "ANT-DBS has established evidence for focal epilepsy. Other targets for generalised syndromes have more limited evidence and require specific review."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can children receive DBS for epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "Paediatric use requires specialised assessment and indication-specific regulatory and ethical review; the established US ANT indication is for adults."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can I have DBS after unsuccessful VNS?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Reassessment of seizure type, prior response, surgical options and implant compatibility is necessary."
+    },
+    {
+     "t": "h3",
+     "x": "7. How quickly will I notice a benefit?"
+    },
+    {
+     "t": "p",
+     "x": "Response varies; repeated programming over months may be required, and some people do not obtain meaningful improvement."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I feel the electrical pulses?"
+    },
+    {
+     "t": "p",
+     "x": "Many patients do not notice stimulation, but unusual sensations or other symptoms should be reported for assessment."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I undergo MRI with DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Only under the exact conditions allowed for your implanted system. Share your implant information with the MRI team beforehand."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will the battery need replacement?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, eventually. Rechargeable and non-rechargeable systems have different maintenance requirements depending on model and usage."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can the device be adjusted from my home country?"
+    },
+    {
+     "t": "p",
+     "x": "Confirm compatible equipment and trained clinicians locally. Remote programming is not universally available or authorised."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a medical opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We facilitate specialist review of existing records; additional testing or in-person evaluation may be needed."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for epilepsy DBS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your seizure history, medication records, EEG results and original brain imaging through dheerajbojwani.com. We facilitate an individualised assessment and help you clarify treatment options, device access and continuing care before travel. Final decisions depend on the treating specialists and regulatory requirements."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Deep Brain Stimulation for Epilepsy in India | DBS Guide",
+  "H1": "Deep Brain Stimulation for Epilepsy in India for International Patients",
+  "URL slug": "/deep-brain-stimulation-for-epilepsy-in-india/",
+  "Primary keyword": "Deep brain stimulation for epilepsy in India",
+  "Secondary keywords": "ANT DBS for epilepsy; epilepsy DBS surgery cost in India; drug-resistant epilepsy neuromodulation",
+  "Search intent": "Eligibility, evidence, implant access, cost and international follow-up",
+  "Meta description": "Explore DBS for drug-resistant epilepsy in India, anterior thalamic stimulation, clinical outcomes, safety, costs and personalised specialist assessment.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Verify service claims before publication."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE expert consensus. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 2,
+   "text": "US FDA. Medtronic DBS System for Epilepsy, PMA P960009/S219, 2018.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S219"
+  },
+  {
+   "n": 3,
+   "text": "Simpson HD et al. Practical considerations in epilepsy neurostimulation. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35700144/"
+  },
+  {
+   "n": 4,
+   "text": "Fisher R et al. Electrical stimulation of the anterior nucleus of thalamus for treatment of refractory epilepsy. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20331461/"
+  },
+  {
+   "n": 5,
+   "text": "Salanova V et al. Long-term efficacy and safety of thalamic stimulation for drug-resistant partial epilepsy. Neurology, 2015.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25663221/"
+  },
+  {
+   "n": 6,
+   "text": "Salanova V et al. The SANTÉ study at 10 years of follow-up: effectiveness, safety, and sudden unexpected death in epilepsy. Epilepsia, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33830503/"
+  },
+  {
+   "n": 7,
+   "text": "Dalic LJ et al. DBS of thalamic centromedian nucleus for Lennox-Gastaut syndrome (ESTEL trial). Ann Neurol, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34877694/"
+  },
+  {
+   "n": 8,
+   "text": "Mirjani MS et al. Deep brain stimulation for drug-resistant epilepsy: systematic review and meta-analysis of target-specific outcomes and adverse events. IBRO Neurosci Rep, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143992/"
+  },
+  {
+   "n": 9,
+   "text": "Chabardès S et al. Deep brain stimulation of the thalamus for intractable epilepsy (FRANCE study): a randomized clinical trial. Epilepsia, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41902639/"
+  },
+  {
+   "n": 10,
+   "text": "Jaslok Hospital. DBS surgery programme: epilepsy service information. Accessed December 2026.",
+   "url": "https://www.jaslokhospital.net/speciality/dbs-surgery-mumbai"
+  }
+ ]
+}

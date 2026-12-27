@@ -1,0 +1,782 @@
+{
+ "source": "Neuro_202_Focused_Ultrasound_Pallidothalamic_Tractotomy_for_Parkinsons_Disease.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 202",
+ "title": "Focused Ultrasound Pallidothalamic Tractotomy for Parkinson’s Disease: International Patient Guide",
+ "subtitle": "Clinical evidence guide | 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of focused ultrasound pallidothalamic tractotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For people with advanced Parkinson’s disease, the benefit of medication can become unpredictable. Movement may slow before the next dose, while involuntary movements can interrupt activities when medication is working."
+    },
+    {
+     "t": "p",
+     "x": "Magnetic resonance-guided focused ultrasound (MRgFUS) pallidothalamic tractotomy (PTT) uses concentrated ultrasound energy to create a permanent, small thermal lesion in a selected pathway deep within the brain. The objective is to reduce specific motor complications, rather than restore lost dopamine-producing neurons or stop disease progression. It requires neither an implanted stimulator nor a surgical opening in the skull."
+    },
+    {
+     "t": "p",
+     "x": "The United States approved an indication for this procedure in July 2025 [1]. Evidence published in 2026 highlights important differences between treating one side and both sides [2]. Indian indication-specific authorisation and routine availability have not been independently established for this guide. We facilitate specialist assessment of established alternatives and the evidence for this emerging option, not access to unverified treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Focused ultrasound PTT: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Clinical indication",
+       "Selected advanced idiopathic Parkinson’s disease with motor complications despite medication"
+      ],
+      [
+       "Target",
+       "Pallidothalamic tract, a pathway connecting pallidal output to the thalamus"
+      ],
+      [
+       "Approach",
+       "Transcranial MRI-guided thermal ablation"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake, with local anaesthesia for frame placement and individual comfort measures"
+      ],
+      [
+       "Treatment duration",
+       "Indicative: several hours including preparation; varies"
+      ],
+      [
+       "Hospitalisation",
+       "Observation or overnight admission may be needed; longer if symptoms develop"
+      ],
+      [
+       "Implant",
+       "No permanent hardware"
+      ],
+      [
+       "Staging",
+       "Second side only after reassessment; US indication specifies at least six months"
+      ],
+      [
+       "Recovery",
+       "Initial observation followed by weeks to months of functional review"
+      ],
+      [
+       "Stay in India",
+       "No verified PTT package or fixed stay; depends on actual treatment and clearance"
+      ],
+      [
+       "Specialist team",
+       "Movement disorder neurologist, functional neurosurgeon and MRgFUS team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the basal ganglia and pallidothalamic pathway",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Parkinson’s disease is associated with progressive loss of dopaminergic neurons and changes in the circuits that regulate voluntary movement. Altered activity in these circuits contributes to slowness, rigidity and other motor disturbances."
+    },
+    {
+     "t": "p",
+     "x": "The internal globus pallidus (GPi) is an important output structure. Fibres leaving it converge in the pallidothalamic pathway before reaching the thalamus. PTT interrupts a selected portion of that pathway, whereas pallidotomy targets the GPi itself. Thalamotomy generally addresses a different circuit associated with tremor."
+    },
+    {
+     "t": "p",
+     "x": "A lesion on one side primarily influences movements on the opposite side of the body, although effects beyond that side have been observed. Speech, posture and gait involve broader networks."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and motor complications addressed with PTT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical problem",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Wearing-off episodes",
+       "Reduce disability during periods of insufficient medication effect"
+      ],
+      [
+       "Levodopa-related dyskinesia",
+       "Reduce troublesome involuntary movements"
+      ],
+      [
+       "Bradykinesia",
+       "Improve selected measures of limb movement speed"
+      ],
+      [
+       "Rigidity",
+       "Reduce stiffness affecting limb function"
+      ],
+      [
+       "Asymmetric motor complications",
+       "Address disability predominantly on one body side"
+      ],
+      [
+       "Bilateral symptoms",
+       "Consider staged treatment only after a separate risk-benefit evaluation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This procedure is not a general treatment for dementia, autonomic dysfunction, hallucinations, atypical parkinsonism or every type of tremor. Non-motor symptoms and levodopa-resistant balance difficulties may remain even when limb motor scores improve."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A movement disorder specialist must confirm idiopathic Parkinson’s disease and establish which symptoms respond to levodopa, how much daily disability persists, and whether medication has been optimised. Under the US device indication, patients must be at least 30 years old, with the relevant pathway accessible to treatment [1]. This is an indication criterion, not proof of personal suitability."
+    },
+    {
+     "t": "p",
+     "x": "Patients considering an irreversible intervention need a realistic appraisal of cognition, mood, speech, swallowing, mobility and independence. Significant pre-existing axial disability, unstable medical or psychiatric illness, inability to cooperate during MRI, bleeding risks and unsuitable skull properties may make treatment inappropriate. MRI safety screening is essential."
+    },
+    {
+     "t": "p",
+     "x": "A patient who cannot undergo DBS for medical reasons may also have contraindications to focused ultrasound. For new sudden weakness, acute confusion, severe swallowing difficulty or sudden inability to walk, seek urgent local assessment rather than arrange travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to PTT",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Medication remains fundamental. Specialists may alter timing, formulation or combinations to improve motor fluctuations and dyskinesia. Exercise, physiotherapy, occupational therapy and speech therapy address daily function alongside medication."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "Key consideration"
+     ],
+     "rows": [
+      [
+       "Optimised oral or patch treatment",
+       "Often appropriate before a procedural intervention"
+      ],
+      [
+       "Continuous medication delivery",
+       "Selected patients with refractory fluctuations; access and maintenance vary"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Adjustable stimulation; requires implants, programming and ongoing care"
+      ],
+      [
+       "MRgFUS pallidotomy",
+       "Different target with separate clinical evidence and indications"
+      ],
+      [
+       "MRgFUS thalamotomy",
+       "Mainly considered for resistant tremor, not the full range of fluctuations"
+      ],
+      [
+       "Radiofrequency lesioning",
+       "Permanent lesion through a stereotactic intracranial electrode"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2022 European guidance supports DBS and selected infusion therapies for suitable advanced Parkinson’s patients [3]. It predates the specific US PTT approval. More recent expert recommendations emphasise specialist referral and the comparatively limited evidence for PTT"
+    },
+    {
+     "t": "p",
+     "x": "[4]. There is no established head-to-head proof that PTT is superior to modern DBS for comparable patients."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Detailed neurological examination",
+       "Confirms motor phenotype and measures baseline asymmetry"
+      ],
+      [
+       "On/off medication motor assessment",
+       "Separates levodopa-responsive disability from persistent impairment"
+      ],
+      [
+       "Motor diary and dyskinesia scale",
+       "Records daily fluctuations rather than a single clinic snapshot"
+      ],
+      [
+       "Brain MRI",
+       "Evaluates anatomy, alternative diagnoses and potential target accessibility"
+      ],
+      [
+       "Skull CT",
+       "Assesses ultrasound transmission characteristics and skull suitability"
+      ],
+      [
+       "Cognitive and psychological review",
+       "Assesses capacity, expectations, mood and vulnerability"
+      ],
+      [
+       "Speech, swallowing and gait evaluation",
+       "Establishes baseline function and possible cumulative risk"
+      ],
+      [
+       "Medical and MRI safety screening",
+       "Reviews implants, medicines, bleeding risk and ability to tolerate scanning"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring original imaging, not only reports. A suitable skull assessment does not mean that the lesion can be delivered safely in every patient. Medication adjustments before testing or treatment must be organised by the clinical team; do not withhold Parkinson’s medication independently."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is focused ultrasound PTT performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team reviews the diagnosis, target and functional goals before confirming consent. The patient is positioned in a specialised MRI-compatible focused ultrasound system. Head stabilisation and scalp preparation allow ultrasound transmission and accurate imaging."
+    },
+    {
+     "t": "p",
+     "x": "During the procedure, the ultrasound system concentrates energy within the planned region while MRI monitors temperature changes. Initial assessments help the team evaluate targeting and tolerability. Clinical checks of movement and neurological function guide decisions about whether proceeding is appropriate. Patients are generally awake so they can report symptoms and participate in examination."
+    },
+    {
+     "t": "p",
+     "x": "Once the clinical team has completed or stopped treatment, imaging and neurological observation help assess the immediate response. Staff monitor speech, balance, strength, sensation, comfort and medication needs. The treatment is not reversible once tissue has been ablated; an apparently satisfactory immediate response does not rule out delayed effects."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of PTT and related lesioning techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Distinction"
+     ],
+     "rows": [
+      [
+       "Unilateral MRgFUS PTT",
+       "One pathway treated; mainly intended for contralateral motor disability"
+      ],
+      [
+       "Staged bilateral MRgFUS PTT",
+       "Separate sessions; second procedure conditional on recovery and eligibility"
+      ],
+      [
+       "Radiofrequency PTT",
+       "Different delivery technique requiring intracranial electrode access"
+      ],
+      [
+       "Focused ultrasound pallidotomy",
+       "Targets the GPi rather than its outgoing fibre pathway"
+      ],
+      [
+       "Focused ultrasound thalamotomy",
+       "Targets a thalamic region, typically for tremor"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "PTT is not low-intensity ultrasound stimulation, ultrasound physiotherapy or blood-brain barrier opening. The absence of implanted equipment eliminates battery replacement, but also eliminates the ability to adjust stimulation settings after treatment."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "MRgFUS combines phased-array ultrasound, image-based targeting and temperature monitoring. Skull characteristics affect how efficiently energy can reach the intended area."
+    },
+    {
+     "t": "p",
+     "x": "The FDA decision dated 3 July 2025 expanded the Exablate Neuro indication to unilateral PTT for selected advanced idiopathic Parkinson’s disease with medication-refractory motor complications and, in eligible patients, a subsequent contralateral procedure at least six months later [1]. It applies to a specific device and jurisdiction. The FDA also lists required post-approval research [5]. This should not be interpreted as an endorsement of every focused ultrasound system or a general bilateral ablation recommendation."
+    },
+    {
+     "t": "p",
+     "x": "In July 2026, multicentre prospective results provided additional information about the trade-off between bilateral motor benefit and persistent neurological adverse effects [2]. Future controlled comparisons and longer observation are important for understanding durability, functional independence and the selection of patients for repeat intervention."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, staged bilateral treatment and recurrence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Parkinson’s disease commonly affects both sides, but severity and functional priorities differ. Treating the more disabling side first can provide information about the benefit, unwanted effects and remaining symptoms. The second session is not a predetermined completion of the first treatment."
+    },
+    {
+     "t": "p",
+     "x": "A specialist should reassess walking, balance, speech, swallowing, cognition and medication response after recovery. Persistent adverse effects or progression of axial impairment may outweigh potential additional benefit. A six-month minimum interval is not a guarantee of recovery or eligibility."
+    },
+    {
+     "t": "p",
+     "x": "Prior DBS, lesioning or other intracranial procedures complicate evaluation. MRI compatibility, previous lesion location and the risk of cumulative neurological impairment need individual review. If symptoms recur, medication response, disease progression and unrelated disorders should be assessed before considering another intervention. Repeat lesioning should not be offered as routine maintenance."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "PTT studies measure motor symptoms using standardised scales. MDS-UPDRS Part III assesses movement; off-medication testing measures performance when the effect of dopaminergic therapy is reduced."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Multicentre single-arm trial, 2026 [2]",
+       "54 received unilateral treatment; 40 received the second treatment. At three months after bilateral PTT, median within-patient improvement in off-medication limb motor scores was 32% from baseline. No control arm."
+      ],
+      [
+       "Safety follow-up, same trial [2]",
+       "Persistent moderate/severe adverse effects at 12 months after bilateral treatment were reported in 10/40 (25%); one patient had severe persistent loss of articulate speech."
+      ],
+      [
+       "Ikezawa et al., 2025 [6]",
+       "Nine patients; mean off-medication Part III score fell from 54.4 to 26.6 at three months after first treatment. Small uncontrolled study; one permanent freezing complication."
+      ],
+      [
+       "Gallay et al., 2020 and 2021 [7,8]",
+       "Early observational reports, including a 10-patient bilateral cohort with one-year follow-up, support further evaluation but cannot establish comparative effectiveness."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The multicentre trial was industry-funded and selected patients for progression to the second procedure. Its authors cautioned that additional motor gains from the second side were small relative to increased persistent harm. Different targets must not be pooled as equivalent: a randomised trial of GPi ablation [9] studied pallidotomy, not PTT. No universal PTT success rate is justified. Individual results vary."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of focused ultrasound PTT",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful imaging and repeated neurological checks help the team manage risk. Temporary scalp discomfort, headache, nausea, dizziness or imbalance may occur during or after treatment. Some symptoms can develop later as tissue swelling evolves."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include altered sensation, weakness, impaired coordination, speech or swallowing difficulties, freezing of gait and falls. The lesion is permanent; neurological deficits can persist, and serious complications can cause substantial disability. Bleeding, stroke and other medical complications are possible. The 2026 multicentre evidence identifies an important increase in persistent speech, gait and balance problems following staged bilateral treatment"
+    },
+    {
+     "t": "p",
+     "x": "[2]."
+    },
+    {
+     "t": "p",
+     "x": "The treating team should discuss both expected benefits and the possibility that a patient may lose abilities important to everyday life. New stroke-like symptoms, choking with breathing difficulty or reduced consciousness require immediate emergency care."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical assessment goals"
+     ],
+     "rows": [
+      [
+       "Treatment day and early observation",
+       "Neurological review, pain control, safe transfer and medication plan"
+      ],
+      [
+       "First days",
+       "Monitor delayed symptoms, mobility and hydration"
+      ],
+      [
+       "First weeks",
+       "Review falls, speech, swallowing and daily activities; guided rehabilitation"
+      ],
+      [
+       "Subsequent months",
+       "Reassess motor diaries, off periods, dyskinesia and functional goals"
+      ],
+      [
+       "Before any second stage",
+       "Repeat clinical assessment; evaluate persistent deficits and alternatives"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Balance changes can affect the ability to walk without assistance. Physiotherapy and occupational therapy may support safer mobility, while speech and swallowing assessment may be necessary. Medication should be reviewed by the neurologist rather than reduced abruptly because movement seems better."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assessment for sudden severe headache, new weakness, acute speech change, seizures or reduced consciousness. Persistent vomiting, repeated falls, deteriorating swallowing or worsening balance require prompt clinical advice. Driving and travel should resume only when appropriate medical and local licensing requirements are met."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for specialist Parkinson’s disease care?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist assessment rather than technology-first selection"
+    },
+    {
+     "t": "p",
+     "x": "India may be a suitable destination for an independent movement disorder evaluation, including review of levodopa response and advanced treatment options. For patients specifically interested in PTT, the first step is determining whether the procedure is clinically appropriate and lawfully offered. We have not confirmed the Indian device indication for unilateral or staged bilateral PTT. Availability of a focused ultrasound platform for tremor is not evidence that the centre offers this target for motor fluctuations."
+    },
+    {
+     "t": "h3",
+     "x": "Access to multidisciplinary care"
+    },
+    {
+     "t": "p",
+     "x": "A useful evaluation combines movement disorder neurology, functional neurosurgery, neuropsychology and rehabilitation. Indian specialist teams may assess established treatments such as DBS and medication optimisation. A 2026 review in Neurology India discusses MRgFUS for movement disorders [10], demonstrating professional interest without proving nationwide availability or regulatory status."
+    },
+    {
+     "t": "h3",
+     "x": "Clinical infrastructure and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Assess the actual experience of the team with the recommended target, imaging facilities, emergency resources and the ability to evaluate swallowing and gait. If considering an accredited hospital, verify current accreditation and its scope. Accreditation cannot replace evidence for an individual treatment. A plan for ongoing medication, physiotherapy and follow-up in your home country is particularly important because Parkinson’s disease requires long-term care."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and travel planning"
+    },
+    {
+     "t": "p",
+     "x": "A properly evaluated alternative may be less costly than pursuing an unavailable technology abroad. Compare total expenses, including possible repeated visits, follow-up and management of complications. International coordination can support communication and scheduling, but patients should not travel on the assumption that a particular lesioning procedure will be performed. Written confirmation and a locally appropriate treatment plan should come first."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for focused ultrasound PTT in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No verified Indian PTT treatment price or package is provided. Cost planning should follow confirmation of availability, indication and clinical eligibility. An assessment may lead to medication changes, DBS or another recommended option instead."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential quotation component",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Specialist assessments and imaging",
+       "Repeat MRI, CT, neuropsychology and gait testing"
+      ],
+      [
+       "Procedure and device facility charges",
+       "Exact target, treatment session and any cancellation conditions"
+      ],
+      [
+       "Observation and inpatient care",
+       "Extended monitoring and unplanned treatment"
+      ],
+      [
+       "Rehabilitation and follow-up",
+       "Speech, swallowing and mobility therapy; later reviews"
+      ],
+      [
+       "Travel and accommodation",
+       "Attendant support and separate costs for any second visit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request itemised written estimates for the actual authorised treatment being considered. Clarify who bears expenses if skull screening fails or a planned procedure cannot safely proceed."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a movement disorder neurologist and functional neurosurgeon experienced in the relevant alternatives. Ask about the precise target, applicable device authorisation, patient selection criteria, team experience and management of adverse neurological effects. Confirm access to MRI safety expertise, appropriate monitoring, emergency care and rehabilitation. Discuss how outcomes are recorded and how patients with persistent speech or balance impairment are supported."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share medication schedules, motor diaries, previous brain imaging, neurological reports and details of prior DBS or lesioning. Include information on falls, swallowing problems, hallucinations and cognitive changes. Arrange a preliminary opinion and confirm that the proposed appointment is for assessment or for a verified treatment pathway."
+    },
+    {
+     "t": "p",
+     "x": "During a visit, allow time for medication assessment, diagnostic testing and discussion of alternatives. Do not schedule an irreversible treatment or commit to a return flight before eligibility is confirmed."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain the treating team’s travel clearance, medication schedule, imaging and clinical records. Confirm who will manage delayed symptoms and follow-up. Prolonged immobility and recent procedures may increase travel-related risks [11]. If staged treatment is considered, a second visit should remain conditional on reassessment, not booked as a guaranteed procedure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning specialist care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with advanced Parkinson's disease brings uncertainty when sorting promising technologies from proven, accessible care, yet you should not have to plan abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical records for specialist second opinions reviewing medication response, deep brain stimulation, infusion therapy and other established options. When you enquire about focused ultrasound pallidothalamic tractotomy, we seek confirmation of the exact device, clinical indication and legal availability from the treating centre; we never package unverified or unapproved treatment, and we provide personalised written estimates and clear inclusions for suitable care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation coordination, alongside practical planning for mobility support and medication continuity during travel. A dedicated contact coordinates with your clinical team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange follow-up consultations, medical records and safe return planning. Clinical decisions and fitness-to-travel clearance always remain with your doctors, and we endeavour to connect your Indian specialists with local clinicians afterwards. Have questions or reports ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about focused ultrasound PTT",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is PTT a cure for Parkinson’s disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. It targets selected motor circuits and does not reverse neurodegeneration. Ongoing neurological care remains necessary."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it involve opening the skull?"
+    },
+    {
+     "t": "p",
+     "x": "MRgFUS PTT does not require a surgical skull opening or implanted electrode. It still creates an irreversible brain lesion."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is it the same as thalamotomy?"
+    },
+    {
+     "t": "p",
+     "x": "No. The pathway targeted in PTT differs from the thalamic target used mainly for tremor."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can both sides be treated?"
+    },
+    {
+     "t": "p",
+     "x": "The US indication allows a staged second procedure at least six months later for eligible patients. Persistent neurological risks are greater after bilateral treatment."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can medication be stopped afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Not automatically. Continue prescribed treatment unless your neurologist advises changes based on clinical response."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is PTT better than DBS?"
+    },
+    {
+     "t": "p",
+     "x": "No definitive direct comparison establishes superiority. DBS offers adjustability and more mature evidence; PTT avoids hardware but is irreversible."
+    },
+    {
+     "t": "h3",
+     "x": "7. Why is skull CT required?"
+    },
+    {
+     "t": "p",
+     "x": "Skull properties affect ultrasound transmission and treatment feasibility. The team evaluates device-specific criteria."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I have PTT if I have a pacemaker?"
+    },
+    {
+     "t": "p",
+     "x": "MRI and device compatibility require specialist review. Some implants or medical conditions prevent safe treatment."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does PTT improve freezing of gait?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement cannot be promised. Freezing and balance may persist or worsen, particularly after bilateral intervention."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is PTT routinely available in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not independently verify indication-specific authorisation or routine availability. Confirm the exact procedure before travel."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long will benefits last?"
+    },
+    {
+     "t": "p",
+     "x": "The 2026 trial reported outcomes through one year after the second procedure. Longer-term effectiveness and disease progression remain important uncertainties."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I seek a second opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Records and imaging can support preliminary review, but final eligibility requires appropriate clinical and technical assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised specialist opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If motor fluctuations or dyskinesia are disrupting everyday life, share your neurological reports, medication details and imaging with us. We can facilitate assessment of established treatment choices and clarify the current evidence and availability of focused ultrasound PTT before you consider international travel."
+    },
+    {
+     "t": "p",
+     "x": "This educational guide does not replace individual medical advice. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Focused Ultrasound PTT for Parkinson’s Disease | Evidence Guide",
+  "H1": "Focused Ultrasound Pallidothalamic Tractotomy for Parkinson’s Disease: International Patient Guide",
+  "URL slug": "/neurosurgery/focused-ultrasound-pallidothalamic-tractotomy/",
+  "Primary keyword": "Focused ultrasound pallidothalamic tractotomy",
+  "Secondary keywords": "MRgFUS PTT for Parkinson’s disease; staged bilateral PTT; Parkinson’s treatment options in India",
+  "Search intent": "Clinical evidence, regulatory status, alternatives and specialist assessment",
+  "Meta description": "Explore focused ultrasound PTT for Parkinson’s disease, bilateral treatment risks, clinical evidence and questions to ask before seeking care in India.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; no unverified offer or price markup"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US FDA. Exablate Neuro PMA supplement S037; decision 3 July 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150038S037"
+  },
+  {
+   "n": 2,
+   "text": "Dalvi et al. Staged bilateral MRgFUS pallidothalamic tractotomy: multicentre trial. Lancet Neurol, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42309086/"
+  },
+  {
+   "n": 3,
+   "text": "Deuschl et al. EAN/MDS-ES guideline on invasive therapies for Parkinson’s disease. Mov Disord, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35791767/"
+  },
+  {
+   "n": 4,
+   "text": "Consensus expert recommendations for DBS referral in Parkinson’s disease. npj Parkinsons Dis, 2025.",
+   "url": "https://www.nature.com/articles/s41531-025-01241-3"
+  },
+  {
+   "n": 5,
+   "text": "US FDA. P150038 S037 post-approval study record.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma_pas.cfm?c_id=8390&t_id=828111"
+  },
+  {
+   "n": 6,
+   "text": "Ikezawa et al. Bilateral effects of unilateral focused ultrasound PTT. Mov Disord, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40879529/"
+  },
+  {
+   "n": 7,
+   "text": "Gallay et al. MRgFUS PTT in 51 consecutive patients. Front Surg, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31993437/"
+  },
+  {
+   "n": 8,
+   "text": "Gallay et al. Bilateral MRgFUS PTT with one-year follow-up. Front Neurol, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33633664/"
+  },
+  {
+   "n": 9,
+   "text": "Krishna et al. Trial of globus pallidus focused ultrasound ablation in Parkinson’s disease. NEJM, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36812432/"
+  },
+  {
+   "n": 10,
+   "text": "Manorenj and Kumar. MRgFUS for movement disorders: practical guide. Neurol India, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41817057/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book 2026. Medical tourism.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

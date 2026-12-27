@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Craniopharyngioma Surgery",
+ "fact_pills": [
+  "Above the pituitary",
+  "Protect vision",
+  "Two main subtypes",
+  "Nose, skull or drain",
+  "Usually general",
+  "Several hours",
+  "Several days+",
+  "Weeks to months",
+  "Several weeks",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to a craniopharyngioma"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a cyst wall being separated from the optic chiasm and pituitary stalk",
+   "caption": "Surgical view: the cyst wall separated from the optic chiasm and stalk."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a tumour made of a cyst and a solid part pressing on the optic chiasm",
+   "caption": "Before surgery: a part-cyst, part-solid tumour presses on the chiasm."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared space, optic chiasm and pituitary stalk",
+   "caption": "After surgery: the space is cleared and the skull base sealed."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned route to the area above the pituitary gland"
+  },
+  "step-2": {
+   "alt": "Illustration of a cyst exposed below the optic chiasm"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments draining the cyst and separating its wall"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap sealing the skull base"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access route planned from imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cyst exposed below the optic chiasm."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Cyst drained and wall separated."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull base sealed with a tissue flap."
+  }
+ ]
+}

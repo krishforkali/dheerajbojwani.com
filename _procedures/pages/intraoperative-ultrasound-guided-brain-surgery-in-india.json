@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Intraoperative Ultrasound-Guided Brain Surgery",
+ "fact_pills": [
+  "Live tumour images",
+  "Often for gliomas",
+  "Through skull opening",
+  "General or awake",
+  "Several scan types",
+  "Often several hours",
+  "Often several days",
+  "Weeks or months",
+  "Allow several weeks",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an ultrasound probe on the brain surface during surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an ultrasound probe scanning a deep tumour",
+   "caption": "Surgical view: sound waves show the deep tumour live."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a hidden deep tumour",
+   "caption": "Before surgery: the deep tumour cannot be seen from the surface."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain after tumour removal",
+   "caption": "After surgery: the tumour bed was checked by ultrasound."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of an ultrasound probe on the brain"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour tissue being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Route to the lesion planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ultrasound finds the lesion."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour removed with guidance."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Result checked, skull closed."
+  }
+ ]
+}

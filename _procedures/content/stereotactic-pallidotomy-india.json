@@ -1,0 +1,822 @@
+{
+ "source": "Neuro_086_Stereotactic_Pallidotomy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 086",
+ "title": "Stereotactic Pallidotomy in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic pallidotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For some people with advanced Parkinson’s disease, medication relieves stiffness and slowness but its effect wears off before the next dose. Involuntary movements may also interfere with eating, dressing and walking. Selected people with dystonia experience sustained muscle contractions, painful postures or twisting movements despite appropriate medical care."
+    },
+    {
+     "t": "p",
+     "x": "Stereotactic pallidotomy is a functional neurosurgical procedure that creates a small, permanent lesion in the internal globus pallidus (GPi), a structure involved in movement control. The traditional approach uses radiofrequency (RF) energy delivered through a precisely positioned probe. MRI-guided focused ultrasound (MRgFUS) offers a different means of producing a thermal lesion in selected patients."
+    },
+    {
+     "t": "p",
+     "x": "The operation aims to reduce specific disabling symptoms, not cure the underlying neurological disorder. We facilitate specialist assessment of whether lesioning, adjustable stimulation or continued medical management is the most appropriate option before you consider travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Pallidotomy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Target",
+       "Internal globus pallidus (GPi)"
+      ],
+      [
+       "Principal indication",
+       "Selected advanced Parkinson’s disease with troublesome motor complications; selected refractory dystonia"
+      ],
+      [
+       "Approach",
+       "Stereotactic RF lesioning through a small skull opening"
+      ],
+      [
+       "Anaesthesia",
+       "Local anaesthesia with monitored care or another individualised anaesthetic plan"
+      ],
+      [
+       "Procedure duration",
+       "Often several hours including imaging and preparation"
+      ],
+      [
+       "Hospitalisation",
+       "Commonly a few days after uncomplicated RF treatment; individualised"
+      ],
+      [
+       "Symptom response",
+       "May begin early; dystonia response and functional adaptation can take longer"
+      ],
+      [
+       "Recovery",
+       "Days to several weeks or longer if neurological deficits occur"
+      ],
+      [
+       "Planning stay in India",
+       "Allow time for assessment, surgery, observation and specialist travel clearance"
+      ],
+      [
+       "Specialists",
+       "Functional neurosurgeon and movement disorder neurologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines depend on clinical findings and treatment complexity."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the globus pallidus and movement disorders",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The basal ganglia regulate movement. The GPi is an important output component of this network. Altered patterns of activity within these pathways contribute to the abnormal motor control seen in Parkinson’s disease and dystonia."
+    },
+    {
+     "t": "p",
+     "x": "In Parkinson’s disease, progressive loss of dopamine-producing neurons disrupts basal ganglia signalling. Levodopa may improve movement, yet fluctuations in drug response and dyskinesias can develop over time. A pallidal lesion modifies selected abnormal signals; it does not replace dopamine or prevent further neuronal loss."
+    },
+    {
+     "t": "p",
+     "x": "Dystonia involves abnormal muscle activation and disturbed motor network function. The response to pallidotomy varies with the cause, distribution and severity of symptoms. Fixed skeletal deformities may not improve even when involuntary contractions decrease."
+    },
+    {
+     "t": "p",
+     "x": "The GPi lies near pathways important for movement and vision. A unilateral lesion generally affects symptoms on the opposite side of the body."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for pallidotomy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Advanced idiopathic Parkinson’s disease",
+       "Reduce disabling fluctuations and selected motor symptoms"
+      ],
+      [
+       "Levodopa-induced dyskinesia",
+       "Reduce involuntary movements, particularly on the opposite side"
+      ],
+      [
+       "Painful dystonia during medication wearing-off",
+       "Improve selected motor complications of Parkinson’s disease"
+      ],
+      [
+       "Medically refractory focal or hemidystonia",
+       "Reduce severe unilateral abnormal muscle contractions in selected cases"
+      ],
+      [
+       "Refractory generalised or segmental dystonia",
+       "Exceptional alternative when DBS is unsuitable, after detailed risk assessment"
+      ],
+      [
+       "Status dystonicus",
+       "Specialist emergency consideration when intensive treatment fails; not an elective travel indication"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Essential tremor alone usually calls for assessment of tremor-specific therapies rather than pallidotomy. Atypical parkinsonism and fixed disability require separate diagnostic evaluation."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for pallidotomy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A movement disorder specialist confirms the diagnosis, identifies the most disabling symptoms and documents prior treatments. In Parkinson’s disease, a useful response to levodopa for relevant motor symptoms can help establish realistic objectives. Disabling dyskinesia, fluctuations and marked asymmetry may support discussion of unilateral pallidotomy when other advanced options are unsuitable"
+    },
+    {
+     "t": "p",
+     "x": "[1]."
+    },
+    {
+     "t": "p",
+     "x": "Cognition, mood, swallowing, speech and gait require careful assessment. Severe dementia, uncontrolled psychiatric disease, major baseline balance impairment, active infection, uncontrolled bleeding risk or serious medical instability may make surgery inappropriate. Frailty and rehabilitation needs matter more than age alone."
+    },
+    {
+     "t": "p",
+     "x": "For dystonia, the team considers genetic or acquired causes, distribution, previous medication and injection therapy, and the likelihood that abnormal movement rather than permanent contracture accounts for disability. DBS remains a major option for appropriately selected patients. A lack of access to long-term programming may influence discussion, but does not itself establish surgical candidacy."
+    },
+    {
+     "t": "p",
+     "x": "Severe sustained spasms with fever, dehydration, breathing difficulty or rapid deterioration require emergency local care. Do not postpone assessment to arrange overseas surgery."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "Circumstances in which it may be considered"
+     ],
+     "rows": [
+      [
+       "Optimised Parkinson’s medication",
+       "Adjust motor fluctuations and dyskinesia under specialist supervision"
+      ],
+      [
+       "Continuous drug delivery",
+       "Selected advanced Parkinson’s patients with persistent fluctuations"
+      ],
+      [
+       "Oral dystonia medication",
+       "Individualised treatment according to cause and tolerability"
+      ],
+      [
+       "Botulinum toxin injections",
+       "Particularly useful for many focal dystonias"
+      ],
+      [
+       "Rehabilitation",
+       "Improve mobility, daily activities, posture and communication"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Adjustable GPi or subthalamic stimulation; requires implanted hardware and programming"
+      ],
+      [
+       "MRgFUS pallidotomy",
+       "Selected patients with accessible target and compatible anatomy and equipment"
+      ],
+      [
+       "Continued observation",
+       "When symptoms are manageable or expected treatment risk exceeds benefit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2022 EAN/MDS guideline makes a weak recommendation for unilateral RF pallidotomy in advanced Parkinson’s disease with troublesome fluctuations if DBS and pump treatment are not options [1]. It does not recommend replacing effective medication or established DBS pathways indiscriminately."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Evaluation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Movement disorder examination",
+       "Confirms diagnosis, symptom distribution and baseline function"
+      ],
+      [
+       "On/off medication assessment",
+       "Identifies levodopa-responsive symptoms and dyskinesias"
+      ],
+      [
+       "Motor scales and symptom diary",
+       "Measures fluctuations, disability and meaningful treatment goals"
+      ],
+      [
+       "Dystonia assessment and aetiological tests",
+       "Clarifies distribution, cause and potential response"
+      ],
+      [
+       "Brain MRI and stereotactic imaging",
+       "Defines target anatomy, prior lesions and structural abnormalities"
+      ],
+      [
+       "Cognitive and psychiatric assessment",
+       "Evaluates decision-making, psychological wellbeing and vulnerability"
+      ],
+      [
+       "Speech, swallowing and gait assessment",
+       "Establishes functional reserve and baseline risk"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Reviews infection, bleeding, organ function and fitness"
+      ],
+      [
+       "CT for focused ultrasound if relevant",
+       "Evaluates skull characteristics and treatment feasibility"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Remote videos and symptom diaries supplement direct assessment. Bring a complete medication list and do not stop levodopa, anticoagulants or other prescribed drugs without medical direction."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic pallidotomy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and preparation"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews structural imaging and identifies the intended pallidal target, using stereotactic equipment to relate brain anatomy to a precise surgical coordinate system. Anaesthetic preparation is adapted to the patient’s movements, comfort and medical needs. Consent addresses the permanent nature of the lesion and reasonable alternatives."
+    },
+    {
+     "t": "h3",
+     "x": "Radiofrequency lesioning"
+    },
+    {
+     "t": "p",
+     "x": "Through a small skull opening, the surgeon introduces a specialised probe under stereotactic guidance. Some teams use physiological recordings, stimulation and clinical testing to supplement imaging and assess neighbouring functions. Controlled RF heating creates the intended lesion. The team may modify or stop treatment if assessment suggests unacceptable risk."
+    },
+    {
+     "t": "h3",
+     "x": "Observation after surgery"
+    },
+    {
+     "t": "p",
+     "x": "Neurological examination checks strength, vision, speech and movement. Imaging may confirm lesion location and assess for complications. Medication management, mobilisation and swallowing assessment are tailored to the individual. There is no implanted pulse generator to activate."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of pallidotomy and related techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Clinical distinction"
+     ],
+     "rows": [
+      [
+       "Unilateral RF GPi pallidotomy",
+       "Established lesioning technique, mainly for selected asymmetric symptoms"
+      ],
+      [
+       "Bilateral RF pallidotomy",
+       "Exceptional use, particularly selected severe dystonia; cumulative bulbar and motor risks"
+      ],
+      [
+       "MRgFUS GPi pallidotomy",
+       "Transcranial ultrasound thermal lesioning with MRI monitoring; distinct eligibility criteria"
+      ],
+      [
+       "Pallidothalamic tractotomy",
+       "Targets a different output pathway; separate evidence and indications"
+      ],
+      [
+       "GPi DBS",
+       "Modulates activity without intentionally destroying target tissue; requires device management"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Unilateral benefits cannot establish bilateral safety."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-resolution MRI, computer-assisted stereotactic planning and intraoperative physiological assessment can help teams evaluate the target and neighbouring structures."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA approved a specific Exablate Neuro indication on 29 October 2021 for unilateral pallidotomy in adults aged at least 30 with advanced idiopathic Parkinson’s disease and medication-refractory moderate to severe motor complications, alongside medication [2]. This is an indication for that focused ultrasound device, not for every RF system or for all forms of dystonia. Indian authorisation and availability must be confirmed independently."
+    },
+    {
+     "t": "p",
+     "x": "A September 2026 pilot study evaluated RF pallidotomy in 21 patients with generalised or segmental refractory dystonia. Its observations about lesion characteristics and outcomes remain preliminary [3]. A 2026 systematic review of pallidothalamic tract interventions similarly identified heterogeneous small studies and gaps in safety reporting [4]. Neither establishes a universally preferred new target."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, bilateral and revision pallidotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Patients with bilateral disability need separate evaluation of the potential consequences of bilateral lesions. Speech, swallowing and gait may be particularly vulnerable. In Parkinson’s disease, adjustable bilateral DBS often offers a more established alternative when appropriate. In selected severe refractory dystonia, bilateral pallidotomy may be considered by an experienced team, with explicit discussion of permanent disability and uncertain durability [5]."
+    },
+    {
+     "t": "p",
+     "x": "Prior DBS infection, hardware failure or loss of benefit requires investigation before considering lesioning. Treatment of infection and device revision may be more appropriate. A poor response to earlier pallidotomy may reflect disease progression, a different movement disorder or symptoms outside the treated network. Repeat lesioning is not a routine response to persistent symptoms."
+    },
+    {
+     "t": "p",
+     "x": "Status dystonicus can require intensive care, treatment of triggers and emergency multidisciplinary decisions. Seek emergency local care."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Motor and disability scores measure symptom benefit, not cure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Main observed outcome"
+     ],
+     "rows": [
+      [
+       "1999 randomised trial; 37 advanced Parkinson’s patients",
+       "At six months, median off-medication motor UPDRS improved from 47 to 32.5 after pallidotomy; controls worsened from 52.5 to 56.5 [6]"
+      ],
+      [
+       "2004 randomised comparison; 34 advanced Parkinson’s patients",
+       "At six months, off-medication motor scores improved from 46.5 to 37 after unilateral pallidotomy and from 51.5 to 26.5 after bilateral STN-DBS [7]"
+      ],
+      [
+       "2023 sham-controlled GPi focused ultrasound trial; 94 randomised",
+       "At three months, 45/65 assessed treated patients met the motor or dyskinesia response endpoint versus 7/22 controls [8]"
+      ],
+      [
+       "2021 bilateral pallidotomy review; 100 dystonia patients",
+       "42/53 with available ratings improved by over 20%; permanent adverse effects reported in 8/100 [5]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The earlier Parkinson’s trials were small and predate modern stimulation technologies. The comparative study evaluated different laterality as well as different techniques. Its results support consideration of DBS, not a prediction for every patient. In the ultrasound trial, 30 of 39 initial responders assessed at twelve months retained their response; the endpoint combined improvement in either of two scales. Long-term comparative evidence remains limited [8]. The dystonia review mostly included small reports, with median reported follow-up of twelve months and likely reporting bias."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of stereotactic pallidotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful imaging-based planning and postoperative observation help manage risk. Temporary headache, fatigue, local wound discomfort or changes in movement may occur during recovery. Some patients experience speech changes or difficulties with balance, requiring assessment and rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "Because the procedure deliberately creates a permanent brain lesion, neurological effects cannot simply be reversed by switching off a device. Injury to adjacent structures may cause weakness, visual field loss, speech or swallowing impairment, cognitive changes or worsening walking. Bilateral lesioning can increase the consequences of speech and swallowing dysfunction. Complications can be persistent and disabling."
+    },
+    {
+     "t": "p",
+     "x": "Other potential risks include intracranial bleeding, stroke, infection, seizures and anaesthesia-related complications; severe complications can be life-threatening or fatal. Focused ultrasound avoids a surgical probe passing into the brain but has its own potential lasting neurological effects. The treating team should discuss risks in relation to the proposed target, technique, laterality and your baseline neurological function."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "Initial observation",
+       "Neurological checks, wound care for RF surgery and medication review"
+      ],
+      [
+       "Early recovery",
+       "Supervised walking, fall prevention and assessment of safe eating and drinking"
+      ],
+      [
+       "Following weeks",
+       "Rehabilitation, review of functional changes and adjustment of medication by specialists"
+      ],
+      [
+       "Longer follow-up",
+       "Monitor durability, dystonia or Parkinson’s progression and emerging needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, occupational therapy and speech or swallowing rehabilitation may be useful. Avoid driving, strenuous activity and unsupported walking until the treating team advises that these are safe. Do not assume that reduced dyskinesia permits sudden withdrawal of medication."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, new visual loss, severe headache, seizure, confusion, fever with wound changes or new swallowing or breathing difficulty warrants immediate local medical assessment. Air travel should occur only after the team confirms clinical stability and fitness for the journey."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for stereotactic pallidotomy?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist assessment and technique selection"
+    },
+    {
+     "t": "p",
+     "x": "India has established functional neurosurgery services within selected multidisciplinary neuroscience programmes. Official service information describes stereotactic lesioning for movement disorders and MR-guided RF pallidotomy in Indian centres [9,10]. A centre with both lesioning and DBS expertise may be able to discuss the alternatives in a balanced manner rather than recommending a single method."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated movement disorder care"
+    },
+    {
+     "t": "p",
+     "x": "Neurologists, functional neurosurgeons, imaging specialists and rehabilitation professionals may jointly evaluate medication response, movement patterns and potential postoperative needs. This is particularly relevant for patients with severe dyskinesias or dystonia whose mobility, swallowing or communication already requires assistance."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical planning"
+    },
+    {
+     "t": "p",
+     "x": "For people who cannot maintain an implanted stimulation system, an appropriately selected non-implant procedure may reduce some future device-related expenses. This does not make lesioning inherently better or safer. Evaluate the proposed care pathway, potential rehabilitation expenses and the availability of specialist follow-up in your home country. Treatment in India may be financially accessible for some patients, but comparative value depends on the entire episode of care."
+    },
+    {
+     "t": "p",
+     "x": "An accompanied stay and accessible accommodation may be important for people with involuntary movements or falls. A planned opinion is suitable only if you are stable enough to travel; urgent deterioration needs immediate local care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of stereotactic pallidotomy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the diagnosis, laterality, RF or focused ultrasound approach, imaging needs, anaesthetic care and duration of inpatient observation. Prior surgery, major mobility impairment and the need for assisted rehabilitation may increase overall expenses."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation item",
+      "Clarification to request"
+     ],
+     "rows": [
+      [
+       "Specialist and diagnostic assessment",
+       "Consultation, imaging, laboratory and movement testing"
+      ],
+      [
+       "Procedure and equipment",
+       "Surgeon, anaesthesia, theatre and stereotactic consumables"
+      ],
+      [
+       "Admission",
+       "Room category, monitoring, medicines and routine investigations"
+      ],
+      [
+       "Recovery and follow-up",
+       "Rehabilitation, repeat imaging and specialist review"
+      ],
+      [
+       "Potential exclusions",
+       "Extended admission, complications, further procedures, accommodation and flights"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate after clinical review. RF pallidotomy does not normally require a permanent stimulation implant, but costs for monitoring, rehabilitation or additional care may still be substantial. Compare estimates, insurance coverage and payment terms."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a functional neurosurgeon experienced in the proposed target and technique, supported by a movement disorder neurologist. Ask how candidates are evaluated, whether DBS and non-surgical alternatives are discussed and how neurological function is monitored during and after treatment. Review experience with your diagnosis."
+    },
+    {
+     "t": "p",
+     "x": "Confirm suitable stereotactic imaging, anaesthetic support, emergency neurological care and rehabilitation access. Discuss how the team manages unexpected deficits or incomplete benefit. Check current institutional accreditation independently and establish who will oversee medication and follow-up after you leave India."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your pallidotomy treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparation"
+     ],
+     "rows": [
+      [
+       "Before travelling",
+       "Share clinical records, original imaging, medication schedule and movement videos"
+      ],
+      [
+       "Specialist opinion",
+       "Establish candidacy, alternatives, probable treatment and written estimate"
+      ],
+      [
+       "On arrival",
+       "Complete direct neurological and anaesthetic assessment and consent"
+      ],
+      [
+       "During admission",
+       "Arrange an attendant, postoperative observation and medication review"
+      ],
+      [
+       "Before departure",
+       "Receive discharge summary, imaging, rehabilitation plan and travel assessment"
+      ],
+      [
+       "After returning home",
+       "Continue neurologist follow-up, medication supervision and functional assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients with fluctuations may need help maintaining medication schedules while travelling. Arrange mobility assistance if needed and discuss time-zone changes with the treating team. Allow flexibility for recovery."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning pallidotomy in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Managing severe tremor, dyskinesia or dystonia while planning surgery abroad is deeply challenging, and you should not have to face it alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we help assemble your movement disorder records, diagnosis, symptom history, medication trials, brain imaging and earlier surgical reports for specialist review. Where appropriate, we arrange a second opinion to clarify whether a pallidal lesion, DBS, medication or other care deserves consideration, helping you compare approaches and obtain personalised written estimates for the expected pathway."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for you and your attendant, appointments, airport transfers and suitable accommodation, identifying practical transport and mobility needs in advance for severe tremor, dyskinesia or dystonia. Interpretation, admission, discharge and recommended rehabilitation are coordinated through a dedicated contact so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange postoperative review, your operative report, medication plan and fitness-to-travel assessment, encouraging advance planning with your home movement disorder specialist and staying available for follow-up questions. Diagnosis, medication, operative decisions and travel clearance always rest with qualified doctors. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is pallidotomy a cure for Parkinson’s disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. It may reduce selected motor complications but does not stop progression or restore lost dopamine-producing neurons."
+    },
+    {
+     "t": "h3",
+     "x": "2. How is pallidotomy different from DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Pallidotomy produces a permanent lesion. DBS uses implanted electrodes and adjustable stimulation, requiring programming and eventual device maintenance."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can pallidotomy treat medication-induced dyskinesia?"
+    },
+    {
+     "t": "p",
+     "x": "It can help selected patients with disabling involuntary movements, especially opposite the treated side. The neurologist evaluates the cause and medication response first."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is bilateral pallidotomy routinely recommended?"
+    },
+    {
+     "t": "p",
+     "x": "No. Permanent bilateral lesions carry additional neurological risks. Exceptional severe dystonia cases require individual specialist review."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can someone with dystonia undergo pallidotomy?"
+    },
+    {
+     "t": "p",
+     "x": "Selected medically refractory patients may be considered, particularly when DBS is unsuitable. Outcomes vary substantially with cause and symptom distribution."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is general anaesthesia always required?"
+    },
+    {
+     "t": "p",
+     "x": "No. Many RF procedures use local anaesthesia with monitored care; the approach depends on movement severity, cooperation and medical fitness."
+    },
+    {
+     "t": "h3",
+     "x": "7. Does pallidotomy require an implanted battery?"
+    },
+    {
+     "t": "p",
+     "x": "Traditional RF pallidotomy leaves no stimulation battery. Long-term neurological follow-up and medication management are still necessary."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is focused ultrasound the same as RF pallidotomy?"
+    },
+    {
+     "t": "p",
+     "x": "Both can lesion the GPi using heat, but energy delivery, procedural risks, candidacy and regulatory indications differ."
+    },
+    {
+     "t": "h3",
+     "x": "9. When will I notice improvement?"
+    },
+    {
+     "t": "p",
+     "x": "Some motor changes appear early, while other benefits or recovery may take weeks or longer. There is no guaranteed response timetable."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I stop my Parkinson’s medicines afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Do not stop independently. The neurologist adjusts therapy according to motor response, side effects and ongoing disease needs."
+    },
+    {
+     "t": "h3",
+     "x": "11. What if symptoms return after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Reassessment can distinguish recurrence, disease progression and other causes. Additional lesioning is not automatically safe or necessary."
+    },
+    {
+     "t": "h3",
+     "x": "12. How long should international patients stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow time for assessment, treatment, observation and recovery. Your surgeon and neurologist determine appropriate follow-up and travel clearance."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for pallidotomy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, symptom diary, current medicines, previous treatment details and original brain images with us through dheerajbojwani.com. We can facilitate a specialist opinion and a personalised treatment estimate before you make travel arrangements. Final treatment recommendations require direct clinical assessment and informed consent."
+    },
+    {
+     "t": "p",
+     "x": "This guide provides educational information, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Stereotactic Pallidotomy in India | Treatment and Cost",
+  "H1": "Stereotactic Pallidotomy in India for International Patients",
+  "URL slug": "/neurosurgery/stereotactic-pallidotomy-india/",
+  "Primary keyword": "Stereotactic pallidotomy in India",
+  "Secondary keywords": "Radiofrequency pallidotomy; pallidotomy for Parkinson’s disease; pallidotomy for dystonia; pallidotomy cost in India",
+  "Search intent": "Understand candidacy, outcomes, alternatives and personalised treatment costs",
+  "Meta description": "Explore stereotactic pallidotomy in India for selected movement disorders, clinical evidence, DBS alternatives, recovery and personalised treatment estimates.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EAN/MDS European Section guideline: invasive Parkinson’s therapies, 2022.",
+   "url": "https://doi.org/10.1111/ene.15386"
+  },
+  {
+   "n": 2,
+   "text": "US FDA. Exablate Neuro P150038/S014, 29 October 2021.",
+   "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/devicesatfda/index.cfm?db=pma&id=482644"
+  },
+  {
+   "n": 3,
+   "text": "Ashem et al. Clinical outcomes after pallidotomy for dystonia: pilot study. September 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42537602/"
+  },
+  {
+   "n": 4,
+   "text": "The pallidothalamic tract in functional neurosurgery: systematic review. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42900661/"
+  },
+  {
+   "n": 5,
+   "text": "Bilateral pallidotomy for dystonia: systematic review. Movement Disorders, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33215750/"
+  },
+  {
+   "n": 6,
+   "text": "de Bie et al. Unilateral pallidotomy in Parkinson’s disease: randomised trial. Lancet, 1999.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10568567/"
+  },
+  {
+   "n": 7,
+   "text": "Esselink et al. Unilateral pallidotomy versus bilateral STN stimulation: randomised trial. Neurology, 2004.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14745054/"
+  },
+  {
+   "n": 8,
+   "text": "Trial of globus pallidus focused ultrasound ablation in Parkinson’s disease. NEJM, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36812432/"
+  },
+  {
+   "n": 9,
+   "text": "NIMHANS. Movement disorders: lesioning services.",
+   "url": "https://pdmd.nimhans.ac.in/clinical-services/lesioning/"
+  },
+  {
+   "n": 10,
+   "text": "SCTIMST. Comprehensive Care Centre for Movement Disorders.",
+   "url": "https://www.sctimst.ac.in/about%20sctimst/departments%20and%20divisions/hospital%20wing/Comprehensive%20Care%20Centre%20for%20Movement%20Disorders/"
+  }
+ ]
+}

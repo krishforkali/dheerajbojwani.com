@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Meningioma Removal Surgery",
+ "fact_pills": [
+  "Safe removal + tissue",
+  "Grade 1, 2 or 3",
+  "Tailored craniotomy",
+  "Usually general",
+  "Often several hours",
+  "Several days",
+  "Checks + early MRI",
+  "Weeks to months",
+  "Several weeks+",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of meningioma removal surgery: an opening in the skull shows the brain and its covering"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a meningioma attached to the dura beside the brain surface, seen through a skull opening",
+   "caption": "Surgical view: a meningioma attached to the dura, the covering of the brain."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a meningioma growing from the dura and pressing on the brain",
+   "caption": "Before surgery: the meningioma presses on the brain beneath it."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the repaired dura and the bone flap held by small plates",
+   "caption": "After surgery: the dura is repaired and the bone flap is held by small plates."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned scalp incision and skull opening marked on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a meningioma being separated from the brain with fine instruments"
+  },
+  "step-3": {
+   "alt": "Illustration of the dura being stitched closed over the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back in place with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Planned incision and skull opening."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from the brain."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Dura repaired with stitches."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Bone flap fixed back in place."
+  }
+ ]
+}

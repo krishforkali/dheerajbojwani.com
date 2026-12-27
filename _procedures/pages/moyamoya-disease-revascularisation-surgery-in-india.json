@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Moyamoya Disease Revascularisation Surgery",
+ "fact_pills": [
+  "Better blood supply",
+  "Direct or indirect",
+  "Selected patients",
+  "General",
+  "Several hours a side",
+  "Several days+",
+  "At once or in months",
+  "Several weeks+",
+  "Several weeks+",
+  "Adult or child expert"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull showing the brain surface for moyamoya surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a direct bypass and a layer of living tissue on the brain surface",
+   "caption": "Surgical view: a direct bypass with living tissue laid on the brain."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a narrowed artery and a fragile net of small vessels",
+   "caption": "Before surgery: a narrowed artery and a net of fragile small vessels."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a bypass and new small vessels",
+   "caption": "After surgery: the bypass and new vessels bring blood to the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of the scalp artery and planned skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain surface seen through the skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments joining an artery beside a tissue layer"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Donor vessels selected."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Brain surface reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bypass made and tissue laid on brain."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Closure before close monitoring."
+  }
+ ]
+}

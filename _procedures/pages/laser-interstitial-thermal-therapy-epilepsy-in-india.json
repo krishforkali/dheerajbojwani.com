@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "LITT for Epilepsy",
+ "fact_pills": [
+  "MRI-guided LITT",
+  "Treat seizure area",
+  "Resistant epilepsy",
+  "Small skull opening",
+  "Usually general",
+  "Several hours",
+  "One or two nights",
+  "No routine implant",
+  "Days to weeks",
+  "Often several weeks",
+  "Epilepsy + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a laser probe reaching a deep area of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a laser fibre heating the hippocampus",
+   "caption": "Surgical view: the laser fibre heats the selected seizure area."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a scarred hippocampus and seizure waves",
+   "caption": "Before surgery: seizures start from a scarred hippocampus."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the treated seizure area",
+   "caption": "After surgery: the seizure area is treated through a tiny opening."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point marked on the back of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of an anchor bolt at a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of laser treatment inside an MRI scanner"
+  },
+  "step-4": {
+   "alt": "Illustration of the small closed wound on the head"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point and route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Laser used with MRI guidance."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Small wound closed."
+  }
+ ]
+}

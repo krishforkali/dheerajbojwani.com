@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brain AVM Surgery",
+ "fact_pills": [
+  "Microsurgical removal",
+  "Stop abnormal flow",
+  "Selected AVMs",
+  "Open microsurgery",
+  "Usually general",
+  "Several hours",
+  "Several days+",
+  "Weeks to months",
+  "Several weeks+",
+  "AVM team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull after removal of a brain arteriovenous malformation"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the cleared space after AVM removal with a preserved vein",
+   "caption": "Surgical view: the cleared AVM bed with a preserved vein."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tangle of abnormal arteries and veins",
+   "caption": "Before surgery: a tangle of abnormal vessels joins arteries and veins."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the abnormal vessels removed",
+   "caption": "After surgery: the abnormal vessels removed from the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned skull opening with vessels marked"
+  },
+  "step-2": {
+   "alt": "Illustration of the abnormal vessels on the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing the tangle of vessels"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed membrane and bone flap"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery planned from vessel imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "AVM reached through the craniotomy."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Abnormal vessels separated and removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Surgical site closed."
+  }
+ ]
+}

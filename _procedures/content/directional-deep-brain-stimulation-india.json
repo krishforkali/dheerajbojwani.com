@@ -1,0 +1,777 @@
+{
+ "source": "Neuro_079_Directional_Deep_Brain_Stimulation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 079",
+ "title": "Directional Deep Brain Stimulation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of directional deep brain stimulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For selected patients with Parkinson’s disease, essential tremor or dystonia, deep brain stimulation (DBS) can modify abnormal brain network activity. Stimulation spreading outside the target may cause speech problems, muscle contractions or abnormal sensations before sufficient symptom relief is achieved."
+    },
+    {
+     "t": "p",
+     "x": "Directional deep brain stimulation uses electrodes with individually addressable segments that allow clinicians to shape the distribution of electrical stimulation. Unlike a conventional circular contact, a segmented contact can preferentially deliver current towards a particular region. The aim is to optimise symptom control while limiting stimulation of neighbouring structures. Directionality does not replace accurate electrode placement or establish a new indication for surgery."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review of DBS suitability, directional technology and follow-up."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Directional DBS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Primary objective",
+       "Symptom control with flexible electrical field shaping"
+      ],
+      [
+       "Main indications",
+       "Selected Parkinson’s disease, essential tremor and dystonia patients"
+      ],
+      [
+       "Common targets",
+       "STN or GPi for Parkinson’s disease; VIM for tremor; GPi for dystonia"
+      ],
+      [
+       "Implant",
+       "Segmented brain leads, extensions and compatible pulse generator"
+      ],
+      [
+       "Anaesthesia",
+       "Awake or asleep implantation depending on clinical circumstances"
+      ],
+      [
+       "Operating time",
+       "Several hours; varies with targeting, number of leads and staging"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days, depending on recovery and local protocol"
+      ],
+      [
+       "Programming",
+       "Multiple sessions over weeks or months; lifelong follow-up"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks may be needed for assessment, surgery and early programming"
+      ],
+      [
+       "Specialists",
+       "Functional neurosurgeon and movement disorder neurologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative and depend on clinical fitness and follow-up."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain stimulation and directional current steering",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Movement depends on networks linking the basal ganglia, thalamus and cortex. Abnormal signalling contributes to Parkinsonian slowness, stiffness and tremor; other movement disorders involve different circuits and targets."
+    },
+    {
+     "t": "p",
+     "x": "Conventional DBS leads have cylindrical contacts that distribute current around the electrode. Directional leads typically divide selected levels into smaller segments. Clinicians can activate individual segments or combinations of contacts, including ring mode when appropriate. This changes the spatial pattern of stimulation, although the resulting electrical field also depends on tissue properties and electrode location."
+    },
+    {
+     "t": "p",
+     "x": "The therapeutic window is the interval between the intensity that produces useful symptom relief and the intensity at which unwanted effects become limiting. A wider window gives clinicians more flexibility. It does not automatically mean greater motor improvement, longer battery life or fewer surgical complications. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with directional DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Parkinson’s disease with motor fluctuations",
+       "Improve levodopa-responsive motor symptoms and reduce troublesome off periods"
+      ],
+      [
+       "Medication-resistant Parkinsonian tremor",
+       "Reduce disabling tremor when medication response is insufficient"
+      ],
+      [
+       "Essential tremor",
+       "Improve hand control during activities such as eating and writing"
+      ],
+      [
+       "Selected isolated dystonia",
+       "Reduce sustained or intermittent abnormal muscle contractions"
+      ],
+      [
+       "Existing DBS with stimulation-limited benefit",
+       "Assess whether current steering can improve the balance between benefit and adverse effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DBS for other neurological or psychiatric indications requires separate diagnosis-specific evidence and authorisation. Directional technology itself does not establish effectiveness for those indications. Evidence for its incremental benefit in dystonia remains limited. [5]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for directional DBS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates must first satisfy clinical criteria for DBS itself. In Parkinson’s disease, specialists consider diagnostic certainty, motor complications, medication responsiveness, disability, cognitive function and expectations. Medication-resistant tremor can warrant referral even when tremor response differs from other symptoms. For essential tremor, disabling symptoms should persist despite appropriate treatment trials. Dystonia assessment includes the underlying cause and distribution of symptoms."
+    },
+    {
+     "t": "p",
+     "x": "Directional leads may be especially relevant when the intended target lies near structures that can produce unwanted stimulation effects or when a patient already has a narrow therapeutic window. They are not necessary for every patient, and conventional ring stimulation can be highly effective when the lead is well positioned."
+    },
+    {
+     "t": "p",
+     "x": "Significant cognitive impairment, unstable psychiatric illness, uncontrolled medical disease or inability to maintain device care may make surgery unsuitable or require further assessment. Decisions should involve caregivers where appropriate while respecting patient consent and autonomy. [6]"
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, new speech difficulty or severe unexplained headache requires urgent local assessment rather than travel for elective DBS."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Optimised medication",
+       "First-line or continuing care according to the underlying movement disorder"
+      ],
+      [
+       "Physiotherapy and occupational therapy",
+       "Mobility, falls prevention, adaptive equipment and daily function"
+      ],
+      [
+       "Botulinum toxin",
+       "Selected focal dystonia or tremor patterns"
+      ],
+      [
+       "Infusion-based Parkinson’s therapy",
+       "Selected disabling motor fluctuations where continuous medication delivery is appropriate"
+      ],
+      [
+       "Conventional DBS",
+       "Appropriate when ring stimulation offers satisfactory benefit and tolerability"
+      ],
+      [
+       "MRI-guided focused ultrasound",
+       "Selected tremor or other authorised indications; creates a permanent lesion"
+      ],
+      [
+       "Other ablative surgery",
+       "Carefully selected cases where implanted hardware is unsuitable or undesirable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Focused ultrasound creates an irreversible lesion; infusion therapies require different maintenance. Choice depends on diagnosis, benefits, risks and ongoing support."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Confirms diagnosis and documents symptom severity, distribution and disability"
+      ],
+      [
+       "Medication response testing",
+       "Helps determine which Parkinson’s motor symptoms are likely to respond"
+      ],
+      [
+       "Brain MRI",
+       "Defines target anatomy and identifies structural abnormalities"
+      ],
+      [
+       "Neuropsychological evaluation",
+       "Reviews cognition, decision-making capacity and expectations"
+      ],
+      [
+       "Psychiatric assessment",
+       "Identifies mood, behavioural or other concerns requiring management"
+      ],
+      [
+       "Speech and gait assessment",
+       "Establishes baseline function and potential stimulation-related vulnerabilities"
+      ],
+      [
+       "Anaesthetic evaluation and blood tests",
+       "Assesses operative fitness, bleeding risk and medical optimisation"
+      ],
+      [
+       "Review of existing DBS records",
+       "Establishes lead model, location, settings and previous programming response"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring DICOM imaging, medication schedules, requested symptom videos and previous treatment records, including implant identification and settings if applicable. Do not independently change anticoagulants or movement disorder medicines."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is directional DBS performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Targeting and implantation"
+    },
+    {
+     "t": "p",
+     "x": "The treating team selects the brain target based on the diagnosis and agreed goals. Stereotactic imaging and navigation support planning. Electrode placement may take place under local anaesthesia with conscious testing or under general anaesthesia using image guidance, with physiological recordings when appropriate. The direction of the segmented contacts is relevant to later programming; imaging can help establish lead orientation and position."
+    },
+    {
+     "t": "h3",
+     "x": "Connecting the stimulation system"
+    },
+    {
+     "t": "p",
+     "x": "The implanted electrodes connect to a pulse generator, usually positioned beneath the skin of the chest, through extension cables. Implantation may occur in one operation or stages. Neurological monitoring, wound assessment and imaging help identify early problems."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised activation and programming"
+    },
+    {
+     "t": "p",
+     "x": "After initial recovery, the clinician evaluates symptom response and side effects across contacts. Ring stimulation can establish a useful starting point; individual segments are then considered where appropriate. The team adjusts stimulation intensity, pulse duration, frequency and contact selection according to clinical response. Repeated assessment of walking, speech, tremor and other relevant functions helps identify practical settings. Use the controller only within clinician-authorised limits."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of directional DBS systems and programming techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Feature",
+      "Practical distinction"
+     ],
+     "rows": [
+      [
+       "Conventional ring contacts",
+       "Stimulate around the electrode; often effective and simpler to programme"
+      ],
+      [
+       "Segmented contacts",
+       "Permit preferential stimulation in different directions"
+      ],
+      [
+       "Ring mode on segmented leads",
+       "Preserves conventional stimulation as an option on compatible systems"
+      ],
+      [
+       "Independent current control",
+       "Selected systems distribute current among contacts with different intensities"
+      ],
+      [
+       "Rechargeable pulse generator",
+       "Requires a regular charging routine; may reduce replacement frequency"
+      ],
+      [
+       "Non-rechargeable generator",
+       "No routine charging; surgical replacement is needed when depleted"
+      ],
+      [
+       "Sensing-capable system",
+       "Records selected brain signals on compatible hardware"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Confirm compatibility between leads, generator, controller and programming platform, as well as long-term support."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Image-based programming estimates stimulation distribution; clinical assessment remains essential. Directional stimulation describes where current is distributed; adaptive DBS describes automatic modification of stimulation according to measured signals. The two features can coexist but are not interchangeable."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA approved the Infinity DBS system in 2016 and expanded its indication in January 2020 to include bilateral GPi stimulation for eligible advanced levodopa-responsive Parkinson’s disease. Its approved indications also include selected STN stimulation for Parkinson’s disease and VIM stimulation for disabling upper-limb essential tremor in adults. [7,8] In February 2025, the FDA authorised an optional adaptive programming feature for specified Medtronic systems and eligible Parkinson’s patients. [9]"
+    },
+    {
+     "t": "p",
+     "x": "Such authorisations are jurisdiction-specific. They do not certify every directional configuration for every diagnosis or establish availability in India. Confirm the proposed device model, local authorisation, software features and servicing arrangements before committing to treatment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Limited DBS benefit may reflect diagnosis, disease progression, medication changes, programming, electrode displacement or hardware failure. A patient with compatible segmented leads may benefit from specialist reprogramming without another operation, but steering cannot reliably compensate for a substantially misplaced electrode."
+    },
+    {
+     "t": "p",
+     "x": "Replacing a conventional lead solely to obtain directional stimulation requires careful assessment. Revision involves additional surgical risk, and exchanging a generator alone cannot make a conventional electrode directional. The team should review previous responses and imaging before proposing hardware replacement."
+    },
+    {
+     "t": "p",
+     "x": "Bilateral or staged treatment requires assessment of speech, balance and other risks, with realistic goals and rehabilitation planning."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Therapeutic window and clinical benefit"
+    },
+    {
+     "t": "p",
+     "x": "The international PROGRESS crossover study enrolled 234 people with Parkinson’s disease receiving STN DBS. At the three-month blinded comparison, 183 of 202 evaluable participants had a larger therapeutic window with directional stimulation. The average window increased by 41% (2.98 versus 2.11 mA). Motor improvements with stimulation on versus off were similar at the sequential three-and six-month assessments. The primary comparison therefore supports programming flexibility, not a 41% improvement in disability. [1]"
+    },
+    {
+     "t": "p",
+     "x": "A Parkinson’s disease systematic review reported an average window increase of 0.70 mA with directional stimulation, together with lower therapeutic current and higher side-effect thresholds. Study methods and follow-up varied. [2]"
+    },
+    {
+     "t": "h3",
+     "x": "Symptom-specific outcomes and uncertainty"
+    },
+    {
+     "t": "p",
+     "x": "A randomised crossover trial involving 19 Parkinson’s patients found no significant difference in its primary rigidity measure between directional and conventional stimulation. Some longer-term motor findings favoured conventional stimulation, illustrating the importance of lead location and patient-specific settings. [3]"
+    },
+    {
+     "t": "p",
+     "x": "A separate crossover study of ten patients with severe freezing of gait, published in January 2025, suggested that steering towards a selected STN region improved gait measures compared with alternative settings. The small sample and experimental assessments limit generalisation. [4]"
+    },
+    {
+     "t": "p",
+     "x": "A November 2026 review covering 41 studies outside Parkinson’s disease (309 patients) found wider therapeutic windows for tremor at two to six months, without evidence of greater tremor suppression. Evidence for dystonia was insufficient for firm conclusions. [5]"
+    },
+    {
+     "t": "p",
+     "x": "No universal success percentage applies; assess function, quality of life, medication burden, tolerability and durability separately."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of directional DBS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, precise planning and careful postoperative monitoring are central to DBS safety. Temporary wound discomfort, fatigue and swelling may occur after implantation. Programming can cause unwanted tingling, muscle tightening, speech changes, imbalance or other symptoms. These effects may improve with adjustment, but persistent problems require evaluation rather than repeated increases in stimulation."
+    },
+    {
+     "t": "p",
+     "x": "Implantation carries risks including infection, intracranial bleeding, stroke, seizures, neurological injury and anaesthetic complications. Some events can cause permanent disability or death. Lead migration, cable damage or generator problems can require further surgery. Cognitive, mood and behavioural changes may occur and warrant specialist monitoring. Directional programming does not eliminate the risks of implantation."
+    },
+    {
+     "t": "p",
+     "x": "MRI and certain procedures involving electrical or magnetic energy require device-specific precautions. Patients should show their implant identification card to healthcare professionals and confirm compatibility in advance. Unexpected loss of stimulation, particularly in severe Parkinson’s disease or dystonia, can require urgent medical assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Neurological checks, wound care, medication review and assisted mobilisation"
+      ],
+      [
+       "Early weeks",
+       "Healing, graded activity, assessment of fatigue and planned activation"
+      ],
+      [
+       "Following weeks to months",
+       "Iterative programming, medication adjustment and functional rehabilitation"
+      ],
+      [
+       "Long-term care",
+       "Device checks, battery management and monitoring of symptom progression"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Activation and optimisation schedules vary. Some benefits are evident quickly, while dystonia improvement may evolve over months. Early symptom changes after implantation can be temporary and should not be interpreted as the final treatment result."
+    },
+    {
+     "t": "p",
+     "x": "Follow prescribed rehabilitation and advice on lifting, driving, wound care and travel. Seek urgent local medical care for sudden neurological change, seizure, fever with wound redness or drainage, severe headache, rapidly worsening confusion or profound deterioration following loss of stimulation. Do not wait for an overseas appointment in these situations."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for directional deep brain stimulation?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialised movement disorder care"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian neuroscience programmes bring together functional neurosurgeons, movement disorder neurologists, neuropsychologists, anaesthetists and rehabilitation teams. A specialist consultation can clarify whether a directional system is likely to address a particular limitation or whether conventional stimulation, medication optimisation or another therapy is preferable. The proposed centre should demonstrate experience with the intended diagnosis and target, not simply DBS implantation in general."
+    },
+    {
+     "t": "h3",
+     "x": "Technology and ongoing optimisation"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 multicentre clinician survey in India described variation in programming workflows and adoption of directional and sensing technologies. [10] This highlights the need to confirm the actual service available at the chosen centre. Selected programmes describe directional implantation and structured follow-up on their official service pages. [11] Availability of specific generators, compatible leads and advanced programming software should be confirmed individually. A programme that can deliver careful follow-up may be more suitable than one offering a newer implant without adequate programming access."
+    },
+    {
+     "t": "h3",
+     "x": "Planning a manageable treatment journey"
+    },
+    {
+     "t": "p",
+     "x": "India may offer international patients a range of specialist opinions and personalised treatment estimates. The overall value depends on medical suitability, implant serviceability and the ability to maintain treatment after returning home. Patients should compare written quotations, hospital quality and rehabilitation arrangements, allowing time for early programming and possible changes to the plan. Travel requires clinical stability and clearance; price alone cannot establish quality."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of directional DBS in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the diagnosis, number of electrodes, generator configuration, surgical staging, imaging requirements, admission duration and programming needs. Rechargeable, sensing-enabled or adaptive-capable systems can have different acquisition and maintenance costs. Ask whether the proposed features are necessary for your clinical goals."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estimate component",
+      "Clarify before booking"
+     ],
+     "rows": [
+      [
+       "Implant hardware",
+       "Exact lead, generator, extension and controller models"
+      ],
+      [
+       "Clinical care",
+       "Specialist fees, anaesthesia, operating facilities and hospital stay"
+      ],
+      [
+       "Investigations",
+       "Imaging, laboratory tests and preoperative assessments"
+      ],
+      [
+       "Programming",
+       "Initial activation, included follow-up sessions and additional charges"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Estimate component Clarify before booking Additional expenses Complications, extended stay, revision, rehabilitation and travel Budget for device maintenance and local consultations. We facilitate written estimates without guaranteeing a fixed package."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a functional neurosurgery programme with appropriate movement disorder expertise and established postoperative programming. Ask how lead orientation is verified, how response to stimulation is assessed and how the team manages unwanted effects. Consider neuroimaging, anaesthesia, intensive care and rehabilitation resources, as well as relevant current accreditation and infection-control practices."
+    },
+    {
+     "t": "p",
+     "x": "Confirm whether the hospital can provide implant identification, imaging and programming documentation in a usable format. Establish who will manage medication adjustments, device troubleshooting and unexpected deterioration. Verify the availability of a compatible programmer and technical assistance in your home country before selecting a particular implant."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your directional DBS treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share records and clarify candidacy, implant options, alternatives, visa requirements, attendant needs and medicine supplies. Reassessment on arrival may change the plan."
+    },
+    {
+     "t": "p",
+     "x": "Allow time for wound review, scheduled programming and rehabilitation. Arrange continued programming at home. Obtain implant identification, discharge records, imaging, medications and settings. Travel only after clearance, with assistance as needed."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning directional DBS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring directional deep brain stimulation abroad involves careful choices, and you should not have to plan surgery alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we help assemble your movement disorder assessments, medication histories, imaging and prior programming records for specialist review. We clarify whether DBS is appropriate, which brain target is proposed and whether directional technology adds genuine benefit, while assessing any existing hardware before discussing revision. We also obtain written estimates detailing implant components, surgical stages, hospitalisation and included programming so you can plan realistically."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patients and attendants, subject to authorities' requirements, plus airport transfers, accommodation, appointments, interpretation, admission and discharge. A dedicated contact streamlines communication on programming visits, medication review and rehabilitation so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help gather your operative summary, device card, current settings and follow-up plan, coordinate fitness-to-travel assessment, and support compatible home-country programming. Stimulation settings, surgical decisions and travel clearance always rest with qualified clinicians. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is directional DBS a different operation from regular DBS?"
+    },
+    {
+     "t": "p",
+     "x": "The implantation principles are similar. The main difference is the segmented electrode and the additional programming options available after implantation."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does directional stimulation always control tremor better?"
+    },
+    {
+     "t": "p",
+     "x": "No. Research supports greater programming flexibility in selected patients, but does not establish consistently superior tremor suppression."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can directional DBS reduce stimulation-related speech problems?"
+    },
+    {
+     "t": "p",
+     "x": "It may help if unwanted stimulation of neighbouring structures contributes to speech problems. Other causes require separate assessment, and improvement is not guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can I use ring stimulation with a directional lead?"
+    },
+    {
+     "t": "p",
+     "x": "Many compatible segmented systems support ring mode. Your clinician selects the configuration that provides the best balance of benefit and tolerability."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does directional DBS cure Parkinson’s disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. It can reduce selected symptoms but does not halt the underlying disease or reverse all existing disability."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is directional DBS the same as adaptive DBS?"
+    },
+    {
+     "t": "p",
+     "x": "No. Directional DBS shapes the spatial distribution of stimulation. Adaptive DBS changes stimulation in response to measured signals on compatible systems."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will my battery last longer?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Energy use depends on settings, impedance, hardware and other factors. Ask for a model-specific assessment rather than assuming a fixed lifespan."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can an existing conventional DBS lead be made directional?"
+    },
+    {
+     "t": "p",
+     "x": "A standard ring electrode cannot acquire segmented contacts through software. Revision requires careful justification and is not automatically appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can directional stimulation help with freezing of gait?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit from specialist adjustment, but freezing has multiple causes and can remain resistant to stimulation."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I undergo MRI with a directional implant?"
+    },
+    {
+     "t": "p",
+     "x": "Only under the conditions specified for your complete implanted system, if eligible. Provide the implant details to the imaging team before scanning."
+    },
+    {
+     "t": "h3",
+     "x": "11. How often will programming be required?"
+    },
+    {
+     "t": "p",
+     "x": "Several sessions may be needed initially, followed by periodic reviews. The schedule depends on response, medication changes and device needs."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I return home after early programming?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, once medically cleared and ongoing compatible programming is arranged. Early settings may need adjustment over subsequent months."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for directional DBS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, treatment history, medication list, brain imaging and any existing DBS records through dheerajbojwani.com. We facilitate specialist review of eligibility, device selection, realistic outcomes and a personalised estimate. Final treatment decisions depend on individual clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Directional Deep Brain Stimulation in India | DBS",
+  "H1": "Directional Deep Brain Stimulation in India for International Patients",
+  "URL slug": "/neurosurgery/directional-deep-brain-stimulation-india/",
+  "Primary keyword": "directional deep brain stimulation in India",
+  "Secondary keywords": "directional DBS India; segmented DBS leads; current steering; DBS programming; directional DBS cost",
+  "Search intent": "Compare directional and conventional DBS, suitability, outcomes and personalised costs",
+  "Meta description": "Explore directional DBS in India: segmented leads, current steering, clinical evidence, safety, programming, recovery and personalised cost estimates.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "PROGRESS international crossover study, Neuromodulation, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34047410/"
+  },
+  {
+   "n": 2,
+   "text": "Directional DBS electrodes in Parkinson’s disease: systematic review and meta-analysis, JNNP, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39304337/"
+  },
+  {
+   "n": 3,
+   "text": "Gharabaghi et al. Randomized crossover trial on motor and non-motor outcome of directional DBS, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39461964/"
+  },
+  {
+   "n": 4,
+   "text": "Directional subthalamic DBS and gait/balance: randomised controlled study, Annals of Neurology, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39475137/"
+  },
+  {
+   "n": 5,
+   "text": "Directional DBS outside Parkinson disease: systematic review and tremor-focused meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43105481/"
+  },
+  {
+   "n": 6,
+   "text": "Consensus expert recommendations for referral of Parkinson’s disease patients for DBS surgery, 2026.",
+   "url": "https://www.nature.com/articles/s41531-025-01241-3"
+  },
+  {
+   "n": 7,
+   "text": "US FDA. Infinity Neurostimulation System, P140009/S001, 2016.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P140009S001"
+  },
+  {
+   "n": 8,
+   "text": "US FDA. Infinity DBS GPi indication expansion, P140009/S039, 2020.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P140009S039"
+  },
+  {
+   "n": 9,
+   "text": "US FDA. Adaptive DBS programming, P960009/S478, 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S478"
+  },
+  {
+   "n": 10,
+   "text": "Pal et al. Real-world DBS programming practices in India, Frontiers in Neurology, 2026.",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1892612/full"
+  },
+  {
+   "n": 11,
+   "text": "Kokilaben Hospital. Adaptive DBS clinical programme.",
+   "url": "https://www.kokilabenhospital.com/departments/centresofexcellence/centrefor_neurosciences/adbs.html"
+  }
+ ]
+}

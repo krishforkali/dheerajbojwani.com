@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Brainstem Cavernoma Surgery",
+ "fact_pills": [
+  "Abnormal vessels",
+  "Midbrain to medulla",
+  "Prevent more bleeding",
+  "After selected bleeds",
+  "Tailored craniotomy",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "Weeks to months",
+  "Several weeks+",
+  "Brainstem surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the surgical opening behind the ear for brainstem cavernoma surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a cleared cavity on the brainstem beside cranial nerves",
+   "caption": "Surgical view: the cleared cavity on the brainstem, beside the nerves."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a cavernoma inside the brainstem",
+   "caption": "Before surgery: a cavernoma inside the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the cavernoma removed and a closed bone flap at the back",
+   "caption": "After surgery: the cavity cleared and the bone flap closed."
+  },
+  "step-1": {
+   "alt": "Illustration of a head with a planned incision line"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain seen through a skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing a cavernoma from the brainstem"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed protective membrane and small bone plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach planned from the MRI."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull opened to reach the region."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cavernoma separated and removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Opening closed."
+  }
+ ]
+}

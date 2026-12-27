@@ -1,0 +1,807 @@
+{
+ "source": "Neuro_084_Focused_Ultrasound_Thalamotomy_for_Essential_Tremor_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 084",
+ "title": "Focused Ultrasound Thalamotomy for Essential Tremor in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of focused ultrasound thalamotomy for essential tremor",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A shaking hand can turn a simple meal, signature or telephone call into a daily challenge. Essential tremor (ET) commonly affects the hands during movement or when holding a posture. Some people also develop head or voice tremor. Medication and practical adaptations may help, but significant disability can persist despite appropriate treatment."
+    },
+    {
+     "t": "p",
+     "x": "Magnetic resonance-guided focused ultrasound (MRgFUS) thalamotomy uses concentrated acoustic energy to create a small permanent lesion in a tremor-related brain structure. MRI guides treatment and monitors tissue heating. No incision through the skull or implanted stimulation device is required. However, the neurological effects of the lesion cannot be switched off or reversed."
+    },
+    {
+     "t": "p",
+     "x": "We help international patients arrange specialist assessment before travelling to India, including whether unilateral thalamotomy, staged bilateral treatment, deep brain stimulation (DBS) or continued medical care best matches their functional goals."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Focused ultrasound thalamotomy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main indication",
+       "Disabling essential tremor despite appropriate medication trials"
+      ],
+      [
+       "Target",
+       "Ventral intermediate nucleus (VIM) of the thalamus"
+      ],
+      [
+       "Approach",
+       "Transcranial MRI-guided thermal ablation"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake, with local anaesthesia for frame placement and supportive medicines as needed"
+      ],
+      [
+       "Duration",
+       "Often several hours including imaging and preparation"
+      ],
+      [
+       "Hospitalisation",
+       "Day care or overnight observation in suitable cases"
+      ],
+      [
+       "Implant",
+       "None; permanent therapeutic lesion"
+      ],
+      [
+       "Initial recovery",
+       "Days to weeks; longer if neurological effects persist"
+      ],
+      [
+       "International stay",
+       "Allow time for screening, observation and treating-team travel clearance"
+      ],
+      [
+       "Specialists",
+       "Movement disorder neurologist, functional neurosurgeon and specialised MRI team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations rather than a guaranteed treatment schedule. Skull characteristics, medical fitness and baseline mobility influence suitability. [1]"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding essential tremor and the thalamus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Essential tremor is a movement disorder associated with abnormal rhythmic activity in networks connecting the cerebellum, thalamus and motor cortex. It is often most apparent when writing, pouring water or holding an object. Severity may fluctuate with fatigue, stress and other factors, and the condition can progress over time."
+    },
+    {
+     "t": "p",
+     "x": "The VIM thalamic region relays movement-related signals towards the cortex. A lesion in this region can interrupt tremor transmission, predominantly affecting the opposite hand. Treating the left thalamus usually addresses right-sided limb tremor, and vice versa. It does not eliminate the underlying susceptibility to tremor."
+    },
+    {
+     "t": "p",
+     "x": "Parkinsonian tremor, dystonic tremor, medication-related shaking and functional tremor may resemble ET. Accurate diagnosis is essential because the indications, treatment targets and expected benefits differ. A patient with significant gait impairment or abnormal posturing may need a broader neurological assessment rather than immediate lesioning. [1]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and symptoms addressed by thalamotomy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Disabling dominant-hand action tremor",
+       "Improve writing, eating and self-care on the treated side"
+      ],
+      [
+       "Asymmetric bilateral essential tremor",
+       "Address the side causing greatest functional disability first"
+      ],
+      [
+       "Persistent opposite-hand tremor after unilateral treatment",
+       "Consider staged second-side assessment if eligible"
+      ],
+      [
+       "Head or voice tremor accompanying ET",
+       "Discuss uncertain response; improvement is not assured"
+      ],
+      [
+       "Tremor with additional neurological signs",
+       "Clarify diagnosis and likely treatment response before intervention"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Isolated head or voice tremor should not automatically be treated as an indication for VIM ablation."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Potential candidates have a confirmed diagnosis of essential tremor, meaningful limitation of everyday activities and inadequate benefit or unacceptable adverse effects from suitable medical therapies. The specialist documents tremor severity and functional priorities."
+    },
+    {
+     "t": "p",
+     "x": "The team evaluates MRI compatibility, skull transmission on CT, bleeding risk, general health and the ability to remain still and cooperate during treatment. Significant cognitive impairment, severe claustrophobia, unsuitable skull properties or unstable medical illness may preclude treatment or require another approach. Some implanted devices prevent safe MRI examination."
+    },
+    {
+     "t": "p",
+     "x": "Existing swallowing, speech or balance difficulties deserve particular attention before considering a second lesion. Patients with mild or manageable tremor may reasonably continue medication and adaptive strategies. Sudden new tremor with weakness, difficulty speaking or severe headache warrants urgent local assessment rather than travel for an elective procedure."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Propranolol or primidone",
+       "Common first-line medicines; review contraindications and tolerability"
+      ],
+      [
+       "Other medication",
+       "Topiramate and other selected drugs may be considered by a neurologist"
+      ],
+      [
+       "Occupational therapy",
+       "Adapt utensils, writing tools and tasks to improve independence"
+      ],
+      [
+       "Botulinum toxin injections",
+       "Selected limb, head or voice tremor; muscle weakness or voice effects may limit benefit"
+      ],
+      [
+       "Deep brain stimulation",
+       "Adjustable stimulation, often useful for bilateral disability; requires hardware and programming"
+      ],
+      [
+       "Radiofrequency thalamotomy",
+       "Permanent lesion through an electrode; entails intracranial access"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Selected patients unsuitable for other approaches; benefit may be delayed"
+      ],
+      [
+       "MRgFUS thalamotomy",
+       "No implant; permanent lesion and specific MRI/skull eligibility"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Earlier evidence supports propranolol and primidone; an updated international evidence review highlights uncertainty in the quality of longer-term medication studies. Treatment should remain individualised rather than assuming medication failure after a brief or poorly tolerated trial. [2,3] DBS is adjustable but entails surgical and hardware-related risks. Focused ultrasound avoids those hardware requirements, not all neurological risks."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Movement disorder examination",
+       "Distinguishes ET from Parkinsonism, dystonia and other tremor syndromes"
+      ],
+      [
+       "Tremor rating and functional assessment",
+       "Documents severity, handwriting, pouring and practical disability"
+      ],
+      [
+       "Medication history",
+       "Confirms prior treatment, duration, response and adverse effects"
+      ],
+      [
+       "Brain MRI",
+       "Assesses brain anatomy, other pathology and target accessibility"
+      ],
+      [
+       "Skull CT",
+       "Estimates acoustic transmission using skull density and other features"
+      ],
+      [
+       "Gait and coordination assessment",
+       "Identifies fall risk and pre-existing ataxia"
+      ],
+      [
+       "Speech and swallowing assessment",
+       "Especially important before second-side treatment"
+      ],
+      [
+       "Medical and MRI safety screening",
+       "Reviews devices, bleeding risk, comorbidities and tolerance of the procedure"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The skull density ratio is one measure of how efficiently ultrasound can pass through the skull. The specialist must interpret it according to the actual device's requirements. Medication changes, including interruption of blood thinners, require instructions from the treating team. [1]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is focused ultrasound thalamotomy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and imaging"
+    },
+    {
+     "t": "p",
+     "x": "Hair is generally shaved to support ultrasound transmission. A head frame helps maintain position and the patient lies within an MRI-compatible focused ultrasound system. The team reviews brain imaging and establishes a baseline neurological examination."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment and clinical assessment"
+    },
+    {
+     "t": "p",
+     "x": "The patient normally remains awake to participate in simple movement tests and report unusual sensations. MRI allows the team to monitor the target and heating while ultrasound is delivered. Clinical feedback helps the specialists assess benefit and potential unwanted effects before deciding whether to continue."
+    },
+    {
+     "t": "h3",
+     "x": "Observation and discharge"
+    },
+    {
+     "t": "p",
+     "x": "After the session, the team assesses tremor, strength, coordination, speech and walking. Imaging and medical observation help identify changes requiring additional care. Discharge depends on safe mobility and clinical stability; a patient with significant imbalance may need longer supervision. [1]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of focused ultrasound thalamotomy and treatment choices",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Clinical relevance and limitations"
+     ],
+     "rows": [
+      [
+       "Unilateral VIM thalamotomy",
+       "Mainly improves the opposite hand; untreated-side tremor can remain disabling"
+      ],
+      [
+       "Staged bilateral VIM thalamotomy",
+       "Separate second procedure after adequate recovery and reassessment; cumulative neurological risks"
+      ],
+      [
+       "Alternative tremor-network targets",
+       "Under specialist investigation or use in specific settings; evidence and authorisation differ"
+      ],
+      [
+       "DBS of the tremor network",
+       "Adjustable alternative to permanent lesioning; requires device maintenance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "There is no implanted battery, lead or programming session after MRgFUS. Conversely, the absence of adjustable settings means persistent neurological effects cannot be corrected simply by changing stimulation parameters."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "MRI thermometry, improved image registration and advanced imaging of tremor-related pathways support treatment planning. Diffusion imaging may help visualise relevant white matter pathways, although a promising imaging method is not evidence of superior clinical outcomes in every patient. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Staged bilateral treatment is an important development. The corrected US FDA Exablate Neuro indication of 8 July 2025 specifies medication-refractory idiopathic ET in adults aged 22 years or older, including selected contralateral treatment no sooner than nine months after the initial thalamotomy. This is US device-specific authorisation, not confirmation of an identical Indian licence or a recommendation for every eligible adult. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Low-intensity ultrasound neuromodulation and other non-ablative applications are different technologies, with separate research and regulatory status. They should not be marketed as established substitutes for thermal thalamotomy."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, persistent tremor and second-side treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "People with severe bilateral tremor may notice that a successful first treatment leaves the untreated hand limiting two-handed tasks. A second procedure can be considered only after sufficient time, formal evaluation of the first lesion's effect and assessment of gait, speech, swallowing and coordination."
+    },
+    {
+     "t": "p",
+     "x": "Persistent or recurrent tremor may reflect incomplete benefit, disease progression, a different tremor syndrome or limitations of lesion placement. Repeat treatment on the same side is not routine and requires careful specialist assessment of existing tissue injury and other available options, including DBS."
+    },
+    {
+     "t": "p",
+     "x": "Patients previously treated with lesioning or implanted stimulation need detailed review of their treatment records, imaging and MRI compatibility."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The most useful outcomes are measurable tremor reduction, ability to perform daily activities and durability without troublesome adverse effects. Studies use the Clinical Rating Scale for Tremor (CRST), disability measures and quality-of-life questionnaires. Percentage changes on different scales must not be treated as interchangeable success rates."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International study",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "2016 sham-controlled trial, 76 patients [5]",
+       "At three months, hand tremor scores improved approximately 47% after unilateral treatment versus negligible change with sham. Selected medication-refractory population."
+      ],
+      [
+       "Five-year unilateral follow-up [6]",
+       "Among 40 completing five years, treated-hand postural tremor scores improved 73.1% relative to baseline; attrition and absence of a long-term control group limit interpretation."
+      ],
+      [
+       "2024 staged bilateral trial, 51 treated [7]",
+       "Second-side tremor/motor scores improved 66% at three months; some speech, sensory and coordination effects persisted at one year. Open-label study."
+      ],
+      [
+       "August 2026 systematic review [8]",
+       "Seven pooled cohorts (149 patients) showed substantial second-side tremor improvement; evidence certainty was very low because studies were uncontrolled."
+      ],
+      [
+       "October 2026 unilateral FUS/DBS review [9]",
+       "Total CRST improvement was similar (53% versus 56%); some hand-function outcomes favoured DBS. Indirect comparison, not a head-to-head randomised trial."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The August 2026 review also reported gait disturbance in 27.5% and dysarthria in 22% at three months after staged bilateral treatment. These pooled proportions depend on heterogeneous studies and cannot predict an individual's permanent risk. [8] A 2026 prospective real-world study reported improved tremor severity and quality of life after bilateral treatment, but controlled confirmation remains necessary. [10]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of focused ultrasound thalamotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, careful imaging, clinical testing and observation help manage the risks of this procedure. Head discomfort, dizziness, nausea or temporary changes in sensation may occur during or after treatment. Some patients experience difficulties with balance or coordination and need assistance while recovering."
+    },
+    {
+     "t": "p",
+     "x": "The thermal lesion is permanent. Numbness, altered taste, weakness, unsteady walking, speech changes and swallowing difficulties can persist. These effects may affect independence, particularly following treatment on both sides. More serious neurological injury, bleeding, swelling or other medical complications are possible, even though the procedure does not require an incision through the skull. Severe complications can result in lasting disability. [1,5,7,8]"
+    },
+    {
+     "t": "p",
+     "x": "A careful discussion of existing mobility and swallowing problems is particularly important for patients considering bilateral treatment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Practical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Neurological observation; supported walking until safe"
+      ],
+      [
+       "First few days",
+       "Fatigue, headache or imbalance may require rest and assistance"
+      ],
+      [
+       "Following weeks",
+       "Review daily function, medication needs, speech and coordination"
+      ],
+      [
+       "Longer-term follow-up",
+       "Reassess tremor control, residual disability and possible recurrence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Occupational therapy can help translate steadier hand movements into improved writing, cooking or self-care. Physiotherapy may be needed for gait and fall prevention. Avoid driving until the treating clinician confirms that neurological function is adequate, and arrange help with stairs or bathing if balance is affected."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency medical attention for new weakness, severe headache, worsening speech, sudden visual changes, confusion, choking or breathing difficulties. Do not wait for a scheduled overseas follow-up. Travel clearance depends on stable neurological status and safe mobility, not a fixed interval after treatment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for focused ultrasound thalamotomy?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialist movement disorder assessment"
+    },
+    {
+     "t": "p",
+     "x": "India offers specialist services for movement disorders, including medical treatment, functional neurosurgery and rehabilitation. Selected hospitals provide dedicated MRgFUS services for essential tremor, as documented by an official Indian hospital service page. [11] This remains a specialised intervention and should not be assumed available in every neurosurgical department."
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary assessment is particularly valuable when the diagnosis is uncertain or tremor affects both hands. Patients can discuss whether the priority is unilateral tremor control, ongoing medication management or a more adjustable bilateral treatment such as DBS."
+    },
+    {
+     "t": "h3",
+     "x": "Planning for function and affordability"
+    },
+    {
+     "t": "p",
+     "x": "For international patients, treatment in India may offer a practical combination of specialist assessment, access to selected advanced technology and coordinated rehabilitation. Costs may be competitive, but the economic comparison depends on the actual treatment plan, facility, imaging, hospital stay and any additional care."
+    },
+    {
+     "t": "p",
+     "x": "Where possible, compare hospitals with documented quality accreditation, relevant procedural experience and transparent follow-up arrangements rather than relying on advertising or price alone."
+    },
+    {
+     "t": "p",
+     "x": "Confirm whether the planned platform is authorised for your indication in India, especially for a second-side procedure."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of focused ultrasound thalamotomy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on specialist assessment, MRI and skull CT, the focused ultrasound platform and associated consumables, treatment complexity, observation and rehabilitation. Although there is no implanted stimulator, specialised imaging infrastructure and trained personnel are necessary."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Assessment",
+       "Neurology consultation, tremor testing, MRI, skull CT and fitness review"
+      ],
+      [
+       "Procedure",
+       "Facility, professional fees, frame and consumables, imaging guidance"
+      ],
+      [
+       "Observation",
+       "Day-care or inpatient charges, medicines and post-treatment imaging"
+      ],
+      [
+       "Additional treatment",
+       "Rehabilitation, unplanned admission or management of complications"
+      ],
+      [
+       "Second-side care",
+       "Separate reassessment, treatment and travel quotation if indicated"
+      ],
+      [
+       "Non-medical costs",
+       "Flights, accommodation, attendant expenses, local transport and visa fees"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Obtain a written estimate with inclusions, exclusions, payment terms and potential extra costs. A personalised quote is more useful than an advertised package that assumes every patient is eligible."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a team experienced in movement disorder diagnosis and functional neurosurgery, with trained MRgFUS operators, suitable imaging, neurological monitoring and access to emergency medical support. Ask how the team assesses suitability for both unilateral and staged bilateral procedures and whether it also discusses DBS and other alternatives."
+    },
+    {
+     "t": "p",
+     "x": "Request information about outcomes using validated tremor and function measures, follow-up intervals and management of persistent adverse effects. Verify current accreditation and device authorisation directly. Ensure that a physiotherapy, speech or swallowing specialist can assist if recovery is complicated, and that the hospital can communicate with your local neurologist after discharge."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical arrangements"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share neurological reports, medication trials, tremor videos and prior imaging for review"
+      ],
+      [
+       "Arrival and screening",
+       "Confirm examination, skull CT, MRI eligibility and treatment recommendation"
+      ],
+      [
+       "Treatment",
+       "Arrange observation and an accompanying adult if required"
+      ],
+      [
+       "Before departure",
+       "Review mobility, symptoms, medication, follow-up and travel fitness"
+      ],
+      [
+       "At home",
+       "Continue local neurological care; share progress and seek local help for urgent symptoms"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid non-refundable travel arrangements until the initial specialist opinion and appointment availability are established. Final eligibility may depend on screening performed in India. A second-side visit should be planned independently, not booked automatically with the first procedure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning focused ultrasound treatment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with essential tremor that limits the everyday tasks you value can be exhausting, and you should not have to plan focused ultrasound treatment abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we gather your neurological reports, medication history, original imaging, skull CT scans, prior treatment records and examples of affected daily tasks for specialist review, clarifying whether MRgFUS or another option fits best and what extra screening is needed. We obtain personalised written estimates comparing treatment inclusions and potential extra investigation or observation costs if plans change, clearly distinguishing the initial visit cost and timing from any later second-side procedure when both hands are considered."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and attendants with medical visa documentation, airport transfers, suitable accommodation, appointments and language interpretation. We coordinate hospital admission, discharge and rehabilitation arrangements, giving your family a dedicated point of contact to communicate smoothly with your treating team so you can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help arrange follow-up appointments, medical reports, imaging records, discharge instructions and fitness-to-travel assessment, encouraging a clear home plan for medication review, neurological monitoring and rehabilitation. Clinical decisions always rest with qualified doctors, and emergency symptoms require local medical attention. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is focused ultrasound a cure for essential tremor?"
+    },
+    {
+     "t": "p",
+     "x": "No. It can reduce tremor by modifying a brain circuit, but the disorder can persist or progress. Other symptoms may require ongoing treatment."
+    },
+    {
+     "t": "h3",
+     "x": "2. Will I be awake during the procedure?"
+    },
+    {
+     "t": "p",
+     "x": "Usually yes. Clinical testing and your feedback are important during treatment. The team discusses comfort measures and whether you can tolerate the MRI environment."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can both hands be treated?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients can undergo staged bilateral treatment. The second procedure requires a fresh assessment of benefit, neurological risks and local regulatory requirements."
+    },
+    {
+     "t": "h3",
+     "x": "4. How quickly does tremor improve?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement can be apparent during or shortly after treatment. Functional recovery and side effects may evolve over subsequent weeks, and the result is not guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is treatment possible with a low skull density ratio?"
+    },
+    {
+     "t": "p",
+     "x": "Skull properties may prevent adequate ultrasound transmission. The device-specific screening result and specialist judgement determine eligibility; alternative treatments may be appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will head and voice tremor improve?"
+    },
+    {
+     "t": "p",
+     "x": "Responses are variable. Hand tremor is the best-established outcome of unilateral VIM thalamotomy; head and voice improvement cannot be promised."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is focused ultrasound better than DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally better. DBS offers adjustable stimulation; MRgFUS avoids implanted hardware but creates an irreversible lesion. Individual risks and goals guide selection."
+    },
+    {
+     "t": "h3",
+     "x": "8. Do I need to stop tremor medication?"
+    },
+    {
+     "t": "p",
+     "x": "Only as directed by your neurologist. Some patients continue medication for untreated-side symptoms or residual tremor after treatment."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I have an MRI afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "The procedure leaves no stimulator implant. MRI safety still depends on any other devices or medical conditions you have."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can tremor return after successful treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Benefit can diminish or disease progression can cause renewed disability. Further evaluation may identify appropriate medical or procedural alternatives."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long should I stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Plan enough time for screening and post-treatment neurological review. Discharge and flight clearance depend on recovery, mobility and your clinician's advice."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I get a quote before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We can facilitate an initial specialist review and written estimate. Final eligibility, costs and treatment recommendations depend on complete assessment and the hospital's terms."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for focused ultrasound in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, neurological reports, medication history, prior imaging and information about the tasks most affected by tremor. We assist in coordinating a specialist opinion and an individual treatment estimate through dheerajbojwani.com."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace examination or medical advice. Treatment suitability, potential benefit and travel fitness are determined by qualified clinicians."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Focused Ultrasound Thalamotomy for Essential Tremor in India",
+  "H1": "Focused Ultrasound Thalamotomy for Essential Tremor in India for International Patients",
+  "URL slug": "/neurosurgery/focused-ultrasound-thalamotomy-essential-tremor-ind ia/",
+  "Primary keyword": "Focused ultrasound thalamotomy for essential tremor in India",
+  "Secondary keywords": "MRgFUS essential tremor India; focused ultrasound tremor treatment cost; staged bilateral thalamotomy; DBS versus focused ultrasound",
+  "Search intent": "Compare eligibility, outcomes, risks, alternatives and personalised costs",
+  "Meta description": "Explore focused ultrasound thalamotomy for essential tremor in India: eligibility, long-term results, bilateral treatment, risks and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Shah et al. State of practice on transcranial MR-guided focused ultrasound. AJNR, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39572202/"
+  },
+  {
+   "n": 2,
+   "text": "AAN. Evidence-based guideline update: treatment of essential tremor. Neurology, 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22013182/"
+  },
+  {
+   "n": 3,
+   "text": "MDS. Update on medical treatments for essential tremor: evidence-based review, 2026.",
+   "url": "https://doi.org/10.1002/mds.70184"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. Exablate Neuro P150038/S037, corrected indication, 8 July 2025.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037A.pdf"
+  },
+  {
+   "n": 5,
+   "text": "Elias et al. A randomized trial of focused ultrasound thalamotomy for essential tremor. NEJM, 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27557301/"
+  },
+  {
+   "n": 6,
+   "text": "MRI-guided focused ultrasound thalamotomy for essential tremor: 5-year follow-up. J Neurosurg, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35932269/"
+  },
+  {
+   "n": 7,
+   "text": "Safety and efficacy of staged, bilateral focused ultrasound thalamotomy in essential tremor. JAMA Neurol, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39073822/"
+  },
+  {
+   "n": 8,
+   "text": "Sherpa et al. Staged bilateral MRgFUS for essential tremor: systematic review and meta-analysis, August 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42572385/"
+  },
+  {
+   "n": 9,
+   "text": "Blomstedt et al. Unilateral focused ultrasound versus unilateral DBS: critical evaluation, October 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42886615/"
+  },
+  {
+   "n": 10,
+   "text": "Real-world evaluation of bilateral MR-guided focused ultrasound thalamotomy in essential tremor, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42548156/"
+  },
+  {
+   "n": 11,
+   "text": "KIMS Hospitals. MRgFUS service information, Secunderabad.",
+   "url": "https://www.kimshospitals.com/secunderabad/speciality/mrgfus-magnetic-resonance-guided-focussed-ultrasound/"
+  }
+ ]
+}

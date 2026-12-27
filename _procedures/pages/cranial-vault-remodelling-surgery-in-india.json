@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Cranial Vault Remodelling",
+ "fact_pills": [
+  "Craniosynostosis",
+  "Open reshaping",
+  "More skull space",
+  "Often in infancy",
+  "General",
+  "Often several hours",
+  "Often several days",
+  "Several weeks",
+  "Individualised",
+  "Child skull team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a skull with reshaped bone segments and small plates"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of reshaped skull bones joined with small plates",
+   "caption": "Surgical view: reshaped bone pieces are joined with small plates."
+  },
+  "before": {
+   "alt": "Illustrated side view of a skull with fused sutures and a crowded brain",
+   "caption": "Before surgery: fused sutures crowd the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of a reshaped skull with more space for the brain",
+   "caption": "After surgery: the reshaped skull gives more space."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on an infant's head"
+  },
+  "step-2": {
+   "alt": "Illustration of skull bone segments being lifted"
+  },
+  "step-3": {
+   "alt": "Illustration of reshaped bone fixed with small plates"
+  },
+  "step-4": {
+   "alt": "Illustration of the scalp wound being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scalp cut planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone segments lifted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone reshaped and fixed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Scalp closed."
+  }
+ ]
+}

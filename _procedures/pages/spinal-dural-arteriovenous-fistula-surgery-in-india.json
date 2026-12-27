@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Spinal Dural Arteriovenous Fistula Surgery",
+ "fact_pills": [
+  "Fistula disconnection",
+  "Stop abnormal flow",
+  "Mid or lower spine",
+  "From the back",
+  "General",
+  "Often a few hours",
+  "Usually several days",
+  "When fit",
+  "Weeks to months",
+  "Several weeks",
+  "Spinal vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the opened back during spinal dural fistula surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a clip on the abnormal vein beside the spinal cord",
+   "caption": "Surgical view: a clip closes the abnormal vein beside the spinal cord."
+  },
+  "before": {
+   "alt": "Illustrated view of the spinal cord with swollen veins fed by a dural fistula",
+   "caption": "Before surgery: a fistula swells the veins around the spinal cord."
+  },
+  "after": {
+   "alt": "Illustrated view of the spinal cord with a clip on the fistula vein and normal-sized veins",
+   "caption": "After surgery: the fistula vein is clipped and swelling of the veins settles."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient lying face down with an incision line marked"
+  },
+  "step-2": {
+   "alt": "Illustration of swollen veins on the spinal cord"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments closing the abnormal vein"
+  },
+  "step-4": {
+   "alt": "Illustration of the stitched protective covering"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Correct level and side confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Swollen veins exposed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Abnormal vein disconnected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Dura closed."
+  }
+ ]
+}

@@ -1,0 +1,815 @@
+{
+ "source": "Neuro_208_Intraventricular_CAR_T_Cell_Therapy_through_an_Ommaya_Reservoir.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 208",
+ "title": "Intraventricular CAR-T Cell Therapy through an Ommaya Reservoir: International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intraventricular CAR-T cell therapy through an Ommaya reservoir",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intraventricular chimeric antigen receptor T-cell (CAR-T) therapy uses laboratory-engineered immune cells intended to recognise selected tumour-associated proteins. An Ommaya reservoir provides access to the fluid-filled spaces within the brain without requiring another operation for each planned administration."
+    },
+    {
+     "t": "p",
+     "x": "The reservoir is a surgical access device, not an anticancer treatment by itself. The cell product, research protocol and individual tumour biology determine the therapeutic strategy. As of 21 December 2026, we could not verify routine marketing authorisation for this indication in India or the United States. This guide explains the evidence and practical questions families should consider, not an offer of experimental treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intraventricular CAR-T: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal aim",
+       "Investigate tumour-directed immune responses within the central nervous system"
+      ],
+      [
+       "Access device",
+       "Subcutaneous reservoir connected to a ventricular catheter"
+      ],
+      [
+       "Cell product",
+       "Usually patient-derived, genetically engineered T cells"
+      ],
+      [
+       "Research settings",
+       "Selected recurrent glioblastoma and other CNS tumours in defined trials"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia for reservoir implantation"
+      ],
+      [
+       "Operating duration",
+       "Variable according to anatomy and additional procedures"
+      ],
+      [
+       "Hospitalisation",
+       "Surgical recovery plus protocol-defined infusion observation"
+      ],
+      [
+       "Treatment schedule",
+       "Single or repeated administrations, depending on study design"
+      ],
+      [
+       "International stay",
+       "Potentially prolonged; dependent on screening, manufacture, monitoring and stability"
+      ],
+      [
+       "Specialist team",
+       "Neurosurgery, neuro-oncology, cellular therapy, specialist nursing and critical care"
+      ],
+      [
+       "Clinical status",
+       "Investigational for brain tumours; device availability does not establish cell-therapy approval"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding ventricular anatomy and the CAR-T mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebral ventricles contain CSF, which circulates around the brain and spinal cord. A reservoir sits beneath the scalp and connects to a catheter positioned in a ventricle. It permits access to this fluid compartment for appropriate medical procedures. Unlike a ventriculoperitoneal shunt, it is not primarily intended to continuously drain CSF and relieve hydrocephalus."
+    },
+    {
+     "t": "p",
+     "x": "CAR engineering equips T cells with receptors designed to recognise selected antigens. Ventricular administration bypasses the need for cells to enter the brain solely from circulating blood. However, movement through CSF does not guarantee adequate penetration into solid tumour tissue. Antigen variability, immune suppression, limited cell persistence and anatomical barriers may prevent effective tumour control."
+    },
+    {
+     "t": "p",
+     "x": "Inflammation in an enclosed skull can be particularly consequential. Tumour location, baseline swelling and CSF circulation therefore matter alongside antigen expression."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions being investigated with ventricular CAR-T delivery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Research objective"
+     ],
+     "rows": [
+      [
+       "Recurrent adult glioblastoma",
+       "Assess local delivery, safety and antitumour activity"
+      ],
+      [
+       "EGFR-amplified glioblastoma",
+       "Evaluate constructs directed against selected EGFR and other antigens"
+      ],
+      [
+       "Recurrent paediatric CNS tumours",
+       "Study target-specific products in diagnosis-defined cohorts"
+      ],
+      [
+       "Diffuse midline glioma",
+       "Evaluate feasibility and neurological safety in anatomically sensitive disease"
+      ],
+      [
+       "Multifocal or leptomeningeal tumour involvement",
+       "Explore whether CSF delivery reaches distributed disease"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are research populations, not established indications. Childhood diffuse midline glioma differs biologically and anatomically from adult glioblastoma. Findings from one group cannot establish effectiveness in another."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who might be an appropriate research candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Eligibility is determined by the investigators, not by the availability of a reservoir. Factors include integrated tumour diagnosis, age, molecular and antigen profile, previous treatment, measurable disease and functional status. Some studies require particular tissue samples, a previous operation or specific treatment intervals."
+    },
+    {
+     "t": "p",
+     "x": "The team assesses whether ventricular access is safe and whether the patient can tolerate cell collection and preparatory medicines. Active infection, poor organ function, uncontrolled seizures, significant mass effect or unstable hydrocephalus may prevent participation. A requirement for high-dose corticosteroids may also affect eligibility; necessary treatment for brain swelling must not be withheld to meet trial criteria."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, severe headache with vomiting, a first seizure, confusion or reduced consciousness requires emergency assessment locally, not travel for research screening."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Established alternatives depend on diagnosis, prior therapy and goals of care [1]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Maximal safe tumour resection or biopsy",
+       "Establish diagnosis and reduce tumour burden when feasible"
+      ],
+      [
+       "Radiotherapy and temozolomide",
+       "Established postoperative pathway for many adults with newly diagnosed glioblastoma"
+      ],
+      [
+       "Tumour treating fields",
+       "Additional option for selected eligible patients where available"
+      ],
+      [
+       "Repeat surgery or reirradiation",
+       "Selected recurrences after multidisciplinary assessment"
+      ],
+      [
+       "Systemic salvage treatment",
+       "Individualised options according to prior therapy and local authorisation"
+      ],
+      [
+       "Other clinical trials",
+       "Consider eligibility and evidence for each distinct intervention"
+      ],
+      [
+       "Rehabilitation and supportive care",
+       "Address seizures, mobility, cognition, symptoms and family needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For children, disease-specific paediatric oncology protocols are essential. A reservoir may be useful for established intraventricular chemotherapy in other conditions, but this does not validate CAR-T treatment. The decision to implant a device must have an appropriate clinical or research rationale."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before reservoir placement and research participation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Integrated neuropathology",
+       "Confirms tumour type and molecular classification"
+      ],
+      [
+       "Target antigen and molecular testing",
+       "Establishes whether the proposed product matches protocol criteria"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Assesses tumour distribution, ventricular size, oedema and surgical access"
+      ],
+      [
+       "Neurological assessment",
+       "Documents baseline speech, cognition, strength and seizure history"
+      ],
+      [
+       "Blood counts, organ tests and infection screening",
+       "Assesses suitability for cell collection and treatment"
+      ],
+      [
+       "Medication review",
+       "Identifies steroid requirements, anticoagulation and drug-related risks"
+      ],
+      [
+       "CSF investigations when safe and indicated",
+       "May establish disease involvement or protocol baseline markers"
+      ],
+      [
+       "Anaesthetic and surgical assessment",
+       "Evaluates risks of reservoir placement or revision"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Lumbar puncture or other CSF sampling may be unsafe when intracranial pressure is elevated. Clinicians must select appropriate investigations."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is ventricular CAR-T therapy performed in clinical research?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Research screening and consent"
+    },
+    {
+     "t": "p",
+     "x": "The study team evaluates eligibility, expected monitoring, unknown benefits and alternatives. The decision to undergo access surgery is separate from agreeing to an investigational cell product. Families should receive understandable consent materials, including arrangements for research-related injury."
+    },
+    {
+     "t": "h3",
+     "x": "Cell collection and manufacturing"
+    },
+    {
+     "t": "p",
+     "x": "For autologous therapy, T cells are collected from blood and processed at a qualified manufacturing facility. The cells are engineered, expanded and checked against release specifications. Production and transport can take time, and a product may fail to meet requirements. The oncology team determines interim management."
+    },
+    {
+     "t": "h3",
+     "x": "Ommaya reservoir implantation"
+    },
+    {
+     "t": "p",
+     "x": "A neurosurgeon uses imaging to plan safe ventricular access. The device is placed beneath the scalp and connected to a ventricular catheter; postoperative assessment confirms the position and clinical condition. The incision must heal adequately and the team must verify suitability before use [2]."
+    },
+    {
+     "t": "h3",
+     "x": "Administration by specialist staff"
+    },
+    {
+     "t": "p",
+     "x": "Qualified clinicians access the reservoir under the applicable clinical protocol. Some studies include lymphodepleting therapy, while others do not. Neither the device nor cell product should be accessed or administered at home."
+    },
+    {
+     "t": "h3",
+     "x": "Observation and subsequent treatment"
+    },
+    {
+     "t": "p",
+     "x": "Monitoring includes neurological examinations and assessment for fever, inflammatory reactions and pressure-related symptoms. Further administration is conditional on the protocol, toxicity, device function and clinical status. Treatment may be postponed or discontinued for safety or progression."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of delivery routes and reservoir-based research",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Delivery route or access",
+      "Important distinction"
+     ],
+     "rows": [
+      [
+       "Intraventricular via Ommaya",
+       "Repeated access to CSF; tumour tissue exposure may vary"
+      ],
+      [
+       "Intratumoural or resection cavity",
+       "Local delivery near the tumour; not equivalent to ventricular delivery"
+      ],
+      [
+       "Combined local and ventricular",
+       "Evaluated in selected trials, with added access considerations"
+      ],
+      [
+       "Intravenous",
+       "Systemic exposure; trafficking into brain tumours differs"
+      ],
+      [
+       "Lumbar intrathecal",
+       "Access to spinal CSF; not interchangeable with a ventricular route"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ommaya-compatible devices differ in construction and intended use. The operating team must confirm compatibility with the trial, prior hardware and imaging requirements. Reservoirs are not programmable dosing pumps; the cell product and treatment schedule are controlled by clinicians."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research products differ in their targets and engineering. One approach directs cells against EGFRvIII while recruiting other T cells against EGFR through a secreted engager. A different bivalent construct recognises EGFR epitope 806 and IL-13Rα2. These are distinct products with different protocols [3,4]."
+    },
+    {
+     "t": "p",
+     "x": "The 2026 INCIPIENT conference report examined an additional preparatory treatment to reduce anti-product immune responses; its small cohorts are insufficient to establish an optimal regimen [5]. Multi-target approaches in paediatric brain tumours are also being investigated [6]."
+    },
+    {
+     "t": "p",
+     "x": "Navigation and imaging help surgeons plan catheter access; research teams may examine cells and immune markers in CSF to understand biological activity. Such laboratory measurements are not substitutes for meaningful neurological function or survival outcomes."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA's licensed cellular and gene therapy product list does not establish an approved ventricular CAR-T product for brain tumours [7]. India's documented development of CD19-directed CAR-T for certain blood malignancies is a different indication [8]. Regulatory permission for a study is not commercial marketing approval."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, repeat administration and reservoir revision",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Previous cranial surgery may alter ventricular anatomy and create scarring. Ventricular obstruction, narrow ventricles or substantial tumour-related distortion can complicate access. Existing shunts may affect CSF distribution and require individual evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Repeat administration involves reassessing the wound, device integrity, neurological condition and any prior inflammatory response. A blocked, displaced or infected catheter may need specialist intervention, replacement or removal."
+    },
+    {
+     "t": "p",
+     "x": "If imaging shows enlargement after treatment, clinicians consider tumour progression, immune-related inflammation and other postoperative changes. Repeat surgery or tissue sampling may sometimes help clarify the diagnosis, but its risks must be assessed. Early discussions about symptom relief and home-country care remain important even when research participation continues."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no established overall success rate for reservoir-delivered CAR-T. Feasibility, radiographic response, progression-free survival, overall survival and neurological independence are distinct endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "INCIPIENT initial report, 2024 [3]",
+       "Three recurrent glioblastoma patients had early MRI regression after ventricular CAR-T; responses were not uniformly durable. No control group."
+      ],
+      [
+       "Bivalent phase I trial, 2025 [4]",
+       "Among 13 patients with measurable disease, eight had regression and one a confirmed partial response. Median progression-free survival was 1.9 months. Grade 3 neurotoxicity occurred in 10 of 18 treated patients."
+      ],
+      [
+       "Bivalent follow-up, ASCO 2026 [9]",
+       "The same cohort had median follow-up exceeding 18 months; mean neurological scores recovered to baseline by one month. Conference findings remain preliminary, without a randomised comparator."
+      ],
+      [
+       "BrainChild-03, 2026 [10]",
+       "Of 36 enrolled children or young adults with varied recurrent CNS tumours or non-pontine diffuse midline glioma, 26 received B7-H3 CAR-T. This feasibility experience is not evidence of adult glioblastoma efficacy."
+      ],
+      [
+       "IL-13Rα2 phase I, 2024 [11]",
+       "Study of 65 recurrent high-grade glioma patients explored several local routes, including ventricular delivery; outcomes cannot be attributed to the reservoir alone."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The early imaging changes can be encouraging, but neither comparative survival benefit nor a reliable durable response rate has been established. A trial's selection criteria and subsequent therapies influence reported outcomes."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intraventricular CAR-T therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful reservoir planning and specialist observation are essential. Temporary scalp soreness or discomfort may follow implantation. Potential surgical complications include bleeding, infection, catheter misplacement, blockage, CSF leakage and neurological injury. Infection can require device removal and inpatient treatment."
+    },
+    {
+     "t": "p",
+     "x": "Cell administration carries separate risks, including fever, systemic inflammatory reactions (cytokine release syndrome), neurotoxicity and inflammation around the tumour. In the brain, swelling can cause serious pressure-related problems, seizures, weakness, speech impairment or reduced consciousness. Severe events may be life-threatening or lead to permanent disability. Preparatory immune suppression may increase infection risk and affect blood counts"
+    },
+    {
+     "t": "p",
+     "x": "[4]. Long-term safety remains incompletely characterised."
+    },
+    {
+     "t": "p",
+     "x": "A team experienced in cellular therapy and neurological emergencies must be able to evaluate and manage these complications. Patients should receive clear instructions for reporting symptoms between administrations."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Clinical priorities"
+     ],
+     "rows": [
+      [
+       "After implantation",
+       "Wound checks, neurological observations and device-position assessment"
+      ],
+      [
+       "Before infusion",
+       "Clinical stability, protocol readiness and absence of concerning infection"
+      ],
+      [
+       "After infusion",
+       "Close observation for fever, neurological changes and inflammatory toxicity"
+      ],
+      [
+       "Between visits",
+       "Rehabilitation, symptom management, serial assessments and treatment decisions"
+      ],
+      [
+       "Long-term follow-up",
+       "Imaging, device management and protocol-defined safety surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery from access surgery differs from recovery after cell therapy. Even a healed incision does not indicate that inflammatory risks have passed. Rehabilitation may involve mobility, speech, swallowing or cognitive support according to the tumour and treatment effects. Do not handle or press the reservoir unless instructed by your clinician."
+    },
+    {
+     "t": "p",
+     "x": "Severe headache, fever with confusion, new seizure, sudden weakness, repeated vomiting, breathing difficulty or unusual drowsiness requires immediate emergency assessment. Fever or redness, swelling or leakage over the device warrants prompt medical assessment even between planned infusions."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for specialist assessment?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Neuro-oncology and diagnostic review"
+    },
+    {
+     "t": "p",
+     "x": "For an international patient considering an experimental cell therapy, India may be an option for obtaining an independent review of the diagnosis and established care. Specialist teams can assess integrated molecular pathology and explain whether another biopsy, resection or non-surgical treatment is indicated."
+    },
+    {
+     "t": "h3",
+     "x": "Neurosurgical access and multidisciplinary treatment"
+    },
+    {
+     "t": "p",
+     "x": "Selected specialist centres may offer image-guided ventricular access, intensive care, advanced imaging, neuropathology and oncology services. These capabilities are relevant to standard reservoir procedures but do not demonstrate availability of a particular research product. A team offering blood-cancer CAR-T does not necessarily have experience with intracranial administration or tumour-associated neurotoxicity."
+    },
+    {
+     "t": "h3",
+     "x": "Regulatory verification and evidence-based alternatives"
+    },
+    {
+     "t": "p",
+     "x": "We could not independently verify an approved Indian commercial ventricular CAR-T programme for brain tumours. Ask for the trial registration, regulatory and ethics approvals, exact product and authorised research site before considering travel. The NCI lists the INCIPIENT research protocol [12]; this is not evidence that the same product is accessible in India. Trial status and international eligibility must be checked with investigators."
+    },
+    {
+     "t": "h3",
+     "x": "Practical and financial planning"
+    },
+    {
+     "t": "p",
+     "x": "An independent opinion may help families avoid inappropriate experimental packages and compare established options, rehabilitation and supportive care. Assess the entire cost of treatment, accommodation and follow-up, not just a proposed implant fee. If neurological function is declining rapidly, local assessment and timely treatment take priority over any international itinerary."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No validated commercial package price can be provided for an unconfirmed indication. A trial may cover investigational manufacturing and administration while other care is billed separately. Ask for written responsibility for all components before consent."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential expense",
+      "Clarify with the clinical or research team"
+     ],
+     "rows": [
+      [
+       "Screening and pathology",
+       "Required tests, repeat tissue sampling and imaging"
+      ],
+      [
+       "Reservoir implantation",
+       "Device, surgeon, anaesthesia, admission and postoperative checks"
+      ],
+      [
+       "Investigational product",
+       "Sponsor-funded items, manufacture and failed product arrangements"
+      ],
+      [
+       "Monitoring and treatment",
+       "Protocol visits, preparation, additional inpatient or critical care"
+      ],
+      [
+       "Travel and continuity",
+       "Accommodation, attendant costs, rehabilitation and later follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A quoted reservoir price is not a total CAR-T treatment cost. Clarify costs if screening fails; avoid deposits for unverified programmes."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist team and research facility",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evaluate experience with ventricular access, neuro-oncology, cell manufacturing and acute neurological complications. Ask how product release, sterility, catheter verification and toxicity monitoring are governed. Confirm round-the-clock emergency pathways, access to critical care and clear responsibility for adverse-event management."
+    },
+    {
+     "t": "p",
+     "x": "An accredited hospital is not automatically an authorised clinical-trial site. Verify study registration, research ethics approval and site-specific permission. Reject guarantees of remission or offers without product-specific evidence."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning an international treatment journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, obtain integrated pathology, recent MRI in DICOM format, prior treatment records, medications and neurological history. If a reservoir is already present, share implant details and previous imaging. Request written preliminary eligibility and understand that final enrolment cannot be guaranteed."
+    },
+    {
+     "t": "p",
+     "x": "During evaluation, plan accessible accommodation near the treating centre and an accompanying adult where appropriate. Research schedules may change if cell manufacture is delayed, the tumour progresses or treatment is postponed."
+    },
+    {
+     "t": "p",
+     "x": "Before flying, obtain individual clearance addressing recent cranial surgery, intracranial air or pressure issues, seizures and inflammatory risks. Carry the device information, discharge summary, emergency instructions and oncology plan. Establish a local clinician for continuing tumour care and reservoir management. No reservoir access should be attempted outside an appropriately trained service."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning a specialist opinion with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When recurrent brain cancer prompts a search for options abroad, families deserve honest guidance rather than empty promises, and you should not have to plan alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your imaging, pathology and treatment history for specialist opinions on established neuro-oncology care, the clinical purpose of an Ommaya reservoir and key questions about investigational products. We never promise research study participation or unapproved therapies, and encourage direct written confirmation of eligibility, site authorisation and treatment responsibilities from study investigators, while helping you compare itemised estimates and admission expectations for confirmed Indian visits."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation support, without guaranteeing a visa, research appointment or successful cell manufacture. A dedicated contact facilitates communication with your clinical team so your family can focus on care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up visits, medical records, home-care planning and safe return preparations. Clinical decisions and travel clearance always remain with your doctors, and we endeavour to support ongoing specialist communication afterwards. Have reports ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is Ommaya implantation itself CAR-T therapy?"
+    },
+    {
+     "t": "p",
+     "x": "No. It provides CSF access. The engineered cells are a separate investigational product."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can the reservoir be used for repeated infusions?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when medically appropriate and authorised by the study protocol. Device function and infection status must be assessed."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is a ventricular reservoir the same as a shunt?"
+    },
+    {
+     "t": "p",
+     "x": "No. A shunt usually diverts CSF continuously; a reservoir allows intermittent clinical access."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does ventricular delivery guarantee access to every tumour cell?"
+    },
+    {
+     "t": "p",
+     "x": "No. Distribution and tumour penetration vary, and some cells may lack the targeted antigen."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is this treatment suitable for children?"
+    },
+    {
+     "t": "p",
+     "x": "Only defined paediatric studies may be relevant. Eligibility and safety evidence differ from adult glioblastoma trials."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does every patient need preparatory chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "No. Protocols vary; the research team explains the rationale and risks of the specified regimen."
+    },
+    {
+     "t": "h3",
+     "x": "7. What if the reservoir becomes infected?"
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate clinical advice. Infection may require antimicrobial treatment, admission and device removal."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I use my existing Ommaya reservoir?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, but only if investigators confirm its location, function, compatibility and protocol suitability."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does early MRI shrinkage mean a cure?"
+    },
+    {
+     "t": "p",
+     "x": "No. Responses can be transient, and follow-up imaging and neurological evaluation remain essential."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is ventricular CAR-T approved in India for glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "We could not verify indication-specific marketing approval. Do not equate approved blood-cancer CAR-T with brain-tumour therapy."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I return home immediately after an infusion?"
+    },
+    {
+     "t": "p",
+     "x": "Not without protocol and treating-team clearance. Inflammation and neurological deterioration can require urgent care."
+    },
+    {
+     "t": "h3",
+     "x": "12. What happens if I am not eligible for a trial?"
+    },
+    {
+     "t": "p",
+     "x": "A neuro-oncologist can review established treatment, other appropriate trials, rehabilitation and symptom-focused care."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI, molecular pathology, prior oncology records and any reservoir documentation with us to facilitate a qualified specialist review. We can assist in clarifying established treatment options and the questions to raise with authorised investigators. This material is educational, not individual medical advice or an offer of experimental treatment. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intraventricular CAR-T via Ommaya: Clinical Trials and Safety",
+  "H1": "Intraventricular CAR-T Cell Therapy through an Ommaya Reservoir: International Patient Guide",
+  "URL slug": "/neurosurgery/intraventricular-car-t-ommaya-reservoir/",
+  "Primary keyword": "Intraventricular CAR-T cell therapy through an Ommaya reservoir",
+  "Secondary keywords": "Ventricular CAR-T trials; Ommaya reservoir brain tumour immunotherapy; glioblastoma specialist opinion India",
+  "Search intent": "Research education, access device information and specialist assessment",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no commercial offer markup",
+  "Meta description": "Learn about intraventricular CAR-T via an Ommaya reservoir, trial evidence, surgical access, safety, regulatory status and international specialist assessment."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "NCI. Adult central nervous system tumours treatment (PDQ), professional version.",
+   "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq"
+  },
+  {
+   "n": 2,
+   "text": "Memorial Sloan Kettering. Frequently asked questions about Ommaya reservoirs and taps.",
+   "url": "https://www.mskcc.org/cancer-care/patient-education/faq-about-ommaya-reservoirs-and-ommaya-taps"
+  },
+  {
+   "n": 3,
+   "text": "Choi et al. Intraventricular CARv3-TEAM-E T cells in recurrent glioblastoma. NEJM, 2024.",
+   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2314390"
+  },
+  {
+   "n": 4,
+   "text": "Bagley et al. Intracerebroventricular bivalent CAR T cells in recurrent glioblastoma. Nature Medicine, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40451950/"
+  },
+  {
+   "n": 5,
+   "text": "INCIPIENT rituximab pre-conditioning study. JCO conference abstract 2059, 2026.",
+   "url": "https://ascopubs.org/doi/full/10.1200/JCO.2026.44.16_suppl.2059"
+  },
+  {
+   "n": 6,
+   "text": "BrainChild-04. First-in-human quad-targeting CAR T cells for DIPG, phase I, 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734270/"
+  },
+  {
+   "n": 7,
+   "text": "FDA. Approved cellular and gene therapy products.",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+  },
+  {
+   "n": 8,
+   "text": "Government of India, PIB. National Biopharma Mission and CD19 CAR-T development, 2024.",
+   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2081487&lang=2&reg=48"
+  },
+  {
+   "n": 9,
+   "text": "Hollander et al. Updated bivalent CAR-T survival, safety and neurological outcomes. ASCO 2026.",
+   "url": "https://www.asco.org/abstracts-presentations/267261"
+  },
+  {
+   "n": 10,
+   "text": "BrainChild-03. Intraventricular B7-H3 CAR T cells in recurrent paediatric CNS tumours, Neuro-Oncology, 2026.",
+   "url": "https://academic.oup.com/neuro-oncology/article-abstract/28/12/2924/8742152"
+  },
+  {
+   "n": 11,
+   "text": "Brown et al. Locoregional IL-13Rα2 CAR-T cells in recurrent high-grade glioma. Nature Medicine, 2024.",
+   "url": "https://www.nature.com/articles/s41591-024-02875-1"
+  },
+  {
+   "n": 12,
+   "text": "NCI. INCIPIENT study (NCT05660369), trial description and eligibility.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2023-02226"
+  }
+ ]
+}

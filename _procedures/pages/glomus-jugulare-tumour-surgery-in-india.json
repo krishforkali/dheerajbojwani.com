@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Glomus Jugulare Tumour Surgery",
+ "fact_pills": [
+  "Paraganglioma",
+  "Side of the skull base",
+  "Control + function",
+  "Microsurgery",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "Weeks to months",
+  "Scans or radiation",
+  "Several weeks",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the surgical opening behind the ear for glomus jugulare tumour surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the cleared tumour bed beside the carotid artery and cranial nerves",
+   "caption": "Surgical view: the cleared tumour bed beside the artery and nerves."
+  },
+  "before": {
+   "alt": "Illustrated section of the skull base with a red tumour beside the artery and nerves",
+   "caption": "Before surgery: the tumour erodes bone and presses on nearby nerves."
+  },
+  "after": {
+   "alt": "Illustrated section of the skull base with the tumour space cleared",
+   "caption": "After surgery: the tumour space cleared beside the artery and nerves."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned incision around the ear and upper neck"
+  },
+  "step-2": {
+   "alt": "Illustration of the tumour exposed through the opened bone"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing the tumour beside the nerves"
+  },
+  "step-4": {
+   "alt": "Illustration of tissue and mesh closing the opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access planned behind the ear."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour area reached through the bone."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour separated from nearby tissue."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Opening reconstructed."
+  }
+ ]
+}

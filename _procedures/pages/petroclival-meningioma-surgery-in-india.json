@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Petroclival Meningioma Surgery",
+ "fact_pills": [
+  "Beside the brainstem",
+  "Relieve pressure",
+  "By tumour anatomy",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "Several weeks",
+  "Scans or radiation",
+  "Several weeks",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the surgical opening behind the ear for petroclival meningioma surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the cleared tumour bed beside the brainstem and cranial nerves",
+   "caption": "Surgical view: the cleared tumour bed beside the brainstem and nerves."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base from above with a meningioma pressing on the brainstem",
+   "caption": "Before surgery: the tumour presses on the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base from above with the tumour space cleared",
+   "caption": "After surgery: pressure on the brainstem is relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned curved incision behind the ear"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened skull base with nerves protected"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments separating the tumour from nerves"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed skull opening with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access route planned behind the ear."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull base opened, tumour area reached."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from nearby nerves."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Opening closed with a sealed membrane."
+  }
+ ]
+}

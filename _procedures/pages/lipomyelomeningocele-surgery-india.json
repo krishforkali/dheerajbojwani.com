@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Lipomyelomeningocele Surgery",
+ "fact_pills": [
+  "Fat joined to cord",
+  "Free the cord",
+  "Lower back surgery",
+  "General",
+  "Often several hours",
+  "Usually several days",
+  "Individualised",
+  "Allow several weeks",
+  "Child spine team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the lower back opened to show fat joined to the spinal cord"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of reduced fatty tissue beside the freed spinal tissue",
+   "caption": "Surgical view: fatty tissue is reduced and the cord is freed."
+  },
+  "before": {
+   "alt": "Illustrated side view of the lower spine with a fatty mass pulling the cord",
+   "caption": "Before surgery: a fatty mass pulls on the spinal cord."
+  },
+  "after": {
+   "alt": "Illustrated side view of the lower spine with less fat and a freed cord",
+   "caption": "After surgery: the cord is freed and has more space."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the lower back"
+  },
+  "step-2": {
+   "alt": "Illustration of the fatty tissue joined to the spinal cord"
+  },
+  "step-3": {
+   "alt": "Illustration of fatty tissue being separated from the cord"
+  },
+  "step-4": {
+   "alt": "Illustration of the covering being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lower back approach planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fatty attachment identified."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Attachment separated."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Covering closed securely."
+  }
+ ]
+}

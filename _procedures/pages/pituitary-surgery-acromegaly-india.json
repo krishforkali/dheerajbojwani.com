@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Pituitary Surgery for Acromegaly",
+ "fact_pills": [
+  "GH-secreting tumour",
+  "Control GH + IGF-1",
+  "Through the nose",
+  "General",
+  "Often a few hours",
+  "Several days",
+  "Several weeks",
+  "About three months",
+  "Several weeks",
+  "Pituitary team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to a growth hormone tumour of the pituitary gland"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a curette removing a tumour beside the pituitary gland and carotid artery",
+   "caption": "Surgical view: tumour removed beside the gland and carotid artery."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a pituitary tumour below the optic chiasm",
+   "caption": "Before surgery: a hormone-producing tumour in the pituitary."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared pituitary area and the rebuilt floor",
+   "caption": "After surgery: tumour area cleared and floor rebuilt."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned route through the nose to the pituitary gland"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments opening the bone in front of the pituitary"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a pituitary tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue graft closing the opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Route through the nose and sinus."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone in front of the gland opened."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from the normal gland."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull base closed with a graft."
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "source": "Neuro_194_Intraoperative_Ultrasound_Guided_Brain_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 194",
+ "title": "Intraoperative Ultrasound-Guided Brain Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intraoperative ultrasound-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When a brain tumour causes seizures, progressive weakness, language difficulties or persistent headaches, the neurosurgical team may recommend removing tissue to establish a diagnosis, relieve pressure or improve disease control."
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative ultrasound (iUS) uses a sterile ultrasound probe to produce images of the brain while an operation is in progress. The surgeon can examine the lesion and surrounding anatomy repeatedly, including after part of the tumour has been removed. Unlike navigation based solely on scans acquired before surgery, ultrasound provides information about the current surgical field."
+    },
+    {
+     "t": "p",
+     "x": "It is an imaging aid rather than a separate tumour treatment. Its value depends on the characteristics of the lesion, the quality of the images and the team's ability to interpret them."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intraoperative ultrasound: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Clinical purpose",
+       "Localisation, updated anatomical guidance and assessment of remaining visible tumour"
+      ],
+      [
+       "Common application",
+       "Selected glioma resections and other intracranial lesion operations"
+      ],
+      [
+       "Approach",
+       "Usually through a planned cranial opening; ultrasound is used during the operation"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or a selected awake mapping protocol"
+      ],
+      [
+       "Imaging methods",
+       "Two-dimensional B-mode, navigated three-dimensional imaging, Doppler and selected contrast techniques"
+      ],
+      [
+       "Operating time",
+       "Often several hours for tumour surgery; scanning time varies with complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days after uncomplicated craniotomy; longer with neurological impairment or complications"
+      ],
+      [
+       "Functional recovery",
+       "Several weeks or months depending on the underlying operation"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for surgery, assessment and travel clearance; oncology may extend the stay"
+      ],
+      [
+       "Treating specialist",
+       "Neuro-oncology neurosurgeon and multidisciplinary brain tumour team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and the problem of brain shift",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gliomas arise from cells within the central nervous system and may infiltrate tissue responsible for speech, movement or vision. Blood vessels and deep white matter pathways must be protected even when additional tumour removal is technically possible."
+    },
+    {
+     "t": "p",
+     "x": "MRI performed before surgery provides an important anatomical map. After the skull and protective covering of the brain are opened, changes in fluid pressure, gravity, swelling and tissue removal can displace structures relative to that map. This is known as brain shift."
+    },
+    {
+     "t": "p",
+     "x": "Ultrasound produces images from reflected sound waves rather than from ionising radiation. Different tissues return different echoes, enabling the surgeon to recognise structures such as ventricles, lesions and portions of the resection cavity. Oedema, blood products and surgical materials can resemble tumour. Functional pathways cannot be identified reliably by grey-scale imaging alone. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with ultrasound-guided brain surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential contribution of intraoperative imaging"
+     ],
+     "rows": [
+      [
+       "High-grade glioma",
+       "Identify visible tumour and inspect the cavity for suspected residual tissue"
+      ],
+      [
+       "Diffuse lower-grade glioma",
+       "Help define margins when sufficient contrast exists between lesion and surrounding tissue"
+      ],
+      [
+       "Selected brain metastases",
+       "Locate a discrete lesion and assess its relationship to nearby structures"
+      ],
+      [
+       "Deep-seated or subcortical lesions",
+       "Support localisation before opening the overlying brain"
+      ],
+      [
+       "Selected recurrent tumours",
+       "Reassess altered anatomy, recognising limitations from scarring and previous treatment"
+      ],
+      [
+       "Selected cystic lesions",
+       "Identify fluid-containing structures and relevant anatomical relationships"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Evidence is strongest for selected tumour operations. A lesion that appears clearly on MRI may still be difficult to see with ultrasound."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally have an independently established indication for surgery and a lesion accessible through an appropriate acoustic window."
+    },
+    {
+     "t": "p",
+     "x": "The decision must consider tumour location, neurological status, general fitness, previous surgery and the feasibility of protecting functional regions. In infiltrative glioma, complete removal of every tumour cell is not a realistic objective. The joint 2026 European glioma resection guideline supports disease-specific assessment of resection extent, with attention to neurological safety. [1]"
+    },
+    {
+     "t": "p",
+     "x": "A deep or diffusely infiltrating tumour may be more appropriately sampled than extensively removed. Ultrasound availability alone is not a reason to operate."
+    },
+    {
+     "t": "h3",
+     "x": "Urgent local assessment"
+    },
+    {
+     "t": "p",
+     "x": "A first seizure, rapidly worsening weakness, sudden confusion, reduced consciousness or severe headache with vomiting may indicate an urgent neurological problem. Seek immediate local care rather than waiting for overseas consultation or travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the pathology, not the imaging system. Some patients need biopsy followed by radiotherapy, medication or observation instead of open removal. For others, surgery is appropriate but a different guidance technique may suffice."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative or complementary method",
+      "Important consideration"
+     ],
+     "rows": [
+      [
+       "MRI-based neuronavigation",
+       "Provides detailed preoperative anatomical planning but may lose accuracy with brain shift"
+      ],
+      [
+       "Intraoperative MRI",
+       "Offers updated cross-sectional imaging; requires dedicated infrastructure and safety procedures"
+      ],
+      [
+       "Fluorescence-guided resection",
+       "Can highlight certain tumour tissue; non-fluorescent tissue may still contain tumour"
+      ],
+      [
+       "Awake mapping and electrical stimulation",
+       "Identify functional boundaries, complementing anatomical information"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Obtain diagnostic tissue when extensive removal is unsafe or unnecessary"
+      ],
+      [
+       "Radiotherapy and systemic treatment",
+       "Address selected tumour types or residual disease according to pathology"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines lesion size, distribution, enhancement, mass effect and surgical relationships"
+      ],
+      [
+       "T2/FLAIR MRI sequences",
+       "Assess abnormal signal beyond enhancing regions, including possible infiltration or oedema"
+      ],
+      [
+       "Diffusion or perfusion MRI",
+       "Selected cases benefit from further characterisation of tumour or treatment-related changes"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Help plan around important networks; do not replace direct functional assessment"
+      ],
+      [
+       "Neurological and cognitive assessment",
+       "Documents baseline strength, speech, vision, memory and independence"
+      ],
+      [
+       "Previous pathology and molecular reports",
+       "Clarify tumour classification and prior treatment response"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess bleeding risk, organ function, medical fitness and medication management"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The team may assess whether awake language testing is feasible, including the patient's preferred language. Do not independently discontinue anti-seizure treatment, steroids or blood-thinning medicines; obtain individual medication instructions."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is ultrasound-guided brain surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and surgical access"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon plans the route to the lesion using preoperative imaging and functional information. Anaesthesia and monitoring are adapted to the operation."
+    },
+    {
+     "t": "h3",
+     "x": "Initial ultrasound assessment"
+    },
+    {
+     "t": "p",
+     "x": "Once a suitable acoustic window is available, the team acquires images to confirm the lesion's position and its relationship to identifiable anatomical landmarks. Navigated systems can display these images in relation to preoperative scans."
+    },
+    {
+     "t": "h3",
+     "x": "Image-guided tumour removal"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon removes tissue using the selected microsurgical approach. Ultrasound is repeated as needed to examine the changing anatomy. Electrical stimulation or other monitoring may identify boundaries where further removal could threaten important function."
+    },
+    {
+     "t": "h3",
+     "x": "Resection assessment and closure"
+    },
+    {
+     "t": "p",
+     "x": "At appropriate stages, images are reviewed for possible residual tumour. Suspicious echoes are interpreted with other findings rather than treated as an automatic instruction to remove more tissue. Once the planned safe endpoint is reached, the team controls bleeding and closes the surgical wound."
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "Neurological examination, early postoperative MRI when indicated, and laboratory examination of tissue help establish the results and guide subsequent treatment. Ultrasound does not replace molecular diagnosis or the postoperative imaging baseline. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of intraoperative ultrasound and imaging techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Two-dimensional B-mode",
+       "Live grey-scale sections; interpretation depends on probe orientation and tissue contrast"
+      ],
+      [
+       "Navigated 3D ultrasound",
+       "Tracked images create a spatial dataset linked with navigation; registration accuracy needs checking"
+      ],
+      [
+       "Doppler ultrasound",
+       "Shows selected blood flow information; absence of a signal does not exclude a vessel"
+      ],
+      [
+       "Contrast-enhanced ultrasound (CEUS)",
+       "Intravenous microbubbles depict perfusion; enhancement is not equivalent to a tumour-cell map"
+      ],
+      [
+       "High-frequency small probes",
+       "May improve near-field detail within a limited depth or accessible cavity"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "An ultrasonic surgical aspirator is a different instrument: it uses vibration to assist tissue removal rather than producing diagnostic images. They serve different purposes."
+    },
+    {
+     "t": "p",
+     "x": "[2]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Combining ultrasound with tracked neuronavigation can help reconcile preoperative MRI with current brain anatomy. A 2025 clinical validation involving 25 adults with glioma investigated automated fusion of MRI and three-dimensional ultrasound. [3] A September 2026 report described six cases in which updated image alignment helped direct functional mapping. [4] These studies address technical and intraoperative decision-making performance rather than proving a survival advantage."
+    },
+    {
+     "t": "p",
+     "x": "Contrast-enhanced ultrasound is used in selected clinical settings, but a March 2026 systematic review identified the need for stronger comparative trials. [5] Its use depends on the specific contrast product, indication, patient suitability and applicable local rules. No blanket approval for intracranial tumour imaging should be assumed."
+    },
+    {
+     "t": "p",
+     "x": "Research into automated deformation modelling and artificial intelligence aims to improve interpretation and correct non-uniform brain movement. Such applications require prospective validation before routine reliance. Current Indian authorisation of particular software, probes and contrast indications requires confirmation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tumours involving functional networks may have residual disease deliberately left in place. In these situations ultrasound can help locate tissue, but the functional boundary takes priority over the visible anatomical boundary."
+    },
+    {
+     "t": "p",
+     "x": "After previous radiotherapy or surgery, scar tissue and treatment-related injury can alter the ultrasound appearance. Comparing serial MRI, reviewing previous pathology and considering further tissue sampling may help distinguish recurrence from radiation effects."
+    },
+    {
+     "t": "p",
+     "x": "Deep lesions and tumours with marked swelling may require specialised exposure, monitoring or a different imaging strategy. Acoustic shadows, cavity-wall enhancement and trapped air can obscure tissue or create misleading signals. When ultrasound is inconclusive, the surgeon may use another modality or stop resection at the safe limit rather than pursue an uncertain finding."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success should be described through the intended goal of surgery: residual tumour volume, preservation of neurological function, symptom control and access to subsequent oncology treatment. Imaging endpoints are not equivalent to cancer cure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Randomised glioblastoma trial, 2021 [6]",
+       "Among 47 analysed adults with newly diagnosed, presumed completely resectable glioblastoma, complete removal of enhancing disease on early MRI occurred in 8/23 (35%) with ultrasound versus 2/24 (8%) with conventional navigation."
+      ],
+      [
+       "High-grade glioma meta-analysis, 2024 [7]",
+       "Across 178 patients, pooled gross total resection was 64% (95% CI 46–81%). No pooled untreated comparator; variable methods limit interpretation."
+      ],
+      [
+       "Lower-grade glioma systematic review, 2025 [8]",
+       "Thirteen studies were included; 12 reported data on 352 patients. Diagnostic performance and resection estimates varied too widely for dependable general conclusions."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The randomised study used early postoperative imaging as its main endpoint and did not detect differences in survival, quality of life or neurological outcomes. Its small, selected sample limits the conclusions that can be drawn about these longer-term measures. The pooled observational and trial data cannot establish an individual probability of recovery. [6,7]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intraoperative ultrasound-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful surgical planning and trained interpretation of ultrasound images help the team manage risk. Diagnostic ultrasound does not use ionising radiation and usually adds no separate cranial incision when used through the planned surgical opening. Sterile handling and appropriate equipment use are important."
+    },
+    {
+     "t": "p",
+     "x": "Temporary fatigue, headache, swelling or changes in neurological function may occur after brain surgery. Image artefacts and inaccurate alignment with navigation can cause misleading impressions of tumour location. A contrast agent, when used, can cause hypersensitivity reactions, including serious reactions."
+    },
+    {
+     "t": "p",
+     "x": "Craniotomy itself can involve bleeding, infection, seizures, cerebrospinal fluid leakage, stroke, brain swelling, blood clots and anaesthetic complications. New speech, movement, vision or cognitive impairment may be temporary or permanent; severe complications can be life-threatening. Your surgeon should discuss risks specific to your lesion and the reasons for stopping removal near important brain structures. New severe neurological symptoms require immediate medical attention."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery period",
+      "General objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, symptom management and imaging as appropriate"
+      ],
+      [
+       "Initial inpatient days",
+       "Supported mobility, wound assessment, medication review and safe discharge planning"
+      ],
+      [
+       "First few weeks",
+       "Gradual daily activity, pathology review and rehabilitation according to deficits"
+      ],
+      [
+       "Subsequent weeks",
+       "Oncology consultation and treatment initiation when indicated; review of work and daily tasks"
+      ],
+      [
+       "Following months",
+       "Surveillance scans, seizure management and ongoing functional recovery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery depends on the craniotomy and underlying disease, not how many ultrasound scans were acquired. Speech therapy, physiotherapy, occupational therapy and cognitive support may be necessary. Driving requires medical clearance and compliance with local seizure-related driving rules."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, difficulty speaking, a seizure, severe or rapidly worsening headache, increasing drowsiness, chest pain or breathlessness warrants emergency assessment. Fever, wound leakage or increasing redness requires prompt clinical review. Do not postpone care while contacting an overseas coordinator."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for intraoperative ultrasound-guided brain surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Procedure-specific expertise and infrastructure"
+    },
+    {
+     "t": "p",
+     "x": "Some Indian neuro-oncology units use intraoperative ultrasound alongside navigation, microsurgery and functional mapping. A Government of India announcement in June 2024 documented acquisition of advanced equipment for complex brain tumour operations, demonstrating that this capability exists in the country. [9] This does not confirm availability at every hospital or for every planned operation."
+    },
+    {
+     "t": "h3",
+     "x": "Access to alternative surgical strategies"
+    },
+    {
+     "t": "p",
+     "x": "A specialist review may establish that conventional navigation and mapping are sufficient, or that updated ultrasound or MRI would be particularly useful. The technology should serve a defined surgical purpose rather than drive selection of the operation."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary oncology and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "A suitable treatment centre should provide neuropathology, molecular testing, neuroradiology, neuroanaesthesia, critical care and access to radiation and medical oncology."
+    },
+    {
+     "t": "h3",
+     "x": "Cost and practical access"
+    },
+    {
+     "t": "p",
+     "x": "For some patients, India may offer a financially feasible alternative to treatment in higher-cost systems. Compare the complete episode, including molecular tests, rehabilitation and additional oncology care, rather than a quoted technology charge. Verify scheduling before booking flights. Patients with acute neurological deterioration should seek urgent local treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Quality assessment and family support"
+    },
+    {
+     "t": "p",
+     "x": "Use the NABH directory to check current facility status and scope, then assess procedure-specific experience and infection prevention. [10] Discuss language support, accessible accommodation and arrangements for attendants. Accreditation alone does not establish the quality of a particular tumour operation."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of intraoperative ultrasound-guided brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A personalised estimate depends on the lesion, operation complexity, mapping requirements, imaging systems, anaesthesia, hospitalisation and any need for intensive care. Some facilities include ultrasound in theatre fees; others may itemise equipment or associated services."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Neurosurgical and anaesthesia fees",
+       "Additional procedures or unplanned critical care"
+      ],
+      [
+       "Operating theatre and specified imaging",
+       "Navigated ultrasound, contrast agents or additional mapping fees"
+      ],
+      [
+       "Planned inpatient accommodation and medicines",
+       "Extended admission and treatment of complications"
+      ],
+      [
+       "Routine tests and tissue examination",
+       "Molecular profiling, specialised pathology and follow-up imaging"
+      ],
+      [
+       "Standard discharge consultation",
+       "Radiotherapy, chemotherapy, rehabilitation and overseas follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request written clarification of what happens financially if the operative plan changes. Include attendant expenses, accommodation after discharge, transport and flexible travel bookings in your overall budget."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about the team's experience interpreting ultrasound in your tumour type, use of functional mapping and methods for checking image accuracy. How will the surgeon balance further removal against the risk of disability?"
+    },
+    {
+     "t": "p",
+     "x": "Confirm availability of postoperative MRI, qualified neuropathology, molecular testing, emergency neurosurgical cover, intensive care and rehabilitation. Ask how tissue samples and digital imaging can be transferred to your home-country clinicians."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share recent original MRI images, reports, seizure history, current medicines and previous operative, pathology and radiotherapy records. Arrange review of medical fitness for travel and determine whether treatment can safely await an international appointment. Discuss insurance exclusions and emergency evacuation cover."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the proposed operation, likely imaging methods, anticipated neurological risks and itemised estimate following clinical examination. Arrange an attendant if you may need assistance with communication, mobility or personal care. Keep accommodation and return travel flexible pending pathology and postoperative review."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Recent cranial surgery, seizures, residual intracranial air, limited mobility and clot risk may affect fitness to fly. Obtain individual treating-team clearance rather than relying on a universal waiting period. Carry your operation report, MRI images, pathology and molecular findings, medication schedule, wound care instructions and oncology plan. Arrange local follow-up before departure. Plan for infection risks and continuity of care. [11]"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning intraoperative ultrasound-guided brain surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Choosing a brain tumour operation abroad involves tough decisions about neurological safety, timing, finances and family support, yet you should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your MRI images, clinical history and prior pathology for specialist review and second opinions on resectability, functional safety strategies and whether intraoperative ultrasound, intraoperative MRI or conventional navigation suits best. We help compare hospitals offering molecular diagnosis and postoperative oncology care, and secure personalised written estimates clarifying imaging charges, hospitalisation, pathology and rehabilitation inclusions."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointment scheduling, interpretation where required, admission and discharge coordination, and rehabilitation based on medical advice. A dedicated contact supports communication with your clinical team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate postoperative consultations, complete medical records and safe departure planning. Clinical decisions and fitness-to-travel clearance always remain with qualified treating doctors, and we remain connected afterwards to assist communication with your Indian specialists for continuing local care. Have questions or scans ready? Send us your query today, and let us guide every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is intraoperative ultrasound a separate brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It provides imaging during surgery, commonly tumour removal."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it use radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Diagnostic ultrasound uses sound waves, not ionising radiation."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can it show every tumour cell?"
+    },
+    {
+     "t": "p",
+     "x": "No. Infiltrating cells may extend beyond visible abnormalities, and ultrasound cannot establish microscopic clearance."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is it better than intraoperative MRI?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally better. Ultrasound offers repeated live imaging, whereas MRI may provide more detailed tissue characterisation."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I need awake surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only selected patients require awake functional mapping. Ultrasound can be used during awake or asleep operations."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can it help with brain shift?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, updated images can help locate displaced structures, although correction accuracy varies with the technique and degree of deformation."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is contrast always injected?"
+    },
+    {
+     "t": "p",
+     "x": "No. Standard B-mode imaging needs no contrast. Microbubble contrast is considered selectively according to clinical and regulatory suitability."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can ultrasound prevent neurological injury?"
+    },
+    {
+     "t": "p",
+     "x": "It can support anatomical guidance but cannot eliminate risk or replace direct functional mapping and careful surgical judgement."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can it be used for recurrent glioma?"
+    },
+    {
+     "t": "p",
+     "x": "Selected cases may benefit, but previous treatment can make the images difficult to interpret."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will I still need a postoperative MRI?"
+    },
+    {
+     "t": "p",
+     "x": "Usually for glioma surgery, yes. MRI documents the postoperative baseline and helps assess resection and subsequent care."
+    },
+    {
+     "t": "h3",
+     "x": "11. Does ultrasound increase the cost of surgery?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the hospital's equipment and billing arrangements. Request a written estimate specifying imaging and other services."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I travel home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual medical clearance and arrangements for follow-up, especially if further cancer treatment is time-sensitive."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for ultrasound-guided brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If tumour removal has been recommended, share your MRI scans, neurological symptoms and previous treatment details. We facilitate specialist consultation and a written treatment estimate to clarify whether intraoperative ultrasound could be useful, which alternatives exist and how recovery and subsequent oncology treatment can be coordinated."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical assessment. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intraoperative Ultrasound-Guided Brain Surgery in India",
+  "H1": "Intraoperative Ultrasound-Guided Brain Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/intraoperative-ultrasound-guided-brain-surgery-in-ind ia/",
+  "Primary keyword": "Intraoperative ultrasound-guided brain surgery in India",
+  "Secondary keywords": "Navigated intraoperative ultrasound; ultrasound-guided glioma surgery; brain tumour surgery with intraoperative imaging",
+  "Search intent": "Clinical treatment research and international patient enquiries",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList",
+  "Meta description": "Explore intraoperative ultrasound-guided brain surgery in India, clinical evidence, safety, costs, recovery and personalised international patient assistance."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANS-EANO guidelines on the extent of resection in gliomas. Neuro-Oncology, January 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noaf217"
+  },
+  {
+   "n": 2,
+   "text": "Dixon et al. Intraoperative ultrasound in brain tumor surgery: a review and implementation guide. Neurosurgical Review, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9349149/"
+  },
+  {
+   "n": 3,
+   "text": "Moiyadi et al. Clinical validation of intraoperative ultrasound-based automated rigid image fusion to update neuronavigation using preoperative MRI. Operative Neurosurgery, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40094396/"
+  },
+  {
+   "n": 4,
+   "text": "Practical utility of ultrasound-guided brain shift correction during glioma: patient series. J Neurosurg Case Lessons, September 2026.",
+   "url": "https://doi.org/10.3171/CASE26683"
+  },
+  {
+   "n": 5,
+   "text": "Intraoperative contrast-enhanced ultrasound-assisted resection of brain tumors: a systematic review and meta-analysis. Neurochirurgie, March 2026.",
+   "url": "https://doi.org/10.1016/j.neuchi.2026.101774"
+  },
+  {
+   "n": 6,
+   "text": "Intraoperative B-mode ultrasound guided surgery and the extent of glioblastoma resection: a randomized controlled trial. Frontiers in Oncology, 2021.",
+   "url": "https://doi.org/10.3389/fonc.2021.649797"
+  },
+  {
+   "n": 7,
+   "text": "Palavani et al. Ultrasound-guided resection of high-grade gliomas: a single-arm meta-analysis. World Neurosurgery, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38490442/"
+  },
+  {
+   "n": 8,
+   "text": "Gkampenis et al. A systematic review of the effectiveness and the diagnostic accuracy of intraoperative ultrasound in the resection of low-grade gliomas. Journal of Ultrasound, 2025.",
+   "url": "https://doi.org/10.1007/s40477-025-01076-x"
+  },
+  {
+   "n": 9,
+   "text": "Government of India, Press Information Bureau. Announcement of advanced intraoperative ultrasound equipment for complex brain tumour surgery, 4 June 2024.",
+   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2022732&lang=2&reg=48"
+  },
+  {
+   "n": 10,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book. Medical tourism: travel-associated risks and continuity of care.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

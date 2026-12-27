@@ -1,0 +1,794 @@
+{
+ "source": "Neuro_211_Endovascular_Brain_Computer_Interface_Implantation_Stentrode.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 211",
+ "title": "Endovascular Brain-Computer Interface Implantation (Stentrode): International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of endovascular brain-computer interface implantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Losing the ability to use a keyboard, telephone or communication device can affect relationships, autonomy and access to healthcare. For people with severe paralysis, an interface that detects attempted movement without requiring the muscles to respond could provide another way to interact with digital technology."
+    },
+    {
+     "t": "p",
+     "x": "Stentrode is a research-stage brain-computer interface (BCI) developed by Synchron. Its electrode array is positioned within a cerebral vein rather than inserted directly into brain tissue. An implanted electronic system relays signals to an external computer, where software interprets selected patterns of neural activity as digital commands. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "The aim is assistive device control, not regeneration of damaged nerves or reversal of motor neurone disease. As of 21 December 2026, the manufacturer states that the system has no commercial approval anywhere. This guide explains research evidence and specialist assessment for international patients; it does not offer implantation in India. [1]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Stentrode implantation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Device",
+       "Synchron Stentrode endovascular BCI system"
+      ],
+      [
+       "Research objective",
+       "Thought-associated digital commands for communication and computer access"
+      ],
+      [
+       "Implant location",
+       "Cerebral venous sinus adjacent to sensorimotor cortex"
+      ],
+      [
+       "Approach",
+       "Catheter-based venous intervention with implanted electronics"
+      ],
+      [
+       "Anaesthesia",
+       "Determined by the protocol and individual medical assessment"
+      ],
+      [
+       "Operating time",
+       "Variable; no established routine treatment duration"
+      ],
+      [
+       "Hospitalisation",
+       "Study-specific; depends on neurological and vascular observation"
+      ],
+      [
+       "Training",
+       "Repeated supervised calibration and home practice"
+      ],
+      [
+       "International stay",
+       "Defined by study requirements and medical clearance, not a fixed package"
+      ],
+      [
+       "Specialist team",
+       "Neurointervention, neurology, anaesthesia, rehabilitation and BCI engineers"
+      ],
+      [
+       "Current status",
+       "Investigational; no commercial marketing approval reported by developer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the relevant anatomy and neural signals",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The motor cortex produces patterns of electrical activity associated with planning and attempting movement. In amyotrophic lateral sclerosis (ALS), damage to motor neurones disrupts the transmission of these signals to muscles. A spinal cord lesion can interrupt descending pathways while leaving parts of the cortex functional."
+    },
+    {
+     "t": "p",
+     "x": "The superior sagittal sinus is a venous channel within the coverings of the brain, near the cortical regions representing movement. It provides a potential recording location without penetrating the cortex. Signals detected across the vessel wall represent activity from groups of neurons rather than a direct transcription of individual thoughts."
+    },
+    {
+     "t": "p",
+     "x": "Software can learn to recognise selected signal patterns and translate them into an action such as confirming a choice on a screen. Selecting an item and moving the pointer are separate tasks. A user may combine a BCI-generated selection with eye tracking or other accessible controls. [2,3] The device does not restore natural sensory feedback or automatically make every digital application accessible."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions investigated with endovascular BCI technology",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical population",
+      "Potential research objective"
+     ],
+     "rows": [
+      [
+       "ALS with severe upper-limb paralysis",
+       "Access to messaging and digital activities despite limited hand movement"
+      ],
+      [
+       "Primary lateral sclerosis",
+       "Communication support when voluntary motor function is restricted"
+      ],
+      [
+       "Selected chronic spinal cord injury",
+       "Alternative digital input where useful cortical signals remain"
+      ],
+      [
+       "Other severe motor impairment",
+       "Possible future research, subject to specific protocol eligibility"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Human evidence is concentrated in small, selected cohorts. Patients with stroke, spinal cord injury or other diagnoses should not assume that results from ALS populations apply directly to them. None of these conditions is an established commercial indication for Stentrode."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for research assessment?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A BCI assessment should begin by identifying the activity you want to perform and whether current equipment can meet that goal. A person who can communicate reliably using an eye-gaze system may gain little from an implanted alternative, particularly when the burdens of surgery and prolonged research visits are considered."
+    },
+    {
+     "t": "p",
+     "x": "Potential candidates must satisfy a specific study's entry criteria. These may address severity and stability of motor impairment, preserved brain function, suitability of venous anatomy, respiratory reserve and capacity to take part in device training. A history of abnormal clotting, active infection, inability to use required antiplatelet medicines or unstable health may prevent participation. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Consent must be accessible and voluntary. A person who cannot speak may still have intact decision-making ability. Families should support rather than substitute the patient's preferences. Acute paralysis, new speech disturbance or rapidly worsening breathing requires immediate local medical assessment, not travel for investigational implantation."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to Stentrode",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An implanted interface is only one potential approach to assistive communication. Evaluation by an occupational therapist and speech and language therapist can identify useful technologies without exposing the patient to vascular surgery. Established rehabilitation remains important even when research participation is being considered. [5]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Eye-gaze communication",
+       "Useful eye movement and ability to select on-screen items"
+      ],
+      [
+       "Switch scanning",
+       "Reliable residual movement, such as a finger, cheek or head movement"
+      ],
+      [
+       "Partner-assisted communication",
+       "Low-technology backup and supported conversation"
+      ],
+      [
+       "Voice or message banking",
+       "Preserving communication options before speech deteriorates"
+      ],
+      [
+       "Non-invasive EEG BCI",
+       "Selected research or assistive applications without implantation"
+      ],
+      [
+       "Cortical surface or intracortical BCI",
+       "Other investigational platforms with different surgical and recording properties"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Combining technologies can be more useful than replacing an existing successful communication system."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before implantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A research team assesses neurological function, vascular suitability and practical readiness."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Documents motor impairment, residual movement and disease trajectory"
+      ],
+      [
+       "Brain MRI where suitable",
+       "Assesses cortical anatomy and relevant structural abnormalities"
+      ],
+      [
+       "MR or CT venography",
+       "Evaluates venous drainage and whether anatomy suits the implant"
+      ],
+      [
+       "Catheter angiography when indicated",
+       "Provides detailed vascular assessment for procedural planning"
+      ],
+      [
+       "Blood tests and medicine review",
+       "Assesses bleeding, clotting and relevant medication interactions"
+      ],
+      [
+       "Respiratory and anaesthetic evaluation",
+       "Identifies ventilation requirements and perioperative risk"
+      ],
+      [
+       "Communication and cognitive assessment",
+       "Establishes accessible consent, baseline function and learning needs"
+      ],
+      [
+       "Assistive technology assessment",
+       "Measures existing device use and defines meaningful functional goals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients using anticoagulants or antiplatelet medicines need an individual medication plan. Do not discontinue or start these medicines independently. The team also considers pressure-area care, transfer assistance, swallowing safety and the need for a caregiver during visits."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is endovascular BCI implantation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and consent"
+    },
+    {
+     "t": "p",
+     "x": "The investigator explains the device version, research objectives, alternatives, uncertain benefits and follow-up obligations. Venous imaging helps determine whether the intended recording region can be reached safely."
+    },
+    {
+     "t": "h3",
+     "x": "Catheter-based implantation"
+    },
+    {
+     "t": "p",
+     "x": "A neurointerventional specialist uses image-guided venous access to position the recording array within the appropriate intracranial venous sinus. Unlike intracortical implants, the Stentrode does not require an opening in the skull or penetration of the brain's surface."
+    },
+    {
+     "t": "h3",
+     "x": "Electronic connection and verification"
+    },
+    {
+     "t": "p",
+     "x": "In the earlier system, the recording array connects to implanted electronics beneath the skin near the upper chest. External equipment receives and processes the signals. Configuration varies by device generation. [2]"
+    },
+    {
+     "t": "h3",
+     "x": "Observation and activation"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses neurological function, access-site healing, device integrity and blood vessel status. Training begins when the protocol permits. Calibration involves supervised tasks to determine whether reproducible signals can be translated into intended commands. A technically successful implant does not necessarily lead to useful computer control."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of endovascular interfaces and relevant technologies",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Stentrode is a particular device, not a generic name for all brain-computer interfaces. Its vascular placement distinguishes it from systems that directly contact or penetrate neural tissue."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Technology",
+      "Distinctive considerations"
+     ],
+     "rows": [
+      [
+       "Stent-electrode array",
+       "Intended for long-term recording from within a vessel; vessel patency matters"
+      ],
+      [
+       "Temporary intravascular electrodes",
+       "Research tools for short-duration neural recording; not interchangeable with a permanent implant"
+      ],
+      [
+       "Cortical surface arrays",
+       "Record activity near the cortex; require a different surgical route"
+      ],
+      [
+       "Intracortical microelectrodes",
+       "Sample local neural signals; involve penetration of neural tissue"
+      ],
+      [
+       "Scalp EEG",
+       "No implantation; signals and practical constraints differ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Research on one device cannot establish the safety of another. A standard vascular stent cannot substitute for a regulated neural recording system. [6]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A 2026 review describes endovascular interfaces as an emerging field in which electrode design, recording quality, vascular compatibility and reliable connections must develop together. [6] Wireless communication and more accessible software could simplify daily operation, but each hardware change requires separate evaluation."
+    },
+    {
+     "t": "p",
+     "x": "On 12 November 2026, reporting documented Synchron's voluntary suspension of new enrolment in second-generation studies following a signal-transmission lead performance problem. The company said the pause was not ordered by the FDA and that it had not identified a device-related safety concern. It described plans for hardware changes. [7] These are company statements reported by the press, not independently established safety findings. A date for resumption cannot be assumed."
+    },
+    {
+     "t": "p",
+     "x": "The INTENT early feasibility study (NCT07543367) is distinct from earlier COMMAND research. A registry mirror updated in November listed INTENT as active but not recruiting. The primary registry was inaccessible during this review; confirm its status directly with the study site. [4]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, device failure and revision considerations",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cerebral venous anatomy varies. An inadequate recording location, impaired drainage or a tendency to form clots can make a vascular approach unsuitable. Changing the planned location does not necessarily produce the same recording quality, and safe placement is more important than obtaining a signal."
+    },
+    {
+     "t": "p",
+     "x": "Long-term challenges may include declining recording performance, electronic or lead failure, changes in software support and progression of the underlying neurological disease. First determine whether an apparent loss of function originates from the implant, external receiver, decoding software, user fatigue or an unrelated medical problem."
+    },
+    {
+     "t": "p",
+     "x": "Removal of a long-term intravascular implant is not equivalent to removing an external sensor. Tissue growth around the array may complicate extraction. A revision or abandonment strategy requires specialist assessment of vascular risks and device design. [6,8] Before consent, establish who would fund and provide ongoing care, revision or removal if the research programme ends."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evidence should be interpreted according to the outcome being measured: implantation safety, stable recording, accurate command recognition and useful independent activity are distinct endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "SWITCH, 2023 [2]",
+       "Four analysed participants completed one year; no serious adverse events, vessel blockage or device displacement were reported. Each achieved computer control. Small uncontrolled sample."
+      ],
+      [
+       "COMMAND, 2024 sponsor report [9]",
+       "Six participants followed for 12 months; no serious brain-or vessel-related adverse events reported. Sponsor announcement, not a definitive comparative trial."
+      ],
+      [
+       "COMMAND signal analysis, 2025 [3]",
+       "Five participants studied over up to one year; recordings distinguished rest from attempted movement over time. Exploratory signal analysis, not proof of improved independence."
+      ],
+      [
+       "Endovascular BCI systematic review, 2025 [10]",
+       "Only two human studies among 26 included reports; most evidence was preclinical. Clinical generalisability remains limited."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Some reports concern overlapping participants, so their numbers must not be added to estimate a larger independent population. Absence of a serious event in a handful of people cannot exclude uncommon or delayed complications. No established universal success rate, superiority over other assistive devices or restoration of natural movement can be inferred."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of Stentrode implantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised vascular assessment, anaesthetic planning and monitoring are essential. Temporary bruising, local discomfort or fatigue can occur after catheter access and implantation. The team will explain the purpose and risks of antiplatelet treatment, and how vessel patency and wound healing will be assessed."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include access-site bleeding, infection, venous thrombosis or obstruction, intracranial haemorrhage, neurological injury, stroke, device displacement and anaesthetic problems. Serious events may cause permanent disability or death. Antiplatelet treatment can also increase bleeding risk. Hardware failure or inadequate recordings may result in loss of useful function or further intervention. Long-term safety remains uncertain. [6,8]"
+    },
+    {
+     "t": "p",
+     "x": "The absence of open cranial surgery does not eliminate these risks. People with advanced motor neurone disease may require respiratory support and additional monitoring. The consent discussion should cover uncertain benefits, emergency arrangements and backup communication options. Sudden neurological change after implantation needs emergency assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Main considerations"
+     ],
+     "rows": [
+      [
+       "Initial inpatient observation",
+       "Neurological checks, vascular access review and respiratory support as required"
+      ],
+      [
+       "Early weeks",
+       "Wound healing, medication adherence and protocol-defined imaging"
+      ],
+      [
+       "Initial activation",
+       "Supervised calibration, positioning of equipment and accessible instruction"
+      ],
+      [
+       "Following months",
+       "Task-specific practice, troubleshooting and assessment of daily usefulness"
+      ],
+      [
+       "Long term",
+       "Vascular surveillance, implant checks, software support and continued disability care"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Training may require regular adjustments as mobility, fatigue and health change. Maintain prescribed physiotherapy, respiratory support and nutritional care. Driving, physical activity, MRI and travel require device-specific advice; never assume that an implanted system is MRI compatible."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for sudden severe headache, new weakness, seizures, loss of consciousness, chest pain or breathlessness. Fever, wound redness, swelling or discharge warrants prompt review. A device fault without medical symptoms should be reported to the technical team; keep a separate means of calling for help."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "What can India offer patients exploring endovascular BCI research?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Established neurological and rehabilitation services"
+    },
+    {
+     "t": "p",
+     "x": "Patients considering international care can seek an independent opinion about the cause and extent of paralysis. A multidisciplinary assessment can identify treatable factors that limit communication, including uncomfortable seating, fatigue, visual difficulty or inadequate access to suitable software. For progressive motor neurone disease, respiratory and nutritional care should be coordinated with communication planning."
+    },
+    {
+     "t": "h3",
+     "x": "Specialist assistive technology evaluation"
+    },
+    {
+     "t": "p",
+     "x": "Before investigating a permanent implant, ask for a practical demonstration of non-invasive communication options using your existing movement abilities. A rehabilitation team can assess whether switch access, eye tracking or environmental controls meet your specific needs. Verify local availability, language compatibility, caregiver training and after-sales support rather than assuming every centre provides the same services."
+    },
+    {
+     "t": "h3",
+     "x": "Research access and regulatory verification"
+    },
+    {
+     "t": "p",
+     "x": "India regulates medical devices through CDSCO and applicable medical device rules. Authorised research and commercial permission are different pathways. [11] We have not verified a legitimate Indian Stentrode implantation programme. The developer reports no commercial approval globally. A hospital's neurointerventional facilities do not establish access to this investigational system."
+    },
+    {
+     "t": "h3",
+     "x": "Practical value of a second opinion"
+    },
+    {
+     "t": "p",
+     "x": "A remote consultation may help you decide whether further diagnostic work, assistive communication or rehabilitation would justify a visit. Where established care is recommended, compare the expertise, accessibility, written costs and continuity arrangements. Do not relocate solely in expectation of experimental implantation. Remaining near your established care team may be preferable when prolonged ventilation, specialised nursing or frequent review is necessary."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No legitimate commercial Stentrode treatment package can be quoted on the current evidence. Study funding varies, and a participant may still face expenses unrelated to the investigational device. Obtain the study's written financial terms before making commitments."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential cost item",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Research screening",
+       "Whether imaging, tests and travel are covered"
+      ],
+      [
+       "Implantation and monitoring",
+       "Sponsor responsibility versus personal healthcare expenses"
+      ],
+      [
+       "Complications and revision",
+       "Medical coverage, compensation and exclusions"
+      ],
+      [
+       "Training and maintenance",
+       "Equipment, caregiver support and future replacements"
+      ],
+      [
+       "Established care in India",
+       "Separate itemised quote for clinically indicated consultations or rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask who pays for care after withdrawal, trial closure or relocation. Do not send advance payments to intermediaries promising experimental device access. Insurance may exclude investigational procedures and related complications. Compare total expenditure and ongoing support, not merely an initial hospital charge."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and research programme",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For an established neurological consultation, choose clinicians experienced in the underlying disease and rehabilitation. For a BCI investigation, confirm the named sponsor, exact device generation, trial identifier, regulatory and ethics approvals, enrolment status and clinician responsibility. A legitimate research site must be able to explain why the proposed intervention matches your functional objectives."
+    },
+    {
+     "t": "p",
+     "x": "Ask about vascular expertise, emergency neurointervention, critical care, rehabilitation and dedicated technical support. Obtain written details on data handling, consent withdrawal and the device's status after the study. Research permission is not proof of effectiveness. [8]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning an international patient journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share the diagnosis, relevant imaging, neurological history, current medication, communication methods and respiratory equipment requirements. Obtain a preliminary clinical opinion and, for any research enquiry, confirmation from the actual study team. Do not make non-refundable arrangements based on preliminary eligibility."
+    },
+    {
+     "t": "p",
+     "x": "Plan accessible transport, accommodation, wheelchair charging, pressure relief and caregiver support. Discuss airline medical clearance and ventilation logistics with the treating team. Clinical trials may require repeated visits and local residence, which may make overseas participation impractical."
+    },
+    {
+     "t": "p",
+     "x": "Before return, obtain a complete medical record, device identification if applicable, restrictions, medication instructions and emergency contacts. A home-country clinician must understand follow-up obligations. Confirm technical support across borders and maintain backup communication during travel."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning neurological care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Navigating emerging paralysis technologies alongside everyday care needs can feel overwhelming, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your neurological reports and assistive communication needs for specialist second opinions clarifying whether further rehabilitation, respiratory assessment or communication equipment should come first. We help frame research questions for official investigators, as we cannot secure enrolment, guarantee suitability or arrange commercial Stentrode implantation, while comparing hospitals and preparing personalised written estimates for established Indian care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and team-planned rehabilitation. A dedicated contact supports smooth communication with healthcare staff so your family can focus on care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up reviews, medical records and safe departure planning. Clinical decisions and fitness-to-travel clearance always rest with your doctors, and we endeavour to keep your specialists connected afterwards for strong local continuity. Have reports ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about Stentrode",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is Stentrode open-brain surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. The research device is placed using a venous catheter; it still involves invasive implantation and vascular risks."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can it cure paralysis or ALS?"
+    },
+    {
+     "t": "p",
+     "x": "No. It aims to provide alternative computer input, not reverse the disease or repair motor pathways."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can it read all my thoughts?"
+    },
+    {
+     "t": "p",
+     "x": "No. Decoders recognise selected patterns for trained tasks, not unrestricted private thoughts."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can I type without moving my hands?"
+    },
+    {
+     "t": "p",
+     "x": "Some research participants have used digital communication. Performance depends on calibration, interface design and individual abilities."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I still need eye tracking?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Earlier systems sometimes combined neural selection commands with eye-controlled navigation."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is the device approved in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not verify Indian authorisation. The manufacturer reports no commercial approval in any country."
+    },
+    {
+     "t": "h3",
+     "x": "7. Are the latest trials recruiting?"
+    },
+    {
+     "t": "p",
+     "x": "Second-generation enrolment was paused in November 2026. Verify current status with the investigator before making plans."
+    },
+    {
+     "t": "h3",
+     "x": "8. Why are blood vessel checks necessary?"
+    },
+    {
+     "t": "p",
+     "x": "The implant lies within a cerebral venous channel; clotting or narrowing can affect drainage and safety."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I have an MRI afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Only under the exact device's documented MRI conditions and specialist clearance."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if the recording stops working?"
+    },
+    {
+     "t": "p",
+     "x": "Contact the study team for assessment and use your established communication backup. Revision may be necessary."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can the implant easily be removed?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Long-term incorporation into the vessel wall may complicate removal. Discuss the exit plan before consent."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can international patients participate in a study?"
+    },
+    {
+     "t": "p",
+     "x": "Only if recruitment is open and the investigator confirms eligibility, regulatory requirements and feasible long-term follow-up."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your reports, functional goals and current communication arrangements to facilitate an independent specialist review. We can help you understand established neurological care and the questions to ask legitimate research programmes. This educational guide does not offer experimental implantation or replace clinical advice. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Stentrode Endovascular BCI: Clinical Evidence and Access",
+  "H1": "Endovascular Brain-Computer Interface Implantation (Stentrode): International Patient Guide",
+  "URL slug": "/neurosurgery/endovascular-brain-computer-interface-stentrode/",
+  "Primary keyword": "Endovascular brain-computer interface implantation",
+  "Secondary keywords": "Stentrode BCI; Synchron brain implant; BCI for paralysis; Stentrode availability in India",
+  "Search intent": "Evidence, regulatory status, research eligibility and specialist assessment",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no commercial offer markup",
+  "Meta description": "Explore Stentrode endovascular BCI research, potential benefits, vascular risks, trial status and specialist assessment for international patients."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Synchron. Investigational device and commercial approval disclaimer.",
+   "url": "https://synchron.com/"
+  },
+  {
+   "n": 2,
+   "text": "Mitchell et al. SWITCH study. JAMA Neurology, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36622685/"
+  },
+  {
+   "n": 3,
+   "text": "Signal properties and stability of a chronically implanted endovascular BCI, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41040697/"
+  },
+  {
+   "n": 4,
+   "text": "INTENT study NCT07543367, registry mirror, November 2026.",
+   "url": "https://ichgcp.net/clinical-trials-registry/NCT07543367"
+  },
+  {
+   "n": 5,
+   "text": "EAN guideline on management of ALS, 2024.",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/ene.16264"
+  },
+  {
+   "n": 6,
+   "text": "Endovascular neural interfaces: current platforms and clinical readiness. J NeuroIntervent Surg, 2026.",
+   "url": "https://jnis.bmj.com/content/early/2026/04/10/jnis-2025-024870.full"
+  },
+  {
+   "n": 7,
+   "text": "WIRED. Synchron trial enrolment pause, 12 November 2026.",
+   "url": "https://www.wired.com/story/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/"
+  },
+  {
+   "n": 8,
+   "text": "FDA. Implanted BCI devices: nonclinical testing and clinical considerations, 2021.",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing"
+  },
+  {
+   "n": 9,
+   "text": "Synchron. COMMAND results, sponsor release, 30 September 2024.",
+   "url": "https://finance.yahoo.com/news/synchron-announces-positive-results-u-160000707.html"
+  },
+  {
+   "n": 10,
+   "text": "Advances in endovascular brain computer interface: systematic review, 2025.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0165027025001128"
+  },
+  {
+   "n": 11,
+   "text": "CDSCO. Medical device regulatory framework.",
+   "url": "https://www.cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/"
+  }
+ ]
+}

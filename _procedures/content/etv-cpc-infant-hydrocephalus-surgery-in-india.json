@@ -1,0 +1,799 @@
+{
+ "source": "Neuro_113_Endoscopic_Third_Ventriculostomy_CPC_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 113",
+ "title": "Endoscopic Third Ventriculostomy with Choroid Plexus Cauterisation (ETV-CPC) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of ETV-CPC surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When an infant's head grows unusually quickly, the soft spot becomes tense, or feeding and alertness deteriorate, hydrocephalus may be responsible. Excess cerebrospinal fluid (CSF) within the brain's ventricles can interfere with brain growth and development."
+    },
+    {
+     "t": "p",
+     "x": "Endoscopic third ventriculostomy with choroid plexus cauterisation (ETV-CPC) combines internal CSF diversion with reduction of fluid production. It is a specialised option for selected infants with hydrocephalus and may avoid permanent shunt implantation. It does not reverse all underlying brain injury, nor does it reliably eliminate the need for future surgery."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate paediatric neurosurgical opinions to clarify whether this combined operation, ETV alone or shunting is most suitable before families consider travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "ETV-CPC: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Endoscopic third ventriculostomy with choroid plexus cauterisation"
+      ],
+      [
+       "Typical patient group",
+       "Selected infants and young children with hydrocephalus"
+      ],
+      [
+       "Approach",
+       "Neuroendoscopic access to the brain's ventricles"
+      ],
+      [
+       "Principal objective",
+       "Improve CSF circulation and reduce CSF production"
+      ],
+      [
+       "Permanent implant",
+       "Usually none if the endoscopic operation succeeds"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia with paediatric expertise"
+      ],
+      [
+       "Operating time",
+       "Variable; depends on anatomy and extent of treatment"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days; longer if medically complex"
+      ],
+      [
+       "Early recovery",
+       "Feeding, alertness and wound recovery over days to weeks"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for review and clearance; individualised"
+      ],
+      [
+       "Treating specialist",
+       "Paediatric neurosurgeon experienced in infant neuroendoscopy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These planning descriptions are not promises. Prematurity, infection, congenital conditions and the need for further diversion can considerably extend hospital care."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding infant hydrocephalus and CSF production",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "CSF circulates through interconnected chambers inside the brain and through spaces surrounding the brain and spinal cord. The choroid plexus is vascular tissue within the ventricles that contributes substantially to CSF production. Normally fluid production and clearance remain in balance."
+    },
+    {
+     "t": "p",
+     "x": "Hydrocephalus can arise when circulation is obstructed or clearance becomes inadequate. ETV creates a bypass from the third ventricle into fluid spaces at the base of the brain. CPC reduces the secretory capacity of accessible choroid plexus tissue. The combined strategy aims to improve the balance between fluid generation and drainage [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Infants differ from older children because their CSF pathways and absorption mechanisms are developing. Their underlying diagnoses also vary. Blood products or infection can scar fluid spaces, potentially limiting internal diversion even when the new opening is patent."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for ETV-CPC",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Treatment considerations"
+     ],
+     "rows": [
+      [
+       "Congenital aqueductal stenosis",
+       "Bypass obstruction; consider whether adding CPC is worthwhile in infancy"
+      ],
+      [
+       "Myelomeningocele with hydrocephalus",
+       "Assess associated Chiari II anatomy and developmental needs"
+      ],
+      [
+       "Postinfectious hydrocephalus",
+       "Assess resolved infection and extent of cisternal scarring"
+      ],
+      [
+       "Posthaemorrhagic hydrocephalus of prematurity",
+       "Careful selection; early failure can be substantial"
+      ],
+      [
+       "Selected congenital ventricular abnormalities",
+       "Assess whether safe internal circulation can be restored"
+      ],
+      [
+       "Selected previously diverted hydrocephalus",
+       "Review prior operations and anatomy before considering endoscopy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The operation does not repair spina bifida, treat an active infection or correct the original neurological consequences of haemorrhage. Children with these diagnoses frequently require additional speciality care. ETV-CPC is not a routine adult hydrocephalus procedure, nor a treatment for incidental stable ventricular enlargement."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A potential candidate has progressive hydrocephalus requiring diversion, anatomy permitting safe endoscopic access and a plausible route for fluid to circulate after ETV. Age, corrected age for premature infants, cause, previous diversion and the appearance of basal cisterns influence the likelihood of success [2,3]."
+    },
+    {
+     "t": "p",
+     "x": "Very young infants and those with extensive posthaemorrhagic or postinfectious scarring may be less suitable. Distorted anatomy, multiloculated ventricles, active infection or medical instability can change the strategy. A shunt or temporary drainage may be preferable when internal diversion is unlikely to control pressure."
+    },
+    {
+     "t": "p",
+     "x": "Parents should understand both the possibility of remaining shunt-free and the possibility of an early second operation. Access to timely emergency assessment matters regardless of the chosen procedure. An infant who is increasingly drowsy, repeatedly vomiting, having seizures or developing breathing abnormalities needs urgent local care, not an international flight."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to ETV-CPC",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Observation and serial review",
+       "Stable ventriculomegaly without progressive pressure-related findings"
+      ],
+      [
+       "Ventriculoperitoneal (VP) shunt",
+       "Broad range of hydrocephalus causes, including unsuitable endoscopic anatomy"
+      ],
+      [
+       "ETV alone",
+       "Suitable obstruction where CPC offers uncertain added value"
+      ],
+      [
+       "Temporary ventricular reservoir or subgaleal shunt",
+       "Selected premature infants needing staged management"
+      ],
+      [
+       "External ventricular drainage",
+       "Selected acute inpatient situations requiring temporary diversion"
+      ],
+      [
+       "Treatment of underlying infection or lesion",
+       "Disease-specific care, sometimes alongside CSF diversion"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The paediatric hydrocephalus guideline recognises shunts and ETV as options, but this is not a blanket endorsement of adding CPC to every ETV [4]. Shunting can provide dependable early diversion but carries lifelong hardware-related risks. Endoscopic treatment avoids an implant if successful, with a substantial possibility of early failure in some infant groups. No medication reliably replaces indicated definitive diversion."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Head circumference and growth chart",
+       "Identify abnormal acceleration relative to corrected age"
+      ],
+      [
+       "Paediatric neurological examination",
+       "Assess alertness, tone, eye movements and developmental function"
+      ],
+      [
+       "Cranial ultrasound",
+       "Assess ventricles through an open fontanelle where appropriate"
+      ],
+      [
+       "Brain MRI",
+       "Define obstruction, scarring, ventricular anatomy and associated abnormalities"
+      ],
+      [
+       "High-resolution MRI sequences",
+       "Clarify third ventricular floor and neighbouring cisternal anatomy"
+      ],
+      [
+       "CT when clinically necessary",
+       "Rapid assessment when MRI is impractical or urgent imaging is needed"
+      ],
+      [
+       "Infection assessment",
+       "Guide microbiological investigations and timing of treatment when indicated"
+      ],
+      [
+       "Blood tests and anaesthetic evaluation",
+       "Assess bleeding risk, anaemia, nutrition and respiratory fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Review of antenatal records, gestational age, neonatal infection or bleeding, previous scans and operative reports can refine diagnosis. For children with myelomeningocele, spinal, bladder and renal care records may also be important."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is ETV-CPC performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The operation is performed under general anaesthesia. A small cranial opening allows the neurosurgeon to introduce an endoscope into the ventricular system. The surgeon evaluates the internal anatomy and, if safe, creates an opening in the third ventricular floor to establish an alternative CSF pathway."
+    },
+    {
+     "t": "p",
+     "x": "During the CPC component, controlled cautery is used on accessible choroid plexus tissue, generally aiming to treat both lateral ventricles when safe. The amount treated depends on visibility, anatomy and the risk to nearby structures. Bleeding or unsuitable anatomy may lead to a modified operation or an alternative drainage plan [2]."
+    },
+    {
+     "t": "p",
+     "x": "At the end of surgery, the access site is closed. The infant is observed for changes in consciousness, feeding, neurological function and signs of CSF pressure or leakage. The treating team decides whether additional imaging is required and whether the child needs intensive care. If the endoscopic strategy cannot be completed safely, shunting or staged intervention may be considered in accordance with the agreed consent plan."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of endoscopic treatment and relevant equipment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or equipment",
+      "Purpose and limitation"
+     ],
+     "rows": [
+      [
+       "ETV alone",
+       "Internal bypass without reduction of CSF production"
+      ],
+      [
+       "ETV with bilateral CPC",
+       "Combined diversion and reduction in production, where anatomy permits"
+      ],
+      [
+       "Limited CPC",
+       "Used when full bilateral access would create unacceptable risk; benefit may be reduced"
+      ],
+      [
+       "Flexible neuroendoscope",
+       "Can facilitate access to curved ventricular spaces"
+      ],
+      [
+       "Rigid neuroendoscope",
+       "Provides direct visualisation; access to certain regions can be more constrained"
+      ],
+      [
+       "VP shunt contingency",
+       "Provides alternative CSF drainage if endoscopy is unsuitable or fails"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Endoscopic systems differ in optical design, instrument compatibility and the surgeon's experience. Device selection should be based on safe access, reliable maintenance and trained staff rather than marketing terminology."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Improved endoscopic optics, high-resolution MRI and smaller instruments help specialists evaluate complex infant anatomy."
+    },
+    {
+     "t": "p",
+     "x": "An October 2026 review of hydrocephalus describes continuing comparative research into combined endoscopy and shunting [1]. A 2026 technical review similarly highlights uncertainty about which children obtain the greatest benefit from CPC [2]."
+    },
+    {
+     "t": "p",
+     "x": "ETV-CPC is a surgical technique rather than a single regulated implant. The specific endoscopic and energy-delivery equipment must be appropriate for the procedure and lawfully supplied for use in India. Regulatory clearance of equipment in another country does not establish Indian authorisation or prove superior outcomes."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, failed treatment and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Premature infants with previous intraventricular haemorrhage may have very small body size, fragile tissues and scarred ventricular pathways. Timing may depend on respiratory stability, infection control and the feasibility of temporary drainage. Multiloculated hydrocephalus may require a more complex strategy than one internal bypass."
+    },
+    {
+     "t": "p",
+     "x": "Failure after ETV-CPC can result from closure of the ventriculostomy, inadequate downstream fluid circulation or insufficient pressure control despite a patent opening. A repeat endoscopic procedure may be reasonable for selected children with a demonstrably closed opening and favourable anatomy. Others require VP shunting. Repeat CPC is not automatic and requires assessment of residual tissue and the risks of additional intervention."
+    },
+    {
+     "t": "p",
+     "x": "If an existing shunt has been infected, its management and infection clearance require a separate plan."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The meaning of success varies: freedom from repeat diversion, absence of pressure-related symptoms, survival and developmental progress are distinct endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Reported findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Ugandan randomised trial, 100 infants with postinfectious hydrocephalus, 2017 [5]",
+       "No significant difference in cognitive scores at 12 months; treatment failure 35% with ETV-CPC versus 24% with VP shunting, not statistically significant."
+      ],
+      [
+       "Five-year follow-up of the same trial, 2025 [6]",
+       "63 survivors assessed; no significant developmental or quality-of-life difference. Of 100 enrolled, 34 died (two deaths directly treatment-related). Attrition limits interpretation."
+      ],
+      [
+       "North American HCRN prospective cohort, 118 infants, 2018 [3]",
+       "Six-month success 36%; failure was significantly higher than matched historical shunt patients. Median corrected age was 1.3 months."
+      ],
+      [
+       "Systematic review of 16 studies, 2022 [7]",
+       "Pooled ETV-CPC failure 44% (95% CI 37–51%); heterogeneous populations and low-quality evidence."
+      ],
+      [
+       "Comparative meta-analysis, 18 studies, 7,256 children, 2025 [8]",
+       "Higher pooled post-treatment mortality with ETV-CPC (RR 1.14); no significant failure-rate difference. Observational confounding and variable follow-up limit causal conclusions."
+      ],
+      [
+       "Chiari II-associated hydrocephalus cohort, 53 infants, 2026 [9]",
+       "At 12 months, success varied from 54% to 67% across age groups. Single-centre retrospective study without a shunt comparison."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2025 comparative review's mortality association warrants careful counselling, not a claim that the procedure itself caused every death. Children differ in pre-existing disease severity, access to emergency care and treatment selection. Results from one population should not be used as a personal probability for another."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of ETV-CPC",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised imaging review, paediatric anaesthetic assessment and careful monitoring help the team plan safe treatment. Temporary discomfort, altered feeding, nausea and wound tenderness may occur during early recovery. The infant's neurological condition and head growth require continued observation after discharge."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, infection, CSF leakage, seizures and injury to nearby brain tissue or vessels. Damage to memory-related pathways or structures near the third ventricle can have lasting neurological or hormonal effects. Serious vascular injury, anaesthetic complications and death are possible. The procedure may also fail to control hydrocephalus, necessitating further surgery."
+    },
+    {
+     "t": "p",
+     "x": "Closure of the bypass can occur after an initially successful recovery, including much later in childhood. Severe raised intracranial pressure can become life-threatening quickly. Families should have clear instructions for emergency assessment and should not wait for a routine appointment if concerning symptoms develop [10]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to everyday activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Priorities"
+     ],
+     "rows": [
+      [
+       "Early inpatient period",
+       "Monitor breathing, feeding, alertness, wound and neurological status"
+      ],
+      [
+       "First weeks after discharge",
+       "Review head growth, incision healing and pressure-related symptoms"
+      ],
+      [
+       "Subsequent months",
+       "Assess development, vision, growth and whether diversion remains effective"
+      ],
+      [
+       "Long-term childhood follow-up",
+       "Monitor learning, mobility, coordination and possible delayed failure"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Early improvement in feeding or alertness is encouraging but not conclusive. Ventricles may remain enlarged despite effective treatment. The specialist interprets changes alongside clinical findings, serial head measurements and imaging rather than relying on ventricular size alone."
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, occupational therapy, feeding therapy and developmental support may be needed depending on the underlying disorder."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local assessment for persistent vomiting, marked sleepiness, poor feeding with deterioration, a tense fontanelle, rapidly increasing head size, abnormal eye movements, new seizures, fever with wound changes or fluid leakage. Difficulty waking the child or abnormal breathing requires emergency help. These warnings remain important even years after a successful endoscopic procedure [10]."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for ETV-CPC assessment?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India may be a practical destination for families seeking a second opinion on complicated infant hydrocephalus, particularly when they require a coordinated review of endoscopic and shunt options. A 2020 prospective Indian infant ETV study documents local experience with endoscopic hydrocephalus treatment [11]. However, ETV expertise alone does not establish that a hospital routinely performs combined ETV-CPC in infants. We have not independently confirmed a specific Indian centre's current combined-procedure service or caseload."
+    },
+    {
+     "t": "p",
+     "x": "The appropriate referral is to a unit with paediatric neurosurgery, dedicated paediatric anaesthesia, imaging, neonatal or paediatric intensive care and a reliable ability to insert or revise a shunt if necessary. An infant with complex congenital disease may also need input from neonatology, developmental paediatrics, urology, rehabilitation and nutrition specialists."
+    },
+    {
+     "t": "p",
+     "x": "For planned, medically stable cases, a written quotation may help compare treatment pathways and estimate the financial commitment of an overseas stay. Affordability must be considered alongside the possibility of extended observation, a second operation and urgent local care after return. Before travelling, ask for confirmation that the team can review the child's images, discuss alternatives and outline follow-up arrangements. A medically unstable infant should receive prompt local treatment instead of travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of ETV-CPC in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the child's age and clinical complexity, imaging, anaesthetic requirements, endoscopic equipment, operation duration and need for intensive monitoring. Previous surgery, infection, prematurity or other congenital disorders can substantially change the proposed package."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Clinical assessment",
+       "Specialist reviews, laboratory testing and anaesthesia evaluation"
+      ],
+      [
+       "Surgery and equipment",
+       "Operating theatre, endoscope-related consumables and professional fees"
+      ],
+      [
+       "Hospital care",
+       "Ward or intensive care, medicines and routine monitoring"
+      ],
+      [
+       "Alternative diversion",
+       "Whether shunt placement and associated hardware would be charged separately"
+      ],
+      [
+       "Follow-up and rehabilitation",
+       "Postoperative reviews, imaging and developmental services"
+      ],
+      [
+       "Other expenses",
+       "Extended stay, emergency readmission, travel and attendant accommodation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate with exclusions and a contingency plan if endoscopy is unsuccessful. We assist with obtaining personalised estimates only after the proposed treatment has been clarified. No standard numerical price or guaranteed package is appropriate for every infant."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask whether the neurosurgeon regularly treats infant hydrocephalus and has specific training and experience in combined ETV-CPC. Discuss the diagnoses and ages treated, how the unit defines success and its ability to follow children beyond discharge."
+    },
+    {
+     "t": "p",
+     "x": "A suitable hospital should have functioning paediatric endoscopic equipment, experienced anaesthesia staff, age-appropriate critical care, urgent imaging, microbiology support and access to alternative diversion. Ask about emergency management if the child deteriorates, arrangements for postoperative review and how medical information will be transferred to the home clinician."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your ETV-CPC treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send MRI, ultrasound, growth chart, birth history and previous treatment records"
+      ],
+      [
+       "Clinical review",
+       "Clarify candidacy, alternatives, contingency plans and travel fitness"
+      ],
+      [
+       "Travel preparation",
+       "Arrange appropriate visa documents, attendant support and accommodation"
+      ],
+      [
+       "During admission",
+       "Complete assessment, consent and treatment according to the clinical plan"
+      ],
+      [
+       "Before departure",
+       "Obtain operative report, discharge instructions and fitness-to-fly assessment"
+      ],
+      [
+       "After return",
+       "Arrange local neurosurgical and developmental review with emergency access"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A parent or legal guardian should be available for consent and caregiving. Bring the child's medications, allergy details, immunisation records and any prior shunt documentation. Flight timing is determined by clinical stability, healing and pressure control, not by a fixed number of postoperative days. Plan flexibility for repeat imaging or prolonged observation."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning ETV-CPC in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seeking the safest path for your child's hydrocephalus is deeply stressful, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your child's records and original images so specialists can assess whether ETV-CPC, ETV alone, VP shunting or staged treatment merits consideration, and whether shunt avoidance is realistic. We confirm combined-procedure availability at suitable paediatric centres and obtain personalised written estimates clarifying package inclusions and extra expenses if surgery is modified or further CSF diversion is needed, helping plan a flexible stay."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for your child and attendants, airport transfers, suitable accommodation, appointments, interpretation and admission, discharge and rehabilitation support through one dedicated contact."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange follow-up consultation and collect your medical summary, operative records, imaging and emergency instructions, encouraging you to identify a local paediatric neurosurgeon or emergency facility beforehand. Once home, we keep communication open with your specialists, though urgent care remains local. We cannot guarantee visa approval, procedure availability, shunt independence, developmental recovery or fixed costs, as clinical decisions rest with the doctors. Have scans or questions ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Why combine ETV with CPC?"
+    },
+    {
+     "t": "p",
+     "x": "The bypass improves fluid circulation while cauterisation aims to reduce production. The combined approach may help selected infants avoid shunt dependence."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can every baby have ETV-CPC?"
+    },
+    {
+     "t": "p",
+     "x": "No. Age, cause, anatomy, infection history and medical stability influence eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is CPC the same as removing the choroid plexus?"
+    },
+    {
+     "t": "p",
+     "x": "No. It treats accessible tissue using controlled cautery rather than routinely removing all of it."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does successful treatment mean normal development?"
+    },
+    {
+     "t": "p",
+     "x": "No. Previous brain injury and associated congenital conditions can affect development even when pressure is controlled."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is it better than a VP shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. Early failure and longer-term hardware risks must be considered for the individual child."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will my baby need another operation?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Endoscopic failure may require repeat endoscopy or shunt placement, sometimes soon after surgery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can premature infants undergo the procedure?"
+    },
+    {
+     "t": "p",
+     "x": "Selected infants may be considered, but prematurity and haemorrhage-related scarring require careful assessment and sometimes staged drainage."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will head size become normal?"
+    },
+    {
+     "t": "p",
+     "x": "Head growth may stabilise, but existing enlargement may persist. Serial assessment is more informative than appearance alone."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does ETV-CPC require a battery or valve?"
+    },
+    {
+     "t": "p",
+     "x": "Not when the combined endoscopic treatment alone succeeds. A shunt may be needed later."
+    },
+    {
+     "t": "h3",
+     "x": "10. How long is follow-up needed?"
+    },
+    {
+     "t": "p",
+     "x": "Long-term monitoring is necessary throughout childhood and beyond because late failure can occur."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can our family fly home?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team must confirm medical stability and fitness to travel; plans should remain flexible."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if symptoms recur after returning home?"
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local assessment for concerning symptoms. Do not delay emergency treatment while contacting the overseas team."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for ETV-CPC in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share original imaging, head-growth measurements, neonatal records and prior operation reports through dheerajbojwani.com. We facilitate specialist opinions, availability checks and personalised planning. The treating team determines suitability."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "ETV-CPC Surgery in India | Infant Hydrocephalus",
+  "H1": "Endoscopic Third Ventriculostomy with Choroid Plexus Cauterisation (ETV-CPC) in India for International Patients",
+  "URL slug": "/etv-cpc-infant-hydrocephalus-surgery-in-india/",
+  "Primary keyword": "ETV-CPC surgery in India",
+  "Secondary keywords": "Infant hydrocephalus treatment in India; ETV-CPC versus VP shunt; ETV-CPC cost in India",
+  "Search intent": "Paediatric eligibility, alternatives, outcomes, cost and referral",
+  "Meta description": "Understand ETV-CPC for infant hydrocephalus, including eligibility, shunt alternatives, risks, recovery and specialist assessment in India.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Hydrocephalus: Treatment, Current Research, and Challenges. Pediatrics. 2026.",
+   "url": "https://publications.aap.org/pediatrics/article/158/5/e2025074744/211006/Hydrocephalus-Treatment-Current-Research-and"
+  },
+  {
+   "n": 2,
+   "text": "Molot-Toker and Kulkarni. Endoscopic Third Ventriculostomy with Choroid Plexus Coagulation for Infant Hydrocephalus. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42393443/"
+  },
+  {
+   "n": 3,
+   "text": "Kulkarni et al. ETV and CPC in infant hydrocephalus: prospective HCRN study. 2018.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29243972/"
+  },
+  {
+   "n": 4,
+   "text": "CNS. Pediatric hydrocephalus guideline: CSF shunt or endoscopic third ventriculostomy. Updated 2020.",
+   "url": "https://www.cns.org/guidelines/pediatric-hydrocephalus-guideline/"
+  },
+  {
+   "n": 5,
+   "text": "Kulkarni et al. Endoscopic Treatment versus Shunting for Infant Hydrocephalus in Uganda. NEJM. 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29262276/"
+  },
+  {
+   "n": 6,
+   "text": "Mbabazi-Kabachelor et al. Five-year outcomes after surgical treatment of infant postinfectious hydrocephalus in sub-Saharan Africa. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40315611/"
+  },
+  {
+   "n": 7,
+   "text": "Ben-Israel et al. Clinical outcomes in pediatric hydrocephalus patients treated with ETV-CPC: systematic review and meta-analysis. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35523256/"
+  },
+  {
+   "n": 8,
+   "text": "Donato et al. Efficacy and safety of ETV-CPC compared to VP shunting: systematic review and meta-analysis. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41361667/"
+  },
+  {
+   "n": 9,
+   "text": "Amen et al. Role of choroid plexus cauterization in Chiari II-associated hydrocephalus. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42547648/"
+  },
+  {
+   "n": 10,
+   "text": "Hydrocephalus Association. ETV complications: signs and symptoms.",
+   "url": "https://www.hydroassoc.org/etv-complications/"
+  },
+  {
+   "n": 11,
+   "text": "Lodha et al. Endoscopic Third Ventriculostomy for Hydrocephalus in Infants: A Single-center Experience. 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32656122/"
+  }
+ ]
+}

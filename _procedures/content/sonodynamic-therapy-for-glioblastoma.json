@@ -1,0 +1,824 @@
+{
+ "source": "Neuro_206_Sonodynamic_Therapy_for_Glioblastoma.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 206",
+ "title": "Sonodynamic Therapy for Glioblastoma: International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of sonodynamic therapy for glioblastoma",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sonodynamic therapy (SDT) is a research approach combining a sensitising compound with ultrasound to produce cellular injury preferentially within tumour tissue."
+    },
+    {
+     "t": "p",
+     "x": "SDT generally uses external acoustic energy rather than physically removing the tumour. Researchers are evaluating it alongside existing treatments. Its biological effects have been demonstrated in small human studies, but a survival advantage has not been established."
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, SDT remains investigational for glioblastoma. We could not independently verify Indian marketing authorisation or routine clinical availability for this indication. This guide explains the science, research pathways and established treatment options rather than offering an experimental treatment package."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Sonodynamic therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research protocols vary by platform."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Research objective",
+       "Activate a sensitiser with ultrasound to injure tumour cells"
+      ],
+      [
+       "Target disease",
+       "Selected newly diagnosed or recurrent glioblastoma and other high-grade gliomas in research"
+      ],
+      [
+       "Approach",
+       "External focused or diffuse low-intensity ultrasound, depending on platform"
+      ],
+      [
+       "Investigational agents",
+       "5-aminolevulinic acid (5-ALA) formulations or other sensitising compounds"
+      ],
+      [
+       "Anaesthesia",
+       "Protocol dependent; associated tumour surgery usually requires anaesthesia"
+      ],
+      [
+       "Session duration",
+       "Varies with targeting, device and monitoring; no standard estimate"
+      ],
+      [
+       "Hospitalisation",
+       "Depends on study requirements, neurological condition and associated surgery"
+      ],
+      [
+       "Repeated treatment",
+       "Some protocols investigate multiple sessions; others use one exposure"
+      ],
+      [
+       "Recovery and stay",
+       "Determined by underlying cancer, associated treatment and study follow-up"
+      ],
+      [
+       "Specialist team",
+       "Neuro-oncology, neurosurgery, radiology, oncology pharmacy and research staff"
+      ],
+      [
+       "Clinical status",
+       "Investigational drug-device treatment; not established routine care"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding glioblastoma and the sonodynamic mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glioblastoma is an aggressive infiltrative adult brain tumour. Under current molecular classification, glioblastoma is IDH-wildtype; IDH-mutant grade 4 astrocytoma is a distinct disease. Tumour cells can extend well beyond the abnormality visible on MRI, making complete eradication difficult even after extensive safe resection [1]."
+    },
+    {
+     "t": "p",
+     "x": "5-ALA is a precursor involved in haem synthesis. Some malignant glioma cells accumulate its metabolite, protoporphyrin IX (PpIX). This is the basis for fluorescence-guided surgery, in which illuminated PpIX helps surgeons identify abnormal tissue. In SDT, the proposed effect is different: ultrasound interacts with sensitised tissue, producing reactive oxygen species and other cellular stress that may lead to cell death [2,3]."
+    },
+    {
+     "t": "p",
+     "x": "Tumour oxygenation, uneven sensitiser accumulation and acoustic propagation may influence the effect. Selectivity is relative: a target may contain both cancer cells and functional brain tissue. Local cellular injury does not establish control of infiltrating cells elsewhere."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and clinical problems under investigation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Research objective"
+     ],
+     "rows": [
+      [
+       "Recurrent glioblastoma suitable for resection",
+       "Examine biological effects in tissue removed after experimental exposure"
+      ],
+      [
+       "Recurrent or progressive disease not suitable for resection",
+       "Evaluate tolerability and potential clinical activity in protocol-defined patients"
+      ],
+      [
+       "Newly diagnosed high-grade glioma",
+       "Investigate preoperative use without replacing diagnostic tissue sampling or surgery"
+      ],
+      [
+       "Residual glioblastoma after surgery",
+       "Study an additional treatment alongside standard chemoradiotherapy"
+      ],
+      [
+       "Maintenance phase after chemoradiation",
+       "Compare experimental SDT plus temozolomide with appropriate controls"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Other brain tumours, including paediatric brainstem gliomas, require separate evidence and eligibility assessment. Findings from those populations cannot be treated as proof of benefit in adults with glioblastoma [4]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who might be an appropriate research candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Eligibility depends on confirmed tumour classification, timing of recurrence, location, previous therapies, functional independence and ability to complete study follow-up. Different studies recruit different populations; some require a planned resection, whereas others specifically include patients for whom another resection is not recommended [5,6]."
+    },
+    {
+     "t": "p",
+     "x": "Trial teams assess whether the ultrasound system can reach the proposed target and whether patients can tolerate positioning and imaging. Significant uncontrolled swelling, incompatible implants, relevant drug hypersensitivity, porphyria, organ dysfunction, pregnancy or uncontrolled medical conditions may prevent enrolment, depending on the protocol."
+    },
+    {
+     "t": "p",
+     "x": "After radiotherapy, specialist review helps distinguish suspected recurrence from treatment-related imaging changes."
+    },
+    {
+     "t": "p",
+     "x": "New seizures, worsening weakness, severe headache with vomiting, confusion or reduced consciousness require urgent local assessment. Travel for an experimental therapy must not delay management of raised intracranial pressure, neurological deterioration or a newly diagnosed tumour needing timely treatment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established treatment and alternatives to sonodynamic therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A multidisciplinary team considers diagnosis, age, general health, neurological function and molecular markers when selecting treatment [1]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Established or research option",
+      "Role in clinical decision-making"
+     ],
+     "rows": [
+      [
+       "Maximal safe resection or biopsy",
+       "Obtain diagnostic tissue; reduce tumour burden when feasible"
+      ],
+      [
+       "Radiotherapy with temozolomide",
+       "Standard postoperative treatment for many suitable adults with newly diagnosed glioblastoma"
+      ],
+      [
+       "Tumour treating fields",
+       "Additional option in selected patients and jurisdictions"
+      ],
+      [
+       "Repeat tumour surgery",
+       "Consider for accessible recurrence with a realistic clinical objective"
+      ],
+      [
+       "Reirradiation",
+       "Selected patients after review of previous dose and nearby sensitive structures"
+      ],
+      [
+       "Salvage systemic therapy",
+       "Individualised options based on prior treatment, fitness and local authorisation"
+      ],
+      [
+       "Supportive and palliative care",
+       "Manage symptoms, maintain quality of life and support caregivers throughout treatment"
+      ],
+      [
+       "Authorised clinical trial",
+       "Consider when eligibility, potential burdens and alternatives have been discussed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients with MGMT promoter methylation may derive greater benefit from temozolomide. Older or frail patients may need modified treatment plans. There is no universal best salvage therapy. SDT should not displace an appropriate established option on the strength of laboratory findings or uncontrolled case series."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before research participation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines tumour distribution, swelling and relationship to functional structures"
+      ],
+      [
+       "Serial imaging and specialist review",
+       "Helps distinguish suspected progression from treatment-related changes"
+      ],
+      [
+       "CT or acoustic planning imaging",
+       "Assesses skull properties and device-specific access when necessary"
+      ],
+      [
+       "Integrated neuropathology",
+       "Confirms the tumour type and IDH status"
+      ],
+      [
+       "MGMT promoter methylation",
+       "Informs discussion of temozolomide responsiveness"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Records movement, speech, cognition, seizures and independence"
+      ],
+      [
+       "Blood tests and medication review",
+       "Evaluates marrow reserve, organ function and potential interactions"
+      ],
+      [
+       "MRI and sensitiser safety screening",
+       "Reviews implants, allergies, porphyria and other protocol exclusions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether tissue blocks are needed for central review. Prior radiation plans, operative reports and serial imaging support interpretation. Consent should explain additional research tests and access to results."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is sonodynamic therapy performed in clinical research?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Screening and treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "After eligibility checks and consent, imaging defines the proposed exposure region and supports acoustic access and positioning assessment."
+    },
+    {
+     "t": "h3",
+     "x": "Administration of the sensitiser"
+    },
+    {
+     "t": "p",
+     "x": "The study compound is administered under medical supervision. Oral and intravenous 5-ALA formulations have been investigated; other compounds are also being studied. The route, timing and formulation are specific to the protocol and are not interchangeable."
+    },
+    {
+     "t": "h3",
+     "x": "Ultrasound exposure and monitoring"
+    },
+    {
+     "t": "p",
+     "x": "The external ultrasound platform delivers acoustic energy to the planned region. Some systems use MRI guidance, while other designs use navigation or diffuse ultrasound delivery. The intended mechanism is sensitiser activation rather than heat-based destruction. Staff monitor the patient's condition and follow the protocol's safety procedures."
+    },
+    {
+     "t": "h3",
+     "x": "Post-exposure assessment"
+    },
+    {
+     "t": "p",
+     "x": "Neurological examination, imaging and laboratory tests help identify adverse effects. In preoperative studies, a planned tumour resection may provide tissue for comparison of treated and untreated regions. Other trials assess serial imaging, symptoms, survival and repeated exposures. The procedure does not automatically eliminate the need for craniotomy or biopsy."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of sonodynamic research and related technologies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Distinction and limitations"
+     ],
+     "rows": [
+      [
+       "MRI-guided focused ultrasound plus 5-ALA",
+       "Focuses exposure on planned regions; investigational combination"
+      ],
+      [
+       "Neuronavigation-guided low-intensity focused ultrasound",
+       "Alternative targeting platform being assessed in early studies"
+      ],
+      [
+       "Low-intensity diffuse ultrasound plus 5-ALA",
+       "Broader exposure strategy; comparative benefit remains unproven"
+      ],
+      [
+       "Hematoporphyrin-based SDT",
+       "Different sensitiser with separate pharmacology and safety evidence"
+      ],
+      [
+       "5-ALA fluorescence-guided surgery",
+       "Optical visualisation during resection, not SDT"
+      ],
+      [
+       "Ultrasound blood-brain barrier opening",
+       "Primarily increases permeability for drug delivery; not equivalent to sensitiser activation"
+      ],
+      [
+       "Thermal focused ultrasound",
+       "Intentionally heats a selected target; distinct from the proposed nonthermal SDT mechanism"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Results for one device, sensitiser or route cannot be transferred automatically to another. Conventional diagnostic ultrasound is not a substitute for a research-grade drug-device combination."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The 2025 first-in-human publication investigated intravenous SONALA-001, a formulation of 5-ALA, with MRI-guided focused ultrasound [2]. Separate investigations use oral 5-ALA and different ultrasound systems, including a pre-resection study of recurrent glioblastoma [5]. These approaches may differ in exposure volume, monitoring and biological effects."
+    },
+    {
+     "t": "p",
+     "x": "A registry-listed study of newly diagnosed glioblastoma compares maintenance temozolomide plus investigational SDT with maintenance temozolomide plus a sham procedure and placebo. The randomised and blinded design is intended to help distinguish the experimental contribution from the standard treatment [7]. The listing is not evidence that the study has already shown benefit."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA authorisation of Gleolan concerns optical assistance in visualising malignant glioma tissue during surgery [8]. It does not establish approval for sonodynamic tumour treatment. Approval of an ultrasound system for an unrelated neurological indication also does not establish oncology authorisation. As of the review date, routine Indian approval for SDT could not be independently confirmed. Verify the exact drug, device, indication and legal pathway before considering any offer."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex disease, recurrence and treatment challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glioblastoma often recurs within or near the previous treatment area, but multifocal and distant progression can occur. A single targeted exposure may not reach all relevant disease. Prior radiation, surgical cavities, scarring and altered blood supply may affect treatment planning and subsequent imaging interpretation."
+    },
+    {
+     "t": "p",
+     "x": "Tumours near language or motor networks require functional risk assessment. Significant mass effect may require urgent conventional treatment."
+    },
+    {
+     "t": "p",
+     "x": "Review cumulative toxicity, prior radiation fields, steroid requirements and functional decline. Worsening symptoms after SDT warrant assessment rather than automatic repeat exposure. There is no established rescue protocol; discuss continued disease-directed and supportive care."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Sonodynamic therapy outcomes and international clinical evidence",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Sanai et al., 2025 [2]",
+       "Nine adults with recurrent high-grade glioma; treated versus untreated tumour samples showed biological activity. No drug or device toxicity was identified in this small cohort. Survival benefit was not tested definitively."
+      ],
+      [
+       "Wang et al., October 2026 [3]",
+       "Eighteen patients with postoperative residual IDH-wildtype glioblastoma received SDT alongside standard care. Median overall survival was 19.0 months and median progression-free survival 10.53 months; median follow-up 26.23 months."
+      ],
+      [
+       "Mofatteh and Cohen-Gadol, December 2026 [4]",
+       "Nine heterogeneous human studies included up to 87 unique SDT-treated patients, including children and different tumour types. The review found preliminary activity but insufficient evidence for survival conclusions."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In the 2026 pilot, the small maintenance subgroups did not demonstrate a statistically significant survival difference. All participants had received SDT during induction, so the study cannot isolate its contribution against standard care alone. The reported medians are not predictions for individual patients."
+    },
+    {
+     "t": "p",
+     "x": "Progression-free survival measures time until progression or death; overall survival measures time until death. Controlled studies must also assess independence, cognition, quality of life and late toxicity. No reliable universal SDT success rate or cure rate can currently be provided."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of sonodynamic therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, protocol-specific planning and observation are essential. Early clinical studies suggest that treatment can be feasible, but their small size limits detection of uncommon or delayed complications. Headache, nausea, discomfort during positioning and temporary neurological symptoms may occur. Brain swelling was reported in a small combination-treatment pilot [3]."
+    },
+    {
+     "t": "p",
+     "x": "Potential serious concerns include seizures, clinically significant oedema, injury to functional brain tissue, bleeding or lasting neurological deterioration. The incidence of these risks for individual SDT systems is uncertain. Sensitising agents can cause photosensitivity, hypersensitivity and other drug-specific reactions; 5-ALA used for approved optical imaging has recognised light precautions and safety warnings [8]. Follow the study team's instructions rather than applying a different formulation's precautions independently."
+    },
+    {
+     "t": "p",
+     "x": "Associated surgery, radiation and chemotherapy carry their own risks, including severe complications and possible death. Unexpected or delayed toxicity remains possible. Ask about emergency access, reporting adverse effects and how treatment-related injury would be managed."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General objectives"
+     ],
+     "rows": [
+      [
+       "Immediately after exposure",
+       "Observe neurological function, vital signs and drug-related reactions"
+      ],
+      [
+       "First days",
+       "Follow study-specific imaging, light protection and symptom review instructions"
+      ],
+      [
+       "Following weeks",
+       "Resume or continue established cancer treatment when clinically appropriate"
+      ],
+      [
+       "Longer-term follow-up",
+       "Assess tumour status, function, delayed adverse effects and rehabilitation needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "No validated SDT recovery timeline applies across platforms. A patient undergoing craniotomy has additional wound care and postoperative restrictions. Fatigue, weakness or cognitive changes may reflect the cancer, medications or previous treatment rather than SDT itself."
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, speech therapy, occupational therapy and neuropsychological support may help preserve independence. Driving depends on seizures, neurological function, local regulations and medical clearance. Never independently discontinue prescribed steroids or antiseizure medicines."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after treatment"
+    },
+    {
+     "t": "p",
+     "x": "New seizures, sudden weakness, severe worsening headache, repeated vomiting, marked drowsiness, breathing difficulty or sudden confusion require emergency assessment. Fever or wound drainage following associated surgery requires prompt medical review."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for established glioblastoma care?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist neuro-oncology assessment"
+    },
+    {
+     "t": "p",
+     "x": "India offers an opportunity to seek multidisciplinary opinions about glioblastoma diagnosis, maximal safe resection, radiotherapy and systemic treatment. The purpose of a second opinion is to evaluate clinically appropriate care, including whether any proposed research option is justified. It is not evidence that SDT is available or approved locally."
+    },
+    {
+     "t": "h3",
+     "x": "Technology and diagnostic resources"
+    },
+    {
+     "t": "p",
+     "x": "When evaluating a specialist centre, ask about molecular pathology, high-quality MRI, functional mapping, radiation planning and access to oncology pharmacy. These resources can help personalise established treatment. The mere presence of focused ultrasound equipment does not demonstrate that a facility has an authorised SDT programme."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment alternatives and continuity"
+    },
+    {
+     "t": "p",
+     "x": "A review of previous imaging and radiation plans may identify an appropriate option for recurrence, or clarify why additional surgery would offer limited benefit. Access to symptom management, seizure care, rehabilitation and palliative care should be considered alongside tumour-directed treatment. A well-coordinated care plan can reduce unnecessary interruption between treatment phases."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Costs of established care may differ between healthcare systems. Compare written estimates, pathology requirements, radiation schedules and the costs of repeated follow-up. Accreditation, clinical expertise and emergency capability should be evaluated independently of price. International patient services may assist with communication and practical arrangements, but timely treatment at home may be the better option if travel would cause delay."
+    },
+    {
+     "t": "p",
+     "x": "If a research centre claims to offer SDT in India, ask for the registry identifier, ethics approval, applicable regulatory authorisation and written eligibility information before any travel commitment. We do not recommend travelling on the basis of an unverified experimental treatment advertisement."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified routine SDT treatment package or standard price in India. Research participation may have sponsor-covered components and separate patient expenses. Written clarification is essential before enrolment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential cost component",
+      "What to confirm"
+     ],
+     "rows": [
+      [
+       "Specialist assessment and MRI",
+       "Whether tests are standard care or study-related"
+      ],
+      [
+       "Molecular pathology and surgery",
+       "Separate fees and clinical indication"
+      ],
+      [
+       "Research drug and ultrasound exposure",
+       "Sponsor coverage, regulatory status and authorised billing"
+      ],
+      [
+       "Standard radiotherapy or chemotherapy",
+       "Full course, medicines and monitoring"
+      ],
+      [
+       "Complications and inpatient care",
+       "Who pays for unexpected care or research-related injury"
+      ],
+      [
+       "Travel and accommodation",
+       "Repeat visits, caregiver expenses and insurance exclusions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not pay for guaranteed enrolment, tumour response or a cure. Compare the total cost and timeline of established care independently of any research opportunity."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialists and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a team experienced in adult diffuse gliomas, integrated molecular diagnosis, repeat surgery, radiotherapy and supportive oncology. Ask whether the case is reviewed by a multidisciplinary tumour board and what alternatives are recommended if resection is unsuitable."
+    },
+    {
+     "t": "p",
+     "x": "For research, verify investigator credentials, registration, institutional ethics approval, device and drug authorisation and access to emergency neurological care. Ask how consent is obtained, who monitors safety, what happens if the disease progresses and whether independent withdrawal is permitted. A registry listing alone does not establish efficacy, current recruitment at every site or individual eligibility."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning an international glioblastoma treatment journey",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Send chronological MRI images in DICOM format, pathology reports, molecular results, operation notes, radiation dose plans, treatment dates and current medication lists. Ask your local oncologist to assess whether travel is medically appropriate and whether any time-sensitive therapy should continue without interruption."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the final diagnosis and written treatment plan. Plan for caregiver assistance, appointments, language needs and flexible accommodation. Research screening does not guarantee enrolment; confirm arrangements directly with the study centre before booking travel."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain the treating team's fitness-to-fly assessment. Recent surgery, cancer, swelling, seizures and prolonged immobility can complicate travel [9]. Carry a discharge summary, medication plan, imaging, pathology and emergency instructions. Arrange local oncology follow-up and confirm whether study visits can be completed remotely or require return travel."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning glioblastoma care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Families researching new glioblastoma treatments often face conflicting claims and heavy pressure, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your original imaging, integrated pathology, prior radiation and systemic therapy history for neuro-oncology and neurosurgical second opinions on repeat surgery, established systemic therapy, radiation and symptom care. We do not offer experimental sonodynamic therapy or promise trial enrolment; where research enquiries make sense, we help frame questions for authorised investigators, who alone determine eligibility, while arranging personalised written estimates for established care clarifying confirmable hospital and follow-up costs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive for established care, we coordinate medical visa documentation for patient and attendant, airport transfers, suitable accommodation, interpretation, admission, discharge and team-recommended rehabilitation or consultations. A dedicated contact handles practical arrangements during your stay so your family can concentrate on care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we assist with follow-up visits, medical records and safe departure preparations, whether you pursue established Indian care or continue treatment closer to home. Clinical decisions and travel clearance always rest with your doctors, and we endeavour to keep your oncology teams connected afterwards. Have scans ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about sonodynamic therapy",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is SDT an approved glioblastoma treatment?"
+    },
+    {
+     "t": "p",
+     "x": "It remains investigational. Routine Indian marketing authorisation for this indication could not be verified."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it the same as 5-ALA fluorescence-guided surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Fluorescence assists visual identification of tissue during surgery. SDT investigates ultrasound-mediated sensitiser activation."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does SDT cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No cure or reliable survival advantage has been established in controlled trials."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is a brain incision required?"
+    },
+    {
+     "t": "p",
+     "x": "Many research platforms deliver ultrasound externally, but some protocols involve separate planned tumour surgery."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can SDT replace radiation or chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "No. Do not interrupt established treatment to pursue an experimental therapy."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can recurrent glioblastoma patients enrol?"
+    },
+    {
+     "t": "p",
+     "x": "Some studies include recurrence; eligibility differs according to disease, previous treatment and functional status."
+    },
+    {
+     "t": "h3",
+     "x": "7. Are all ultrasound systems suitable?"
+    },
+    {
+     "t": "p",
+     "x": "No. Specific research devices and drug combinations require separate validation and authorisation."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is it free of neurological risks?"
+    },
+    {
+     "t": "p",
+     "x": "No. Brain swelling, seizures and possible lasting neurological injury warrant careful evaluation and monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "9. How many sessions are required?"
+    },
+    {
+     "t": "p",
+     "x": "No standard schedule exists. Studies investigate different exposure and repetition schedules."
+    },
+    {
+     "t": "h3",
+     "x": "10. Does cell death in a tissue sample prove longer survival?"
+    },
+    {
+     "t": "p",
+     "x": "No. Biological activity is an early research endpoint, not proof of durable clinical benefit."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I buy 5-ALA and arrange ultrasound myself?"
+    },
+    {
+     "t": "p",
+     "x": "No. Unsupervised use is unsafe and cannot reproduce a medically monitored investigational intervention."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I get an opinion before travelling to India?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Reports and original images can support preliminary specialist review; final recommendations require clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for glioblastoma care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your imaging, molecular pathology and treatment history to facilitate a qualified neuro-oncology opinion on established options and the relevance of legitimate research. This guide is educational, not an offer of investigational treatment or individual medical advice. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Sonodynamic Therapy for Glioblastoma: Evidence & India Status",
+  "H1": "Sonodynamic Therapy for Glioblastoma: International Patient Guide",
+  "URL slug": "/neurosurgery/sonodynamic-therapy-for-glioblastoma/",
+  "Primary keyword": "Sonodynamic therapy for glioblastoma",
+  "Secondary keywords": "5-ALA sonodynamic therapy; glioblastoma clinical trials; sonodynamic therapy India approval status",
+  "Search intent": "Emerging therapy research, safety, clinical evidence and established care options",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; no Offer schema",
+  "Meta description": "Understand investigational sonodynamic therapy for glioblastoma, clinical trials, safety, outcomes and unverified availability in India."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "SNO–EANO. Glioblastoma in adults: consensus review. Neuro-Oncology, November 2025.",
+   "url": "https://doi.org/10.1093/neuonc/noaf177"
+  },
+  {
+   "n": 2,
+   "text": "Sanai et al. An early clinical trial of 5-ALA sonodynamic therapy in recurrent high-grade glioma. Science Translational Medicine, November 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41296829/"
+  },
+  {
+   "n": 3,
+   "text": "Wang et al. SDT combined with Stupp regimen for postoperative residual glioblastoma: phase I pilot. October 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42759826/"
+  },
+  {
+   "n": 4,
+   "text": "Mofatteh and Cohen-Gadol. Sonodynamic therapy for glioma: systematic review of clinical evidence. Neurosurgical Review, 4 December 2026.",
+   "url": "https://doi.org/10.1007/s10143-026-04646-7"
+  },
+  {
+   "n": 5,
+   "text": "NCI. Low-intensity focused ultrasound with 5-ALA for recurrent glioblastoma, NCT06039709.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2024-02877"
+  },
+  {
+   "n": 6,
+   "text": "NCI. SONALA-001 or 5-ALA HCL with MRgFUS for progressive or recurrent glioblastoma.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-04501"
+  },
+  {
+   "n": 7,
+   "text": "NCI. Adjuvant temozolomide with or without SDT for newly diagnosed glioblastoma.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-08854"
+  },
+  {
+   "n": 8,
+   "text": "DailyMed. Gleolan US prescribing information.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cdeded66-0017-42cf-9471-13f231014323"
+  },
+  {
+   "n": 9,
+   "text": "CDC Yellow Book 2026. Medical tourism.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

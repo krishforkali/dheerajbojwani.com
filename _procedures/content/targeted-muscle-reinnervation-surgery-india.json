@@ -1,0 +1,764 @@
+{
+ "source": "Neuro_175_Targeted_Muscle_Reinnervation_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 175",
+ "title": "Targeted Muscle Reinnervation (TMR) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of targeted muscle reinnervation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "After limb amputation, some people develop painful sensitivity at the end of the residual limb, electric shock-like pain or pain perceived in the missing hand or foot. These symptoms can disrupt sleep, prevent comfortable prosthesis use and interfere with rehabilitation. Others seek more intuitive control of a powered artificial arm."
+    },
+    {
+     "t": "p",
+     "x": "Targeted muscle reinnervation (TMR) is a microsurgical nerve transfer operation that gives a divided peripheral nerve a new destination in an available muscle. Originally developed to improve myoelectric prosthetic control, it is increasingly used to prevent or treat selected forms of post-amputation pain. It can accompany a necessary amputation or be performed later in a separate operation. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "TMR surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Reduce nerve-related pain and/or create useful muscle signals for prosthetic control"
+      ],
+      [
+       "Approach",
+       "Microsurgical transfer of residual nerves to expendable motor branches"
+      ],
+      [
+       "Timing",
+       "At amputation or as a delayed reconstructive procedure"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia; individual regional analgesia plan"
+      ],
+      [
+       "Operating time",
+       "Variable; multiple transfers or combined reconstruction may take several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Short admission for selected isolated cases; longer with major amputation or wound care"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks for healing; nerve recovery continues over months"
+      ],
+      [
+       "Prosthetic training",
+       "Once healing, socket fit and suitable muscle signals permit"
+      ],
+      [
+       "Planning stay in India",
+       "Individualised around wound review, mobility and fitness to travel"
+      ],
+      [
+       "Treating specialist",
+       "Peripheral nerve or reconstructive microsurgeon with amputee rehabilitation team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the anatomy and mechanism of post-amputation pain",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A peripheral nerve contains fibres carrying information between the spinal cord, muscles and skin. After a limb is removed, the remaining nerve fibres attempt to regenerate. Without a suitable destination, regenerating fibres may form a disorganised enlargement called a neuroma. Not every neuroma is painful, but some are sensitive to pressure or movement."
+    },
+    {
+     "t": "p",
+     "x": "Residual limb pain originates in the remaining limb. It can result from a neuroma, poorly fitting prosthetic socket, infection, inadequate circulation, bone prominence or other tissue problems. Phantom limb pain feels as though it comes from the absent limb and involves both peripheral nerve activity and changes in central nervous system processing. Non-painful phantom sensations are different and do not necessarily require treatment."
+    },
+    {
+     "t": "p",
+     "x": "TMR redirects residual nerves towards motor branches supplying a deliberately selected muscle territory. Regenerating fibres can establish new connections within that muscle. This may reduce abnormal nerve activity and allow muscle contractions to represent intended movements of the missing limb. It does not recreate the absent limb or guarantee elimination of phantom pain. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with TMR surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical context",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Painful residual limb neuroma",
+       "Reduce focal nerve-related pain and pressure sensitivity"
+      ],
+      [
+       "Persistent phantom limb pain",
+       "Reduce a peripheral contribution to pain after multidisciplinary evaluation"
+      ],
+      [
+       "Planned major upper-limb amputation",
+       "Manage divided nerves and preserve options for powered prosthetic control"
+      ],
+      [
+       "Planned major lower-limb amputation",
+       "Reduce subsequent neuropathic pain when medically feasible"
+      ],
+      [
+       "Established upper-limb amputation",
+       "Create additional muscle signal sites for compatible prosthetic systems"
+      ],
+      [
+       "Recurrent neuroma after conventional surgery",
+       "Offer an alternative physiological nerve target in selected cases"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for TMR?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For delayed TMR, candidates may have persistent disabling neuropathic pain, examination findings consistent with an affected nerve and inadequate relief from suitable rehabilitation or medical management. Those seeking improved prosthetic control need an assessment of remaining muscle, nerve supply, existing prosthesis and personal functional requirements."
+    },
+    {
+     "t": "p",
+     "x": "At a planned amputation, the reconstructive team may consider preventive TMR if adequate viable muscle is available and the patient's condition permits additional operative work. Severe vascular disease, unstable trauma, contamination, active infection, poor wound healing or insufficient healthy tissue may favour postponement or a different approach. Amputation itself should have an independent clinical justification; it is not recommended merely to obtain TMR."
+    },
+    {
+     "t": "p",
+     "x": "Diabetes, smoking, nutritional status and circulation can affect wound healing and should be addressed during planning. For children, specialist assessment must account for growth and the limited age-specific evidence."
+    },
+    {
+     "t": "p",
+     "x": "A newly cold or discoloured limb, uncontrolled bleeding, spreading infection, fever with severe illness or a major acute injury requires immediate local emergency care. Never delay necessary amputation or infection treatment to arrange international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to TMR",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Socket adjustment and skin care",
+       "Mechanical pressure or friction from an unsuitable prosthesis"
+      ],
+      [
+       "Specialist pain medication",
+       "Neuropathic symptoms, with individual review of benefit and adverse effects"
+      ],
+      [
+       "Mirror therapy and graded rehabilitation",
+       "Selected phantom pain and movement-related distress"
+      ],
+      [
+       "Diagnostic nerve block",
+       "Help identify a peripheral pain contributor; not a definitive predictor"
+      ],
+      [
+       "Conventional neuroma surgery",
+       "Selected focal neuroma when other reconstruction is unsuitable"
+      ],
+      [
+       "Regenerative peripheral nerve interface (RPNI)",
+       "Provide a small free muscle graft as a target for a divided nerve"
+      ],
+      [
+       "Peripheral nerve stimulation",
+       "Selected refractory pain with appropriate target and device assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Persistent pain may have several causes, and a successful nerve transfer cannot correct an ill-fitting socket or untreated bone infection. The 2024 VA/DoD lower-limb rehabilitation guideline considered evidence insufficient to make a recommendation either for or against TMR for phantom pain. This reflects uncertainty, not a prohibition against individual specialist consideration. [4]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Amputation history and operative records",
+       "Identify level, nerve handling, previous infection and reconstruction"
+      ],
+      [
+       "Pain mapping and sensory examination",
+       "Distinguish focal neuroma symptoms from diffuse or phantom pain"
+      ],
+      [
+       "Residual limb and socket examination",
+       "Assess scar, skin pressure, tissue coverage and prosthesis fit"
+      ],
+      [
+       "Ultrasound or MRI when indicated",
+       "Locate suspected neuromas and assess soft tissue anatomy"
+      ],
+      [
+       "Selective diagnostic nerve block",
+       "Explore whether a particular peripheral nerve contributes to pain"
+      ],
+      [
+       "Vascular assessment",
+       "Determine perfusion and healing potential in at-risk patients"
+      ],
+      [
+       "EMG or prosthetic signal assessment",
+       "Evaluate usable muscle activity for selected functional reconstruction"
+      ],
+      [
+       "Medical and anaesthetic review",
+       "Assess infection, blood glucose, nutrition and other perioperative risks"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Baseline pain scores, sleep, medication use and specific daily activities should be recorded. For prosthetic goals, functional assessment by a prosthetist and occupational therapist helps establish whether new signal sites would be useful."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is targeted muscle reinnervation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning the nerve and muscle targets"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon reviews the residual anatomy and identifies divided nerves that could benefit from a new muscle destination. Recipient muscles must have viable tissue and sufficient blood supply; their existing useful functions should be preserved wherever possible."
+    },
+    {
+     "t": "h3",
+     "x": "Microsurgical reconstruction"
+    },
+    {
+     "t": "p",
+     "x": "During surgery, the relevant nerves are identified and a symptomatic neuroma may be removed when appropriate. The surgeon connects the healthy nerve end to a selected motor branch using microsurgical techniques. Multiple connections may be required depending on the level of amputation and functional objectives. Electrical stimulation can help identify suitable motor targets. [2]"
+    },
+    {
+     "t": "h3",
+     "x": "Closure and early monitoring"
+    },
+    {
+     "t": "p",
+     "x": "The team protects the nerve connections, checks tissue coverage and closes the wound. Postoperative observation focuses on pain control, circulation, wound healing and residual muscle function."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of targeted muscle reinnervation and related techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Key distinction"
+     ],
+     "rows": [
+      [
+       "Primary TMR",
+       "Performed during or close to amputation to address divided nerves proactively"
+      ],
+      [
+       "Secondary TMR",
+       "Later reconstruction for established pain or selected prosthetic goals"
+      ],
+      [
+       "Upper-limb TMR",
+       "May produce additional muscle recording sites for powered artificial arms"
+      ],
+      [
+       "Lower-limb TMR",
+       "Commonly prioritises pain reduction, socket comfort and rehabilitation"
+      ],
+      [
+       "RPNI",
+       "Uses a free muscle graft rather than an existing recipient motor branch"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "TMR itself does not usually require a permanent electronic implant. A compatible external powered prosthesis may be fitted separately. [2,5]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern myoelectric prostheses detect electrical activity from residual muscles using sensors. Pattern-recognition software can interpret muscle activity associated with different intended movements. TMR can provide additional signals, but control quality depends on electrode contact, signal separation, training, socket design and the actual prosthetic hardware. Studies of upper-limb prostheses suggest potential functional gains, although evidence remains limited by small cohorts. [6,7]"
+    },
+    {
+     "t": "p",
+     "x": "Ultrasound, operative magnification and nerve stimulation assist selected surgical planning and target identification. Emerging interfaces include implanted recording electrodes, bidirectional sensory systems and combinations of TMR with osseointegration. These are not interchangeable with routine TMR, and some applications remain investigational or require separate clinical and regulatory assessment."
+    },
+    {
+     "t": "p",
+     "x": "TMR is a surgical technique, not a device-specific regulatory approval. Any powered prosthesis, implanted interface or other device must be evaluated for its intended use, local authorisation, compatibility and servicing arrangements."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, bilateral and revision TMR surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Previous neuroma operations may leave shortened nerves, dense scars or reduced muscle targets. A revision assessment must consider recurrent neuroma, another untreated nerve, heterotopic bone formation, socket pressure and central pain mechanisms."
+    },
+    {
+     "t": "p",
+     "x": "Patients with high-level upper-limb loss may need carefully staged reconstruction to develop distinguishable muscle signals. Bilateral amputees require additional planning for independence, transfers, wound protection and assistance with daily activities. People whose amputations followed cancer may need coordination with surveillance and oncology treatment; those with vascular disease require ongoing protection of the remaining limb."
+    },
+    {
+     "t": "p",
+     "x": "When the residual limb has insufficient healthy coverage, reconstructive tissue surgery may take priority. If appropriate muscle targets are unavailable, RPNI or other pain interventions may be discussed."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcomes should be separated into phantom pain, residual limb pain, medication requirements and functional performance. No single percentage applies across all amputation levels and indications."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Dumanian et al., 2019 randomised trial; 28 amputees with chronic pain",
+       "At one year, phantom pain score improvement was 3.2 points with TMR versus -0.2 with conventional treatment; the primary comparison narrowly missed statistical significance. Longitudinal analysis favoured TMR. Residual limb pain benefit was uncertain. [1]"
+      ],
+      [
+       "2026 randomised trial; 97 acute above-knee amputations",
+       "At 12 weeks, mean residual limb pain was 1.8 versus 3.3, and phantom pain 1.2 versus 2.6, favouring preventive TMR. Short follow-up and predominantly young male trauma patients limit generalisation. [8]"
+      ],
+      [
+       "Raasveld et al., 2026 prospective cohort; 204 patients",
+       "At median 2.5-year follow-up, pain mitigation was achieved in 66% of primary and 69% of secondary cases. Definitions differed by group; non-randomised comparison cannot establish equivalence. [9]"
+      ],
+      [
+       "Meng et al., 2026 upper-limb review",
+       "Five independent cohorts suggested better prosthetic task performance and self-reported function, but small samples and heterogeneous reconstruction limit confidence. [7]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A 2025 systematic review of 11 studies also favoured TMR over conventional nerve management for pain and function, while emphasising the need for additional research in patients with substantial comorbidity."
+    },
+    {
+     "t": "p",
+     "x": "[3] Pain improvement does not necessarily mean that analgesics can be stopped, a prosthesis can be worn all day or independent walking will become possible. These outcomes require separate assessment."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of targeted muscle reinnervation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment of circulation, wound condition, nerve anatomy and remaining muscle function helps the team plan surgery and postoperative monitoring. Temporary swelling, bruising, incisional discomfort and changes in local sensation may occur. Pain improvement may take time, and some patients experience persistent or recurrent neuropathic pain despite reconstruction."
+    },
+    {
+     "t": "p",
+     "x": "Possible complications include infection, delayed wound healing, bleeding, haematoma, scar sensitivity and recurrent neuroma. Injury to a functioning nerve or loss of useful muscle activity may affect residual limb function or prosthesis use, sometimes permanently. Nerve connections may fail to establish useful reinnervation. Additional procedures can become necessary. The risks of anaesthesia and blood clots are particularly relevant when TMR accompanies major amputation or when mobility is restricted."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review found variable complication rates and mixed wound outcomes after TMR; the available comparisons do not establish universal safety superiority over RPNI. [5]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Wound observation, pain management, protected mobility and safe transfers"
+      ],
+      [
+       "First few weeks",
+       "Wound review, swelling management, gradual range of motion and appropriate desensitisation"
+      ],
+      [
+       "Following months",
+       "Progressive strength and activity, reassessment of pain and developing muscle signals"
+      ],
+      [
+       "Later prosthetic rehabilitation",
+       "Socket modification, signal training, task practice and functional assessment"
+      ],
+      [
+       "Long-term follow-up",
+       "Skin protection, pain review, device servicing and adaptation to changing goals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation is individualised. Those undergoing TMR without new amputation may return to an existing prosthesis once the wound and socket interface permit. New amputees need additional training in residual limb care, joint positioning, balance and mobility. Upper-limb myoelectric training may involve learning to activate new signal sites and practising daily tasks with a therapist. Nerve regeneration and useful control develop over months and may remain incomplete."
+    },
+    {
+     "t": "p",
+     "x": "Seek prompt local medical assessment for increasing redness, drainage, fever, sudden severe pain, wound opening or new weakness. Chest pain, breathlessness or sudden marked swelling require urgent assessment for potentially serious complications. Follow the treating team's advice before restarting prosthetic use, driving or travelling by air."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for targeted muscle reinnervation surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Coordinated reconstructive assessment"
+    },
+    {
+     "t": "p",
+     "x": "For an international patient, the useful question is whether a centre can combine peripheral nerve microsurgery with amputation care, pain management and prosthetic rehabilitation. India has multidisciplinary tertiary-care services that may be suitable for complex limb reconstruction, but TMR-specific experience must be confirmed. A specialist opinion should address the likely source of pain, remaining nerve anatomy and the possibility of non-surgical management before recommending travel."
+    },
+    {
+     "t": "h3",
+     "x": "Rehabilitation and prosthetic planning"
+    },
+    {
+     "t": "p",
+     "x": "A patient seeking relief from socket-related pain may require a prosthetist's assessment alongside a nerve surgeon. Someone with an above-elbow amputation who seeks powered prosthetic control needs a different plan, including signal evaluation, compatible components and occupational therapy. We encourage patients to ask whether the prosthetic equipment can be repaired and maintained after returning home. Access to the operation alone is not sufficient for a complete functional programme. Ask for a proposed therapy schedule and an assessment of your ability to manage essential activities during the stay."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised treatment and costs"
+    },
+    {
+     "t": "p",
+     "x": "A planned overseas assessment may allow comparison of reconstructive options and written cost estimates, including the possibility of combining necessary procedures in one admission. Potential affordability depends on the actual surgical complexity, rehabilitation and device requirements rather than a fixed saving. Selected hospitals may offer accredited services; accreditation, clinical experience and availability must be checked individually. Urgent trauma, infection or threatened circulation needs local treatment first. For stable patients, the goal is a coordinated, realistic plan that continues beyond discharge."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of targeted muscle reinnervation surgery in India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cost determinant",
+      "What to clarify in your written estimate"
+     ],
+     "rows": [
+      [
+       "Surgical assessment",
+       "Specialist consultation, imaging, nerve studies and anaesthetic review"
+      ],
+      [
+       "Reconstruction complexity",
+       "Number of nerve transfers, revision dissection and theatre requirements"
+      ],
+      [
+       "Combined procedures",
+       "Amputation, wound revision or tissue coverage when separately indicated"
+      ],
+      [
+       "Hospital care",
+       "Admission, medicines, dressings and monitoring"
+      ],
+      [
+       "Rehabilitation",
+       "Therapy sessions, mobility aids and follow-up visits"
+      ],
+      [
+       "Prosthetic equipment",
+       "Socket, sensors, powered components, fitting and servicing; often separate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether additional wound treatment, prolonged admission, repeat surgery and management of unrelated medical conditions are excluded. Travel, accessible accommodation, attendant costs and home-country rehabilitation should also be budgeted. A preliminary estimate may change following examination. We facilitate a personalised written quotation rather than promising a fixed price or guaranteed savings."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for relevant experience with TMR at your amputation level, peripheral nerve microsurgery and complex residual limb management. The hospital should have suitable operative magnification, anaesthesia, wound services and access to vascular or reconstructive care when needed. Confirm that pain clinicians and rehabilitation professionals can participate in decision-making."
+    },
+    {
+     "t": "p",
+     "x": "Ask how the team measures outcomes, manages recurrent symptoms and protects useful remaining muscles. For functional reconstruction, verify access to compatible prosthetic components and trained personnel. Request a realistic explanation of possible benefits, alternatives and follow-up arrangements."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your TMR treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, share amputation and revision operation notes, pain records, medication history, relevant imaging and photographs of healed residual limb or socket issues if requested securely. Include medical conditions, mobility needs and current prosthetic model. A specialist review can help determine whether remote information is adequate or further assessment is needed locally."
+    },
+    {
+     "t": "p",
+     "x": "In India, allow time for examination, relevant tests and a discussion of pain versus functional objectives. Arrange accessible accommodation and assistance for transfers if required. Discharge planning should include wound instructions, medication review, rehabilitation milestones and clear contact information. Before departure, obtain medical clearance for travel and confirm that local clinicians can continue wound and prosthetic care."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning TMR in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Managing nerve pain or prosthetic challenges after an amputation is deeply demanding, and you should not have to plan reconstructive surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your amputation history, nerve symptoms and prosthetic details for specialist opinions across suitable centres on whether revision TMR, conventional rehabilitation or another nerve procedure suits best. Personalised written estimates help compare options, clarifying which rehabilitation or prosthetic services require separate arrangements and whether an attendant or mobility aids are needed for appointments."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your attendant with medical visa documentation, airport transfers, accessible accommodation, appointments, interpretation where needed, admission, discharge and rehabilitation scheduling. A dedicated contact relays practical questions while qualified doctors manage surgical care and pain decisions, letting your family focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up reviews, operative details, rehabilitation recommendations and your treating team's fitness-to-fly assessment. Without promising complete pain relief, we support ongoing specialist communication alongside your local rehabilitation and prosthetic providers afterwards. Have a question or medical records ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does TMR regrow the missing limb?"
+    },
+    {
+     "t": "p",
+     "x": "No. It creates a new nerve destination in existing muscle and may reduce pain or improve prosthetic signals."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can TMR be performed years after amputation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, selected patients may benefit from delayed reconstruction after evaluation of scarring, nerve condition and muscle availability."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is phantom pain the same as neuroma pain?"
+    },
+    {
+     "t": "p",
+     "x": "No. Phantom pain is perceived in the absent limb; neuroma pain often originates near a divided nerve in the residual limb. They can coexist."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can TMR prevent all post-amputation pain?"
+    },
+    {
+     "t": "p",
+     "x": "No. Preventive surgery may reduce risk or severity, but pain can arise from many mechanisms."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is a powered prosthesis essential?"
+    },
+    {
+     "t": "p",
+     "x": "No. Pain-focused TMR can be considered without plans for a myoelectric device."
+    },
+    {
+     "t": "h3",
+     "x": "6. How long does nerve recovery take?"
+    },
+    {
+     "t": "p",
+     "x": "New muscle signals and pain changes may develop over months. Timing varies with anatomy, health and reconstruction."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is TMR the same as RPNI?"
+    },
+    {
+     "t": "p",
+     "x": "No. TMR connects to a motor nerve branch, while RPNI provides a free muscle graft as a nerve target."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I stop my pain medicines after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only with advice from the treating clinician. Medication changes depend on pain response and safe tapering requirements."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I use my old prosthetic socket?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, after healing and assessment. Changes in residual limb shape or sensitivity may require adjustment or replacement."
+    },
+    {
+     "t": "h3",
+     "x": "10. Does TMR guarantee better artificial hand control?"
+    },
+    {
+     "t": "p",
+     "x": "No. Benefit depends on the available signals, prosthetic technology, training and individual functional goals."
+    },
+    {
+     "t": "h3",
+     "x": "11. Is TMR suitable for patients with diabetes?"
+    },
+    {
+     "t": "p",
+     "x": "Some may qualify, but circulation, infection risk, glucose control and wound healing require careful assessment."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I get an estimate before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions and preliminary written quotations based on available records, subject to in-person assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for TMR surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contact us through dheerajbojwani.com with your amputation records, symptoms, current prosthesis information and treatment goals. We facilitate a suitable specialist opinion, recovery planning and personalised estimate."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This guide provides general information, not individual medical advice. Emergencies require immediate local care. Independent clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Targeted Muscle Reinnervation Surgery in India | TMR",
+  "H1": "Targeted Muscle Reinnervation (TMR) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/targeted-muscle-reinnervation-surgery-india/",
+  "Primary keyword": "Targeted muscle reinnervation surgery in India",
+  "Secondary keywords": "TMR surgery India; TMR surgery cost in India; post-amputation neuroma pain surgery; phantom limb pain treatment",
+  "Search intent": "Surgical eligibility, pain outcomes, prosthetic control, recovery and personalised cost.",
+  "Meta description": "Explore TMR surgery in India for selected post-amputation pain and prosthetic control goals, including clinical evidence, recovery and personalised costs.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Dumanian et al. TMR for neuroma and phantom pain: randomised trial (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30371518/"
+  },
+  {
+   "n": 2,
+   "text": "A consensus approach for targeted muscle reinnervation in amputees (2023).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079335/"
+  },
+  {
+   "n": 3,
+   "text": "Zimbulis et al. TMR versus standard nerve management: meta-analysis (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39469890/"
+  },
+  {
+   "n": 4,
+   "text": "VA/DoD. Lower limb amputation rehabilitation guideline (December 2024; released 2025).",
+   "url": "https://www.healthquality.va.gov/guidelines/rehab/amp/"
+  },
+  {
+   "n": 5,
+   "text": "Hsieh et al. TMR versus RPNI: complications and operative time review (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42842831/"
+  },
+  {
+   "n": 6,
+   "text": "Hargrove et al. Myoelectric pattern recognition versus direct control (2017).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29062019/"
+  },
+  {
+   "n": 7,
+   "text": "Meng et al. TMR after upper-extremity amputation: systematic review (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42948242/"
+  },
+  {
+   "n": 8,
+   "text": "Pre-emptive TMR in above-knee amputation: randomised trial (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41614691/"
+  },
+  {
+   "n": 9,
+   "text": "Raasveld et al. Primary versus secondary TMR: long-term pain trajectories (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42826435/"
+  }
+ ]
+}

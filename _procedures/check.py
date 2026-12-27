@@ -10,6 +10,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SITE = HERE.parent / "site"
+sys.path.insert(0, str(HERE))
+from build import category, drop_staff_note  # noqa: E402
 
 
 CITE = re.compile(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]")   # owner: no bracket numbers on the page
@@ -27,9 +29,9 @@ def source_strings(doc):
                 for row in b["rows"]:
                     yield from row
             elif b["t"] == "h3":
-                yield re.sub(r"^(Step +\d+ *\W+|\d+\. *)", "", b["x"])
+                yield re.sub(r"^((?:Step|Stage|Phase) +\d+ *\W+|\d+\. *)", "", b["x"])
             elif not b["x"].startswith("["):
-                yield b["x"]
+                yield drop_staff_note(b["x"]) if sec["n"] == 21 else b["x"]
     for r in doc["refs"]:
         yield r["text"]
 
@@ -42,12 +44,13 @@ def browser():
             return p
 
 
-def overflow(page, width):
-    """Load the page in an iframe of the phone width and measure how wide it really gets."""
+def overflow(page, widths):
+    """Load the page in one iframe per screen width and measure how wide it really gets. {width: (got, faults)}"""
     probe = page.with_name("_probe.html")
     probe.write_text(
-        f'<iframe id="f" src="index.html" style="width:{width}px;height:900px;border:0"></iframe><script>'
-        'f.onload=()=>setTimeout(()=>{let d=f.contentDocument,w=d.documentElement.scrollWidth,bad=[];'
+        "".join(f'<iframe id="w{w}" src="index.html" style="width:{w}px;height:900px;border:0"></iframe>' for w in widths)
+        + '<script>const R={},F=[...document.querySelectorAll("iframe")];'
+        'for(const f of F)f.onload=()=>setTimeout(()=>{let d=f.contentDocument,w=d.documentElement.scrollWidth,bad=[];'
         'for(const e of d.querySelectorAll("main *")){const r=e.getBoundingClientRect();'
         'if(r.right>d.documentElement.clientWidth+1&&r.width>0&&!e.closest(".ds-tw,.ac-ftW"))'
         'bad.push(e.tagName+"."+e.getAttribute("class"))}'
@@ -65,19 +68,24 @@ def overflow(page, width):
         'const b=m.getBoundingClientRect().bottom;'
         '(rows[Math.round(i.getBoundingClientRect().top)]||=[]).push(b)}'
         'if(Object.values(rows).some(r=>Math.max(...r)-Math.min(...r)>8))bad.push("UNEVEN cards in "+g.closest("section").id)}\n;'
+        'for(const b of d.querySelectorAll(".rm-cut:not(.rm-open)")){const cut=b.getBoundingClientRect().bottom;'
+        'for(const q of b.querySelectorAll("p")){const r=q.getBoundingClientRect(),l=parseFloat(d.defaultView.getComputedStyle(q).lineHeight);'
+        'if(r.top<cut-1&&r.bottom>cut+1){const x=(cut-r.top)%l;if(x>6&&x<l-6)bad.push("HALF LINE in "+(b.closest("section")||{}).id)}}}\n;'
         'if(d.documentElement.clientWidth>=1200)'
         'for(const h of d.querySelectorAll(".ds-head:not(.ds-head--c) h2,#facts h2"))'
         'if(h.offsetHeight>parseFloat(d.defaultView.getComputedStyle(h).lineHeight)*1.5)bad.push("TWO-LINE "+h.textContent.slice(0,40))\n;'
-        'document.title="W="+w+";"+bad.slice(0,4).join(",")},1500)</script>', encoding="utf-8")
+        'R[f.id]="W="+w+";"+bad.slice(0,4).join(",").replace(/[<>|]/g,"");'
+        'if(Object.keys(R).length===F.length)document.title="ALL|"+F.map(f=>f.id+"|"+R[f.id]).join("|")},1500)</script>', encoding="utf-8")
     with tempfile.TemporaryDirectory() as profile:
         out = subprocess.run(
             [browser(), "--headless=new", "--disable-gpu", "--allow-file-access-from-files",
-             f"--user-data-dir={profile}", "--window-size=1500,1000", "--virtual-time-budget=8000",
+             f"--user-data-dir={profile}", "--window-size=1500,4000", "--virtual-time-budget=8000",
              "--dump-dom", probe.as_uri()],
             capture_output=True, text=True, encoding="utf-8", errors="ignore", timeout=90).stdout
     probe.unlink()
-    m = re.search(r"<title>W=(\d+);(.*?)</title>", out)
-    return (int(m[1]), m[2]) if m else (None, "")
+    m = re.search(r"<title>ALL\|(.*?)</title>", out, re.S)
+    found = {int(w): (int(got), bad) for w, got, bad in re.findall(r"w(\d+)\|W=(\d+);([^|]*)", m[1])} if m else {}
+    return {w: found.get(w, (None, "")) for w in widths}
 
 
 def check(slug):
@@ -88,7 +96,7 @@ def check(slug):
         for sec in doc["sections"]:
             if "advantages" in sec["title"].lower():
                 sec["blocks"] = [{"t": "p", "x": x} for x in new]
-    page = SITE / "spine-surgery" / slug / "index.html"
+    page = SITE / category(doc) / slug / "index.html"
     if not page.exists():
         return [f"page not built: {page}"], []
     text = page.read_text(encoding="utf-8")
@@ -101,6 +109,10 @@ def check(slug):
     for f in (HERE / "pages" / f"{slug}.json", HERE / "prompts" / "scenes" / f"{slug}.json"):
         if f.exists() and "TODO" in f.read_text(encoding="utf-8"):
             fails.append(f"unfilled TODO in {f.relative_to(HERE)}")
+    if re.search(r"before (website )?publication", main, re.I):
+        fails.append("staff note about publication is visible on the page")
+    if re.search(r'<p class="ds-note">\s*</p>', main):
+        fails.append("empty note on the page")
     if "{{" in text:
         fails.append("unfilled {{placeholder}} left in page")
     ids = re.findall(r'<(?!symbol)[a-z]+[^>]*? id="([^"]+)"', text)
@@ -112,8 +124,7 @@ def check(slug):
         if not (SITE / "assets" / "procedure" / slug / f"{name}.webp").exists():
             waits.append(name)
     if browser():
-        for width in (320, 375, 768, 1440):
-            got, bad = overflow(page, width)
+        for width, (got, bad) in overflow(page, (320, 375, 768, 1440)).items():
             if got is None:
                 fails.append(f"could not measure width {width}px")
             elif got > width or bad:

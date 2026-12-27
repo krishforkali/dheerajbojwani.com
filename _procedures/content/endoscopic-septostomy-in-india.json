@@ -1,0 +1,778 @@
+{
+ "source": "Neuro_119_Endoscopic_Septostomy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 119",
+ "title": "Endoscopic Septostomy in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of endoscopic septostomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When cerebrospinal fluid (CSF) becomes trapped in one of the brain's lateral ventricles, pressure may build up despite drainage from another part of the ventricular system. A child with a previous hydrocephalus operation may develop increasing head size, vomiting or developmental deterioration; an adult may experience headaches, drowsiness or changes in vision."
+    },
+    {
+     "t": "p",
+     "x": "Endoscopic septostomy, also called endoscopic septum pellucidum fenestration, creates a passage between the lateral ventricles. It may allow an isolated compartment to drain through the opposite ventricle's natural outlet or an existing functioning shunt. It differs from endoscopic third ventriculostomy (ETV), which bypasses obstruction farther downstream."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate review of the ventricular anatomy and previous operations before you travel to India, helping you understand whether septostomy alone, combined endoscopy or shunt treatment is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Endoscopic septostomy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Restore communication between separated lateral ventricular compartments"
+      ],
+      [
+       "Typical indications",
+       "Symptomatic isolated lateral ventricle; selected complex or loculated hydrocephalus"
+      ],
+      [
+       "Approach",
+       "Transcranial ventricular neuroendoscopy through a small skull opening"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Variable; may take several hours if combined with other procedures"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days in uncomplicated cases; complex cases may require longer monitoring"
+      ],
+      [
+       "Implant requirement",
+       "None for septostomy itself; shunt or other device may still be needed"
+      ],
+      [
+       "Functional recovery",
+       "Days to weeks for surgical recovery; neurological rehabilitation may take longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for evaluation, treatment and review, subject to clinical clearance"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon experienced in ventricular neuroendoscopy; paediatric neurosurgeon for children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative logistical considerations, not validated average durations or promised outcomes."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding lateral ventricular isolation and CSF circulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The brain contains two lateral ventricles, each normally connected to the third ventricle through a foramen of Monro. CSF passes through the third ventricle and cerebral aqueduct into the fourth ventricle, then reaches spaces around the brain and spinal cord. The septum pellucidum is a thin partition between portions of the lateral ventricles."
+    },
+    {
+     "t": "p",
+     "x": "If one foramen becomes obstructed by a membrane, tumour or scarring, fluid may accumulate on that side. In some previously shunted patients, the drained ventricle becomes small while another compartment expands."
+    },
+    {
+     "t": "p",
+     "x": "Multiloculated hydrocephalus differs from simple unilateral isolation: several fluid pockets may be separated by abnormal membranes. Opening the central septum may not reconnect every pocket. Treatment depends on identifying each clinically important compartment and determining whether fluid can leave the connected system [1,2]. Ventricular asymmetry alone does not establish pathological pressure."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with endoscopic septostomy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Unilateral obstructive hydrocephalus",
+       "Connect an isolated lateral ventricle with a usable drainage pathway"
+      ],
+      [
+       "Isolated ventricle after VP shunting",
+       "Permit drainage through the opposite ventricular compartment when feasible"
+      ],
+      [
+       "Post-inflammatory adhesions",
+       "Restore selected communications obstructed by scarring"
+      ],
+      [
+       "Post-haemorrhagic loculations",
+       "Connect compartments separated by acquired membranes"
+      ],
+      [
+       "Selected tumour-related obstruction",
+       "Improve ventricular drainage as part of a tumour-specific treatment plan"
+      ],
+      [
+       "Complex bilateral hydrocephalus",
+       "Facilitate drainage using fewer ventricular catheters when appropriate"
+      ],
+      [
+       "Selected symptomatic septum pellucidum cyst",
+       "Fenestrate the cyst when specialist assessment supports intervention"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Septostomy does not treat an underlying infection or tumour by itself. A trapped temporal horn or fourth ventricle may require a different procedure because opening the septum cannot reliably reach every isolated space."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The most suitable patient has a clinically significant ventricular compartment that can be safely connected to another space with effective onward drainage. Symptoms, serial imaging, pressure effects and prior treatment history must be considered together."
+    },
+    {
+     "t": "p",
+     "x": "Stable, incidental asymmetry without symptoms or concerning progression may warrant observation. A thick scarred septum, very narrow working space, active infection or complex vascular anatomy can alter the operation or require staged care. Where both natural outlets are obstructed, septostomy alone cannot provide sufficient drainage. Generalised communicating hydrocephalus is not routinely corrected by opening the septum."
+    },
+    {
+     "t": "p",
+     "x": "Rapidly worsening headache, repeated vomiting, reduced consciousness, new neurological deficits or seizures require immediate local emergency assessment. Infants with marked lethargy or a tense bulging fontanelle need urgent care. Do not postpone treatment to arrange overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Observation and imaging surveillance",
+       "Stable asymmetry without evidence of harmful pressure or progressive disease"
+      ],
+      [
+       "VP shunt insertion or revision",
+       "Insufficient drainage despite communicating compartments or unsuitable endoscopic anatomy"
+      ],
+      [
+       "Additional ventricular catheter",
+       "An isolated compartment cannot safely be connected to the drained system"
+      ],
+      [
+       "ETV",
+       "Selected downstream obstruction with suitable third ventricular and cisternal anatomy"
+      ],
+      [
+       "Foraminoplasty",
+       "Selected obstruction at the foramen of Monro when restoration is feasible"
+      ],
+      [
+       "Endoscopic adhesiolysis",
+       "Multiple membranes separating clinically relevant compartments"
+      ],
+      [
+       "Temporary external ventricular drainage",
+       "Acute pressure management or staged treatment of infected hardware in hospital"
+      ],
+      [
+       "Tumour-directed treatment",
+       "A mass obstructing ventricular flow; biopsy, removal or other therapy as indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication does not reliably correct a persistent structural ventricular obstruction. Shunts and endoscopy can complement rather than replace each other. Reliable drainage is the priority [1,3]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Establish alertness, vision, strength, coordination and age-specific function"
+      ],
+      [
+       "Brain MRI with thin-section 3D T2 imaging",
+       "Map ventricular partitions, outlets, loculations and surrounding structures"
+      ],
+      [
+       "CSF-flow MRI when indicated",
+       "Provide additional information about selected pathways; not a standalone test of drainage adequacy"
+      ],
+      [
+       "Contrast-enhanced MRI",
+       "Investigate suspected tumour, inflammation or other relevant pathology"
+      ],
+      [
+       "CT head",
+       "Rapid assessment of acute deterioration, ventricular enlargement or bleeding"
+      ],
+      [
+       "Cranial ultrasound in infants",
+       "Assess ventricular size through an open fontanelle where appropriate"
+      ],
+      [
+       "Prior shunt records and imaging",
+       "Identify device configuration, catheter location, valve settings and previous failures"
+      ],
+      [
+       "Ophthalmological assessment",
+       "Evaluate optic disc swelling and visual function when indicated"
+      ],
+      [
+       "Blood tests and infection work-up",
+       "Identify systemic illness, bleeding risk and possible infection"
+      ],
+      [
+       "Developmental assessment",
+       "Establish baseline milestones and rehabilitation goals in children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Original DICOM images are particularly valuable because a written report may omit details of communication between compartments. CSF sampling is undertaken only when appropriate and safe; lumbar puncture can be hazardous in obstructive hydrocephalus with significant pressure differences."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is endoscopic septostomy performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Following anaesthetic assessment, the surgeon uses imaging to plan a suitable route into the ventricular system. A neuroendoscope provides a magnified internal view through a small cranial opening. The partition between lateral ventricles is identified in relation to the fornix, vessels and other important structures."
+    },
+    {
+     "t": "p",
+     "x": "The surgeon creates a communication through the septum under direct visualisation. If abnormal membranes are present elsewhere, additional fenestration may be considered. The operative plan may include another procedure, such as ETV or catheter placement, when necessary to establish effective overall drainage."
+    },
+    {
+     "t": "p",
+     "x": "After checking the opening and controlling bleeding, the team closes the incision and monitors neurological status. If safe communication cannot be achieved, alternative drainage may be required. Postoperative assessment considers symptoms, imaging and existing shunt function. An apparently open septostomy does not prove that every compartment is adequately drained."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of septostomy and associated techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical role and limitation"
+     ],
+     "rows": [
+      [
+       "Isolated septostomy",
+       "Connects lateral ventricles when onward drainage is adequate"
+      ],
+      [
+       "Septostomy with existing shunt retained",
+       "May permit a working contralateral shunt to drain both sides"
+      ],
+      [
+       "Septostomy plus new or revised VP shunt",
+       "Provides ventricular communication and necessary extra-cranial drainage"
+      ],
+      [
+       "Septostomy with adhesiolysis",
+       "Addresses additional membranes in selected multiloculated disease"
+      ],
+      [
+       "Septostomy with foraminoplasty",
+       "May restore communication at a ventricular outlet in selected anatomy"
+      ],
+      [
+       "Septostomy with ETV",
+       "Addresses separate downstream obstruction where ETV is appropriate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A shunt, when required, needs an individual catheter and valve plan. No particular implant is inherent to septostomy."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-resolution volumetric MRI can delineate thin membranes and complex fluid spaces before surgery. Neuronavigation may assist in planning ventricular access where previous surgery or marked asymmetry has altered the usual anatomy. It supplements rather than replaces direct visual identification."
+    },
+    {
+     "t": "p",
+     "x": "Modern endoscopic optics and specialised instruments allow surgeons to examine selected compartments and assess the feasibility of combined procedures. A 2023 series of 90 patients with loculated hydrocephalus described imaging-guided selection among several neuroendoscopic approaches [4]. Its findings concern mixed procedures, not a direct trial of navigation or a specific endoscope."
+    },
+    {
+     "t": "p",
+     "x": "A 2025 study explored ventricular volumetry alongside clinical outcomes in children undergoing endoscopic management of complex hydrocephalus [5]. Quantitative measurements may improve documentation, but do not establish that every radiological improvement corresponds to functional recovery. No particular newer device has established universal superiority for septostomy. Availability, model-specific regulatory authorisation and training must be checked with the treating centre."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrent isolation and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "After earlier meningitis, ventricular bleeding or repeated operations, membranes can be thick, multilayered and difficult to distinguish from normal structures. More than one compartment may need treatment. A patient with bilateral shunts may benefit from simplified drainage, but removing functioning hardware unnecessarily could introduce new risk."
+    },
+    {
+     "t": "p",
+     "x": "Recurrent symptoms can arise from closure of the septostomy, another isolated compartment, shunt obstruction or the original disease. The clinician should reassess the entire drainage system instead of assuming that the previous opening is responsible. Repeat fenestration may be appropriate when a safe, accessible obstruction is demonstrated. Other patients require a new drainage strategy."
+    },
+    {
+     "t": "p",
+     "x": "If a device infection is suspected, cultures and specialist infection assessment guide treatment. Confirmed infected shunt hardware generally requires removal, temporary drainage and antimicrobial treatment under hospital supervision [6]. Reimplantation timing depends on the organism and response. Endoscopy is not a substitute for infection control."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success may mean lasting septal communication, relief of ventricular pressure, avoidance of another catheter, fewer subsequent operations or improved function. These endpoints are not interchangeable. Shunt independence is not always the intended result."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Aldana et al., 2003 [7]",
+       "32 patients, 43 septostomies; mean follow-up 30.9 months. Initial openings remained patent in 53%; relief of isolation was reported in 81% after repeat procedures were included."
+      ],
+      [
+       "Armas-Melián et al., 2023 [8]",
+       "29 children with unilateral or bilateral hydrocephalus; first procedure successful in 22. Success definitions differed by group and allowed unilateral shunting in bilateral disease."
+      ],
+      [
+       "Paediatric complex hydrocephalus study, 2025 [5]",
+       "40 children; median follow-up approximately 16 months. Functional status scores improved, but subsequent hydrocephalus procedures remained a concern; multiple endoscopic techniques were studied."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The earlier isolated-ventricle cohort found that multiple previous shunt procedures predicted initial failure. Although no failures were observed beyond six months in that particular series, this does not justify ending surveillance. Most evidence is retrospective, with limited ability to compare treatments directly. These observations support individual selection rather than a universal success percentage. Established brain injury, developmental impairment and tumour-related disease may limit functional gains even after pressure is controlled."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of endoscopic septostomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Careful imaging review, anatomical planning and postoperative observation are important for managing the risks of this operation. Temporary headache, nausea and fatigue may occur after anaesthesia or surgery. Some patients need additional observation or drainage if ventricular pressure remains elevated."
+    },
+    {
+     "t": "p",
+     "x": "The septum lies close to memory pathways and blood vessels. Potential complications include bleeding, infection, CSF leakage, seizures, injury to the fornix or other neural structures, memory impairment and neurological deficits. Some effects may be permanent. Severe haemorrhage or uncontrolled hydrocephalus can be life-threatening. A retrospective study of 118 septostomies, including combined endoscopic procedures, recorded intraoperative or postoperative complications in 29 procedures; the figure includes varied events and cannot be applied directly to an individual isolated septostomy [9]."
+    },
+    {
+     "t": "p",
+     "x": "The passage may close or drainage may remain insufficient, requiring further surgery. Existing shunts remain susceptible to blockage or infection. Before consent, discuss individual risks, alternatives and possible changes to the operative plan."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery stage",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "Early inpatient period",
+       "Monitor consciousness, vision, neurological function, wound and pressure-related symptoms"
+      ],
+      [
+       "After discharge",
+       "Gradual activity, wound care and prescribed medication; caregiver observation"
+      ],
+      [
+       "First postoperative reviews",
+       "Assess symptoms and imaging, and confirm the drainage strategy and shunt function if applicable"
+      ],
+      [
+       "Subsequent months",
+       "Monitor ventricular changes, development, cognition, vision and functional progress as indicated"
+      ],
+      [
+       "Long-term care",
+       "Maintain access to neurosurgical assessment for recurrent symptoms and ongoing shunt monitoring"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A child may need physiotherapy, occupational therapy, communication support or developmental follow-up. Adults with prior neurological impairment may need tailored rehabilitation. The timing of school, work, driving, sports and flights depends on clinical recovery and the treating team's instructions. Do not stop prescribed antiseizure medication independently."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local assessment for severe or worsening headache, persistent vomiting, increasing drowsiness, seizures, new weakness, vision loss, fever with neurological symptoms, wound leakage or swelling. In infants, poor feeding, unusual irritability, a bulging fontanelle or increasing head size may indicate recurrent pressure. Symptoms matter even if a previous scan was reassuring."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for endoscopic septostomy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selected Indian neurosurgical teams have published experience with ventricular neuroendoscopy, including septostomy. A 2018 Indian report described six septostomies within a broader neuroendoscopic series [10]. A March 2026 Indian case report documented combined adhesiolysis, septostomy and fenestration for recurrent multiloculated hydrocephalus after bilateral shunting, with clinical stability reported at two years [11]. This is evidence of individual experience, not proof of nationwide availability or predictable results."
+    },
+    {
+     "t": "p",
+     "x": "For international families, an important potential advantage is access to a multidisciplinary evaluation that considers both endoscopic reconstruction and shunt management. Children with complex hydrocephalus may need paediatric anaesthesia, critical care, developmental specialists and appropriate imaging. Adults may require tumour-directed evaluation or infection expertise. Confirm the proposed team and resources before booking."
+    },
+    {
+     "t": "p",
+     "x": "Costs may be more manageable for some families, but compare written estimates with equivalent clinical scope, including possible shunt revision and longer observation. Accreditation and availability should be checked directly. Patients with acute raised pressure should receive immediate local care rather than fly to India for elective assessment. A stable patient may benefit from an independent specialist review of whether the existing drainage configuration can be simplified safely, and what ongoing care will be required after returning home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of endoscopic septostomy in India for international patients",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written estimate"
+     ],
+     "rows": [
+      [
+       "Preoperative evaluation",
+       "Consultations, MRI, blood tests and anaesthesia assessment"
+      ],
+      [
+       "Procedure charges",
+       "Operating theatre, neuroendoscopic equipment and professional fees"
+      ],
+      [
+       "Combined procedures",
+       "Additional fenestration, ETV, shunt insertion or revision if anticipated"
+      ],
+      [
+       "Implants and consumables",
+       "Catheters, valve model, navigation disposables and other items when required"
+      ],
+      [
+       "Hospital admission",
+       "Room category, nursing, monitoring and intensive care provisions"
+      ],
+      [
+       "Additional treatment",
+       "Infection management, emergency drainage, repeat surgery and rehabilitation"
+      ],
+      [
+       "Post-discharge expenses",
+       "Follow-up scans, outpatient review, accommodation, attendant and travel costs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The cost depends on whether the operation is an isolated septostomy or part of a complex revision plan. Request a personalised estimate stating inclusions, exclusions, likely additional expenses and how changes in clinical findings affect billing. An initial quotation is not a fixed guarantee."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about experience with isolated lateral ventricles and post-infectious or post-haemorrhagic loculations, including cases involving previous shunts. Discuss how the surgeon will establish onward drainage, how much of the planned operation is feasible and what alternatives are available if anatomy is unfavourable."
+    },
+    {
+     "t": "p",
+     "x": "The hospital should have suitable neuroendoscopic equipment, appropriate MRI and emergency CT access, anaesthesia support, critical care and capacity to perform emergency CSF diversion or revision. Paediatric cases need child-specific expertise, including postoperative developmental support. Verify any accreditation directly."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your endoscopic septostomy treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, assemble original imaging, operative summaries, shunt identification cards, valve settings, infection culture reports and a symptom timeline. For children, include birth history, head growth measurements and developmental assessments. A specialist should confirm that travel is medically appropriate and advise whether further local testing is necessary."
+    },
+    {
+     "t": "p",
+     "x": "After arrival, the team reviews the complete drainage system and explains the alternatives, consent and expected monitoring. Findings may alter the recommended treatment."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, obtain the operative report, postoperative imaging, medication instructions and any new implant details. Confirm where urgent neurosurgical care can be obtained at home. Travel only after individual fitness-to-fly clearance; establish a scheduled review rather than waiting for symptoms to recur."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning endoscopic septostomy in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Managing complex hydrocephalus takes immense strength, and you should not have to plan treatment abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share original MRI images, prior shunt records and symptom patterns so specialists can assess whether isolated septostomy, combined fenestration or shunt revision suits best, including paediatric neurosurgical and multidisciplinary input when needed. You receive personalised written estimates distinguishing endoscopy from implants, additional drainage, admission and follow-up so you can budget confidently."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation when required, and admission, discharge, rehabilitation and outpatient coordination via a dedicated contact."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise your postoperative consultation, medical records and the treating team's travel-fitness assessment. Once home, with consent, we keep communication open with your local doctor while stressing ongoing hydrocephalus surveillance and local emergency access; all clinical decisions rest with the doctors. Have an MRI or question ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is septostomy the same as ETV?"
+    },
+    {
+     "t": "p",
+     "x": "No. Septostomy connects lateral ventricles; ETV creates an alternate route from the third ventricle. Both may be combined when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does an enlarged lateral ventricle always need surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Stable anatomical asymmetry may not require treatment. Symptoms, pressure effects and progression determine the need."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can septostomy eliminate my shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes, but many patients still require a shunt. The goal may be to drain both sides through one existing device."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can it be performed in infants?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected cases. Small anatomy, scarring and associated illness require specialist paediatric assessment."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will the ventricles become normal in size?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Clinical improvement and reliable drainage are more important than achieving symmetrical ventricular measurements."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can the opening close again?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Scar formation or altered CSF dynamics may cause recurrence, requiring repeat endoscopy or another drainage procedure."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is a second shunt always avoidable?"
+    },
+    {
+     "t": "p",
+     "x": "No. A separate catheter may be necessary when compartments cannot safely communicate or drainage is inadequate."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can septostomy treat meningitis?"
+    },
+    {
+     "t": "p",
+     "x": "No. Infection needs specific treatment; endoscopy may address residual ventricular obstruction in an appropriate clinical plan."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does it affect memory?"
+    },
+    {
+     "t": "p",
+     "x": "Memory impairment is a potential risk because nearby structures support memory. Individual anatomy and baseline function matter."
+    },
+    {
+     "t": "h3",
+     "x": "10. When can my child return to school?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team determines timing according to wound healing, symptoms, neurological function and rehabilitation needs."
+    },
+    {
+     "t": "h3",
+     "x": "11. Will MRI still be needed after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Follow-up imaging is individualised. Any retained programmable shunt requires model-specific MRI precautions and setting checks as advised."
+    },
+    {
+     "t": "h3",
+     "x": "12. What records are needed for a second opinion?"
+    },
+    {
+     "t": "p",
+     "x": "Submit original scans, previous surgical notes, shunt details, infection history, current symptoms and developmental or neurological assessments."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for endoscopic septostomy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original scans and medical records through dheerajbojwani.com to request coordination of a specialist opinion, treatment alternatives and an individualised estimate. Final recommendations depend on the treating clinician's evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; not a substitute for individual medical advice. Qualified specialist review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Endoscopic Septostomy in India | Hydrocephalus Surgery",
+  "H1": "Endoscopic Septostomy in India for International Patients",
+  "URL slug": "/endoscopic-septostomy-in-india/",
+  "Primary keyword": "Endoscopic septostomy in India",
+  "Secondary keywords": "Septum pellucidum fenestration; isolated lateral ventricle surgery; loculated hydrocephalus treatment; endoscopic septostomy cost in India",
+  "Search intent": "Procedure education, alternatives, cost and specialist assessment",
+  "Meta description": "Learn about endoscopic septostomy in India for isolated ventricular hydrocephalus, treatment options, risks, recovery and personalised specialist assessment.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Thomale. Integrated understanding of hydrocephalus: a practical approach for a complex disease. 2021.",
+   "url": "https://link.springer.com/article/10.1007/s00381-021-05243-3"
+  },
+  {
+   "n": 2,
+   "text": "Neuroendoscopic septostomy for isolated lateral ventricle. 2003.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14723264/"
+  },
+  {
+   "n": 3,
+   "text": "CNS evidence-based guidelines on paediatric hydrocephalus, 2020 update.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34791462/"
+  },
+  {
+   "n": 4,
+   "text": "Loculated hydrocephalus: is neuroendoscopy effective and safe? 90 patients and literature review. 2023.",
+   "url": "https://link.springer.com/article/10.1007/s00381-022-05747-6"
+  },
+  {
+   "n": 5,
+   "text": "Endoscopic management of pediatric complex hydrocephalus: procedure survival and ventricular volumetry. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39904781/"
+  },
+  {
+   "n": 6,
+   "text": "IDSA guidelines for healthcare-associated ventriculitis and meningitis. 2017.",
+   "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/"
+  },
+  {
+   "n": 7,
+   "text": "Aldana et al. Results of endoscopic septal fenestration in isolated ventricular hydrocephalus. 2003.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12759507/"
+  },
+  {
+   "n": 8,
+   "text": "Armas-Melián et al. Neuroendoscopic septostomy in unilateral and bilateral ventricular hydrocephalus. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36161520/"
+  },
+  {
+   "n": 9,
+   "text": "Atchley et al. Complications of neuroendoscopic septostomy. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34740195/"
+  },
+  {
+   "n": 10,
+   "text": "Endoscopic treatment of hydrocephalus with minimal resources: resource utilization and indigenous innovation in developing countries like India. 2018.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6159037/"
+  },
+  {
+   "n": 11,
+   "text": "Alva et al. Ventriculoperitoneal shunting and endoscopic adhesiolysis of multiloculated obstructive hydrocephalus in an extreme preterm: case report. March 2026.",
+   "url": "https://doi.org/10.7860/JCDR/2026/84045.22476"
+  }
+ ]
+}

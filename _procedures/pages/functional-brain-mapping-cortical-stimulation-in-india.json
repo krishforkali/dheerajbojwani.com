@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Functional Brain Mapping",
+ "fact_pills": [
+  "Protect key functions",
+  "Near key brain areas",
+  "Mapping in surgery",
+  "Awake or general",
+  "Often several hours",
+  "Often several days",
+  "Weeks to months",
+  "Allow several weeks",
+  "Brain mapping team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain surface being mapped with small markers"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a stimulation probe and markers on the brain",
+   "caption": "Surgical view: a gentle probe finds speech and movement areas."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour near speech and movement areas",
+   "caption": "Before surgery: the tumour lies near speech and movement areas."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the tumour removed and key areas kept",
+   "caption": "After surgery: the aim is to protect the mapped areas."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut and mapped area on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain surface being tested with a probe"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour removal between markers"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tasks practised, plan made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Brain areas tested."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour removed using the map."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull closed, function checked."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Encephalocele Repair Surgery",
+ "fact_pills": [
+  "Birth skull defect",
+  "Protect + close",
+  "Open or endoscopic",
+  "General",
+  "Several hours",
+  "Several days+",
+  "Urgent if leaking",
+  "Allow weeks",
+  "Child brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an infant's head after encephalocele repair"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of closed covering and a bone graft over the skull defect",
+   "caption": "Surgical view: the covering is closed and the bone gap sealed."
+  },
+  "before": {
+   "alt": "Illustrated side view of an infant's head with a sac through a skull defect",
+   "caption": "Before surgery: a sac comes out through a gap in the skull."
+  },
+  "after": {
+   "alt": "Illustrated side view of an infant's head with the skull defect closed",
+   "caption": "After surgery: the gap is closed and the brain is protected."
+  },
+  "step-1": {
+   "alt": "Illustration of an infant with a sac at the back of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened sac being examined"
+  },
+  "step-3": {
+   "alt": "Illustration of the brain covering being closed"
+  },
+  "step-4": {
+   "alt": "Illustration of a graft stitched over the skull gap"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Baby positioned safely."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Sac and connection examined."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Covering closed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull gap repaired."
+  }
+ ]
+}

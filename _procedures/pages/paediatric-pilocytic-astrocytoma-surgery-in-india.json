@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Paediatric Pilocytic Astrocytoma Surgery",
+ "fact_pills": [
+  "WHO grade 1",
+  "Often the cerebellum",
+  "Safe tumour control",
+  "Microsurgery",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "Several weeks",
+  "Allow several weeks",
+  "Child brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the back of a child's head during tumour surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the drained cyst and removed tumour nodule",
+   "caption": "Surgical view: the cyst is drained and the nodule is removed."
+  },
+  "before": {
+   "alt": "Illustrated side view of a child's head with a fluid cyst and solid tumour nodule",
+   "caption": "Before surgery: a cyst and nodule press on nearby areas."
+  },
+  "after": {
+   "alt": "Illustrated side view of a child's head with the cyst and nodule removed",
+   "caption": "After surgery: the cyst and nodule are removed."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the back of a child's head"
+  },
+  "step-2": {
+   "alt": "Illustration of a cyst being emptied with a syringe"
+  },
+  "step-3": {
+   "alt": "Illustration of the solid nodule being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed bone at the back of the head"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach planned on images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fluid cyst drained."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour nodule removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Opening closed."
+  }
+ ]
+}

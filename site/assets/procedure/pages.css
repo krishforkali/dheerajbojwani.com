@@ -92,3 +92,12 @@
 
 /* owner: the Advantages heading is 32px on one line; no icon, to make room */
 @media (min-width:900px){#s19 .ds-head h2{font-size:32px!important;letter-spacing:-1.4px!important;grid-column:1/-1!important}#s19 .ds-head>.ds-i{display:none!important}}
+
+/* phone facts header: the real number of rows (procedure.css has a fixed "12 Total") */
+@media (max-width:700px){#facts .ac-ft thead tr[data-total]::after{content:attr(data-total) " Total"}}
+/* journey with 2 or 4 cards: two columns, so no empty place is left */
+@media (min-width:901px){.ds-journey:has(>:nth-child(2):last-child),.ds-journey:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* very small phones: a table with a long word scrolls inside its box and does not push the section wider */
+@media (max-width:400px){#s9 .ds-two--fig>div:last-child{max-width:100%;box-sizing:border-box}}
+/* small heading inside the Overview text (Neuro_139, 184, 188, 189) */
+#overview .sf-ovH{margin:18px 0 6px;font-size:18px;line-height:1.35;font-weight:700;color:#0c2340}

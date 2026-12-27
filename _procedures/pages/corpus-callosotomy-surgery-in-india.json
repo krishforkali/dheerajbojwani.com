@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Corpus Callosotomy",
+ "fact_pills": [
+  "Dividing the callosum",
+  "Drop attacks",
+  "Fewer falls",
+  "Open or laser",
+  "General",
+  "Several hours",
+  "Usually several days",
+  "As needed",
+  "Several weeks+",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain halves and the corpus callosum between them"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the divided corpus callosum between the brain halves",
+   "caption": "Surgical view: the corpus callosum is divided between the halves."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with seizures crossing the corpus callosum",
+   "caption": "Before surgery: seizures cross from one half of the brain to the other."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a divided corpus callosum",
+   "caption": "After surgery: the divided link limits the spread of seizures."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the surgical path between the brain halves"
+  },
+  "step-3": {
+   "alt": "Illustration of the corpus callosum being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery area planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Space between the halves opened."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Corpus callosum divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone flap put back."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Extratemporal Epilepsy Surgery",
+ "fact_pills": [
+  "Focal epilepsy",
+  "Outside temporal lobe",
+  "Seizure freedom",
+  "Tailored removal",
+  "Usually general",
+  "Often several hours",
+  "Usually several days",
+  "Several weeks",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain during extratemporal epilepsy surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a cleared seizure area beside mapped functional brain",
+   "caption": "Surgical view: the seizure area is cleared beside mapped brain."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with seizure waves close to the motor strip",
+   "caption": "Before surgery: seizures start close to the movement area."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the seizure area removed and motor strip kept",
+   "caption": "After surgery: the seizure area is removed, the motor strip is kept."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed brain being mapped"
+  },
+  "step-3": {
+   "alt": "Illustration of the seizure area being removed with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery area planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Brain function mapped."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Seizure area removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone flap put back."
+  }
+ ]
+}

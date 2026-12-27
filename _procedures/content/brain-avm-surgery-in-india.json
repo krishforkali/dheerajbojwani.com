@@ -1,0 +1,823 @@
+{
+ "source": "Neuro_043_Brain_Arteriovenous_Malformation_AVM_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 043",
+ "title": "Brain Arteriovenous Malformation (AVM) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of brain arteriovenous malformation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain arteriovenous malformation (AVM) is an abnormal network of vessels that connects arteries directly to veins. Some patients discover an AVM after a seizure or investigation for headaches; others first experience a brain haemorrhage, sudden weakness or difficulty speaking. An AVM may also be found incidentally on imaging performed for another reason."
+    },
+    {
+     "t": "p",
+     "x": "Brain AVM surgery involves microsurgical removal of the abnormal vascular network, with the objective of eliminating the abnormal circulation while preserving the surrounding brain and its normal blood supply."
+    },
+    {
+     "t": "p",
+     "x": "Not every AVM should be removed. For international patients with a stable diagnosis, we facilitate specialist review to establish whether surgery, embolisation, radiosurgery or observation is appropriate. A suspected rupture requires immediate emergency treatment locally, not international travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Brain AVM surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Procedure",
+       "Microsurgical resection of a cerebral AVM"
+      ],
+      [
+       "Principal objective",
+       "Complete elimination of abnormal arteriovenous shunting"
+      ],
+      [
+       "Common indications",
+       "Selected accessible AVMs, particularly following rupture"
+      ],
+      [
+       "Approach",
+       "Craniotomy with vascular microsurgery"
+      ],
+      [
+       "Anaesthesia",
+       "Generally general anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours; varies with vascular anatomy"
+      ],
+      [
+       "Hospitalisation",
+       "Several days or longer, especially after haemorrhage"
+      ],
+      [
+       "Initial recovery",
+       "Often several weeks; neurological rehabilitation may take months"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks or longer, subject to clinical clearance"
+      ],
+      [
+       "Treating specialists",
+       "Cerebrovascular neurosurgeon and multidisciplinary AVM team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning considerations, not fixed treatment timelines. The need for intensive care, staged embolisation or rehabilitation may extend both admission and the stay in India."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain AVM anatomy and disease mechanisms",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Normally, arteries carry blood through a network of tiny capillaries before it enters veins. In a brain AVM, feeding arteries connect through an abnormal vascular cluster called a nidus to draining veins. This bypasses the normal capillary network and exposes veins to abnormal flow and pressure."
+    },
+    {
+     "t": "p",
+     "x": "The lesion may lie near brain regions controlling movement, language, vision or coordination. Its effects depend on location, vascular architecture and whether bleeding has occurred. A rupture can injure nearby brain tissue, raise intracranial pressure and cause lasting disability. Seizures may occur with or without prior haemorrhage."
+    },
+    {
+     "t": "p",
+     "x": "A brain AVM differs from a cavernous malformation, a low-flow vascular lesion, and a dural arteriovenous fistula, which is an abnormal connection involving vessels of the dura. These diagnoses require different treatment strategies. Associated arterial aneurysms can also influence management. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with brain AVM surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Ruptured accessible AVM",
+       "Remove the source of future AVM bleeding after appropriate stabilisation"
+      ],
+      [
+       "Selected unruptured superficial AVM",
+       "Eliminate the shunt when anticipated benefit outweighs risk"
+      ],
+      [
+       "AVM associated with seizures",
+       "Remove the lesion in carefully selected patients; seizure control is not assured"
+      ],
+      [
+       "AVM with associated haemorrhage and mass effect",
+       "Relieve pressure if indicated and consider definitive treatment timing"
+      ],
+      [
+       "Residual AVM after previous therapy",
+       "Eliminate persistent shunting if resection is feasible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Headache alone does not establish that an AVM requires surgery."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for AVM surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The decision depends on prior bleeding, age, general health, existing neurological function and the expected surgical difficulty. A small superficial AVM away from critical functional areas may be more amenable to complete resection than a similarly sized lesion deep within the thalamus or brainstem."
+    },
+    {
+     "t": "h3",
+     "x": "Understanding the Spetzler-Martin grade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grading component",
+      "Points"
+     ],
+     "rows": [
+      [
+       "Nidus diameter",
+       "Under 3 cm: 1; 3–6 cm: 2; over 6 cm: 3"
+      ],
+      [
+       "Location",
+       "Non-eloquent brain: 0; eloquent brain: 1"
+      ],
+      [
+       "Venous drainage",
+       "Superficial only: 0; any deep drainage: 1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The combined score ranges from I to V. Lower grades generally indicate more favourable operative anatomy, but the grade alone neither dictates treatment nor predicts an individual's outcome. Additional factors include nidus compactness, patient age and previous haemorrhage. [2]"
+    },
+    {
+     "t": "p",
+     "x": "A deep or diffuse high-grade lesion, severe frailty or unacceptable expected neurological injury may favour another approach or observation. For unruptured AVMs, the balance between lifetime haemorrhage risk and immediate intervention risk needs explicit discussion."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek emergency care"
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe headache, new weakness, speech difficulty, loss of consciousness or a first seizure requires urgent local emergency assessment. Do not wait for a consultation abroad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to AVM surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Observation is an active management decision, not a failure to treat. It may include specialist follow-up, symptom management and an agreed imaging plan. Medicines can help manage seizures or other symptoms but do not remove the AVM."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Conservative management",
+       "Selected unruptured or high-risk lesions where intervention offers uncertain benefit"
+      ],
+      [
+       "Stereotactic radiosurgery (SRS)",
+       "Selected smaller, deep or surgically difficult AVMs"
+      ],
+      [
+       "Endovascular embolisation",
+       "Selected curative cases or as an adjunct to surgery or SRS"
+      ],
+      [
+       "Combined treatment",
+       "Complex lesions requiring complementary techniques"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Radiosurgery uses focused radiation to induce gradual closure of the abnormal vessels. The AVM can still bleed until obliteration is confirmed; delayed radiation-related changes are possible. Embolisation uses a catheter-delivered agent to close selected abnormal vascular channels. It may reduce surgical complexity in selected cases, but it adds procedural risk and is not mandatory before resection. [3,4]"
+    },
+    {
+     "t": "p",
+     "x": "In an unruptured AVM, ask whether the proposed intervention is expected to improve meaningful long-term outcomes rather than merely produce a favourable scan."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Establishes baseline strength, speech, vision and coordination"
+      ],
+      [
+       "Non-contrast brain CT",
+       "Detects acute bleeding, mass effect and hydrocephalus"
+      ],
+      [
+       "MRI brain and MR angiography",
+       "Defines nidus location, surrounding tissue and prior injury"
+      ],
+      [
+       "CT angiography",
+       "Maps vascular anatomy and its relationship to the brain"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines feeding arteries, nidus, drainage and associated aneurysms"
+      ],
+      [
+       "Functional MRI or tractography",
+       "May assist planning near important functional pathways"
+      ],
+      [
+       "EEG when indicated",
+       "Helps assess suspected seizures and guide neurological care"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Evaluates medical fitness, kidney function and bleeding risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Catheter angiography provides detailed dynamic information but is invasive and requires discussion of contrast and vascular risks. Do not independently stop prescribed medicines before assessment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is brain AVM surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Stage 1 – Individualised operative planning"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews vascular imaging, identifies important brain regions and decides whether preliminary embolisation would offer a meaningful benefit."
+    },
+    {
+     "t": "h3",
+     "x": "Stage 2 – Microsurgical resection"
+    },
+    {
+     "t": "p",
+     "x": "Under anaesthesia, the surgeon accesses the affected brain region through a craniotomy. Using magnification and appropriate vascular instruments, the abnormal vessels are carefully separated from healthy brain and the nidus is removed. Preservation of normal arteries and veins is essential."
+    },
+    {
+     "t": "h3",
+     "x": "Stage 3 – Confirmation and closure"
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative imaging or angiographic assessment may be used to evaluate residual shunting and normal circulation. The surgical site is closed and the patient is transferred to a monitored recovery environment."
+    },
+    {
+     "t": "h3",
+     "x": "Stage 4 – Neurocritical observation"
+    },
+    {
+     "t": "p",
+     "x": "The team monitors blood pressure, neurological function, seizures and evidence of bleeding or swelling. Postoperative angiography is used to establish whether the AVM has been completely eliminated. Further treatment may be discussed if residual abnormal circulation remains. [2,4]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of AVM surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Surgical strategy",
+      "Clinical application"
+     ],
+     "rows": [
+      [
+       "Primary microsurgical resection",
+       "Selected accessible lesions suitable for complete removal"
+      ],
+      [
+       "Embolisation-assisted resection",
+       "Selected AVMs where targeted flow reduction facilitates surgery"
+      ],
+      [
+       "Haematoma evacuation with AVM treatment",
+       "Selected ruptured lesions; definitive removal may instead be delayed"
+      ],
+      [
+       "Staged multidisciplinary treatment",
+       "Lesions requiring separate interventions or reassessment"
+      ],
+      [
+       "Residual AVM resection",
+       "Persistent lesion after surgery, embolisation or radiosurgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "AVM surgery does not ordinarily require a permanent vascular implant to replace the nidus. Bone flap fixation may be used during skull closure. If embolisation is recommended, the specialist selects the embolic material and explains its intended role, risks and applicable local regulatory status."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern vascular imaging allows detailed assessment of the arterial and venous anatomy before treatment. Three-dimensional angiographic reconstructions and neuronavigation can help the surgical team understand the lesion's spatial relationship to important structures."
+    },
+    {
+     "t": "p",
+     "x": "Indocyanine green videoangiography can provide information about visible blood flow during microsurgery; it cannot reliably exclude every deep residual vessel. Catheter angiography remains important when definitive assessment of obliteration is needed. Intraoperative neurophysiological monitoring may assist preservation of selected neurological pathways, without eliminating the risk of injury. [2,4]"
+    },
+    {
+     "t": "p",
+     "x": "Hybrid operating facilities can integrate surgical and angiographic assessment in selected cases. Transvenous embolisation and newer catheter techniques are being evaluated in specialised settings and should not be presented as universally suitable replacements for resection. Regulatory approval of a material or device does not establish that every approach using it is appropriate for an individual AVM."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, ruptured and revision AVM surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For patients who have experienced haemorrhage, immediate priorities include stabilising neurological function, controlling intracranial pressure and treating life-threatening complications. Depending on the anatomy and clinical condition, definitive AVM removal may occur during emergency surgery or after recovery and further imaging."
+    },
+    {
+     "t": "p",
+     "x": "Grade III lesions are heterogeneous: some are relatively accessible, whereas others involve deep drainage or critical functional regions. Grade IV and V lesions frequently carry substantial treatment risk, and complete resection may not be an appropriate objective. An associated aneurysm or other high-risk feature may require separate targeted treatment."
+    },
+    {
+     "t": "p",
+     "x": "Previously treated AVMs can have altered drainage, scarring or radiation-related tissue changes. Residual shunting is not equivalent to a cure. Repeat angiography and joint review can establish whether further surgery, radiosurgery, embolisation or observation is reasonable. Children and younger patients may require extended surveillance because recurrence is possible even after apparent complete obliteration."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success should be defined by both angiographic elimination and preservation of meaningful neurological function, not by technical removal alone."
+    },
+    {
+     "t": "h3",
+     "x": "Natural history and randomised evidence"
+    },
+    {
+     "t": "p",
+     "x": "The 2025 international MARS study included 3,030 patients with previously unruptured AVMs. Over 11,339 person-years, 159 experienced a first intracranial haemorrhage, corresponding to 1.40 events per 100 person-years. Individual risk varies; this is not a constant annual prediction for every lesion."
+    },
+    {
+     "t": "p",
+     "x": "[5]"
+    },
+    {
+     "t": "p",
+     "x": "The ARUBA randomised trial's final 2020 report followed 226 adults with unruptured AVMs for a mean of 50.4 months. Death or symptomatic stroke occurred in 15 of 110 participants receiving medical management alone and 41 of 116 allocated to medical management plus intervention. The trial compared a mixture of interventions, not microsurgery alone, and does not directly address ruptured AVMs. [6]"
+    },
+    {
+     "t": "h3",
+     "x": "Contemporary observational evidence"
+    },
+    {
+     "t": "p",
+     "x": "A 2025 MATCH registry target-trial emulation involving 1,770 unruptured AVMs estimated haemorrhage-free survival of 96% versus 89% at five years, and 84% versus 76% at ten years, favouring intervention over conservative management. Its endpoint differs from ARUBA's all-cause death or symptomatic stroke; non-randomised treatment allocation leaves potential confounding. [7]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 observational comparison of microsurgery and transarterial embolisation included 573 eligible patients (median follow-up 6.3 years). In 218 matched patients, obliteration was reported in 94.4% after surgery versus 67.0% after embolisation; functional disability (modified Rankin score above 2) was 6.4% in both groups at last follow-up. Matching cannot eliminate selection bias. [8] These studies support individualised decisions, not a universal success percentage."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of brain AVM surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, detailed vascular planning and postoperative monitoring help the clinical team manage the risks of AVM resection. Temporary fatigue, headache, scalp discomfort and changes in concentration may accompany recovery. Patients recovering from a previous haemorrhage may have additional rehabilitation needs unrelated to the operation itself."
+    },
+    {
+     "t": "p",
+     "x": "Important potential complications include bleeding, brain swelling, ischaemic stroke, seizures, infection, blood clots and anaesthesia-related problems. Changes in blood flow following removal can also contribute to postoperative haemorrhage or swelling. Depending on the affected brain region, injury may cause problems with movement, sensation, speech, vision or cognition. Some neurological changes can be permanent, and severe complications can be life-threatening or fatal."
+    },
+    {
+     "t": "p",
+     "x": "Postoperative imaging helps assess completeness of resection. Residual AVM may retain haemorrhage risk and warrant further review. Your specialist should explain the estimated risks for your particular anatomy and compare them with those of observation and alternative interventions."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "Initial monitored care",
+       "Neurological observations, blood pressure management and pain control"
+      ],
+      [
+       "Remaining hospital stay",
+       "Mobilisation, wound care, seizure assessment and imaging"
+      ],
+      [
+       "Early weeks",
+       "Gradual activity, fatigue management and rehabilitation where needed"
+      ],
+      [
+       "Subsequent months",
+       "Functional recovery, supervised medication review and return to work assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery after elective surgery can differ substantially from recovery following a major haemorrhage. Physiotherapy, occupational therapy, speech therapy or neuropsychological support may be appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe headache, new weakness, speech or vision changes, seizure, confusion or reduced consciousness require immediate emergency evaluation. Fever, wound discharge or progressively worsening pain also require prompt assessment. Arrange a clear local contact before discharge."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brain AVM surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary treatment options"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary neuroscience services in India provide vascular microsurgery, catheter angiography, neurointerventional care and stereotactic radiosurgery. [9,10] Access to more than one treatment modality is important because the most appropriate option may be observation or radiosurgery rather than a craniotomy. Confirm that the proposed team has relevant experience with the AVM's specific grade, location and rupture history."
+    },
+    {
+     "t": "h3",
+     "x": "Specialist infrastructure and continuity of care"
+    },
+    {
+     "t": "p",
+     "x": "Neurocritical care, access to urgent vascular imaging, experienced neuroanaesthesia and rehabilitation support are particularly relevant after an AVM haemorrhage."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical planning"
+    },
+    {
+     "t": "p",
+     "x": "India may offer treatment options at costs that are manageable for some overseas patients, depending on the required intervention and duration of hospitalisation. A lower quotation alone is not an indication of better value or clinical quality. Compare the complete treatment and surveillance pathway, particularly when more than one admission is proposed. Accreditation can be checked through the relevant official directory. [11]"
+    },
+    {
+     "t": "p",
+     "x": "For medically stable patients, advance imaging review and coordinated appointments may reduce avoidable travel and uncertainty. International treatment is only useful when medically appropriate and when necessary follow-up can be maintained at home. Patients with suspected recent bleeding or deteriorating neurological function should receive urgent local care instead of arranging flights."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brain AVM surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the AVM's vascular complexity, surgical approach, angiography, possible embolisation stages, neurocritical care requirements and rehabilitation. A patient who has suffered a severe haemorrhage may need a substantially different treatment pathway from someone considering elective surgery."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential estimate inclusions",
+      "Confirm separately in writing"
+     ],
+     "rows": [
+      [
+       "Surgical, anaesthetic and theatre fees",
+       "Additional treatment stages or revision procedures"
+      ],
+      [
+       "Planned inpatient stay and routine care",
+       "Extended ICU stay and emergency interventions"
+      ],
+      [
+       "Specified imaging and investigations",
+       "Repeat DSA or additional advanced imaging"
+      ],
+      [
+       "Planned postoperative consultations",
+       "Outpatient rehabilitation and long-term surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "We assist in obtaining a personalised written estimate following review of imaging. Budget for travel, accommodation, attendant expenses and possible changes to the treatment schedule."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a cerebrovascular neurosurgeon with experience in AVMs of comparable grade and location, supported by neurointerventional and radiosurgery specialists. Ask how the multidisciplinary team assesses the benefits of observation, what its plan is for confirming obliteration, and how postoperative bleeding or neurological deterioration would be managed."
+    },
+    {
+     "t": "p",
+     "x": "Evaluate neurocritical care, emergency angiography access and rehabilitation provision. Verify professional credentials and relevant institutional accreditation rather than relying on promotional success rates."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your AVM treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share full DICOM imaging, angiography reports, information about previous haemorrhage or seizures, existing neurological deficits and current medicines. Request an opinion about treatment urgency, possible alternatives and fitness to travel."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment and before departure"
+    },
+    {
+     "t": "p",
+     "x": "The clinical team confirms the recommendation after examination and any required repeat imaging. Allow adequate time for recovery, angiographic confirmation and rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "Recent cranial surgery, intracranial air, seizures, neurological instability and reduced mobility may affect flying safety. Discuss individual precautions and medication supply with your clinician. [12] Carry treatment records, imaging, discharge instructions and a written surveillance plan to your home-country specialist."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning brain AVM surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain AVM diagnosis raises difficult questions about whether surgery is truly needed, yet you should not have to weigh those options alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, North America, Central Asia, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your imaging and medical records so specialists can clarify your options across observation, microsurgery, embolisation and radiosurgery rather than assuming surgery is required. We identify suitable centres and obtain individualised estimates distinguishing the proposed procedure from additional angiography, staged admissions, intensive care and rehabilitation, helping your family prepare for the expected sequence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive in India, we arrange medical visa documentation for you and your attendant, airport transfers, accommodation, appointments, interpretation where needed, and admission and discharge coordination. A dedicated contact supports communication with your clinical team and helps organise recommended rehabilitation and practical assistance for neurological limitations."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up consultations, medical documents and the clinicians' fitness-to-travel assessment, as clinical recommendations always remain with your treating professionals. After return, we continue supporting specialist communication when follow-up angiography or a further treatment stage is needed. Have a question or an MRI or angiogram ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is a brain AVM the same as an aneurysm?"
+    },
+    {
+     "t": "p",
+     "x": "No. An AVM is an abnormal vascular connection between arteries and veins; an aneurysm is an abnormal dilation of an artery. Both may coexist."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does every unruptured AVM require surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Observation may be preferable, particularly when intervention carries substantial neurological risk. A specialist compares both short-term and lifetime considerations."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is a small AVM always safe to remove?"
+    },
+    {
+     "t": "p",
+     "x": "No. A small lesion near critical brain structures or with deep drainage may be difficult to treat safely."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can medicines eliminate an AVM?"
+    },
+    {
+     "t": "p",
+     "x": "No established medicine removes a brain AVM. Medication may help control seizures or other associated symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I need embolisation before surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Its role depends on vascular anatomy and whether the additional procedure is expected to improve the overall treatment balance."
+    },
+    {
+     "t": "h3",
+     "x": "6. How does radiosurgery differ from resection?"
+    },
+    {
+     "t": "p",
+     "x": "Radiosurgery aims for gradual closure without open resection, whereas successful microsurgery removes the lesion directly. Bleeding risk persists during radiosurgery's latency period."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can surgery stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "Seizure control may improve, but it is not guaranteed. A neurologist should oversee ongoing medication and any later adjustments."
+    },
+    {
+     "t": "h3",
+     "x": "8. How is complete AVM removal confirmed?"
+    },
+    {
+     "t": "p",
+     "x": "Catheter angiography can assess whether abnormal shunting remains."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can an AVM come back after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Residual lesions may persist and recurrence can occur, especially in younger patients. Follow the specialist's surveillance plan."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can a previously embolised AVM be removed?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Updated angiography guides selection."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long will I need to stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow several weeks or longer depending on the treatment pathway, recovery and rehabilitation. Medical clearance determines the safe departure date."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can coordinate review of imaging and clinical records, although final recommendations require assessment by the treating specialist."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain AVM surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain MRI, angiographic images, previous treatment records and current neurological history. We facilitate a specialist opinion, discussion of alternatives and a personalised treatment estimate for medically stable patients considering India."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical assessment. Suspected rupture or acute neurological symptoms require emergency local care. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brain AVM Surgery in India | Treatment and Recovery",
+  "H1": "Brain Arteriovenous Malformation (AVM) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/brain-avm-surgery-in-india/",
+  "Primary keyword": "Brain AVM surgery in India",
+  "Secondary keywords": "Brain arteriovenous malformation treatment in India; AVM microsurgery; brain AVM surgery cost in India; ruptured AVM surgery",
+  "Search intent": "Clinical information, treatment comparison and specialist opinion for international patients",
+  "Meta description": "Understand brain AVM surgery in India, treatment alternatives, clinical evidence, recovery, cost factors and specialist opinions for international patients.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Mayo Clinic. Brain AVM: diagnosis and treatment. 2026.",
+   "url": "https://www.mayoclinic.org/diseases-conditions/brain-avm/diagnosis-treatment/drc-20350265"
+  },
+  {
+   "n": 2,
+   "text": "Derdeyn et al. Management of Brain Arteriovenous Malformations: AHA/ASA Scientific Statement. Stroke, 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28642352/"
+  },
+  {
+   "n": 3,
+   "text": "Graffeo et al. Stereotactic Radiosurgery for Spetzler-Martin Grade I and II Arteriovenous Malformations: ISRS Practice Guideline. Neurosurgery, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32065836/"
+  },
+  {
+   "n": 4,
+   "text": "Society of NeuroInterventional Surgery. Endovascular treatment in multimodality management of brain AVMs. J Neurointerv Surg, 2022.",
+   "url": "https://jnis.bmj.com/content/14/11/1118"
+  },
+  {
+   "n": 5,
+   "text": "MARS study. Risk of Future Hemorrhage From Unruptured Brain Arteriovenous Malformations. JAMA Neurol, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41051760/"
+  },
+  {
+   "n": 6,
+   "text": "ARUBA investigators. Medical management with interventional therapy versus medical management alone: final follow-up. Lancet Neurol, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32562682/"
+  },
+  {
+   "n": 7,
+   "text": "MATCH registry study. Interventional Treatment vs Conservative Management of Unruptured Brain Arteriovenous Malformations. JAMA Netw Open, 2025.",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2841324"
+  },
+  {
+   "n": 8,
+   "text": "Long-term outcomes of brain arteriovenous malformations after microsurgery or transarterial embolization. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129562/"
+  },
+  {
+   "n": 9,
+   "text": "Manipal Hospitals. Neurosurgery and neurovascular services.",
+   "url": "https://www.manipalhospitals.com/specialities/neurosurgery/"
+  },
+  {
+   "n": 10,
+   "text": "Kokilaben Hospital. Centre for Neurosciences technology and angiography.",
+   "url": "https://www.kokilabenhospital.com/departments/centresofexcellence/technology/centrefor_neurosciences.html"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026. Air Travel: pre-flight medical considerations.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/air-travel.html"
+  }
+ ]
+}

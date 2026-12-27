@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Robot-Assisted SEEG",
+ "fact_pills": [
+  "Robot-assisted SEEG",
+  "Unclear seizure start",
+  "Record brain activity",
+  "Depth electrodes",
+  "Usually general",
+  "Often a few hours",
+  "Often about one week",
+  "After recording",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a robotic arm guiding an electrode towards the head"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a robotic guide arm and an electrode passing beside vessels",
+   "caption": "Surgical view: the robotic arm guides electrodes away from vessels."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with deep targets and many vessels",
+   "caption": "Before surgery: deep targets lie among many blood vessels."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with electrodes at the planned targets",
+   "caption": "After surgery: electrodes reach the targets and record activity."
+  },
+  "step-1": {
+   "alt": "Illustration of a robotic arm scanning the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a robotic arm at the planned entry point"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode being placed through the robotic guide"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient with electrodes connected for recording"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Safe routes planned from images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Robotic arm guides the opening."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Electrode placed through the guide."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Brain activity recorded."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Deep Brain Stimulation for Essential Tremor",
+ "fact_pills": [
+  "Disabling tremor",
+  "VIM thalamus",
+  "Electrodes + generator",
+  "One or two sides",
+  "Awake or general",
+  "Often several hours",
+  "Several days",
+  "Improves with setting",
+  "Allow several weeks",
+  "Brain + movement team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a person with hand tremor and a brain electrode joined to a chest generator"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode with contact rings in the VIM part of the thalamus",
+   "caption": "Surgical view: the electrode tip rests in the VIM thalamus."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with tremor signals in the movement circuit",
+   "caption": "Before surgery: tremor signals travel through the movement circuit."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with an electrode in the VIM thalamus",
+   "caption": "After surgery: stimulation helps to calm the tremor circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame beside a screen with brain images"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode placed deep in the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator being placed under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned on brain images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Electrode placed at the target."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

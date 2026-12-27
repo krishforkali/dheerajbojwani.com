@@ -1,0 +1,842 @@
+{
+ "source": "Neuro_020_Supramaximal_Resection_of_Gliomas_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 020",
+ "title": "Supramaximal Resection of Gliomas in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of supramaximal glioma resection",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diffuse gliomas may cause seizures, headaches, weakness or cognitive changes."
+    },
+    {
+     "t": "p",
+     "x": "Supramaximal resection, also called supratotal or supramarginal resection, describes an attempt to remove selected tissue extending beyond conventional MRI-defined tumour boundaries. It is a surgical strategy rather than a separate tumour diagnosis or a standard operation with an identical margin for every patient."
+    },
+    {
+     "t": "p",
+     "x": "The objective is to reduce infiltrative disease while preserving neurological function. We facilitate specialist opinions to clarify whether extended removal is reasonable for your particular glioma, or whether conventional resection or biopsy would be safer."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Supramaximal resection: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal indication",
+       "Selected diffuse gliomas with surgically accessible additional tissue"
+      ],
+      [
+       "Surgical objective",
+       "Reduce residual tumour burden within functional and vascular safety limits"
+      ],
+      [
+       "Approach",
+       "Individualised microsurgical craniotomy with functional mapping where appropriate"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or selected awake mapping protocol"
+      ],
+      [
+       "Operating time",
+       "Often several hours; mapping and intraoperative imaging may extend duration"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days; longer when neurological support is needed"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; cognitive and physical rehabilitation may take longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks; longer if rehabilitation or oncology treatment is planned"
+      ],
+      [
+       "Treating team",
+       "Neurosurgeon with glioma and mapping expertise, neuro-oncology and rehabilitation specialists"
+      ],
+      [
+       "Follow-up",
+       "Early postoperative MRI, integrated pathology and serial clinical assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative and require individual assessment."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding glioma infiltration and functional brain anatomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diffuse gliomas grow between existing brain cells and along white matter pathways. Unlike many well-demarcated lesions, their microscopic extent cannot be determined precisely from the apparent tumour outline."
+    },
+    {
+     "t": "h3",
+     "x": "Contrast enhancement and FLAIR abnormalities"
+    },
+    {
+     "t": "p",
+     "x": "In glioblastoma, gadolinium enhancement on MRI often identifies regions of blood-brain barrier disruption. Surrounding T2/FLAIR signal may contain infiltrating tumour, oedema or both. Neither signal identifies all malignant cells. In many IDH-mutant gliomas, the principal visible lesion is nonenhancing and assessed on T2/FLAIR images."
+    },
+    {
+     "t": "h3",
+     "x": "Functional boundaries"
+    },
+    {
+     "t": "p",
+     "x": "Brain networks supporting speech, movement, vision, memory, attention and social cognition can extend through apparently abnormal tissue. Slowly growing lesions may permit some functional reorganisation, but this cannot be assumed from tumour location or growth rate alone."
+    },
+    {
+     "t": "p",
+     "x": "Surgery therefore respects patient-specific functional and vascular boundaries rather than an arbitrary geometric margin. Removing more visible abnormality is not necessarily a better result if independence is lost."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for supramaximal resection",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Glioma type or clinical context",
+      "Potential role of extended surgery"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed IDH-wildtype glioblastoma",
+       "Selected accessible nonenhancing component beyond the enhancing core"
+      ],
+      [
+       "IDH-mutant grade 2 astrocytoma",
+       "Selected extension beyond the MRI abnormality within mapped functional limits"
+      ],
+      [
+       "IDH-mutant grade 3 astrocytoma",
+       "Individual assessment of infiltrative disease and planned oncology care"
+      ],
+      [
+       "Grade 2 or 3 oligodendroglioma",
+       "Possible extension in suitable anatomy; subgroup benefit remains uncertain"
+      ],
+      [
+       "IDH-mutant grade 4 astrocytoma",
+       "Individualised maximal safe strategy; do not extrapolate glioblastoma data uncritically"
+      ],
+      [
+       "Recurrent diffuse glioma",
+       "Reassess anatomy, prior treatment and functional reserve; extension is not routine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This guide primarily concerns adult diffuse gliomas. Circumscribed and paediatric tumours require different disease-specific decisions."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A reasonable candidate has a lesion accessible through a safe corridor and additional tissue that can potentially be removed without unacceptable injury. The surgeon assesses neurological function, age, general health, imaging, seizure history and the anticipated benefit of postoperative therapy."
+    },
+    {
+     "t": "p",
+     "x": "For newly diagnosed glioblastoma and IDH-mutant gliomas, international guidance supports extensive safe removal when feasible [1]. It does not make supramaximal removal obligatory for all cases. Bilateral infiltration, deep critical structures, involvement of indispensable tracts, major vessel encasement or poor medical fitness may restrict surgery. Language or cognitive difficulties may affect awake mapping suitability but do not automatically exclude other approaches."
+    },
+    {
+     "t": "p",
+     "x": "The patient's priorities matter: preserving the ability to communicate, read, work, walk or care for family may outweigh an uncertain incremental oncological benefit."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent local assessment"
+    },
+    {
+     "t": "p",
+     "x": "A prolonged seizure, sudden weakness, difficulty speaking, reduced consciousness or rapidly worsening headache with vomiting warrants emergency evaluation. Do not delay necessary treatment to arrange travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Conventional maximal safe resection",
+       "Additional removal beyond visible tumour would threaten function"
+      ],
+      [
+       "Intentional subtotal resection",
+       "Critical networks or vessels limit safe removal; decompression or tissue diagnosis remains worthwhile"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Deep, diffuse or medically unsuitable lesions where removal is not appropriate"
+      ],
+      [
+       "Radiotherapy and chemotherapy",
+       "According to integrated diagnosis, grade, fitness and previous therapy"
+      ],
+      [
+       "MRI surveillance",
+       "Selected lower-grade situations under specialist supervision, particularly after surgery"
+      ],
+      [
+       "IDH-targeted treatment",
+       "Selected grade 2 IDH-mutant gliomas where radiation and chemotherapy can be deferred [2]"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom management and quality of life at any stage"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For fit adults with newly diagnosed glioblastoma, radiotherapy with temozolomide is commonly part of the treatment pathway. IDH-mutant gliomas may require different chemotherapy regimens, including PCV (procarbazine, lomustine and vincristine), according to subtype. Surgical extension does not replace oncology treatment. The 2025 ASCO–SNO update includes conditional recommendations for vorasidenib in selected grade 2 disease [2]. Local access and regulatory status require confirmation."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced MRI and volumetric T2/FLAIR",
+       "Assess enhancing and nonenhancing components, swelling and residual disease after surgery"
+      ],
+      [
+       "Diffusion and susceptibility imaging",
+       "Identify ischaemia, blood products and relevant tissue characteristics"
+      ],
+      [
+       "Diffusion tractography",
+       "Estimate relationships to language, motor and other white matter pathways"
+      ],
+      [
+       "Functional MRI",
+       "Assist planning of task-related cortical networks; not a substitute for direct mapping"
+      ],
+      [
+       "Neuropsychological and language testing",
+       "Identify baseline strengths and deficits and select intraoperative tasks"
+      ],
+      [
+       "Neurological examination",
+       "Document strength, vision, sensation, coordination and functional independence"
+      ],
+      [
+       "Perfusion MRI or amino acid PET when indicated",
+       "Supplement assessment of tumour biology or uncertain recurrence"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess fitness, coagulation, medication and comorbidities"
+      ],
+      [
+       "Integrated neuropathology",
+       "IDH status, 1p/19q codeletion, grade and other relevant markers guide subsequent therapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous surgery and radiotherapy records are essential in recurrent cases. MGMT promoter methylation can inform alkylating chemotherapy decisions in glioblastoma. CDKN2A/B homozygous deletion may influence grading of IDH-mutant astrocytoma."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is supramaximal glioma resection performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Individualised operative planning"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon reviews imaging and functional assessments, defines likely limits and discusses possible alternative endpoints with you. The anaesthetic team determines whether awake testing is suitable."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Craniotomy and localisation"
+    },
+    {
+     "t": "p",
+     "x": "A tailored opening in the skull provides access to the tumour. Navigation and imaging assist orientation while the team protects important surrounding structures."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Functional mapping"
+    },
+    {
+     "t": "p",
+     "x": "Direct electrical stimulation and neurological monitoring help identify tissue and pathways important for movement, speech and other functions. In awake surgery you may perform rehearsed tasks. Asleep motor mapping may be used when appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Removal of the principal tumour"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon removes accessible tumour under magnification, sending tissue for pathological examination. Fluorescence or ultrasound may assist visualisation in suitable cases."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Assessment of possible additional removal"
+    },
+    {
+     "t": "p",
+     "x": "The team evaluates remaining abnormal tissue against mapped function, anatomy and blood supply. The operation stops if further removal becomes unsafe, regardless of the original target."
+    },
+    {
+     "t": "h3",
+     "x": "Step 6 – Closure and postoperative evaluation"
+    },
+    {
+     "t": "p",
+     "x": "After closure, neurological observation and early imaging help assess residual tumour and possible tissue injury. Formal pathology and molecular testing guide the subsequent multidisciplinary plan."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of resection and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Resection strategy",
+      "Meaning and limitations"
+     ],
+     "rows": [
+      [
+       "Complete enhancing tumour removal",
+       "No measurable enhancing tumour remains; microscopic disease persists"
+      ],
+      [
+       "RANO class 1 in enhancing glioblastoma",
+       "Complete enhancing removal with residual nonenhancing volume of 5 cm³ or less in the classification [3]"
+      ],
+      [
+       "Supratotal lower-grade glioma removal",
+       "Extends beyond the preoperative MRI lesion where function permits; definitions vary"
+      ],
+      [
+       "Function-guided resection",
+       "Uses real-time mapping to establish individual safe limits; may be subtotal or extensive"
+      ],
+      [
+       "Selected anatomical extension",
+       "Uses suitable anatomical boundaries while preserving critical pathways; not a fixed margin"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "RANO resect is a prognostic classification developed from imaging and clinical data, not an instruction to remove a specified amount of functioning brain. For nonenhancing lower-grade disease, volume assessment and terminology differ. A surgical report should describe the actual residual enhancing and nonenhancing volumes when relevant, rather than using the term complete removal without qualification."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Neuronavigation, tractography and functional MRI assist preoperative orientation. As tissue shifts during surgery, updated intraoperative ultrasound or MRI can improve localisation. Direct electrical stimulation remains important for testing functional boundaries; imaging predictions alone cannot establish that tissue is expendable."
+    },
+    {
+     "t": "p",
+     "x": "5-aminolevulinic acid (5-ALA) fluorescence can assist recognition of malignant tissue in selected gliomas. In the United States, Gleolan is authorised as a visualisation aid for gliomas suspected to be WHO grade III or IV on preoperative imaging [4]. Weak or absent fluorescence does not exclude infiltrative disease, particularly in lower-grade gliomas. Fluorescence is not a reason to disregard a positive functional mapping response. Product-specific Indian authorisation requires confirmation."
+    },
+    {
+     "t": "p",
+     "x": "Emerging approaches include quantitative fluorescence, optical tissue spectroscopy and machine-assisted segmentation of infiltrative regions. Their ability to distinguish tumour from functional brain and improve patient outcomes remains under investigation. A 2026 review highlights inconsistent definitions and the need for prospective evidence [5]."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multiregional and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Insular gliomas can involve major arteries, deep perforating vessels and language or motor pathways. The possibility of extended removal must be balanced against vascular injury and stroke. Tumours crossing the corpus callosum or infiltrating both hemispheres may be unsuitable for aggressive focal surgery."
+    },
+    {
+     "t": "p",
+     "x": "For recurrent gliomas, scar tissue, prior radiation and altered functional anatomy complicate interpretation and access. Repeat mapping may be important because earlier functional information may no longer apply."
+    },
+    {
+     "t": "p",
+     "x": "In recurrent glioblastoma, the RANO resect study found that extended nonenhancing removal was not associated with longer survival and was frequently associated with postoperative deficits [6]. The initial-surgery findings should not be applied automatically to reoperation."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcomes include residual tumour volume, progression-free survival (PFS), overall survival (OS), seizure control, neurological function and quality of life."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International research",
+      "Findings and clinical context"
+     ],
+     "rows": [
+      [
+       "RANO resect, 2023 [3]",
+       "Retrospective cohort of 1,008 newly diagnosed IDH-wildtype GBM patients; 744 received uniform chemoradiotherapy. Lower residual nonenhancing volume following complete enhancing removal correlated with survival."
+      ],
+      [
+       "Rossi et al., 2021 [7]",
+       "Among 319 IDH-mutant lower-grade gliomas, median follow-up 6.8 years; estimated PFS at 92 months was 94% after supratotal removal. Observational selection limits interpretation."
+      ],
+      [
+       "Pichardo-Rojas et al., May 2026 [8]",
+       "Pooled 17 studies, 2,606 GBM patients. Reported OS estimates were 24.6 months for RANO class 1 and 18 months for class 2. These are group-level associations, not randomised treatment effects."
+      ],
+      [
+       "Basaran et al., 2026 [9]",
+       "Reconstructed survival data for 876 grade 2–3 IDH-mutant gliomas; estimated 16-year OS in grade 2 was 96.3% versus 66.8% for supratotal versus total removal. Oligodendroglioma subgroup benefit was less certain."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients eligible for extensive removal often have more favourable tumour anatomy and functional status. Differences in postoperative treatment, study definitions and follow-up complicate comparisons. Long-horizon survival estimates reconstructed from published curves depend on limited underlying data. Group-level survival differences do not establish an individual benefit. Permanent deficits can affect quality of life and ability to receive cancer treatment."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of supramaximal glioma resection",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised preparation, careful functional assessment and postoperative monitoring help teams manage the risks of operating near critical brain networks. Temporary fatigue, headaches, word-finding difficulties or changes in strength can occur; recovery depends on the tissue affected and the patient's baseline function."
+    },
+    {
+     "t": "p",
+     "x": "Extended removal may increase exposure to essential pathways and vessels. Potential complications include bleeding, infection, seizures, swelling, stroke, cerebrospinal fluid leakage, blood clots and anaesthetic problems. Speech, movement, vision, memory or other cognitive abilities may be permanently affected. Severe complications can cause major disability or death."
+    },
+    {
+     "t": "p",
+     "x": "Mapping reduces uncertainty but cannot eliminate all risks, including vascular injury or delayed neurological deterioration. The surgeon should explain the specific functions at risk, acceptable stopping points and alternatives. If a deficit occurs, prompt evaluation and rehabilitation are important."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observations, pain and seizure management, early MRI when appropriate"
+      ],
+      [
+       "First week",
+       "Mobilisation, wound assessment, initial therapy and discharge planning"
+      ],
+      [
+       "Weeks 2–4",
+       "Review pathology, assess fatigue and cognitive changes, arrange oncology care"
+      ],
+      [
+       "Weeks 4–8 and beyond",
+       "Individualised rehabilitation, graded activity and indicated cancer treatment"
+      ],
+      [
+       "Longer-term",
+       "Serial MRI, seizure review, functional and psychological support"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Speech therapy may address naming, comprehension or communication difficulties. Occupational therapy can help with planning tasks, memory aids and return to work. Physiotherapy supports mobility and balance. Driving requires medical advice and compliance with local seizure-related restrictions. Do not independently change steroid or antiseizure medication. Early postoperative MRI should be interpreted with attention to surgical changes and diffusion abnormalities."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech loss, prolonged seizures, increasing drowsiness, severe headache with vomiting, chest pain or breathlessness require emergency evaluation. Fever, wound leakage or worsening redness need prompt clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for supramaximal glioma resection?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist expertise and individualised planning"
+    },
+    {
+     "t": "p",
+     "x": "Patients considering extended glioma removal may seek an additional opinion from a neurosurgical oncology team experienced in functional preservation. Indian tertiary centres may offer integrated assessment of tumour biology, resectability and subsequent treatment rather than an isolated surgical package. Review the proposed endpoint and the reasons for it before selecting a team."
+    },
+    {
+     "t": "h3",
+     "x": "Mapping and imaging facilities"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian services describe awake functional mapping and intraoperative imaging for glioblastoma [10]. Availability of a particular MRI platform, trained neuropsychology personnel or fluorescence product varies. Confirm equipment, staffing and mapping in your preferred language."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary oncology and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "Access to neuropathology, molecular diagnostics, radiation planning, medical oncology and rehabilitation within a coordinated pathway can be valuable when further treatment must follow surgery promptly. Rehabilitation assessment can identify language or executive difficulties affecting employment."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "India may offer comparatively affordable care for some international patients. Evaluate the complete expenditure, including specialised mapping, pathology, rehabilitation and oncology, rather than assuming a low surgical quotation represents the best option. Timely elective access may be helpful, but urgent neurological problems require immediate local assessment."
+    },
+    {
+     "t": "h3",
+     "x": "Quality and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Review current accreditation through official directories [11], and assess procedure-specific capabilities independently. For patients planning to complete radiotherapy at home, obtain a coordinated handover rather than delaying treatment for travel. Confirm that your local oncology team can accept the pathology material and imaging obtained abroad."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of supramaximal glioma resection in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cost depends on tumour location, previous operations, operating time, anaesthesia, functional mapping, intraoperative imaging, critical care and molecular pathology. Awake language testing and longer rehabilitation may require additional resources."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential quotation inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgeon, anaesthesia and theatre fees",
+       "Specialised mapping or monitoring fees"
+      ],
+      [
+       "Specified inpatient stay and routine medication",
+       "Extended intensive care, unexpected complications"
+      ],
+      [
+       "Standard tissue examination",
+       "Advanced molecular panels or external pathology review"
+      ],
+      [
+       "Routine postoperative imaging",
+       "Additional intraoperative imaging or fluorescence products"
+      ],
+      [
+       "Initial rehabilitation assessment",
+       "Extended therapy, radiotherapy and systemic treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised estimate specifying the intended surgical approach, planned technologies and exclusions. Budget separately for attendant travel, accommodation and follow-up. We assist with comparing written estimates; actual costs can change following clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about experience with diffuse glioma resection in comparable locations, awake and asleep mapping, residual volume measurement and functional outcome assessment. A credible team should explain when it would deliberately leave tumour behind and how it responds to unexpected deficits. Confirm neuroanaesthesia, emergency imaging, critical care, neuropathology and rehabilitation capabilities."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your supramaximal resection journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, provide original MRI DICOM files, radiology reports, seizure and medication history, pathology and previous treatment details. Seek medical assessment of travel safety and avoid rigid return bookings."
+    },
+    {
+     "t": "p",
+     "x": "In India, the team confirms the plan following examination, imaging and anaesthetic assessment. Before discharge, request the operative report, postoperative MRI, pathology, medication schedule and rehabilitation recommendations. Confirm a timetable for oncology review and obtain individual fitness-to-fly clearance. Agree on a local clinician for follow-up and urgent issues after returning home."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning supramaximal glioma resection in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering surgery beyond visible glioma boundaries means weighing tumour control against speech, movement or cognitive abilities, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your MRI images, molecular reports and prior operative records for specialist second opinions on expected extent of resection, alternative strategies and functional mapping, clarifying differing recommendations so you decide on clinical merit rather than advanced-sounding terminology. We provide personalised written estimates covering anticipated hospitalisation, potential rehabilitation and stay planning for you and your attendant."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation, airport transfers, appropriate accommodation, appointments, interpretation, hospital admission and discharge. For awake mapping, we enquire about language-specific testing and communication support, while a dedicated contact facilitates team communication and recommended rehabilitation so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise postoperative appointments and transfer complete medical records to your local clinicians. All clinical decisions and travel clearance always rest with your treating doctors. Once home, we keep you connected with your specialists when further guidance helps. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about supramaximal glioma resection",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does supramaximal mean removing healthy brain?"
+    },
+    {
+     "t": "p",
+     "x": "It involves selected tissue beyond the conventional MRI tumour border, which may contain infiltrating cells but can also support function. Safety limits determine whether removal is justified."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it the same as gross total resection?"
+    },
+    {
+     "t": "p",
+     "x": "No. Gross total generally refers to removal of the defined visible lesion. Extended removal goes beyond that conventional boundary."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can this operation cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No. Infiltrating cells can remain despite extensive surgery. Further oncology treatment and surveillance are usually required."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can all lower-grade gliomas be removed this way?"
+    },
+    {
+     "t": "p",
+     "x": "No. Location, molecular subtype, functional pathways and patient preferences determine suitability. Some require intentional residual disease."
+    },
+    {
+     "t": "h3",
+     "x": "5. Must I remain awake during surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Awake testing is helpful for selected functions; asleep monitoring may suit other cases."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does a clear MRI mean there are no tumour cells?"
+    },
+    {
+     "t": "p",
+     "x": "No. MRI cannot detect all microscopic infiltration. Continued surveillance is essential."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can extra resection improve seizure control?"
+    },
+    {
+     "t": "p",
+     "x": "It may help selected patients, but seizure outcomes depend on tumour biology and epileptic networks. Medication changes need specialist supervision."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is a second operation always suitable for this technique?"
+    },
+    {
+     "t": "p",
+     "x": "No. Prior therapy changes anatomy and risk; the benefit of extending removal in recurrent glioblastoma remains unproven."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I still need radiotherapy or chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. The integrated diagnosis, residual tumour, clinical risk and prior treatment determine the plan."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if mapping identifies an important pathway?"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon may stop and leave residual tumour to preserve function. This is an appropriate safety decision."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can my local doctor manage follow-up?"
+    },
+    {
+     "t": "p",
+     "x": "Often, with coordinated pathology, imaging, oncology plans and clear postoperative instructions. Confirm arrangements before travelling."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive an opinion before booking flights?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Share original MRI images and clinical records. Final suitability requires specialist assessment and may change during surgery."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for supramaximal glioma resection in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI images, medical history and available molecular pathology with us. We facilitate specialist evaluation of possible surgical limits, alternatives, recovery expectations and personalised estimates."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Supramaximal Glioma Resection in India – Surgery & Recovery",
+  "H1": "Supramaximal Resection of Gliomas in India for International Patients",
+  "URL slug": "/neurosurgery/supramaximal-glioma-resection-in-india/",
+  "Primary keyword": "Supramaximal resection of gliomas in India",
+  "Secondary keywords": "Supratotal glioma resection; supramarginal glioblastoma surgery; functional brain mapping; glioma surgery in India",
+  "Search intent": "Clinical information, second opinion, treatment planning and personalised estimate",
+  "Meta description": "Explore supramaximal glioma resection in India, patient selection, functional mapping, clinical evidence, risks, recovery and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANS–EANO guidelines on extent of resection in gliomas, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 2,
+   "text": "ASCO–SNO diffuse glioma therapy rapid guideline update, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40300117/"
+  },
+  {
+   "n": 3,
+   "text": "RANO resect group. Prognostic validation of glioblastoma resection classification, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35961053/"
+  },
+  {
+   "n": 4,
+   "text": "US FDA orphan drug approved indication: Gleolan.",
+   "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=387312"
+  },
+  {
+   "n": 5,
+   "text": "Supramaximal resection in glioblastoma: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41976404/"
+  },
+  {
+   "n": 6,
+   "text": "RANO resect group. Re-resection for recurrent glioblastoma, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37253096/"
+  },
+  {
+   "n": 7,
+   "text": "Rossi et al. Supratotal resection and lower-grade glioma outcomes, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33049063/"
+  },
+  {
+   "n": 8,
+   "text": "Pichardo-Rojas et al. RANO-resect validation meta-science study, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42153725/"
+  },
+  {
+   "n": 9,
+   "text": "Basaran et al. Supratotal resection in IDH-mutant gliomas: individual patient data meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43018314/"
+  },
+  {
+   "n": 10,
+   "text": "Apollo Hospitals. Glioblastoma treatment and functional mapping services.",
+   "url": "https://www.apollohospitals.com/cancer-centres/cancer/neurological-cancer/glioblastoma"
+  },
+  {
+   "n": 11,
+   "text": "NABH healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  }
+ ]
+}

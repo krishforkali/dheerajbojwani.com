@@ -1,0 +1,847 @@
+{
+ "source": "Neuro_038_Endoscopic_Transorbital_Skull_Base_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 038",
+ "title": "Endoscopic Transorbital Skull Base Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of endoscopic transorbital skull base surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Eye protrusion, double vision, declining visual acuity or facial numbness may indicate a lesion involving the orbit and adjacent skull base."
+    },
+    {
+     "t": "p",
+     "x": "Endoscopic transorbital skull base surgery uses a limited surgical corridor through the eye socket, commonly through an upper eyelid crease. It allows specialists to reach selected lesions near the lateral anterior and middle cranial fossae. The eye itself is not removed during the standard approach. The operation may aim to obtain tissue, decompress important structures or remove safely accessible tumour. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions to compare transorbital access with open surgery, endonasal surgery and non-operative options."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Endoscopic transorbital surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Anatomical region",
+       "Orbit-adjacent anterior and middle skull base; selected deeper lesions"
+      ],
+      [
+       "Surgical approach",
+       "Usually superior eyelid crease with endoscopic visualisation"
+      ],
+      [
+       "Main objective",
+       "Tissue diagnosis, decompression or maximum safe tumour removal"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with pathology and reconstruction"
+      ],
+      [
+       "Hospitalisation",
+       "Several days may be needed; longer for complex procedures"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; visual and neurological recovery can take longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for assessment, treatment and review; individual clearance required"
+      ],
+      [
+       "Treating team",
+       "Skull base neurosurgeon with orbital surgical and other specialist support"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative estimates, not universal timelines. A small incision does not make this a minor operation."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding orbital and skull base anatomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The orbit contains the eye, muscles, vessels, nerves and supporting fat. Its roof borders the frontal lobe and its lateral wall the temporal region. The sphenoid bone forms part of these boundaries."
+    },
+    {
+     "t": "p",
+     "x": "The optic canal carries the optic nerve and ophthalmic artery. The superior orbital fissure transmits nerves responsible for eye movement and sensation. Behind the orbit, the cavernous sinus contains the internal carotid artery and is closely related to several cranial nerves. Meckel's cave houses the trigeminal ganglion, which participates in facial sensation."
+    },
+    {
+     "t": "p",
+     "x": "A spheno-orbital meningioma may infiltrate bone, producing thickening and narrowing of the orbital space. Proptosis, the forward displacement of the eye, may arise from both tumour and abnormal bone. Optic nerve compression can threaten vision. A transorbital corridor offers direct access to certain lateral structures, but orbital pressure, narrow working angles and vascular relationships can restrict safe surgery. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated through a transorbital approach",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Spheno-orbital meningioma",
+       "Relieve orbital crowding, decompress the optic pathway and remove accessible tumour"
+      ],
+      [
+       "Selected lateral sphenoid wing meningioma",
+       "Remove tumour where a favourable lateral corridor exists"
+      ],
+      [
+       "Selected middle cranial fossa meningioma",
+       "Obtain safe access to a circumscribed lesion"
+      ],
+      [
+       "Selected trigeminal schwannoma",
+       "Treat accessible tumour near Meckel's cave while protecting nerve function"
+      ],
+      [
+       "Selected orbital apex lesion",
+       "Establish diagnosis or decompress structures when anatomically appropriate"
+      ],
+      [
+       "Selected petroclival or petrous apex lesion",
+       "Access a limited component in highly specialised circumstances"
+      ],
+      [
+       "Selected skull base cyst or other focal lesion",
+       "Obtain tissue or address symptomatic compression"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Optic nerve sheath meningiomas, infiltrative malignancies and vascular abnormalities may require different treatment pathways. [2,3,4]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selection depends on tumour growth direction, bone involvement, relationships to nerves and arteries, and whether important structures can be protected through the orbital corridor."
+    },
+    {
+     "t": "p",
+     "x": "For a symptomatic spheno-orbital meningioma, reducing eye protrusion and preventing further visual decline may be more meaningful than attempting radical removal. Extensive intracranial spread, major arterial encasement, marked swelling, complex reconstruction or a need for wide vascular control may favour a transcranial route. Previous orbital operations, scarring and pre-existing visual impairment also affect suitability."
+    },
+    {
+     "t": "p",
+     "x": "Observation is reasonable for some incidental or stable presumed benign lesions. The patient's remaining vision, overall health and preferences must inform the decision. [2,5]"
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent local care"
+    },
+    {
+     "t": "p",
+     "x": "Sudden visual loss, rapidly worsening eye pain with swelling, new weakness, a seizure with incomplete recovery or reduced consciousness requires urgent local emergency assessment. Do not delay necessary treatment to arrange international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Observation with serial MRI",
+       "Small, stable or minimally symptomatic lesions where surveillance is safe"
+      ],
+      [
+       "Conventional transcranial surgery",
+       "Extensive tumour, substantial intracranial extension or need for wider vascular access"
+      ],
+      [
+       "Supraorbital keyhole craniotomy",
+       "Selected lesions better approached above the orbit"
+      ],
+      [
+       "Endoscopic endonasal surgery",
+       "Suitable central or medial skull base lesions"
+      ],
+      [
+       "Combined or staged approaches",
+       "Tumours crossing multiple anatomical compartments"
+      ],
+      [
+       "Stereotactic radiosurgery or fractionated radiotherapy",
+       "Selected residual, recurrent or primary tumours, according to pathology and optic pathway dose limits"
+      ],
+      [
+       "Disease-specific systemic treatment",
+       "Selected malignancies or other lesions for which medicines are appropriate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Radiotherapy can control growth in appropriately selected meningiomas but cannot immediately remove thickened bone causing orbital crowding. Surgery may relieve compression without eliminating the need for subsequent radiation or observation. Planning should account for the entire lesion. [5]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain and orbital MRI",
+       "Defines soft tissue extent, optic nerve relationships and intracranial spread"
+      ],
+      [
+       "Thin-section CT with bone windows",
+       "Shows sphenoid thickening, optic canal narrowing and orbital wall anatomy"
+      ],
+      [
+       "Visual acuity and colour vision testing",
+       "Establishes baseline optic nerve function"
+      ],
+      [
+       "Formal visual field assessment",
+       "Detects and documents field loss"
+      ],
+      [
+       "Optical coherence tomography (OCT)",
+       "Assesses retinal nerve fibre and ganglion cell layers"
+      ],
+      [
+       "Eye movement and orbital examination",
+       "Documents diplopia, proptosis, eyelid position and corneal protection"
+      ],
+      [
+       "CT or MR angiography when indicated",
+       "Evaluates major vessels and tumour encasement"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Identifies medical issues affecting surgical safety"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Comparison with previous scans helps assess growth. Baseline photographs, with consent, can document orbital symmetry. Record visual measurements separately for each eye."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is endoscopic transorbital skull base surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Individualised surgical planning"
+    },
+    {
+     "t": "p",
+     "x": "The multidisciplinary team selects the route using imaging, visual assessments and the intended treatment objective. General anaesthesia is used and the eye is protected throughout the procedure."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Orbital access"
+    },
+    {
+     "t": "p",
+     "x": "A carefully planned incision, often within the upper eyelid crease, provides access to the bony orbital boundary. The surgical team protects orbital tissues and uses a suitable limited bone opening to reach the target."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Endoscopic visualisation and treatment"
+    },
+    {
+     "t": "p",
+     "x": "Under endoscopic visualisation, abnormal bone or accessible tumour may be removed, tissue sampled and compressed structures released. Tumour adherent to critical nerves or vessels may be left."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Reconstruction and closure"
+    },
+    {
+     "t": "p",
+     "x": "Dural repair and orbital reconstruction may be needed, depending on the defect. The eyelid incision is closed."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Postoperative monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Visual function, pupil responses, eye movements, neurological status and wound healing are assessed. Imaging and pathology guide decisions on residual disease and further treatment. An alternative or wider approach may be necessary if safe access cannot be achieved."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of transorbital approaches and reconstruction options",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Principal considerations"
+     ],
+     "rows": [
+      [
+       "Superior eyelid transorbital approach",
+       "Common lateral route towards the sphenoid wing and middle cranial fossa"
+      ],
+      [
+       "Extended lateral orbital approach",
+       "Additional bone access may improve working space in selected cases"
+      ],
+      [
+       "Endoscopic multiportal surgery",
+       "Transorbital and endonasal or transcranial corridors may complement each other"
+      ],
+      [
+       "Interdural or intradural surgery",
+       "Depends on tumour location relative to the dura and critical nerves"
+      ],
+      [
+       "Orbital wall reconstruction",
+       "Selected defects require restoration of support or separation of compartments"
+      ],
+      [
+       "Dural reconstruction",
+       "Required where a defect threatens CSF containment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A superior eyelid transorbital approach differs from an eyebrow supraorbital craniotomy: the former uses the orbital corridor, while the latter approaches from above the bony orbital rim. Terms can overlap in published studies, so patients should ask which route and extent of bone removal are actually planned. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-definition endoscopes and angled lenses improve visualisation. Image-guided navigation helps orientation where tumour distorts bony landmarks; it cannot replace anatomical judgement."
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative neurophysiological monitoring may support selected operations near cranial nerves, although monitoring methods and reliability differ by nerve. Computer-assisted planning and three-dimensional anatomical models can assist discussion of surgical angles and reconstruction requirements."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 reporting guideline promotes consistent documentation of selection, imaging, techniques, outcomes and retreatment, rather than recommending universal transorbital access. An October 2026 review emphasises the need for better comparative evidence and reconstructive refinement. Robotic assistance and novel visualisation systems should not be assumed to improve outcomes or to be routinely available in India. [2,6]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multiportal and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Spheno-orbital tumours can extend into the cavernous sinus, orbital apex, temporal fossa and adjacent skull base. A single narrow corridor may not safely address all components. A combined or staged approach can provide complementary access, but increases planning and reconstruction requirements."
+    },
+    {
+     "t": "p",
+     "x": "Residual disease near the carotid artery, optic nerve or cavernous sinus may be deliberately left to protect function. Pathology grade, growth rate, symptoms and proximity to radiation-sensitive structures determine whether surveillance, further surgery or radiotherapy is appropriate. [5]"
+    },
+    {
+     "t": "p",
+     "x": "Revision planning considers prior surgery, reconstruction, radiation and altered orbital anatomy. It should address a defined clinical problem. Threatened vision may require urgent local care."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Meaningful outcomes include preservation of sight, improvement in proptosis, relief of double vision, neurological function, extent of tumour removal and durable tumour control. These endpoints should not be combined into a single success percentage."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2025 systematic review [7]",
+       "Nine studies, 216 spheno-orbital meningioma patients; median follow-up 20 months. Pooled total removal was 46%. Long-term comparison with open surgery remains limited."
+      ],
+      [
+       "2025 multicentre cohort [8]",
+       "Among 52 selected spheno-orbital meningioma cases, complete removal occurred in 28.8%; proptosis resolved in 50 patients. Sixteen required combined or staged access. Retrospective selection limits inference."
+      ],
+      [
+       "May 2026 meta-analysis [9]",
+       "Eleven observational studies, 269 patients with mixed pathologies; mean follow-up 27.6 months. Pooled visual improvement was 47%, with substantial between-study variation."
+      ],
+      [
+       "2026 comparative meta-analysis [10]",
+       "Transorbital access showed better proptosis improvement, comparable visual outcomes and less frequent complete removal than standard transcranial approaches. Non-randomised comparisons limit causal conclusions."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Oncological equivalence remains unproven. [2] Proptosis relief does not establish tumour control. Longstanding optic nerve damage may limit recovery despite decompression. Imaging and ophthalmic surveillance remain essential."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of endoscopic transorbital skull base surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised imaging assessment, careful route selection, eye protection and close postoperative observation are central to safe transorbital surgery. Temporary eyelid swelling, bruising, altered forehead or cheek sensation and double vision can occur during recovery. Eye movement and visual assessments help identify changes that need further evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include persistent eyelid droop, eye movement impairment, orbital bleeding, corneal injury, optic nerve damage with permanent visual loss, cerebrospinal fluid leakage and infection. Intracranial bleeding, stroke, seizures, cranial nerve injury, anaesthesia-related complications and death are also possible. Reconstruction may require additional treatment if orbital support or fluid containment is inadequate. [9]"
+    },
+    {
+     "t": "p",
+     "x": "Risk varies according to tumour location, prior treatment, vascular involvement and the surgical team's experience. A restricted corridor can make management of unexpected bleeding difficult. Sudden vision deterioration or severe increasing eye pressure after surgery requires immediate assessment; prompt treatment may be necessary to protect sight."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Monitor vision, pupils, eye movements, neurological status and wound"
+      ],
+      [
+       "First 1–2 weeks",
+       "Manage swelling, protect the eye and attend early review"
+      ],
+      [
+       "Weeks 2–6",
+       "Gradually resume light activities if cleared; assess visual and functional recovery"
+      ],
+      [
+       "Following months",
+       "Review imaging, pathology, residual tumour and rehabilitation needs"
+      ],
+      [
+       "Long term",
+       "Continue ophthalmic and tumour surveillance; arrange radiation if indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients may need lubricating eye treatment, temporary visual aids or specialist assessment for persistent diplopia. Driving depends on vision, visual fields, neurological function, local regulations and medical clearance. Follow the surgical team's individual instructions regarding activity, wound care and pressure-related precautions. Avoid strenuous lifting and activities risking eye injury until cleared."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "Sudden blurred or lost vision, severe eye pain, rapidly increasing swelling, new weakness, seizure, confusion, severe headache or breathlessness warrants emergency assessment. Clear fluid leakage, fever, worsening redness or wound discharge needs prompt medical review. Do not wait for a planned flight or remote consultation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for endoscopic transorbital skull base surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "International patients may benefit from evaluation by teams combining skull base neurosurgery, ophthalmology, oculoplastic surgery, neuroradiology and, where appropriate, ENT and radiation oncology. This combination matters because successful treatment may require both orbital decompression and intracranial tumour management."
+    },
+    {
+     "t": "h3",
+     "x": "Access to evolving surgical expertise"
+    },
+    {
+     "t": "p",
+     "x": "Indian hospital publications describe endoscopic transorbital training and selected skull base applications. [11] This demonstrates professional interest in the approach, not universal access or proof of centre-specific outcomes. Confirm that the proposed surgeon regularly performs the actual procedure required and can offer alternative routes when necessary."
+    },
+    {
+     "t": "h3",
+     "x": "Imaging and reconstructive resources"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary facilities can provide advanced MRI and CT, visual field testing, surgical navigation, neuroanaesthesia and critical care. Patients should verify that orbital and dural reconstruction, urgent ophthalmic review and management of postoperative neurological complications are available within the treating facility."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may be financially attractive for some international patients, but an apparently inexpensive operation is not necessarily the appropriate one. Obtain comparable written quotations covering pathology, specialist assessments, possible additional surgery and planned radiation. Consider attendant accommodation and an extended stay if vision requires monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "Continuity of multidisciplinary care"
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the treating team can coordinate neuro-oncology, radiation planning and neuro-ophthalmic follow-up with clinicians in your home country. Confirm current accreditation and actual procedure-specific resources rather than relying on a hospital's overall reputation. Access to a second opinion may be valuable when the extent of proposed surgery differs. Patients with urgent deterioration should be assessed locally rather than wait for a scheduled overseas operation."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of endoscopic transorbital skull base surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on tumour pathology, extent of bone removal, operative complexity, single or combined access, reconstruction materials, monitoring, pathology tests, hospital stay and associated medical needs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgeon, orbital specialist and anaesthesia fees",
+       "Additional specialist consultations"
+      ],
+      [
+       "Operating theatre and specified equipment",
+       "Extra reconstruction materials or a second approach"
+      ],
+      [
+       "Routine inpatient care and medicines",
+       "Prolonged critical care or complication management"
+      ],
+      [
+       "Standard pathology and postoperative imaging",
+       "Specialised molecular testing and later scans"
+      ],
+      [
+       "Initial rehabilitation assessment",
+       "Extended rehabilitation and postoperative radiotherapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate specifying the proposed approach and what happens if wider exposure or staged surgery is necessary. We assist with personalised quotations; final costs depend on the treatment actually required."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about experience with this tumour and corridor, criteria for leaving residual disease or changing approaches, and management of urgent orbital bleeding or visual deterioration."
+    },
+    {
+     "t": "p",
+     "x": "Verify access to neuro-ophthalmology, reconstructive expertise, dedicated neuroanaesthesia, intensive care, neuropathology and radiation oncology. Ask how visual and tumour outcomes are measured, how long follow-up continues and whether alternatives were considered. Accreditation and advanced equipment alone cannot establish proficiency in this technique."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI and CT images in DICOM format, radiology reports, visual field results, prior pathology, operation notes and medication details. Describe symptom changes, especially any recent visual decline. Obtain advice about travel safety and discuss the likelihood of further treatment before making arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment in India"
+    },
+    {
+     "t": "p",
+     "x": "After clinical assessment, confirm the diagnosis, approach and objectives. Arrange an attendant and accessible accommodation if needed. Keep return reservations flexible."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Request the discharge summary, operative and reconstruction details, imaging, pathology and written visual follow-up plan. Obtain individual fitness-to-fly clearance, including assessment of intracranial air when relevant. Recent surgery and long flights increase clot risk. [12] Arrange a local clinician for postoperative concerns and future tumour surveillance."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning transorbital skull base surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering surgery near the eye and skull base brings understandable anxiety about vision, appearance, independence and tumour control, yet you should not have to navigate these choices alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia, supporting clear, informed decisions."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your scans, visual assessments and past records with us for specialist review. We help you compare transorbital, transcranial and endonasal approaches, as well as observation or radiotherapy, across centres with dedicated orbital and neurosurgical expertise. We also provide personalised written quotations detailing anticipated hospital care, reconstruction and potential further treatment so you can plan your stay with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we handle your practical arrangements so your family can focus on healing. We assist with medical visa documentation for you and your attendant, airport transfers, comfortable accommodation, appointments, language interpretation where needed, admission and discharge coordination, and clinician-recommended rehabilitation or practical support if visual impairment affects your independence."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, a dedicated contact bridges communication with your treating team, organises review appointments and medical records, and coordinates the clinicians' fitness-to-travel assessment and follow-up imaging and eye examination schedule, while clinical decisions always remain with qualified specialists. Afterwards, we keep you connected with your Indian and local doctors. Have a question or visual scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about endoscopic transorbital skull base surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is the eye removed during transorbital surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No, not in the standard approach. The eye and orbital structures are protected while the surgeon accesses the skull base through the orbital corridor."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is the eyelid approach the same as eyebrow keyhole surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. The routes enter through different anatomical spaces, although terminology and extended approaches may overlap."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can all spheno-orbital meningiomas be removed this way?"
+    },
+    {
+     "t": "p",
+     "x": "No. Extensive or vascularly involved tumours may require a different or combined operation."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will my protruding eye return to normal?"
+    },
+    {
+     "t": "p",
+     "x": "Proptosis may improve after decompression, but the degree of improvement depends on bone involvement, residual tumour and orbital tissues."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will lost vision recover?"
+    },
+    {
+     "t": "p",
+     "x": "Recovery depends on the cause and duration of optic nerve injury. Permanent damage may not reverse."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can the surgery leave visible scarring?"
+    },
+    {
+     "t": "p",
+     "x": "An eyelid crease incision may conceal much of the scar, but healing and eyelid position vary."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I need radiotherapy afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on tumour type, grade, residual disease and subsequent growth. Radiation near the optic pathway needs careful planning."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can double vision occur after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. It may improve during recovery, but persistent symptoms require specialist evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is transorbital surgery safer than open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. The safer route depends on anatomy, pathology, reconstruction and the team's experience."
+    },
+    {
+     "t": "h3",
+     "x": "10. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after the treating team confirms fitness for air travel, considering vision, neurological recovery and postoperative complications."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I obtain a specialist opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original imaging and ophthalmic results support preliminary assessment; final recommendations require clinical evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "12. Will I need long-term scans after complete removal?"
+    },
+    {
+     "t": "p",
+     "x": "Usually yes. Surveillance depends on tumour pathology, extent of resection and the treating team's recommendations."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for endoscopic transorbital skull base surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain and orbital imaging, visual assessments and relevant treatment history with us. We facilitate a specialist opinion, suitable hospital options and an individualised estimate to help you evaluate treatment alternatives and travel requirements."
+    },
+    {
+     "t": "p",
+     "x": "This information is educational and does not replace individual medical consultation. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Endoscopic Transorbital Skull Base Surgery in India – Guide",
+  "H1": "Endoscopic Transorbital Skull Base Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/endoscopic-transorbital-skull-base-surgery-in-india/",
+  "Primary keyword": "Endoscopic transorbital skull base surgery in India",
+  "Secondary keywords": "Transorbital endoscopic surgery; upper eyelid skull base surgery; spheno-orbital meningioma surgery; transorbital surgery cost in India",
+  "Search intent": "Compare suitability, alternatives, outcomes, recovery and treatment planning",
+  "Meta description": "Understand endoscopic transorbital skull base surgery in India, indications, vision preservation, outcomes, costs and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANS Frontiers Committee and Skull Base Section. Through the orbit and beyond: current state and future perspectives, 2023.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2772529423009578"
+  },
+  {
+   "n": 2,
+   "text": "Endoscopic Transorbital Approach to Skull Base Lesions: Implications, Limitations, and Future Perspectives. Cancers, October 2026.",
+   "url": "https://doi.org/10.3390/cancers18213443"
+  },
+  {
+   "n": 3,
+   "text": "Carnevale et al. Endoscopic lateral transorbital approach for select sphenoid wing and middle fossa meningiomas, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37747338/"
+  },
+  {
+   "n": 4,
+   "text": "Transorbital transcavernous approaches for petroclival lesions. J Neurosurg, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39504547/"
+  },
+  {
+   "n": 5,
+   "text": "Goldbrunner et al. EANO guideline on meningioma management, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34181733/"
+  },
+  {
+   "n": 6,
+   "text": "Endoscopic transorbital research reporting guideline and systematic review, August 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43043497/"
+  },
+  {
+   "n": 7,
+   "text": "Endoscopic transorbital management of spheno-orbital meningiomas: systematic review and meta-analysis, 2025.",
+   "url": "https://doi.org/10.1016/j.neuchi.2025.101659"
+  },
+  {
+   "n": 8,
+   "text": "Dallan et al. Multicentre retrospective study of 52 spheno-orbital meningiomas, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41081961/"
+  },
+  {
+   "n": 9,
+   "text": "Safety profile and surgical outcomes of the endoscopic transorbital approach: systematic review and meta-analysis, May 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13167805/"
+  },
+  {
+   "n": 10,
+   "text": "Porto et al. Spheno-orbital meningiomas: meta-analysis comparing transorbital and transcranial approaches, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42205747/"
+  },
+  {
+   "n": 11,
+   "text": "Yashoda Hospitals. Skull Base Endoscopy Summit: transorbital approach training, 2025.",
+   "url": "https://www.yashodahospitals.com/news/yashoda-hospitals-skull-base-endoscopy/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book. Medical tourism and travel-associated risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

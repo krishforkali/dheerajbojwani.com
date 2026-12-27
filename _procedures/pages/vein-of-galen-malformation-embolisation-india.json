@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Vein of Galen Embolisation",
+ "fact_pills": [
+  "VGAM embolisation",
+  "Birth vessel problem",
+  "Through an artery",
+  "Usually general",
+  "Variable",
+  "Days to weeks",
+  "One or more",
+  "Depends on baseline",
+  "Individualised",
+  "Child vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an infant's head with a treated vein of Galen malformation"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a microcatheter sealing the connection to the vein pouch",
+   "caption": "Treatment view: coils and glue seal the abnormal connection."
+  },
+  "before": {
+   "alt": "Illustrated side view of an infant's head with a ballooned vein and large arteries",
+   "caption": "Before treatment: fast blood flow balloons the deep vein."
+  },
+  "after": {
+   "alt": "Illustrated side view of an infant's head with sealed arteries and a smaller vein",
+   "caption": "After treatment: feeding vessels are sealed and flow is calmer."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route in an infant"
+  },
+  "step-2": {
+   "alt": "Illustration of a microcatheter near the vein pouch"
+  },
+  "step-3": {
+   "alt": "Illustration of blocking material at the vein pouch"
+  },
+  "step-4": {
+   "alt": "Illustration of the vessels after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Treatment goal agreed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter reaches the connection."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Connection sealed from inside."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Blood flow checked again."
+  }
+ ]
+}

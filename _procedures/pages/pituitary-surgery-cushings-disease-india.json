@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Pituitary Surgery for Cushing’s Disease",
+ "fact_pills": [
+  "Excess cortisol",
+  "Remove ACTH tumour",
+  "Through the nose",
+  "General",
+  "Often a few hours",
+  "Several days",
+  "Gradual activity",
+  "Often months+",
+  "Several weeks",
+  "Pituitary team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an enlarged circle showing a tiny tumour in the pituitary gland"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a small pale tumour being separated from the normal pituitary gland",
+   "caption": "Surgical view: a small tumour separated from the normal gland."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a small tumour inside the pituitary gland",
+   "caption": "Before surgery: a small tumour inside the pituitary gland."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the site of the removed tumour and the intact pituitary gland",
+   "caption": "After surgery: tumour site cleared with the gland kept."
+  },
+  "step-1": {
+   "alt": "Illustration of an instrument passed through the nose towards the pituitary gland"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening in front of the pituitary seen through the sphenoid sinus"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments lifting a small tumour from the pituitary gland"
+  },
+  "step-4": {
+   "alt": "Illustration of a small graft closing the opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Pituitary reached through the nose."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small opening made in front of the gland."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Small tumour selectively removed."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Small opening reconstructed."
+  }
+ ]
+}

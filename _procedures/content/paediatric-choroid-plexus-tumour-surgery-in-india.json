@@ -1,0 +1,798 @@
+{
+ "source": "Neuro_124_Paediatric_Choroid_Plexus_Tumour_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 124",
+ "title": "Paediatric Choroid Plexus Tumour Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of paediatric choroid plexus tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An infant with rapidly increasing head circumference, persistent vomiting, irritability or feeding difficulties may have raised pressure within the skull. Older children may describe headaches, double vision or difficulty walking. Choroid plexus tumours are uncommon brain tumours that can present with these symptoms because they develop within the fluid-filled spaces of the brain and may disrupt cerebrospinal fluid (CSF) circulation."
+    },
+    {
+     "t": "p",
+     "x": "The operation aims to remove as much tumour as safely possible, relieve pressure and establish an accurate diagnosis. These tumours may have an extensive blood supply, making surgery especially challenging in babies with a small circulating blood volume. Treatment differs substantially between low-grade papilloma and malignant carcinoma. Some children need surgery alone, whereas others require additional cancer treatment."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions for international families so that diagnosis, urgency, surgical feasibility and subsequent oncology care can be considered together before travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Choroid plexus tumour surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Tumour types",
+       "Papilloma, atypical papilloma and carcinoma"
+      ],
+      [
+       "Typical age",
+       "Infancy and early childhood; older children can also be affected"
+      ],
+      [
+       "Common location",
+       "Lateral ventricles; third or fourth ventricles less commonly in children"
+      ],
+      [
+       "Surgical objective",
+       "Maximum safe resection, pressure relief and tissue diagnosis"
+      ],
+      [
+       "Approach",
+       "Location-specific microsurgery; selected endoscopic techniques"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia with specialist paediatric monitoring"
+      ],
+      [
+       "Operating time",
+       "Often several hours; depends on size, vascularity and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Several days or longer; intensive care may be necessary"
+      ],
+      [
+       "Recovery",
+       "Weeks to months depending on neurological status and additional therapy"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks for initial surgery and review; longer for oncology treatment"
+      ],
+      [
+       "Treating team",
+       "Paediatric neurosurgery, neuro-oncology, neuropathology, anaesthesia and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates are indicative; clinical needs may substantially alter the timeline."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the choroid plexus and tumour biology",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The choroid plexus is specialised vascular tissue within the ventricles that produces much of the CSF. This fluid circulates around the brain and spinal cord. Tumours arising from its epithelial cells may increase fluid production, obstruct normal flow or impair absorption. More than one mechanism can contribute to hydrocephalus."
+    },
+    {
+     "t": "p",
+     "x": "In young children, the lateral ventricles are frequent sites of disease. Tumour expansion may compress adjacent brain tissue and distort normal anatomy."
+    },
+    {
+     "t": "p",
+     "x": "The WHO classification recognises three main entities. Tissue examination establishes grade, while molecular findings may refine diagnosis and prognosis [1,2]. Malignant tumours can spread through CSF pathways to other regions of the brain or spinal canal. Choroid plexus tumours are distinct from ordinary choroid plexus cysts sometimes detected on prenatal ultrasound."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with choroid plexus tumour surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tumour or clinical condition",
+      "Principal treatment objective"
+     ],
+     "rows": [
+      [
+       "Choroid plexus papilloma (CPP), CNS WHO grade 1",
+       "Complete safe removal where feasible; surveillance afterwards"
+      ],
+      [
+       "Atypical choroid plexus papilloma (aCPP), grade 2",
+       "Safe removal and risk-adapted assessment of recurrence or residual disease"
+      ],
+      [
+       "Choroid plexus carcinoma (CPC), grade 3",
+       "Maximum safe removal within a multidisciplinary cancer plan"
+      ],
+      [
+       "Tumour-associated hydrocephalus",
+       "Relieve pressure by treating tumour and, if necessary, diverting CSF"
+      ],
+      [
+       "Recurrent or progressive tumour",
+       "Assess repeat resection and additional oncological treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A small residual grade 1 lesion and residual carcinoma have different implications. Pathology review may change the original diagnosis, particularly when only limited tissue was sampled [2,3]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Surgery is generally considered when a suspected choroid plexus tumour causes hydrocephalus, neurological impairment or progressive mass effect, or when tissue diagnosis and tumour control are needed. The team assesses whether the tumour can be separated from critical structures, its vascularity, the child's age, body weight and neurological condition."
+    },
+    {
+     "t": "p",
+     "x": "A very large vascular tumour in an infant may require initial stabilisation, a planned limited procedure or consideration of preoperative treatment rather than immediate radical removal. Disseminated carcinoma does not necessarily preclude surgery, but treatment goals must reflect the complete disease burden."
+    },
+    {
+     "t": "p",
+     "x": "Rapidly worsening drowsiness, repeated vomiting with neurological deterioration, new seizures or a tense bulging fontanelle with illness require urgent local assessment. Do not postpone emergency treatment while seeking an overseas opinion."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "MRI surveillance",
+       "Selected stable residual low-grade tumours after specialist assessment"
+      ],
+      [
+       "Temporary ventricular drainage",
+       "Acute hydrocephalus needing stabilisation before definitive treatment"
+      ],
+      [
+       "Chemotherapy before further surgery",
+       "Selected vascular or incompletely resected carcinomas after tissue diagnosis"
+      ],
+      [
+       "Postoperative chemotherapy",
+       "Generally part of treatment for carcinoma; selected higher-risk atypical papillomas"
+      ],
+      [
+       "Radiotherapy",
+       "Selected malignant or high-risk disease; age, spread and genetic findings influence decisions"
+      ],
+      [
+       "Supportive and rehabilitation care",
+       "Throughout treatment, including nutritional and developmental support"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "CSF diversion and supportive medicines may relieve symptoms but do not eradicate a tumour. For a resectable papilloma, complete safe removal often avoids the need for chemotherapy or radiotherapy. For carcinoma, the oncology team generally considers systemic treatment even when no residual tumour is visible. Radiation exposure in infants and children with a heritable TP53 variant warrants particular consideration [3,4]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and developmental assessment",
+       "Records baseline movement, vision, feeding and age-appropriate skills"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines location, vascular appearance, extension and ventricular obstruction"
+      ],
+      [
+       "Spinal MRI",
+       "Assesses possible CSF dissemination, particularly in suspected carcinoma"
+      ],
+      [
+       "CT when clinically indicated",
+       "Rapid assessment of acute hydrocephalus, haemorrhage or calcification"
+      ],
+      [
+       "Vascular imaging or angiography",
+       "Selected highly vascular tumours when results may alter surgical planning"
+      ],
+      [
+       "Blood count, coagulation and crossmatch",
+       "Prepares for potentially substantial blood loss and transfusion"
+      ],
+      [
+       "Neuropathology and immunohistochemistry",
+       "Differentiates tumour types and histological mimics"
+      ],
+      [
+       "Molecular testing and genetic counselling",
+       "Refines diagnosis and assesses TP53-related inherited predisposition"
+      ],
+      [
+       "CSF cytology when safe and indicated",
+       "Evaluates dissemination within the oncology staging plan"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Lumbar puncture may be unsafe when intracranial pressure is elevated. Its timing and necessity must be determined by the treating team. Imaging alone does not reliably determine tumour grade. Genetic testing of tumour tissue and constitutional testing for an inherited variant are different investigations."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is choroid plexus tumour surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team plans the safest route to the affected ventricle and prepares for possible transfusion. General anaesthesia is administered with monitoring appropriate to the child's size and medical condition. If intracranial pressure is unstable, urgent CSF drainage may precede definitive tumour treatment."
+    },
+    {
+     "t": "p",
+     "x": "Through a carefully planned cranial opening, the surgeon accesses the tumour using microsurgical or selected endoscopic assistance. The surgeon manages blood supply and removes accessible tumour while protecting surrounding brain and functional pathways. In unusually complex cases, further removal may be deferred if continued surgery would impose unacceptable physiological or neurological risk."
+    },
+    {
+     "t": "p",
+     "x": "Samples are sent for specialist pathology. Following surgery, the child is monitored for bleeding, swelling, fluid disturbances and neurological changes. Early postoperative MRI, when clinically appropriate, documents residual disease and provides a baseline. Subsequent treatment decisions incorporate the final pathology, staging and the child's recovery."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Surgical technique",
+      "Role and limitation"
+     ],
+     "rows": [
+      [
+       "Microsurgical ventricular tumour resection",
+       "Established approach allowing direct visualisation and control of bleeding"
+      ],
+      [
+       "Endoscope-assisted microsurgery",
+       "May improve viewing of obscured regions; depends on anatomy and expertise"
+      ],
+      [
+       "Purely endoscopic removal",
+       "Selected tumours; suitability limited by size, vascularity and access"
+      ],
+      [
+       "Planned subtotal resection",
+       "May preserve critical structures or allow physiological stabilisation"
+      ],
+      [
+       "Second-look surgery",
+       "Selected residual disease after recovery or chemotherapy response"
+      ],
+      [
+       "External ventricular drain or VP shunt",
+       "Temporary or longer-term CSF diversion when indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A 2025 retrospective study from two specialised centres assessed purely endoscopic techniques"
+    },
+    {
+     "t": "p",
+     "x": "[5]. Such experience does not establish that endoscopy is safer than open microsurgery for every tumour. The ability to manage bleeding and achieve safe removal is more important than incision size."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Neuronavigation, tractography and intraoperative ultrasound may assist localisation of distorted ventricular anatomy. Surgical microscopy and endoscopic optics can complement one another."
+    },
+    {
+     "t": "p",
+     "x": "Preoperative embolisation may reduce tumour vascularity in carefully selected cases, but feeding vessels can also supply normal brain. The intervention carries risks including stroke, bleeding and vessel injury, and may not be feasible in very small children. Evidence is mainly observational [6]. Chemotherapy before a planned second operation is another strategy for selected malignant tumours."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review emphasises the diagnostic value of DNA methylation profiling and copy-number analysis, particularly in difficult atypical lesions [2]. Molecular subgroups may help refine risk, but do not independently dictate a universally accepted treatment regimen. A separate 2026 review discusses developing therapies and radiation-sparing strategies in infantile CNS tumours"
+    },
+    {
+     "t": "p",
+     "x": "[4]. Investigational molecular treatments should not be presented as proven substitutes for surgery or standard oncology care. Availability and regulatory status of specific devices, drugs and tests must be checked individually."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, residual and recurrent tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Large carcinomas can infiltrate adjacent tissue and may not have a safe separation plane. An infant may also tolerate blood loss poorly. In such circumstances, planned staged treatment can be preferable to pursuing complete resection during one operation."
+    },
+    {
+     "t": "p",
+     "x": "Following initial surgery, chemotherapy may shrink selected malignant tumours and allow a safer reassessment of residual disease. A second operation is considered in relation to the expected benefit, remaining tumour location and the child's neurological and haematological recovery."
+    },
+    {
+     "t": "p",
+     "x": "Recurrent papilloma can sometimes be managed with repeat resection. Recurrence of an atypical papilloma or carcinoma requires renewed pathology review, neuraxis staging when appropriate and multidisciplinary planning. Persistent hydrocephalus may require separate treatment even when the tumour has been removed. Long-term imaging should not be discontinued merely because an early postoperative scan is reassuring [3,7]."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcomes must be described separately by tumour grade and endpoint. The international CPT-SIOP-2000 registry enrolled 158 patients across 23 countries. Its final report in 2022 found the following estimated outcomes [3]:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Histological group (registry patients)",
+      "5-year overall survival / event-free survival"
+     ],
+     "rows": [
+      [
+       "CPP (55)",
+       "100% / 92%"
+      ],
+      [
+       "aCPP (49)",
+       "96% / 76%"
+      ],
+      [
+       "CPC (54)",
+       "65% / 41%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These figures describe combined management, not surgery alone. The study's median observation period was 7.3 years; molecular testing was incomplete. Extent of resection did not remain an independent prognostic factor in the registry analysis, illustrating the importance of tumour biology and selection."
+    },
+    {
+     "t": "p",
+     "x": "Among 35 randomised CPC patients, five-year progression-free survival was 62% with carboplatin, etoposide and vincristine versus 27% with cyclophosphamide, etoposide and vincristine. This was a small chemotherapy comparison, not a surgical trial [3]."
+    },
+    {
+     "t": "p",
+     "x": "A 2022 long-term series of 59 children reported that all 38 patients with low-grade tumours treated during 1980–2020 were alive at their latest follow-up (range six months to 39 years); some needed repeat surgery [7]. Historical changes in treatment and single-centre selection limit extrapolation. Survival does not necessarily mean normal development or freedom from further treatment."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of choroid plexus tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised preparation, paediatric anaesthesia and close postoperative observation help the team manage risks. Temporary fatigue, discomfort, nausea and reduced activity may accompany recovery. Children with pre-existing hydrocephalus may need continued monitoring or additional CSF diversion."
+    },
+    {
+     "t": "p",
+     "x": "The vascular nature of these tumours creates a particular risk of substantial blood loss, transfusion and disturbances of clotting, especially in infants. Other potential complications include infection, bleeding within the skull, brain swelling, seizures, CSF leakage, stroke or injury to nearby neurological structures. Depending on location, weakness, visual-field changes or difficulties with movement, learning and communication can occur. Some effects may be permanent, and severe complications can be life-threatening or fatal."
+    },
+    {
+     "t": "p",
+     "x": "The team should explain the expected benefit of removal in relation to these risks, including the possibility of stopping before complete removal. Additional oncology therapy has its own short-and long-term risks, which require separate discussion."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical clinical priorities"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Neurological monitoring, haemodynamic stability and CSF assessment"
+      ],
+      [
+       "Before discharge",
+       "Feeding, mobility, wound care, pain control and caregiver education"
+      ],
+      [
+       "Following weeks",
+       "Review imaging and pathology; initiate rehabilitation or oncology treatment when appropriate"
+      ],
+      [
+       "Months and beyond",
+       "Surveillance MRI, development, vision, learning and treatment-related late effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery depends on the child's age, baseline function, extent of surgery and further treatment. Physiotherapy, occupational therapy, speech or feeding support and neuropsychological assessment may be needed. Infants require longitudinal assessment because difficulties can become apparent as developmental demands increase."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local care for increasing drowsiness, repeated vomiting, a new seizure, worsening weakness, fever with wound changes, fluid leakage or breathing difficulty. A shunt, if implanted, requires separate education about malfunction and infection. Air travel should be considered only after the treating team confirms stability, including assessment of residual intracranial air, CSF circulation and any ongoing treatment needs."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for paediatric choroid plexus tumour surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India has specialist tertiary centres where paediatric neurosurgery can be coordinated with paediatric anaesthesia, intensive care, neuropathology and cancer treatment. For a rare vascular ventricular tumour, the relevant consideration is whether these services can work together around the individual child, rather than whether a hospital offers general brain tumour surgery."
+    },
+    {
+     "t": "p",
+     "x": "Published Indian experience includes a series of choroid plexus tumours from the Sree Chitra Tirunal Institute for Medical Sciences and Technology [8] and a 2024 report from the same institution examining multimodal monitoring during major transfusion in children undergoing carcinoma removal [9]. These reports document clinical experience, not present-day appointment availability or comparative superiority."
+    },
+    {
+     "t": "p",
+     "x": "Multidisciplinary review can help determine whether staged surgery is suitable. Ask whether advanced molecular testing is performed locally or referred to a specialist laboratory, and how long results may take. Confirm access to paediatric blood products, intensive care and rehabilitation before travel."
+    },
+    {
+     "t": "p",
+     "x": "Costs may differ internationally, but affordability alone does not establish quality. For carcinoma, continuity of chemotherapy and potential radiotherapy may be more important than the cost of the operation itself. A child with rapidly rising intracranial pressure should receive local emergency care before international travel is considered."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of paediatric choroid plexus tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the child's weight and condition, tumour size and location, vascularity, proposed operation, intensive care needs and the complexity of pathology. A staged operation or separate hydrocephalus procedure can materially change the estimate."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What families should clarify"
+     ],
+     "rows": [
+      [
+       "Preoperative assessment",
+       "Consultations, anaesthesia, MRI and necessary vascular studies"
+      ],
+      [
+       "Operation and admission",
+       "Surgical and anaesthetic fees, theatre, medicines and agreed room category"
+      ],
+      [
+       "Blood products and intensive care",
+       "Whether transfusion and additional intensive care are included or billed separately"
+      ],
+      [
+       "Pathology and genetics",
+       "Histology, immunostaining, molecular assays and inherited-risk testing"
+      ],
+      [
+       "Additional treatment",
+       "Shunt, second operation, chemotherapy, radiotherapy and rehabilitation"
+      ],
+      [
+       "Non-medical expenditure",
+       "Travel, attendant accommodation, meals and local transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate with exclusions and the policy for extended admission. The cost of subsequent oncology treatment should be considered separately rather than assumed to be included in a surgical package."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a paediatric neurosurgeon with experience of vascular intraventricular tumours and a team equipped to manage major blood loss in young children. Ask how the proposed approach protects nearby neurological structures and whether a planned incomplete resection may be appropriate."
+    },
+    {
+     "t": "p",
+     "x": "The hospital should have reliable paediatric intensive care, blood bank support, neuroimaging, neuropathology and access to paediatric oncology. Confirm the availability of genetic counselling and specialist molecular diagnostics, including referral arrangements if necessary. Accreditation is a useful quality consideration but not a substitute for procedure-specific expertise. Review the plan for persistent hydrocephalus and emergency readmission."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Family planning priorities"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send imaging, symptoms, age, weight, prior surgery and available pathology"
+      ],
+      [
+       "Specialist review",
+       "Clarify urgency, proposed procedure, alternatives and likely oncology needs"
+      ],
+      [
+       "Arrival and assessment",
+       "Confirm diagnosis, anaesthetic fitness, transfusion and intensive care planning"
+      ],
+      [
+       "Admission and recovery",
+       "Coordinate surgery, postoperative imaging, pathology and developmental assessment"
+      ],
+      [
+       "Before departure",
+       "Obtain treatment summary, genetic results if available and written follow-up plan"
+      ],
+      [
+       "After return",
+       "Arrange local oncology, neurosurgical surveillance and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Carry original MRI files in DICOM format rather than screenshots alone. Bring pathology reports and arrange transfer of tissue blocks or slides with appropriate permissions when requested. Avoid rigid return bookings until travel fitness is confirmed. If chemotherapy will continue at home, agree on the regimen, monitoring and emergency contacts with the receiving team before departure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing a rare childhood brain tumour requires urgent, clear guidance, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your child's scans, clinical history and available pathology for specialist review and second opinions on the surgical route, hydrocephalus management, potential staged surgery and additional cancer treatment. We compare suitable centres and obtain personalised written estimates clarifying investigations, blood products, intensive care, genetic testing, rehabilitation and separate estimates if prolonged oncology care is anticipated."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we handle medical visa documentation, airport transfers, appointments, practical accommodation and interpretation, coordinating admission, recovery, review visits and discharge through a dedicated contact so your family can focus on your child."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we gather imaging, operative summaries, pathology reports and your proposed surveillance or oncology schedule, keeping you connected with Indian and local clinicians once home. Treating doctors make all medical decisions and determine travel fitness. Have scans or questions ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about choroid plexus tumour surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is every choroid plexus tumour cancerous?"
+    },
+    {
+     "t": "p",
+     "x": "No. Papilloma is grade 1, atypical papilloma grade 2 and carcinoma grade 3. Pathology determines the type."
+    },
+    {
+     "t": "h3",
+     "x": "2. Why is surgery challenging in infants?"
+    },
+    {
+     "t": "p",
+     "x": "The tumour can be highly vascular, and even relatively small absolute blood losses may be significant in babies."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can hydrocephalus resolve after tumour removal?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Persistent fluid circulation problems may require temporary drainage or permanent shunting."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is complete removal always possible?"
+    },
+    {
+     "t": "p",
+     "x": "No. Bleeding risk, infiltration or attachment to vital structures may make staged or subtotal removal safer."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can an endoscope remove the entire tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Selected tumours may be suitable. Large or highly vascular lesions may require microsurgical access."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does papilloma require chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not after complete removal. Residual, progressive or disseminated disease requires individual assessment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will carcinoma require additional treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Generally yes. Paediatric oncology determines chemotherapy and whether radiotherapy is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "8. Why might my child need TP53 testing?"
+    },
+    {
+     "t": "p",
+     "x": "Carcinoma can be associated with heritable TP53-related cancer predisposition, even without family history [10]."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is embolisation required before surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is a selected option with its own vascular risks and technical limitations."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can a low-grade tumour recur?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recurrence is possible, particularly with residual or atypical disease. Surveillance is important."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can we obtain an opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate review of imaging and available reports, subject to further assessment by the treating team."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can my child return home?"
+    },
+    {
+     "t": "p",
+     "x": "After the treating team confirms neurological stability, safe CSF circulation, recovery and continuity of care."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for choroid plexus tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your child's age, weight, symptoms, MRI images and available pathology or treatment records through dheerajbojwani.com. We facilitate a specialist opinion and personalised treatment estimate. Seek urgent local care for neurological deterioration."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified paediatric neurosurgical, oncology and genetic review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Paediatric Choroid Plexus Tumour Surgery in India",
+  "H1": "Paediatric Choroid Plexus Tumour Surgery in India for International Patients",
+  "URL slug": "/paediatric-choroid-plexus-tumour-surgery-in-india/",
+  "Primary keyword": "Paediatric choroid plexus tumour surgery in India",
+  "Secondary keywords": "Choroid plexus papilloma surgery India; childhood choroid plexus carcinoma treatment; ventricular tumour surgery cost India",
+  "Search intent": "Clinical education, second opinion, surgical cost and treatment planning",
+  "Meta description": "Explore paediatric choroid plexus tumour surgery in India, tumour types, hydrocephalus, safety, recovery and personalised treatment planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Louis et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. 2021.",
+   "url": "https://doi.org/10.1093/neuonc/noab106"
+  },
+  {
+   "n": 2,
+   "text": "Thomas et al. Diagnostic Challenges in Choroid Plexus Tumours. 2026.",
+   "url": "https://doi.org/10.1111/nan.70095"
+  },
+  {
+   "n": 3,
+   "text": "Wolff et al. Final results of the Choroid Plexus Tumor study CPT-SIOP-2000. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34997889/"
+  },
+  {
+   "n": 4,
+   "text": "Report from the National Pediatric Cancer Foundation: infantile glioma and other non-embryonal central nervous system tumors. 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42666540/"
+  },
+  {
+   "n": 5,
+   "text": "Sufianov et al. Purely neuroendoscopic management of choroid plexus tumors in children. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40117660/"
+  },
+  {
+   "n": 6,
+   "text": "Preoperative embolisation of choroid plexus tumours in children: part I. 2013.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23011447/"
+  },
+  {
+   "n": 7,
+   "text": "Lundar et al. Choroid Plexus Tumors in Children: Long-Term Follow-Up of Consecutive Single-Institutional Series of 59 Patients. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34823041/"
+  },
+  {
+   "n": 8,
+   "text": "Choroid plexus tumors: an institutional series of 25 patients. 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20644273/"
+  },
+  {
+   "n": 9,
+   "text": "Surendran et al. Role of Multimodal Monitoring in the Management of Massive Blood Transfusion in Pediatric Patients Undergoing Excision of Choroid Plexus Carcinoma. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39041987/"
+  },
+  {
+   "n": 10,
+   "text": "Frebourg et al. Guidelines for the Li–Fraumeni and heritable TP53-related cancer syndromes. 2020.",
+   "url": "https://www.nature.com/articles/s41431-020-0638-4"
+  }
+ ]
+}

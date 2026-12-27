@@ -1,0 +1,871 @@
+{
+ "source": "Neuro_007_Recurrent_Brain_Tumour_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 007",
+ "title": "Recurrent Brain Tumour Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of recurrent brain tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A new MRI abnormality after brain tumour treatment may follow a period of good health or coincide with renewed seizures, headaches, weakness, speech or memory difficulties. Not every new abnormality represents tumour regrowth."
+    },
+    {
+     "t": "p",
+     "x": "Recurrent brain tumour surgery, also called salvage surgery or re-resection, involves removing accessible disease after previous treatment. Its purpose may be to relieve pressure, preserve neurological function, clarify the diagnosis or contribute to further tumour control. Previously treated tissue changes the balance between benefit and harm."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate a specialist review of your earlier treatment and current imaging to help establish whether another operation is appropriate before you consider travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Repeat brain tumour surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Primary objective",
+       "Diagnosis, decompression and selected tumour control"
+      ],
+      [
+       "Common indication",
+       "Accessible symptomatic or progressive tumour after earlier treatment"
+      ],
+      [
+       "Approach",
+       "Tailored repeat craniotomy; biopsy or other approaches in selected cases"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; awake mapping where clinically suitable"
+      ],
+      [
+       "Operating time",
+       "Often several hours, depending on scar tissue and tumour location"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days; longer for complex neurological recovery"
+      ],
+      [
+       "Postoperative imaging",
+       "Early MRI or CT as indicated by tumour type and clinical status"
+      ],
+      [
+       "Functional recovery",
+       "Several weeks to months; influenced by pre-existing deficits"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks or longer, especially if rehabilitation or oncology treatment is needed"
+      ],
+      [
+       "Treating specialists",
+       "Neurosurgeon, neuro-oncologist, radiation oncologist, neuropathologist and rehabilitation team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning considerations, not promises of recovery or fitness to travel."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding recurrence and treatment-related brain changes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tumours may grow again within the earlier surgical cavity, along its margins or elsewhere in the brain. Diffuse gliomas infiltrate surrounding tissue beyond the visible lesion; even an apparently complete resection cannot eliminate every tumour cell. Meningiomas may recur in the dura or adjacent skull, whereas metastases can recur locally or develop at distant intracranial sites."
+    },
+    {
+     "t": "h3",
+     "x": "True progression versus pseudoprogression"
+    },
+    {
+     "t": "p",
+     "x": "Radiation and chemotherapy can alter the blood-brain barrier, creating enhancement on MRI that resembles active tumour. Pseudoprogression is particularly important in the first twelve weeks after glioblastoma chemoradiotherapy. For clinically stable patients, the RANO 2.0 research criteria require confirmation during this interval through follow-up imaging or convincing pathological evidence. These criteria inform assessment but do not substitute for individual clinical judgement."
+    },
+    {
+     "t": "p",
+     "x": "[2]"
+    },
+    {
+     "t": "h3",
+     "x": "Radiation necrosis and mixed lesions"
+    },
+    {
+     "t": "p",
+     "x": "Delayed radiation injury can produce swelling, neurological impairment and an enlarging lesion months or years after treatment. Tissue may contain both viable tumour and treatment-related damage. A multidisciplinary review is therefore essential before recommending further radiation or surgery."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with repeat brain tumour surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Recurrent IDH-wildtype glioblastoma",
+       "Reduce accessible enhancing tumour and relieve mass effect"
+      ],
+      [
+       "Recurrent IDH-mutant astrocytoma",
+       "Remove safely accessible progression and assess possible grade change"
+      ],
+      [
+       "Recurrent oligodendroglioma",
+       "Obtain tissue or reduce symptomatic disease in selected patients"
+      ],
+      [
+       "Recurrent meningioma",
+       "Relieve compression of brain, cranial nerves or other critical structures"
+      ],
+      [
+       "Previously irradiated brain metastasis",
+       "Distinguish viable malignancy from radiation injury and decompress"
+      ],
+      [
+       "Recurrent circumscribed or ependymal tumour",
+       "Consider local control according to subtype and anatomical accessibility"
+      ],
+      [
+       "Symptomatic treatment-related necrosis",
+       "Remove selected refractory lesions causing significant mass effect"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Paediatric recurrences require dedicated paediatric neuro-oncology assessment. Not all recurrent lesions benefit from surgery. [1,3,4]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for repeat surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Suitable candidates have a defined target, achievable objective and sufficient functional reserve. Focal compression causing progressive weakness differs from widespread infiltrative disease without a safely removable component."
+    },
+    {
+     "t": "p",
+     "x": "Specialists consider independence, neurological function, tumour biology, prior treatment response, recurrence interval and further treatment options. Frailty, other illnesses and preferences matter more than age alone."
+    },
+    {
+     "t": "p",
+     "x": "In glioblastoma, substantial residual disease expected after re-resection may reduce the oncological rationale for surgery. However, a limited operation may still be considered for symptom relief or diagnosis. The 2026 EANS–EANO guideline gives a lower-strength recommendation for repeat glioblastoma resection than for initial resection, reflecting less certain evidence. [1,5]"
+    },
+    {
+     "t": "h3",
+     "x": "When urgent local care is necessary"
+    },
+    {
+     "t": "p",
+     "x": "A prolonged seizure, rapidly declining consciousness, sudden weakness or severe headache with repeated vomiting requires emergency assessment locally. Do not postpone urgent treatment while arranging an international consultation."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to re-resection",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Close MRI surveillance",
+       "Uncertain progression in a stable patient, or selected slow-growing lesions"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Tissue confirmation needed without a realistic benefit from wider removal"
+      ],
+      [
+       "Systemic therapy",
+       "Selected recurrent gliomas or metastases, guided by diagnosis and prior treatment"
+      ],
+      [
+       "Focal re-irradiation",
+       "Selected local recurrence after reviewing cumulative radiation exposure"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Selected small recurrent meningiomas or metastases, subject to prior dose and anatomy"
+      ],
+      [
+       "Symptom-directed medication",
+       "Management of oedema, seizures or treatment-related symptoms under medical supervision"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom control, independence, psychological support and family priorities at any stage"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Repeated radiation can damage previously treated brain tissue. Oncology teams must examine the original radiation plan rather than simply repeating the earlier regimen. In recurrent glioblastoma, options may include lomustine, selected temozolomide rechallenge or bevacizumab depending on previous therapy, clinical circumstances and local authorisation. Bevacizumab can complicate wound healing, so timing around surgery needs particular coordination."
+    },
+    {
+     "t": "p",
+     "x": "Meningiomas and metastases require distinct treatment pathways. [3,4,8]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation or record",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Serial contrast-enhanced MRI",
+       "Compares growth pattern with postoperative and post-radiation baseline scans"
+      ],
+      [
+       "Perfusion and diffusion MRI",
+       "Provides additional clues about vascularity and tissue characteristics"
+      ],
+      [
+       "Amino acid PET, if available",
+       "May help characterise suspicious lesions; does not invariably settle diagnosis"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Assists planning near language, movement and other important pathways"
+      ],
+      [
+       "Previous tissue slides and reports",
+       "Allows review of diagnosis, grade and molecular classification"
+      ],
+      [
+       "Prior radiation plans and systemic treatment records",
+       "Identifies dose overlap, treatment response and potential toxicity"
+      ],
+      [
+       "Neurological and cognitive assessment",
+       "Documents existing limitations and establishes a baseline for recovery"
+      ],
+      [
+       "Blood tests and anaesthetic evaluation",
+       "Assesses blood counts, coagulation, organ function and overall fitness"
+      ],
+      [
+       "Systemic cancer staging where relevant",
+       "Determines extracranial disease status and potential benefit of local brain treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pathologists may compare new and original tissue. IDH status and MGMT promoter methylation inform glioma care; metastatic testing follows the primary cancer. Fresh tissue is not always necessary for molecular testing. [1,2,4]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is recurrent brain tumour surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Reassessment and operative planning"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews previous surgical corridors, existing deficits and updated imaging. Consent addresses the intended extent of removal, functional risks and circumstances in which the surgeon may leave residual disease."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and access"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon chooses an approach based on the current lesion and prior wound condition. An existing craniotomy may be reopened when suitable; a different approach may better protect critical structures. Awake mapping may be considered for selected lesions near language pathways."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Identification and removal of accessible disease"
+    },
+    {
+     "t": "p",
+     "x": "Navigation, microscopy and mapping help distinguish the target from surrounding structures. Prior operations and radiation can alter tissue planes. Removal proceeds within safe neurological limits, particularly around important vessels or functional pathways."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Tissue assessment and reconstruction"
+    },
+    {
+     "t": "p",
+     "x": "Samples are sent for pathological assessment. The team closes the operative site, with additional dural or scalp reconstruction when necessary to protect healing tissue."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Postoperative observation"
+    },
+    {
+     "t": "p",
+     "x": "Neurological checks, pain management, seizure assessment and clinically appropriate imaging guide early care. Final pathology guides tumour board discussion. [1]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of repeat brain tumour surgery and techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Surgical option",
+      "Clinical purpose and limitations"
+     ],
+     "rows": [
+      [
+       "Maximal safe re-resection",
+       "Remove as much accessible tumour as possible without unacceptable neurological harm"
+      ],
+      [
+       "Planned subtotal resection",
+       "Relieve pressure while preserving function near essential pathways or vessels"
+      ],
+      [
+       "Stereotactic or open biopsy",
+       "Clarify diagnosis where broader removal is not justified; sampling limitations remain"
+      ],
+      [
+       "Awake mapping-assisted surgery",
+       "Test language or other functions during removal in carefully selected patients"
+      ],
+      [
+       "Skull base revision",
+       "Address selected recurrent tumours near cranial nerves, vessels or skull defects"
+      ],
+      [
+       "Necrosis-directed decompression",
+       "Relieve pressure from selected treatment-related lesions not adequately controlled otherwise"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Laser interstitial thermal therapy (LITT) may treat selected small recurrent metastases or radiation necrosis; evidence remains heterogeneous. It is not a substitute for urgent decompression of large lesions. Confirm Indian availability and device authorisation. [9]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Image-guided surgery uses MRI-based navigation to plan access, but previous surgery and intraoperative tissue movement can affect accuracy. Intraoperative ultrasound or MRI may help reassess the remaining lesion during the procedure. Direct stimulation mapping can identify functional areas that are not reliably predicted by anatomy alone."
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-guided techniques may help identify some high-grade glioma tissue, although treatment-related inflammation can also fluoresce and non-fluorescent tissue may still contain tumour. Fluorescence should therefore be interpreted alongside anatomical and functional findings. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Immune therapies, viral therapies and local drug delivery are active research areas in recurrent malignant gliomas. Trial access or restricted overseas approval does not establish suitability or availability in India. Ask for recurrence-specific evidence."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex recurrence, previous radiation and multiple operations",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Altered anatomy and limited healing reserve"
+    },
+    {
+     "t": "p",
+     "x": "Earlier radiation may compromise scalp healing; prior surgery can leave scar tissue near critical vessels. The team may need reconstructive expertise and an alternative route to access the lesion safely."
+    },
+    {
+     "t": "h3",
+     "x": "Repeated or multifocal progression"
+    },
+    {
+     "t": "p",
+     "x": "A second or third recurrence requires renewed assessment rather than automatic repetition of an earlier successful operation. Multiple lesions, distant systemic progression or declining independence may favour non-surgical care."
+    },
+    {
+     "t": "h3",
+     "x": "Coordination with further treatment"
+    },
+    {
+     "t": "p",
+     "x": "Wound recovery, steroid requirements, blood counts and subsequent treatment eligibility influence scheduling. Tissue collection for a trial must be weighed against surgical burden. Non-surgical or supportive care may better meet patient priorities."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success can mean improved symptoms, preserved independence, reduced tumour volume or delayed progression. These outcomes are distinct from overall survival. No single percentage describes all recurrent brain tumours."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "RANO resect cohort, 2023 [5]",
+       "Among 681 patients with first recurrent IDH-wildtype glioblastoma, including 310 re-resections, residual enhancing tumour of 1 cm³ or less was associated with longer survival than non-surgical management. Retrospective selection limits causal conclusions."
+      ],
+      [
+       "Alhalabi et al., 2026 [6]",
+       "In 150 reoperated recurrent glioblastoma patients, median progression-free survival after surgery was four months in both timing groups. Median survival from suspected recurrence was 12.4 versus 14.3 months for earlier versus later surgery, without a statistically significant difference. This was a selected, single-centre retrospective cohort."
+      ],
+      [
+       "Wilcox et al., 2021 [7]",
+       "In 135 patients with 155 previously irradiated recurrent brain metastases, the estimated 12-month local recurrence rate after salvage removal was 40.2%. This retrospective study illustrates the difficulty of durable local control."
+      ],
+      [
+       "NRG/RTOG 1205, 2023 [8]",
+       "For recurrent glioblastoma, randomised comparison of bevacizumab plus re-irradiation versus bevacizumab alone showed six-month progression-free survival of 54.3% versus 29.1%, but no overall survival improvement. This was not a trial of repeat surgery."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selection of fitter patients and accessible lesions can favour surgery in retrospective studies. These results cannot predict individual benefit or establish that delaying needed surgery is safe. Ask about functional goals and subsequent treatment options."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of recurrent brain tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful planning and postoperative monitoring help manage the additional challenges associated with surgery in previously treated brain tissue. Fatigue, headaches, swelling around the wound and temporary worsening of existing neurological symptoms may occur during recovery. Rehabilitation needs depend on the location of the lesion and baseline function."
+    },
+    {
+     "t": "p",
+     "x": "Repeat surgery may involve infection, bleeding, seizures, stroke, cerebrospinal fluid leakage, blood clots or anaesthetic complications. Previous radiation and scar tissue can increase the difficulty of wound closure and healing. Damage to brain tissue, vessels or nerves can result in lasting weakness, language or cognitive impairment, loss of independence or death. Further intervention may be necessary."
+    },
+    {
+     "t": "p",
+     "x": "The team will discuss risks specific to the proposed surgical route and the option of limiting removal when critical structures are involved. Medication and wound management must be coordinated with oncology care. Your preferences regarding independence and treatment burden are central to consent. [1,5]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "Initial postoperative days",
+       "Neurological monitoring, imaging as indicated, safe mobility and symptom control"
+      ],
+      [
+       "First one to two weeks",
+       "Wound review, medication assessment and assistance with daily activities"
+      ],
+      [
+       "Following weeks",
+       "Graded activity, speech or physical therapy and reassessment of cognitive function"
+      ],
+      [
+       "Pathology and oncology review",
+       "Confirm diagnosis and assess additional treatment options and timing"
+      ],
+      [
+       "Longer-term recovery",
+       "Reassess independence, seizure control, fatigue and MRI findings"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery after a second operation may differ from the first. Continue medicines as prescribed and discuss driving restrictions with the treating team. New or worsening weakness, speech disturbance, prolonged seizures, severe headache, repeated vomiting, chest pain or breathlessness need urgent local assessment. Fever, wound redness or leakage also require prompt review."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for recurrent brain tumour surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist review of previous treatment"
+    },
+    {
+     "t": "p",
+     "x": "International patients may benefit from access to multidisciplinary neuro-oncology services that can review original imaging, pathology and previous radiation. A useful second opinion should explain whether the new lesion represents tumour progression, treatment injury or an uncertain combination, and whether intervention is likely to improve quality of life."
+    },
+    {
+     "t": "h3",
+     "x": "Advanced surgical planning and functional preservation"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian specialist services describe intraoperative imaging and brain mapping capabilities."
+    },
+    {
+     "t": "p",
+     "x": "[10] Confirm which technology is available for your exact lesion, whether experienced revision teams are involved, and whether its use materially changes the operative plan. Complex skull base recurrences may require reconstructive expertise in addition to neurosurgery."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated oncology and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "A coordinated centre can assess the need for further radiation, systemic therapy and neuropathological testing alongside postoperative rehabilitation. This can help reduce fragmentation when multiple treatment decisions must be made during one stay. A rehabilitation assessment is particularly valuable for patients arriving with language or mobility difficulties."
+    },
+    {
+     "t": "h3",
+     "x": "Transparent treatment planning and hospital selection"
+    },
+    {
+     "t": "p",
+     "x": "Treatment may be more affordable in some Indian settings, but revision complexity, intensive care, testing and oncology can substantially affect total expenditure. Compare complete written estimates, including the cost of an extended stay. Check relevant hospital accreditation through the official directory [11] and assess procedure-specific experience independently. Scheduled access may be useful for medically stable patients; urgent deterioration requires immediate local care."
+    },
+    {
+     "t": "h3",
+     "x": "Continuity across borders"
+    },
+    {
+     "t": "p",
+     "x": "Agree on which investigations or additional treatment can be completed at home before committing to overseas care. A clinically suitable plan should minimise unnecessary separation from your local oncology team and support timely follow-up."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of recurrent brain tumour surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the previous operation, location, radiation-related tissue damage, neurological monitoring, reconstruction, intensive care and additional pathological testing. A repeat procedure is not necessarily priced like the initial operation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential quotation inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgical and anaesthetic charges",
+       "Advanced imaging, mapping or specialised equipment"
+      ],
+      [
+       "Operating theatre and standard inpatient care",
+       "Extended ICU care or unexpected treatment"
+      ],
+      [
+       "Routine pathology",
+       "Molecular tests, outside slide review and specialised assays"
+      ],
+      [
+       "Standard medicines and wound care",
+       "Additional reconstruction, rehabilitation and subsequent oncology"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask for a personalised estimate covering both surgical admission and likely post-discharge expenses, including attendant accommodation, transport and follow-up. We assist with clarifying written quotations and exclusions before travel."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for documented experience with revision neuro-oncology, functional preservation and previously irradiated tissue. Ask whether a multidisciplinary tumour board will review the scans, how the surgeon defines a safe stopping point and whether alternative treatments could achieve your goals. Confirm neuropathology, neurocritical care, reconstructive support and rehabilitation capabilities. Accreditation alone does not demonstrate expertise in a specific recurrence. [11]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your recurrent brain tumour treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Send original MRI sequences in DICOM format, prior operative reports, pathology, molecular results, radiation dose plans and medication history. Obtain a preliminary specialist opinion and assessment of travel safety."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the diagnosis and management plan after examination. Arrange a caregiver and flexible accommodation; further pathology or rehabilitation may extend your stay."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Intracranial air and unstable neurological symptoms can make flying unsafe. Obtain neurosurgical and airline clearance as required. [12] Carry imaging, operative records, pathology, discharge instructions and an oncology follow-up schedule. Coordinate the next treatment with your home-country clinicians before departure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning recurrent brain tumour surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing another brain tumour operation after earlier treatment abroad can feel emotionally and financially exhausting, and you should not have to plan this journey alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your serial MRI scans, pathology and prior radiation records for specialist second opinions. We help compare suitable centres based on surgical expertise for a previously irradiated lesion, accessible recurrent glioma or complex skull base recurrence, clarifying biopsy, removal, oncology care or alternatives alongside personalised written estimates and admission needs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, language interpretation where required, admission, discharge and recommended rehabilitation. A dedicated contact facilitates communication with your treating team throughout your stay so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise follow-up consultations, medical documents and continuity planning with your local care team. Medical decisions and travel clearance always rest with qualified treating clinicians. Once home, we keep you connected with specialists in India when needed. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about recurrent brain tumour surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does a new MRI lesion always mean recurrence?"
+    },
+    {
+     "t": "p",
+     "x": "No. Treatment effects, including pseudoprogression and radiation necrosis, may resemble regrowth. Clinical and imaging review, sometimes tissue sampling, is needed."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is a second operation always necessary?"
+    },
+    {
+     "t": "p",
+     "x": "No. The choice depends on tumour type, symptoms, resectability, previous treatment and anticipated benefit."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can repeat surgery cure a recurrent glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "It may relieve symptoms or contribute to disease control, but it is not considered curative."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can surgery be performed after radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected patients. Prior radiation may affect tissue healing and surgical planning."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will the same incision be used?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Access depends on lesion location, previous surgery and scalp condition."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can the tumour grade change?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Some gliomas progress to higher grades. New tissue can help refine classification."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is biopsy preferable to removal?"
+    },
+    {
+     "t": "p",
+     "x": "It may be when diagnosis is uncertain and broader removal would add unacceptable risk without meaningful benefit."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can surgery reduce steroid requirements?"
+    },
+    {
+     "t": "p",
+     "x": "Relieving mass effect may help some patients, but steroid reduction requires clinician supervision."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I need further radiation or chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. The tumour board reviews prior treatment and new findings before recommending additional therapy."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is a third operation possible?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit, but each recurrence requires reassessment of risks and goals."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly home after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual clearance accounting for intracranial air, wound healing, seizures and neurological stability."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Complete previous treatment records and original imaging help specialists provide a preliminary assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for recurrent brain tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your latest and previous brain MRI images, pathology and treatment records with us. We facilitate specialist review, suitable hospital options and a personalised estimate to help you evaluate further treatment before travelling."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; individual specialist assessment and qualified clinical review before publication are recommended."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Recurrent Brain Tumour Surgery in India – Cost & Recovery",
+  "H1": "Recurrent Brain Tumour Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/recurrent-brain-tumour-surgery-in-india/",
+  "Primary keyword": "Recurrent brain tumour surgery in India",
+  "Secondary keywords": "Repeat brain tumour surgery in India; recurrent brain tumour treatment; brain tumour reoperation cost; salvage brain tumour surgery",
+  "Search intent": "Treatment options, second opinions and international patient planning",
+  "Meta description": "Explore recurrent brain tumour surgery in India, repeat surgery options, clinical outcomes, risks, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANS–EANO guidelines on extent of resection in gliomas. Neuro-Oncology, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 2,
+   "text": "Wen et al. RANO 2.0 response assessment criteria. J Clin Oncol, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37774317/"
+  },
+  {
+   "n": 3,
+   "text": "Goldbrunner et al. EANO meningioma guideline, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34181733/"
+  },
+  {
+   "n": 4,
+   "text": "ASCO–SNO–ASTRO. Treatment for brain metastases guideline, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917399/"
+  },
+  {
+   "n": 5,
+   "text": "Karschnia et al. RANO resect recurrent glioblastoma cohort, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37253096/"
+  },
+  {
+   "n": 6,
+   "text": "Alhalabi et al. Repeat resection for recurrent glioblastoma – does timing matter? 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932274/"
+  },
+  {
+   "n": 7,
+   "text": "Wilcox et al. Salvage resection of previously irradiated brain metastases, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34655373/"
+  },
+  {
+   "n": 8,
+   "text": "NRG/RTOG 1205. Re-irradiation plus bevacizumab trial, 2023.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9940937/"
+  },
+  {
+   "n": 9,
+   "text": "Laser interstitial thermal therapy for brain metastases: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42265512/"
+  },
+  {
+   "n": 10,
+   "text": "ACTREC. Surgical oncology and neuro-oncology services.",
+   "url": "https://ns2.actrec.gov.in/departments/surgical-oncology"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Official healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "UK Civil Aviation Authority. Neurology: fitness-to-fly guidance.",
+   "url": "https://www.caa.co.uk/air-passengers/about-your-trip/health-and-medical/guidance-for-health-professionals/neurology/"
+  }
+ ]
+}

@@ -1,0 +1,867 @@
+{
+ "source": "Neuro_002_Glioblastoma_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 002",
+ "title": "Glioblastoma (GBM) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of glioblastoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A first seizure, persistent headache with vomiting, changes in behaviour, speech difficulties or progressive weakness may lead to the discovery of a brain lesion."
+    },
+    {
+     "t": "p",
+     "x": "Glioblastoma (GBM) is an aggressive primary brain cancer. Surgery aims to obtain a definitive tissue diagnosis, reduce tumour burden and relieve pressure while protecting neurological function. It is usually the first component of a broader treatment programme rather than a standalone cure."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate neuro-oncology opinions before international travel, helping you understand the proposed operation, the possibility of biopsy instead of removal, and the arrangements needed for subsequent cancer treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Glioblastoma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Diagnosis",
+       "Glioblastoma, IDH-wildtype, CNS WHO grade 4 in adults"
+      ],
+      [
+       "Main surgical objective",
+       "Maximum safe resection and tissue diagnosis"
+      ],
+      [
+       "Approach",
+       "Image-guided craniotomy; stereotactic biopsy if removal is unsuitable"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or selected awake mapping"
+      ],
+      [
+       "Operating time",
+       "Usually several hours, depending on tumour location and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Often 3–7 days after craniotomy; may be longer [9]"
+      ],
+      [
+       "Early postoperative MRI",
+       "Ideally within 24–48 hours [1]"
+      ],
+      [
+       "Functional recovery",
+       "Several weeks or longer; depends on neurological status"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks for surgery and review; longer if undertaking oncology treatment"
+      ],
+      [
+       "Treating specialists",
+       "Neurosurgeon, neuropathologist, radiation oncologist and medical or neuro-oncologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations, not fixed schedules. Patients requiring urgent decompression should receive local care without waiting to travel."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding glioblastoma and its effect on the brain",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "GBM infiltrates brain tissue beyond the visible tumour margin. Rapid cell growth, abnormal blood vessels and tissue necrosis frequently produce irregular contrast enhancement on MRI. Surrounding swelling and infiltrating cells may appear abnormal on T2/FLAIR images."
+    },
+    {
+     "t": "p",
+     "x": "Location determines symptoms: frontal tumours can alter initiative or movement; temporal lesions may affect memory or language; parietal or occipital involvement may disturb sensation, spatial awareness or vision. Raised intracranial pressure can cause drowsiness and vomiting."
+    },
+    {
+     "t": "p",
+     "x": "Under modern classification, adult glioblastoma is IDH-wildtype. Certain molecular findings can establish the diagnosis even without classic microscopic features. IDH-mutant grade 4 astrocytoma is a distinct disease. MGMT promoter methylation helps predict benefit from temozolomide but does not determine whether a tumour can be safely removed. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Clinical situations addressed by glioblastoma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed accessible GBM",
+       "Obtain tissue and reduce enhancing tumour volume"
+      ],
+      [
+       "Large lesion with mass effect",
+       "Relieve pressure and preserve neurological function"
+      ],
+      [
+       "Tumour adjacent to speech or motor networks",
+       "Map essential functions and define safe removal limits"
+      ],
+      [
+       "Deep or multifocal lesion",
+       "Obtain representative tissue; selective decompression if justified"
+      ],
+      [
+       "Suspected local recurrence",
+       "Relieve symptoms, obtain updated pathology and consider further treatment"
+      ],
+      [
+       "Uncertain progression after treatment",
+       "Distinguish viable tumour from treatment-related changes when tissue is needed"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for GBM surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resection is generally considered when a meaningful amount of tumour can be removed without an unacceptable risk to speech, movement, cognition or other essential functions. Surgeons assess the patient's functional status, frailty, medical conditions and ability to undergo subsequent oncology treatment."
+    },
+    {
+     "t": "p",
+     "x": "Deep thalamic lesions, extensive involvement of both hemispheres and widespread infiltrative disease may favour biopsy rather than extensive resection. Advanced age alone does not rule out surgery, but the expected functional benefit must justify the burden of treatment."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "A new seizure, increasing drowsiness, sudden severe headache, repeated vomiting or rapidly worsening speech or limb weakness warrants urgent local medical assessment. A prolonged or repeated seizure without recovery is an emergency. Do not delay care to obtain an overseas appointment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to resection",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For suspected GBM, simple observation is not ordinarily a substitute for timely diagnosis. Treatment is selected by the multidisciplinary team after considering fitness and tumour accessibility. [2]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "Role in the care pathway"
+     ],
+     "rows": [
+      [
+       "Stereotactic needle biopsy",
+       "Obtain diagnosis when resection is unsafe or offers limited benefit"
+      ],
+      [
+       "Corticosteroids",
+       "Reduce symptomatic tumour-associated oedema; not curative"
+      ],
+      [
+       "Antiseizure medication",
+       "Manage seizures; routine long-term prophylaxis is not advised for every seizure-free patient"
+      ],
+      [
+       "Radiotherapy with temozolomide",
+       "Standard postoperative pathway for many fit adults [6]"
+      ],
+      [
+       "Shorter radiotherapy courses",
+       "May be considered in older or frail patients, with systemic treatment guided by fitness and MGMT status"
+      ],
+      [
+       "Tumour treating fields (TTFields)",
+       "Optional additional treatment for selected patients after chemoradiotherapy [7]"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom management and quality of life alongside or instead of tumour-directed therapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Radiotherapy cannot provide the tissue required for molecular classification. In exceptional situations where biopsy is unsafe, management without tissue may be considered after specialist discussion. Routine upfront radiosurgery is not equivalent to standard fractionated radiotherapy for diffuse GBM."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before glioblastoma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Documents strength, language, memory, vision and functional independence"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines enhancing lesion, mass effect, multiplicity and surgical access"
+      ],
+      [
+       "T2/FLAIR and diffusion MRI",
+       "Assesses surrounding abnormal signal and tissue characteristics"
+      ],
+      [
+       "Perfusion MRI",
+       "May assist tumour characterisation or evaluation of suspected recurrence"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Estimates proximity to language, motor and other important networks"
+      ],
+      [
+       "Blood tests and medical review",
+       "Evaluates clotting, organ function, infection risk and anaesthetic fitness"
+      ],
+      [
+       "Histology and IDH testing",
+       "Distinguishes GBM from other diffuse gliomas and tumour mimics"
+      ],
+      [
+       "Additional molecular testing",
+       "EGFR amplification, TERT promoter and chromosome changes where needed; MGMT for treatment planning"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A neuroradiology review may identify features suggesting lymphoma, metastasis or infection instead of GBM. The final diagnosis should integrate histology and molecular findings. [3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is glioblastoma surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Individualised operative planning"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews MRI, neurological function and likely surgical boundaries. For tumours near critical networks, functional mapping and an awake or asleep monitoring strategy may be discussed."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and access"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon creates a planned opening in the skull (craniotomy). Awake mapping, when appropriate, involves a specialist anaesthesia team and patient participation during relevant portions of the procedure."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Tissue sampling"
+    },
+    {
+     "t": "p",
+     "x": "Representative tumour specimens are collected for pathological examination and molecular analysis. An intraoperative preliminary diagnosis may guide decisions, although definitive classification takes longer."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Maximum safe resection"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon removes accessible tumour using microsurgical instruments, navigation and selected imaging or mapping adjuncts. Resection stops when further removal threatens important neurological functions or structures."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Closure and observation"
+    },
+    {
+     "t": "p",
+     "x": "After bleeding is controlled, the skull opening is generally reconstructed and the wound closed. The team monitors consciousness, speech, movement, seizures and other postoperative concerns."
+    },
+    {
+     "t": "h3",
+     "x": "Step 6 – Early assessment and oncology planning"
+    },
+    {
+     "t": "p",
+     "x": "Postoperative MRI evaluates residual disease and surgical changes. The integrated pathology report informs further treatment discussions, including radiation planning and systemic therapy. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of glioblastoma surgery and resection strategies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Strategy",
+      "Purpose and limitation"
+     ],
+     "rows": [
+      [
+       "Complete enhancing tumour resection",
+       "No measurable enhancing residual on early MRI; microscopic disease persists"
+      ],
+      [
+       "Supramaximal resection",
+       "Removes additional non-enhancing tumour when functional anatomy permits"
+      ],
+      [
+       "Subtotal resection",
+       "Deliberately leaves unsafe-to-remove tissue; may relieve pressure"
+      ],
+      [
+       "Awake craniotomy",
+       "Allows selected language or cognitive tasks during mapping"
+      ],
+      [
+       "Asleep mapped resection",
+       "Motor monitoring or mapping under general anaesthesia when suitable"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Samples tumour without extensive removal"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The RANO resect classification uses postoperative tumour volumes to describe resection more consistently. [4] Removing a larger percentage is not necessarily beneficial if it causes significant permanent disability."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Fluorescence-guided surgery (5-ALA)"
+    },
+    {
+     "t": "p",
+     "x": "A fluorescent agent can help highlight malignant tissue under specialised illumination. The US FDA authorises Gleolan as a visualisation adjunct in suspected WHO grade III or IV gliomas. [5,8] Non-fluorescent tissue may still harbour cancer, and fluorescence does not override functional boundaries. Product availability and local authorisation must be confirmed in India."
+    },
+    {
+     "t": "h3",
+     "x": "Real-time imaging and functional mapping"
+    },
+    {
+     "t": "p",
+     "x": "Neuronavigation supports orientation using preoperative imaging; brain movement during surgery can reduce accuracy. Intraoperative MRI or ultrasound can update the assessment. Electrical stimulation and neurophysiological monitoring help identify functionally important tissue. [1,2]"
+    },
+    {
+     "t": "h3",
+     "x": "Emerging approaches"
+    },
+    {
+     "t": "p",
+     "x": "Laser interstitial thermal therapy may be considered for selected focal lesions, especially in complex recurrent settings, but it cannot replace conventional resection for every patient. Rapid optical tissue assessment, artificial intelligence-assisted imaging, focused ultrasound blood-brain barrier opening and cellular immunotherapies remain evolving fields. Trial eligibility, clinical evidence and local regulatory status require separate verification. Experimental treatment must not replace proven care."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multifocal and recurrent glioblastoma",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Eloquent and deep-seated tumours"
+    },
+    {
+     "t": "p",
+     "x": "Tumours close to the corticospinal tract, internal capsule or language pathways may require a deliberately limited operation. Some lesions are best approached through biopsy followed by cancer-directed treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Multifocal disease"
+    },
+    {
+     "t": "p",
+     "x": "Removing a dominant symptomatic lesion may help selected patients, but other sites remain. The expected benefit must justify the operation within the overall oncology plan."
+    },
+    {
+     "t": "h3",
+     "x": "Recurrent glioblastoma"
+    },
+    {
+     "t": "p",
+     "x": "New enhancement after chemoradiotherapy can represent tumour progression, pseudoprogression or radiation injury. Review serial imaging, treatment timing and clinical status before choosing another operation. Repeat surgery may benefit selected patients with accessible recurrence and adequate functional status. It can also clarify pathology or alleviate mass effect. Evidence for survival benefit is less certain than for first surgery; recurrent disease requires individual discussion of systemic therapy, reirradiation, clinical trials and supportive care. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Glioblastoma surgery success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The term success must be defined: safe removal, preserved function, symptom improvement, time without progression and survival are separate outcomes. GBM remains a life-limiting cancer even following apparently complete resection."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "RANO resect group, 2023 [4]",
+       "Retrospective analysis of 1,008 newly diagnosed IDH-wildtype cases; smaller residual volumes correlated with better outcomes among 744 patients receiving standard chemoradiotherapy. Association does not establish causation."
+      ],
+      [
+       "Fluorescence-guided surgery trial, 2006 [5]",
+       "In 270 evaluable patients with resectable suspected malignant glioma, complete enhancing tumour removal was 65% with 5-ALA versus 36% with white light; six-month progression-free survival was 41.0% versus 21.1%. Not an overall cure rate."
+      ],
+      [
+       "Standard chemoradiotherapy trial, 2005 [6]",
+       "Among 573 newly diagnosed patients, median survival was 14.6 months with radiotherapy plus temozolomide versus 12.1 months with radiation alone; median follow-up 28 months."
+      ],
+      [
+       "EF-14 trial, 2017 [7]",
+       "In 695 patients after initial chemoradiotherapy, TTFields plus maintenance temozolomide yielded median overall survival of 20.9 months versus 16.0 months with maintenance temozolomide alone, measured from randomisation."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Historical trials included populations defined before modern molecular classification. Differences in age, functional status, MGMT methylation and treatment timing limit comparisons across studies. Median survival describes a group midpoint, not an individual deadline. The 2026 EANS–EANO guideline supports maximal safe resection for newly diagnosed GBM and provides a lower-strength recommendation for selected recurrences. [1]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of glioblastoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual neurological assessment, careful operative planning and postoperative monitoring help the team balance tumour removal with protection of important brain functions. Temporary fatigue, headaches, scalp discomfort, confusion or worsening of pre-existing symptoms may occur. Rehabilitation and medical treatment may support improvement, depending on the cause."
+    },
+    {
+     "t": "p",
+     "x": "Material risks include bleeding, infection, brain swelling, seizures, stroke, cerebrospinal fluid leakage, blood clots and anaesthetic complications. Injury to critical brain tissue or blood vessels can cause new speech, movement, vision, memory or other neurological difficulties. Some deficits can be permanent, and serious complications may be fatal. Further surgery or prolonged intensive care may be required."
+    },
+    {
+     "t": "p",
+     "x": "The risks differ considerably between a superficial tumour and one involving deep or eloquent structures. Discuss expected residual disease, neurological risks and the impact of complications on subsequent radiotherapy. Your team should explain which measures are appropriate for you and how urgent postoperative problems will be managed."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observations, pain control and early postoperative imaging"
+      ],
+      [
+       "Inpatient recovery",
+       "Safe mobilisation, swallowing assessment if indicated, medication and wound care"
+      ],
+      [
+       "First 1–2 weeks",
+       "Wound review, pathology discussion and assessment of functional needs"
+      ],
+      [
+       "Subsequent weeks",
+       "Rehabilitation, radiation planning and medical oncology consultation"
+      ],
+      [
+       "During oncology treatment",
+       "Monitor blood counts, fatigue, seizures, symptoms and MRI findings"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, occupational therapy, speech-language support and cognitive rehabilitation may be needed. Return to work is individual; driving requires medical clearance and compliance with local seizure and licensing rules. Steroid and antiseizure treatment should be adjusted only under medical supervision."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech disturbance, prolonged seizures, severe worsening headache, repeated vomiting, marked drowsiness, chest pain or breathlessness require emergency evaluation. Fever, wound leakage or increasing redness require prompt review. [9]"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for glioblastoma surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialised neuro-oncology care"
+    },
+    {
+     "t": "p",
+     "x": "For international patients with a suspected high-grade glioma, the value of treatment in India may lie in access to a coordinated team rather than an isolated operation. Seek experienced brain tumour surgeons who can discuss expected resection boundaries alongside radiation oncology and neuropathology colleagues."
+    },
+    {
+     "t": "h3",
+     "x": "Procedure-specific technology and diagnostics"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian centres describe awake craniotomy, neuronavigation and intraoperative monitoring in their neuro-oncology programmes. [12] Confirm their availability for your case, including access to early postoperative MRI. Ask whether the laboratory can provide integrated WHO classification, IDH assessment and MGMT promoter methylation testing, and when these reports are expected. Advanced adjuncts should be selected for the lesion, not simply because they appear in a hospital's technology list."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may offer a more affordable pathway for some patients, but compare the complete episode of care, including rehabilitation and cancer treatment. Accreditation can inform hospital selection; check the current NABH listing and confirm the scope of accreditation."
+    },
+    {
+     "t": "p",
+     "x": "[10]"
+    },
+    {
+     "t": "h3",
+     "x": "Coordinating time-sensitive oncology treatment"
+    },
+    {
+     "t": "p",
+     "x": "GBM often requires prompt surgery and timely postoperative chemoradiotherapy. A suitable centre should explain how pathology, radiation simulation and oncology appointments are coordinated. Patients considering further treatment at home should obtain an agreed transfer plan before travelling. Confirm whether language support, caregiver accommodation and follow-up arrangements meet your needs. If neurological symptoms are deteriorating, local urgent treatment takes priority over overseas care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of glioblastoma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The quotation depends on tumour location, mapping requirements, first or repeat surgery, inpatient and intensive care needs, molecular testing and rehabilitation. Oncology treatment is frequently billed separately from surgery."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential surgical package inclusions",
+      "Items to confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgical and anaesthetic fees",
+       "Additional mapping or imaging charges"
+      ],
+      [
+       "Operating theatre and routine consumables",
+       "Fluorescence agent and special equipment"
+      ],
+      [
+       "Standard inpatient accommodation",
+       "Extended intensive care and complications"
+      ],
+      [
+       "Routine histopathology",
+       "IDH, MGMT and extended molecular panels"
+      ],
+      [
+       "Standard postoperative observation",
+       "Additional rehabilitation, repeat imaging and medicines"
+      ],
+      [
+       "Discharge and routine review",
+       "Radiotherapy, temozolomide, TTFields and later treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Obtain an itemised quotation distinguishing surgery, planned cancer treatment, travel, caregiver accommodation and contingency costs. We facilitate personalised estimates rather than quoting a universal package."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Select a neurosurgeon with relevant high-grade glioma and functional mapping experience. Ask what residual disease is anticipated, why biopsy or resection is proposed, and how neurological outcomes are assessed. Review neurocritical care, emergency imaging, access to neuropathology, radiation treatment and rehabilitation services. Confirm tumour-board arrangements and responsibility for communicating the final molecular diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your glioblastoma treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share MRI in DICOM format, radiology reports, neurological symptoms, medication list and previous pathology or radiation records. Ask your local clinician about the urgency of intervention and travel safety. Avoid postponing necessary treatment while arranging visas or flights."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment in India"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the proposed procedure, realistic neurological goals, planned postoperative imaging and costs after specialist evaluation. Arrange an attendant and flexible accommodation. Discuss whether oncology treatment will occur in India or your home country."
+    },
+    {
+     "t": "h3",
+     "x": "Returning to your home country"
+    },
+    {
+     "t": "p",
+     "x": "Obtain treating-team travel clearance. Recent craniotomy, residual intracranial air, swelling, seizures, mobility impairment and clot risk can affect flight safety. [11] Carry MRI files, pathology and molecular results, operative notes, radiation plans where applicable, prescriptions and a rehabilitation schedule. Establish a receiving oncology team before departure to avoid interruptions."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning glioblastoma surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A glioblastoma diagnosis brings urgent medical and practical questions for any family, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia, without losing valuable time."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your MRI and previous pathology so specialists can review your case and provide timely second opinions. Where a specialist advises local urgent care rather than travel, that medical recommendation always takes priority. We help compare suitable centres for resection, mapping and multidisciplinary neuro-oncology care, providing personalised written estimates that clearly distinguish surgery from subsequent radiotherapy, systemic therapy and rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for you and your attendant, airport transfers, accessible accommodation, appointments, interpretation where required, hospital admission, discharge and clinically recommended rehabilitation. A dedicated point of contact facilitates communication with your treating specialists throughout your stay so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before you leave India, we organise review appointments, imaging and molecular reports, and smooth record transfers for home-country oncology treatment. Clinical decisions and fitness-to-travel clearance always rest with your treating doctors. Once home, we help maintain clear communication with your specialists in India. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about glioblastoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Can glioblastoma be cured by surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Surgery alone is not curative. Microscopic tumour cells remain beyond visible boundaries; further cancer treatment is generally needed."
+    },
+    {
+     "t": "h3",
+     "x": "2. Why is tissue diagnosis necessary?"
+    },
+    {
+     "t": "p",
+     "x": "Other lesions may resemble GBM on MRI. Histology and molecular testing establish the diagnosis and guide therapy."
+    },
+    {
+     "t": "h3",
+     "x": "3. What does maximum safe resection mean?"
+    },
+    {
+     "t": "p",
+     "x": "Removing as much tumour as possible without an unacceptable risk to neurological function."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does a complete MRI resection mean no cancer remains?"
+    },
+    {
+     "t": "p",
+     "x": "No. It describes visible residual disease, not elimination of infiltrating tumour cells."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can GBM near speech areas be operated on?"
+    },
+    {
+     "t": "p",
+     "x": "Selected cases may benefit from awake language mapping or another functional preservation strategy. Biopsy can be safer in some locations."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is biopsy always followed by another operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. Biopsy may provide sufficient diagnostic information to proceed directly to oncology treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I need chemotherapy and radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Many patients receive both, but age, performance status, MGMT results and preferences influence the regimen."
+    },
+    {
+     "t": "h3",
+     "x": "8. What is MGMT promoter methylation?"
+    },
+    {
+     "t": "p",
+     "x": "A tumour biomarker that can help predict sensitivity to temozolomide; it is not a guarantee of response."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can glioblastoma recur after complete removal?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recurrence is common because of infiltrating cells. Ongoing oncology and MRI surveillance are important."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is repeat surgery always possible?"
+    },
+    {
+     "t": "p",
+     "x": "No. Recurrence location, previous treatment, neurological function and other options determine suitability."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual neurosurgical clearance. Residual intracranial air, seizures and clot risk need consideration."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive a second opinion before coming to India?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can facilitate preliminary review of original MRI, pathology and clinical history; final recommendations require specialist assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for glioblastoma surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your recent brain MRI, clinical history and any histopathology or molecular results with us. We facilitate specialist opinions, personalised estimates and coordinated treatment planning, including postoperative neuro-oncology care. This information is educational and does not replace individual medical assessment. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Glioblastoma (GBM) Surgery in India – Treatment & Recovery",
+  "H1": "Glioblastoma (GBM) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/glioblastoma-surgery-in-india/",
+  "Primary keyword": "Glioblastoma surgery in India",
+  "Secondary keywords": "GBM surgery in India; glioblastoma treatment in India; glioblastoma surgery cost; recurrent GBM surgery",
+  "Search intent": "Procedure-specific clinical information, treatment planning and personalised quotation",
+  "Meta description": "Explore glioblastoma surgery in India, safe resection, molecular diagnosis, oncology treatment, recovery, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANS–EANO guidelines on the extent of resection in gliomas. Neuro-Oncology, 2026;28:38–54.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 2,
+   "text": "SNO and EANO. Glioblastoma in adults: consensus review on current management and future directions. Neuro-Oncology, 2025.",
+   "url": "https://academic.oup.com/neuro-oncology/article/27/11/2751/8237727"
+  },
+  {
+   "n": 3,
+   "text": "EANO guideline: molecular diagnostic tools for the WHO 2021 classification. Neuro-Oncology, 2023.",
+   "url": "https://academic.oup.com/neuro-oncology/article/25/10/1731/7189810"
+  },
+  {
+   "n": 4,
+   "text": "RANO resect group. Prognostic validation of a new classification system for extent of resection in glioblastoma. Neuro-Oncology, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35961053/"
+  },
+  {
+   "n": 5,
+   "text": "Stummer et al. Fluorescence-guided surgery with 5-aminolevulinic acid for resection of malignant glioma: randomised phase III trial. Lancet Oncology, 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16648043/"
+  },
+  {
+   "n": 6,
+   "text": "Stupp et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. NEJM, 2005.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15758009/"
+  },
+  {
+   "n": 7,
+   "text": "Stupp et al. Tumor-treating fields plus maintenance temozolomide versus temozolomide alone. JAMA, 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29260225/"
+  },
+  {
+   "n": 8,
+   "text": "US prescribing information: Gleolan (aminolevulinic acid hydrochloride). DailyMed.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cdeded66-0017-42cf-9471-13f231014323"
+  },
+  {
+   "n": 9,
+   "text": "Johns Hopkins Medicine. Craniotomy: risks, preparation and recovery.",
+   "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/craniotomy"
+  },
+  {
+   "n": 10,
+   "text": "NABH. Official healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book 2026. Medical tourism: travel-associated risks and continuity of care.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  },
+  {
+   "n": 12,
+   "text": "Rajiv Gandhi Cancer Institute & Research Centre. Neuro and spine oncology: clinical services (availability reference only).",
+   "url": "https://www.rgcirc.org/clinical-services/surgical-oncology-services/neuro-spine-oncology/"
+  }
+ ]
+}

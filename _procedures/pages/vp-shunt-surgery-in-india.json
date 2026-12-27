@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "VP Shunt Surgery",
+ "fact_pills": [
+  "VP shunt",
+  "Drain extra fluid",
+  "Valve + catheters",
+  "All age groups",
+  "Usually general",
+  "Often 1–2 hours",
+  "Often a few days",
+  "Days to weeks",
+  "Often several weeks",
+  "Regular checks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a shunt running from the brain to the abdomen"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of a ventricular catheter, shunt valve and tubing behind the ear",
+   "caption": "Surgical view: the catheter, valve and tubing drain the extra fluid."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with swollen fluid spaces",
+   "caption": "Before surgery: extra fluid swells the ventricles."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a catheter and valve and normal fluid spaces",
+   "caption": "After surgery: the shunt drains fluid and relieves the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cuts on the head and abdomen"
+  },
+  "step-2": {
+   "alt": "Illustration of a shunt being placed behind the ear"
+  },
+  "step-3": {
+   "alt": "Illustration of tubing running under the skin to the abdomen"
+  },
+  "step-4": {
+   "alt": "Illustration of tubing entering the abdomen"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head and abdomen route planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Catheter and valve placed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tubing passed under the skin."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "End placed in the abdomen."
+  }
+ ]
+}

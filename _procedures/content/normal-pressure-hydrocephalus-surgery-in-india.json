@@ -1,0 +1,784 @@
+{
+ "source": "Neuro_114_Normal_Pressure_Hydrocephalus_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 114",
+ "title": "Normal Pressure Hydrocephalus (NPH) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of normal pressure hydrocephalus surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An older adult who begins taking short, hesitant steps, falls repeatedly, struggles to organise daily tasks or develops urinary urgency may have normal pressure hydrocephalus (NPH). These changes are sometimes attributed to ageing, arthritis or dementia, but a careful neurological assessment can identify a potentially treatable contribution to disability."
+    },
+    {
+     "t": "p",
+     "x": "NPH surgery usually involves placing a cerebrospinal fluid (CSF) shunt to divert fluid from the brain or spinal fluid spaces. The aim is to improve function and reduce disability, particularly difficulties with walking. Not every patient improves, and accompanying neurological disease may limit recovery."
+    },
+    {
+     "t": "p",
+     "x": "This guide focuses primarily on idiopathic NPH (iNPH) in older adults, rather than childhood or acute obstructive hydrocephalus."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "NPH surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main indication",
+       "Symptomatic NPH with a reasonable likelihood of benefit from diversion"
+      ],
+      [
+       "Typical patient group",
+       "Older adults, often with additional medical conditions"
+      ],
+      [
+       "Common operation",
+       "Ventriculoperitoneal (VP) shunt implantation"
+      ],
+      [
+       "Alternative diversion",
+       "Lumboperitoneal (LP) or selected ventriculoatrial (VA) shunt"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia for VP shunting"
+      ],
+      [
+       "Operating time",
+       "Variable; depends on anatomy and medical complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days, depending on mobility and stability"
+      ],
+      [
+       "Early recovery",
+       "Mobilisation with assistance when safe"
+      ],
+      [
+       "Functional assessment",
+       "Repeated evaluation over weeks and months"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for testing, surgery and review; individualised"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon with adult hydrocephalus expertise, supported by neurology and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Frailty and additional investigations may extend these indicative timelines."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding NPH and cerebrospinal fluid circulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "CSF surrounds the brain and spinal cord and circulates through cavities called ventricles. In NPH, ventricular enlargement accompanies impaired fluid dynamics. A lumbar puncture may show pressure within the expected range, although this does not mean that pressure and fluid circulation are normal at all times."
+    },
+    {
+     "t": "p",
+     "x": "The idiopathic form has no clearly identified preceding event. Secondary NPH may follow bleeding, infection, trauma or other recognised causes. Brain tissue injury and vascular or degenerative disease can coexist with either form [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Walking impairment often involves difficulty initiating steps, turning or maintaining balance. Cognitive changes may include slowed thinking, reduced attention and difficulty planning. Bladder symptoms commonly begin with urgency or frequency. The classic combination of three symptoms is useful, but all three need not be present. Enlarged ventricles alone do not establish NPH; brain atrophy can also produce ventricular enlargement."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and symptoms considered for NPH surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Idiopathic NPH with gait impairment",
+       "Improve walking speed, balance and everyday mobility"
+      ],
+      [
+       "NPH with cognitive slowing",
+       "Assess potentially reversible impairment; distinguish other dementia causes"
+      ],
+      [
+       "NPH with urinary urgency or incontinence",
+       "Improve bladder control where fluid-related dysfunction contributes"
+      ],
+      [
+       "Selected secondary communicating NPH",
+       "Treat disturbed CSF circulation within a cause-specific plan"
+      ],
+      [
+       "Recurrent symptoms after previous shunting",
+       "Determine whether adjustment, revision or another diagnosis explains decline"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Shunting is not a general treatment for dementia, urinary incontinence or Parkinson's disease. The specialist must identify a plausible hydrocephalus component and discuss which symptoms are most likely to respond. Isolated incidental ventricular enlargement is not automatically an indication for surgery."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An appropriate candidate typically has progressive symptoms compatible with NPH, supportive brain imaging and a clinical evaluation suggesting that CSF diversion could improve meaningful function. A measurable response to temporary CSF drainage strengthens the case for shunting [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Age alone does not determine eligibility. Frailty, anaesthetic risk, anticoagulation, severe comorbidities, existing cognitive impairment and the patient's personal goals matter. Active infection or medical instability may require postponement. If another disorder fully explains the symptoms, surgery may not provide useful benefit. A negative drainage test does not always exclude NPH, especially when clinical and imaging features are convincing."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, acute confusion, severe headache, fever, a seizure or rapid deterioration should receive urgent local evaluation. Do not assume such symptoms represent ordinary NPH progression or delay treatment for international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to NPH surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Physiotherapy and fall prevention",
+       "Support mobility and safety before or after definitive treatment"
+      ],
+      [
+       "Treatment of other diagnoses",
+       "Manage Parkinsonism, neuropathy, arthritis, urinary disease or dementia when present"
+      ],
+      [
+       "Observation with reassessment",
+       "Uncertain diagnosis, stable findings or an unfavourable surgical risk-benefit balance"
+      ],
+      [
+       "Temporary CSF drainage",
+       "Diagnostic assessment of potential response, not normally durable treatment"
+      ],
+      [
+       "VP or LP shunting",
+       "Established diversion approaches for suitable communicating hydrocephalus"
+      ],
+      [
+       "ETV",
+       "Selected obstructive hydrocephalus; not routine treatment for typical iNPH"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A June 2026 double-blind phase 2 DRAIN trial randomised 50 adults with probable iNPH to acetazolamide or placebo. The analysed groups showed no meaningful difference in gait scores, and adverse effects led to more discontinuations with acetazolamide [3]. This does not support its routine use for iNPH. Supportive rehabilitation remains useful but is not an equivalent substitute for indicated shunting."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination and history",
+       "Establish symptom sequence, gait pattern and alternative explanations"
+      ],
+      [
+       "Timed walking and turning assessment",
+       "Create objective baseline and measure drainage response"
+      ],
+      [
+       "Cognitive screening or neuropsychology",
+       "Characterise attention, executive function and memory"
+      ],
+      [
+       "Brain MRI or CT",
+       "Assess ventricles, structural lesions and accompanying brain disease"
+      ],
+      [
+       "Lumbar puncture and tap test",
+       "Measure opening pressure when appropriate and assess response to fluid removal"
+      ],
+      [
+       "Extended lumbar drainage or infusion studies",
+       "Selected unresolved cases requiring additional prognostic information"
+      ],
+      [
+       "Urinary assessment",
+       "Identify infection, prostate disease or other bladder conditions"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess bleeding risk, renal function and fitness for surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MRI may demonstrate disproportionate enlargement of some CSF spaces with crowding of the grooves near the top of the brain, termed DESH. The callosal angle and Evans index can support interpretation, but no single imaging measurement confirms treatment responsiveness [1]."
+    },
+    {
+     "t": "p",
+     "x": "For the tap test, clinicians assess walking before and after removing CSF through lumbar puncture. Repeat assessment can capture a delayed response. If results are equivocal, extended inpatient drainage may help, although it introduces additional procedural risks."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is NPH surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The common VP shunt operation places a small catheter into a brain ventricle, connected to a valve and tubing that directs fluid beneath the skin into the abdominal cavity. The fluid can then be absorbed by the body. The surgeon plans catheter position and valve selection according to anatomy and clinical circumstances."
+    },
+    {
+     "t": "p",
+     "x": "An adjustable valve allows the treating team to modify the drainage setting externally when appropriate. The LP alternative diverts fluid from the lumbar spinal fluid space to the abdomen without ventricular catheter insertion."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, the team observes neurological status, wounds, mobility and symptoms of inappropriate drainage. Imaging may be obtained depending on the clinical protocol. A shunt setting is not a universal prescription: subsequent changes depend on symptoms, examination and imaging. Patients should never attempt to adjust the valve themselves."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of NPH surgery and shunt implants",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or implant",
+      "Selection considerations"
+     ],
+     "rows": [
+      [
+       "VP shunt",
+       "Common option; direct ventricular access and abdominal drainage"
+      ],
+      [
+       "LP shunt",
+       "Alternative in selected communicating hydrocephalus; evaluate lumbar anatomy"
+      ],
+      [
+       "VA shunt",
+       "Selected patients with unsuitable abdominal drainage; cardiac and vascular risks"
+      ],
+      [
+       "Fixed-pressure valve",
+       "Preset drainage characteristics; no external setting adjustment"
+      ],
+      [
+       "Programmable valve",
+       "Allows clinician-directed adjustment without replacing the valve"
+      ],
+      [
+       "Anti-siphon or gravitational control",
+       "May reduce excessive drainage related to upright posture"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Valve choice should account for body position, mobility, prior overdrainage, compatibility with local adjustment equipment and affordability. A programmable model is not necessarily the best choice for every patient if reliable follow-up cannot be arranged. Document all components [1,4,5]."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Adjustable valves and flow-control accessories permit more individualised management of drainage. A 2026 meta-analysis of seven studies involving 928 patients associated anti-siphon or other flow-regulating systems with fewer subdural fluid collections and haematomas; most other comparisons did not show significant differences [6]. This supports consideration of overdrainage protection, not a guarantee against complications."
+    },
+    {
+     "t": "p",
+     "x": "Image-guided ventricular catheter placement can assist when anatomy is difficult. MRI-based fluid-dynamics measurements and emerging biomarkers are being investigated to refine selection, but they do not replace the clinical examination and established drainage assessment."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA advises that magnetic fields can inadvertently alter settings of certain programmable CSF valves [5]. MRI conditions and any required post-scan valve check depend on the exact implant. US safety information does not establish Indian authorisation or availability of a particular model. Confirm the intended device, its local regulatory status and manufacturer instructions before treatment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, persistent symptoms and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "NPH frequently overlaps with vascular cognitive impairment, Alzheimer-type pathology, Parkinsonian disorders or spinal stenosis. A mixed diagnosis does not necessarily rule out benefit, but expected gains may be restricted to particular functions. Clinical teams should set achievable goals such as safer transfers or walking with an aid rather than promising complete independence."
+    },
+    {
+     "t": "p",
+     "x": "When improvement is inadequate or symptoms recur, clinicians reassess the original diagnosis, valve setting, catheter patency, infection and other new illnesses. Excess drainage can cause headaches or subdural collections; inadequate diversion may allow NPH symptoms to persist. Not every recurrence requires another operation. Some patients benefit from carefully monitored valve adjustment, whereas mechanical failure or infection may require surgical revision. Sudden deterioration requires emergency assessment rather than waiting for a routine adjustment appointment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "NPH surgery success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "PENS trial, 2025; 99 selected adults [7]",
+       "At three months, active VP drainage improved gait speed by 0.23 m/s versus 0.03 m/s with placebo settings; estimated treatment difference 0.21 m/s. Cognitive and bladder measures did not differ significantly."
+      ],
+      [
+       "SINPHONI-2, 2015; 93 adults [8]",
+       "At three months, disability improved by at least one modified Rankin Scale point in 65% after early LP shunting versus 5% with delayed surgery. Open-label design limits interpretation."
+      ],
+      [
+       "October 2026 RCT meta-analysis; 224 adults [9]",
+       "Four trials supported gait and functional benefits; cognitive and urinary effects were more limited or uncertain. Major complication estimates remained imprecise."
+      ],
+      [
+       "2024 Cochrane review [10]",
+       "Supported short-term gait and disability benefit; uncertainty remained about cognition and adverse events before the larger PENS trial."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These results describe specific study populations. PENS enrolled drainage-responsive patients able to complete walking assessments and excluded certain higher-risk groups. Its three-month comparison cannot establish lifetime durability. A 2026 clinical review estimated that symptoms improve in approximately 70–90% of shunted iNPH patients across published evidence, but definitions and observation periods vary [2]."
+    },
+    {
+     "t": "p",
+     "x": "Assess gait, cognition and bladder function separately over time. A smaller ventricle on imaging is not sufficient evidence of functional success."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of NPH surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, medication review, anaesthetic preparation and a plan for postoperative observation are important, especially for older adults. Temporary wound soreness, fatigue and fluctuating mobility may occur. Older patients may also develop postoperative delirium, which requires clinical assessment rather than being dismissed as a normal part of recovery."
+    },
+    {
+     "t": "p",
+     "x": "Shunt drainage may be insufficient or excessive. Excessive drainage can cause positional headaches or subdural collections, including bleeding. Other possible complications include infection, obstruction, catheter displacement, intracranial bleeding, abdominal problems, seizures and anaesthesia-related events. Serious complications can cause permanent neurological impairment or death. The PENS trial reported more subdural bleeding and positional headaches with active drainage than with placebo settings [7]."
+    },
+    {
+     "t": "p",
+     "x": "Valve adjustment may help certain drainage problems, but infection, mechanical failure or significant bleeding can require further surgery. Regular follow-up and timely assessment of new symptoms remain essential, even after an initially successful procedure."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Wound care, neurological checks and supervised mobilisation"
+      ],
+      [
+       "Early weeks",
+       "Fall prevention, gradual activity and review of drainage-related symptoms"
+      ],
+      [
+       "Following months",
+       "Repeat walking and cognitive measures; valve review if indicated"
+      ],
+      [
+       "Long term",
+       "Maintain activity, monitor shunt function and manage other medical conditions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Walking may improve earlier than cognition or bladder control, but the pattern varies. Physiotherapy can help with gait, strength and transfers. Occupational therapy may identify safer bathroom access, walking aids and home modifications. Continue prescribed medicines unless the treating team changes them. Driving and independent travel require appropriate clinical and local legal clearance."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local assessment for severe or escalating headache, repeated vomiting, new weakness, seizures, increasing drowsiness, fever with wound redness or leakage, or abrupt confusion. Persistent positional headaches or a return of gait problems also need timely review. Shunt problems may require urgent review [11]."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for NPH surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A coordinated diagnostic pathway is particularly valuable for NPH because several common disorders of later life can produce similar symptoms. The potential advantage of attending an Indian tertiary neuroscience service is the opportunity to combine neurological examination, brain imaging, objective mobility assessment, anaesthetic evaluation and specialist shunt surgery within an organised treatment plan. Apollo Hospitals publicly describes NPH assessment and shunting services in Lucknow [12]; this confirms a reported service, not the availability of any particular valve or an individual appointment."
+    },
+    {
+     "t": "p",
+     "x": "For an older patient, the quality of perioperative care may matter as much as the operation itself. When comparing hospitals, assess access to geriatric medicine, internal medicine, rehabilitation, emergency imaging and management of subdural bleeding or shunt infection. A suitable facility should explain how it selects patients for diversion, measures functional improvement and handles postoperative adjustments. Where accreditation is important, verify the current certificate and its scope rather than relying on a general hospital-group claim."
+    },
+    {
+     "t": "p",
+     "x": "India may offer financially suitable options for some international families. However, affordability should be considered alongside the cost of diagnostic tests, travel, an attendant, accessible accommodation and any additional valve reviews. Obtain a written plan before making commitments. An inexpensive implant without compatible adjustment services at home can create avoidable long-term difficulties."
+    },
+    {
+     "t": "p",
+     "x": "For patients from abroad, we encourage comparison of the complete care pathway, including whether the proposed operation is appropriate at all. Urgent neurological deterioration should be assessed locally. Overseas treatment is an elective option only when the clinical team considers travel safe."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of NPH surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the diagnostic pathway, type of diversion, valve and accessories, anaesthetic requirements, length of admission and rehabilitation. A tap test, extended drainage admission or additional evaluation for dementia may be billed separately."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Preoperative assessment",
+       "MRI review, gait and cognitive testing, lumbar drainage and consultations"
+      ],
+      [
+       "Surgical package",
+       "Surgeon, anaesthesia, theatre and standard inpatient services"
+      ],
+      [
+       "Implant",
+       "Exact valve model, catheters, accessories and adjustment availability"
+      ],
+      [
+       "Additional care",
+       "Critical care, prolonged admission, repeat imaging or revision exclusions"
+      ],
+      [
+       "Aftercare and travel",
+       "Valve checks, rehabilitation, attendant expenses and accommodation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether follow-up adjustments are included and whether compatible equipment is available in your country. Obtain an individual written quotation and budget for unexpected medical needs."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek an adult hydrocephalus specialist who can explain diagnostic uncertainty, expected benefit by symptom and the rationale for valve selection. Ask how the unit evaluates gait before and after temporary drainage, manages anticoagulation and investigates persistent symptoms. A suitable hospital needs emergency neurosurgical support, imaging, infection management, rehabilitation and reliable access to the chosen valve programmer. Request clear responsibility for follow-up, including who can make adjustments and how urgent complications will be addressed after returning home."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your NPH treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share scans, symptom history, gait videos and medication list"
+      ],
+      [
+       "Specialist review",
+       "Clarify additional tests, potential benefit and alternatives"
+      ],
+      [
+       "Travel arrangements",
+       "Plan an attendant, mobility assistance and accessible accommodation"
+      ],
+      [
+       "During admission",
+       "Complete investigations, consent and treatment if indicated"
+      ],
+      [
+       "Before departure",
+       "Obtain implant card, current setting, reports and travel clearance"
+      ],
+      [
+       "After return",
+       "Arrange local neurological and shunt follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid booking non-changeable return flights before the assessment. Bring records of previous strokes, cognitive diagnoses, falls, anticoagulants and prior abdominal surgery. The treating team determines fitness to travel based on recovery, mobility and medical stability."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning NPH surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Watching a loved one struggle with worsening mobility or an uncertain dementia diagnosis is heart-wrenching, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send original brain images, clinical records and functional assessments so specialists can examine the true cause of disability. We help compare neurosurgical opinions, clarify temporary CSF drainage, non-surgical alternatives and expected symptom benefits, and obtain personalised written estimates detailing diagnostic, implant and potential extra charges."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments and interpretation where required. We coordinate admission, discharge and rehabilitation arrangements through a dedicated contact so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange your postoperative review and collect your operative report, implant identification, valve setting, medication instructions and fitness-to-travel assessment, encouraging you to locate a home clinician with shunt adjustment equipment beforehand. Once home, we keep you connected with your treating team, while local services handle emergencies. We do not determine surgical eligibility or guarantee functional recovery, costs or visa outcomes, as clinical decisions rest with doctors. Have an MRI ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Can NPH be mistaken for dementia?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Slowed thinking and declining independence can resemble dementia, but other neurological disorders may also coexist with NPH."
+    },
+    {
+     "t": "h3",
+     "x": "2. Must all three classic symptoms be present?"
+    },
+    {
+     "t": "p",
+     "x": "No. A specialist considers the entire clinical picture; gait impairment is particularly informative."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does normal spinal fluid pressure rule out hydrocephalus?"
+    },
+    {
+     "t": "p",
+     "x": "No. A single pressure measurement does not fully describe CSF dynamics."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will a negative tap test exclude surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Further assessment may be appropriate when clinical suspicion remains high."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can a shunt improve walking?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in appropriately selected patients. The degree and durability of improvement vary."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will memory and bladder control recover?"
+    },
+    {
+     "t": "p",
+     "x": "They may improve, but these outcomes are less predictable than walking improvement."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is an LP shunt better than a VP shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally preferable. Anatomy, medical history and follow-up arrangements influence selection."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can the valve setting change after MRI?"
+    },
+    {
+     "t": "p",
+     "x": "Certain magnetic valves can change settings. Follow the exact device instructions and arrange checks when required."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will the shunt need replacement?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Infection, obstruction or mechanical failure may require revision over time."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is age over 80 a contraindication?"
+    },
+    {
+     "t": "p",
+     "x": "Not by itself. Frailty, associated illness, goals and anaesthetic risk are more informative."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I travel home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual assessment and clearance by the treating team. Allow flexibility for review and adjustments."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if my walking worsens again?"
+    },
+    {
+     "t": "p",
+     "x": "Arrange prompt assessment for shunt problems and other medical causes. Sudden neurological changes require emergency care."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for NPH surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original MRI or CT images, symptom timeline, gait assessments and any previous drainage-test or shunt records through dheerajbojwani.com. We facilitate specialist opinions and individualised planning; the treating team determines suitability."
+    },
+    {
+     "t": "p",
+     "x": "This educational guide does not replace medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Normal Pressure Hydrocephalus Surgery in India | NPH",
+  "H1": "Normal Pressure Hydrocephalus (NPH) Surgery in India for International Patients",
+  "URL slug": "/normal-pressure-hydrocephalus-surgery-in-india/",
+  "Primary keyword": "Normal pressure hydrocephalus surgery in India",
+  "Secondary keywords": "NPH shunt surgery India; NPH surgery cost in India; programmable VP shunt; NPH tap test",
+  "Search intent": "Diagnosis, surgery, outcomes, cost and specialist assessment",
+  "Meta description": "Explore NPH surgery in India, including tap tests, VP and LP shunts, walking outcomes, risks, recovery and personalised treatment planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Japanese Society of NPH. Guidelines for management of idiopathic NPH, third edition. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33455998/"
+  },
+  {
+   "n": 2,
+   "text": "Maroufi et al. Idiopathic Normal Pressure Hydrocephalus: A Review. JAMA. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42734938/"
+  },
+  {
+   "n": 3,
+   "text": "DRAIN trial. Acetazolamide in idiopathic normal pressure hydrocephalus: phase 2 randomised trial. Lancet Neurol. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42127932/"
+  },
+  {
+   "n": 4,
+   "text": "Liu et al. Efficacy and safety of idiopathic NPH shunting: systematic review and meta-analysis. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40092087/"
+  },
+  {
+   "n": 5,
+   "text": "FDA. Magnetic Field Interference with Programmable CSF Shunts.",
+   "url": "https://www.fda.gov/medical-devices/cerebral-spinal-fluid-csf-shunt-systems/magnetic-field-interference-programmable-csf-shunts"
+  },
+  {
+   "n": 6,
+   "text": "Corin et al. Anti-siphon devices for preventing overdrainage in NPH: systematic review. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42486335/"
+  },
+  {
+   "n": 7,
+   "text": "Luciano et al. A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus. NEJM. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40960253/"
+  },
+  {
+   "n": 8,
+   "text": "Kazui et al. Lumboperitoneal shunt surgery for idiopathic NPH (SINPHONI-2). 2015.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25934242/"
+  },
+  {
+   "n": 9,
+   "text": "Altaha et al. CSF shunting for idiopathic NPH: meta-analysis of randomised controlled trials. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42825924/"
+  },
+  {
+   "n": 10,
+   "text": "Cochrane. Shunting for idiopathic normal pressure hydrocephalus. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39105473/"
+  },
+  {
+   "n": 11,
+   "text": "FDA. Risks of CSF Shunts.",
+   "url": "https://www.fda.gov/medical-devices/cerebral-spinal-fluid-csf-shunt-systems/risks-csf-shunts"
+  },
+  {
+   "n": 12,
+   "text": "Apollo Hospitals. Hydrocephalus treatment in Lucknow (service information).",
+   "url": "https://www.apollohospitals.com/book-doctor-appointment/hydrocephalus/lucknow/treatment"
+  }
+ ]
+}

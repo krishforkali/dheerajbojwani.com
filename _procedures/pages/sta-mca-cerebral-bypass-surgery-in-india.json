@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "STA-MCA Cerebral Bypass Surgery",
+ "fact_pills": [
+  "Scalp-to-brain bypass",
+  "Improve blood flow",
+  "Scalp artery",
+  "Small brain artery",
+  "Open microsurgery",
+  "General",
+  "Several hours",
+  "Often 3–5 days",
+  "Often several weeks",
+  "Several weeks",
+  "Bypass surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull showing arteries on the brain surface for a bypass"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a scalp artery stitched to a brain artery",
+   "caption": "Surgical view: the scalp artery stitched to a brain artery."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a narrowed brain artery and reduced blood flow",
+   "caption": "Before surgery: a narrowed artery reduces blood flow to the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with an open bypass bringing blood to the brain",
+   "caption": "After surgery: the open bypass brings blood to the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of the scalp artery and planned skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain surface and arteries being exposed"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments stitching the two arteries"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap with a gap for the donor artery"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Donor and brain arteries chosen."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull opened and vessels exposed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scalp artery joined to brain artery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone replaced, donor artery protected."
+  }
+ ]
+}

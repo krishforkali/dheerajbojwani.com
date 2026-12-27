@@ -1,0 +1,785 @@
+{
+ "source": "Neuro_057_Balloon_Assisted_Aneurysm_Coiling_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 057",
+ "title": "Balloon-Assisted Aneurysm Coiling in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of balloon-assisted aneurysm coiling",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain aneurysm is an abnormal bulge in an artery wall. A broad opening into its parent artery can make standard coiling difficult because coils may extend into normal circulation. Balloon-assisted coiling (BAC), also called balloon remodelling, is an endovascular technique designed to address this problem."
+    },
+    {
+     "t": "p",
+     "x": "A temporary inflatable balloon supports the opening while detachable coils are placed inside the aneurysm. The balloon is removed at the end of treatment; the coils remain. The objective is aneurysm exclusion while preserving brain circulation."
+    },
+    {
+     "t": "p",
+     "x": "For planned treatment in India, we facilitate specialist assessment of anatomy, alternatives and individual risks. A suspected ruptured aneurysm requires immediate emergency care locally, rather than international travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Balloon-assisted coiling: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Clinical indication",
+       "Selected broad-necked intracranial saccular aneurysms requiring treatment"
+      ],
+      [
+       "Approach",
+       "Image-guided catheter intervention via an artery, usually groin or wrist"
+      ],
+      [
+       "Objective",
+       "Stable coil placement and aneurysm exclusion while preserving normal vessels"
+      ],
+      [
+       "Permanent implant",
+       "Detachable coils; no permanent balloon or planned stent in BAC alone"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia; individualised where appropriate"
+      ],
+      [
+       "Procedure duration",
+       "Often one to several hours, depending on anatomy and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Often overnight to several days in elective cases; longer after rupture"
+      ],
+      [
+       "Initial recovery",
+       "Several days to weeks for uncomplicated planned treatment"
+      ],
+      [
+       "Stay in India",
+       "Allow time for assessment, treatment and review before travel clearance"
+      ],
+      [
+       "Treating specialist",
+       "Neurointerventional radiologist or appropriately trained endovascular neurosurgeon or neurologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timings are indicative; haemorrhage and associated brain injury may substantially prolong care [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding aneurysm anatomy and the wide neck",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The neck of a saccular aneurysm is the opening into its bulging sac. A wide neck is commonly defined as at least 4 mm across or a dome-to-neck ratio below 2, although individual studies use different definitions. A broad opening provides less support for the coil mass."
+    },
+    {
+     "t": "p",
+     "x": "At a bifurcation, branches may arise from or near the neck. Coil protrusion can obstruct their blood supply. Temporary balloon support helps shape the coil mass at this interface, without creating a permanent scaffold in the parent artery."
+    },
+    {
+     "t": "p",
+     "x": "Unlike balloon angioplasty, the purpose is not to widen a narrowed artery. In a fusiform aneurysm, the vessel itself is expanded over a length rather than forming a discrete sac. Such anatomy may require reconstructive treatment rather than balloon remodelling alone."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with balloon-assisted aneurysm coiling",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Wide-neck unruptured saccular aneurysm",
+       "Enable preventive occlusion where intervention is justified"
+      ],
+      [
+       "Ruptured wide-neck aneurysm",
+       "Secure the bleeding source without a permanent stent where feasible"
+      ],
+      [
+       "Selected sidewall aneurysm",
+       "Support coils across a broad opening"
+      ],
+      [
+       "Selected bifurcation aneurysm",
+       "Reduce coil protrusion while preserving adjacent arterial branches"
+      ],
+      [
+       "Selected recurrent coiled aneurysm",
+       "Support additional coils within a suitable residual sac"
+      ],
+      [
+       "Difficult coil stability during planned embolisation",
+       "Provide temporary support if anatomy permits safe balloon use"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A wide neck alone does not establish the need for intervention; overall risk determines treatment."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The specialist considers balloon assistance when the aneurysm warrants treatment, standard coils are unlikely to remain stable, and temporary balloon placement can be achieved without unacceptable risk to the parent vessel. Sac shape, branch anatomy and arterial access matter. Avoiding a permanent stent can be valuable when antiplatelet treatment would complicate other necessary care."
+    },
+    {
+     "t": "p",
+     "x": "Age, prior haemorrhage, family history, hypertension, smoking, aneurysm growth and location inform preventive treatment. Observation may be preferable if treatment risk exceeds expected rupture risk"
+    },
+    {
+     "t": "p",
+     "x": "[3]. Difficult access, branch incorporation, poor tolerance of interrupted flow or an ill-defined sac may favour alternatives. Kidney disease, contrast allergy and bleeding risk require individual preparation."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "Sudden extremely severe headache, collapse, seizure, new weakness, speech difficulty or sudden loss of vision may signal bleeding or stroke. Call local emergency services immediately. Do not wait for a remote opinion or arrange a flight."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical management and alternatives to balloon assistance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Imaging surveillance and risk-factor management",
+       "Selected stable unruptured aneurysms where intervention risk outweighs expected benefit"
+      ],
+      [
+       "Simple coiling",
+       "A stable coil configuration is possible without additional support"
+      ],
+      [
+       "Stent-assisted coiling",
+       "Permanent neck scaffolding is needed and antiplatelet therapy is acceptable"
+      ],
+      [
+       "Intrasaccular flow disruption",
+       "Selected wide-neck bifurcation aneurysms with suitable geometry"
+      ],
+      [
+       "Flow diversion",
+       "Selected lesions where reconstruction of the parent artery is appropriate; closure may be delayed"
+      ],
+      [
+       "Microsurgical clipping",
+       "Anatomy favours direct exclusion, especially where branch preservation or clot evacuation is important"
+      ],
+      [
+       "Bypass with aneurysm exclusion",
+       "Unusual complex lesions where conventional exclusion would threaten essential blood supply"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For acute rupture, primary coiling or clipping is generally preferred over permanent stent-based devices when feasible [1]. Balloon assistance also introduces device and flow-interruption risks."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Establishes baseline function and signs of nerve compression or stroke"
+      ],
+      [
+       "Non-contrast CT brain",
+       "Detects acute haemorrhage and hydrocephalus when suspected"
+      ],
+      [
+       "CT angiography (CTA)",
+       "Maps the aneurysm, neck, branches and access anatomy"
+      ],
+      [
+       "Magnetic resonance angiography (MRA)",
+       "Provides vascular assessment without X-ray radiation; useful in selected surveillance settings"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines detailed vessel geometry, flow patterns and treatment feasibility"
+      ],
+      [
+       "Three-dimensional rotational angiography",
+       "Helps assess complex neck geometry and branch origins"
+      ],
+      [
+       "Blood count, coagulation and kidney function",
+       "Evaluates bleeding risk and contrast-related considerations"
+      ],
+      [
+       "Medical and anaesthetic review",
+       "Assesses cardiovascular, respiratory and other procedural risks"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Provide original imaging files, including previous treatment studies, not just photographs of reports. Tell the team about previous contrast reactions, pregnancy possibility, and all medicines including anticoagulants and antiplatelet drugs. Do not independently discontinue prescribed treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is balloon-assisted coiling performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and catheter access"
+    },
+    {
+     "t": "p",
+     "x": "Under appropriate anaesthesia, the specialist uses image guidance to reach the cerebral circulation through a small arterial puncture."
+    },
+    {
+     "t": "h3",
+     "x": "Temporary balloon support and coil placement"
+    },
+    {
+     "t": "p",
+     "x": "A small compliant balloon is positioned across or adjacent to the aneurysm neck within the parent vessel. Its temporary inflation creates a boundary to support the coil mass while coils are delivered through a separate microcatheter into the sac. Angiographic monitoring and balloon deflation permit assessment of coil stability and arterial circulation."
+    },
+    {
+     "t": "h3",
+     "x": "Final assessment and observation"
+    },
+    {
+     "t": "p",
+     "x": "The balloon and catheters are removed when treatment is completed. Angiography documents residual aneurysm filling and vessel patency. Staff monitor neurological function, circulation and the arterial puncture site. In a ruptured aneurysm, further neurocritical care is directed at the effects of the haemorrhage itself [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of balloon remodelling and relevant devices",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or component",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Single-balloon remodelling",
+       "Temporary support across a suitable aneurysm neck"
+      ],
+      [
+       "Bifurcation remodelling",
+       "Selected balloon shapes may help protect branching vessels; anatomy must be suitable"
+      ],
+      [
+       "Dual-balloon assistance",
+       "Occasionally considered for complex branch geometry; additional device complexity"
+      ],
+      [
+       "Dual-lumen balloon catheter",
+       "Combines balloon and working lumen in certain designs; use depends on device indication"
+      ],
+      [
+       "Detachable framing and filling coils",
+       "Form and fill the coil mass; final stability must persist after deflation"
+      ],
+      [
+       "Rescue stent or alternative treatment",
+       "May be required if the coil mass cannot be stabilised or a vessel is threatened"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "BAC alone generally avoids stent-specific ongoing antiplatelet requirements, but unplanned stenting can change the medication regimen."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Improved balloon compliance, catheter navigation and three-dimensional angiographic imaging help operators work with difficult vascular geometry. Coils vary in shape and softness; technical refinements do not eliminate recurrence risk."
+    },
+    {
+     "t": "p",
+     "x": "The May 2026 European multidisciplinary guideline on aneurysmal subarachnoid haemorrhage assessed adjunctive endovascular techniques and emphasised the limited randomised evidence specific to them [4]. A November 2026 response clarified that the original ISAT publication did not quantify balloon use, and that the guideline's recommendation for regular coiling cannot be interpreted as direct randomised proof for balloon-assisted coiling [5]."
+    },
+    {
+     "t": "p",
+     "x": "Device authorisation is product and jurisdiction specific. Confirm the proposed balloon and coil models, their intended use, local availability and any off-label considerations with the treating hospital. Evidence for one device does not establish equivalence."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex aneurysms and repeat treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Aneurysms incorporating major arterial branches, those with substantial thrombus or those located in very tortuous vessels may be unsuitable for uncomplicated balloon support. In large aneurysms, coiling may not resolve mass effect or provide durable closure; staged or alternative treatment may be necessary."
+    },
+    {
+     "t": "p",
+     "x": "After earlier coiling, coil compaction, aneurysm enlargement or persistent flow can create a remnant. The need for retreatment depends on the extent of filling, evolution over time and previous rupture status. A small stable neck remnant does not always require another intervention. Imaging helps determine whether repeat coiling, stent support, flow diversion or clipping is appropriate; retreatment has its own risks."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success includes aneurysm closure, normal arterial flow, neurological function and long-term protection against bleeding. These endpoints differ."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "CLARITY (2011), ruptured aneurysms [6]",
+       "Adequate immediate closure was reported in 94.9% (150/158) with balloon remodelling versus 88.7% (534/602) with standard coiling. Treatment-related safety was comparable in this non-randomised multicentre comparison."
+      ],
+      [
+       "ATENA (2009), unruptured aneurysms [7]",
+       "Among 547 patients, procedural adverse events occurred in 11.7% of balloon-assisted cases and 10.8% of standard coiling cases. These included events without clinical consequences; morbidity and mortality did not differ significantly."
+      ],
+      [
+       "Huang et al. (2026), 120 patients [8]",
+       "In selected unruptured wide-neck anterior circulation aneurysms, immediate complete closure was 63.79% with BAC and 87.10% with stent assistance. At 12 months, recurrence-free proportions were 79.31% and 88.71%, respectively, without a statistically significant difference."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2026 study was retrospective, with limited sample size and possible selection bias; its results do not prove that stents are universally preferable. CLARITY assessed adequate occlusion, which can include a neck remnant, rather than exclusively complete occlusion. ATENA assessed procedural safety in an earlier device era. Randomised evidence specific to BAC remains limited [4,5]. Group outcomes cannot predict personal results."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of balloon-assisted aneurysm coiling",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, appropriate preparation and continuous imaging help the team balance aneurysm closure with preservation of brain circulation. Temporary soreness or bruising at the arterial access site, fatigue and headache may occur during recovery. Medicines and observation are tailored to the aneurysm and clinical situation."
+    },
+    {
+     "t": "p",
+     "x": "Balloon assistance carries risks of clot formation, temporary interruption of arterial flow, vessel injury, coil displacement and aneurysm perforation or bleeding. Stroke, persistent neurological impairment and death are possible. Other considerations include contrast reactions, kidney injury, access-site bleeding, infection and anaesthetic complications. An unexpected requirement for a stent can introduce further medication and bleeding considerations."
+    },
+    {
+     "t": "p",
+     "x": "Residual aneurysm filling or later reopening may require imaging surveillance or retreatment. For patients treated after rupture, hydrocephalus, delayed cerebral ischaemia and other consequences of the initial haemorrhage may affect recovery independently of the technical treatment result. The specialist should explain these risks in the context of your particular anatomy and overall health."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "First hours",
+       "Neurological observation, blood pressure monitoring and puncture-site checks"
+      ],
+      [
+       "Early hospital recovery",
+       "Mobilisation when safe; review of imaging, symptoms and medication requirements"
+      ],
+      [
+       "First days to weeks",
+       "Gradual return to everyday activity after uncomplicated elective care, guided by the team"
+      ],
+      [
+       "After haemorrhage",
+       "Potentially prolonged admission and individualised physical, occupational, speech or cognitive rehabilitation"
+      ],
+      [
+       "Months and beyond",
+       "Vascular surveillance, risk-factor management and treatment of residual symptoms"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Follow wound care, activity and medication instructions. Fatigue or cognitive difficulties after rupture may require rehabilitation. A 2024 expert consensus proposes initial imaging at three to six months following endovascular coil treatment, with subsequent intervals adapted to findings and recurrence risk [9]. The treating team decides whether MRA or DSA is appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe headache, new weakness, confusion, seizure, fainting, speech difficulty, uncontrolled puncture-site bleeding or a cold painful access limb requires immediate emergency evaluation. Do not wait for an overseas appointment. Air travel requires explicit clinical clearance, particularly after haemorrhage or a neurological complication."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for balloon-assisted aneurysm coiling?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Neurovascular treatment options"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian neurointerventional departments provide balloon-assisted coiling alongside conventional coiling, stent-assisted techniques and other aneurysm treatments [10]. This breadth matters for patients with difficult neck geometry because the preliminary treatment plan may need to change after detailed angiography. Seek centres where endovascular specialists and cerebrovascular neurosurgeons can jointly evaluate alternatives rather than assuming that the first suggested device is the only suitable choice."
+    },
+    {
+     "t": "h3",
+     "x": "Infrastructure and continuity of care"
+    },
+    {
+     "t": "p",
+     "x": "An appropriately equipped angiographic suite, neuroanaesthesia, intensive care support and access to urgent neurosurgical intervention are important considerations. Ask whether suitable balloon and coil models are available for your particular aneurysm, whether an alternative device can be obtained if required, and how the team handles possible arterial complications. International patients should also check the centre's ability to supply implant documentation and original angiographic images for future follow-up. Verify accreditation status and the relevant scope rather than relying on promotional descriptions."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Planned treatment in India may be financially feasible for some patients who need specialised aneurysm evaluation. Comparing written estimates can clarify the impact of disposable devices, imaging and hospital observation on the overall cost. Include rehabilitation and future surveillance when comparing options. A shorter hospital stay after catheter treatment does not necessarily mean a shorter medically appropriate overseas stay."
+    },
+    {
+     "t": "p",
+     "x": "We encourage patients to consider India only when their condition is stable enough for planned travel and a receiving specialist has reviewed their records. Recent haemorrhage or new neurological symptoms require immediate local care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of balloon-assisted aneurysm coiling in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no single reliable package price for all broad-necked aneurysms. Aneurysm size and location, device requirements, hospital care and the possibility of alternative treatment influence the final estimate."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Items to clarify in the written quotation"
+     ],
+     "rows": [
+      [
+       "Specialist evaluation",
+       "Consultations, imaging review and additional diagnostic angiography"
+      ],
+      [
+       "Procedure and anaesthesia",
+       "Professional fees, angiographic suite and monitoring"
+      ],
+      [
+       "Disposable devices",
+       "Balloon catheter, coils, microcatheters and any additional implants"
+      ],
+      [
+       "Hospital care",
+       "Ward, ICU allowance, medicines, investigations and nursing"
+      ],
+      [
+       "Unplanned care",
+       "Additional devices, prolonged admission, treatment of complications or retreatment"
+      ],
+      [
+       "Follow-up and travel",
+       "Repeat imaging, rehabilitation, attendant accommodation and transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request clarification of how extra coils or a change to stent assistance would affect the quote. Long-term surveillance in the home country is generally a separate expense unless explicitly covered. Compare clinical suitability and quality alongside cost, rather than assuming the lowest quotation is preferable."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about the specialist's experience with aneurysms of comparable neck anatomy, branch involvement and rupture status. Ask how the team evaluates balloon safety, coil stability and contingency options."
+    },
+    {
+     "t": "p",
+     "x": "Confirm neurocritical care capability, surgical backup, imaging quality, device documentation and follow-up arrangements. Ask for audited outcome data with clearly defined endpoints, where available, rather than accepting an advertised success percentage. Clarify responsibility for medication and imaging follow-up."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your balloon-assisted coiling treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, organise CTA, MRA or DSA datasets, previous procedure records, symptom history, medical conditions and medicines. The receiving specialist and local clinician should agree whether travel is safe. A preliminary plan may change once additional imaging is obtained in India."
+    },
+    {
+     "t": "p",
+     "x": "During admission, discuss implants, contingency options and anticipated stay. At discharge, obtain the procedure report, device details, angiographic findings, access-site instructions and medication plan. Schedule review before departure and identify a local clinician who can oversee future imaging. Arrange secure image transfer for follow-up."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning balloon-assisted coiling in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Hearing that an aneurysm needs balloon-assisted coiling can sound intimidating, yet you should not have to interpret complex device plans alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your vascular imaging, clinical information and original angiographic files so neurovascular teams can explain why balloon support is proposed, whether observation or another intervention is reasonable, and what limitations exist—helping you compare full treatment plans, not just device names. We also obtain individual written hospital estimates detailing balloon and coil inclusions, possible additional implants and hospital monitoring, updating details if the plan changes."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for you and your attendant, airport transfers, suitable accommodation, appointments, language interpretation when required, admission, discharge and advised rehabilitation referrals, with a dedicated contact easing hospital communication so your family can focus on recovery while clinicians retain responsibility for medical decisions, medication changes and emergency interventions."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we gather angiographic images, implant records and discharge summaries, coordinate readiness-for-travel assessment with your doctors, and help plan repeat imaging and local specialist review, staying connected with your treating team afterwards. Have a question or angiographic files ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is balloon-assisted coiling a type of open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is a catheter-based endovascular procedure. It does not normally require a skull opening, but remains a significant medical intervention with potentially serious risks."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does the balloon stay inside my brain?"
+    },
+    {
+     "t": "p",
+     "x": "No. In balloon remodelling the balloon is temporary and is removed. The detachable coils remain in the aneurysm."
+    },
+    {
+     "t": "h3",
+     "x": "3. Why is balloon support needed for a wide neck?"
+    },
+    {
+     "t": "p",
+     "x": "The broad opening can allow coils to project into the parent artery. The temporary balloon supports their placement and helps the team assess stability before completing treatment."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is balloon assistance better than a stent?"
+    },
+    {
+     "t": "p",
+     "x": "Not for every patient. Stents offer lasting scaffolding but require particular medication management. Balloon support avoids a permanent scaffold when coils remain stable independently."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can I avoid dual antiplatelet therapy?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, if treatment is completed without a stent. However, medicines depend on individual circumstances and unexpected device requirements. Follow the specialist's prescription."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can a ruptured aneurysm be treated this way?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, selected ruptured wide-neck aneurysms can be treated with balloon assistance. Rupture is an emergency and requires immediate treatment locally, not planned international travel."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will the aneurysm be completely closed immediately?"
+    },
+    {
+     "t": "p",
+     "x": "Complete closure is desirable when safe, but a small residual neck may be accepted to protect a branch. The final angiogram guides subsequent management."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can a balloon-assisted coiled aneurysm reopen?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Coil compaction or aneurysm growth can lead to recurrent filling. Follow-up imaging remains important even when the initial result is satisfactory."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is MRI safe after coiling?"
+    },
+    {
+     "t": "p",
+     "x": "Many modern coils are MR conditional. The radiology team must confirm the exact implanted devices and their conditions for scanning using your implant documentation."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if the balloon cannot support the coils adequately?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team may revise the strategy, use an alternative adjunct or recommend a different procedure. Ask about this contingency before elective treatment."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I return to my country?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team assesses neurological stability, access-site recovery, medication needs and follow-up requirements. Patients recovering from haemorrhage often need a longer stay."
+    },
+    {
+     "t": "h3",
+     "x": "12. What documents are needed for a second opinion?"
+    },
+    {
+     "t": "p",
+     "x": "Share original vascular images, written reports, prior treatment details, symptom history, current medicines and relevant medical conditions."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for balloon-assisted aneurysm coiling in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your reports and original vascular imaging with Dr Dheeraj Bojwani Consultants for coordination of a specialist opinion, clinically suitable treatment alternatives and a personalised written estimate for planned care. Final decisions follow clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Balloon-Assisted Aneurysm Coiling in India | Patient Guide",
+  "H1": "Balloon-Assisted Aneurysm Coiling in India for International Patients",
+  "URL slug": "/neurosurgery/balloon-assisted-aneurysm-coiling-in-india/",
+  "Primary keyword": "Balloon-assisted aneurysm coiling in India",
+  "Secondary keywords": "Wide-neck brain aneurysm treatment; balloon remodelling; balloon-assisted coiling cost in India; BAC versus SAC",
+  "Search intent": "Compare suitability, treatment alternatives, outcomes, recovery and costs",
+  "Meta description": "Understand balloon-assisted aneurysm coiling in India, wide-neck aneurysm options, evidence, recovery, surveillance and personalised treatment costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Hoh et al. AHA/ASA guideline for aneurysmal subarachnoid hemorrhage. Stroke, 2023.",
+   "url": "https://doi.org/10.1161/STR.0000000000000436"
+  },
+  {
+   "n": 2,
+   "text": "ACR/RSNA. Brain Aneurysm Embolization. RadiologyInfo.",
+   "url": "https://www.radiologyinfo.org/en/info/dc-embol"
+  },
+  {
+   "n": 3,
+   "text": "ESO guidelines on management of unruptured intracranial aneurysms. 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446328/"
+  },
+  {
+   "n": 4,
+   "text": "Vergouwen et al. ESO/EANS/ESMINT guideline on aneurysmal subarachnoid haemorrhage. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42095754/"
+  },
+  {
+   "n": 5,
+   "text": "Vergouwen et al. Response letter. European Stroke Journal, 30 November 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817884/"
+  },
+  {
+   "n": 6,
+   "text": "Pierot et al. CLARITY: remodelling versus conventional coiling in ruptured aneurysms. Radiology, 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21131582/"
+  },
+  {
+   "n": 7,
+   "text": "Pierot et al. ATENA: safety of remodelling versus standard coiling in unruptured aneurysms. Radiology, 2009.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19318586/"
+  },
+  {
+   "n": 8,
+   "text": "Huang et al. Endovascular stent-assisted coil embolization for aneurysm treatment: clinical outcomes at 12 months. BMC Neurology, 2026; early accepted version.",
+   "url": "https://doi.org/10.1186/s12883-026-05187-8"
+  },
+  {
+   "n": 9,
+   "text": "Cho et al. Imaging follow-up strategy after endovascular treatment of intracranial aneurysms. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38523549/"
+  },
+  {
+   "n": 10,
+   "text": "MGUMST. Neuro-radiology department service overview (Indian service availability).",
+   "url": "https://www.mgumst.org/department/neuro-radiology/overview"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Endonasal Brain Surgery",
+ "fact_pills": [
+  "Nose + sinuses",
+  "Remove or sample",
+  "Pituitary + midline",
+  "Usually general",
+  "Often several hours",
+  "Commonly a few days",
+  "Several weeks",
+  "Several weeks",
+  "Neuro + ENT team",
+  "Scans + hormones"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope passed through the nose towards the base of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated view through the nasal passages with an endoscope camera and a working tool at the tumour",
+   "caption": "Surgical view: camera and tool reach the tumour through the nose."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a tumour above the sphenoid sinus pressing on the base of the brain",
+   "caption": "Before surgery: the tumour presses on the base of the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared space and a tissue flap sealing the opening",
+   "caption": "After surgery: the space is cleared and sealed with a tissue flap."
+  },
+  "step-1": {
+   "alt": "Illustration of the nasal route towards the base of the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments opening the skull base through the nose"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a tumour from below"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap placed over the skull base opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Route planned through the nose."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull base opened to reach the target."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Lesion removed under visual control."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Opening repaired with living tissue."
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "source": "Neuro_159_Stereotactic_Radiosurgery_for_Trigeminal_Neuralgia_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 159",
+ "title": "Stereotactic Radiosurgery for Trigeminal Neuralgia in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic radiosurgery for trigeminal neuralgia",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For someone living with trigeminal neuralgia (TN), a light touch to the face, a conversation or a meal can provoke sudden, intense electrical pain. When medication fails to control these attacks or causes unacceptable adverse effects, a specialist may discuss procedures that reduce abnormal pain transmission. Stereotactic radiosurgery (SRS) offers one such approach without an incision into the skull or a needle entering the trigeminal nerve."
+    },
+    {
+     "t": "p",
+     "x": "SRS concentrates radiation on a small segment of the trigeminal nerve inside the skull. The treatment produces biological changes that gradually modify nerve function. Despite its name, radiosurgery does not involve cutting tissue with a surgical blade. It does not remove a compressing blood vessel or repair the nerve."
+    },
+    {
+     "t": "p",
+     "x": "Pain relief may develop over weeks or months, rather than immediately. We facilitate specialist opinions for international patients to determine whether this delayed response is acceptable and whether another approach could be more suitable. [1–3]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Stereotactic radiosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Objective",
+       "Reduce disabling trigeminal neuralgia attacks"
+      ],
+      [
+       "Approach",
+       "External, highly focused image-guided radiation"
+      ],
+      [
+       "Common platforms",
+       "Gamma Knife, suitable LINAC systems and CyberKnife"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake; local anaesthesia for frame placement if required"
+      ],
+      [
+       "Treatment duration",
+       "Often completed within one day; preparation and delivery time vary"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient; observation or admission if clinically indicated"
+      ],
+      [
+       "Pain response",
+       "Gradual; may take weeks or several months"
+      ],
+      [
+       "Physical recovery",
+       "Frequently brief; sensory effects can develop later"
+      ],
+      [
+       "Stay in India",
+       "Individualised around assessment, planning, treatment and travel clearance"
+      ],
+      [
+       "Specialists",
+       "Functional neurosurgeon, radiation oncologist and medical physicist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations, not guaranteed timelines. A patient may return home before the full clinical effect is known."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the trigeminal nerve and facial pain",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The fifth cranial nerve carries sensation from the face to the brainstem. It also supplies muscles involved in chewing through its mandibular division. Its cisternal portion, between the brainstem and the trigeminal ganglion, is a common radiosurgical target."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Nerve division",
+      "Principal sensory distribution"
+     ],
+     "rows": [
+      [
+       "V1 (ophthalmic)",
+       "Forehead, upper eyelid and cornea"
+      ],
+      [
+       "V2 (maxillary)",
+       "Cheek, upper lip and upper teeth"
+      ],
+      [
+       "V3 (mandibular)",
+       "Lower jaw, lower lip and lower teeth"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Classical TN involves neurovascular compression associated with structural changes in the nerve root. Injury to myelin, the insulation surrounding nerve fibres, can contribute to abnormal impulses. Idiopathic TN is diagnosed when investigations do not demonstrate a sufficient underlying cause. Secondary TN can result from multiple sclerosis (MS), a tumour or another neurological disorder. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "Radiation modifies nerve signalling through a focal tissue effect. The intended reduction in pain must be balanced against altered sensation. Continuous background pain can coexist with typical attacks and may respond differently."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential role of SRS"
+     ],
+     "rows": [
+      [
+       "Classical TN",
+       "Alternative when decompression is unsuitable or declined"
+      ],
+      [
+       "Idiopathic TN",
+       "Consider after appropriate medication and procedural assessment"
+      ],
+      [
+       "MS-associated TN",
+       "Selected refractory cases; discuss variable durability"
+      ],
+      [
+       "Recurrent TN after decompression",
+       "Possible alternative to another open operation"
+      ],
+      [
+       "Recurrence after percutaneous treatment",
+       "Consider sensory status and prior response"
+      ],
+      [
+       "Recurrence after prior SRS",
+       "Selected repeat treatment with cumulative radiation review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "SRS directed at the trigeminal nerve is not a routine treatment for dental pain, migraine, temporomandibular disorders or persistent idiopathic facial pain. A tumour responsible for neuralgia may require a separate disease-specific treatment plan."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A suitable candidate generally has a confirmed diagnosis, disabling attacks despite appropriate medication or poor medication tolerance, and a target that can be defined safely on planning images. Age, frailty, cardiopulmonary disease and previous cranial operations may influence the choice of a non-incisional approach."
+    },
+    {
+     "t": "p",
+     "x": "Patients with clear vascular compression and acceptable operative fitness should also discuss microvascular decompression (MVD), which addresses the mechanical cause. For those requiring rapid relief, percutaneous intervention may be more practical than waiting for a radiation response. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "Prior irradiation near the brainstem, significant baseline facial numbness, corneal disease, inability to tolerate immobilisation and unsuitable imaging require additional assessment. Pregnancy requires particular radiation safety consideration. If the diagnosis is uncertain, clarify it before proceeding with an irreversible intervention."
+    },
+    {
+     "t": "p",
+     "x": "Inability to drink because of pain, severe dehydration, new facial weakness, double vision or acute neurological symptoms requires urgent local medical assessment. Do not postpone necessary care to travel internationally."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Carbamazepine and oxcarbazepine are established first-line medicines. Other medicines, including lamotrigine, baclofen or gabapentin, may be considered in selected cases. Monitoring for adverse effects, interactions and relevant blood abnormalities is important. [1,2]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "Reason to consider"
+     ],
+     "rows": [
+      [
+       "Medication adjustment",
+       "Appropriate when symptoms remain manageable and treatment is tolerated"
+      ],
+      [
+       "Microvascular decompression",
+       "Addresses demonstrable vascular compression without intentionally ablating the nerve"
+      ],
+      [
+       "Radiofrequency rhizotomy",
+       "Can provide rapid, division-directed relief; sensory changes are a concern"
+      ],
+      [
+       "Balloon compression",
+       "Needle-based mechanical injury; often rapid response"
+      ],
+      [
+       "Glycerol rhizotomy",
+       "Chemical injury to nerve fibres through a percutaneous approach"
+      ],
+      [
+       "Supportive pain care",
+       "Nutrition, psychological support and management of coexisting pain"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Each intervention differs in onset of benefit, anaesthesia requirements and risk of numbness. Comparative evidence does not establish a single optimal procedure for every individual."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The diagnostic consultation should identify the affected side, triggers, duration and frequency of attacks, periods of remission and any persistent pain between episodes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Records facial sensation, corneal reflex and other cranial nerve findings"
+      ],
+      [
+       "High-resolution brain MRI",
+       "Defines trigeminal anatomy and possible compression, tumour or demyelination"
+      ],
+      [
+       "Vascular MRI sequences",
+       "Clarify relationships between vessels and nerve"
+      ],
+      [
+       "Planning CT or MRI",
+       "Establishes stereotactic coordinates and treatment geometry"
+      ],
+      [
+       "Medication and laboratory review",
+       "Identifies drug toxicity, interactions and medical concerns"
+      ],
+      [
+       "Eye assessment when indicated",
+       "Documents ocular surface problems and impaired corneal sensation"
+      ],
+      [
+       "Previous procedural records",
+       "Establishes prior nerve injury, radiation exposure and treatment response"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Even if an overseas MRI confirms the diagnosis, the receiving centre may require a new scan compatible with its radiosurgery workflow. Bring original DICOM files, not screenshots alone. If MRI cannot be performed, specialists must determine whether alternative imaging can define the target adequately. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic radiosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Assessment and immobilisation"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the diagnosis, symptomatic side and consent. Depending on the system, a stereotactic head frame or a fitted immobilisation mask helps maintain positional accuracy. Local anaesthesia is generally used for frame fixation, and selected patients may require additional medication for comfort."
+    },
+    {
+     "t": "h3",
+     "x": "Imaging and treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "Images are transferred to planning software. The team identifies the relevant segment of the nerve and nearby sensitive structures, particularly the brainstem. A radiation oncologist, neurosurgeon and medical physicist review the proposed radiation distribution, verify positioning and complete safety checks."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation delivery and observation"
+    },
+    {
+     "t": "p",
+     "x": "The patient lies on the treatment couch while focused radiation is delivered. The beam itself is not felt. Staff monitor the patient and can communicate during treatment. After delivery, the frame or mask is removed and clinical observation follows. Discharge depends on comfort, neurological status and any sedation received."
+    },
+    {
+     "t": "p",
+     "x": "Continue prescribed medication until the treating clinician advises a change. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of radiosurgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Platform or technique",
+      "Distinguishing feature"
+     ],
+     "rows": [
+      [
+       "Gamma Knife",
+       "Multiple converging cobalt-source beams; extensive published TN experience"
+      ],
+      [
+       "Dedicated LINAC radiosurgery",
+       "Focused photon beams delivered by a linear accelerator with stereotactic guidance"
+      ],
+      [
+       "CyberKnife",
+       "Robotic linear accelerator using image guidance, generally with mask immobilisation"
+      ],
+      [
+       "Repeat radiosurgery",
+       "Individualised target and dose planning based on earlier radiation records"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The International Society of Stereotactic Radiosurgery (ISRS) evidence review includes all three major platform categories. Most historical data concern Gamma Knife, and direct prospective comparisons are limited. [3]"
+    },
+    {
+     "t": "p",
+     "x": "The selection of nerve segment and radiation distribution affects both pain control and sensory risk. Fractionation schedules commonly used for brain tumours should not automatically be applied to TN. Ask the centre whether its particular system and treatment protocol are used for functional trigeminal indications."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Thin-section MRI, image registration, improved treatment-planning software and position verification support accurate identification of the small nerve target. Frameless systems can avoid frame pins when the platform and protocol are appropriate, but require reliable immobilisation and motion assessment."
+    },
+    {
+     "t": "p",
+     "x": "Research continues into target location, dose distribution, treatment response prediction and the relationship between radiation exposure and facial numbness. These refinements may help tailor therapy; they do not eliminate the biological risks of nerve injury."
+    },
+    {
+     "t": "p",
+     "x": "The relevant device configuration, applicable regulatory authorisation, radiation facility licensing and local commissioning must be checked with the treating centre. Availability of a particular machine for tumour treatment does not establish experience treating TN."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrence and repeat radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recurrent shock-like pain after an initially successful procedure calls for renewed diagnostic review. A patient with persistent burning discomfort and reduced sensation may instead have a painful trigeminal neuropathy. Additional lesioning may worsen that problem."
+    },
+    {
+     "t": "p",
+     "x": "Following previous SRS, the team needs the original radiation plan, including target, dose distribution and brainstem exposure. Cumulative dose and baseline facial sensation are central to deciding whether another treatment is reasonable. A 2026 systematic review of repeat Gamma Knife treatment found favourable BNI I–III pain outcomes in 77% of patients, with sustained benefit in 62% at long-term follow-up; heterogeneous retrospective data limit individual prediction. [4]"
+    },
+    {
+     "t": "p",
+     "x": "MS-associated pain and bilateral TN need particularly individualised assessment. Treatment of one side may not address symptoms on the other. Bilateral sensory injury can interfere with eating and eye protection. Options after failure include medication adjustment, decompression when appropriate, percutaneous treatment or selected repeat radiation; none should be chosen automatically."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The Barrow Neurological Institute (BNI) pain scale distinguishes complete medication-free relief (grade I) from controlled pain with medication and inadequate control. A study reporting satisfactory pain control is not necessarily reporting complete freedom from medication."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "ISRS systematic review (2019) [3]",
+       "65 studies, 6,461 patients; evidence largely retrospective, predominantly Gamma Knife"
+      ],
+      [
+       "Historical classical TN cohort (497 patients) [5]",
+       "Estimated medication-free pain freedom: 64.9% at 5 years and 45.3% at 10 years"
+      ],
+      [
+       "Long-term cohort (2023) [6]",
+       "Among 103 evaluable patients followed for at least 10 years, attack cessation (BNI I–IIIa) fell from 82.5% initially to 58.2% at final assessment"
+      ],
+      [
+       "MVD versus SRS meta-analysis (8 Dec 2026) [7]",
+       "Four non-randomised studies, 600 idiopathic TN patients; MVD favoured for pain relief at up to 3 months and at 1–2 years"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The long-term cohort included only patients available for evaluation and used an endpoint broader than medication-free pain freedom. Selection, previous treatment and varying outcome definitions prevent direct numerical comparisons. The 2026 comparison may reflect differences in patients offered each procedure; it does not prove superiority for every patient."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, precise targeting and quality assurance help manage the risks of radiosurgery. Temporary discomfort at frame fixation sites, headache or fatigue may follow treatment. Pain may persist or fluctuate during the waiting period before the radiation effect develops, so a medication and support plan remains important."
+    },
+    {
+     "t": "p",
+     "x": "Facial numbness, tingling or unpleasant altered sensation can appear months after treatment. Reduced corneal sensation can interfere with eye protection and lead to ocular injury. In some patients sensory changes are permanent; painful numbness, including anaesthesia dolorosa, is a serious possible consequence. Unintended radiation injury to adjacent neurological structures is another potential risk."
+    },
+    {
+     "t": "p",
+     "x": "Previous lesioning or irradiation can complicate the balance between further pain relief and sensory preservation. Open surgical risks are avoided, but SRS is not risk-free. Your specialist should discuss the likelihood of incomplete relief, recurrence and further treatment in the context of your clinical history. [3,4,6]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical care priorities"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Observation, frame-site care if relevant, safe transport after sedation"
+      ],
+      [
+       "First days",
+       "Resume ordinary activities as tolerated; maintain prescribed pain treatment"
+      ],
+      [
+       "Following weeks to months",
+       "Monitor attack frequency, triggers, nutrition and medication response"
+      ],
+      [
+       "Later follow-up",
+       "Review recurrence, facial sensation, eye health and treatment satisfaction"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physical recovery can be much quicker than pain recovery. A daily pain diary should record the number of attacks, ability to eat and speak, medication use and adverse effects. The clinician can use this record when deciding whether to taper medication. Do not stop anticonvulsants abruptly without medical advice."
+    },
+    {
+     "t": "p",
+     "x": "New eye redness, blurred vision or reduced eye sensation needs prompt assessment. Sudden facial weakness, major neurological changes or severe new headache requires urgent local care. Seek immediate support if pain prevents fluid intake or causes thoughts of self-harm."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for stereotactic radiosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "For patients who have been advised to consider radiosurgery, India offers selected centres with established stereotactic radiation services and specialist neurosurgical assessment. Official hospital information confirms that Gamma Knife treatment for trigeminal neuralgia is offered at selected Indian facilities. [8,9]"
+    },
+    {
+     "t": "p",
+     "x": "A useful consultation considers whether your pain is truly trigeminal neuralgia and whether it is classical, idiopathic or secondary. A team able to discuss both functional neurosurgery and radiation treatment can explain the merits of decompression, percutaneous procedures and SRS rather than offering only the technology available in its own department."
+    },
+    {
+     "t": "h3",
+     "x": "Practical considerations for overseas patients"
+    },
+    {
+     "t": "p",
+     "x": "Radiosurgery may avoid prolonged inpatient recovery, particularly for a medically stable patient who does not need general anaesthesia. Nevertheless, persistent pain during the latency period may complicate travel and nutrition. A hospital with appropriate pain-management support and access to ophthalmic review may be valuable for patients with pre-existing facial sensory changes."
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may offer an affordable option for some families. Compare written estimates that cover the complete episode of care, including planning scans, specialist fees and follow-up. Verify hospital accreditation, radiation authorisation and the availability of a suitably experienced team rather than assuming every centre offers the same service."
+    },
+    {
+     "t": "p",
+     "x": "Because radiation-related sensory effects can emerge after departure, access to a local neurologist and eye-care professional is particularly important. International treatment is an elective option for stable patients, not a substitute for urgent care when severe symptoms develop."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of stereotactic radiosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the treating team's assessment, the equipment and immobilisation system, imaging requirements and whether this is initial or repeat radiation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quote component",
+      "Points to clarify"
+     ],
+     "rows": [
+      [
+       "Specialist assessments",
+       "Neurosurgery, radiation oncology and relevant additional opinions"
+      ],
+      [
+       "Imaging and planning",
+       "MRI or CT, image registration and dosimetry"
+      ],
+      [
+       "Treatment delivery",
+       "Platform charges, frame or mask, sedation if required"
+      ],
+      [
+       "Observation and medication",
+       "Day-care services, admission if needed, prescriptions"
+      ],
+      [
+       "Follow-up",
+       "Scheduled consultations, records and additional investigations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask which services are outside the package and how unexpected admission or additional care would be billed. Consider flights, attendant expenses, accommodation and follow-up at home separately. We assist with obtaining personalised written estimates after report review."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a multidisciplinary service with experience in functional cranial nerve radiosurgery, not merely a high volume of tumour irradiation. Ask how the team confirms the diagnosis, evaluates neurovascular compression, verifies the radiation plan and records outcomes. Experience managing repeat irradiation and facial sensory complications is important when previous treatments have failed."
+    },
+    {
+     "t": "p",
+     "x": "Request information about equipment maintenance, treatment-plan quality assurance, medical physics support and applicable radiation safety authorisations. Check whether the team can provide a second opinion regarding MVD or rhizotomy, and whether neurology and ophthalmology are accessible if needed. Ask how the team will manage uncontrolled pain while waiting for benefit."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your radiosurgery treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical actions"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share MRI DICOM files, medication history, previous operation or radiation records and pain diary"
+      ],
+      [
+       "On arrival",
+       "Attend clinical assessment; confirm diagnosis, treatment options and written quotation"
+      ],
+      [
+       "Planning and treatment",
+       "Complete required imaging, consent and stereotactic treatment"
+      ],
+      [
+       "Before departure",
+       "Review comfort, medication plan, eye symptoms and fitness for travel"
+      ],
+      [
+       "After returning home",
+       "Maintain local follow-up, pain records and access to specialist advice"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not assume that immediate pain freedom is required for discharge or that discharge automatically establishes fitness for a long flight. The treating team should determine whether you can travel safely with your current pain, medication effects and general medical condition. Obtain a treatment summary and radiation plan for future clinicians."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning radiosurgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering stereotactic radiosurgery, especially after earlier decompression, rhizotomy or radiation, can feel complex, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your MRI, symptoms and medication records so we can help identify the exact reports needed for specialist review across suitable centres. We help clarify whether a new procedure is reasonable or medical treatment should be reconsidered, comparing proposed approaches, recovery, time to pain relief, personalised written estimates, treatment inclusions and possible further intervention before you commit to travel."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and accompanying family with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation when required and admission or day-care coordination. A dedicated contact supports team communication and arranges prescribed supportive care if ongoing pain affects daily activities."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate the treating team's review, medical records and fitness-to-travel assessment, encouraging a clear plan for medication management, scheduled pain reviews and delayed sensory symptoms as improvement develops gradually. Clinical decisions rest with doctors, and we facilitate communication with your local clinician afterwards. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is stereotactic radiosurgery a brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "It is a focused radiation procedure, not an open operation. The trigeminal nerve is treated without a skull incision."
+    },
+    {
+     "t": "h3",
+     "x": "2. Will I feel the radiation?"
+    },
+    {
+     "t": "p",
+     "x": "The radiation itself is not felt. Frame fixation, if required, may cause discomfort managed by the clinical team."
+    },
+    {
+     "t": "h3",
+     "x": "3. How soon will the facial pain improve?"
+    },
+    {
+     "t": "p",
+     "x": "Benefit may develop over several weeks or months. Some patients do not respond adequately."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is radiosurgery better than microvascular decompression?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. MVD can address mechanical compression, whereas radiosurgery avoids open surgery but has a delayed effect and potential sensory complications."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can I have SRS if I have multiple sclerosis?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit, but the underlying disease and recurrence risk must be assessed individually."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will my face become numb?"
+    },
+    {
+     "t": "p",
+     "x": "It is possible, including delayed or permanent sensory change. Numbness is not required to establish that treatment has worked."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is Gamma Knife the only option?"
+    },
+    {
+     "t": "p",
+     "x": "No. Appropriately configured LINAC and CyberKnife systems may also treat TN. Experience and planning quality matter."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can treatment be repeated?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes, after reviewing prior radiation exposure, baseline sensation and alternative procedures."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I be radioactive afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "No. External-beam radiosurgery does not leave a radioactive source inside your body."
+    },
+    {
+     "t": "h3",
+     "x": "10. Do I need to stay in hospital?"
+    },
+    {
+     "t": "p",
+     "x": "Many patients are treated as outpatients. Medical conditions or sedation may require longer observation."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I stop my pain medication immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. Continue according to the prescribing clinician's instructions until a supervised adjustment is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I return home before pain relief develops?"
+    },
+    {
+     "t": "p",
+     "x": "Potentially, if the treating team confirms travel fitness and an appropriate medication and local follow-up plan is in place."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for radiosurgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI, pain history, current medicines and previous treatment records through dheerajbojwani.com. We facilitate specialist opinions and individualised estimates. Final recommendations depend on clinical evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This guide does not replace individual medical advice or emergency care. Independent clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Stereotactic Radiosurgery for Trigeminal Neuralgia in India",
+  "H1": "Stereotactic Radiosurgery for Trigeminal Neuralgia in India for International Patients",
+  "URL slug": "/neurosurgery/stereotactic-radiosurgery-for-trigeminal-neuralgia-in-india/",
+  "Primary keyword": "Stereotactic radiosurgery for trigeminal neuralgia in India",
+  "Secondary keywords": "Gamma Knife for trigeminal neuralgia India; facial pain radiosurgery; trigeminal neuralgia radiosurgery cost; non-incisional trigeminal neuralgia treatment",
+  "Search intent": "Eligibility, outcomes, procedure comparison, recovery and personalised cost",
+  "Meta description": "Explore stereotactic radiosurgery for trigeminal neuralgia in India, including Gamma Knife, pain relief, alternatives, risks and personalised treatment planning.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Bendtsen et al. European Academy of Neurology guideline on trigeminal neuralgia (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30860637/"
+  },
+  {
+   "n": 2,
+   "text": "Lambru et al. Trigeminal neuralgia: a practical guide (2021).",
+   "url": "https://pn.bmj.com/content/21/5/392"
+  },
+  {
+   "n": 3,
+   "text": "Tuleasca et al. Stereotactic radiosurgery for trigeminal neuralgia: a systematic review (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29701555/"
+  },
+  {
+   "n": 4,
+   "text": "Repeat Gamma Knife radiosurgery for recurrent trigeminal neuralgia: systematic review and meta-analysis (2026).",
+   "url": "https://doi.org/10.1007/s00701-026-06891-7"
+  },
+  {
+   "n": 5,
+   "text": "Long-term safety and efficacy of Gamma Knife surgery in classical trigeminal neuralgia: a 497-patient historical cohort study (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26339857/"
+  },
+  {
+   "n": 6,
+   "text": "Sato et al. Long-Term Results of Gamma Knife Radiosurgery for Trigeminal Neuralgia (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36586580/"
+  },
+  {
+   "n": 7,
+   "text": "Thaller et al. Microvascular decompression versus stereotactic radiosurgery for treatment of idiopathic trigeminal neuralgia: systematic review and meta-analysis (8 December 2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153159/"
+  },
+  {
+   "n": 8,
+   "text": "Fortis Healthcare. International Gamma Knife service (availability information).",
+   "url": "https://www.fortishealthcare.com/lp/internantional-gamma-knife"
+  },
+  {
+   "n": 9,
+   "text": "Apollo Hospitals. Stereotactic Radiosurgery (Gamma Knife) (availability information).",
+   "url": "https://www.apollohospitals.com/procedures/stereotactic-radiosurgery-gamma-knife"
+  }
+ ]
+}

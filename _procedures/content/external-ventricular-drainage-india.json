@@ -1,0 +1,735 @@
+{
+ "source": "Neuro_150_External_Ventricular_Drainage_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 150",
+ "title": "External Ventricular Drainage (EVD) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of external ventricular drainage (EVD)",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When cerebrospinal fluid accumulates inside the brain's fluid-filled cavities, pressure can rise and interfere with consciousness, movement and other vital neurological functions. This may occur suddenly after a brain haemorrhage, severe head injury or obstruction of normal fluid circulation. In these circumstances, a neurosurgeon may recommend external ventricular drainage (EVD)."
+    },
+    {
+     "t": "p",
+     "x": "An EVD is a temporary catheter placed into a brain ventricle and connected to a controlled external collection system. It allows excess cerebrospinal fluid (CSF) to leave the ventricles and, with an appropriate monitoring arrangement, helps the clinical team assess intracranial pressure. It is not a permanent implant or a cure for every cause of hydrocephalus. The underlying illness must also be treated."
+    },
+    {
+     "t": "p",
+     "x": "Acute hydrocephalus and neurological deterioration require immediate local emergency care. For families considering India after initial stabilisation, we facilitate specialist assessment of the underlying condition, whether further CSF diversion is necessary and the appropriate rehabilitation plan."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "External ventricular drainage: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main purpose",
+       "Temporary CSF diversion and, when configured, intracranial pressure monitoring"
+      ],
+      [
+       "Typical indications",
+       "Acute symptomatic hydrocephalus, selected severe brain injuries and temporary drainage after surgery"
+      ],
+      [
+       "Approach",
+       "Ventricular catheter through a small cranial opening"
+      ],
+      [
+       "Anaesthesia",
+       "Local anaesthesia with appropriate sedation or general anaesthesia, according to clinical status"
+      ],
+      [
+       "Procedure duration",
+       "Variable; often a short procedure, with additional time for stabilisation and imaging"
+      ],
+      [
+       "Hospitalisation",
+       "Monitored inpatient care throughout drainage; longer with severe neurological illness"
+      ],
+      [
+       "Drain duration",
+       "Days or longer, determined by ongoing need and clinical reassessment"
+      ],
+      [
+       "Recovery",
+       "Depends chiefly on the cause and severity of brain injury"
+      ],
+      [
+       "International stay",
+       "Cannot be predicted until stability and definitive treatment needs are established"
+      ],
+      [
+       "Treating specialists",
+       "Neurosurgeon, neurointensivist and specialist nursing team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the ventricles and intracranial pressure",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The brain contains four interconnected cavities filled with CSF. Fluid circulates through these spaces and around the brain and spinal cord before being absorbed. It provides cushioning and supports the environment in which the nervous system functions. When circulation or absorption is impaired, hydrocephalus may develop."
+    },
+    {
+     "t": "p",
+     "x": "The skull provides a rigid enclosure. An increase in the volume of brain tissue, blood or CSF can raise intracranial pressure (ICP). Elevated pressure can reduce blood flow to the brain and damage vulnerable tissue. Hydrocephalus and high ICP are related but not identical: swelling after trauma can raise pressure without substantially enlarged ventricles."
+    },
+    {
+     "t": "p",
+     "x": "Obstructive hydrocephalus occurs when a blockage prevents CSF from reaching its normal circulation pathways. Communicating hydrocephalus involves impaired absorption or circulation beyond the ventricles. Blood within the ventricles may obstruct drainage and provoke inflammation. An EVD can relieve the fluid component of pressure, but cannot directly reverse established brain damage or eliminate every cause of swelling. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with external ventricular drainage",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential purpose of EVD"
+     ],
+     "rows": [
+      [
+       "Aneurysmal subarachnoid haemorrhage",
+       "Urgent diversion for symptomatic hydrocephalus while aneurysm treatment is arranged"
+      ],
+      [
+       "Intraventricular haemorrhage (IVH)",
+       "Relieve obstruction caused by blood in the ventricular system"
+      ],
+      [
+       "Intracerebral haemorrhage with hydrocephalus",
+       "Reduce the pressure attributable to accumulated CSF"
+      ],
+      [
+       "Selected severe traumatic brain injury",
+       "Monitor and help control intracranial pressure"
+      ],
+      [
+       "Tumour-related obstruction",
+       "Temporary drainage before or after definitive treatment"
+      ],
+      [
+       "Postoperative hydrocephalus",
+       "Support CSF circulation during recovery"
+      ],
+      [
+       "Infected or malfunctioning permanent shunt",
+       "Temporary diversion while infection or shunt failure is managed"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for EVD?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The decision is based on the level of consciousness, neurological examination, imaging, likely mechanism of pressure elevation and the risks of intervention. A patient whose alertness is declining because of acute hydrocephalus may need drainage immediately. International stroke guidance recommends urgent CSF diversion for symptomatic hydrocephalus after aneurysmal subarachnoid haemorrhage. [3]"
+    },
+    {
+     "t": "p",
+     "x": "For severe traumatic brain injury, pressure monitoring and drainage may be useful in selected patients, but a catheter is not required for every injury. The clinical team also considers whether alternative monitoring is adequate and whether the ventricles can be accessed safely."
+    },
+    {
+     "t": "p",
+     "x": "Abnormal blood clotting, a local infection at the intended insertion site or distorted anatomy may increase procedural risk. Clinicians address correctable risks when feasible without delaying lifesaving treatment. Stable ventricular enlargement without symptoms does not automatically justify an external drain."
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe headache, repeated vomiting, seizures, new weakness or reduced consciousness require emergency assessment. Do not wait for an overseas consultation or travel to arrange drainage."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to EVD",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The medical team may use respiratory support, carefully managed circulation and prescribed therapies to address raised intracranial pressure. These treatments may be essential alongside surgery; they cannot reliably replace drainage when CSF obstruction is causing dangerous deterioration."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative or complementary approach",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Observation with serial examination and imaging",
+       "Stable selected patients without an immediate diversion requirement"
+      ],
+      [
+       "Medical ICP management",
+       "Brain swelling or pressure elevation under intensive care supervision"
+      ],
+      [
+       "Intraparenchymal pressure monitor",
+       "Pressure measurement when CSF drainage is not necessary or feasible"
+      ],
+      [
+       "Lumbar drainage",
+       "Selected cases with safe CSF communication; inappropriate in some obstructive or mass-effect conditions"
+      ],
+      [
+       "Endoscopic third ventriculostomy (ETV)",
+       "Selected obstructive hydrocephalus with suitable anatomy"
+      ],
+      [
+       "Ventriculoperitoneal (VP) shunt",
+       "Longer-term diversion when hydrocephalus persists"
+      ],
+      [
+       "Cause-directed surgery",
+       "Tumour removal, haematoma evacuation or other treatment when indicated"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before drainage",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological assessment",
+       "Tracks consciousness, pupils, motor function and changes in clinical status"
+      ],
+      [
+       "CT head",
+       "Identifies ventricular enlargement, blood, mass effect and potential access challenges"
+      ],
+      [
+       "MRI brain",
+       "Clarifies selected underlying obstructions or tumour anatomy when the patient is stable"
+      ],
+      [
+       "CT or catheter angiography",
+       "Evaluates a suspected vascular cause of haemorrhage when indicated"
+      ],
+      [
+       "Blood count and clotting profile",
+       "Identifies bleeding risk and relevant abnormalities"
+      ],
+      [
+       "Electrolytes and organ function tests",
+       "Supports safe critical care, medication and anaesthetic planning"
+      ],
+      [
+       "CSF testing when clinically required",
+       "Helps investigate suspected infection; unnecessary sampling is avoided"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is external ventricular drainage performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The neurosurgeon reviews imaging and selects an appropriate access route. Depending on the urgency, the patient's condition and institutional resources, the procedure may take place in an operating theatre or in an appropriately equipped critical care setting. Anaesthesia and monitoring are tailored to the patient."
+    },
+    {
+     "t": "p",
+     "x": "Following sterile preparation, the surgeon places a ventricular catheter through a small opening in the skull. The catheter is secured and connected to a closed external drainage system. Imaging may be obtained to confirm position and assess for associated abnormalities. The system is configured to regulate drainage and, where appropriate, record intracranial pressure."
+    },
+    {
+     "t": "p",
+     "x": "Specialist nurses and doctors supervise the drainage, neurological status and system function. Patient positioning can change the relationship between the brain and the collection device, so staff must manage repositioning and transport. Patients and relatives must never adjust the drainage equipment, disconnect tubing or attempt to clear a blockage."
+    },
+    {
+     "t": "p",
+     "x": "When the underlying disorder improves, the team may assess whether the patient can tolerate a trial without drainage. The catheter is removed if continued diversion is unnecessary; otherwise further evaluation for permanent treatment may be required. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of EVD systems and drainage strategies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or system",
+      "Relevance and limitations"
+     ],
+     "rows": [
+      [
+       "Conventional external ventricular catheter",
+       "Provides temporary CSF diversion through a closed external system"
+      ],
+      [
+       "Antimicrobial-impregnated catheter",
+       "An infection prevention measure; does not eliminate the need for sterile care"
+      ],
+      [
+       "Image-guided catheter placement",
+       "May assist accurate placement in difficult or distorted ventricular anatomy"
+      ],
+      [
+       "Continuous drainage strategy",
+       "Allows drainage according to a prescribed system configuration; requires careful supervision"
+      ],
+      [
+       "Intermittent drainage strategy",
+       "CSF is drained according to a clinical protocol rather than continuously"
+      ],
+      [
+       "Rapid or gradual weaning",
+       "Different methods of testing whether diversion remains necessary"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Image guidance, including navigation where appropriate, can assist ventricular access in selected patients with challenging anatomy. Antimicrobial-impregnated catheters are supported in infection prevention guidance, alongside standardised insertion and management protocols. [1,4]"
+    },
+    {
+     "t": "p",
+     "x": "Intraventricular thrombolysis involves administering a clot-dissolving medicine through a drain in carefully selected haemorrhage patients. The December 2026 AHA/ASA intracerebral haemorrhage guideline highlights potential functional benefit from early EVD-associated thrombolysis in patients with substantial ventricular bleeding and relatively small brain-tissue haematomas. This is a specific clinical strategy requiring specialist assessment and a controlled protocol, not routine treatment for every EVD patient. [5]"
+    },
+    {
+     "t": "p",
+     "x": "Active ventricular lavage systems aim to facilitate removal of blood and debris. A 2023 randomised study identified more serious adverse events with the investigated lavage approach than with conventional drainage. The 2026 guideline summary leaves its clinical benefit uncertain. These findings do not establish that newer devices are superior. [5,6]"
+    },
+    {
+     "t": "p",
+     "x": "Device authorisation, local availability and expertise must be checked for the exact product and intended use. No particular device approval or availability in India is assumed here."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, repeated drainage and permanent diversion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Blood, inflammatory material or an unfavourable catheter position may impair drainage. A patient may need repeat imaging, clinical reassessment and, in selected cases, replacement. The treating team also evaluates whether ventricular compartments are separated by obstruction and whether more complex drainage or endoscopic treatment is justified."
+    },
+    {
+     "t": "p",
+     "x": "If ventriculitis develops, management may require antimicrobial therapy and removal or replacement of infected hardware. Permanent shunt implantation may need to wait until infection has been adequately treated. A fixed schedule of catheter replacement solely to prevent infection is not recommended in IDSA guidance. [4]"
+    },
+    {
+     "t": "p",
+     "x": "A patient who cannot tolerate cessation of drainage may have persistent hydrocephalus. The specialist considers a VP shunt, ETV or another suitable intervention rather than maintaining an external system indefinitely. The decision depends on anatomy, underlying disease, infection status and the patient's clinical trajectory."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "EVD success should be understood in terms of effective fluid diversion, pressure control and the ability to remove the drain safely. Long-term survival and independence also depend on the underlying neurological injury; no single meaningful success percentage applies across diagnoses."
+    },
+    {
+     "t": "p",
+     "x": "The CLEAR III trial enrolled 500 patients with obstructive ventricular haemorrhage and an existing EVD. At 180 days, a modified Rankin Scale score of 0–3 (ranging from no symptoms to moderate disability) occurred in 48% of the alteplase group and 45% of the saline group. This difference was not statistically significant. Mortality was lower with alteplase (18% versus 29%), but more patients survived with severe disability. The trial evaluated additional thrombolysis, not drainage against no drainage. [7]"
+    },
+    {
+     "t": "p",
+     "x": "An April 2026 systematic review of six studies involving 1,802 patients after aneurysmal subarachnoid haemorrhage found that faster EVD weaning was associated with a hospital stay approximately four days shorter, without a statistically demonstrated difference in permanent shunt requirements or infections. The studies do not establish a universal protocol, and the patient's safety during weaning remains paramount. [8]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of external ventricular drainage",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, sterile placement, appropriate imaging and close neurological observation help manage the risks of external ventricular drainage. Temporary scalp soreness and discomfort at the insertion site may occur. Specialist staff check the system and review whether ongoing drainage is necessary."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding along the catheter path or inside the brain, inaccurate catheter placement, blockage, displacement, CSF leakage and infection involving the ventricles or surrounding membranes. Excessive or insufficient drainage can cause important changes in intracranial pressure; some complications may cause lasting neurological disability or become life-threatening."
+    },
+    {
+     "t": "p",
+     "x": "Preventive measures include standardised care protocols, appropriate peri-procedural antimicrobial prophylaxis and removal when the drain is no longer necessary. Prolonged preventive antibiotics throughout the entire drainage period are not routinely recommended by IDSA. [4] Changes in alertness or symptoms while the drain is present require immediate assessment by hospital staff. Family members should not manipulate the device."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical clinical focus"
+     ],
+     "rows": [
+      [
+       "During drainage",
+       "Neurological monitoring, treatment of the cause, infection prevention and safe positioning"
+      ],
+      [
+       "Before removal",
+       "Clinician-directed assessment of ongoing CSF diversion needs"
+      ],
+      [
+       "After removal",
+       "Observation for recurrent hydrocephalus and wound assessment"
+      ],
+      [
+       "Early rehabilitation",
+       "Mobility, swallowing, communication and daily activity assessment as appropriate"
+      ],
+      [
+       "Longer-term follow-up",
+       "Neurological recovery, hydrocephalus surveillance and rehabilitation adjustment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A patient with a temporary drain must remain under suitable hospital supervision. Staff will determine whether sitting, walking or other activity is safe. There is no universal duration of bed rest, and rehabilitation may begin before drain removal when appropriately supervised."
+    },
+    {
+     "t": "p",
+     "x": "After discharge, recurrent severe headache, repeated vomiting, fever, wound fluid leakage, new seizures, worsening confusion, weakness or drowsiness warrant urgent medical assessment. If a permanent shunt has been inserted, obtain additional instructions concerning shunt malfunction and infection. Recovery may take months after serious haemorrhage or trauma; a healed catheter wound is not proof that the brain has recovered."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for external ventricular drainage-related care?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "EVD is commonly performed as an urgent intervention, so the safest place for initial treatment is generally the nearest capable neurosurgical service. India may be considered for medically stable patients needing subsequent assessment of persistent hydrocephalus, definitive diversion, complex brain surgery or rehabilitation, when their current clinicians consider transfer safe."
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary hospital can bring together neurosurgery, stroke medicine, neurocritical care, neuroradiology, infectious disease expertise and rehabilitation. This is particularly relevant when a patient has experienced ventricular bleeding or when a temporary drain has been used following tumour surgery. The quality of ongoing monitoring and the ability to respond to deterioration are as important as the initial catheter insertion."
+    },
+    {
+     "t": "p",
+     "x": "For a planned referral, ask about experience managing difficult ventricular anatomy, shunt infection and unsuccessful attempts to discontinue drainage. Confirm whether image guidance, appropriate microbiology services, emergency imaging and permanent CSF diversion options are available at the proposed hospital. Availability varies and must be verified for each case."
+    },
+    {
+     "t": "p",
+     "x": "India offers a range of hospital settings and potentially different costs for specialist assessment, reconstruction of a failed diversion system or prolonged rehabilitation. A lower quotation alone is not a measure of safety. The NABH directory can help verify institutional accreditation status, although accreditation is not a guarantee of procedure-specific outcomes. [9]"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of EVD treatment in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost of EVD placement represents only part of the overall expense of treating acute hydrocephalus. Intensive care, staffing, investigations, treatment of the cause and the need for a subsequent shunt can account for substantial differences between patients."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written estimate"
+     ],
+     "rows": [
+      [
+       "Procedure and device",
+       "Catheter type, neurosurgical fees, anaesthesia and procedure setting"
+      ],
+      [
+       "Critical care",
+       "Daily monitoring, ventilation if needed, staffing and medicines"
+      ],
+      [
+       "Investigations",
+       "CT, MRI, laboratory testing and specialist consultations"
+      ],
+      [
+       "Additional interventions",
+       "Repeat drainage, aneurysm treatment, shunt insertion or ETV"
+      ],
+      [
+       "Extended recovery",
+       "Complications, rehabilitation and longer admission"
+      ],
+      [
+       "Non-medical expenses",
+       "Accommodation, attendant expenses and medically suitable transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "An estimate for stable follow-up is not interchangeable with a quotation for emergency intensive care. Request inclusions, exclusions and the financial arrangements if admission is prolonged. We assist with obtaining personalised written estimates after review of the medical records."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a neurosurgeon experienced in hydrocephalus and the underlying neurological disease. For haemorrhage, assess whether the hospital has access to stroke and vascular neurosurgical expertise; for children, seek age-appropriate paediatric neurosurgical and intensive care facilities."
+    },
+    {
+     "t": "p",
+     "x": "Ask how the team monitors drain function, responds to unexpected deterioration, manages suspected infection and determines readiness for removal. Establish whether the hospital provides round-the-clock critical care and emergency imaging, and whether it can perform definitive CSF diversion if required. Confirm these capabilities directly rather than relying on rankings or promotional claims."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your EVD-related treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel: complete urgent care locally and request a medical summary, original CT or MRI files, drain history, recent neurological assessments, medication list and microbiology results if infection has been suspected. The referring and receiving teams must agree on the clinical purpose and safety of transfer."
+    },
+    {
+     "t": "p",
+     "x": "An external drain requires specialist monitoring. Routine commercial travel with an active EVD is not appropriate; any exceptional critical care transfer requires professional medical transport and receiving-unit acceptance. Do not arrange travel independently during ongoing neurological instability."
+    },
+    {
+     "t": "p",
+     "x": "In India: confirm the indication for further intervention, anticipated hospital care and rehabilitation needs after assessment. Before departure, obtain written discharge instructions, details of any permanent device, medication prescriptions, a travel fitness assessment and a follow-up plan. Ensure your local clinicians receive the necessary records."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning treatment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When a relative has needed an external ventricular drain, uncertainty about next steps is natural, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share imaging, discharge summaries and prior drain details for medically suitable patients. We coordinate specialist opinions on persistent hydrocephalus, unresolved obstruction or rehabilitation, clarifying whether continued drainage, a shunt, endoscopic treatment or another approach is indicated. Individualised written estimates outline inclusions, extra expenditure and possible stay changes without delaying necessary local treatment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation, accommodation, appointments, interpretation, admission and discharge. We arrange airport transfers when medically suitable, noting critical care transport needs separate clinical arrangements. A dedicated contact supports team communication and recommended rehabilitation so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise follow-up reviews, clinical documents and the treating team's travel-fitness assessment. Our role is coordination; treating clinicians make all medical decisions, and we help keep communication open after you return. Have a question or reports ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is EVD the same as a permanent brain shunt?"
+    },
+    {
+     "t": "p",
+     "x": "No. An EVD drains fluid into an external system temporarily. A VP shunt diverts CSF internally over a longer period when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does EVD treat the original brain haemorrhage?"
+    },
+    {
+     "t": "p",
+     "x": "It can address associated hydrocephalus and pressure. Treatment of the bleeding source and other effects of the haemorrhage may require separate interventions."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will a patient wake up after drainage?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement is possible when hydrocephalus contributes to reduced consciousness, but injury to brain tissue, seizures and other conditions can limit recovery."
+    },
+    {
+     "t": "h3",
+     "x": "4. How long can the drain remain in place?"
+    },
+    {
+     "t": "p",
+     "x": "Duration depends on the clinical need. The team reassesses whether drainage is still necessary and aims to remove it when safe."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can relatives help move the patient?"
+    },
+    {
+     "t": "p",
+     "x": "Only with permission and guidance from hospital staff. Repositioning can affect drainage, and relatives should never manipulate the equipment."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does every EVD need antibiotic treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Preventive antibiotics around insertion are recommended. Extended antibiotics are not routinely required solely because a drain remains present; actual infection requires individual treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. What happens if the drain becomes blocked?"
+    },
+    {
+     "t": "p",
+     "x": "The clinical team evaluates the patient and system urgently. Imaging, replacement or another intervention may be needed. Families must not attempt to unblock it."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will an EVD inevitably lead to a VP shunt?"
+    },
+    {
+     "t": "p",
+     "x": "No. Some patients recover adequate CSF circulation. Persistent symptomatic hydrocephalus may require permanent diversion."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can ETV replace EVD?"
+    },
+    {
+     "t": "p",
+     "x": "ETV is suitable for selected obstructive hydrocephalus, but it does not replace every emergency or temporary drainage indication."
+    },
+    {
+     "t": "h3",
+     "x": "10. Does EVD cause a permanent scar?"
+    },
+    {
+     "t": "p",
+     "x": "A small scalp scar may remain after healing. Its appearance varies with the incision, wound healing and hair growth."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I fly home with the drain in place?"
+    },
+    {
+     "t": "p",
+     "x": "Ordinary commercial travel is inappropriate with an active EVD. A clinician-led specialised transfer is different from routine travel and requires suitable monitoring and arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "12. What reports should I send for a second opinion?"
+    },
+    {
+     "t": "p",
+     "x": "Provide original brain imaging, the diagnosis, drain insertion and removal history, clinical summaries, medication and infection results, and any proposed permanent diversion plan."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for EVD-related care in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If you have already received emergency treatment and are considering further hydrocephalus assessment, shunt surgery or neurological rehabilitation, share your reports through dheerajbojwani.com. We facilitate specialist review and individualised treatment planning. The treating team makes the final recommendation."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This guide does not replace emergency care or individual medical advice. Independent qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "External Ventricular Drainage (EVD) in India | Treatment Guide",
+  "H1": "External Ventricular Drainage (EVD) in India for International Patients",
+  "URL slug": "/neurosurgery/external-ventricular-drainage-india/",
+  "Primary keyword": "External ventricular drainage in India",
+  "Secondary keywords": "EVD procedure in India; temporary CSF drainage; hydrocephalus treatment India; EVD cost factors",
+  "Search intent": "Patient education and planned hydrocephalus follow-up after emergency stabilisation",
+  "Meta description": "Understand EVD, temporary CSF drainage, risks, recovery, cost factors and specialist follow-up in India. Acute hydrocephalus needs local emergency care.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Fried et al. EVD insertion and management: Neurocritical Care Society consensus (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26738503/"
+  },
+  {
+   "n": 2,
+   "text": "Chung et al. Evidence-based management of external ventricular drains (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31773310/"
+  },
+  {
+   "n": 3,
+   "text": "AHA/ASA. Aneurysmal subarachnoid haemorrhage guideline (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37212182/"
+  },
+  {
+   "n": 4,
+   "text": "IDSA. Healthcare-associated ventriculitis and meningitis guideline (2017).",
+   "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/"
+  },
+  {
+   "n": 5,
+   "text": "AHA/ASA. 2026 spontaneous intracerebral haemorrhage guideline: key recommendations (17 December 2026).",
+   "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know"
+  },
+  {
+   "n": 6,
+   "text": "Intraventricular lavage versus external ventricular drainage: randomised trial (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37815832/"
+  },
+  {
+   "n": 7,
+   "text": "Hanley et al. CLEAR III randomised trial (2017).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28081952/"
+  },
+  {
+   "n": 8,
+   "text": "Brown et al. Rapid versus gradual EVD weaning after aneurysmal SAH: meta-analysis (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41949294/"
+  },
+  {
+   "n": 9,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  }
+ ]
+}

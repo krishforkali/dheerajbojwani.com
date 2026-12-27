@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Balloon Compression",
+ "fact_pills": [
+  "Balloon compression",
+  "Fewer pain attacks",
+  "Confirmed TN",
+  "Through the cheek",
+  "Usually general",
+  "Short operation",
+  "Day care or overnight",
+  "Often early",
+  "Over days+",
+  "Individually planned",
+  "Nerve pain specialist"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a balloon instrument passing through the cheek to the trigeminal nerve"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a small balloon pressing the trigeminal ganglion",
+   "caption": "Treatment view: a small balloon gently presses the nerve."
+  },
+  "before": {
+   "alt": "Illustrated side view of the face with pain signals from the trigeminal nerve",
+   "caption": "Before treatment: pain signals spread through the face."
+  },
+  "after": {
+   "alt": "Illustrated side view of the face with calmer nerves after balloon removal",
+   "caption": "After treatment: the balloon is out and the nerve is calmer."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient prepared for the procedure"
+  },
+  "step-2": {
+   "alt": "Illustration of an instrument passing through the cheek"
+  },
+  "step-3": {
+   "alt": "Illustration of a small balloon at the trigeminal ganglion"
+  },
+  "step-4": {
+   "alt": "Illustration of the cheek being checked after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Affected side confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Instrument guided by imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Balloon filled for a short time."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Face and eye feeling checked."
+  }
+ ]
+}

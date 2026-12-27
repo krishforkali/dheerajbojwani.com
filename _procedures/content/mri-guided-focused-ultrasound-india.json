@@ -1,0 +1,820 @@
+{
+ "source": "Neuro_082_MRI_Guided_Focused_Ultrasound_MRgFUS_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 082",
+ "title": "MRI-Guided Focused Ultrasound (MRgFUS) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of MRI-guided focused ultrasound treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When medication provides inadequate relief, essential tremor or Parkinson’s symptoms may make writing, eating and drinking difficult. MRI-guided focused ultrasound (MRgFUS) is a specialised functional neurosurgical treatment that may reduce selected disabling movements without an incision through the scalp or skull."
+    },
+    {
+     "t": "p",
+     "x": "The technology concentrates ultrasound energy within a defined brain target to create a permanent thermal lesion. Magnetic resonance imaging (MRI) guides localisation and monitors temperature during treatment. Unlike deep brain stimulation (DBS), it does not leave implanted electrodes or a pulse generator. It cannot be adjusted after the lesion is created, and is not a cure for a progressive neurological disorder."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions on focused ultrasound and alternatives for international patients."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "MRgFUS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Reduce selected medication-refractory movement symptoms"
+      ],
+      [
+       "Approach",
+       "Transcranial focused ultrasound, guided by MRI and temperature monitoring"
+      ],
+      [
+       "Brain targets",
+       "Thalamus, globus pallidus or pallidothalamic tract, according to indication"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake, with local anaesthesia for head frame and selective supportive medication"
+      ],
+      [
+       "Treatment duration",
+       "Often several hours including imaging, preparation and clinical testing"
+      ],
+      [
+       "Hospitalisation",
+       "Day care or short observation in suitable cases; longer if needed"
+      ],
+      [
+       "Implant",
+       "None for thermal focused ultrasound ablation"
+      ],
+      [
+       "Initial recovery",
+       "Days to weeks, with variable balance and sensory symptoms"
+      ],
+      [
+       "Planning stay in India",
+       "Allow time for screening, treatment, observation and clearance; second-side care requires a separate assessment"
+      ],
+      [
+       "Treating specialists",
+       "Functional neurosurgeon, movement disorder neurologist and MRI-focused ultrasound team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations rather than promised timelines. Skull characteristics, medical fitness and neurological status may prevent treatment even after initial review. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain circuits and focused ultrasound",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Essential tremor commonly affects posture or action. Parkinson’s disease may cause resting tremor, slowness, rigidity and motor fluctuations. Dystonia and medication effects can produce similar movements; accurate diagnosis is essential."
+    },
+    {
+     "t": "p",
+     "x": "The ventral intermediate nucleus (VIM) of the thalamus participates in networks connecting the cerebellum and motor cortex. Altering signalling in this region can suppress tremor mainly on the opposite side of the body. The internal globus pallidus (GPi) and pallidothalamic fibres are components of basal ganglia pathways involved in movement regulation. They are different targets used for selected Parkinson's motor complications."
+    },
+    {
+     "t": "p",
+     "x": "Ultrasound beams passing through the skull converge at the intended target. Skull bone absorbs and distorts sound, so individual skull properties matter. MRI thermometry estimates temperature changes during energy delivery. The aim is to interrupt abnormal circuit activity while limiting injury to adjacent pathways responsible for speech, sensation and coordination. [1]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with MRgFUS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Medication-refractory essential tremor",
+       "Improve disabling hand tremor, primarily opposite the treated brain side"
+      ],
+      [
+       "Selected bilateral essential tremor",
+       "Consider staged treatment of the second side after satisfactory first-side recovery"
+      ],
+      [
+       "Tremor-dominant Parkinson's disease",
+       "Reduce disabling tremor that remains despite appropriate medication"
+      ],
+      [
+       "Advanced idiopathic Parkinson's disease",
+       "Selected pallidal or pallidothalamic lesioning for motor complications"
+      ],
+      [
+       "Other neurological conditions",
+       "Research or highly specialised assessment; not established indications simply because ultrasound is available"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tremor-focused treatment may not meaningfully address cognitive decline, falls or levodopa-resistant freezing."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for MRgFUS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Typical candidates have disabling symptoms despite suitable medication trials, a reachable target and acceptable MRI and skull screening. Marked one-sided tremor and a preference to avoid hardware may favour MRgFUS."
+    },
+    {
+     "t": "p",
+     "x": "Baseline walking stability, speech, swallowing, cognition and ability to cooperate during imaging are important. Severe claustrophobia, MRI-incompatible implants, unsuitable skull transmission, uncontrolled medical illness or bleeding risk may prevent or postpone treatment. Screening criteria differ by system and indication. Older age alone does not establish suitability."
+    },
+    {
+     "t": "p",
+     "x": "Second-side treatment requires renewed evaluation of first-side benefit and residual deficits. Discuss alternatives before consenting to irreversible lesioning."
+    },
+    {
+     "t": "p",
+     "x": "Sudden new weakness, facial droop, speech disturbance or abrupt loss of coordination requires emergency assessment locally, not elective international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Medication optimisation",
+       "First-line treatment; choice depends on diagnosis, response and tolerability"
+      ],
+      [
+       "Occupational and physical therapy",
+       "Adaptive utensils, task strategies, gait training and fall prevention"
+      ],
+      [
+       "Botulinum toxin",
+       "Selected focal tremor or dystonic movements; weakness may limit benefit"
+      ],
+      [
+       "Deep brain stimulation",
+       "Adjustable treatment, including bilateral symptoms; requires implants and programming"
+      ],
+      [
+       "Radiofrequency lesioning",
+       "Permanent lesion made using an intracranial electrode; different procedural risks"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Selected tremor cases; delayed effect and radiation-related risks"
+      ],
+      [
+       "MRgFUS",
+       "Incisionless thermal lesion; no hardware but irreversible and dependent on skull/MRI suitability"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Propranolol or primidone may be considered for essential tremor; Parkinson’s care may involve medication optimisation or selected infusion therapies. Compare bilateral symptom burden, access to programming and tolerance of permanent lesioning. [1]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Movement disorder assessment",
+       "Confirms diagnosis, medication response and relevant treatment goals"
+      ],
+      [
+       "Tremor or Parkinson's rating scales",
+       "Records baseline severity, function and later response"
+      ],
+      [
+       "Thin-section skull CT",
+       "Evaluates skull density and sound transmission for the specific platform"
+      ],
+      [
+       "Brain MRI",
+       "Identifies targets, structural abnormalities and suitable anatomy"
+      ],
+      [
+       "MRI safety review",
+       "Checks implants, metal fragments and other compatibility concerns"
+      ],
+      [
+       "Gait, speech and swallowing evaluation",
+       "Identifies baseline deficits and cumulative lesioning risks"
+      ],
+      [
+       "Cognitive and psychological assessment",
+       "Assesses cooperation, understanding and realistic expectations when indicated"
+      ],
+      [
+       "Blood tests and medical evaluation",
+       "Reviews coagulation, medication risks and overall fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Skull density thresholds vary by platform; favourable screening does not guarantee adequate heating. Do not discontinue blood thinners or Parkinson's medicines without explicit clinical instructions. Original imaging in DICOM format helps the treating team review feasibility before travel. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is MRI-guided focused ultrasound performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and targeting"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the target and baseline function. The scalp is generally shaved and a head frame applied under local anaesthesia. A water interface transmits ultrasound and cools the scalp during MRI-guided treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Image-guided treatment and assessment"
+    },
+    {
+     "t": "p",
+     "x": "MRI and the skull CT support individualised targeting. The clinical team uses preliminary energy delivery and neurological testing to assess the target before producing a permanent lesion. The patient is asked to report sensations and may perform hand or speech tasks. Imaging and thermal monitoring help guide treatment. The team may stop if adequate treatment cannot be delivered safely."
+    },
+    {
+     "t": "h3",
+     "x": "Observation after treatment"
+    },
+    {
+     "t": "p",
+     "x": "Post-treatment imaging and neurological assessment evaluate the lesion and any new deficits. Staff assess walking, balance, oral intake and readiness for discharge. Some improvement may appear during treatment, but swelling and subsequent recovery can change the initial result. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of focused ultrasound treatment and targets",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Main purpose and limitation"
+     ],
+     "rows": [
+      [
+       "Unilateral VIM thalamotomy",
+       "Reduce opposite-side hand tremor; limited effect on untreated side"
+      ],
+      [
+       "Staged bilateral thalamotomy",
+       "Address residual tremor in selected essential tremor patients; cumulative speech and gait risks"
+      ],
+      [
+       "GPi pallidotomy",
+       "Selected Parkinson's dyskinesia or motor fluctuations; not equivalent to tremor thalamotomy"
+      ],
+      [
+       "Pallidothalamic tractotomy",
+       "Selected Parkinson's motor complications; bilateral treatment requires careful risk assessment"
+      ],
+      [
+       "Low-intensity focused ultrasound",
+       "Investigational neuromodulation or blood-brain barrier applications; not thermal lesioning"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Target choice is disease-specific. Drug delivery and non-destructive neuromodulation remain separate research applications, not proven neurological cures."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern systems combine phased ultrasound arrays, skull-based acoustic correction and MRI thermometry. Improved imaging and fibre-tract visualisation may assist target planning, but these tools do not eliminate clinical risk. [1]"
+    },
+    {
+     "t": "p",
+     "x": "The US FDA approved Exablate Neuro for selected unilateral essential tremor thalamotomy in 2016; later indications included unilateral tremor-dominant Parkinson's thalamotomy, pallidotomy for selected advanced Parkinson's disease and staged second-side essential tremor thalamotomy. The 2022 essential tremor extension requires at least nine months between procedures. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "In July 2025, FDA supplement P150038/S037 extended the indication to selected unilateral pallidothalamic tractotomy in adults aged at least 30 with advanced idiopathic Parkinson's motor complications, as an adjunct to medication, and eligible contralateral treatment after at least six months."
+    },
+    {
+     "t": "p",
+     "x": "[4] Subsequent 2026 findings reinforce the need for careful counselling about bilateral risks. [9] US authorisation is not evidence of Indian device registration or local availability for every target. Confirm the exact proposed indication with the treating centre."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, bilateral treatment and symptom recurrence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Unilateral lesioning does not reliably suppress tremor in both hands. Staged second-side intervention is considered only after assessing benefit, residual disability, speech, swallowing and balance."
+    },
+    {
+     "t": "p",
+     "x": "If symptoms recur, the clinician reviews the diagnosis, lesion location, progression and medication response. Repeat ablation is not an automatic solution: additional permanent lesions may increase risk. DBS or medication may be preferable in selected cases. Prior DBS, brain operations or lesions require individual MRI safety and anatomical review."
+    },
+    {
+     "t": "p",
+     "x": "Patients with low skull ultrasound transmission may not achieve sufficient target heating within safe exposure limits. A team should explain the possibility of an aborted session and the alternative plan, including financial arrangements, before treatment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tremor, disability and Parkinson’s motor scales measure different endpoints. Immediate tremor reduction does not guarantee sustained functional benefit."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Essential tremor randomised trial, 2016 [5]",
+       "Among 76 analysed participants, active treatment improved hand tremor scores from 18.1 to 9.6 at three months, versus 16.0 to 15.8 with sham."
+      ],
+      [
+       "Five-year essential tremor follow-up [6]",
+       "In 40 completers, treated-hand postural tremor remained 73.1% improved from baseline; combined hand tremor/motor score improved 40.4%. Attrition limits generalisation."
+      ],
+      [
+       "Staged essential tremor trial, 2024 [7]",
+       "In 51 selected patients, second-side tremor/motor scores improved 66% at three months. Open-label design; some sensory, speech and coordination effects persisted."
+      ],
+      [
+       "Parkinson's pallidotomy trial, 2023 [8]",
+       "At three months, 45/65 treated patients (69%) met a motor or dyskinesia response threshold versus 7/22 (32%) after sham. Longer comparative data are limited."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A July 2026 multicentre pallidothalamic tractotomy study enrolled 54 unilateral patients, of whom 40 proceeded to the second side. Median bilateral limb motor improvement was 32% at three months after the second procedure; 10/40 had persistent moderate or severe treatment-related adverse effects at 12 months. It was uncontrolled and found limited additional motor gains relative to increased risks after the second side. [9]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 staged essential tremor review pooled seven cohorts (149 patients). Tremor improvement was substantial, but all cohorts lacked randomised controls and certainty was rated very low. [10] These findings inform shared decisions rather than establish one overall success percentage for focused ultrasound."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of MRgFUS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual screening, careful target selection, temperature monitoring and neurological assessment support safe delivery. Head frame discomfort, headache, nausea or dizziness may occur during or shortly after treatment. Temporary swelling around the lesion may contribute to changes in walking or sensation during recovery."
+    },
+    {
+     "t": "p",
+     "x": "Important procedure-specific risks include numbness, tingling, altered taste, imbalance, ataxia, weakness, slurred speech and swallowing difficulty. Some symptoms persist or interfere with independence. Injury to neighbouring brain pathways, bleeding or other serious neurological complications can result in lasting disability; rare life-threatening events cannot be excluded. In the original essential tremor trial, gait and sensory effects remained present in some patients at one year. [5]"
+    },
+    {
+     "t": "p",
+     "x": "Unlike stimulation-related adverse effects, a permanent lesion cannot be switched off. Bilateral treatment may increase cumulative risk, particularly for speech, swallowing and balance. [9,10] Discuss the potential impact on communication, eating and safe mobility before proceeding, especially if deficits already exist."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery stage",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Neurological and mobility assessment; observation for new symptoms"
+      ],
+      [
+       "First few days",
+       "Rest, assisted walking if needed, medication review and fall precautions"
+      ],
+      [
+       "Following weeks",
+       "Review tremor, speech, sensation and balance; occupational or physical therapy when indicated"
+      ],
+      [
+       "Subsequent months",
+       "Monitor durability, disease progression and need for ongoing treatment"
+      ],
+      [
+       "Second-side consideration",
+       "Separate assessment after the required interval and adequate recovery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Return to driving, work or exercise depends on neurological function and local regulations. Avoid unsupported walking if balance has changed. Seek emergency care for sudden weakness, new speech loss, severe headache, seizure, altered consciousness or breathing difficulty. New swallowing problems or repeated falls require prompt medical assessment. Continue prescribed medication until the treating neurologist advises otherwise. Travel clearance depends on stability, mobility and follow-up arrangements, not simply the absence of a surgical wound."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for MRI-guided focused ultrasound?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist evaluation and access to technology"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian neuroscience programmes offer MRgFUS for essential tremor and Parkinson's tremor. Official service information from facilities in Secunderabad and Coimbatore confirms that the technology has been introduced in India. [11,12] Access to specific software versions, targets and bilateral procedures must be confirmed directly. These examples are not endorsements."
+    },
+    {
+     "t": "p",
+     "x": "For a patient travelling from Africa, the Middle East or elsewhere, it is useful to obtain an opinion from a movement disorder neurologist and functional neurosurgeon who can evaluate both focused ultrasound and DBS. A centre offering only one technology may not provide the full range of alternatives. An appropriate programme should have dedicated MRI staff, neurological assessment, emergency support and access to rehabilitation."
+    },
+    {
+     "t": "h3",
+     "x": "Practical treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "Avoiding an implant may be convenient when programming is inaccessible at home. Ongoing neurological follow-up remains necessary; weigh short admission against screening failure or delayed recovery."
+    },
+    {
+     "t": "p",
+     "x": "Some Indian centres may provide competitive personalised treatment estimates and coordinated appointments. Compare complete costs, including skull imaging, the possibility of a cancelled or incomplete procedure and any subsequent rehabilitation. Verify institutional accreditation and actual clinical capabilities rather than relying on promotional labels or foreign device approvals. Patients with unstable medical or neurological conditions need appropriate care locally before any elective journey."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of MRgFUS in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on screening, target, equipment, laterality, observation and rehabilitation. Second-side care may require another trip."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quote component",
+      "Questions to clarify"
+     ],
+     "rows": [
+      [
+       "Specialist review and screening",
+       "Are consultation, MRI, skull CT and laboratory tests included?"
+      ],
+      [
+       "Focused ultrasound session",
+       "Are device use, staff, consumables and monitoring included?"
+      ],
+      [
+       "Observation and follow-up",
+       "What admission period, imaging and neurological visits are covered?"
+      ],
+      [
+       "Ineligible or incomplete treatment",
+       "Which fees remain payable if treatment cannot proceed safely?"
+      ],
+      [
+       "Additional care",
+       "Are longer admission, rehabilitation or emergency treatment excluded?"
+      ],
+      [
+       "Travel-related costs",
+       "Budget separately for flights, accommodation, attendant and transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written quotation after the proposed target and skull screening requirements are known. Compare the full pathway with DBS, including its long-term programming and hardware costs, rather than assuming that incisionless treatment is always cheaper."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a functional neurosurgical team with procedure-specific experience, movement disorder expertise and a dedicated MRgFUS programme. Ask about the proposed target, selection protocol, comparable case outcomes, MRI safety, adverse-event management and reasons for stopping a session. For bilateral treatment, ask how baseline and post-treatment speech, swallowing and balance are assessed."
+    },
+    {
+     "t": "p",
+     "x": "Confirm the device model, applicable Indian authorisation, institutional permissions and availability of a suitable MRI scanner. Independent accreditation may support evaluation of hospital systems but cannot establish individual treatment quality. Ensure that a clinician at home can provide ongoing neurological follow-up and obtain the treatment summary and imaging."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your MRgFUS treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "What to organise"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Clinical history, medication trials, rating scores or movement videos, existing MRI and CT images"
+      ],
+      [
+       "Remote review",
+       "Preliminary opinion, feasible target, screening requirements and written estimate"
+      ],
+      [
+       "Arrival",
+       "Confirm diagnosis, skull/MRI suitability and informed consent; discuss alternatives"
+      ],
+      [
+       "Treatment and discharge",
+       "Observation, neurological assessment, medication plan and rehabilitation guidance"
+      ],
+      [
+       "Before departure",
+       "Review balance and swallowing, obtain reports and fitness-to-travel assessment"
+      ],
+      [
+       "Back home",
+       "Arrange neurological monitoring and communicate changes with the treating team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Book flexible travel where possible. A caregiver may be helpful during evaluation and recovery. Avoid planning a second-side treatment on the same trip simply for convenience when the applicable staged interval is longer."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning MRgFUS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring MRI-guided focused ultrasound for tremor or motor fluctuations abroad is a big step, and you should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we collect your neurological reports, medication history, original scans and daily activities affected by tremor or motor fluctuations for specialist review, clarifying whether lesion-based care is reasonable and if skull CT or MRI screening is needed. We explain the proposed target and which symptoms may respond, obtain personalised estimates comparing MRgFUS with alternatives, and outline bilateral visit costs. Treatment feasibility rests with the medical team, not our consultancy."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patients and attendants, airport transfers, suitable accommodation, appointments, interpretation and admission or day-care coordination. A dedicated contact supports communication on mobility and rehabilitation so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate specialist review, discharge documentation, imaging, fitness-to-travel assessment and local follow-up, staying connected with Indian specialists as needed. Eligibility, device supply, visas and improvement cannot be guaranteed, and clearance rests with doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is MRgFUS an operation without a cut?"
+    },
+    {
+     "t": "p",
+     "x": "It uses ultrasound energy through the intact skull rather than a cranial incision. Nevertheless, it creates a permanent brain lesion and requires neurosurgical planning and consent."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can focused ultrasound cure Parkinson's disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. It targets selected motor symptoms, does not stop neurodegeneration and does not replace all Parkinson's medication."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will both hands improve after one treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Usually the principal effect is on the hand opposite the treated hemisphere. Second-side treatment requires a separate assessment and appropriate interval."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is it suitable for everyone with essential tremor?"
+    },
+    {
+     "t": "p",
+     "x": "No. Diagnosis, medication response, disability, skull characteristics, baseline neurological function and MRI compatibility all influence eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I be unconscious during treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Most movement disorder procedures require awake cooperation for symptom and safety testing. The team discusses local anaesthesia, comfort measures and sedation individually."
+    },
+    {
+     "t": "h3",
+     "x": "6. Why do I need a CT scan if MRI guides the procedure?"
+    },
+    {
+     "t": "p",
+     "x": "CT helps assess skull bone and acoustic transmission. MRI provides brain anatomy and temperature monitoring during treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can I undergo treatment with a pacemaker?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the exact implanted system, MRI conditions and treatment protocol. Provide the device identity card before arranging travel."
+    },
+    {
+     "t": "h3",
+     "x": "8. How does it compare with DBS?"
+    },
+    {
+     "t": "p",
+     "x": "DBS allows adjustment and bilateral stimulation but needs implanted hardware and follow-up programming. MRgFUS avoids hardware but produces an irreversible lesion."
+    },
+    {
+     "t": "h3",
+     "x": "9. How long will tremor relief last?"
+    },
+    {
+     "t": "p",
+     "x": "Long-term improvement has been demonstrated in selected essential tremor cohorts, including five-year follow-up, but benefit may diminish and symptoms can recur."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I stop taking my medication afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Only after discussion with your neurologist. Medication requirements depend on residual symptoms, treatment target and the underlying disorder."
+    },
+    {
+     "t": "h3",
+     "x": "11. What if the procedure cannot be completed?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team may stop for safety or technical reasons. Discuss alternatives and the financial policy for an incomplete session before consent."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Your team assesses neurological stability, walking, swallowing and medical fitness. Allow flexibility and arrange follow-up rather than relying on a fixed travel date."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for MRgFUS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, movement disorder assessments, medication history, brief videos of disabling movements and available MRI or skull CT scans through our website, dheerajbojwani.com. We can facilitate a specialist opinion and an individualised estimate for appropriate treatment options. Final recommendations require clinical examination and device-specific screening."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and is not a substitute for medical advice. Qualified clinical review is recommended before publication. Emergency symptoms require immediate local care."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "MRI-Guided Focused Ultrasound (MRgFUS) in India",
+  "H1": "MRI-Guided Focused Ultrasound (MRgFUS) in India for International Patients",
+  "URL slug": "/neurosurgery/mri-guided-focused-ultrasound-india/",
+  "Primary keyword": "MRI-guided focused ultrasound in India",
+  "Secondary keywords": "MRgFUS treatment India; focused ultrasound for essential tremor; focused ultrasound Parkinson’s disease; MRgFUS cost India",
+  "Search intent": "Compare indications, eligibility, outcomes, risks and personalised costs",
+  "Meta description": "Explore MRI-guided focused ultrasound in India for selected movement disorders: eligibility, evidence, alternatives, safety, recovery and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ASNR/ACR. State of practice on transcranial MR-guided focused ultrasound. AJNR, 2025.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735448/"
+  },
+  {
+   "n": 2,
+   "text": "US FDA. Exablate Neuro original PMA P150038, 2016; supplements listed.",
+   "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/devicesatfda/index.cfm?db=pma&id=320642"
+  },
+  {
+   "n": 3,
+   "text": "US FDA. Exablate Neuro summary of safety and effectiveness, P150038/S037, 2025 (prior indications included).",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037B.pdf"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. Exablate Neuro pallidothalamic tractotomy indication, P150038/S037, July 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150038S037"
+  },
+  {
+   "n": 5,
+   "text": "Elias et al. A randomized trial of focused ultrasound thalamotomy for essential tremor. NEJM, 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27557301/"
+  },
+  {
+   "n": 6,
+   "text": "Cosgrove et al. MR-guided focused ultrasound thalamotomy for essential tremor: 5-year follow-up. J Neurosurg, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35932269/"
+  },
+  {
+   "n": 7,
+   "text": "Safety and efficacy of staged bilateral focused ultrasound thalamotomy in essential tremor. JAMA Neurol, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39073822/"
+  },
+  {
+   "n": 8,
+   "text": "Krishna et al. Trial of globus pallidus focused ultrasound ablation in Parkinson’s disease. NEJM, 2023.",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2202721"
+  },
+  {
+   "n": 9,
+   "text": "Dalvi et al. Staged bilateral MRgFUS pallidothalamic tractotomy for Parkinson’s disease. Lancet Neurol, July 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42309086/"
+  },
+  {
+   "n": 10,
+   "text": "Staged bilateral MR-guided focused ultrasound for essential tremor: systematic review and meta-analysis. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42572385/"
+  },
+  {
+   "n": 11,
+   "text": "KIMS Hospitals. MRgFUS service information, Secunderabad.",
+   "url": "https://www.kimshospitals.com/secunderabad/speciality/mrgfus-magnetic-resonance-guided-focussed-ultrasound/"
+  },
+  {
+   "n": 12,
+   "text": "Royal Care Super Speciality Hospital. MRgFUS service information, Coimbatore.",
+   "url": "https://www.royalcarehospital.in/mrgfus/"
+  }
+ ]
+}

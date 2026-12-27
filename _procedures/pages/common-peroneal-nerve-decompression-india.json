@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Common Peroneal Nerve Decompression",
+ "fact_pills": [
+  "Pressed leg nerve",
+  "Outer side of the knee",
+  "Relieve pressure",
+  "Usually open",
+  "Local to general",
+  "Often around an hour",
+  "Day surgery or short",
+  "Several weeks",
+  "Weeks to many months",
+  "Time for wound review",
+  "Nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the peroneal nerve exposed at the outer knee"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the freed peroneal nerve near the fibula",
+   "caption": "Surgical view: the tight arch is divided and the nerve is freed."
+  },
+  "before": {
+   "alt": "Illustrated view of the lower leg with a pinched peroneal nerve",
+   "caption": "Before surgery: a tight arch pinches the nerve near the knee."
+  },
+  "after": {
+   "alt": "Illustrated view of the lower leg with a freed peroneal nerve",
+   "caption": "After surgery: the freed nerve can carry signals better."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked at the outer knee"
+  },
+  "step-2": {
+   "alt": "Illustration of the peroneal nerve seen in surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of tight tissue being released around the nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of the wound near the knee being closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Affected side marked."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Nerve reached near the knee."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tight tissue released."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed, movement checked."
+  }
+ ]
+}

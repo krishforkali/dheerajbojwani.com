@@ -1,0 +1,762 @@
+{
+ "source": "Neuro_112_Endoscopic_Third_Ventriculostomy_ETV_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 112",
+ "title": "Endoscopic Third Ventriculostomy (ETV) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of endoscopic third ventriculostomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Persistent headache, vomiting, blurred vision, deteriorating balance or increasing sleepiness can accompany hydrocephalus, a disorder in which cerebrospinal fluid (CSF) accumulates within the brain's ventricles. Infants may develop unusually rapid head growth, feeding difficulties or a tense fontanelle."
+    },
+    {
+     "t": "p",
+     "x": "Endoscopic third ventriculostomy (ETV) is an established neurosurgical procedure that creates an internal bypass for CSF around certain blockages. Instead of diverting fluid through a permanent tube to another body cavity, the surgeon establishes an opening between the third ventricle and the fluid spaces beneath the brain. In suitable patients this may relieve pressure without a permanent shunt."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions before international travel to clarify whether ETV is anatomically feasible, how likely it is to work and what alternative treatment might be necessary."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "ETV: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Endoscopic third ventriculostomy (ETV)"
+      ],
+      [
+       "Main indication",
+       "Selected obstructive hydrocephalus"
+      ],
+      [
+       "Approach",
+       "Intracranial neuroendoscopy through a small skull opening"
+      ],
+      [
+       "Objective",
+       "Restore internal CSF circulation around an obstruction"
+      ],
+      [
+       "Permanent implant",
+       "Usually none for ETV alone"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Often one to two hours; longer in complex cases"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days, depending on the underlying condition"
+      ],
+      [
+       "Initial recovery",
+       "Days to weeks; neurological rehabilitation may take longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for assessment, observation and clearance"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon with neuroendoscopy expertise; paediatric specialist for children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are broad planning estimates, not guaranteed timelines. Acute raised intracranial pressure requires urgent local treatment rather than overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding CSF circulation and obstruction",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "CSF helps cushion the brain and spinal cord. It passes from the lateral ventricles into the third ventricle and then through the cerebral aqueduct into the fourth ventricle, before reaching the spaces surrounding the brain and spinal cord. A narrowed aqueduct or other obstruction downstream of the third ventricle can cause upstream ventricular enlargement."
+    },
+    {
+     "t": "p",
+     "x": "ETV provides an alternative exit from the third ventricle into the basal cisterns, which are fluid spaces near the base of the brain. The body must still be capable of circulating and absorbing the diverted fluid. In communicating hydrocephalus, absorption or circulation beyond the ventricular system may be impaired, making an internal bypass less useful."
+    },
+    {
+     "t": "p",
+     "x": "Ventricular enlargement alone is not proof that surgery is needed. Brain tissue loss can also enlarge fluid spaces without an obstructive pressure disorder. Conversely, significant chronic hydrocephalus can affect walking, attention and executive function even without severe headache. Clinical findings and imaging must be interpreted together [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with ETV",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Congenital or acquired aqueductal stenosis",
+       "Bypass a narrowed or blocked aqueduct"
+      ],
+      [
+       "Selected tectal or pineal region tumours",
+       "Relieve upstream obstruction within a broader oncology plan"
+      ],
+      [
+       "Selected posterior fossa obstruction",
+       "Restore circulation when anatomy and treatment timing permit"
+      ],
+      [
+       "Selected fourth ventricular outlet obstruction",
+       "Provide an alternative route into basal CSF spaces"
+      ],
+      [
+       "Long-standing obstructive hydrocephalus in adults",
+       "Improve pressure-related symptoms and function where possible"
+      ],
+      [
+       "Selected malfunctioning VP shunts",
+       "Consider shunt independence if internal diversion is feasible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "ETV does not remove a tumour or treat its biological behaviour. Tumour biopsy, resection, radiation or medical therapy may still be necessary. Infection-related and haemorrhage-related hydrocephalus require particular caution because scarring can interfere with downstream flow. Normal pressure hydrocephalus is not a routine indication for ETV."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The most favourable scenario is symptomatic obstructive hydrocephalus with accessible ventricular anatomy, a safe third ventricular floor and unobstructed downstream cisternal pathways. A patient must also be fit for anaesthesia or have medical risks that can be appropriately managed."
+    },
+    {
+     "t": "p",
+     "x": "In children, the ETV Success Score (ETVSS) estimates the likelihood of six-month success using age, cause of hydrocephalus and previous shunt history [3]. Very young infants, especially those with previous infection or haemorrhage, may have lower prospects of success. The score is a decision aid rather than an individual guarantee, and adult application requires caution."
+    },
+    {
+     "t": "p",
+     "x": "Scarring beneath the third ventricle, distorted vascular anatomy, small access pathways or a predominantly absorptive disorder may make ETV unsafe or ineffective. Asymptomatic stable ventriculomegaly may instead warrant surveillance."
+    },
+    {
+     "t": "p",
+     "x": "Rapidly worsening headache, repeated vomiting, reduced consciousness, new visual disturbance or a rapidly deteriorating infant requires urgent local assessment. Do not wait for an overseas appointment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to ETV",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Observation with serial assessment",
+       "Stable, compensated enlargement without a clear indication for intervention"
+      ],
+      [
+       "Ventriculoperitoneal (VP) shunt",
+       "Many forms of hydrocephalus, including unsuitable ETV anatomy or impaired absorption"
+      ],
+      [
+       "ETV with choroid plexus cauterisation (CPC)",
+       "Selected infants in experienced paediatric programmes"
+      ],
+      [
+       "External ventricular drainage",
+       "Temporary urgent inpatient management when indicated"
+      ],
+      [
+       "Tumour or cyst treatment",
+       "When addressing the obstructing lesion may restore CSF circulation"
+      ],
+      [
+       "Disease-specific medical therapy",
+       "Treat infection or other underlying disease; not a durable mechanical bypass"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The CNS paediatric guideline recognises both shunting and ETV as legitimate options, with a Level II recommendation [1]. Shunts can treat a broader range of CSF disorders but introduce hardware-related maintenance. ETV can fail despite technically successful creation of the opening. Medication is not a reliable substitute for necessary diversion in established symptomatic obstruction."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and developmental examination",
+       "Records baseline alertness, strength, walking and developmental function"
+      ],
+      [
+       "Brain MRI",
+       "Locates obstruction and identifies associated lesions"
+      ],
+      [
+       "High-resolution sagittal MRI sequences",
+       "Assess third ventricular floor, cisterns and nearby vascular relationships"
+      ],
+      [
+       "Cine phase-contrast MRI when appropriate",
+       "Provides information about CSF motion and possible bypass flow"
+      ],
+      [
+       "CT brain",
+       "Rapid assessment in urgent circumstances or when MRI is unsuitable"
+      ],
+      [
+       "Ophthalmological examination",
+       "Checks optic nerve swelling and visual function when indicated"
+      ],
+      [
+       "Head circumference in infants",
+       "Tracks abnormal growth alongside examination and imaging"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Identifies bleeding, infection and perioperative medical risks"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Prior shunt operations and infection records are particularly important. Lumbar puncture is not routinely safe in obstructive hydrocephalus with raised pressure; it should only be considered if a treating clinician establishes suitability. A normal optic disc examination does not exclude raised intracranial pressure."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is ETV performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The neurosurgeon reviews imaging and discusses the planned internal bypass, including the possibility of changing the treatment plan if the anatomy is unsuitable. Under general anaesthesia, a small opening in the skull permits passage of an endoscope, a slender instrument providing a view of the ventricular system."
+    },
+    {
+     "t": "p",
+     "x": "The surgeon creates an opening in the floor of the third ventricle to connect it with the basal CSF spaces. The intention is to establish a freely communicating pathway beyond the obstruction while protecting adjacent vessels and neurological structures. If the surgeon finds unsafe anatomy or extensive membranes, completing ETV may not be advisable. An alternative diversion procedure may then be considered according to the clinical circumstances and consent."
+    },
+    {
+     "t": "p",
+     "x": "After the operation, the team monitors consciousness, neurological function, symptoms and the wound. Imaging may be obtained to evaluate the new pathway and ventricular appearances. Some patients require additional observation, temporary drainage or subsequent shunt placement."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of ETV and related neuroendoscopic techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Purpose and limitations"
+     ],
+     "rows": [
+      [
+       "Standard ETV",
+       "Internal bypass without a permanent drainage implant"
+      ],
+      [
+       "Repeat ETV",
+       "Consider reopening a closed bypass if anatomy remains favourable"
+      ],
+      [
+       "ETV with CPC",
+       "Adds reduction of CSF production; selected infant indications differ from ETV alone"
+      ],
+      [
+       "ETV with tumour biopsy",
+       "Selected cases where sampling and pressure treatment can be combined safely"
+      ],
+      [
+       "Endoscopic cyst fenestration",
+       "Addresses selected obstructing cysts; not equivalent to ETV"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rigid or flexible endoscopes may be selected depending on the anatomy and intended procedure. Standard ETV ordinarily leaves no implanted valve requiring later programming. However, a previous shunt may remain in place, be managed separately or need removal for specific indications. Whether it can be safely discontinued is a clinical decision, not an automatic consequence of ETV."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern neuroendoscopy incorporates improved illumination, high-resolution visualisation and small instruments. In selected anatomically challenging cases, image guidance can assist orientation. High-resolution MRI and flow-sensitive sequences support assessment of obstruction and the postoperative bypass. These technologies supplement rather than replace anatomical judgement."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 clinical review in Pediatrics describes ongoing investigation into CSF diversion choices, including comparison of ETV with CPC against shunting [2]. These studies concern defined populations and must not be interpreted as evidence that adding CPC benefits every patient. Standardised gait and cognitive measures are also becoming important for evaluating adult recovery, beyond simply documenting whether another operation was needed [9]."
+    },
+    {
+     "t": "p",
+     "x": "ETV is an established technique, not an experimental cure. Regulatory authorisation applies to specific instruments and implants in their respective jurisdictions. No foreign device clearance automatically establishes Indian authorisation or availability."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex and revision ETV",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A previous shunt can alter ventricular size and the anatomy of the endoscopic route. Prior meningitis, intraventricular bleeding or multiple operations may leave membranes or scarring that compromise CSF passage. The treating team considers whether the obstruction can be bypassed safely and whether downstream absorption is adequate."
+    },
+    {
+     "t": "p",
+     "x": "Early failure may result from inadequate circulation even through an open pathway. Later failure can occur when tissue closes the opening or when the underlying disease progresses [4]. Repeat ETV may help selected patients with demonstrable closure; others need a VP shunt."
+    },
+    {
+     "t": "p",
+     "x": "Complex tumour-related hydrocephalus requires coordination between the neuroendoscopy and oncology teams. Children with developmental difficulties or associated malformations need a broader plan for growth, learning and rehabilitation. Existing deficits may not resolve even if CSF pressure is successfully controlled."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "ETV success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success often means avoiding a further CSF diversion operation, rather than complete symptom resolution. Studies use different patient populations, follow-up intervals and endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Reported outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "2016 adult retrospective cohort, 190 patients [5]",
+       "73% remained shunt-free at median 112 months; late failures occurred, including beyond ten years"
+      ],
+      [
+       "2016 infant aqueductal stenosis study, 158 patients [6]",
+       "At 12 months, estimated treatment success was 66% for ETV and 83% for shunting; only about one-third were randomised"
+      ],
+      [
+       "2018 infant study follow-up [7]",
+       "At age five, health status and quality-of-life measures did not differ significantly; complete outcomes available for 78 of 158 eligible children"
+      ],
+      [
+       "2023 obstructive hydrocephalus RCT meta-analysis [8]",
+       "Five trials, 310 patients: fewer infections and blockages with ETV; no significant operative success difference; heterogeneous results"
+      ],
+      [
+       "2026 adult chronic obstructive hydrocephalus cohort, 90 patients [9]",
+       "Mean MoCA improved from 23.1 to 25.8 and gait speed from 1.17 to 1.42 m/s at one year"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The adult 2026 study was retrospective and lacked a randomised comparison; its findings cannot establish benefit for other hydrocephalus types. The infant results highlight a higher early failure burden with ETV, while incomplete longer-term follow-up limits firm equivalence conclusions. Ask your specialist to estimate the prospect of sustained diversion and functional benefit separately."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of ETV",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised anatomical assessment, anaesthetic preparation and postoperative observation are essential to safe neuroendoscopy. Temporary headache, fatigue, nausea or wound discomfort may occur during recovery. The team evaluates whether persisting symptoms reflect normal recovery, the underlying condition or inadequate CSF diversion."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, infection, seizures, CSF leakage and injury to brain structures or blood vessels. Injury near the third ventricle can affect memory, hormonal regulation or neurological function. Serious haemorrhage, permanent disability and death are possible. Some patients require urgent additional surgery or a shunt when the bypass does not work adequately."
+    },
+    {
+     "t": "p",
+     "x": "A functioning ventriculostomy may close months or years after surgery, occasionally causing rapid deterioration. Avoiding permanent hardware does not eliminate the need for lifelong awareness of hydrocephalus symptoms. A sudden decline in consciousness requires emergency assessment, even if the previous operation was considered successful [4,5,10]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Monitor alertness, wound, mobility, vision and pressure-related symptoms"
+      ],
+      [
+       "Early weeks",
+       "Gradually resume approved activities; attend wound and neurological reviews"
+      ],
+      [
+       "Following months",
+       "Assess walking, cognition, development and other functional outcomes"
+      ],
+      [
+       "Long-term",
+       "Maintain access to neurosurgical review and recognise possible recurrence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery depends on the duration of prior pressure disturbance, underlying diagnosis and general health. Physiotherapy, occupational therapy, visual rehabilitation or developmental support may be useful. Children may need school-based assessment and adults may need a staged return to work or driving in accordance with local rules. Ventricular size may remain enlarged despite clinical improvement; postoperative scans must be compared with symptoms."
+    },
+    {
+     "t": "p",
+     "x": "Severe or escalating headache, repeated vomiting, unusual drowsiness, new visual changes, seizures, weakness, fever with wound symptoms or fluid leakage requires urgent assessment. In infants, poor feeding, abnormal sleepiness or a tense fontanelle is concerning. Do not wait for a routine appointment if symptoms suggest recurrent raised pressure. Obtain explicit medical clearance before flying."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for ETV?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India may be a practical destination for stable patients seeking a second opinion on whether obstructive hydrocephalus can be managed without a permanent shunt. Selected neurosurgical departments provide neuroendoscopic evaluation and CSF diversion services, allowing patients to discuss both internal bypass and implanted drainage strategies within one treatment plan."
+    },
+    {
+     "t": "p",
+     "x": "For example, AIMS Hospital in Dombivli describes ETV within its brain and spine service [11]. This documents a reported service, not a guarantee of individual candidacy, appointment availability or the hospital's current equipment status. Families considering paediatric surgery should specifically confirm age-appropriate neuroendoscopy, anaesthesia and postoperative monitoring. Patients with tumour-associated hydrocephalus may need access to neuroradiology, pathology and neuro-oncology."
+    },
+    {
+     "t": "p",
+     "x": "A useful specialist opinion should clarify the likely obstruction, the feasibility of an internal bypass and the contingency plan if the procedure cannot safely be completed. Ask whether postoperative MRI, emergency shunt placement and rehabilitation services are available if needed. International patients can compare itemised estimates and examine the total cost of assessment, treatment, potential conversion to a shunt, accommodation and follow-up rather than focusing on the initial operation alone."
+    },
+    {
+     "t": "p",
+     "x": "Potential affordability and coordinated scheduling can be important considerations, but clinical suitability and timely treatment take priority. Verify applicable hospital accreditation directly and arrange local neurosurgical follow-up before travel. A patient with unstable hydrocephalus needs emergency care nearby; flying to obtain an elective second opinion is not an appropriate substitute."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of ETV in India for international patients",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written quotation"
+     ],
+     "rows": [
+      [
+       "Preoperative assessment",
+       "Specialist review, MRI sequences, laboratory tests and anaesthesia assessment"
+      ],
+      [
+       "Operation",
+       "Neuroendoscopic equipment, surgical and anaesthetic fees"
+      ],
+      [
+       "Hospital care",
+       "Room, medicines, neurological observation and intensive care if indicated"
+      ],
+      [
+       "Additional intervention",
+       "Biopsy, CPC, temporary drainage, shunt insertion or repeat surgery if required"
+      ],
+      [
+       "Follow-up and rehabilitation",
+       "Postoperative imaging, consultations and functional assessment"
+      ],
+      [
+       "Travel and accommodation",
+       "Attendant expenses, accommodation and possible extended stay"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "ETV alone generally does not involve purchasing a permanent shunt, but equipment, complexity and hospital resources influence the overall expense. A quotation for uncomplicated primary ETV may not cover treatment of a tumour, prolonged intensive care or another diversion operation. We assist in requesting personalised estimates after specialist review, with exclusions and contingency expenses explained in advance."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about experience with neuroendoscopic management of your specific cause of hydrocephalus, including previous shunting or infant cases where relevant. A reliable assessment should explain why the anatomy is favourable, which findings could make ETV unsuitable and what the backup strategy would be."
+    },
+    {
+     "t": "p",
+     "x": "Confirm access to suitable brain imaging, neuroendoscopic instruments, experienced anaesthesia, neurological monitoring and urgent neurosurgical care. For children, check paediatric critical care and developmental services. For adults with chronic gait or cognitive symptoms, establish how improvement will be assessed objectively. Verify the availability of further diversion surgery and a clear pathway for emergency review."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your ETV treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, send original MRI or CT images, symptom chronology, prior operative notes, medication list and details of any existing shunt. Include head growth records for infants, visual assessments if available, and previous infection or tumour treatment details."
+    },
+    {
+     "t": "p",
+     "x": "Plan for a companion, flexible accommodation and enough time for postoperative review. At discharge obtain an operative summary, imaging copies, instructions about existing shunt hardware and a written emergency plan. Identify a local neurosurgeon who can evaluate recurrence. Treating-team confirmation of clinical stability and travel fitness is essential; unexpected postoperative findings may require postponement."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning ETV in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing a hydrocephalus diagnosis brings many questions, and you should not have to plan neurosurgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your original scans and treatment history for specialist review. We help clarify the obstruction, downstream CSF spaces, the likelihood of avoiding a shunt and alternatives if internal bypass is inappropriate, while comparing centres with adult or paediatric expertise. You receive personalised written estimates detailing additional imaging, combined procedures, hospital observation and follow-up."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we support you with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointment scheduling and interpretation when required. We coordinate admission, discharge and rehabilitation planning through a dedicated point of contact so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange your postoperative review and gather your operative report, imaging and guidance on recognising recurrent hydrocephalus, encouraging you to identify a local clinician for urgent assessment if needed. Clinical recommendations and travel fitness rest with the treating team; we cannot guarantee a successful ETV, shunt independence, visa approval or stay length. Have an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does ETV cure hydrocephalus permanently?"
+    },
+    {
+     "t": "p",
+     "x": "It can provide durable pressure control, but the bypass may close even years later. Continued awareness is necessary."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is ETV suitable for every child?"
+    },
+    {
+     "t": "p",
+     "x": "No. Age, cause, previous shunting and cisternal anatomy affect suitability."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does ETV require a permanent implant?"
+    },
+    {
+     "t": "p",
+     "x": "Standard ETV usually does not, although existing shunt hardware may remain."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can ETV replace my malfunctioning shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes, if the hydrocephalus mechanism and anatomy are favourable. It requires specialist evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is ETV better than a VP shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally better. The diagnosis, anatomy, risks and follow-up requirements guide the choice."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will the ventricles return to normal size?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Symptoms, neurological examination and imaging together guide evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can ETV treat normal pressure hydrocephalus?"
+    },
+    {
+     "t": "p",
+     "x": "It is not routine treatment for idiopathic normal pressure hydrocephalus. Shunting is generally the established diversion strategy."
+    },
+    {
+     "t": "h3",
+     "x": "8. What is ETV with CPC?"
+    },
+    {
+     "t": "p",
+     "x": "It combines the bypass with a procedure intended to reduce CSF production in selected children."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can ETV be repeated?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients with closure of the opening may benefit; others need another diversion strategy."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can memory and walking improve?"
+    },
+    {
+     "t": "p",
+     "x": "They may improve in suitable patients, although established neurological injury or other disorders can limit recovery."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I travel home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual assessment confirms adequate recovery, pressure control and fitness to fly."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if headache or vomiting returns years later?"
+    },
+    {
+     "t": "p",
+     "x": "Seek prompt local medical assessment, especially if symptoms are severe, progressive or accompanied by drowsiness."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for ETV in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original brain images, diagnosis, symptom history and previous shunt records through dheerajbojwani.com. We facilitate specialist assessment, personalised estimates and coordinated treatment planning. Final recommendations depend on clinical evaluation."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Endoscopic Third Ventriculostomy (ETV) in India",
+  "H1": "Endoscopic Third Ventriculostomy (ETV) in India for International Patients",
+  "URL slug": "/endoscopic-third-ventriculostomy-etv-in-india/",
+  "Primary keyword": "Endoscopic third ventriculostomy in India",
+  "Secondary keywords": "ETV surgery in India; ETV cost in India; ETV versus VP shunt; obstructive hydrocephalus treatment",
+  "Search intent": "Eligibility, procedure, alternatives, outcomes, cost and international care",
+  "Meta description": "Explore ETV in India for selected obstructive hydrocephalus, including candidacy, shunt alternatives, recovery, risks and personalised treatment planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "CNS. Paediatric hydrocephalus guideline, Part 4: CSF shunt or ETV. 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25988780/"
+  },
+  {
+   "n": 2,
+   "text": "Hydrocephalus: Treatment, Current Research, and Challenges. Pediatrics. 2026.",
+   "url": "https://publications.aap.org/pediatrics/article/158/5/e2025074744/211006/Hydrocephalus-Treatment-Current-Research-and"
+  },
+  {
+   "n": 3,
+   "text": "Kulkarni et al. Endoscopic third ventriculostomy in the treatment of childhood hydrocephalus. 2009.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19446842/"
+  },
+  {
+   "n": 4,
+   "text": "Lane and Akbari. Failure of endoscopic third ventriculostomy. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35733459/"
+  },
+  {
+   "n": 5,
+   "text": "Waqar et al. Long-term outcomes of endoscopic third ventriculostomy in adults. 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27436208/"
+  },
+  {
+   "n": 6,
+   "text": "Kulkarni et al. International Infant Hydrocephalus Study: initial results. 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27107887/"
+  },
+  {
+   "n": 7,
+   "text": "Kulkarni et al. International Infant Hydrocephalus Study: five-year health outcomes. 2018.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29987375/"
+  },
+  {
+   "n": 8,
+   "text": "ETV versus VP shunt in obstructive hydrocephalus: updated systematic review and meta-analysis. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38152541/"
+  },
+  {
+   "n": 9,
+   "text": "Veilleux et al. ETV and cognition and gait in adult chronic obstructive hydrocephalus. J Neurosurg. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42789998/"
+  },
+  {
+   "n": 10,
+   "text": "Hydrocephalus Association. ETV complications: signs and symptoms. 2024.",
+   "url": "https://www.hydroassoc.org/etv-complications/"
+  },
+  {
+   "n": 11,
+   "text": "AIMS Hospital, Dombivli. Brain and spine services: ETV.",
+   "url": "https://www.aimshospital.co.in/super-speciality?id=brain-and-spine"
+  }
+ ]
+}

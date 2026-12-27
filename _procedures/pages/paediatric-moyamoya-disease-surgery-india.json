@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Paediatric Moyamoya Surgery",
+ "fact_pills": [
+  "Moyamoya",
+  "Better blood supply",
+  "Direct or indirect",
+  "General",
+  "Usually several hours",
+  "Several days+",
+  "Over months",
+  "Individualised",
+  "Allow several weeks",
+  "Child vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a child's brain during moyamoya bypass surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a scalp artery laid on the brain surface",
+   "caption": "Surgical view: a scalp artery is placed on the brain surface."
+  },
+  "before": {
+   "alt": "Illustrated side view of a child's head with narrow brain arteries and low blood flow",
+   "caption": "Before surgery: narrow arteries bring too little blood."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a donor artery and new brain vessels",
+   "caption": "After surgery: the donor artery helps new vessels to grow."
+  },
+  "step-1": {
+   "alt": "Illustration of the scalp artery being marked on a child's head"
+  },
+  "step-2": {
+   "alt": "Illustration of a scalp artery being prepared"
+  },
+  "step-3": {
+   "alt": "Illustration of the artery being joined at the brain surface"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Blood vessels mapped and marked."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scalp artery prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Artery joined to the brain surface."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone flap put back."
+  }
+ ]
+}

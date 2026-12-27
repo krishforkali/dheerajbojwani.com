@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Rathke’s Cleft Cyst Surgery",
+ "fact_pills": [
+  "Benign cyst",
+  "Relieve optic pressure",
+  "Through the nose",
+  "Usually general",
+  "Often a few hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks",
+  "MRI + hormone tests",
+  "Pituitary team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to the pituitary area"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of the pituitary area below the optic chiasm after cyst drainage",
+   "caption": "Surgical view: the drained cyst area below the optic chiasm."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a cyst pressing on the optic chiasm",
+   "caption": "Before surgery: the cyst presses on the optic chiasm."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the cyst drained and the skull base sealed",
+   "caption": "After surgery: the cyst drained and pressure on the chiasm relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of the route through the nose to the pituitary area"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments opening the bone in front of the cyst"
+  },
+  "step-3": {
+   "alt": "Illustration of fluid being drained from the cyst"
+  },
+  "step-4": {
+   "alt": "Illustration of tissue covering the opening in the skull base"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Pituitary area reached through the nose."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cyst area identified and opened."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Cyst contents drained."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull base reconstructed."
+  }
+ ]
+}

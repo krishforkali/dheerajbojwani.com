@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Skull Base Chordoma Surgery",
+ "fact_pills": [
+  "Often in the clivus",
+  "Safe removal + relief",
+  "Through the nose",
+  "Other skull routes",
+  "General",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks+",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to the clivus in front of the brainstem"
+  },
+  "surgical": {
+   "alt": "Illustrated view through the sphenoid sinus of the cleared clivus between the two carotid arteries",
+   "caption": "Surgical view: the cleared clivus between the carotid arteries."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a chordoma in the clivus pressing on the brainstem",
+   "caption": "Before surgery: the chordoma presses on the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared clivus and a tissue flap",
+   "caption": "After surgery: the clivus is cleared and sealed with a tissue flap."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned route through the nose to the clivus"
+  },
+  "step-2": {
+   "alt": "Illustration of a fine drill opening the bone of the clivus"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a chordoma"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap covering the opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Safest route planned from imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Clivus reached through the nose."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Accessible tumour removed."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Opening sealed with a tissue flap."
+  }
+ ]
+}

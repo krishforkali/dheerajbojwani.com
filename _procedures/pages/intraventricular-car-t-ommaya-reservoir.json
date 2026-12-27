@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Intraventricular CAR T-Cell Therapy",
+ "fact_pills": [
+  "Trained immune cells",
+  "Ommaya reservoir",
+  "Usually own cells",
+  "Selected brain tumours",
+  "Usually general",
+  "Varies",
+  "Surgery + observation",
+  "One or more doses",
+  "Can be long",
+  "Cell therapy team",
+  "Still in research"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an Ommaya reservoir giving immune cells into the brain fluid"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a needle giving CAR T-cells through an Ommaya reservoir",
+   "caption": "Treatment view: cells pass from the reservoir into the fluid."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with several tumour spots",
+   "caption": "Before treatment: tumour spots lie in several brain areas."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with cells moving through the fluid",
+   "caption": "After treatment: the cells travel in the brain fluid."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the reservoir being placed"
+  },
+  "step-3": {
+   "alt": "Illustration of a needle entering the reservoir"
+  },
+  "step-4": {
+   "alt": "Illustration of cells moving through the brain fluid"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Safe entry point planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Reservoir placed under the scalp."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Cells given through the reservoir."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Patient closely monitored."
+  }
+ ]
+}

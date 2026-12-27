@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Transorbital Skull Base Surgery",
+ "fact_pills": [
+  "Beside the eye socket",
+  "Upper eyelid crease",
+  "Diagnosis or removal",
+  "General",
+  "Often several hours",
+  "Several days may apply",
+  "Several weeks+",
+  "Several weeks",
+  "Skull base + eye team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope passing beside the eye towards the skull base"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of an endoscope passing above the eyeball to a cleared tumour bed",
+   "caption": "Surgical view: an endoscope passes beside the protected eye."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base from above with a tumour behind the eye socket",
+   "caption": "Before surgery: a tumour at the side of the skull base, behind the orbit."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base from above with the tumour space cleared",
+   "caption": "After surgery: the tumour space cleared and the bone window sealed."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned line in the upper eyelid crease"
+  },
+  "step-2": {
+   "alt": "Illustration of the eye held safely aside to reach the bone"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing a tumour through the eye socket bone"
+  },
+  "step-4": {
+   "alt": "Illustration of a closed eyelid with fine stitches"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Eyelid route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Orbital access, with the eye protected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour removed with an endoscope."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Eyelid incision closed."
+  }
+ ]
+}

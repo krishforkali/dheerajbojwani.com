@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Deep Brain Stimulation for Epilepsy",
+ "fact_pills": [
+  "Anterior thalamus",
+  "Fewer seizures",
+  "Electrodes + generator",
+  "General or awake",
+  "Several hours",
+  "Usually several days",
+  "Several weeks",
+  "Months or longer",
+  "Time for checks",
+  "Epilepsy + DBS team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of two brain electrodes joined by a wire to a generator in the chest"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode in the anterior thalamus",
+   "caption": "Surgical view: the electrode tip rests in the anterior thalamus."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with seizure signals passing through the thalamus",
+   "caption": "Before surgery: seizure signals spread through the thalamus."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with an electrode in the thalamus on each side",
+   "caption": "After surgery: electrodes on both sides send steady stimulation."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame beside a brain image"
+  },
+  "step-2": {
+   "alt": "Illustration of electrodes entering through small skull openings"
+  },
+  "step-3": {
+   "alt": "Illustration of electrodes placed in the thalamus on both sides"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned on brain images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small skull openings used."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Electrodes placed on both sides."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Middle Meningeal Artery Embolisation",
+ "fact_pills": [
+  "Chronic subdural",
+  "Lower repeat risk",
+  "Wrist or groin",
+  "Local or general",
+  "One to several hours",
+  "Overnight to days+",
+  "Days to weeks+",
+  "Weeks to months",
+  "Individualised",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a chronic subdural haematoma and the treated artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a microcatheter delivering blocking material in the middle meningeal artery",
+   "caption": "Treatment view: blocking material enters the meningeal artery branches."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain pressed by a subdural collection",
+   "caption": "Before treatment: a subdural collection presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the meningeal branches sealed",
+   "caption": "After treatment: branches are sealed and the collection clears slowly."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route from the body to the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the middle meningeal artery on the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of blocking material entering the artery branches"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed artery branches"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Artery access prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Artery studied on images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Blocking material delivered."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Target branches closed."
+  }
+ ]
+}

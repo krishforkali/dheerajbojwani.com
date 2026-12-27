@@ -1,0 +1,766 @@
+{
+ "source": "Neuro_189_Intracranial_Brachytherapy_for_Brain_Tumours_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 189",
+ "title": "Intracranial Brachytherapy for Brain Tumours: India and International Treatment Options",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intracranial brachytherapy for brain tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Brain tumours can cause seizures, headaches, weakness and cognitive changes. Microscopic cancer may remain after surgery; local radiation can help control it."
+    },
+    {
+     "t": "p",
+     "x": "Intracranial brachytherapy uses small sealed radioactive sources positioned close to the tumour or surgical cavity. Modern tile-based treatment combines brain tumour removal with an implant that delivers radiation during recovery. It is distinct from Gamma Knife radiosurgery, which delivers radiation from outside the head. Brachytherapy is principally a local treatment; additional therapy may be needed for disease elsewhere in the brain or body."
+    },
+    {
+     "t": "h3",
+     "x": "India access note"
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, routine availability of the specific cesium-131 GammaTile implant in India could not be independently confirmed. This guide covers international evidence and established alternatives that can be evaluated in India. It is not an offer of an unverified implant service [12]."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intracranial brachytherapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Control tumour growth near an implanted radiation source"
+      ],
+      [
+       "Common modern approach",
+       "Tumour resection followed by cavity-based cesium-131 implants"
+      ],
+      [
+       "Other approaches",
+       "Selected stereotactic interstitial implants"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia for craniotomy; other approaches vary"
+      ],
+      [
+       "Procedure duration",
+       "Often several hours when combined with tumour removal"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days after craniotomy; longer for complications"
+      ],
+      [
+       "Radiation delivery",
+       "Begins at implantation; decreases as radioactive sources decay"
+      ],
+      [
+       "Recovery",
+       "Weeks or longer, depending on neurological status and surgery"
+      ],
+      [
+       "International stay",
+       "Individualised; allow for surgical review, radiation clearance and additional therapy"
+      ],
+      [
+       "Treating team",
+       "Neurosurgery, radiation oncology, medical physics and neuro-oncology"
+      ],
+      [
+       "India availability",
+       "Exact source, device and facility permissions must be confirmed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning considerations, not guaranteed schedules."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain tumours and local radiation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Metastases arise when cancer spreads to the brain from another organ. Glioblastoma originates in the brain and grows diffusely into surrounding tissue. Meningiomas arise from the coverings of the brain and range from slow-growing lesions to aggressive tumours. Their biological behaviour determines whether local irradiation is appropriate and what other treatment is required."
+    },
+    {
+     "t": "p",
+     "x": "Brachytherapy produces a concentrated radiation field near the source, with dose generally falling as distance increases. This can limit exposure to more distant normal tissue but does not eliminate radiation injury. Tumour cells damaged by radiation may lose their ability to divide. The treatment cannot reliably sterilise microscopic disease extending well beyond the irradiated region."
+    },
+    {
+     "t": "p",
+     "x": "After resection, the cavity may change shape. Planning must balance target coverage against exposure to neighbouring structures, particularly the optic pathways, brainstem and functional cortex."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for intracranial brachytherapy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential role"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed resectable brain metastasis",
+       "Local cavity irradiation during surgery in eligible patients"
+      ],
+      [
+       "Metastasis recurring after external radiation",
+       "Selected salvage resection and focal reirradiation"
+      ],
+      [
+       "Recurrent glioblastoma",
+       "Local treatment in selected operable patients; survival benefit remains uncertain"
+      ],
+      [
+       "Recurrent aggressive meningioma",
+       "Individualised salvage option after reviewing prior surgery and radiation"
+      ],
+      [
+       "Selected intact metastases",
+       "Specialist interstitial approaches; limited comparative evidence"
+      ],
+      [
+       "Diffuse, multifocal or leptomeningeal disease",
+       "Focal implantation alone generally cannot address the full disease burden"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A diagnosis within a regulatory indication does not automatically establish clinical suitability. Small asymptomatic benign tumours may not need intervention at all [1–3]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally need an existing indication for resection, medical fitness and suitable anatomy. The team balances benefit, neurological risk, systemic cancer status and patient priorities. For recurrent disease, the duration since previous radiation and prior dose distribution matter."
+    },
+    {
+     "t": "p",
+     "x": "The surgeon must assess whether the tumour can be safely approached and whether the cavity will permit implant placement. Poor wound healing, active infection, severe medical illness or extensive disease may favour another strategy. A very small metastasis suitable for non-invasive radiosurgery does not necessarily warrant craniotomy solely to deliver an implant. For someone with widespread progressive cancer, symptom-directed care may provide greater benefit than a burdensome procedure."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, prolonged or repeated seizures, severe headache with vomiting or declining alertness require immediate local emergency assessment. Overseas travel must never delay treatment of acute brain swelling or bleeding."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be preferable"
+     ],
+     "rows": [
+      [
+       "Stereotactic radiosurgery (SRS)",
+       "Selected intact metastases or postoperative cavities; no implanted sources"
+      ],
+      [
+       "Fractionated stereotactic radiotherapy",
+       "Larger targets or lesions near sensitive structures, when suitable"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Selected extensive intracranial disease; cognitive effects require discussion"
+      ],
+      [
+       "Conventional focal chemoradiation",
+       "Standard component of initial treatment for many glioblastomas"
+      ],
+      [
+       "CNS-active systemic therapy",
+       "Selected metastases according to primary cancer and molecular findings"
+      ],
+      [
+       "Surgery without an implant",
+       "When tissue diagnosis or decompression is needed and external radiation is preferred"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom relief and quality of life, alongside or instead of tumour-directed treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "International guidelines support postoperative radiation after resection of brain metastases and tailored use of SRS, surgery and systemic therapy [1]. For glioblastoma, established treatment generally includes maximal safe resection or biopsy followed by radiotherapy and chemotherapy as appropriate [2]. A local implant must not displace necessary treatment of infiltrating disease. For meningioma, observation, surgery and external radiation remain important options [3]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines lesion extent, swelling, other metastases and proximity to critical structures"
+      ],
+      [
+       "Review of previous MRI",
+       "Distinguishes growth patterns and helps assess recurrence"
+      ],
+      [
+       "Histopathology and molecular testing",
+       "Confirms tumour type and relevant treatment markers"
+      ],
+      [
+       "Previous radiotherapy plans",
+       "Allows cumulative dose and normal tissue exposure to be reviewed"
+      ],
+      [
+       "Advanced MRI or amino-acid PET",
+       "May help distinguish recurrence from treatment injury when available"
+      ],
+      [
+       "Systemic cancer staging",
+       "Assesses extracranial disease and possible systemic therapy"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Establishes baseline deficits, independence and rehabilitation needs"
+      ],
+      [
+       "Anaesthetic and laboratory assessment",
+       "Identifies operative risks and medical optimisation needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If the diagnosis remains uncertain, tissue sampling may be necessary. An enlarging lesion after radiation is not always active tumour. Imaging can help but cannot settle every case. Bring original DICOM images and radiation planning files rather than relying on photographs or brief summaries. Medication changes, including blood thinners and steroids, should be directed by the treating team."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intracranial brachytherapy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Joint treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "Neurosurgeons and radiation specialists review the operation and estimated cavity. Medical physicists assess achievable radiation coverage, previous treatment and potential exposure of nearby structures. The plan includes an alternative if the implant cannot safely be used."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Tumour surgery"
+    },
+    {
+     "t": "p",
+     "x": "Under anaesthesia, the surgeon removes tumour tissue to the extent compatible with neurological safety. Tissue assessment helps establish whether the findings support the planned treatment. Implantation can be abandoned if the operative situation differs substantially from expectations."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Local radiation implant"
+    },
+    {
+     "t": "p",
+     "x": "With a suitable cavity, the authorised team places the prescribed sources in the intended treatment area. The surgeon then completes the usual closure. This is a specialist hospital procedure, not a separate outpatient injection."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Verification and recovery"
+    },
+    {
+     "t": "p",
+     "x": "Postoperative imaging and physics checks document the implant and assess delivered dose. Neurological monitoring, wound care and control of swelling follow. Before discharge, the radiation safety team provides written precautions and an implant record. External radiation or systemic treatment may still be required."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of intracranial brachytherapy and implants",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Distinguishing features"
+     ],
+     "rows": [
+      [
+       "Cesium-131 collagen tiles",
+       "Permanent sealed sources held within a resorbable matrix; cavity-based irradiation"
+      ],
+      [
+       "Other permanent seed implants",
+       "Sources placed according to a planned geometry; isotope and technique vary"
+      ],
+      [
+       "Temporary interstitial brachytherapy",
+       "Sources introduced into a target via specialist applicators and subsequently removed"
+      ],
+      [
+       "External stereotactic radiation",
+       "No radioactive source retained in the body; an alternative, not brachytherapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Historically, iodine-125 sources have been used in intracranial implants. Cesium-131 has a shorter physical half-life, meaning its radiation output diminishes more rapidly. The choice of source is not interchangeable: treatment planning, biological dose, tissue spacing and safety procedures differ. Evidence supporting one commercial tile system cannot automatically be applied to loose seeds or different isotopes."
+    },
+    {
+     "t": "p",
+     "x": "A permanent implant does not mean the patient receives radiation indefinitely at its original intensity. Source activity declines over time, although the sealed source material remains."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern image-guided planning integrates MRI, postoperative CT and physics calculations to verify source location and radiation distribution. Navigation may assist safe tumour removal; it does not independently determine radiation suitability. Newer cavity implants aim to offer more consistent spacing between sources and adjacent tissue compared with some earlier techniques."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA cleared GammaTile through the 510(k) pathway for newly diagnosed malignant intracranial tumours and recurrent intracranial tumours. Its November 2022 clearance record is K221539 [4]. This US regulatory status neither establishes Indian authorisation nor demonstrates superiority for every tumour type. The 2026 ROADS randomised trial offers stronger evidence for newly diagnosed surgically treated metastases [5]. Research in newly diagnosed glioblastoma remains a separate question, because microscopic disease extends beyond the cavity."
+    },
+    {
+     "t": "p",
+     "x": "Novel combinations and experimental approaches require indication-specific clinical and regulatory assessment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously irradiated tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recurrent disease can arise within the original treatment field or in a different part of the brain. An accessible recurrence causing pressure symptoms may justify repeat surgery, but previous operations can create adhesions and wound problems. When brachytherapy is considered after prior radiation, the cumulative exposure of normal brain and critical structures must be evaluated. Focal treatment can still cause tissue injury even if the previous treatment occurred years earlier."
+    },
+    {
+     "t": "p",
+     "x": "Radiation necrosis can resemble tumour progression. In mixed lesions, active tumour and damaged brain may coexist. Specialists may use advanced imaging, serial assessment and pathology to guide decisions. Reirradiation recommendations for glioblastoma emphasise multidisciplinary selection [9]. If disease is widespread, the value of another local procedure may be limited. A plan for new distant lesions, systemic treatment and supportive care should accompany any salvage intervention."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Newly diagnosed brain metastases"
+    },
+    {
+     "t": "p",
+     "x": "The published 2026 ROADS phase III trial randomised 230 patients requiring resection of one metastasis; 204 entered the modified intention-to-treat analysis. Median follow-up was 12.9 months. At one year, recurrence in the operative bed was estimated at 1.3% with cesium-131 tiles versus 15.4% with postoperative stereotactic radiation. The trial also favoured tiles for its other primary endpoint, surgical-bed recurrence-free survival [5]. Its findings apply to eligible surgical patients, not all metastases."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Outcome and limitation"
+     ],
+     "rows": [
+      [
+       "Prospective metastasis registry, 2026 [6]",
+       "51 patients, 55 lesions; 92.3% local control at 12 months; no randomised comparator"
+      ],
+      [
+       "Salvage metastasis registry, 2022 [7]",
+       "20 patients, 25 cavities; estimated 8.4% progression incidence at one year; small selected cohort"
+      ],
+      [
+       "Recurrent glioblastoma registry abstract, 2026 [8]",
+       "160 patients; median survival 11.7 months and progression-free survival 6.3 months; observational conference report"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Local control refers to the treated site, not freedom from new tumours elsewhere or guaranteed survival. Differences in cancer type, prior treatment and selection make comparisons between these cohorts unreliable. Evidence from ROADS should not be transferred directly to glioblastoma or meningioma."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intracranial brachytherapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful surgery, dose planning and radiation safety verification help manage treatment risks. Temporary fatigue, headache and swelling can occur during recovery. Some patients need medication or rehabilitation for neurological symptoms. As with other intracranial operations, bleeding, infection, seizures, wound problems, blood clots and anaesthetic complications are possible. Injury to functional brain tissue may produce permanent impairment; serious complications can be life-threatening."
+    },
+    {
+     "t": "p",
+     "x": "Radiation injury may emerge months or years after treatment. Symptomatic radiation necrosis can cause swelling, seizures or neurological deterioration and may require medicines or further surgery. A 2026 systematic review specifically examined this complication across intracranial brachytherapy techniques [10]. Prior irradiation and the individual treatment plan require special attention. Source displacement or inadequate coverage may also require assessment. Follow the radiation safety team's written instructions concerning close contact, pregnancy, children and medical imaging."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery stage",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Neurological checks, wound assessment, imaging and symptom management"
+      ],
+      [
+       "First few weeks",
+       "Gradual mobilisation, wound healing, medication review and pathology discussion"
+      ],
+      [
+       "Subsequent weeks",
+       "Rehabilitation and additional oncology treatment when indicated"
+      ],
+      [
+       "Long-term follow-up",
+       "Scheduled MRI, neurological review and assessment of delayed radiation effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery depends on tumour location, surgery and pre-existing disability. Physiotherapy, occupational therapy or speech therapy can support specific functional goals. The treating team determines when work, exercise and driving can resume; seizure-related driving laws vary between countries. Patients may require ongoing steroids or antiseizure medicines, which should not be stopped abruptly without advice."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local assessment for new weakness, speech difficulty, seizures, fever with wound changes, persistent vomiting, severe headache or unusual drowsiness. Sudden breathlessness or chest pain also requires emergency care. Delayed radiation effects may arise after returning home, so a named local clinician should be available to assess symptoms and arrange imaging. Flying requires both neurosurgical fitness and any applicable radiation safety clearance."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for brain tumour treatment?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Integrated assessment before choosing radiation"
+    },
+    {
+     "t": "p",
+     "x": "Patients with a newly diagnosed metastasis or recurrent tumour may benefit from a coordinated review by neurosurgery, radiation oncology, medical oncology and neuroradiology. An opinion in India can help determine whether the lesion needs removal, whether external stereotactic radiation is appropriate, and how systemic therapy fits into the plan. The recommendation should reflect the patient's disease rather than preference for a particular machine."
+    },
+    {
+     "t": "h3",
+     "x": "Established alternatives and infrastructure"
+    },
+    {
+     "t": "p",
+     "x": "Indian tertiary cancer programmes can be evaluated for microsurgical tumour removal, stereotactic radiotherapy, conventional external beam treatment, neuropathology and rehabilitation. Confirm the specific services at the proposed hospital. A centre offering conventional brachytherapy for other cancers does not necessarily provide intracranial implants. AERB requires relevant regulatory consent for radiotherapy facilities and radioactive sources [11]. Product availability, authorised use and trained staff require separate confirmation."
+    },
+    {
+     "t": "h3",
+     "x": "Practical and financial considerations"
+    },
+    {
+     "t": "p",
+     "x": "Comparing written plans may reveal differences in total costs, waiting times and the need for multiple radiation sessions. No fixed savings or quality advantage can be assumed. Consider whether a local specialist can provide equally timely treatment and whether travelling would interrupt chemotherapy or recovery. For a patient with unstable neurological symptoms, immediate treatment close to home is safer than pursuing an overseas consultation. Where the specific implant is unavailable, a validated conventional treatment may be the most practical option."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of intracranial brachytherapy for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the operation, source type, implant quantity, imaging, medical physics support, hospital stay and complexity of previous treatment. A quotation for ordinary brain tumour surgery is not a quotation for source implantation. If an implant can be lawfully supplied, ask whether procurement, planning, verification imaging and radiation safety services are included."
+    },
+    {
+     "t": "p",
+     "x": "A written estimate should distinguish surgeon and anaesthesia fees, theatre charges, accommodation, pathology and molecular testing, intensive care if necessary, routine medicines and rehabilitation. Ask about additional charges for delayed discharge, complications, repeat procedures or additional external radiation. Ongoing systemic therapy, follow-up scans, international travel and attendant accommodation may be separate."
+    },
+    {
+     "t": "p",
+     "x": "Compare complete treatment pathways rather than device prices. Request a personalised estimate only for a confirmed treatment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Select a team experienced in the relevant tumour and in managing prior radiation exposure when applicable. A multidisciplinary tumour board should document why the proposed treatment is suitable. For any intracranial implant, ask for evidence of dedicated neurosurgical and brachytherapy expertise, medical physics quality assurance, source accountability and appropriate AERB consent. General hospital accreditation does not substitute for these checks."
+    },
+    {
+     "t": "p",
+     "x": "Confirm access to neurological critical care, MRI, neuropathology and emergency management of complications. Ask how the team handles unexpected pathology or an unsuitable cavity during surgery, and whether an alternative radiation plan is available. Request a named contact for long-term review of radiation-related changes and tumour recurrence."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, obtain a specialist opinion using recent MRI, pathology and previous radiation records. Confirm the exact treatment and its availability in writing, including whether further investigations are required. Discuss fitness to travel, medication supplies, insurance coverage and the assistance needed by your attendant."
+    },
+    {
+     "t": "p",
+     "x": "During the visit, review the diagnosis and consent with the treating team. Leave sufficient time for surgery, recovery, pathology discussion and additional treatment if indicated. Do not book non-refundable return tickets based solely on a provisional length of stay."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, obtain the operation report, discharge summary, pathology, imaging and radiation treatment record. For permanent sources, request a patient implant card and written travel and contact precautions. Arrange follow-up in your home country, including a plan for urgent neurological symptoms."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning treatment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring intracranial brachytherapy for a brain tumour can feel daunting, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your scans and records for coordinated specialist review to confirm diagnosis, surgical need and whether an authorised team can supply the exact radiation source. If unavailable, we discuss established alternatives rather than unverified packages, and arrange itemised estimates comparing treatment duration, admission and follow-up."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation, admission and discharge. A dedicated contact supports communication with your medical team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate final clinical reviews, treatment records, rehabilitation and oncology continuity. Clinical decisions and travel clearance always rest with your doctors, and we stay connected afterwards. Have reports ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is brachytherapy the same as Gamma Knife?"
+    },
+    {
+     "t": "p",
+     "x": "No. Brachytherapy uses implanted sources; Gamma Knife delivers external radiation without leaving radioactive material inside the patient."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can an implant replace tumour removal?"
+    },
+    {
+     "t": "p",
+     "x": "Cavity-based tiles are placed during indicated resection. Selected interstitial techniques differ, but suitability must be assessed separately."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is GammaTile available in India?"
+    },
+    {
+     "t": "p",
+     "x": "Routine access could not be independently verified. Obtain written confirmation of the exact implant and authorisations before making travel arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does the radiation stay active permanently?"
+    },
+    {
+     "t": "p",
+     "x": "Radioactive output diminishes as the isotope decays. Sealed source material may remain; follow the individual safety instructions."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I need additional radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Other lesions or infiltrative disease may need external radiation or systemic treatment even after successful implantation."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can I receive treatment after previous radiosurgery?"
+    },
+    {
+     "t": "p",
+     "x": "Some recurrent tumours may be suitable, depending on prior dose, tissue condition, resectability and clinical goals."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can I have an MRI afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "MRI may be possible under product-specific conditions. Provide the implant documentation to the imaging team before scanning."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I be able to spend time with my family?"
+    },
+    {
+     "t": "p",
+     "x": "Ask the radiation safety team for written guidance, particularly regarding prolonged close contact with children and pregnant people."
+    },
+    {
+     "t": "h3",
+     "x": "9. How soon can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual surgical and radiation safety review. Neurological stability and airline requirements must also be considered."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if MRI shows a new abnormality?"
+    },
+    {
+     "t": "p",
+     "x": "It may represent recurrence or treatment injury. Specialist review, additional imaging or biopsy may be necessary."
+    },
+    {
+     "t": "h3",
+     "x": "11. Does local tumour control mean I am cured?"
+    },
+    {
+     "t": "p",
+     "x": "No. Other intracranial or systemic disease may progress. Continue oncology follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion without travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can facilitate review of your records to clarify options and whether a visit is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI, pathology, previous radiation plans, systemic cancer records and current medicines. We facilitate specialist assessment of intracranial brachytherapy evidence and appropriate treatment options in India. Final recommendations depend on clinical evaluation and confirmed availability."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and is not individual medical advice. Independent clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intracranial Brachytherapy: Brain Tumours and India Options",
+  "H1": "Intracranial Brachytherapy for Brain Tumours: India and International Treatment Options",
+  "URL slug": "/neurosurgery/intracranial-brachytherapy-brain-tumours-india/",
+  "Primary keyword": "Intracranial brachytherapy for brain tumours in India",
+  "Secondary keywords": "Cesium-131 brain tumour treatment; GammaTile availability India; recurrent brain tumour radiation",
+  "Search intent": "Clinical education, treatment comparison and access verification",
+  "Meta description": "Explore intracranial brachytherapy for brain tumours, clinical evidence, eligibility, safety and treatment alternatives in India for international patients.",
+  "Schema": "MedicalWebPage, MedicalTherapy, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ASCO-SNO-ASTRO. Treatment for brain metastases guideline, 2022.",
+   "url": "https://academic.oup.com/neuro-oncology/article/24/3/331/6470731"
+  },
+  {
+   "n": 2,
+   "text": "EANO. Guidelines on diffuse gliomas of adulthood, 2021.",
+   "url": "https://www.nature.com/articles/s41571-020-00447-z"
+  },
+  {
+   "n": 3,
+   "text": "EANO. Diagnosis and management of meningiomas, 2021.",
+   "url": "https://doi.org/10.1093/neuonc/noab150"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. GammaTile 510(k) clearance K221539, 2022.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K221539"
+  },
+  {
+   "n": 5,
+   "text": "ROADS randomised phase III trial. Journal of Clinical Oncology, 2026.",
+   "url": "https://doi.org/10.1200/JCO-26-01894"
+  },
+  {
+   "n": 6,
+   "text": "GammaTile prospective registry for newly diagnosed brain metastases, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41653329/"
+  },
+  {
+   "n": 7,
+   "text": "Salvage resection and cesium-131 brachytherapy for post-SRS recurrent metastases, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35896906/"
+  },
+  {
+   "n": 8,
+   "text": "GTM-101 recurrent glioblastoma registry analysis. Neuro-Oncology conference abstract, 2026.",
+   "url": "https://academic.oup.com/neuro-oncology/article-abstract/28/Supplement_4/noag189.277/9044026"
+  },
+  {
+   "n": 9,
+   "text": "ESTRO/EANO recommendation on glioblastoma reirradiation, 2025.",
+   "url": "https://www.thegreenjournal.com/article/S0167-8140%2824%2904358-5/fulltext"
+  },
+  {
+   "n": 10,
+   "text": "Leskinen et al. Symptomatic radiation necrosis following intracranial brachytherapy: meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42283986/"
+  },
+  {
+   "n": 11,
+   "text": "AERB. Radiotherapy facilities and regulatory requirements, India.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  },
+  {
+   "n": 12,
+   "text": "Manufacturer. GammaTile treatment centre locator (access verification resource).",
+   "url": "https://gammatile.com/find-a-treatment-center/"
+  }
+ ]
+}

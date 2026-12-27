@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Intraoperative MRI-Guided Brain Surgery",
+ "fact_pills": [
+  "MRI during surgery",
+  "Glioma or pituitary",
+  "Skull or nose route",
+  "Usually general",
+  "Several hours",
+  "Often several days",
+  "Several weeks",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an operating room with an MRI scanner"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the tumour cavity checked with an updated MRI",
+   "caption": "Surgical view: the new scan helps to find tumour left behind."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a diffuse tumour",
+   "caption": "Before surgery: the tumour edge can be hard to see."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain after tumour removal",
+   "caption": "After surgery: the cavity has been checked with MRI."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut and head support"
+  },
+  "step-2": {
+   "alt": "Illustration of a patient moved into the MRI scanner"
+  },
+  "step-3": {
+   "alt": "Illustration of remaining tumour tissue being treated"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient prepared for MRI surgery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Scan done during surgery."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Remaining tissue reassessed."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Surgery completed."
+  }
+ ]
+}

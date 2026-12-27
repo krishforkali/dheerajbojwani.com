@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Sonodynamic Therapy for Glioblastoma",
+ "fact_pills": [
+  "Ultrasound + medicine",
+  "Glioblastoma",
+  "Outside the skull",
+  "Often 5-ALA",
+  "Depends on the study",
+  "Varies",
+  "Depends on the study",
+  "One or more sessions",
+  "By study follow-up",
+  "Brain tumour team",
+  "Still in research"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ultrasound beams reaching a glowing brain tumour"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of ultrasound beams meeting at tumour cells",
+   "caption": "Treatment view: ultrasound activates medicine in tumour cells."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour that has taken up medicine",
+   "caption": "Before treatment: tumour cells have taken up the medicine."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with fewer tumour cells",
+   "caption": "After treatment: studies check how the tumour responds."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient drinking the study medicine"
+  },
+  "step-2": {
+   "alt": "Illustration of medicine collecting in a brain tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of ultrasound beams aimed at the tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Study medicine taken."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Medicine collects in the tumour."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Ultrasound given to the target."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Patient checked afterwards."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Orbital and Optic Nerve Tumour Surgery",
+ "fact_pills": [
+  "Eye socket + nerve",
+  "Diagnosis + vision",
+  "By tumour location",
+  "Usually general",
+  "Often several hours",
+  "Day care to days+",
+  "Often several weeks",
+  "Several weeks",
+  "Eye + skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the opened eye socket showing the eyeball, muscles and optic nerve"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of the eye socket with the optic nerve beside a cleared tumour bed",
+   "caption": "Surgical view: the cleared tumour bed beside the optic nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of both eye sockets from above with a tumour in one socket",
+   "caption": "Before surgery: a tumour fills one eye socket."
+  },
+  "after": {
+   "alt": "Illustrated view of both eye sockets from above with the tumour space cleared",
+   "caption": "After surgery: the tumour space cleared and the orbital rim closed."
+  },
+  "step-1": {
+   "alt": "Illustration of planned incision lines beside the eye"
+  },
+  "step-2": {
+   "alt": "Illustration of a tumour behind the eye seen through the opening"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments separating a tumour from the optic nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of a closed eyelid with a repaired bone rim beside it"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access planned around the eye."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Eye socket opened to reach the tumour."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from the optic nerve."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Bone and skin closed."
+  }
+ ]
+}

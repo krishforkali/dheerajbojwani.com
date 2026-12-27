@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Responsive Neurostimulation",
+ "fact_pills": [
+  "RNS",
+  "Fewer seizures",
+  "One or two foci",
+  "Device in the skull",
+  "Generally general",
+  "Several hours",
+  "Short stay",
+  "Days to weeks",
+  "Months or longer",
+  "No fixed plan",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a neurostimulator in the skull and leads on the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a neurostimulator in the skull with a strip lead and depth lead",
+   "caption": "Surgical view: the device sits in the skull with leads at the focus."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a seizure focus on one side",
+   "caption": "Before surgery: sudden seizure activity starts from one area."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a skull device sending pulses to the focus",
+   "caption": "After surgery: the device senses activity and sends small pulses."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of leads being placed on the brain"
+  },
+  "step-3": {
+   "alt": "Illustration of the neurostimulator being fixed in the skull"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed scalp wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Recording sites planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Leads placed at the targets."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Device fixed in the skull."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scalp closed over the device."
+  }
+ ]
+}

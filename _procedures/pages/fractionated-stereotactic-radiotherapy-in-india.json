@@ -1,0 +1,69 @@
+{
+ "publish": false,
+ "short_name": "Fractionated Stereotactic Radiotherapy",
+ "fact_pills": [
+  "Divided radiation",
+  "Control the target",
+  "Tumours near nerves",
+  "Three to five sessions",
+  "Daily over weeks",
+  "Fitted mask",
+  "Usually none",
+  "Often under an hour",
+  "Usually outpatient",
+  "Varies",
+  "Time for all sessions",
+  "Radiotherapy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of focused beams reaching a tumour through a fitted mask"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of beams meeting at a tumour near the optic nerve",
+   "caption": "Treatment view: beams meet at the tumour beside the optic nerve."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour close to the optic nerve",
+   "caption": "Before treatment: the tumour lies close to the optic nerve."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a smaller stable tumour",
+   "caption": "After treatment: the aim is a stable, controlled tumour."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan over the tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of radiation being delivered"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient after the treatment course"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fitted mask made."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Dose planned on scans."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Radiation given in sessions."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Course completed and reviewed."
+  }
+ ]
+}

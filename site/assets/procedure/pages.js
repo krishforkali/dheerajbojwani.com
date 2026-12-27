@@ -146,14 +146,20 @@
       var p = long.body.querySelector("p");
       var line = p ? parseFloat(getComputedStyle(p).lineHeight) : 28;
       var start = long.body.getBoundingClientRect().top - long.col.getBoundingClientRect().top;
-      var room = Math.floor((end(short) - start - BTN) / line);
-      long.body.style.setProperty("--rm", (room < 2 ? 0 : Math.round(room * line)) + "px");
-      if (room < 2) long.body.style.marginTop = "0";
+      /* cut at the bottom of a whole line, also when paragraphs with space between them come before it */
+      var room = end(short) - start - BTN, cut = 0, from = long.body.getBoundingClientRect().top;
+      [].forEach.call(long.body.querySelectorAll("p"), function (q) {
+        var r = q.getBoundingClientRect(), n = Math.min(Math.round(r.height / line), Math.floor((room - (r.top - from)) / line));
+        if (n > 0) cut = Math.max(cut, r.top - from + n * line);
+      });
+      if (cut < line * 2) cut = 0;
+      long.body.style.setProperty("--rm", Math.round(cut) + "px");
+      if (!cut) long.body.style.marginTop = "0";
       long.body.classList.add("rm-cut");
       long.btn.hidden = false;
       /* whole lines leave a small remainder: push the link down so both columns end level */
       var gap = end(short) - (long.btn.getBoundingClientRect().bottom - long.col.getBoundingClientRect().top);
-      if (gap > 0 && gap < line * 2) long.btn.style.marginTop = (4 + gap) + "px";
+      if (gap > 0 && gap < line * 3) long.btn.style.marginTop = (4 + gap) + "px";
     });
   }
   fit();

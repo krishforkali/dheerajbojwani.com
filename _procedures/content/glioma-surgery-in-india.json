@@ -1,0 +1,859 @@
+{
+ "source": "Neuro_003_Glioma_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 003",
+ "title": "Glioma Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of glioma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A first seizure in adulthood, changes in memory or concentration, persistent headaches or progressive difficulties with speech or movement may lead to the discovery of a glioma. Some are discovered incidentally."
+    },
+    {
+     "t": "p",
+     "x": "Gliomas arise from glial-lineage cells. Surgery can establish diagnosis, reduce tumour burden, relieve pressure and support seizure control. For infiltrating gliomas, the objective is to remove as much tumour as is safely possible while preserving the functions that matter to everyday life."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions for international patients to understand whether resection, biopsy or another strategy is appropriate and how molecular diagnosis may influence the subsequent treatment pathway."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Glioma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Safe tumour removal and tissue diagnosis"
+      ],
+      [
+       "Typical approach",
+       "Image-guided craniotomy or stereotactic biopsy"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia; awake mapping for selected patients"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with tumour location and mapping requirements"
+      ],
+      [
+       "Hospitalisation",
+       "Usually several days; longer for neurological or medical needs"
+      ],
+      [
+       "Early postoperative MRI",
+       "Preferably within 24–48 hours [3]"
+      ],
+      [
+       "Initial functional recovery",
+       "Several weeks; cognitive or motor rehabilitation may take longer"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks for surgery and review; longer if oncology treatment is planned"
+      ],
+      [
+       "Specialists",
+       "Neurosurgeon, neuropathologist, neuro-oncologist and radiation oncologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative timelines; rehabilitation and pathology may change them."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding gliomas and their effect on brain function",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diffuse gliomas grow among normal brain cells rather than always forming a distinct boundary. Tumour cells may extend beyond MRI abnormalities, making radiological removal different from cure. Some circumscribed gliomas behave differently and may have a clearer surgical plane."
+    },
+    {
+     "t": "p",
+     "x": "The frontal lobes support planning, movement and aspects of language; temporal networks contribute to memory and language. Deep white matter involvement may disrupt communication between brain regions. Seizures may occur when a lesion irritates these networks. Swelling and obstruction of cerebrospinal fluid circulation can increase intracranial pressure."
+    },
+    {
+     "t": "h3",
+     "x": "Modern molecular diagnosis"
+    },
+    {
+     "t": "p",
+     "x": "The 2021 WHO classification combines microscopic appearance with molecular features. Adult-type diffuse gliomas include IDH-mutant astrocytoma (grades 2–4), IDH-mutant and 1p/19q-codeleted oligodendroglioma (grades 2–3), and IDH-wildtype glioblastoma (grade 4). Paediatric-type diffuse gliomas constitute distinct groups and can occasionally occur in adults. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Grade 2 does not mean harmless or benign: growth, seizures and transformation remain possible."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with glioma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tumour type or situation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "IDH-mutant grade 2 astrocytoma",
+       "Reduce infiltrating tumour and establish molecular classification"
+      ],
+      [
+       "Grade 3 or 4 IDH-mutant astrocytoma",
+       "Safe cytoreduction before oncology treatment"
+      ],
+      [
+       "Grade 2 or 3 oligodendroglioma",
+       "Reduce tumour burden, support seizure control and obtain tissue"
+      ],
+      [
+       "IDH-wildtype glioblastoma",
+       "Remove safely accessible enhancing tumour; plan further therapy"
+      ],
+      [
+       "Circumscribed glioma",
+       "Complete removal where boundaries and anatomy permit"
+      ],
+      [
+       "Recurrent or progressive glioma",
+       "Obtain updated tissue or relieve symptoms in selected cases"
+      ],
+      [
+       "Deep or diffuse midline lesion",
+       "Consider diagnostic biopsy instead of hazardous resection"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This guide focuses on adult diffuse glioma; paediatric and spinal tumours require distinct pathways."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for glioma surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resection may be appropriate when imaging suggests a glioma with a safely accessible component, when tumour growth or seizures affect function, or when tissue diagnosis is needed to guide treatment. Specialists assess neurological function, tumour distribution and general health. Early surgical assessment is valuable even when symptoms are controlled; a slow-growing tumour can still extend into critical networks."
+    },
+    {
+     "t": "p",
+     "x": "Biopsy may be preferable for deep, bilateral or diffusely infiltrating lesions where removal could cause unacceptable harm. Severe medical illness or limited expected benefit may favour another approach. Discuss personal priorities, including work, language and independence."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "A prolonged seizure, repeated seizures without recovery, rapidly worsening weakness, severe headache with repeated vomiting or reduced consciousness requires urgent local assessment. Do not postpone emergency care to organise international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to glioma resection",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment strategy",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Stereotactic biopsy",
+       "Obtain a molecular diagnosis when resection poses excessive risk"
+      ],
+      [
+       "MRI surveillance",
+       "Selected stable lesions or carefully chosen patients after diagnosis and surgery"
+      ],
+      [
+       "Radiotherapy",
+       "Tumour control according to grade, subtype and previous treatment"
+      ],
+      [
+       "Chemotherapy",
+       "Temozolomide or PCV according to molecular diagnosis and clinical context"
+      ],
+      [
+       "IDH-targeted therapy",
+       "Selected grade 2 IDH-mutant tumours after surgery; specialist eligibility review"
+      ],
+      [
+       "Symptom-directed care",
+       "Seizure management, oedema control and supportive care throughout treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "PCV combines procarbazine, lomustine and vincristine. Postoperative surveillance differs from leaving an undiagnosed lesion unevaluated. The choice between surveillance, radiotherapy and systemic therapy depends on residual disease, symptoms, grade, molecular markers and patient preferences. [2,7]"
+    },
+    {
+     "t": "p",
+     "x": "Medicines for seizures or swelling do not remove glioma."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Baseline language, movement, memory, vision and independence"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines lesion location, enhancement and extent"
+      ],
+      [
+       "T2/FLAIR MRI sequences",
+       "Reveal abnormal non-enhancing regions requiring interpretation"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Estimate relationships to functional cortex and white matter pathways"
+      ],
+      [
+       "Perfusion MRI or amino acid PET",
+       "May clarify tumour activity or guide tissue sampling in selected cases"
+      ],
+      [
+       "EEG",
+       "Helps evaluate suspected seizures when clinically indicated"
+      ],
+      [
+       "Medical and anaesthetic evaluation",
+       "Identifies conditions requiring optimisation before surgery"
+      ],
+      [
+       "Histology and molecular testing",
+       "Determines integrated diagnosis, grade and treatment options"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "An IDH mutation is a defining feature for certain glioma types; combined loss of chromosome arms 1p and 19q distinguishes oligodendroglioma when IDH-mutant. Other testing, including ATRX, CDKN2A/B and MGMT promoter methylation where appropriate, helps refine classification or treatment decisions. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "Functional imaging cannot reliably replace direct surgical mapping."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is glioma surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Planning and anaesthesia"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews imaging and functional baseline, selecting awake or general anaesthesia as appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Surgical access"
+    },
+    {
+     "t": "p",
+     "x": "A planned craniotomy provides access to the brain. Navigation helps the surgeon locate the tumour in relation to preoperative imaging."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Mapping and tumour removal"
+    },
+    {
+     "t": "p",
+     "x": "Microsurgical techniques and, when indicated, electrical stimulation mapping help identify safe limits. During awake mapping, a patient may perform language or other tasks while the team assesses function. Removal may stop at essential functional boundaries."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Tissue examination and closure"
+    },
+    {
+     "t": "p",
+     "x": "Samples are sent for pathology and molecular analysis. After bleeding is controlled, the surgical opening is closed. The bone flap is usually replaced."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "The team monitors neurological function and seizures. Early MRI documents remaining abnormality and potential surgical injury. The integrated pathology report may take longer than the initial tissue assessment; definitive oncology planning follows its review. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of glioma surgery and surgical techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Standard microsurgical resection",
+       "Suitable for accessible lesions using anatomical and imaging guidance"
+      ],
+      [
+       "Awake mapping craniotomy",
+       "Selected tumours near language and other testable cognitive networks"
+      ],
+      [
+       "Asleep mapping and monitoring",
+       "Useful for motor pathways and patients unsuitable for awake surgery"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Diagnostic tissue sampling with limited surgical exposure"
+      ],
+      [
+       "Planned subtotal resection",
+       "Leaves tumour where further removal threatens essential function"
+      ],
+      [
+       "Supramaximal resection",
+       "Extends beyond imaging-defined margins only where safely feasible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The terms gross total and subtotal refer to radiological assessment, not whether all tumour cells have been removed. Non-enhancing IDH-mutant gliomas are assessed with particular attention to residual T2/FLAIR abnormality; surrounding oedema and postoperative changes complicate interpretation. [3]"
+    },
+    {
+     "t": "p",
+     "x": "Asleep motor mapping may be suitable when awake testing is unnecessary or impractical."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Functional preservation and imaging updates"
+    },
+    {
+     "t": "p",
+     "x": "Neuronavigation provides a spatial reference, but the brain can shift during removal. Intraoperative ultrasound or MRI may update anatomical information. Direct electrical stimulation assesses functional boundaries in real time; preoperative tractography provides complementary planning information. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-guided surgery with 5-ALA is supported by clinical evidence in selected malignant gliomas. It is less consistently informative in non-enhancing lower-grade lesions, so absence of fluorescence does not exclude tumour. [3] Neither imaging nor mapping guarantees complete removal or normal function."
+    },
+    {
+     "t": "h3",
+     "x": "Molecularly targeted treatment"
+    },
+    {
+     "t": "p",
+     "x": "In August 2024 the US FDA approved vorasidenib for eligible patients aged 12 or older with grade 2 astrocytoma or oligodendroglioma carrying a susceptible IDH1 or IDH2 mutation after surgery, including biopsy. It is not a substitute for necessary decompression or a universal option for high-grade glioma. Liver monitoring is required. Indian regulatory status, prescribing access and affordability must be confirmed locally; US approval alone does not establish Indian availability. [7,8,9]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision glioma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Insular, thalamic and deep hemispheric lesions can involve critical vessels and connecting fibres. Multidisciplinary review may recommend staged treatment, limited removal or biopsy."
+    },
+    {
+     "t": "p",
+     "x": "Recurrence after treatment requires assessment of growth pattern, neurological condition, previous radiation exposure and remaining treatment options. Imaging changes may reflect treatment-related injury rather than active tumour. Advanced imaging or tissue sampling may clarify uncertain findings."
+    },
+    {
+     "t": "p",
+     "x": "Repeat surgery can provide updated molecular information and reduce mass effect in selected patients. Previous operations and radiation can alter tissue planes and healing. Repeat surgery is not appropriate for every progression. [3]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Glioma surgery success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcomes include independence, seizures, residual volume, quality of life and survival."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and clinical context"
+     ],
+     "rows": [
+      [
+       "Norwegian population cohorts, 2017 [5]",
+       "Among 153 adults with historical low-grade glioma diagnoses, median survival was 14.4 years in a region favouring early resection versus 5.8 years in a region favouring observation. Non-randomised strategy comparison; not an individual prediction."
+      ],
+      [
+       "Mapping meta-analysis, 2012 [6]",
+       "Across observational glioma surgery studies, later severe neurological deficits were reported in 3.4% with stimulation mapping versus 8.2% without. Differences between groups limit causal inference."
+      ],
+      [
+       "RANO resect study, 2025 [4]",
+       "In 1,391 grade 2 IDH-mutant cases (median follow-up 81 months), resection extent correlated with survival. Among 728 patients receiving surgery alone initially, estimated 10-year survival was 82% with 0–5 cm³ residual T2/FLAIR tumour versus 48% with >25 cm³. Retrospective associations, not causal predictions."
+      ],
+      [
+       "INDIGO randomised trial, 2023 [9]",
+       "Selected grade 2 IDH-mutant patients after surgery had median progression-free survival of 27.7 months with vorasidenib versus 11.1 months with placebo at the initial analysis; this measures drug benefit, not surgical success."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2026 EANS–EANO guideline supports resection of newly diagnosed IDH-mutant gliomas when safe, while acknowledging the limits of current evidence. [3] No single percentage describes success across all gliomas. A planned residual tumour may represent a sound surgical outcome when further removal would threaten independence."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of glioma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, functional planning and appropriate postoperative observation are central to safe glioma surgery. The team should discuss the intended extent of removal and circumstances in which preserving a functional pathway takes priority. Temporary fatigue, headache, swelling, speech difficulty or reduced strength may occur and require rehabilitation. Seizures can persist or arise after an operation."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, infection, brain swelling, stroke, cerebrospinal fluid leakage, blood clots and anaesthetic complications. Injury to functional brain networks can cause lasting weakness, language impairment, visual loss, cognitive changes or loss of independence. Serious complications can be life-threatening, including death. Risks vary with tumour location, vascular involvement, previous treatment and general health."
+    },
+    {
+     "t": "p",
+     "x": "The team will consider your individual neurological baseline, medication needs and rehabilitation arrangements. Even careful mapping does not remove all risk. Discuss acceptable functional trade-offs before consent, and ensure your companion knows how to access urgent care after discharge."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological monitoring, imaging, seizure and symptom management"
+      ],
+      [
+       "Initial inpatient days",
+       "Safe mobilisation, swallowing assessment if needed and wound review"
+      ],
+      [
+       "First few weeks",
+       "Gradual daily activity, pathology review and oncology planning"
+      ],
+      [
+       "Subsequent weeks to months",
+       "Individualised speech, motor or cognitive rehabilitation and surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fatigue and concentration problems can affect work even when mobility is good. Return to driving depends on seizure regulations in your home country and medical clearance. Discuss medication tapering, work, exercise and seizure precautions with the team; do not stop antiseizure medicines independently."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency help for new weakness or speech loss, prolonged or repeated seizures, worsening confusion, severe headache with vomiting, sudden breathlessness or chest pain. Fever, wound redness or drainage require prompt medical assessment. Do not wait for an overseas consultation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for glioma surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India has specialist neurosurgical and oncology services that may provide a suitable option for planned treatment after an assessment of travel safety."
+    },
+    {
+     "t": "h3",
+     "x": "Expertise in functional neurosurgery"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian centres offer awake craniotomy, neuronavigation and neurophysiological monitoring for brain tumour procedures. [10] These services can be especially relevant when an IDH-mutant glioma lies close to language or motor networks. Ask which tasks the team can assess in your preferred language and how it manages an unexpectedly unsafe margin."
+    },
+    {
+     "t": "h3",
+     "x": "Molecular diagnosis and integrated oncology"
+    },
+    {
+     "t": "p",
+     "x": "The availability of neuropathology, appropriate molecular testing, radiotherapy and systemic treatment enables decisions based on the final tumour diagnosis. Confirm whether advanced assays are performed locally or sent to a reference laboratory, expected reporting times and access to subsequent specialist review."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and logistical considerations"
+    },
+    {
+     "t": "p",
+     "x": "A planned treatment pathway in India may be financially feasible for some families. Compare the entire episode, including pathology, monitoring, rehabilitation, accommodation and further oncology care. Shorter scheduling intervals may be possible but should never replace urgent treatment at home."
+    },
+    {
+     "t": "h3",
+     "x": "Hospital quality and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "Consult the NABH directory and verify the current accreditation scope independently. [11] Confirm access to emergency neurosurgical review, neurocritical care, speech therapy and physiotherapy. A suitable institution should offer a credible strategy for follow-up across national borders. Plan which treatments to complete in India and which to arrange locally without interrupting cancer care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of glioma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the location and size of the lesion, awake mapping requirements, operative imaging, primary or revision surgery, critical care, molecular pathology and rehabilitation. A biopsy quotation is not equivalent to a resection package."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Confirm separately in writing"
+     ],
+     "rows": [
+      [
+       "Neurosurgical and anaesthesia fees",
+       "Additional mapping or imaging charges"
+      ],
+      [
+       "Operating theatre and routine materials",
+       "Molecular tests and external laboratory fees"
+      ],
+      [
+       "Standard admission and inpatient care",
+       "Extended neurocritical care or reoperation"
+      ],
+      [
+       "Routine postoperative imaging",
+       "Additional scans, medicines and rehabilitation"
+      ],
+      [
+       "Basic pathology",
+       "Radiotherapy, chemotherapy and targeted drugs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate describing the expected procedure and assumptions. Budget separately for travel, attendants, accommodation and changes to return flights. We assist with comparing itemised estimates, which may change after examination or pathology."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek experience with diffuse gliomas near functional networks, not simply general brain tumour removal. Ask how the surgeon measures residual tumour, selects awake or asleep mapping and protects cognitive abilities. Establish whether a neuro-oncology board reviews pathology and postoperative MRI."
+    },
+    {
+     "t": "p",
+     "x": "Confirm neuropathology quality, access to molecular tests, anaesthetic expertise, emergency facilities and rehabilitation. Request an explanation of the intended resection boundary and alternative if the tumour proves unsafe to remove. Accreditation does not predict individual results."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your glioma treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share MRI DICOM images, symptom chronology, seizure history, medications, previous operations, radiotherapy details and pathology reports. If available, arrange transfer of slides or tissue blocks through the treating laboratory. Seek local assessment of medical fitness before booking."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the surgical goal, expected stay and companion requirements after clinical evaluation. Stay within easy reach of the hospital for review."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Do not fly until the treating team approves travel, taking account of postoperative intracranial air, seizures, swelling, mobility and clot risk. [12] Obtain operative and discharge records, imaging, integrated pathology, a medication list and an agreed oncology timeline. Coordinate a local clinician before departure so further treatment is not delayed."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning glioma surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A glioma diagnosis often brings difficult questions about tumour biology, functional risk and future care, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your original scans and previous tissue reports for specialist neurosurgical and neuro-oncology opinions. We help you compare resection and biopsy advice, understand why functional mapping may be proposed and evaluate suitable centres for your diagnosis, arranging extra opinions if recommendations differ before you commit to travel. You also receive personalised written estimates clarifying pathology and technology charges, expected admission, recovery and subsequent oncology consultations so you can plan with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we take care of medical visa documentation for patient and attendant, airport transfers, accommodation suited to mobility needs, appointments, interpretation where required, admission and discharge. Throughout your stay, a dedicated contact supports communication with your treating team and arranges recommended rehabilitation so your family can focus on healing."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise specialist follow-up, pathology and imaging documentation, and continuity for ongoing oncology care. Treatment recommendations and medical travel clearance always rest with qualified clinicians. Once home, we keep you connected with specialists in India so you return with a clear ongoing plan, not simply an operation report. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about glioma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is every glioma a glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No. Glioblastoma is a specific aggressive adult diffuse glioma. IDH-mutant astrocytomas and oligodendrogliomas have different biology and management."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does grade 2 mean the tumour is benign?"
+    },
+    {
+     "t": "p",
+     "x": "No. Diffuse grade 2 tumours can infiltrate the brain, cause seizures and progress over time."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can glioma be completely removed?"
+    },
+    {
+     "t": "p",
+     "x": "Some can be removed to the visible MRI boundary, but diffuse glioma cells may remain beyond that boundary. Circumscribed tumours differ."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will surgery stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "Seizure control may improve, but some patients require ongoing medicines and monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "5. Must I be awake during the operation?"
+    },
+    {
+     "t": "p",
+     "x": "Only selected patients require awake testing. Location, functional goals and suitability guide the choice."
+    },
+    {
+     "t": "h3",
+     "x": "6. Why might the surgeon leave tumour behind?"
+    },
+    {
+     "t": "p",
+     "x": "Removing tissue involving critical language, movement or other networks may cause unacceptable disability. Planned residual disease can protect function."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is a biopsy sufficient for diagnosis?"
+    },
+    {
+     "t": "p",
+     "x": "Usually adequate tissue supports classification, although sampling limitations may require further investigation."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I need radiation after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the integrated diagnosis, grade, residual tumour, age and clinical circumstances. Some selected patients may defer radiation."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can targeted therapy replace surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. Vorasidenib may be considered for selected grade 2 IDH-mutant patients after surgery or biopsy."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can glioma recur after complete resection?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Surveillance MRI remains important because microscopic infiltrating tumour can persist."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I work after glioma surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Many patients return to activities gradually, but fatigue, seizures, cognitive changes and additional treatment may affect timing."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive a second opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original imaging, pathology and treatment records help specialists provide preliminary guidance, subject to examination and further testing."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for glioma surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain MRI images, current symptoms, available molecular pathology and previous treatment records. We can facilitate a specialist opinion and an itemised estimate for the appropriate treatment pathway, with travel and follow-up coordination."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical assessment. Clinical recommendations and travel clearance remain the responsibility of your treating team. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Glioma Surgery in India – Treatment, Cost Factors & Recovery",
+  "H1": "Glioma Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/glioma-surgery-in-india/",
+  "Primary keyword": "Glioma surgery in India",
+  "Secondary keywords": "Low-grade glioma surgery in India; IDH-mutant glioma treatment; awake glioma surgery; glioma treatment cost in India",
+  "Search intent": "Procedure comparison, molecular diagnosis, treatment planning and international patient assistance",
+  "Meta description": "Explore glioma surgery in India, molecular diagnosis, brain mapping, clinical outcomes, recovery, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Louis et al. The 2021 WHO classification of CNS tumours: a summary. Neuro-Oncology, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34185076/"
+  },
+  {
+   "n": 2,
+   "text": "Weller et al. EANO guidelines on diffuse gliomas of adulthood. Nat Rev Clin Oncol, 2021.",
+   "url": "https://www.nature.com/articles/s41571-020-00447-z"
+  },
+  {
+   "n": 3,
+   "text": "EANS–EANO guidelines on extent of resection in gliomas. Neuro-Oncology, 2026.",
+   "url": "https://academic.oup.com/neuro-oncology/article/28/1/38/8256732"
+  },
+  {
+   "n": 4,
+   "text": "RANO resect group. Prognostic classification of resection in IDH-mutant grade 2 glioma. Lancet Oncology, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41308678/"
+  },
+  {
+   "n": 5,
+   "text": "Jakola et al. Surgical resection versus watchful waiting in low-grade gliomas. Ann Oncol, 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28475680/"
+  },
+  {
+   "n": 6,
+   "text": "De Witt Hamer et al. Intraoperative stimulation mapping meta-analysis. J Clin Oncol, 2012.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22529254/"
+  },
+  {
+   "n": 7,
+   "text": "ASCO–SNO guideline rapid recommendation update, 2025.",
+   "url": "https://academic.oup.com/neuro-oncology/article/27/6/1412/8123008"
+  },
+  {
+   "n": 8,
+   "text": "FDA. Vorasidenib approval for susceptible IDH-mutant grade 2 glioma, 2024.",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+  },
+  {
+   "n": 9,
+   "text": "Mellinghoff et al. Vorasidenib in IDH-mutant low-grade glioma. NEJM, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37272516/"
+  },
+  {
+   "n": 10,
+   "text": "RGCIRC. Brain tumour surgery: clinical capabilities.",
+   "url": "https://www.rgcirc.org/procedures/brain-tumor-surgery/"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Accredited healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026. Medical tourism and travel-associated risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

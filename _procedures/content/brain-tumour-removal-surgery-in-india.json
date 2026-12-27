@@ -1,0 +1,888 @@
+{
+ "source": "Neuro_001_Brain_Tumour_Removal_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 001",
+ "title": "Brain Tumour Removal Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of brain tumour removal surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Changing headaches, a first seizure, progressive weakness, language difficulty or personality changes may accompany a brain tumour. These symptoms also have other causes; examination and imaging guide treatment decisions."
+    },
+    {
+     "t": "p",
+     "x": "Surgery obtains tissue, relieves pressure and removes as much tumour as safely possible. It may offer lasting control or form part of treatment alongside radiotherapy, systemic medicines and rehabilitation. Preserving independence is fundamental."
+    },
+    {
+     "t": "p",
+     "x": "Before travelling to India, clarify whether resection is appropriate, how urgently it is needed and what further care may follow. We facilitate specialist assessment when travel is clinically safe."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Brain tumour surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Tissue diagnosis, decompression and maximum safe tumour removal"
+      ],
+      [
+       "Surgical approach",
+       "Craniotomy or selected endoscopic routes, according to location"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; awake mapping for selected cases"
+      ],
+      [
+       "Operating time",
+       "Often several hours; longer for intricate or extensive lesions"
+      ],
+      [
+       "Hospitalisation",
+       "Around 2–5 days in selected uncomplicated cases; longer if required [5]"
+      ],
+      [
+       "Early mobilisation",
+       "When neurological status and medical stability permit"
+      ],
+      [
+       "Functional recovery",
+       "Several weeks to months, sometimes requiring prolonged rehabilitation"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for surgery, pathology and review; longer if further care is planned"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon with brain tumour expertise, supported by a neuro-oncology team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning considerations, not a treatment schedule or a guarantee of fitness to travel."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and tumour behaviour",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tumours may arise within brain tissue, surrounding membranes (meninges), or spread from cancer elsewhere in the body. Even a non-cancerous tumour can cause significant harm if it compresses critical structures."
+    },
+    {
+     "t": "h3",
+     "x": "Location matters"
+    },
+    {
+     "t": "p",
+     "x": "A lesion near language networks may impair communication; a tumour affecting motor pathways may cause weakness. Posterior fossa tumours can disturb coordination or obstruct cerebrospinal fluid (CSF) circulation. Swelling around a lesion may contribute substantially to symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "Biology matters"
+    },
+    {
+     "t": "p",
+     "x": "Some tumours have a relatively distinct boundary; diffuse gliomas infiltrate neighbouring brain tissue. Magnetic resonance imaging (MRI) estimates location and extent, but tissue examination and molecular testing often determine the definitive diagnosis. Complete removal on imaging does not necessarily mean that all tumour cells have been eliminated. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with brain tumour removal surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tumour type",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Diffuse gliomas, including glioblastoma",
+       "Reduce tumour burden and obtain tissue for integrated diagnosis"
+      ],
+      [
+       "Meningiomas",
+       "Relieve compression and achieve durable control where safe"
+      ],
+      [
+       "Brain metastases",
+       "Remove selected symptomatic or large lesions, obtain diagnosis"
+      ],
+      [
+       "Ependymomas",
+       "Maximise safe removal while protecting adjacent pathways"
+      ],
+      [
+       "Selected circumscribed gliomas",
+       "Achieve local control, relieve symptoms or seizures"
+      ],
+      [
+       "Selected skull base tumours",
+       "Decompress nerves and critical structures; preserve function"
+      ],
+      [
+       "Recurrent tumours",
+       "Reassess diagnosis and relieve selected symptomatic recurrence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Individual tumour types, paediatric lesions and skull base operations require distinct treatment pathways. [1–4]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for brain tumour surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resection may be considered when a lesion is accessible, symptoms or growth justify intervention, and the expected benefits outweigh neurological and medical risks. A suspected malignant tumour may require prompt tissue diagnosis. Large metastases producing pressure can benefit from surgery in selected patients. [3]"
+    },
+    {
+     "t": "p",
+     "x": "Other considerations include disability, frailty, previous treatment, infiltration, systemic cancer control and patient preferences. A small incidentally discovered meningioma may be monitored rather than removed. Deep or diffusely infiltrating lesions may be safer to biopsy; some suspected lymphomas need a different diagnostic strategy. [1,2]"
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "A first seizure, rapidly worsening weakness, sudden severe headache, repeated vomiting with drowsiness or reduced consciousness requires urgent local medical assessment. Do not postpone emergency treatment to arrange overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to resection",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A multidisciplinary team weighs diagnosis, symptoms and progression risk before recommending surgery or alternatives."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Active surveillance",
+       "Selected small, asymptomatic, slow-growing lesions"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Tissue diagnosis when open removal carries excessive risk"
+      ],
+      [
+       "Stereotactic radiosurgery (SRS)",
+       "Selected small metastases or meningiomas; sometimes after surgery"
+      ],
+      [
+       "Fractionated radiotherapy",
+       "Tumours requiring radiation over multiple sessions"
+      ],
+      [
+       "Systemic therapy",
+       "Diagnosis-specific chemotherapy, targeted therapy or immunotherapy"
+      ],
+      [
+       "Supportive medication",
+       "Control of swelling, seizures or other symptoms; not a universal tumour treatment"
+      ],
+      [
+       "Palliative and supportive care",
+       "Symptom relief and quality of life at any appropriate stage"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Biopsy generally does not relieve substantial pressure. Radiosurgery delivers focused radiation, not immediate decompression. [1–3]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Establishes baseline strength, language, vision, memory and independence"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines lesion location, enhancement, swelling and surgical relationships"
+      ],
+      [
+       "CT scan",
+       "Assesses bone, calcification, acute bleeding or emergency changes"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Helps plan surgery near language and movement networks; not a substitute for direct mapping"
+      ],
+      [
+       "Systemic imaging when indicated",
+       "Investigates an underlying primary cancer or extracranial disease"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Identifies clotting, organ function and perioperative concerns"
+      ],
+      [
+       "Tissue histology and molecular profiling",
+       "Classifies tumour and guides subsequent treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For diffuse gliomas, markers such as IDH status and 1p/19q codeletion help define the diagnosis; MGMT promoter methylation may inform treatment in appropriate glioblastoma cases. Not every molecular test is necessary for every tumour. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Bring MRI images, prior pathology material and radiotherapy details. Change steroids or anticoagulants only with clinical advice."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is brain tumour removal surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Personalised surgical planning"
+    },
+    {
+     "t": "p",
+     "x": "Imaging and neurological assessment guide resection goals. Consent covers benefits, alternatives and function-specific risks."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Most patients receive general anaesthesia. Selected patients undergo an awake-mapping technique to assess specific functions during surgery, with an individualised anaesthetic plan."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Surgical access"
+    },
+    {
+     "t": "p",
+     "x": "In a craniotomy, a temporary bone opening provides access to the brain. The route is selected to minimise disturbance of healthy tissue. Certain lesions are suitable for endoscopic approaches."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Tumour identification and removal"
+    },
+    {
+     "t": "p",
+     "x": "Microsurgical instruments and appropriate guidance technologies help distinguish the lesion and nearby critical structures. The surgeon may deliberately leave tissue where removal could cause unacceptable harm."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Tissue diagnosis"
+    },
+    {
+     "t": "p",
+     "x": "Samples are sent for neuropathological analysis. Rapid assessment may assist intraoperative decisions, but the final integrated report can take longer, particularly when molecular tests are required."
+    },
+    {
+     "t": "h3",
+     "x": "Step 6 – Closure and postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "The operative site is closed and the bone flap usually replaced. Monitoring focuses on consciousness, movement, speech, seizures and other neurological changes. For gliomas, early postoperative MRI, typically within 24–48 hours, helps measure residual disease. [4,5]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of brain tumour surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Surgical technique",
+      "Main consideration"
+     ],
+     "rows": [
+      [
+       "Microsurgical craniotomy",
+       "Standard access for many superficial or deep accessible tumours"
+      ],
+      [
+       "Awake craniotomy",
+       "Functional testing during selected operations near language or other networks"
+      ],
+      [
+       "Endoscopic surgery",
+       "Selected ventricular or skull base lesions with suitable anatomical access"
+      ],
+      [
+       "Keyhole approaches",
+       "Limited access for carefully selected lesions; not appropriate for every tumour"
+      ],
+      [
+       "Subtotal resection or debulking",
+       "Intentional residual tissue when complete removal would threaten function"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Diagnostic sampling rather than tumour removal"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gross total resection means removal of the visible tumour by an appropriate imaging definition. Intentional subtotal removal may protect function; infiltrating cells can extend beyond imaging boundaries. [4]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology",
+      "Potential contribution and limitation"
+     ],
+     "rows": [
+      [
+       "Neuronavigation",
+       "Relates instruments to imaging; accuracy can change as the brain shifts"
+      ],
+      [
+       "Intraoperative ultrasound or MRI",
+       "Updates anatomical information and may identify residual tumour"
+      ],
+      [
+       "Direct stimulation mapping",
+       "Tests critical neural function during selected resections"
+      ],
+      [
+       "5-ALA fluorescence guidance",
+       "Highlights some malignant glioma tissue; absent fluorescence does not exclude tumour"
+      ],
+      [
+       "Laser interstitial thermal therapy",
+       "Image-guided thermal ablation for selected lesions; not conventional resection"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In the United States, FDA approval of Gleolan in 2017 covered intraoperative visualisation of malignant tissue in suspected WHO grade III or IV glioma, as an adjunct to surgery. It is not a treatment for every brain tumour; local authorisation and availability must be confirmed independently. [8]"
+    },
+    {
+     "t": "p",
+     "x": "Newer extent-of-resection guidance distinguishes tumour-specific surgical goals and evaluates the role of more extensive resection in selected gliomas. Removal beyond MRI-defined boundaries is not a routine objective for every patient. [4] Technology should support, not replace, surgical judgement and functional preservation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously treated brain tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For tumours involving the brainstem, deep nuclei, major vessels or functional pathways, limited resection, biopsy or non-surgical care may be safer. For skull base lesions, hearing, vision, facial movement, swallowing and endocrine function may influence the choice of approach."
+    },
+    {
+     "t": "p",
+     "x": "After radiotherapy, imaging abnormalities may reflect treatment effects rather than active tumour. Prior surgical scarring and radiation can alter tissue healing. Updated imaging, previous pathology and treatment history help the multidisciplinary team decide whether another operation, further radiation, systemic treatment or supportive care offers meaningful benefit. [1,4]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no clinically valid single success percentage for all brain tumour surgery. Outcomes include extent of removal, preservation of function, seizure control, progression-free survival, overall survival and quality of life. The diagnosis and subsequent treatments are major influences."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Stummer et al., 2006 [6]",
+       "In a randomised trial of selected suspected malignant gliomas, complete removal of enhancing tumour on MRI within 72 hours occurred in 65% (90/139) with 5-ALA versus 36% (47/131) with white-light surgery. This was an imaging endpoint, not a cure rate."
+      ],
+      [
+       "De Witt Hamer et al., 2012 [7]",
+       "Across 90 observational reports involving 8,091 adults with supratentorial infiltrative gliomas, pooled late severe neurological deficit rates were 3.4% with stimulation mapping and 8.2% without. Non-randomised comparisons and variable follow-up limit causal interpretation."
+      ],
+      [
+       "EANS–EANO guideline, 2026 [4]",
+       "Reviews evidence for tumour-specific resection goals, including new and recurrent gliomas. Recommendations differ by diagnosis and evidence strength."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Benign tumours may still require surveillance after complete removal. Malignant gliomas usually need further oncology assessment. Discuss the likely functional outcome and subsequent treatment for your diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of brain tumour removal surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, imaging, planning and neurological monitoring help balance removal with preservation of function. The safety plan depends on the tumour's location, size, blood supply and your general health."
+    },
+    {
+     "t": "p",
+     "x": "Headache, fatigue, scalp numbness and temporary swelling can accompany recovery. Some patients experience transient changes in speech, movement or concentration, while others require more sustained neurological rehabilitation. Steroids or antiseizure medicines may be prescribed according to clinical needs."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, infection, seizures, brain swelling, stroke, cerebrospinal fluid leakage, blood clots and anaesthesia-related problems. Injury to brain structures may cause permanent speech, vision, cognitive or movement impairment; serious complications can be life-threatening or fatal. Further treatment or another operation may occasionally be necessary. [5]"
+    },
+    {
+     "t": "p",
+     "x": "Discuss route-specific risks, intentional residual tumour and rehabilitation with your team."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological checks, pain control, assessment of imaging needs and safe mobilisation"
+      ],
+      [
+       "First week",
+       "Wound care, medication review and assessment of independence"
+      ],
+      [
+       "Following weeks",
+       "Pathology review, graded activity and neuro-oncology planning"
+      ],
+      [
+       "Subsequent months",
+       "Rehabilitation, surveillance imaging and additional treatment where indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, occupational therapy, speech and language therapy or cognitive rehabilitation may be needed. Fatigue can persist despite a healed wound. Return to work must account for persistent memory, visual or multitasking difficulties. Driving restrictions depend on seizure history, neurological function and local law. Follow the team's individual advice for bathing, exercise and medicines."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech difficulty, a seizure, escalating headache with vomiting, severe drowsiness, sudden breathlessness or chest pain require emergency assessment. Fever, increasing wound redness or fluid leakage require prompt medical review. [5]"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brain tumour removal surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist neuro-oncology services"
+    },
+    {
+     "t": "p",
+     "x": "India has specialist neurosurgical and cancer services that can assess resectability alongside the likely need for radiation or drug therapy. A patient with a glioma near language areas needs different planning from someone with a compressive meningioma. Selecting a team with experience in the actual tumour type is more useful than selecting a hospital simply because it offers brain surgery."
+    },
+    {
+     "t": "h3",
+     "x": "Access to appropriate surgical technology"
+    },
+    {
+     "t": "p",
+     "x": "Some Indian specialist centres describe the use of neuronavigation, functional monitoring and awake craniotomy in their neuro-oncology programmes. [9] Ask whether the proposed tools are necessary for your lesion, whether the relevant specialists will be present and whether these services are included in the estimate. More technology does not automatically mean a better result."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated diagnosis and treatment"
+    },
+    {
+     "t": "p",
+     "x": "Coordinated neuropathology, molecular diagnostics, critical care, radiation oncology and rehabilitation can reduce fragmentation of the treatment pathway. Check whether specialised pathology is performed locally or sent elsewhere, and how long results generally take. Consider whether radiation or chemotherapy can continue in your own country without avoidable interruption."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and scheduling considerations"
+    },
+    {
+     "t": "p",
+     "x": "A potentially more affordable treatment pathway or access to an elective specialist opinion may be valuable. Compare the complete course of care, including the possible need for further treatment, accommodation and rehabilitation. Request realistic scheduling rather than assuming immediate operating availability."
+    },
+    {
+     "t": "h3",
+     "x": "Quality and international support"
+    },
+    {
+     "t": "p",
+     "x": "Verify current accreditation through the appropriate directory and confirm the scope of specialist services. [10] Discuss interpretation, caregiver accommodation, neurorehabilitation and follow-up before making travel arrangements. Where neurological deterioration requires urgent care, the safest option is immediate treatment locally, not an international journey."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brain tumour removal surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cost depends on tumour location, surgical complexity, duration of monitoring, pathology requirements and hospital stay. Awake mapping, special imaging, fluorescence agents and additional procedures may affect the quotation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Items to confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgical and anaesthesia fees",
+       "Extra surgical stages or emergency procedures"
+      ],
+      [
+       "Theatre and standard inpatient charges",
+       "Prolonged intensive care and hospitalisation"
+      ],
+      [
+       "Specified navigation or monitoring",
+       "Additional imaging, specialised devices or agents"
+      ],
+      [
+       "Routine medicines and investigations",
+       "Molecular pathology and external laboratory tests"
+      ],
+      [
+       "Standard postoperative care",
+       "Radiotherapy, chemotherapy and extended rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request written assumptions, exclusions, currency and payment terms, including changes to the plan. Budget for attendant travel, accommodation, transport and follow-up. We facilitate personalised estimates after specialist review."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for tumour-specific experience, appropriate patient selection, functional assessment and expertise managing residual tumour and complications. Confirm neuroanaesthesia, intensive care, emergency imaging, neuropathology and access to a tumour board. Current accreditation supports assessment of institutional processes but is not proof of a particular surgical outcome."
+    },
+    {
+     "t": "p",
+     "x": "[10]"
+    },
+    {
+     "t": "p",
+     "x": "Clarify surgical goals, possible deficits and post-pathology plans. Seek another opinion when recommendations differ."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your brain tumour treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Send MRI DICOM files, reports, symptom history, seizure details, current medicines and previous pathology or cancer treatment records. Obtain a local assessment of travel safety and share information about mobility or communication needs."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the operation after examination and necessary testing. Arrange a trusted attendant and accommodation suitable for recovery. Allow flexibility for pathology results, postoperative review and oncology consultations."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "The treating team must assess fitness to fly, including residual intracranial air, neurological stability, seizures and clot risk. Avoid committing to a fixed return flight before clearance. Recent surgery and cancer increase travel-related risks. [11,12] Obtain imaging, pathology and operative reports, a medicine schedule and a documented plan for surveillance and further therapy. Arrange a local clinician before departure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning brain tumour surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing a suspected brain tumour brings deep uncertainty for the entire family, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, simply share your brain MRI scans, medical reports and previous pathology with us. We arrange specialist reviews and second opinions—especially if a lesion was called difficult to remove—clearly explaining resection, functional mapping, biopsy or alternative pathways. We help you compare suitable centres based on real clinical needs rather than generic hospital lists, and obtain personalised written estimates clarifying surgical guidance, intensive care, neuropathology, molecular investigations, anticipated hospital stay, recovery accommodation and potential further oncological care so you can plan with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we look after every practical detail so your family can focus on care. We coordinate medical visa documentation for you and your attendant, airport transfers, comfortable recovery accommodation, hospital appointments, language interpretation where required, admission, discharge and clinically recommended rehabilitation. A dedicated contact supports communication with your treating team throughout your stay."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise postoperative consultations, complete medical records and continuity-of-care planning for a safe return home. All clinical recommendations and travel clearance always rest with your treating doctors. Once home, we keep you connected with specialists in India whenever further review helps. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about brain tumour removal surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does every brain tumour need removal?"
+    },
+    {
+     "t": "p",
+     "x": "No. Some slow-growing lesions can be monitored, while others require biopsy, radiation or systemic treatment instead."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can a benign brain tumour be dangerous?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Even non-malignant tumours may cause pressure, seizures or damage to critical structures. Location matters as much as biology."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can the entire tumour always be removed?"
+    },
+    {
+     "t": "p",
+     "x": "No. Infiltration or proximity to essential brain pathways may make intentional partial removal the safest choice."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will I be awake during surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Most patients are under general anaesthesia. Awake mapping is considered when specific functions need testing and the patient is suitable."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will surgery stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "Seizure control may improve, but it is not guaranteed. Continue prescribed medicines until your specialist advises otherwise."
+    },
+    {
+     "t": "h3",
+     "x": "6. How long does the pathology report take?"
+    },
+    {
+     "t": "p",
+     "x": "Initial histology may be available sooner than molecular results. Ask the laboratory or treating team for an individual timeline."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is radiotherapy always needed after removal?"
+    },
+    {
+     "t": "p",
+     "x": "No. The need depends on tumour type, grade, molecular characteristics, extent of removal and other clinical factors."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can a tumour return after successful surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recurrence risk varies by diagnosis and treatment. Follow-up imaging remains important even after complete visible removal."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I need rehabilitation?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients benefit from movement, language or cognitive therapy. Assessment before discharge helps determine support needs."
+    },
+    {
+     "t": "h3",
+     "x": "10. When can I fly after brain tumour surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual medical clearance. Residual intracranial air, wound recovery, seizures and flight duration influence the decision."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I get an opinion before travelling to India?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original MRI images, pathology and symptom details support preliminary review, with final decisions after clinical evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can a previously operated tumour be removed again?"
+    },
+    {
+     "t": "p",
+     "x": "Selected recurrences may benefit from repeat surgery. Prior treatment and the expected neurological benefit must be reviewed carefully."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If surgery has been recommended, we facilitate specialist opinions, suitable hospital options and personalised estimates to clarify the proposed operation, alternatives and subsequent care."
+    },
+    {
+     "t": "h3",
+     "x": "Share your medical reports to request a personalised brain tumour surgery opinion and treatment plan."
+    },
+    {
+     "t": "p",
+     "x": "This guide is for education, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brain Tumour Surgery in India – Cost, Options & Recovery",
+  "H1": "Brain Tumour Removal Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/brain-tumour-removal-surgery-in-india/",
+  "Primary keyword": "Brain tumour removal surgery in India",
+  "Secondary keywords": "Brain tumour surgery cost in India; brain tumour resection; craniotomy surgery in India; brain tumour treatment for international patients",
+  "Search intent": "Procedure overview, treatment alternatives, cost factors and specialist opinion",
+  "Meta description": "Explore brain tumour removal surgery in India, treatment options, risks, outcomes, recovery, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; describe only actual page content"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Weller et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. Nat Rev Clin Oncol, 2021.",
+   "url": "https://www.nature.com/articles/s41571-020-00447-z"
+  },
+  {
+   "n": 2,
+   "text": "Goldbrunner et al. EANO guideline on the diagnosis and management of meningiomas. Neuro-Oncology, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34181733/"
+  },
+  {
+   "n": 3,
+   "text": "Vogelbaum et al. Treatment for brain metastases: ASCO-SNO-ASTRO guideline. Neuro-Oncology, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917399/"
+  },
+  {
+   "n": 4,
+   "text": "EANS–EANO guidelines on the extent of resection in gliomas. Neuro-Oncology, 2026;28(1):38.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 5,
+   "text": "University College London Hospitals NHS Foundation Trust. Having a craniotomy or biopsy for a suspected brain tumour.",
+   "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/having-craniotomy-or-biopsy-suspected-brain-tumour"
+  },
+  {
+   "n": 6,
+   "text": "Stummer et al. Fluorescence-guided surgery with 5-aminolevulinic acid for resection of malignant glioma: randomised phase III trial. Lancet Oncol, 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16648043/"
+  },
+  {
+   "n": 7,
+   "text": "De Witt Hamer et al. Impact of intraoperative stimulation brain mapping on glioma surgery outcome: a meta-analysis. J Clin Oncol, 2012.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22529254/"
+  },
+  {
+   "n": 8,
+   "text": "US FDA. Gleolan: approved indication and marketing approval date, 2017.",
+   "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=387312"
+  },
+  {
+   "n": 9,
+   "text": "Rajiv Gandhi Cancer Institute & Research Centre. Brain tumour surgery and neuro-oncology services (technology availability example only).",
+   "url": "https://www.rgcirc.org/procedures/brain-tumor-surgery/"
+  },
+  {
+   "n": 10,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book 2026. Medical tourism: travel and continuity of care.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  },
+  {
+   "n": 12,
+   "text": "Mampre et al. Postoperative recommendations for commercial air travel after neurosurgical intervention. Aerosp Med Hum Perform, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42229893/"
+  }
+ ]
+}

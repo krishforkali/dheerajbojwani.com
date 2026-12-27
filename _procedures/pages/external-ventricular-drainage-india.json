@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "External Ventricular Drainage",
+ "fact_pills": [
+  "Temporary drainage",
+  "Acute hydrocephalus",
+  "Small skull opening",
+  "Local or general",
+  "Often short",
+  "Hospital monitoring",
+  "Days or longer",
+  "Depends on cause",
+  "Not predictable",
+  "Brain + ICU team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a brain drain joined to a collection bag"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a drain in the ventricle with a tunnelled exit",
+   "caption": "Surgical view: the drain leads fluid out from the ventricle."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with swollen fluid spaces",
+   "caption": "Before drainage: extra fluid raises the pressure in the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a drain and smaller fluid spaces",
+   "caption": "After drainage: fluid leaves the brain and pressure falls."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point being marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of a catheter being placed in the fluid space"
+  },
+  "step-4": {
+   "alt": "Illustration of the drain secured at the skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access route selected."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter placed in the ventricle."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter secured to the drain."
+  }
+ ]
+}

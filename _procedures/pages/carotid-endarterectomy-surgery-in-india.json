@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Carotid Endarterectomy (CEA) Surgery",
+ "fact_pills": [
+  "Neck artery cleaning",
+  "Incision in the neck",
+  "Prevent stroke",
+  "Selected narrowing",
+  "General or local",
+  "Often 1–2 hours",
+  "Often 1–2 days",
+  "Several weeks",
+  "No stent, maybe patch",
+  "By clearance",
+  "Vascular surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an incision in the neck with a patched carotid artery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the opened carotid artery being closed with a patch",
+   "caption": "Surgical view: a patch closes the cleaned carotid artery."
+  },
+  "before": {
+   "alt": "Illustrated side view of the neck with plaque narrowing the carotid artery",
+   "caption": "Before surgery: plaque narrows the carotid artery in the neck."
+  },
+  "after": {
+   "alt": "Illustrated side view of the neck with a patched, open carotid artery",
+   "caption": "After surgery: the plaque removed and the artery closed with a patch."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned incision line on the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of the carotid artery exposed in the neck"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing yellow plaque from the artery"
+  },
+  "step-4": {
+   "alt": "Illustration of a patch stitched onto the artery"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Correct side confirmed and marked."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Artery exposed, nerves protected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Plaque removed from the artery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Artery repaired with a patch."
+  }
+ ]
+}

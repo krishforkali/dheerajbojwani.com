@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Spina Bifida Repair Surgery",
+ "fact_pills": [
+  "Open spinal defect",
+  "Repair + covering",
+  "Often in 24–48 hours",
+  "General",
+  "Variable",
+  "Several days+",
+  "Weeks, then years",
+  "Individualised",
+  "Newborn + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a newborn's back during myelomeningocele repair"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the covering being closed over the exposed spinal tissue",
+   "caption": "Surgical view: the covering is closed over the spinal tissue."
+  },
+  "before": {
+   "alt": "Illustrated side view of the lower spine with an exposed sac",
+   "caption": "Before surgery: spinal tissue lies in an open sac on the back."
+  },
+  "after": {
+   "alt": "Illustrated side view of the lower spine with closed covering, muscle and skin",
+   "caption": "After surgery: closed layers protect the spinal tissue."
+  },
+  "step-1": {
+   "alt": "Illustration of a newborn's back with the repair area marked"
+  },
+  "step-2": {
+   "alt": "Illustration of the spinal tissue being separated with instruments"
+  },
+  "step-3": {
+   "alt": "Illustration of the stitched covering"
+  },
+  "step-4": {
+   "alt": "Illustration of the skin being closed on the back"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Newborn protected and prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Spinal tissue separated safely."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Protective covering closed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skin closed over the repair."
+  }
+ ]
+}

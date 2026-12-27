@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Keyhole Brain Surgery",
+ "fact_pills": [
+  "Small skull opening",
+  "Less tissue exposure",
+  "Tumour or aneurysm",
+  "Usually general",
+  "Often several hours",
+  "Often a few days",
+  "Several weeks",
+  "Allow several weeks",
+  "Brain surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a small opening above the eyebrow leading to a brain lesion"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of slender tools working through a small skull opening",
+   "caption": "Surgical view: slender tools work through a small opening."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a deep lesion and planned path",
+   "caption": "Before surgery: a narrow path to the deep lesion is planned."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the lesion removed through a small opening",
+   "caption": "After surgery: the lesion was reached through a small opening."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned cut near the eyebrow"
+  },
+  "step-2": {
+   "alt": "Illustration of a small bone opening above the eye"
+  },
+  "step-3": {
+   "alt": "Illustration of a lesion treated through a small opening"
+  },
+  "step-4": {
+   "alt": "Illustration of a small bone piece fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point planned on scans."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Lesion treated with fine tools."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Bone replaced and closed."
+  }
+ ]
+}

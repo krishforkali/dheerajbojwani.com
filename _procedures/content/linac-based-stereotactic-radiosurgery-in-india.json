@@ -1,0 +1,816 @@
+{
+ "source": "Neuro_181_LINAC_Based_Stereotactic_Radiosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 181",
+ "title": "LINAC-Based Stereotactic Radiosurgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of LINAC-based stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Focused radiation may be an alternative to surgery for selected brain tumours or vascular abnormalities. Linear accelerator (LINAC) stereotactic radiosurgery uses precisely directed high-energy X-rays to treat an intracranial target while limiting exposure to nearby healthy tissue."
+    },
+    {
+     "t": "p",
+     "x": "Unlike a conventional operation, radiosurgery does not physically remove the lesion. Its biological effects develop gradually. A suitably equipped medical accelerator can deliver either single-session treatment or a short course of stereotactic radiation. This guide focuses on conventional gantry-mounted LINAC systems, rather than dedicated cobalt-based Gamma Knife or robotic CyberKnife platforms."
+    },
+    {
+     "t": "p",
+     "x": "We help international patients obtain specialist opinions about the suitability of LINAC treatment, other clinical options and the practical requirements of travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "LINAC radiosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Technique",
+       "Image-guided stereotactic external-beam X-ray therapy"
+      ],
+      [
+       "Principal targets",
+       "Selected intracranial tumours, surgical cavities, AVMs and cranial nerve targets"
+      ],
+      [
+       "Incision",
+       "Ordinarily none; a skull-fixed frame may be used in selected techniques"
+      ],
+      [
+       "Immobilisation",
+       "Custom thermoplastic mask or stereotactic frame"
+      ],
+      [
+       "Anaesthesia",
+       "Usually unnecessary for cooperative adults with mask-based treatment; selected patients need sedation or anaesthesia"
+      ],
+      [
+       "Number of sessions",
+       "One fraction or several fractions, commonly three to five when appropriate"
+      ],
+      [
+       "Session duration",
+       "Often tens of minutes; setup and verification add time"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient for medically stable patients"
+      ],
+      [
+       "Recovery",
+       "Often days for treatment-related fatigue; underlying illness may prolong recovery"
+      ],
+      [
+       "Planning stay in India",
+       "Several days to two weeks or longer for assessment, planning, fractions and review"
+      ],
+      [
+       "Specialist team",
+       "Radiation oncologist, medical physicist, radiation therapists and relevant neurological specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Schedules vary with imaging, medical stability and additional treatment."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the anatomy and radiation mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A medical linear accelerator produces X-rays electrically. Its gantry rotates around the patient, allowing radiation to approach the target from different directions. A beam-shaping system such as a multileaf collimator or a specialised cone helps define the area receiving radiation. The combined beams concentrate treatment within the planned volume."
+    },
+    {
+     "t": "p",
+     "x": "The surrounding brain, optic nerves, optic chiasm, brainstem and inner-ear structures have different tolerances to radiation. A lesion close to one of these structures may require several smaller treatments instead of one large dose. Precision cannot eliminate radiation injury or microscopic disease beyond visible boundaries. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "For tumours, the objective is to damage cells sufficiently to prevent further growth. For an arteriovenous malformation (AVM), treatment promotes gradual closure of abnormal vascular channels. In trigeminal neuralgia, a small nerve segment is targeted to modify pain transmission. None of these effects should be confused with immediate surgical removal."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with LINAC stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential clinical objective"
+     ],
+     "rows": [
+      [
+       "Brain metastases",
+       "Control individual lesions while limiting exposure to uninvolved brain"
+      ],
+      [
+       "Postoperative metastasis cavity",
+       "Reduce recurrence in the resection bed"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Arrest tumour growth and preserve remaining neurological function where possible"
+      ],
+      [
+       "Selected benign meningioma",
+       "Control a small, growing or residual lesion"
+      ],
+      [
+       "Selected pituitary adenoma",
+       "Manage residual or recurrent tumour when radiation is appropriate"
+      ],
+      [
+       "Cerebral AVM",
+       "Promote gradual obliteration of abnormal vessels"
+      ],
+      [
+       "Classical trigeminal neuralgia",
+       "Reduce medically refractory facial pain using a dedicated nerve-targeting protocol"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Diffuse gliomas generally need broader disease-specific management, rather than focal radiosurgery alone. Pituitary conditions require separate hormonal assessment and follow-up."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for LINAC radiosurgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selection depends on the diagnosis, target size, total volume, anatomical location, current symptoms and previous treatment. A small growing benign tumour may be considered for radiation if observation is no longer appropriate and resection would carry significant functional risks. Patients with metastatic disease also need assessment of their general condition and systemic cancer treatment options."
+    },
+    {
+     "t": "p",
+     "x": "For brain metastases, ASTRO guidance recommends SRS for suitable patients with up to four intact lesions and good functional status; selected patients with five to ten lesions may also be considered. These recommendations are not simply lesion-count rules: tumour burden and location influence the decision. [1,3]"
+    },
+    {
+     "t": "p",
+     "x": "A large tumour producing substantial mass effect, obstructive hydrocephalus or rapidly progressive symptoms may require an operation to relieve pressure. Patients unable to remain safely immobilised need an alternative setup or anaesthetic assessment. Pregnancy, previous irradiation and uncertain diagnosis require individual evaluation. A scan showing an abnormality is not sufficient by itself to establish a treatment indication."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, a first seizure, acute severe headache, confusion or declining consciousness requires emergency local assessment. Do not delay care to travel abroad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment choice extends beyond radiation platforms."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Observation with serial MRI",
+       "Small stable benign lesions with manageable symptoms"
+      ],
+      [
+       "Microsurgical removal",
+       "Large symptomatic lesions, need for tissue diagnosis or immediate decompression"
+      ],
+      [
+       "Gamma Knife radiosurgery",
+       "Dedicated intracranial stereotactic treatment using cobalt sources"
+      ],
+      [
+       "CyberKnife radiosurgery",
+       "Robotic LINAC delivery with image guidance, when suitable"
+      ],
+      [
+       "Fractionated stereotactic radiotherapy",
+       "Selected larger targets or lesions close to critical structures"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Selected patients with widespread intracranial metastatic disease"
+      ],
+      [
+       "Systemic anticancer therapy",
+       "Specific cancers with effective brain-active medicines; timing agreed by oncology team"
+      ],
+      [
+       "Embolisation or vascular surgery",
+       "Selected AVMs where anatomical and bleeding risks favour another strategy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For trigeminal neuralgia, medicines, microvascular decompression and percutaneous procedures are additional options. [4] Multidisciplinary review should weigh intervention against observation."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines target borders, additional lesions and surrounding swelling"
+      ],
+      [
+       "Planning CT",
+       "Provides anatomical geometry and information for radiation dose calculations"
+      ],
+      [
+       "Neurological assessment",
+       "Documents baseline function, symptoms and urgency"
+      ],
+      [
+       "Previous pathology and cancer staging",
+       "Helps establish diagnosis, prognosis and systemic treatment strategy"
+      ],
+      [
+       "Previous radiation plans",
+       "Identifies overlap and cumulative dose to vulnerable tissues"
+      ],
+      [
+       "Catheter angiography for AVM",
+       "Delineates the vascular nidus and supports assessment of eventual closure"
+      ],
+      [
+       "Audiometry for vestibular schwannoma",
+       "Measures baseline hearing before discussing preservation"
+      ],
+      [
+       "Visual and endocrine tests when indicated",
+       "Documents optic pathway or pituitary dysfunction"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MRI safety, contrast suitability, pregnancy status when relevant and ability to tolerate positioning are reviewed. Updated MRI may change treatment recommendations. Bring the original digital images, not only screenshots or written reports."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is LINAC stereotactic radiosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Consultation and simulation"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the target and desired clinical endpoint. A mask is moulded to the head, or a frame is fitted in selected cases. Planning scans are taken with the required positioning system."
+    },
+    {
+     "t": "h3",
+     "x": "Individual treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "The clinician outlines the lesion and nearby sensitive structures. The physicist calculates the radiation distribution and evaluates whether the plan provides adequate target coverage while respecting normal tissue limits. The team selects the fraction schedule. [2]"
+    },
+    {
+     "t": "h3",
+     "x": "Verification and delivery"
+    },
+    {
+     "t": "p",
+     "x": "Staff confirm positioning with imaging and correct alignment according to the system's capabilities. The gantry moves around the patient during delivery; the treatment itself is not felt. Staff monitor the patient from the control area and can interrupt treatment if needed. A plan requiring several fractions repeats the necessary positioning checks at each visit."
+    },
+    {
+     "t": "h3",
+     "x": "After treatment"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses symptoms, gives medication and follow-up instructions and determines whether observation or discharge is appropriate. Clinical review and imaging establish subsequent response."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of LINAC stereotactic radiation techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Distinguishing feature and consideration"
+     ],
+     "rows": [
+      [
+       "Cone-based SRS",
+       "Circular fields can suit small, approximately rounded targets; specialised commissioning is needed"
+      ],
+      [
+       "Dynamic conformal arcs",
+       "Beam shape follows the projected target as the gantry rotates"
+      ],
+      [
+       "VMAT (volumetric modulated arc therapy)",
+       "Beam shape and intensity change during rotation to create a tailored dose distribution"
+      ],
+      [
+       "Multiple-isocentre treatment",
+       "Separate treatment centres can be planned for distinct targets"
+      ],
+      [
+       "Single-isocentre multiple-target SRS",
+       "Several lesions treated around one reference point; rotational alignment and distance from that point become particularly important"
+      ],
+      [
+       "Hypofractionated stereotactic treatment",
+       "Total radiation is distributed over a few visits to manage normal tissue tolerance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Each technique requires suitable imaging, collimation, planning software, immobilisation and validated quality checks."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern accelerators may offer high dose-rate flattening-filter-free beams, fine multileaf collimators, cone-beam CT, six-degree-of-freedom positioning correction and surface-based monitoring. These features can improve treatment efficiency or verification. Clinical value depends on implementation."
+    },
+    {
+     "t": "p",
+     "x": "Single-isocentre approaches for multiple metastases aim to reduce repeated setups, but a small rotational error can affect targets distant from the isocentre. A 2026 study supports further evaluation, not superiority. [5]"
+    },
+    {
+     "t": "p",
+     "x": "The AAPM and Radiosurgery Society's 2025 practice guideline describes physics support for LINAC stereotactic treatments, including commissioning and patient-specific quality assurance. [2] Automated segmentation and planning assistance may shorten workflows, but require clinical review. Device clearances and permitted applications vary by jurisdiction and model; a marketed accelerator does not itself establish effectiveness for every diagnosis. Indian facility licensing and technique readiness must be verified separately."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrence and repeat radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Multiple brain metastases may be treated in one course if total target volume, dose to healthy brain and functional condition permit. New metastases can subsequently appear outside treated regions, even when every original lesion remains controlled. Follow-up determines whether further focal radiation, broader radiation or systemic treatment is preferable."
+    },
+    {
+     "t": "p",
+     "x": "Re-irradiation requires particular care. Previously irradiated tissue may tolerate less radiation; subsequent enlargement may reflect progression, swelling or necrosis. Serial MRI, specialised imaging and occasionally tissue sampling may be needed to distinguish these possibilities."
+    },
+    {
+     "t": "p",
+     "x": "Irregular postoperative cavities can change shape after surgery. New planning images are therefore important. In large AVMs, prior embolisation and complex blood vessel anatomy may make targeting difficult. A staged strategy may be considered, but a residual AVM remains a potential source of bleeding."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tumour control, hearing preservation, survival and pain reduction are distinct outcomes."
+    },
+    {
+     "t": "h3",
+     "x": "Multiple brain metastases"
+    },
+    {
+     "t": "p",
+     "x": "In the 2026 single-isocentre LINAC series, 29 patients with 130 lesions received stereotactic treatment. At 12 months, estimated lesion-level recurrence was 14.4%, whereas intracranial control was 43.6%. Median follow-up was 7.2 months. These estimates illustrate the need for surveillance beyond treated targets; the small retrospective cohort does not establish comparative effectiveness. [5]"
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative cavities"
+    },
+    {
+     "t": "p",
+     "x": "A 2024 proportional meta-analysis of 49 studies (4,228 patients) estimated one-year local control of 85.8% for LINAC and 81.7% for Gamma Knife. Estimated radiation necrosis was 10% and 5.4%, respectively. These were pooled, predominantly non-randomised comparisons, influenced by cavity size and planning differences. They do not prove one platform is universally safer. [6]"
+    },
+    {
+     "t": "h3",
+     "x": "Vestibular schwannoma"
+    },
+    {
+     "t": "p",
+     "x": "A 2021 meta-analysis of 39 studies (6,516 patients), with mean or median follow-up of at least five years, estimated tumour control of 94% for LINAC and 93% for Gamma Knife. Hearing could deteriorate despite tumour control. Direct comparative evidence was limited. [7]"
+    },
+    {
+     "t": "h3",
+     "x": "AVMs and facial pain"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review of frameless radiosurgery reported pooled AVM obliteration of 64% across 11 publications and 730 patients. It included different platforms and schedules; this is not a LINAC-only rate. [8] An ISRS review of classical trigeminal neuralgia included 511 LINAC-treated patients among 6,461 participants, with varying outcome definitions and follow-up. [4]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of LINAC radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, careful dose planning and verification of positioning help manage treatment risk. Temporary tiredness, headache, nausea or localised hair loss may occur. Swelling around a treated target can temporarily worsen neurological symptoms and may require prescribed medication or additional observation."
+    },
+    {
+     "t": "p",
+     "x": "Delayed radiation-related injury, including radionecrosis, can occur months or years later. Depending on the treatment location, possible effects include seizures, weakness, visual changes, hearing deterioration, hormonal dysfunction or altered facial sensation. Some effects can be permanent; severe swelling or neurological injury may be life-threatening. The risk increases in certain previously irradiated or larger treatment volumes. Rare delayed secondary tumours are a consideration in patients with long life expectancy."
+    },
+    {
+     "t": "p",
+     "x": "An AVM may bleed before complete closure, and radiosurgery does not immediately protect against this possibility. Failure to control the original disease may require further treatment. The specialist should discuss these risks in relation to your actual treatment plan and alternative management strategies."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Practical expectations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Rest as needed; review symptoms and discharge instructions"
+      ],
+      [
+       "First few days",
+       "Gradually resume light activity if medically stable; fatigue or headache may occur"
+      ],
+      [
+       "Following weeks",
+       "Follow prescribed medication plan; rehabilitation if neurological difficulties persist"
+      ],
+      [
+       "Months and years",
+       "Clinical review and imaging to evaluate response and delayed effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients with metastases commonly undergo serial MRI at intervals determined by the oncology team. Benign tumours may require years of surveillance, including hearing or endocrine testing as relevant. AVM closure may take several years and needs specialist confirmation. Facial pain improvement may take weeks or months."
+    },
+    {
+     "t": "p",
+     "x": "Do not independently stop steroids, seizure medicines or facial pain medication. Seek immediate local emergency assessment for a new seizure, sudden weakness, severe worsening headache, repeated vomiting, confusion, new visual loss or reduced consciousness. Driving and air travel depend on neurological stability and professional clearance, not a fixed interval after treatment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for LINAC stereotactic radiosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to an integrated radiation service"
+    },
+    {
+     "t": "p",
+     "x": "India has radiotherapy programmes using medical accelerators, including centres that have commissioned stereotactic techniques. A 2026 survey of Indian LINAC commissioning identified implementation of SRS and other advanced methods, while also highlighting differences in practice. [9] This makes it important to evaluate the actual service rather than assuming all accelerators have equivalent capabilities."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "For brain metastases, the radiation prescription must fit the overall cancer strategy, including pathology, molecular testing, previous surgery and systemic medicines. A centre that coordinates radiation oncology, neurosurgery, neuroradiology and medical oncology can help evaluate the choices. For a vestibular schwannoma or pituitary lesion, access to hearing, skull base or endocrine specialists may also be important."
+    },
+    {
+     "t": "h3",
+     "x": "Suitable techniques rather than a particular brand"
+    },
+    {
+     "t": "p",
+     "x": "Selected facilities may offer conventional gantry-based SRS, alternative stereotactic platforms or fractionated radiotherapy. The opportunity to compare approaches is helpful when critical structures are close to a lesion. Equipment capability and treatment availability must be confirmed for each case."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and travel considerations"
+    },
+    {
+     "t": "p",
+     "x": "A short stereotactic course may reduce the number of hospital visits relative to a longer radiation course when clinically appropriate. Written estimates can help families evaluate affordability alongside accommodation, additional investigations and subsequent surveillance. Access to licensed services and appropriate medical physics support should take priority over price alone. [10]"
+    },
+    {
+     "t": "p",
+     "x": "For stable patients travelling from abroad, coordinated consultations can reduce unnecessary visits and clarify the realistic schedule. Urgent neurological symptoms, however, must be addressed locally without waiting for travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of LINAC radiosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pricing depends on target number, complexity, planning, fraction schedule, imaging and prior radiation review."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "Clarify before accepting"
+     ],
+     "rows": [
+      [
+       "Consultations and simulation",
+       "Specialist review, mask or frame and planning scans"
+      ],
+      [
+       "Planning and delivery",
+       "Dose calculation, verification and all prescribed fractions"
+      ],
+      [
+       "Additional care",
+       "Medicines, inpatient observation, anaesthesia or management of complications"
+      ],
+      [
+       "Follow-up",
+       "Final consultation, imaging, treatment summary and later specialist review"
+      ],
+      [
+       "Non-medical expenses",
+       "Flights, visas, accommodation, local transport and attendant costs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask for a personalised written quotation, including whether extra fractions, replanning or additional investigations would change the amount. Verify insurance and payment arrangements before travel."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a radiation oncologist with intracranial stereotactic experience and medical physicists trained in the chosen LINAC method. Ask whether the technique has been commissioned and how positioning, target coverage, dose constraints and patient-specific verification are checked. [2]"
+    },
+    {
+     "t": "p",
+     "x": "Verify the facility's applicable Atomic Energy Regulatory Board (AERB) licence, which is separate from general hospital accreditation. AERB publishes radiotherapy regulatory information and quality assurance formats for accelerators. [10] Access to neurosurgery and emergency neurological care is especially important when a target may swell or bleed. Also consider the ability to exchange digital images and organise long-term follow-up with doctors in your home country."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your LINAC radiosurgery journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Send recent MRI files, histopathology, previous treatment summaries and medication lists. If you have received radiation before, provide the original planning files and dose distribution if available. Share your mobility, seizure history, need for assistance and current neurological symptoms."
+    },
+    {
+     "t": "p",
+     "x": "Before booking flights, clarify whether additional assessment, biopsy or another operation may be necessary. Allow time for simulation, plan approval and all prescribed fractions. At discharge, request a summary specifying each treated target, the delivered dose and dates, medication changes and follow-up imaging schedule. Obtain travel clearance from the treating team and identify a local clinician who can help manage delayed symptoms."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning LINAC radiosurgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing brain or skull base treatment decisions can feel overwhelming, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, simply share your imaging, medical documents and any prior radiation records so suitable specialists can review your case. We arrange second opinions on whether conventional LINAC radiosurgery, another platform, surgery or observation fits best, compare appropriate centres and obtain personalised written estimates clarifying imaging, simulation, medical physics planning, treatment sessions and inpatient or outpatient needs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, our team assists with medical visa documentation for you and your attendant, airport transfers, comfortable accommodation, appointments and interpretation where needed. From admission and discharge procedures to rehabilitation coordination if neurological difficulties arise, a dedicated contact handles logistics so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we support communication with your treating team, final consultations, medical records and safe return planning. Clinical decisions, radiation prescriptions and travel clearance always remain with your doctors, and we stay connected for follow-up imaging reviews. Have reports ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is LINAC radiosurgery an operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It delivers external radiation and does not remove tissue or provide a biopsy specimen."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is every linear accelerator suitable for SRS?"
+    },
+    {
+     "t": "p",
+     "x": "No. The facility needs dedicated stereotactic capabilities, commissioning, trained personnel and appropriate verification."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is Gamma Knife better than LINAC?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. Diagnosis, dose distribution, fractionation options and team expertise determine suitability."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does the machine make me radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. External X-ray therapy does not leave a radioactive source inside your body."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I need a skull-fixed frame?"
+    },
+    {
+     "t": "p",
+     "x": "Many LINAC treatments use a mask; a frame is appropriate for certain techniques and indications."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can several metastases be treated together?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected cases. Total target volume and normal brain dose matter as much as lesion count."
+    },
+    {
+     "t": "h3",
+     "x": "7. How many treatment visits are necessary?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients receive one fraction; others require several. Planning and consultation visits are additional."
+    },
+    {
+     "t": "h3",
+     "x": "8. Does the tumour disappear immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. Response takes time and stable size may indicate control. Imaging can also show treatment-related enlargement."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will hearing improve after schwannoma treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Hearing preservation may be a goal, but deterioration remains possible even if tumour growth stops."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I have SRS after whole-brain radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, after specialist review of previous radiation exposure and individual injury risk."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I stop facial pain medication?"
+    },
+    {
+     "t": "p",
+     "x": "Only with medical advice. Improvement can be delayed and pain may recur."
+    },
+    {
+     "t": "h3",
+     "x": "12. How soon can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Once the prescribed course is completed and your treating team confirms that your neurological and medical condition permits travel."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for LINAC radiosurgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your recent scans, medical history and prior treatment details with Dr Dheeraj Bojwani Consultants. We facilitate an appropriate specialist review, an individualised treatment plan and a written estimate. Final recommendations depend on clinical examination and radiation planning."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace medical advice. Independent specialist review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "LINAC-Based Stereotactic Radiosurgery in India",
+  "H1": "LINAC-Based Stereotactic Radiosurgery in India for International Patients",
+  "URL slug": "/linac-based-stereotactic-radiosurgery-in-india/",
+  "Primary keyword": "LINAC-based stereotactic radiosurgery in India",
+  "Secondary keywords": "Linear accelerator radiosurgery India; LINAC SRS for brain metastases; LINAC radiosurgery cost in India",
+  "Search intent": "Procedure information, treatment comparisons and international planning.",
+  "Meta description": "Understand LINAC-based stereotactic radiosurgery in India, indications, techniques, outcomes, safety, personalised costs and international patient support.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ASTRO. Radiation therapy for brain metastases: clinical practice guideline, 2022.",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/rt-for-brain-metastases"
+  },
+  {
+   "n": 2,
+   "text": "AAPM-RSS. Medical Physics Practice Guideline 9.b: SRS-SBRT, 2025.",
+   "url": "https://doi.org/10.1002/acm2.14624"
+  },
+  {
+   "n": 3,
+   "text": "ASCO-SNO-ASTRO. Treatment for brain metastases: joint guideline, 2021.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917399/"
+  },
+  {
+   "n": 4,
+   "text": "ISRS. Stereotactic radiosurgery for trigeminal neuralgia: systematic review, 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29701555/"
+  },
+  {
+   "n": 5,
+   "text": "LINAC-based single-isocenter stereotactic radiotherapy for multiple brain metastases, 2026.",
+   "url": "https://doi.org/10.1093/jrr/rrag064"
+  },
+  {
+   "n": 6,
+   "text": "Dharnipragada et al. Gamma Knife versus LINAC resection cavity SRS: meta-analysis, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37943360/"
+  },
+  {
+   "n": 7,
+   "text": "Guadix et al. Long-term Gamma Knife and LINAC outcomes for vestibular schwannoma, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34777833/"
+  },
+  {
+   "n": 8,
+   "text": "Safari Dehnavi et al. Frameless SRS for brain AVMs: meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42562109/"
+  },
+  {
+   "n": 9,
+   "text": "Commissioning of medical linear accelerators in India: survey, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42891468/"
+  },
+  {
+   "n": 10,
+   "text": "AERB. Radiotherapy: regulatory requirements and quality assurance.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  }
+ ]
+}

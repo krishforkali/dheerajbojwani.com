@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Stereotactic Radiosurgery",
+ "fact_pills": [
+  "No skull cut",
+  "Local tumour control",
+  "Gamma Knife or LINAC",
+  "One or a few sessions",
+  "Usually awake",
+  "Varies",
+  "Often outpatient",
+  "Often brief",
+  "Time for planning",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of focused radiation beams meeting inside the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of many radiation beams meeting at a brain target",
+   "caption": "Treatment view: many beams meet at one small target."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a target lesion",
+   "caption": "Before treatment: a small lesion lies deep in the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a smaller treated lesion",
+   "caption": "After treatment: the lesion can shrink slowly over time."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask"
+  },
+  "step-2": {
+   "alt": "Illustration of planned beams over a side view of the head"
+  },
+  "step-3": {
+   "alt": "Illustration of radiation beams during treatment"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head held still with a mask."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Beams planned on scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Focused radiation delivered."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient observed afterwards."
+  }
+ ]
+}

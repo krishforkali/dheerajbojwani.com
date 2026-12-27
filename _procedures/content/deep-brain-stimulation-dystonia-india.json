@@ -1,0 +1,824 @@
+{
+ "source": "Neuro_075_Deep_Brain_Stimulation_for_Dystonia_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 075",
+ "title": "Deep Brain Stimulation for Dystonia in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of deep brain stimulation for dystonia",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Involuntary neck twisting, abnormal limb positions and painful muscle contractions can disrupt walking, eating, writing and sleep. When medicines and injections provide insufficient relief, specialist assessment for deep brain stimulation (DBS) may be appropriate."
+    },
+    {
+     "t": "p",
+     "x": "DBS is an adjustable treatment that delivers electrical stimulation through electrodes implanted in specific brain regions. A pulse generator implanted beneath the skin supplies the stimulation. For dystonia, the most established target is the internal globus pallidus (GPi). Treatment aims to improve abnormal movement, comfort and functional independence rather than cure the underlying disorder."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist evaluation, realistic treatment planning and discussion of ongoing programming before you travel. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Dystonia DBS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main indication",
+       "Disabling dystonia insufficiently controlled by suitable medical treatment"
+      ],
+      [
+       "Common brain target",
+       "Internal globus pallidus (GPi); selected subthalamic nucleus (STN) cases"
+      ],
+      [
+       "Approach",
+       "Image-guided stereotactic implantation of electrodes and pulse generator"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or awake technique, according to individual needs"
+      ],
+      [
+       "Operating time",
+       "Several hours; implantation may be staged"
+      ],
+      [
+       "Hospitalisation",
+       "Commonly several days, depending on recovery"
+      ],
+      [
+       "Therapeutic response",
+       "Often develops over weeks to months; some symptoms improve sooner"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks for evaluation, implantation and initial review; individualise"
+      ],
+      [
+       "Ongoing care",
+       "Programming, rehabilitation, battery management and neurological follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates are not guaranteed. Complex disability, paediatric care and complications may require a longer stay. Travel requires medical clearance."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding dystonia and abnormal movement circuits",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dystonia is a neurological movement disorder involving involuntary muscle activity that creates abnormal movements or postures. Task-specific dystonia may emerge during writing; tremor may coexist."
+    },
+    {
+     "t": "p",
+     "x": "The basal ganglia, cerebral cortex and cerebellum participate in networks controlling movement. DBS modifies signalling within these networks, which may gradually reduce unwanted muscle contractions. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Isolated dystonia involves dystonia, sometimes with tremor, as the predominant movement disorder. Combined dystonia occurs alongside other movement abnormalities. Genetic, acquired and idiopathic causes can occur in different clinical patterns. A person with longstanding fixed joint deformity may have limited functional recovery even when active spasms improve."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with DBS for dystonia",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Isolated generalised dystonia",
+       "Reduce disabling contractions across multiple body regions"
+      ],
+      [
+       "Segmental dystonia",
+       "Improve selected contiguous affected regions"
+      ],
+      [
+       "Refractory cervical dystonia",
+       "Reduce abnormal neck posture, tremor and pain"
+      ],
+      [
+       "Selected genetic dystonia",
+       "Improve symptoms according to genotype and clinical pattern"
+      ],
+      [
+       "Tardive dystonia",
+       "Consider symptom control after specialist assessment"
+      ],
+      [
+       "Dystonia associated with cerebral palsy",
+       "Selected goals such as comfort, positioning and ease of care"
+      ],
+      [
+       "Fixed contractures or skeletal deformity",
+       "Require separate orthopaedic and rehabilitation assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Focal dystonia is often better managed with targeted injections. DBS is not generally a first-line intervention. [2,3,4]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for dystonia DBS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A suitable candidate generally has a well-characterised dystonia syndrome that causes meaningful disability or pain despite reasonable trials of appropriate treatment. The multidisciplinary team reviews the cause, distribution, symptom duration, previous medication and injection responses, functional goals and the ability to participate in ongoing care."
+    },
+    {
+     "t": "p",
+     "x": "Patients with isolated generalised or segmental dystonia may experience substantial motor benefit. Acquired brain injury, prominent spasticity, fixed deformities or additional neurological deficits may reduce expected functional gains. Genetic evaluation can refine expectations, especially in early-onset or familial disease. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "Uncontrolled infection, unacceptable anaesthetic risk or an inability to maintain safe device follow-up may make implantation unsuitable. Psychiatric conditions and cognitive limitations need individual assessment rather than automatic exclusion."
+    },
+    {
+     "t": "h3",
+     "x": "When urgent assessment is required"
+    },
+    {
+     "t": "p",
+     "x": "Rapidly escalating severe spasms, fever, dehydration, breathing or swallowing difficulty, exhaustion or altered awareness may indicate a dystonic emergency. Seek emergency medical care locally; do not wait for an overseas opinion or flight."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to DBS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the clinical subtype and cause. Some genetic or metabolic disorders have specific treatments and require recognition before considering an implant."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Botulinum toxin injections",
+       "Focal or segmental dystonia affecting specific muscles"
+      ],
+      [
+       "Oral medicines",
+       "Selected patients; options include anticholinergics, baclofen and benzodiazepines"
+      ],
+      [
+       "Levodopa trial",
+       "Where dopa-responsive dystonia is suspected"
+      ],
+      [
+       "Physiotherapy and occupational therapy",
+       "Functional goals, positioning, contracture prevention and adaptive equipment"
+      ],
+      [
+       "Intrathecal baclofen",
+       "Selected severe mixed dystonia and spasticity, particularly cerebral palsy"
+      ],
+      [
+       "Pallidotomy",
+       "Selected circumstances where implanted stimulation is unsuitable; irreversible lesion"
+      ],
+      [
+       "Cause-specific treatment",
+       "Identified treatable metabolic, medication-related or other underlying disorders"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication side effects, injection response and the burden of continuing therapy must be considered. The 2024 cerebral palsy guideline conditionally supports either intrathecal baclofen or DBS in selected severe medication-refractory dystonia, reflecting limited evidence rather than proven equivalence. [4]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation or assessment",
+      "Clinical purpose"
+     ],
+     "rows": [
+      [
+       "Movement disorders examination and video",
+       "Characterise distribution, triggers, severity and other movement disorders"
+      ],
+      [
+       "BFMDRS or TWSTRS scales",
+       "Document generalised or cervical dystonia severity and functional baseline"
+      ],
+      [
+       "Brain MRI",
+       "Identify structural abnormalities and plan electrode placement"
+      ],
+      [
+       "Genetic testing when indicated",
+       "Clarify cause, treatment options and prognosis"
+      ],
+      [
+       "Targeted metabolic investigations",
+       "Identify potentially treatable causes when suspected"
+      ],
+      [
+       "Neuropsychological and psychiatric review",
+       "Assess support needs, expectations and mental health"
+      ],
+      [
+       "Speech, swallowing and mobility evaluation",
+       "Define functional goals and perioperative needs"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Evaluate medical fitness, infection and bleeding risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Injection records and home videos can help establish a meaningful baseline. Genetic findings require specialist counselling. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is deep brain stimulation performed for dystonia?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and electrode implantation"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgical team uses brain imaging and stereotactic guidance to identify the selected target. Some patients have awake implantation with clinical testing; others undergo implantation under general anaesthesia. Severe involuntary movement, young age or difficulty remaining comfortable can influence this decision."
+    },
+    {
+     "t": "p",
+     "x": "Electrodes are placed in the planned brain region, generally on both sides for generalised dystonia. Imaging and, in selected centres, electrical recordings or testing help confirm their location. The surgeon connects the electrodes to insulated leads and an implanted pulse generator, usually in the chest. The system may be placed during a single admission or in stages."
+    },
+    {
+     "t": "h3",
+     "x": "Activation and programming"
+    },
+    {
+     "t": "p",
+     "x": "After initial wound recovery, the specialist activates the device and gradually adjusts stimulation. Unlike tremor treatment, where response may be readily visible, dystonia frequently changes slowly. Repeated visits allow the team to compare movement, pain and function while monitoring side effects. Medication changes should be supervised; the device is not a substitute for clinical follow-up."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of DBS targets and implanted systems",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "GPi stimulation",
+       "Most established target for isolated generalised, segmental and cervical dystonia"
+      ],
+      [
+       "STN stimulation",
+       "Alternative in selected patients; comparative evidence is less extensive"
+      ],
+      [
+       "Conventional ring electrodes",
+       "Deliver stimulation around an electrode contact"
+      ],
+      [
+       "Directional electrodes",
+       "May shape stimulation towards selected tissue and away from unwanted effects"
+      ],
+      [
+       "Rechargeable generator",
+       "May reduce replacement procedures but requires reliable charging and support"
+      ],
+      [
+       "Non-rechargeable generator",
+       "Does not require routine charging; replacement surgery is needed at depletion"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A comparative meta-analysis found no significant difference in measured motor or disability outcomes between GPi and STN at one, six or twelve months in included studies. Heterogeneity and limited comparative data prevent a conclusion that the targets are interchangeable for everyone. [5]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Directional electrodes, image-guided targeting and improved programming software may allow more individualised stimulation. Some systems can record local field potentials, which are electrical signals from brain networks. These signals are being studied as possible markers of dystonia severity and response."
+    },
+    {
+     "t": "p",
+     "x": "An August 2026 review describes network-based personalisation and neurophysiological approaches. A July 2026 systematic review examined local field potential recordings in dystonia. Sensing capability does not establish that adaptive stimulation is superior or routinely authorised for dystonia. [1,6]"
+    },
+    {
+     "t": "p",
+     "x": "The US FDA approved Medtronic PMA supplement P960009/S482 on 22 November 2025 for bilateral GPi stimulation in medication-refractory primary dystonia: adult generalised, head-and-neck segmental and cervical forms, and generalised dystonia in children aged 12 or older. This is distinct from the earlier humanitarian exemption, which had different age and target indications. [7,8] US approvals do not establish Indian authorisation; verify the precise model, indication and local availability."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex dystonia, paediatric cases and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children with progressive genetic dystonia may develop severe postures and contractures. Specialists balance the benefits of earlier symptom control against growth, anaesthetic considerations, device maintenance and decades of anticipated follow-up. Families need a plan for schooling, rehabilitation and transition to adult services."
+    },
+    {
+     "t": "p",
+     "x": "Acquired dystonia after brain injury may coexist with impaired voluntary motor control, spasticity or swallowing difficulties. Treatment goals may emphasise comfort and care rather than independent walking. Severe deformity can complicate positioning."
+    },
+    {
+     "t": "p",
+     "x": "When response declines after an initially effective implant, clinicians check disease evolution, stimulation settings, lead integrity, battery status and electrode location before recommending revision. Abrupt stimulation interruption can cause serious rebound dystonia. Revision may address hardware or infection but cannot guarantee restored benefit."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The best evidence supports bilateral GPi stimulation for selected isolated dystonia, but a change in a motor severity scale does not measure every aspect of recovery."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Main finding and interpretation"
+     ],
+     "rows": [
+      [
+       "Kupsch et al., 2006; 40 generalised or segmental dystonia patients",
+       "Sham-controlled trial demonstrated greater motor improvement with active stimulation at three months. [9]"
+      ],
+      [
+       "Volkmann et al., 2012; five-year extension",
+       "Mean BFMDRS motor improvement from baseline was 47.9% at six months and 57.8% at five years (32 assessed at five years). Longer-term assessments were open-label. [10]"
+      ],
+      [
+       "Volkmann et al., 2014; 62 refractory cervical dystonia patients",
+       "At three months, active stimulation reduced TWSTRS severity by 5.1 points versus 1.3 with sham; mean difference 3.8 points. [11]"
+      ],
+      [
+       "Indelicato et al., 2026; monogenic dystonia systematic review",
+       "Response differed by genetic cause, with favourable results reported in TOR1A and SGCE groups; heterogeneous and frequently low-quality evidence limits individual prediction. [3]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are group averages, not cure rates. Some people respond inadequately or develop stimulation-related effects. In acquired dystonia, the goals and expected magnitude of benefit may differ substantially from those of the isolated dystonia trials."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of DBS for dystonia",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, accurate targeting, medical optimisation and regular monitoring are important parts of DBS care. Temporary incision discomfort, swelling or fatigue may accompany recovery. Stimulation-related speech changes, altered walking, stiffness or involuntary movements can occur; the programming team may be able to modify settings to improve tolerability."
+    },
+    {
+     "t": "p",
+     "x": "Implantation carries risks including intracranial bleeding, stroke, seizure, infection, anaesthetic complications and neurological injury, which can sometimes cause lasting disability or death. Hardware can move, break or become exposed through the skin, requiring further intervention. Infection may necessitate removal of part or all of the system."
+    },
+    {
+     "t": "p",
+     "x": "Mood or behavioural changes warrant clinical assessment. Because dystonia can worsen significantly when stimulation suddenly stops, battery warnings and unexpected loss of benefit should be addressed promptly. Patients must inform healthcare providers about the device before imaging, procedures or exposure to medical equipment. [7,10,11]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Neurological observation, wound care, nutrition, safe mobility"
+      ],
+      [
+       "First weeks",
+       "Wound review, activation according to centre protocol and gradual activity"
+      ],
+      [
+       "Following months",
+       "Repeated programming, therapy and supervised medication review"
+      ],
+      [
+       "Long-term",
+       "Device checks, goal-based rehabilitation, battery planning and symptom monitoring"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery is not finished when the surgical wounds heal. Physiotherapy may focus on improved range of movement, safe transfers and prevention of further contractures. Occupational therapy can help patients use improved movement in dressing, feeding and work. Speech and swallowing therapy may be needed. Caregivers should recognise device alerts."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, severe headache, fever with wound redness or drainage, seizures, confusion, breathing difficulty or rapid worsening of dystonia require urgent local assessment. Do not independently change stimulation beyond the permitted patient controls. Driving, sports and air travel require individual advice."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for DBS surgery for dystonia?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Movement disorders and functional neurosurgery expertise"
+    },
+    {
+     "t": "p",
+     "x": "India has specialist programmes that combine movement disorders neurology, stereotactic neurosurgery and postoperative programming. For example, NIMHANS describes DBS treatment for generalised dystonia and subsequent programming services. [12] Patients can seek opinions specific to their dystonia syndrome."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated device and rehabilitation planning"
+    },
+    {
+     "t": "p",
+     "x": "Selected programmes can assess the suitability of GPi stimulation, review alternatives and arrange an appropriate implant system. Ask whether the team has experience with your particular age group and dystonia phenotype. A paediatric patient with severe abnormal posture has very different care needs from an adult with cervical dystonia. Access to anaesthesia, neuroimaging, rehabilitation and speech or swallowing assessment can help address these differences."
+    },
+    {
+     "t": "h3",
+     "x": "Practical considerations for families travelling from abroad"
+    },
+    {
+     "t": "p",
+     "x": "A personalised quotation may make it easier to compare the full treatment pathway with options available locally. Affordability should be considered alongside surgical quality, implant support and the cost of subsequent adjustments. A short admission is not necessarily economical if repeated international journeys are needed for programming or hardware care."
+    },
+    {
+     "t": "p",
+     "x": "Evaluate written plans for early reviews and later support in your home country. Ask about interpreter services, accessible accommodation and attendant facilities if mobility is limited. Verify the hospital's current accreditation, equipment, emergency support and appointment availability before booking. India can be a treatment option for a stable patient when continuity of care is feasible; a dystonic crisis must be managed urgently wherever the patient is located."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of DBS for dystonia in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A personalised estimate depends on the planned target, number of electrodes, generator model, surgical complexity and need for staged implantation. Rechargeable systems may have different initial and long-term expenses from non-rechargeable systems. Genetic or metabolic work-up, intensive care, rehabilitation and additional procedures can influence the final bill."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ask the hospital to specify",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Preoperative assessment",
+       "Consultations, imaging, blood tests and specialised investigations"
+      ],
+      [
+       "Operation and hardware",
+       "Surgeon, anaesthesia, theatre, electrodes, extensions and exact generator"
+      ],
+      [
+       "Admission",
+       "Room category, monitoring, medicines and expected stay"
+      ],
+      [
+       "Follow-up",
+       "Activation, number of programming sessions, rehabilitation and device training"
+      ],
+      [
+       "Additional expenses",
+       "Complications, revisions, battery replacement, travel and accommodation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate identifying exclusions, possible additional charges and device warranty conditions. Investigations may change the quotation. Consider lifetime device care, not only the implantation cost."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Prioritise experience in dystonia rather than overall DBS procedure volume. Ask about the team’s experience with your subtype, target selection, children if relevant, lead placement confirmation, programming and management of complications. Check imaging, anaesthesia, monitoring, infection prevention and emergency facilities."
+    },
+    {
+     "t": "p",
+     "x": "Request a plan for measuring your specific outcomes, such as painful spasms, sitting tolerance or ability to use your hands. Confirm who will programme the device, what happens if symptoms worsen and how clinicians communicate with your home-country team. Verify the implant's model and local service support before consenting. Seek a second opinion when goals, risks or alternatives remain unclear."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your dystonia DBS treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share diagnosis, treatment records, videos, imaging and genetic results if available"
+      ],
+      [
+       "Specialist evaluation",
+       "Review suitability, alternative treatment, goals and implant options"
+      ],
+      [
+       "Arrival and admission",
+       "Confirm medication plan, fitness for surgery, caregiver and accessibility needs"
+      ],
+      [
+       "After implantation",
+       "Wound monitoring, activation and initial adjustment as appropriate"
+      ],
+      [
+       "Before departure",
+       "Obtain implant card, settings, medication list, emergency advice and travel clearance"
+      ],
+      [
+       "At home",
+       "Arrange compatible programming, rehabilitation and battery monitoring"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring prescribed medication and a written schedule. Do not change medicines without clinical advice. Keep travel plans flexible."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning dystonia DBS with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing severe dystonia and considering deep brain stimulation overseas brings real emotional and practical strain, and you should not have to plan surgery alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we organise your clinical records, brain images, medication and injection history, genetic findings and movement videos for specialist review. We help clarify whether DBS or alternative treatments fit best, explain the proposed target and realistic goals for your dystonia syndrome, and obtain personalised estimates covering implant configuration, admission and early programming, including wheelchair access, child support and nearby home programming checks."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patients and attendants, airport transfers, accessible accommodation, appointments, admission and discharge. Language interpretation and rehabilitation consultations are coordinated as needed, with a dedicated contact keeping communication smooth with your treating team so your family can concentrate on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange your pre-departure consultation, implant identification records and fitness-to-travel assessment, and remain connected to link your Indian and local specialists for continuing device care. All clinical decisions and travel clearance rest with qualified doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is DBS a cure for dystonia?"
+    },
+    {
+     "t": "p",
+     "x": "No. Stimulation can reduce symptoms but does not remove the underlying genetic, acquired or other cause. Ongoing treatment and monitoring are required."
+    },
+    {
+     "t": "h3",
+     "x": "2. Which type of dystonia responds best?"
+    },
+    {
+     "t": "p",
+     "x": "Selected isolated generalised and segmental dystonias have strong supporting evidence. The cause, fixed deformities and accompanying neurological features influence response."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can cervical dystonia be treated with DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected disabling cases refractory to appropriate medication and botulinum toxin treatment. Specialist assessment is necessary."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can children receive DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children may benefit. Paediatric neurology and neurosurgery teams assess age, cause, severity, growth and applicable device indications."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does DBS help dystonia in cerebral palsy?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients may gain comfort or improved movement, but response varies. Intrathecal baclofen and other options should also be considered."
+    },
+    {
+     "t": "h3",
+     "x": "6. How quickly does DBS work?"
+    },
+    {
+     "t": "p",
+     "x": "Some symptoms change early, while sustained postures may improve gradually over months. Programming and rehabilitation are important."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can medicines or botulinum toxin be stopped?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Some treatments remain helpful. Changes should be guided by the treating specialist."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will fixed contractures disappear?"
+    },
+    {
+     "t": "p",
+     "x": "DBS may reduce active contractions but cannot reliably reverse established structural shortening or joint deformity. Additional therapy may be needed."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is MRI possible after implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Only when the entire implanted system and scan conditions meet its MRI safety requirements. Always disclose the implant to the imaging team."
+    },
+    {
+     "t": "h3",
+     "x": "10. What happens if the battery runs out?"
+    },
+    {
+     "t": "p",
+     "x": "Symptoms may recur or worsen severely. Contact the specialist promptly and arrange planned replacement or charging as applicable."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long should I stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow several weeks as a preliminary plan. Evaluation, wound healing and programming needs determine the actual duration."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can programming continue at home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if a trained specialist has compatible equipment and accepts the follow-up plan. Confirm arrangements before travelling."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for dystonia DBS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your clinical history, movement videos, previous treatments and available imaging through dheerajbojwani.com. We facilitate an individual specialist opinion and written treatment estimate. Final recommendations depend on clinical assessment and follow-up feasibility."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Deep Brain Stimulation for Dystonia in India",
+  "H1": "Deep Brain Stimulation for Dystonia in India for International Patients",
+  "URL slug": "/neurosurgery/deep-brain-stimulation-dystonia-india/",
+  "Primary keyword": "deep brain stimulation for dystonia in India",
+  "Secondary keywords": "dystonia DBS surgery cost in India; GPi stimulation; cervical dystonia DBS; paediatric dystonia DBS",
+  "Search intent": "Clinical education, specialist assessment and personalised treatment estimate",
+  "Meta description": "Explore DBS for dystonia in India, including patient selection, GPi and STN targets, outcomes, risks, recovery, programming and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Deep brain stimulation for the treatment of patients with dystonia: advances towards network-based personalised care. Lancet Neurology, August 2026.",
+   "url": "https://doi.org/10.1016/S1474-4422(26)00192-4"
+  },
+  {
+   "n": 2,
+   "text": "Deep Brain Stimulation for Dystonia in the Netherlands: A Delphi Study to Develop National Consensus. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41019768/"
+  },
+  {
+   "n": 3,
+   "text": "Indelicato et al. Efficacy of Deep Brain Stimulation for the Treatment of Monogenic Dystonia Symptoms: A Systematic Review. Eur J Neurol, January 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41543040/"
+  },
+  {
+   "n": 4,
+   "text": "Fehlings et al. Pharmacological and neurosurgical management of cerebral palsy and dystonia: Clinical practice guideline update. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38640091/"
+  },
+  {
+   "n": 5,
+   "text": "Subthalamic nucleus versus globus pallidus internus deep brain stimulation in the treatment of dystonia: A systematic review and meta-analysis of safety and efficacy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39647323/"
+  },
+  {
+   "n": 6,
+   "text": "Acute and Chronic Local Field Potential Recordings in Dystonia—A Systematic Review. July 2026.",
+   "url": "https://doi.org/10.1002/mdc3.70744"
+  },
+  {
+   "n": 7,
+   "text": "US FDA. Medtronic DBS Therapy for Dystonia, PMA P960009/S482, November 22, 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S482"
+  },
+  {
+   "n": 8,
+   "text": "US FDA. Activa DBS for dystonia, Humanitarian Device Exemption H020007.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=H020007"
+  },
+  {
+   "n": 9,
+   "text": "Kupsch et al. Pallidal deep-brain stimulation in primary generalized or segmental dystonia. NEJM, 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17093249/"
+  },
+  {
+   "n": 10,
+   "text": "Volkmann et al. Pallidal DBS in primary generalised or segmental dystonia: five-year follow-up of a randomised trial. Lancet Neurol, 2012.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23123071/"
+  },
+  {
+   "n": 11,
+   "text": "Volkmann et al. Pallidal neurostimulation in medication-refractory cervical dystonia: randomised sham-controlled trial. Lancet Neurol, 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25127231/"
+  },
+  {
+   "n": 12,
+   "text": "NIMHANS. Deep brain stimulation clinical service.",
+   "url": "https://pdmd.nimhans.ac.in/clinical-services/deep-brain-stimulation/"
+  }
+ ]
+}

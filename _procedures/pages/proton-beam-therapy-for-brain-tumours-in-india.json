@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Proton Beam Therapy for Brain Tumours",
+ "fact_pills": [
+  "Particle radiation",
+  "Spare healthy brain",
+  "Selected brain tumours",
+  "Usually none",
+  "Daily over weeks",
+  "Beam time is brief",
+  "Usually outpatient",
+  "Allow the full course",
+  "Tiredness for weeks",
+  "Proton therapy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a proton beam reaching a brain tumour"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of proton beams filling a brain tumour",
+   "caption": "Treatment view: the proton beam stops inside the tumour area."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour",
+   "caption": "Before treatment: the tumour lies close to healthy brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a smaller tumour",
+   "caption": "After treatment: the aim is to control the tumour growth."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan over the tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of proton beams reaching the tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting after a session"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Fitted mask made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Dose planned on scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Proton beam delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Regular checks during the course."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Deep Brain Stimulation for Treatment-Resistant OCD",
+ "fact_pills": [
+  "Severe resistant OCD",
+  "Fewer symptoms",
+  "Electrodes + generator",
+  "Internal capsule",
+  "General or local",
+  "Several hours",
+  "Often several days",
+  "Weeks or months",
+  "Individually planned",
+  "OCD + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of two brain electrodes joined by a wire to a generator in the chest"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode in the ventral capsule and ventral striatum area",
+   "caption": "Surgical view: the electrode tip rests in the selected brain circuit."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with an overactive circuit",
+   "caption": "Before surgery: an overactive brain circuit is linked with OCD."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with an electrode on each side",
+   "caption": "After surgery: electrodes on both sides stimulate the circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame beside a screen with brain images"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode placed in the selected brain region"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator placed under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned on brain images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Electrode placed at the target."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Chiari Decompression Surgery",
+ "fact_pills": [
+  "Symptomatic Chiari I",
+  "Back of the skull",
+  "Relieve crowding",
+  "With or without patch",
+  "General",
+  "Often several hours",
+  "Often several days",
+  "Usually several weeks",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the back of the head and neck during Chiari surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a patch that enlarges the covering at the back of the skull",
+   "caption": "Surgical view: a patch gives the brain covering more space."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with low cerebellar tonsils and blocked fluid flow",
+   "caption": "Before surgery: low tonsils crowd the opening and block fluid."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with more space and open fluid flow",
+   "caption": "After surgery: there is more space and fluid flows again."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the back of the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of bone being removed at the back of the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of a patch being stitched to the brain covering"
+  },
+  "step-4": {
+   "alt": "Illustration of the finished patch"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Position and cut planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone removed to make space."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Patch stitched when planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering made larger."
+  }
+ ]
+}

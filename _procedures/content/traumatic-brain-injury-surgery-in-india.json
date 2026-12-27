@@ -1,0 +1,826 @@
+{
+ "source": "Neuro_139_Traumatic_Brain_Injury_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 139",
+ "title": "Traumatic Brain Injury Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of traumatic brain injury surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Following a collision, fall or other impact, bleeding and swelling inside the skull may threaten consciousness, movement, speech and survival. Some patients initially appear alert but deteriorate as pressure builds; others arrive unconscious with injuries involving several organs."
+    },
+    {
+     "t": "p",
+     "x": "Traumatic brain injury (TBI) surgery encompasses interventions to remove a clot, relieve dangerous pressure, control bleeding or repair an open skull injury. Later procedures can reconstruct the skull or address hydrocephalus. Surgery cannot reverse every type of brain cell damage."
+    },
+    {
+     "t": "h3",
+     "x": "Emergency priority"
+    },
+    {
+     "t": "p",
+     "x": "Suspected serious or worsening head injury requires immediate local emergency care. Do not wait for an overseas opinion, visa or flight. We assist with planned second opinions, reconstruction and rehabilitation after the treating team confirms transfer is medically appropriate."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "TBI surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main indications",
+       "Selected traumatic intracranial bleeding, dangerous swelling, open or depressed fractures"
+      ],
+      [
+       "Approach",
+       "Craniotomy, decompressive craniectomy, selected drainage or skull repair"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia for major cranial operations"
+      ],
+      [
+       "Operating time",
+       "Often several hours; emergency complexity and associated injuries determine duration"
+      ],
+      [
+       "Hospitalisation",
+       "Days to weeks or longer; severe cases may require prolonged intensive care"
+      ],
+      [
+       "Intensive care",
+       "Ventilation, neurological observations and pressure monitoring as indicated"
+      ],
+      [
+       "Functional recovery",
+       "Weeks to months; improvement can continue beyond one year"
+      ],
+      [
+       "International stay",
+       "Individually assessed after stabilisation; no fixed flight or discharge timeline"
+      ],
+      [
+       "Treating team",
+       "Neurotrauma neurosurgeon, trauma specialists, neurocritical care and rehabilitation team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are individual; emergency surgery is determined by clinical need, not travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain injury and intracranial pressure",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The skull has limited space for additional blood or swollen tissue. Rising intracranial pressure (ICP) can compromise blood flow and displace the brain, threatening vital brainstem functions."
+    },
+    {
+     "t": "p",
+     "x": "Primary injury occurs at impact: bruising, damaged vessels and disruption of nerve fibres. Secondary injury develops through swelling, oxygen deprivation, low blood pressure, seizures or other disturbances. Treatment aims to limit additional harm."
+    },
+    {
+     "t": "p",
+     "x": "An epidural haematoma lies between the skull and the outer brain covering; a subdural haematoma lies beneath that covering. Contusions and intraparenchymal haematomas involve brain tissue. Diffuse axonal injury affects nerve connections and may cause prolonged impaired consciousness without a removable clot. An operation for focal compression cannot reverse isolated diffuse tissue damage. [1–3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with traumatic brain injury surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Injury or complication",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Acute epidural haematoma",
+       "Remove a significant compressive clot and control bleeding"
+      ],
+      [
+       "Acute subdural haematoma",
+       "Relieve brain compression and assess whether swelling requires decompression"
+      ],
+      [
+       "Traumatic brain contusion or intracerebral haematoma",
+       "Evacuate selected lesions causing mass effect or neurological decline"
+      ],
+      [
+       "Refractory intracranial hypertension",
+       "Provide additional space for swollen brain when indicated"
+      ],
+      [
+       "Open or depressed skull fracture",
+       "Treat selected contaminated wounds, displaced bone or underlying injury"
+      ],
+      [
+       "Post-traumatic hydrocephalus",
+       "Restore cerebrospinal fluid drainage in selected cases"
+      ],
+      [
+       "Skull defect after craniectomy",
+       "Reconstruct cranial protection after appropriate recovery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Small stable lesions may be observed instead of operated upon. Chronic subdural haematoma, delayed hydrocephalus and cranioplasty each require their own assessment; they are not automatically part of the acute operation. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for TBI surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A neurosurgeon considers neurological findings, CT changes and physiological stability. A large clot causing brain displacement, declining consciousness, unequal pupils or weakness may justify urgent evacuation. Persistent pressure elevation despite intensive care may warrant decompression. Surgical guidelines describe lesion-specific criteria that require clinical interpretation. [1,3,4]"
+    },
+    {
+     "t": "p",
+     "x": "Age, anticoagulant use, frailty, other injuries and the patient's treatment preferences influence decisions. Low consciousness scores alone do not establish futility: sedation, intoxication, shock and seizures can confound examination. A scan abnormality alone does not establish benefit. Catastrophic injuries may warrant sensitive discussions about goals of care."
+    },
+    {
+     "t": "p",
+     "x": "Children require age-specific expertise; adult evidence cannot simply be extrapolated. New weakness, repeated vomiting, seizures, worsening drowsiness or severe headache after injury warrant urgent local assessment. [5,6]"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Non-operative treatment can be active, intensive and lifesaving. It may include protection of breathing and circulation, reversal of selected anticoagulants, frequent neurological checks and measures to manage swelling. A stable patient with a small lesion may need serial scans and observation rather than immediate surgery."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Observation and repeat CT",
+       "Selected stable injuries; deterioration may require urgent surgery"
+      ],
+      [
+       "Neurocritical care",
+       "Maintain oxygenation, circulation and appropriate brain perfusion"
+      ],
+      [
+       "Hyperosmolar treatment",
+       "Specialist-directed management of elevated pressure; does not remove a clot"
+      ],
+      [
+       "Sedation and ventilation",
+       "Support critically ill patients and control physiological stress"
+      ],
+      [
+       "CSF drainage",
+       "Can reduce pressure in selected monitored patients; not a substitute for clot evacuation"
+      ],
+      [
+       "Rehabilitation without surgery",
+       "For injuries without a surgically correctable lesion or after acute stabilisation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Corticosteroids are not routine therapy for severe TBI and high-dose methylprednisolone is contraindicated in this setting. Decisions about seizure prevention, repeat imaging and pressure management are made by clinicians, not by families attempting home treatment. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Time-sensitive assessment takes precedence over comprehensive elective testing. Clinicians first address airway, breathing and circulation while protecting the cervical spine when injury is suspected."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Glasgow Coma Scale (GCS), pupils and examination",
+       "Establish and follow neurological status; interpret sedation and other confounders"
+      ],
+      [
+       "Non-contrast head CT",
+       "Identifies acute bleeding, fractures, swelling and displacement"
+      ],
+      [
+       "Repeat CT",
+       "Evaluates enlargement of a lesion or new deterioration when indicated"
+      ],
+      [
+       "Cervical spine and trauma imaging",
+       "Identifies associated injuries that affect positioning and treatment"
+      ],
+      [
+       "CT angiography",
+       "Selected suspected traumatic vascular injuries"
+      ],
+      [
+       "MRI",
+       "Later characterisation of diffuse axonal injury or unexplained deficits when safe"
+      ],
+      [
+       "Blood tests and clotting studies",
+       "Detect anaemia, clotting abnormalities and metabolic disturbance"
+      ],
+      [
+       "ICP monitoring and EEG",
+       "Selected severe injury monitoring; EEG identifies suspected non-convulsive seizures"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For later opinions, original DICOM scans before and after surgery help distinguish residual injury from new complications. [2,3,5]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is traumatic brain injury surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Emergency preparation"
+    },
+    {
+     "t": "p",
+     "x": "Trauma and anaesthesia teams assess vital functions, associated injuries and bleeding risk. Where feasible, the surgeon discusses the proposed intervention with the patient or authorised decision-maker; local consent procedures govern emergencies."
+    },
+    {
+     "t": "h3",
+     "x": "Access and treatment"
+    },
+    {
+     "t": "p",
+     "x": "Craniotomy allows removal of compressive blood and control of bleeding. The brain covering may require repair. If swelling prevents safe bone replacement, the surgeon may leave it out temporarily as a decompressive craniectomy."
+    },
+    {
+     "t": "h3",
+     "x": "Pressure management"
+    },
+    {
+     "t": "p",
+     "x": "An intracranial pressure monitor or ventricular drainage catheter may be used where indicated. Selected open fractures require wound and underlying injury management."
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative observation"
+    },
+    {
+     "t": "p",
+     "x": "Severe injuries may require ventilation and sedation in intensive care. Examinations and imaging guide management of swelling, seizures and other complications. Later skull reconstruction may be needed. [1–4]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of TBI surgery and reconstruction techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Main distinction"
+     ],
+     "rows": [
+      [
+       "Craniotomy",
+       "Skull bone is replaced after addressing the lesion if safe"
+      ],
+      [
+       "Primary decompressive craniectomy",
+       "Bone is left out during initial clot evacuation because of swelling or related concern"
+      ],
+      [
+       "Secondary decompressive craniectomy",
+       "Considered when pressure remains uncontrolled despite medical therapy"
+      ],
+      [
+       "External ventricular drainage (EVD)",
+       "Temporary drainage of cerebrospinal fluid with monitoring as appropriate"
+      ],
+      [
+       "Selected burr-hole drainage",
+       "Appropriate for certain collections, particularly chronic subdural haematoma; not equivalent to major acute clot evacuation"
+      ],
+      [
+       "Cranioplasty",
+       "Later reconstruction with suitable stored bone or an appropriate implant"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The approach depends on the injury pattern. A smaller incision is not necessarily safer when extensive swelling or bleeding requires broader access. Cranioplasty materials are selected according to infection history, defect characteristics, age and availability; not all patients are suitable for every material."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern neurotrauma care combines rapid CT, pressure monitoring when justified and repeated clinical evaluation. Selected centres use continuous EEG, brain tissue oxygen monitoring or other multimodal techniques. Additional monitoring does not guarantee improved outcomes."
+    },
+    {
+     "t": "p",
+     "x": "Advanced MRI can characterise diffuse axonal injury once the patient is stable. Custom cranial implants may support later reconstruction; suitability and local regulatory status require confirmation. Blood biomarkers used in some jurisdictions to assess suspected mild TBI do not replace emergency CT or clinical judgement in serious injuries. [2,5]"
+    },
+    {
+     "t": "p",
+     "x": "Research continues into personalised monitoring and neuroprotection. Experimental regenerative interventions are not established methods of reversing severe TBI. Ask whether proposed treatment is routine care, a regulated trial or an unproven commercial service."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex injuries, staged operations and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bilateral haematomas, multiple contusions, diffuse swelling and associated spinal or organ injuries require coordinated trauma and critical care. Treatment of other injuries can affect brain perfusion, clotting and operative safety."
+    },
+    {
+     "t": "p",
+     "x": "Further surgery may be needed for recurrent bleeding, infection, cerebrospinal fluid leakage, hydrocephalus or poor wound healing. Later skull reconstruction depends on resolution of swelling, wound condition and clinical stability; shunt placement and reconstruction may be staged."
+    },
+    {
+     "t": "p",
+     "x": "For a second opinion, provide operative notes, implant details, serial scans and rehabilitation records. Ask whether the proposed intervention addresses a structural complication, reduces future risk or facilitates ongoing rehabilitation."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no single meaningful success rate for TBI surgery. Survival, ability to communicate, independent daily activity and quality of life are different outcomes. A technically successful evacuation may not restore cognition or movement when the brain itself has sustained severe injury."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "RESCUE-ASDH (2023); 450 randomised patients requiring acute subdural evacuation",
+       "At 12 months, functional outcome distributions did not differ significantly between craniotomy and craniectomy. Mortality was 30.2% and 32.2%, respectively. [7]"
+      ],
+      [
+       "RESCUEicp (2016; 2022 follow-up); 408 randomised patients with refractory traumatic pressure elevation",
+       "Decompression reduced mortality at six months; survival advantage persisted at 24 months, with more survivors in several disability categories. [8,9]"
+      ],
+      [
+       "DECRA (12-month analysis, 2020); 155 patients with severe diffuse injury",
+       "Early decompression did not improve overall functional outcome; findings concern a different clinical setting from later rescue surgery. [10]"
+      ],
+      [
+       "TRACK-TBI (2021); prospective US cohort",
+       "Functional recovery continued during the first year after moderate or severe injury, supporting longitudinal assessment rather than relying on early disability alone. [11]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The randomised studies address selected patients, different indications and specific treatment protocols. They cannot predict the outcome of a particular person or support a universal preference for craniectomy. Families should discuss expected ranges of recovery, uncertainty and the patient's values with the treating team."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of traumatic brain injury surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, timely intervention and close neurocritical care are central to safe management. After surgery, temporary swelling around the wound, fatigue and changes in alertness can occur. Sedation and ventilation may be necessary while the team monitors the brain and other organs. These effects must be distinguished from deterioration caused by the injury itself."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include recurrent bleeding, infection, seizures, cerebrospinal fluid leakage, hydrocephalus and problems related to anaesthesia or prolonged immobility. Additional operations may become necessary. New or persistent difficulties with speech, movement, memory, behaviour or consciousness can reflect either the original injury or subsequent complications. Severe disability and death remain possible despite appropriate care. Decompression can improve survival without guaranteeing independent function."
+    },
+    {
+     "t": "p",
+     "x": "After craniectomy the unprotected skull region requires a specific safety plan, including positioning and protective equipment if prescribed. Changes in neurological status should be assessed urgently rather than attributed to normal recovery. [2–4,7–10]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "What care may involve"
+     ],
+     "rows": [
+      [
+       "Acute intensive care",
+       "Control swelling, support respiration and circulation, monitor neurological changes"
+      ],
+      [
+       "Early ward recovery",
+       "Swallowing assessment, nutrition, assisted mobility and prevention of complications"
+      ],
+      [
+       "Subacute rehabilitation",
+       "Physiotherapy, occupational therapy, speech and language therapy, cognitive rehabilitation"
+      ],
+      [
+       "Longer-term follow-up",
+       "Review seizures, mood, memory, fatigue, mobility and participation in daily activities"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery can fluctuate and may extend over months or years. Some individuals need ongoing assistance for feeding, mobility or personal care. Rehabilitation goals may include communicating basic needs, safe transfers, improving attention or progressing towards independent living. Caregivers benefit from training and support, particularly when behaviour or personality changes affect family life."
+    },
+    {
+     "t": "p",
+     "x": "Driving, sports, work and school require individual clearance; after craniectomy additional restrictions apply until the skull is reconstructed and the team considers activity safe. Do not change antiseizure medication or other prescriptions independently."
+    },
+    {
+     "t": "h3",
+     "x": "Urgent warning signs"
+    },
+    {
+     "t": "p",
+     "x": "New drowsiness, severe or worsening headache, repeated vomiting, seizures, new limb weakness, wound discharge with fever, or sudden breathing difficulty require immediate local medical assessment. Do not wait for a remote appointment. [5,6,11]"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for traumatic brain injury surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "A planned referral, not an emergency travel destination"
+    },
+    {
+     "t": "p",
+     "x": "The principal advantage of considering India arises after initial lifesaving treatment, when a stable patient may benefit from a fresh multidisciplinary assessment. For example, a family may need advice on a persistent skull defect, suspected post-traumatic hydrocephalus or a complex rehabilitation programme. Whether another operation is useful must be determined before a journey is arranged."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated specialist services"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary hospitals in India can bring together neurosurgical, critical care, radiology, rehabilitation and reconstructive expertise. The relevant capability is not simply the availability of a modern operating theatre: access to round-the-clock imaging, escalation of intensive care and a multidisciplinary rehabilitation pathway can influence how well complications are recognised and managed. For children, families should check whether paediatric neurocritical care and age-appropriate rehabilitation are available."
+    },
+    {
+     "t": "h3",
+     "x": "Practical treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "A stable patient requiring elective reconstruction or extended rehabilitation may find that an individually quoted programme in India is financially feasible. Compare equivalent services, including nursing, therapy frequency, repeat scans, equipment and possible additional operations. Confirm the facility's current accreditation, emergency response arrangements and experience in similar injuries directly rather than relying on promotional claims."
+    },
+    {
+     "t": "p",
+     "x": "The appropriate destination is the centre that can meet the patient's needs at the right time. In some cases, continuing treatment close to home offers better continuity and family support. We encourage a clinical review of transfer risks, expected benefit and the availability of local alternatives before overseas care is considered."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of traumatic brain injury surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A TBI treatment estimate cannot reliably be based on the operation name alone. An uncomplicated planned cranioplasty differs substantially from a severe injury requiring ventilation, repeated imaging and prolonged neurocritical care. Obtain a written, individualised estimate after the clinical team reviews the records."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Questions to clarify"
+     ],
+     "rows": [
+      [
+       "Operation and anaesthesia",
+       "What procedure, surgical fees and theatre services are included?"
+      ],
+      [
+       "ICU and ward care",
+       "Which bed days, monitoring, ventilation and nursing services are covered?"
+      ],
+      [
+       "Imaging and investigations",
+       "Are repeat CT, laboratory tests and specialist reviews included?"
+      ],
+      [
+       "Materials and reconstruction",
+       "Are drains, monitoring equipment and cranial implants included?"
+      ],
+      [
+       "Rehabilitation",
+       "Which therapy sessions, assistive devices and caregiver training are covered?"
+      ],
+      [
+       "Additional care",
+       "How are complications, longer admission, further surgery and medicines billed?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Families should also plan for accommodation, transport, medical escort if required and potential changes to the length of stay. Insurance authorisation and coverage for pre-existing injuries should be checked in advance. A quotation is not a guarantee of the final bill; the medical team may need to adapt treatment as recovery evolves."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek documented neurotrauma expertise relevant to the planned intervention. Skull reconstruction and acute bleeding management may require different capabilities; rehabilitation continuity is equally important for severe disability."
+    },
+    {
+     "t": "p",
+     "x": "Confirm neurocritical care staffing, emergency theatre access, blood bank support, CT availability, infection prevention and rehabilitation services. For patients with tracheostomy or feeding tubes, clarify respiratory support, swallowing management and nursing capacity. Ask who manages complications and communicates with your home-country clinicians. Verify credentials and accreditation independently."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your TBI treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Obtain stabilisation and written transfer-fitness assessment. Share scans, injury history, medications, operative reports, recent tests, rehabilitation assessments and device details. The receiving team must accept the patient; clinicians coordinate specialist transport when needed."
+    },
+    {
+     "t": "h3",
+     "x": "During admission"
+    },
+    {
+     "t": "p",
+     "x": "Expect reassessment and possible changes after imaging or specialist review. Agree on realistic rehabilitation milestones and caregiver training."
+    },
+    {
+     "t": "h3",
+     "x": "Before returning"
+    },
+    {
+     "t": "p",
+     "x": "Request discharge and operative summaries, imaging, implant documentation, medication instructions and follow-up arrangements. Arrange local supervision and clarify wound care and seizure precautions. Commercial flying requires treating-team clearance, including assessment of residual intracranial air, oxygen needs and mobility."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning traumatic brain injury care in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Managing the aftermath of a serious brain injury brings deep uncertainty beyond any operation, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share available scans, surgical history and rehabilitation progress for specialist reviews and second opinions clearly explaining the purpose of proposed treatment, alternative management, staged reconstruction or continued rehabilitation closer to home. Rather than comparing isolated surgical quotes, we help compare suitable centres and obtain personalised written estimates detailing intensive care contingencies, implant requirements and rehabilitation needs across the complete care pathway so you can plan confidently."
+    },
+    {
+     "t": "p",
+     "x": "Once clinicians confirm travel is appropriate, we assist with medical visa documentation for patient and attendants, airport transfers, accessible accommodation, appointments, interpretation where required, and admission, discharge and rehabilitation coordination through a dedicated contact so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange the final specialist review, gather medical documentation and clarify your home-country follow-up plan; doctors determine travel fitness, and specialist medical transport must use appropriate providers if necessary. Once home, we keep you connected with specialists, while emergency care remains with qualified local providers and no specific neurological outcome is promised. Have scans or questions ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about TBI surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does every traumatic brain injury require surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Many injuries are treated without an operation. Surgery is considered when a structural lesion or uncontrolled pressure creates a threat that an operation can address."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can I travel to India immediately after a serious accident?"
+    },
+    {
+     "t": "p",
+     "x": "Do not delay emergency treatment or arrange ordinary travel during an unstable injury. Any later transfer requires the agreement of the sending and receiving clinical teams and appropriate transport."
+    },
+    {
+     "t": "h3",
+     "x": "3. What is the difference between craniotomy and craniectomy?"
+    },
+    {
+     "t": "p",
+     "x": "In craniotomy, the skull segment is returned when safe. In decompressive craniectomy, it remains out temporarily to allow room for swelling, with reconstruction considered later."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will removing a clot restore consciousness?"
+    },
+    {
+     "t": "p",
+     "x": "It may relieve compression, but consciousness also depends on the extent of brain injury, medication effects, seizures and other medical factors. Recovery cannot be guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can diffuse axonal injury be repaired surgically?"
+    },
+    {
+     "t": "p",
+     "x": "There is no established operation that directly repairs widespread damaged nerve fibres. Surgery may address associated bleeding or pressure; rehabilitation and supportive care remain important."
+    },
+    {
+     "t": "h3",
+     "x": "6. How long will intensive care be needed?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on consciousness, breathing, pressure control and associated trauma. The team reviews these requirements repeatedly; a fixed number of days cannot be promised."
+    },
+    {
+     "t": "h3",
+     "x": "7. When is skull reconstruction performed?"
+    },
+    {
+     "t": "p",
+     "x": "Timing depends on swelling, infection risk, wound healing, cerebrospinal fluid circulation and medical stability. The surgeon explains the appropriate interval and implant options."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can surgery prevent all future seizures?"
+    },
+    {
+     "t": "p",
+     "x": "No. Seizures may occur after brain injury despite treatment. Medication decisions depend on individual risk and clinical findings, with neurological follow-up when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "9. What rehabilitation might be needed?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients need mobility and balance training; others require speech, swallowing, cognitive or behavioural therapy. A multidisciplinary assessment identifies priorities and caregiver needs."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is a child treated in the same way as an adult?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Children require age-specific monitoring, surgical judgement and developmental follow-up. Seek a team experienced in paediatric neurotrauma."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can a second opinion help months after injury?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, particularly for a skull defect, suspected hydrocephalus or a new structural problem. It may also clarify when rehabilitation rather than additional surgery is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can a patient return to work or school?"
+    },
+    {
+     "t": "p",
+     "x": "Some can, with adaptations or a gradual return. Others need longer support. Cognitive fatigue, seizures, mobility and safety requirements should guide an individual return plan."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for TBI care in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For a medically stable patient, share the injury timeline, scans, operative summaries, neurological findings, medicines and rehabilitation needs through dheerajbojwani.com. We facilitate specialist assessment and an individual estimate; qualified clinicians determine treatment and travel fitness."
+    },
+    {
+     "t": "p",
+     "x": "This educational guide does not replace medical assessment. Acute deterioration requires immediate local emergency care. Qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Traumatic Brain Injury Surgery in India: TBI Care Guide",
+  "H1": "Traumatic Brain Injury Surgery in India for International Patients",
+  "URL slug": "/traumatic-brain-injury-surgery-in-india/",
+  "Primary keyword": "traumatic brain injury surgery in India",
+  "Secondary keywords": "TBI surgery in India; neurotrauma surgery; brain injury rehabilitation in India; traumatic brain injury surgery cost in India",
+  "Search intent": "Educational and planned specialist referral after stabilisation",
+  "Meta description": "Learn about traumatic brain injury surgery, neurocritical care, rehabilitation, risks and planned specialist referrals in India after medical stabilisation.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure (umbrella page with specific procedures), BreadcrumbList; avoid unverified ratings or outcome claims."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Brain Trauma Foundation. Guidelines for the Surgical Management of TBI.",
+   "url": "https://braintrauma.org/coma/guidelines/surgical"
+  },
+  {
+   "n": 2,
+   "text": "American College of Surgeons. Revised Best Practices Guidelines in Management of Traumatic Brain Injury (2024).",
+   "url": "https://www.facs.org/media-center/press-releases/2024/american-college-of-surgeons-releases-revised-best-practices-guidelines-in-management-of-traumatic-brain-injury/"
+  },
+  {
+   "n": 3,
+   "text": "Brain Trauma Foundation. Guidelines for the Management of Severe TBI, 4th edition.",
+   "url": "https://braintrauma.org/coma/guidelines/severe-tbi"
+  },
+  {
+   "n": 4,
+   "text": "Hawryluk GWJ et al. 2020 update of decompressive craniectomy recommendations. Neurosurgery (2020).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426189/"
+  },
+  {
+   "n": 5,
+   "text": "NICE. Head injury: assessment and early management, NG232 (2023).",
+   "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+  },
+  {
+   "n": 6,
+   "text": "CDC. Symptoms of Mild TBI and Concussion.",
+   "url": "https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html"
+  },
+  {
+   "n": 7,
+   "text": "Hutchinson PJ et al. Decompressive Craniectomy versus Craniotomy for Acute Subdural Hematoma. NEJM (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37092792/"
+  },
+  {
+   "n": 8,
+   "text": "Hutchinson PJ et al. Trial of Decompressive Craniectomy for Traumatic Intracranial Hypertension. NEJM (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27602507/"
+  },
+  {
+   "n": 9,
+   "text": "Kolias AG et al. RESCUEicp 24-month outcomes. JAMA Neurology (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35666526/"
+  },
+  {
+   "n": 10,
+   "text": "Cooper DJ et al. Patient Outcomes at Twelve Months after Early Decompressive Craniectomy: DECRA. Journal of Neurotrauma (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32027212/"
+  },
+  {
+   "n": 11,
+   "text": "McCrea MA et al. Functional Outcomes Over the First Year After Moderate to Severe Traumatic Brain Injury: TRACK-TBI. JAMA Neurology (2021).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34228047/"
+  }
+ ]
+}

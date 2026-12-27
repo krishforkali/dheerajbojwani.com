@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "MRI-Guided Focused Ultrasound",
+ "fact_pills": [
+  "Movement symptoms",
+  "Ultrasound with MRI",
+  "Thalamus or pallidum",
+  "Usually awake",
+  "Often several hours",
+  "Day care or short",
+  "No implant",
+  "Days to weeks",
+  "Time for checks",
+  "Brain + MRI team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ultrasound waves from a helmet meeting at one point in the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of ultrasound waves passing the skull and meeting at a small spot",
+   "caption": "Treatment view: sound waves meet at one small spot in the brain."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with abnormal signals from a deep target",
+   "caption": "Before treatment: abnormal signals start from a deep brain area."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a small treated spot",
+   "caption": "After treatment: a small treated spot helps to calm the circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with an ultrasound helmet in an MRI scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of an ultrasound beam reaching the deep target"
+  },
+  "step-3": {
+   "alt": "Illustration of many ultrasound beams meeting at the target"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Helmet and frame fitted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Target tested with low energy."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Sound waves focused on the target."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient observed afterwards."
+  }
+ ]
+}

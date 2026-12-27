@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Endovascular Treatment of Giant Brain Aneurysms",
+ "fact_pills": [
+  "About 25 mm or larger",
+  "Prevent bleeding",
+  "Groin or wrist",
+  "Flow diverter or coils",
+  "Usually general",
+  "Often several hours",
+  "Several days+",
+  "Days to weeks+",
+  "Scans over months",
+  "By stage + clearance",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a giant aneurysm and a flow diverter in its artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a flow diverter below a giant aneurysm with support coils",
+   "caption": "Treatment view: a flow diverter with support coils in the giant aneurysm."
+  },
+  "before": {
+   "alt": "Illustrated close view of a giant aneurysm pressing on the brain and a nerve",
+   "caption": "Before treatment: a giant aneurysm presses on the brain and a nerve."
+  },
+  "after": {
+   "alt": "Illustrated close view of a smaller aneurysm sac with coils and a flow diverter",
+   "caption": "After treatment: coils and a flow diverter guide blood past the sac."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route from the neck to the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of coils entering the giant aneurysm"
+  },
+  "step-3": {
+   "alt": "Illustration of a mesh device opening beside the coiled aneurysm"
+  },
+  "step-4": {
+   "alt": "Illustration of the finished flow diverter and coiled sac"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Aneurysm and route reviewed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Coils placed in the sac."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Flow diverter opened in the artery."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Artery rebuilt by the mesh."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Intracranial CAR T-Cell Therapy",
+ "fact_pills": [
+  "Recurrent glioblastoma",
+  "Trained immune cells",
+  "Usually own cells",
+  "Into tumour or fluid",
+  "Usually general",
+  "Depends on surgery",
+  "Set by the study",
+  "One or more infusions",
+  "Weeks or longer",
+  "Cell therapy team",
+  "Still in research"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a port giving immune cells into a brain tumour cavity"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of CAR T-cells reaching tumour cells through a catheter",
+   "caption": "Treatment view: trained immune cells reach the tumour cells."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a recurrent tumour",
+   "caption": "Before treatment: the tumour has come back in the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with CAR T-cells given through a port",
+   "caption": "After treatment: studies check how the tumour responds."
+  },
+  "step-1": {
+   "alt": "Illustration of prepared CAR T-cells"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of cells being given into the tumour cavity"
+  },
+  "step-4": {
+   "alt": "Illustration of a closed scalp over the port"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Immune cells prepared."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Access device placed."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Cells given through the port."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Patient closely monitored."
+  }
+ ]
+}

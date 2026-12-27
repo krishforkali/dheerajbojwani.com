@@ -1,0 +1,770 @@
+{
+ "source": "Neuro_196_Augmented_Reality_Assisted_Neurosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 196",
+ "title": "Augmented Reality-Assisted Neurosurgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of augmented reality-assisted neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Brain lesions may lie close to structures responsible for speech, movement, vision or consciousness. Translating scans into the surgeon’s view during an operation can be challenging. Augmented reality (AR) assists this process by displaying selected digital anatomical information alongside the actual operative field."
+    },
+    {
+     "t": "p",
+     "x": "Unlike virtual reality, which creates a simulated environment, AR preserves a view of the real world. A navigated microscope, transparent headset or video display can present reconstructed tumour outlines, vessels and other imaging information. These displays may improve orientation during selected operations, but they cannot independently identify every abnormal cell or guarantee preservation of neurological function."
+    },
+    {
+     "t": "p",
+     "x": "AR is an adjunct to an underlying neurosurgical procedure, not a standalone treatment. We facilitate specialist review to determine whether it adds meaningful value to your proposed operation, compared with established navigation and other surgical techniques."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Augmented reality neurosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal purpose",
+       "Improve spatial orientation using patient-specific imaging"
+      ],
+      [
+       "Typical applications",
+       "Selected brain tumours, skull base and vascular procedures"
+      ],
+      [
+       "Surgical approach",
+       "Determined by the lesion; AR does not dictate incision size"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; awake mapping may be appropriate in selected cases"
+      ],
+      [
+       "Operating time",
+       "Often several hours for cranial microsurgery; setup adds variable time"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days after craniotomy; complex cases may require longer"
+      ],
+      [
+       "Recovery",
+       "Weeks to months according to neurological status and underlying disease"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for assessment, surgery and review; oncology may extend stay"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon experienced in the relevant disease and image guidance"
+      ],
+      [
+       "Technology requirements",
+       "Compatible imaging, registration, tracking and validated display system"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates depend on the operation and clinical recovery."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and augmented reality navigation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebral cortex and connected white matter pathways support language, sensation and movement. Cranial nerves and blood vessels are also important structures to preserve. Small injuries in certain locations can cause substantial disability."
+    },
+    {
+     "t": "p",
+     "x": "MRI and CT provide different kinds of anatomical information. Software can extract selected structures from these images, a process called segmentation, and assemble them into a three-dimensional representation. Registration aligns this model with the patient's physical anatomy. Tracking then relates instruments or the viewing system to the registered images."
+    },
+    {
+     "t": "p",
+     "x": "The digital representation is only an approximation. Diffusion tractography estimates the course of white matter pathways, rather than directly measuring function. Brain tissue may move after opening the skull, releasing cerebrospinal fluid or removing a tumour. This brain shift can make preoperative overlays inaccurate. Reliable surgical decisions require repeated anatomical verification and appropriate functional assessment.[1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions where augmented reality may assist neurosurgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential contribution of AR"
+     ],
+     "rows": [
+      [
+       "Gliomas near functional pathways",
+       "Show estimated lesion and tract relationships during planning and selected surgical stages"
+      ],
+      [
+       "Meningiomas and other defined masses",
+       "Visualise tumour location and adjacent vessels"
+      ],
+      [
+       "Deep intracranial lesions",
+       "Assist orientation and selection of a suitable access corridor"
+      ],
+      [
+       "Skull base tumours",
+       "Display complex bony boundaries and relevant neurovascular structures"
+      ],
+      [
+       "Selected aneurysms or vascular malformations",
+       "Display reconstructed vascular anatomy as supplementary guidance"
+      ],
+      [
+       "Selected ventricular procedures",
+       "Support image-based orientation when the specific device and indication permit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Evidence for skull base AR applications remains heterogeneous.[3] A vascular overlay does not show blood flow unless independently supported by appropriate imaging."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An appropriate candidate first needs a valid indication for the underlying surgery. The neurosurgeon considers lesion type, symptoms, neurological examination, location, treatment alternatives and the likelihood of functional benefit. AR may be relevant when spatial relationships are difficult to appreciate or several imaging datasets require integration."
+    },
+    {
+     "t": "p",
+     "x": "Recent scans and a validated platform are necessary. Previous operations, anatomical distortion or unstable registration may complicate use. Imaging contraindications may restrict digital modelling without necessarily excluding surgery."
+    },
+    {
+     "t": "p",
+     "x": "Patients should not undergo an operation simply to access AR technology. Observation, biopsy, radiotherapy or other management may be preferable when the risks of removal are excessive. For diffuse glioma, maintaining neurological function takes priority over aggressive resection.[1]"
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, new speech difficulty, a prolonged seizure, rapidly worsening headache or reduced consciousness requires urgent local assessment. Do not delay emergency care to arrange overseas treatment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to augmented reality",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Select the disease treatment first, then the guidance technology."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be suitable"
+     ],
+     "rows": [
+      [
+       "Observation with serial imaging",
+       "Selected stable, low-risk lesions without an immediate indication for treatment"
+      ],
+      [
+       "Radiotherapy or radiosurgery",
+       "Appropriate tumour types, locations and clinical circumstances"
+      ],
+      [
+       "Conventional neuronavigation",
+       "Established image guidance using tracked instruments and separate displays"
+      ],
+      [
+       "Intraoperative ultrasound or MRI",
+       "Selected cases requiring updated imaging during tissue removal"
+      ],
+      [
+       "Direct electrical stimulation mapping",
+       "Operations near language or motor pathways where functional testing is important"
+      ],
+      [
+       "Stereotactic biopsy",
+       "When tissue diagnosis is necessary but resection is unsafe or unnecessary"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "AR changes how information reaches the surgeon, not the biological treatment. Medication may control seizures or swelling. Multidisciplinary review helps establish the role of surgery, radiation or systemic therapy."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Establishes functional baseline, symptoms and treatment goals"
+      ],
+      [
+       "Contrast-enhanced brain MRI when indicated",
+       "Defines lesion extent and relationships; provides navigation datasets"
+      ],
+      [
+       "CT or CT angiography",
+       "Characterises bone, calcification and selected vascular anatomy"
+      ],
+      [
+       "MR angiography or catheter angiography",
+       "Clarifies blood vessel relationships when clinically required"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Estimates functional regions and pathway locations for planning"
+      ],
+      [
+       "Neuropsychological or language testing",
+       "Supports counselling and awake mapping selection"
+      ],
+      [
+       "Blood tests and anaesthetic assessment",
+       "Evaluates bleeding risk, general health and operative fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Original DICOM files, not screenshots, support three-dimensional modelling. Specialists check alignment and reconstructions against original scans. Pathology and molecular testing may determine subsequent glioma treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is augmented reality-assisted brain surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Preoperative planning: The team selects the operation, reconstructs relevant anatomy from imaging and checks the model. Unnecessary visual information is excluded."
+    },
+    {
+     "t": "p",
+     "x": "System preparation: In theatre, the team establishes navigation using the validated workflow. The registered digital model is checked against known anatomical landmarks. A conventional navigation option should remain available if the AR system becomes unreliable."
+    },
+    {
+     "t": "p",
+     "x": "Surgical visualisation: During selected stages, the surgeon views the digital information through a navigated microscope, headset or screen. The surgeon can simplify or disable distracting overlays. Established microsurgical principles still apply."
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative verification: The team reassesses accuracy when anatomy changes. Updated ultrasound or MRI, direct visual examination and functional mapping may be used as clinically indicated. The extent of treatment is guided by safety, not by a virtual outline alone."
+    },
+    {
+     "t": "p",
+     "x": "Completion and monitoring: After closure, the team assesses neurological function, provides postoperative care and arranges tissue examination when indicated."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of augmented reality systems and techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology",
+      "Key characteristics and limitations"
+     ],
+     "rows": [
+      [
+       "Microscope-integrated heads-up display",
+       "Projects navigation data into the operative viewing system; overlay may obscure anatomy"
+      ],
+      [
+       "Optical see-through headset",
+       "Combines a direct view with virtual objects; fit, depth perception and tracking influence usability"
+      ],
+      [
+       "Video-based AR",
+       "Combines live camera images and digital information on a monitor; calibration and latency matter"
+      ],
+      [
+       "Picture-in-picture navigation",
+       "Displays a separate image within the surgeon's view, potentially reducing obstruction"
+      ],
+      [
+       "Preoperative mixed reality modelling",
+       "Supports rehearsal and discussion; does not establish intraoperative navigation accuracy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Educational, visualisation or spine applications are not automatically suitable for cranial guidance. Verify software version, intended use and compatibility. AR is distinct from robotic assistance: a robot may position a surgical instrument, whereas AR changes how the information is displayed."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research explores automatic segmentation, improved tracking and deformable models to compensate for brain movement. Automated contours require review; prototype performance does not establish clinical benefit."
+    },
+    {
+     "t": "p",
+     "x": "In October 2025 the US FDA recorded 510(k) clearance for Medivis NeuroAlign software (K231897), a specific stereotactic guidance platform.[4] The FDA maintains a list of authorised AR and VR medical devices.[5] Clearance is device-and indication-specific; it is not evidence that every headset application is authorised or that AR improves survival. Indian regulatory authorisation, local availability and the precise intended use require separate confirmation."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 systematic review of cranial head-mounted AR systems found inconsistent accuracy reporting and called for larger, standardised clinical studies.[6] A separate 2026 pilot study of six glioma patients demonstrated feasibility, but its small uncontrolled design limits conclusions about effectiveness.[7] Consumer headsets and investigational AI applications should not be represented as established surgical treatment solely because they can display medical images."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex and revision neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recurrent tumours, postoperative scarring and radiation changes can obscure landmarks. Updated imaging, earlier pathology and operative records inform revision planning."
+    },
+    {
+     "t": "p",
+     "x": "Deep lesions close to the internal capsule, brainstem or critical vessels demand particularly careful assessment of uncertainty. A small discrepancy between the digital model and the patient's actual anatomy may be clinically significant. More precise conventional methods or functional testing may be preferable to relying on an overlay."
+    },
+    {
+     "t": "p",
+     "x": "Skull base surgery involves relatively fixed bony anatomy alongside soft tissues and vessels that can move or deform. Displaying the skull accurately does not ensure that all nearby structures remain aligned. In complex cases, a combination of imaging, microsurgery and direct anatomical confirmation may offer better information than a single display modality.[2,3]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Technical accuracy, workflow, tumour removal, neurological function and survival are separate outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Fick et al., 2021; meta-analysis [2]",
+       "35 studies. Pooled mean target registration error was 2.5 mm for AR versus 2.6 mm for conventional navigation. Measurement methods differed, so this does not prove clinical equivalence."
+      ],
+      [
+       "Roethe et al., 2022; randomised evaluation [8]",
+       "55 lesions (39 AR, 16 controls). Navigation pointer checks averaged 2.6 versus 9.7 per resection hour. AR information obscured relevant anatomy in 43.6% of AR cases; this was a workflow study, not a survival trial."
+      ],
+      [
+       "Combined VR/AR and intraoperative MRI study, 2016 [9]",
+       "Complete resection in 55/79 versus 20/55 glioma patients; neurological function assessed at two weeks and three months. Multiple technologies were combined in a retrospective comparison, preventing attribution to AR alone."
+      ],
+      [
+       "Zhang et al., 2026; prospective pilot [7]",
+       "Six patients; all had complete removal of contrast-enhancing tumour. Functional status was assessed at three months; no control group and very small sample."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These findings support potential navigational usefulness, not a universal success rate. Discuss expected function, disease control and subsequent treatment."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of augmented reality-assisted neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful review of imaging and a reliable navigation setup help the treating team manage risks. The surgeon should be able to verify the digital display independently and discontinue its use whenever it interferes with safe treatment."
+    },
+    {
+     "t": "p",
+     "x": "Temporary headache, fatigue, swelling or neurological symptoms can occur after brain surgery. The underlying operation may also involve bleeding, infection, seizures, cerebrospinal fluid leakage, stroke, blood clots and anaesthetic complications. Depending on the lesion, injury to the brain, nerves or blood vessels can cause permanent disability or death."
+    },
+    {
+     "t": "p",
+     "x": "AR introduces additional concerns including inaccurate registration, tracking interruptions, display delay and visually misleading boundaries. Overlay obstruction or excessive reliance on a model may distract from real anatomical findings.[8] These limitations are addressed through appropriate training, verification and alternative guidance methods. The risks of the planned operation and its alternatives should be explained before consent, including how unexpected findings could change the surgical plan."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General objectives after cranial surgery"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, pain and nausea management, postoperative imaging when indicated"
+      ],
+      [
+       "First week",
+       "Wound care, safe mobilisation, assessment of swallowing and function where needed"
+      ],
+      [
+       "Weeks 2–6",
+       "Gradual activity, pathology review, treatment planning and rehabilitation"
+      ],
+      [
+       "Following months",
+       "Functional recovery, surveillance imaging and oncology treatment when indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "AR use alone does not shorten recovery. Physiotherapy, occupational therapy, speech therapy and neuropsychological support may be needed. Driving, strenuous exercise and work depend on seizures, cognition, weakness, medication and clinical clearance. Do not independently stop anticonvulsants or steroids."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, a seizure lasting five minutes or longer, repeated seizures without recovery, sudden severe headache, breathing difficulty or declining consciousness requires emergency care. Fever, wound leakage, persistent vomiting or worsening symptoms need prompt medical review."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for augmented reality-assisted neurosurgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Disease-specific specialist assessment: International patients can explore experienced cranial neurosurgical teams, including specialists in neuro-oncology, skull base surgery and vascular disorders. The relevant expertise should come before the choice of display equipment. A specialist opinion may determine that established navigation is sufficient for the operation."
+    },
+    {
+     "t": "p",
+     "x": "Technology and multidisciplinary care: When comparing Indian hospitals, ask about validated navigation platforms, access to high-resolution imaging, mapping, intraoperative ultrasound or MRI, and facilities for neuroanaesthesia and critical care. AR capability may differ between departments and software versions; confirm the exact platform and intended use before travelling. A hospital advertising virtual reality planning may not provide intraoperative AR guidance."
+    },
+    {
+     "t": "p",
+     "x": "Financial transparency: Treatment in India may be financially attractive compared with some higher-cost healthcare systems. Consider the entire care pathway, including pathology, imaging, critical care, rehabilitation and further cancer treatment, rather than choosing the lowest initial quote or paying a premium for an unfamiliar technology."
+    },
+    {
+     "t": "p",
+     "x": "Quality and continuity: India's NABH directory enables patients to check listed healthcare organisations and relevant accreditation status.[10] Accreditation alone does not establish individual surgeon outcomes. Evaluate the team's ability to manage neurological complications, obtain a molecular diagnosis and coordinate radiation or systemic therapy when appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Travel arrangements can be organised around a scheduled specialist consultation when the disease is stable. International patient departments may assist with language, admission and accommodation. For patients with a suspected aggressive tumour, the time needed for assessment and travel must be weighed against the urgency of local treatment. A safe pathway includes rehabilitation and communication with your home-country clinicians, not merely access to a novel device."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of augmented reality-assisted neurosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend primarily on the operation, tumour location, complexity, operating time, hospital stay and additional investigations. AR may be included in navigation charges or billed separately. Ask whether software processing, specialised imaging and technical support are included."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Neurosurgery and anaesthesia fees",
+       "Additional procedures or prolonged intensive care"
+      ],
+      [
+       "Operating theatre and navigation",
+       "AR platform, technical support or additional imaging charges"
+      ],
+      [
+       "Standard inpatient care",
+       "Extended stay, complications and unrelated medical treatment"
+      ],
+      [
+       "Routine pathology",
+       "Molecular profiling and specialised laboratory tests"
+      ],
+      [
+       "Discharge assessment",
+       "Rehabilitation, radiotherapy, systemic treatment and travel expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a personalised written estimate and a comparison with conventional image-guided surgery. Do not interpret a higher technology charge as evidence of better care."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about experience with the specific tumour or vascular condition, the planned operation and the platform being considered. Determine how the team verifies registration, manages brain shift and responds when the overlay is unavailable. Confirm access to functional mapping, neurocritical care, emergency imaging, pathology and rehabilitation when needed."
+    },
+    {
+     "t": "p",
+     "x": "Ask which decisions AR supports and whether the operation can proceed safely without it. Review credentials and accreditation. A headset demonstration cannot replace clinical expertise."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling: Send original DICOM scans, reports, pathology, medication lists and prior operative records. Obtain a preliminary specialist opinion, confirmation of the proposed equipment and written cost estimate. Discuss whether travel would delay necessary treatment."
+    },
+    {
+     "t": "p",
+     "x": "During your stay: The medical team confirms the plan after examination and updated investigations. Arrange accommodation near the hospital for an attendant and follow-up appointments. Avoid a rigid return booking."
+    },
+    {
+     "t": "p",
+     "x": "Returning home: The treating team must assess fitness to fly, including neurological stability, seizures, postoperative intracranial air and clot risk. Recent surgery and long flights can increase thrombosis risk.[11] Carry imaging, pathology and molecular results, discharge instructions and the operative summary. Coordinate any planned cancer therapy with local specialists before departure."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning augmented reality-assisted neurosurgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Unfamiliar digital neurosurgery terms like augmented reality can make deciding on care abroad feel daunting, yet you should not have to plan it alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical reports and original imaging for specialist review and second opinions from disease-specific neurosurgical teams. We help you ask whether augmented reality offers genuine benefit for your lesion, explore alternatives and verify how hospitals confirm equipment suitability rather than assuming newer technology is always best, alongside personalised written quotations detailing inclusions, exclusions, hospitalisation and likely stay duration so you can prepare confidently."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointment scheduling, interpretation where required, admission and discharge arrangements, and clinically recommended rehabilitation support. A dedicated point of contact keeps communication flowing with your clinical team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate postoperative consultations, medical documentation and safe return planning. Clinical decisions and fitness-to-travel clearance always rest with qualified doctors, and we endeavour to support ongoing specialist communication for follow-up imaging, pathology review or further care. Have questions or scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about augmented reality neurosurgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is augmented reality a separate brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is an image-guidance and visualisation aid used during selected operations. Your diagnosis determines the treatment."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does the patient wear the headset?"
+    },
+    {
+     "t": "p",
+     "x": "Generally the surgeon uses the display; a patient may view a model during a separate planning discussion."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can AR replace a surgical microscope?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Some platforms integrate with microscopes; others supplement conventional visualisation."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is the virtual tumour outline exact?"
+    },
+    {
+     "t": "p",
+     "x": "No. Segmentation errors and brain movement may change the relationship between the displayed outline and real anatomy."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does AR improve survival in glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "A survival advantage from AR alone has not been established. Tumour biology and subsequent treatment are important."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will AR avoid awake brain mapping?"
+    },
+    {
+     "t": "p",
+     "x": "No. Direct functional testing may still be necessary when operating near speech or movement areas."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can AR be used after previous brain surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Selected cases may benefit, but altered anatomy requires careful reassessment and new imaging."
+    },
+    {
+     "t": "h3",
+     "x": "8. Does AR expose me to radiation?"
+    },
+    {
+     "t": "p",
+     "x": "The display itself does not use ionising radiation. CT or angiographic investigations may involve radiation."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is every AR device available in India?"
+    },
+    {
+     "t": "p",
+     "x": "No. Confirm the model, software version, intended use and local regulatory status with the hospital."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will my hospital stay be shorter?"
+    },
+    {
+     "t": "p",
+     "x": "There is no reliable universal reduction attributable to AR. Recovery depends on the operation and health status."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I get an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original imaging and medical records can support preliminary assessment; the final plan needs clinical evaluation."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if the AR system fails during surgery?"
+    },
+    {
+     "t": "p",
+     "x": "A trained team should have an appropriate alternative navigation or visualisation strategy, or modify the operation if safety requires it."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for augmented reality-assisted neurosurgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain imaging, medical history and previous treatment records with Dr Dheeraj Bojwani Consultants. We facilitate a specialist opinion, comparison of appropriate surgical options and personalised treatment estimates before you plan travel."
+    },
+    {
+     "t": "p",
+     "x": "This article provides educational information, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Augmented Reality-Assisted Neurosurgery in India: Cost & Care",
+  "H1": "Augmented Reality-Assisted Neurosurgery in India for International Patients",
+  "URL slug": "/neurosurgery/augmented-reality-assisted-neurosurgery-in-india/",
+  "Primary keyword": "Augmented reality-assisted neurosurgery in India",
+  "Secondary keywords": "AR-guided brain surgery; augmented reality neuronavigation; AR-assisted brain tumour surgery",
+  "Search intent": "Clinical information, treatment comparison and international patient enquiries",
+  "Schema": "MedicalWebPage, MedicalProcedure (underlying operation where applicable), BreadcrumbList",
+  "Meta description": "Explore augmented reality-assisted neurosurgery in India, clinical evidence, safety, cost factors and personalised international patient assistance."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Weller et al. EANO guidelines on adult diffuse gliomas. Nat Rev Clin Oncol, 2021.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904519/"
+  },
+  {
+   "n": 2,
+   "text": "Fick et al. Current accuracy of augmented reality neuronavigation systems: systematic review and meta-analysis. World Neurosurg, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33197631/"
+  },
+  {
+   "n": 3,
+   "text": "Augmented reality integration in skull base neurosurgery: systematic review. Brain Sci, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38399622/"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. NeuroAlign software, K231897, decision 21 October 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231897"
+  },
+  {
+   "n": 5,
+   "text": "US FDA. Augmented reality and virtual reality in medical devices.",
+   "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/augmented-reality-and-virtual-reality-medical-devices"
+  },
+  {
+   "n": 6,
+   "text": "Clinical accuracy and efficiency of AR head-mounted displays in cranial neurosurgery: systematic review, 2026.",
+   "url": "https://doi.org/10.1186/s41983-026-01239-5"
+  },
+  {
+   "n": 7,
+   "text": "Zhang et al. Real-time augmented reality navigation in brain glioma resection: pilot feasibility study. Front Surg, 2026.",
+   "url": "https://doi.org/10.3389/fsurg.2026.1802289"
+  },
+  {
+   "n": 8,
+   "text": "Roethe et al. AR visualisation in brain lesions: randomised controlled evaluation. Acta Neurochir, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34904183/"
+  },
+  {
+   "n": 9,
+   "text": "Impact of virtual and augmented reality based on intraoperative MRI and functional neuronavigation in glioma surgery. 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27521727/"
+  },
+  {
+   "n": 10,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book. Medical tourism and travel-related risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

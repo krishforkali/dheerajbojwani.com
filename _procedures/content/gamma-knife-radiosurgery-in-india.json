@@ -1,0 +1,830 @@
+{
+ "source": "Neuro_179_Gamma_Knife_Radiosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 179",
+ "title": "Gamma Knife Radiosurgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of Gamma Knife radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For selected patients with brain tumours, abnormal blood vessels or severe shock-like facial pain, Gamma Knife offers treatment without opening the skull."
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife is a dedicated intracranial stereotactic radiation system. It uses multiple beams from cobalt-60 sources that converge at a carefully defined target. Despite its name, no knife cuts brain tissue. The aim may be to stop a tumour growing, gradually close an arteriovenous malformation (AVM), or reduce pain transmission through the trigeminal nerve. Treatment does not immediately remove a mass or relieve dangerous brain pressure. [1]"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate assessment of your scans and diagnosis before travel, so the decision is based on clinical suitability rather than the availability of a particular machine."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Gamma Knife: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Approach",
+       "Focused external gamma radiation; no skull incision"
+      ],
+      [
+       "Treatment site",
+       "Selected targets inside the skull"
+      ],
+      [
+       "Immobilisation",
+       "Stereotactic head frame or compatible thermoplastic mask"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake; local anaesthetic for frame pins; sedation selectively"
+      ],
+      [
+       "Sessions",
+       "Often one; several fractions on suitable systems when indicated"
+      ],
+      [
+       "Treatment day",
+       "Imaging, planning and delivery may occupy several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Often outpatient; admission depends on neurological and medical status"
+      ],
+      [
+       "Initial recovery",
+       "Often a few days; delayed radiation effects require surveillance"
+      ],
+      [
+       "India stay",
+       "Allow time for assessment, scans, treatment and review; longer if necessary"
+      ],
+      [
+       "Treating team",
+       "Radiation oncologist, neurosurgeon, medical physicist and supporting specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines vary; urgent surgery or severe swelling requires a different pathway."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the brain and Gamma Knife radiation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Even a small lesion near the brainstem, optic pathways or hearing nerve can cause significant symptoms. These structures have different radiation tolerances."
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife delivers radiation from different directions. The target receives the combined therapeutic exposure while the dose decreases outside it. Computer planning shapes the treated volume; nearby brain still receives some radiation."
+    },
+    {
+     "t": "p",
+     "x": "In tumours, radiation impairs cells' ability to proliferate. Benign lesions may remain the same size for years after effective treatment. In an AVM, vessel changes take time to develop. In trigeminal neuralgia, the biological effect on nerve signalling may emerge gradually. Each condition requires a different approach to target definition, radiation prescription and follow-up. [1,4,6]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with Gamma Knife",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Brain metastases",
+       "Control selected deposits of cancer within the brain"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Limit growth while attempting to preserve useful nerve function"
+      ],
+      [
+       "Selected benign meningioma",
+       "Control a growing lesion or residual tumour"
+      ],
+      [
+       "Pituitary adenoma",
+       "Control residual disease; sometimes reduce hormone excess"
+      ],
+      [
+       "Cerebral AVM",
+       "Gradual obliteration of abnormal vascular connections"
+      ],
+      [
+       "Classical trigeminal neuralgia",
+       "Reduce medically refractory facial pain"
+      ],
+      [
+       "Selected postoperative cavities",
+       "Reduce local recurrence after metastasis resection"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife does not treat ordinary headaches or every intracranial lesion. Diffuse infiltrating cancers, widespread meningeal disease and some large symptomatic masses usually require other strategies. Histology and molecular diagnosis can change the recommended cancer therapy. [2,5,7]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for Gamma Knife?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Specialists assess the diagnosis, lesion volume, growth pattern, symptoms, prior radiation and proximity to critical structures. For metastases, systemic disease, available medicines and functional status also matter. ASTRO recommends SRS for suitable patients with up to four metastases and conditionally for five to ten."
+    },
+    {
+     "t": "p",
+     "x": "[2]"
+    },
+    {
+     "t": "p",
+     "x": "A small, clearly defined target may be appropriate for single-session treatment. Larger lesions or those beside sensitive nerves may require fractionated radiation or surgery. Observation remains reasonable for some stable benign tumours. A patient with facial pain should have the pain syndrome confirmed before a destructive or radiation procedure is considered."
+    },
+    {
+     "t": "p",
+     "x": "Previous radiation, inability to remain still, uncontrolled seizures, pregnancy or medical instability require individual assessment. Some patients need anaesthetic support or an alternative immobilisation technique."
+    },
+    {
+     "t": "p",
+     "x": "Urgent local care is essential for sudden severe headache, new weakness, reduced consciousness, a first seizure or rapidly deteriorating vision. Do not arrange an overseas flight instead of emergency assessment. Gamma Knife is not an emergency substitute for evacuation of bleeding or decompression of the brain."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to Gamma Knife",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An incision-free approach may be insufficient when tissue diagnosis or immediate decompression is needed."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be preferable"
+     ],
+     "rows": [
+      [
+       "Active surveillance",
+       "Small stable benign lesions without threatening symptoms"
+      ],
+      [
+       "Microsurgical resection",
+       "Tissue diagnosis, substantial mass effect or selected curable lesions"
+      ],
+      [
+       "LINAC or CyberKnife SRS",
+       "Another focused radiation platform with a suitable treatment plan"
+      ],
+      [
+       "Fractionated radiotherapy",
+       "Larger or irregular targets near radiation-sensitive organs"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Selected patients with extensive intracranial metastatic disease"
+      ],
+      [
+       "Systemic cancer therapy",
+       "Selected tumour types with effective brain-active medicines"
+      ],
+      [
+       "Embolisation or AVM surgery",
+       "Selected vascular malformations requiring alternative or combined care"
+      ],
+      [
+       "Medicines or nerve procedures",
+       "Alternatives for confirmed trigeminal neuralgia"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Treatment teams sometimes combine approaches. For example, removing a symptomatic metastasis followed by focused radiation to its cavity may be appropriate. Gamma Knife is a delivery platform, not a separate disease-specific cure. [2]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Investigations establish the diagnosis and suitability for radiation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines target boundaries, swelling and surrounding structures"
+      ],
+      [
+       "Thin-slice stereotactic imaging",
+       "Supports spatial localisation for accurate treatment planning"
+      ],
+      [
+       "CT when indicated",
+       "Supplements anatomy and helps assess patients with MRI limitations"
+      ],
+      [
+       "Catheter angiography for AVM",
+       "Maps abnormal blood flow and supports confirmation of closure"
+      ],
+      [
+       "Audiometry",
+       "Establishes baseline hearing for vestibular schwannoma"
+      ],
+      [
+       "Visual fields and endocrine testing",
+       "Assesses optic and pituitary function before sellar treatment"
+      ],
+      [
+       "Cancer staging and pathology",
+       "Guides treatment of metastases and systemic disease"
+      ],
+      [
+       "Neurological and medical assessment",
+       "Establishes baseline function and tolerance of the procedure"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients should provide original DICOM images, not just photographs of scan reports. Request original prior radiation dose plans and structure files when available. Tell the team about implanted devices, contrast reactions, anticoagulants and all prescribed medicines. Never stop medication independently."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is Gamma Knife radiosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and positioning"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the treatment target and discusses expected effects. Depending on the equipment and clinical indication, a rigid frame is fitted under local anaesthesia or a personalised mask is prepared. Sedation or anaesthesia may be appropriate for selected patients who cannot remain still."
+    },
+    {
+     "t": "h3",
+     "x": "Imaging and planning"
+    },
+    {
+     "t": "p",
+     "x": "Detailed imaging is obtained in a stereotactic coordinate system. The clinicians outline the lesion and organs requiring protection. Medical physicists optimise and verify the radiation plan, considering target coverage and limits for nearby healthy structures."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation delivery"
+    },
+    {
+     "t": "p",
+     "x": "You lie on the treatment couch while the positioning system aligns the head with the radiation focus. The team observes you from outside the shielded treatment room and maintains communication. Treatment duration depends on the plan, source output and number of targets; the radiation itself is not felt."
+    },
+    {
+     "t": "h3",
+     "x": "After treatment"
+    },
+    {
+     "t": "p",
+     "x": "Staff remove the frame or mask and assess your neurological status. If a frame was used, the pin sites are checked. The treating team decides whether you can leave with an attendant or need further observation. You do not carry a radioactive implant home. [1]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of Gamma Knife treatment and techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Frame-based single fraction",
+       "Rigid localisation for selected small, well-defined targets"
+      ],
+      [
+       "Mask-based single fraction",
+       "Non-pin immobilisation on compatible systems; motion monitoring is important"
+      ],
+      [
+       "Fractionated Gamma Knife",
+       "Several sessions to distribute exposure when clinically appropriate"
+      ],
+      [
+       "Staged treatment",
+       "Selected large or complex targets treated in planned stages; distinct from routine fractionation"
+      ],
+      [
+       "Cavity-directed treatment",
+       "Targets the postoperative bed rather than an intact metastasis"
+      ],
+      [
+       "Repeat radiosurgery",
+       "Requires review of earlier dose, response and tissue tolerance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "No implant remains. Some newer platforms support mask positioning; older models may require frames. Newer equipment does not guarantee better outcomes. Ask which immobilisation and fractionation options suit your diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Image guidance, integrated cone-beam CT on compatible equipment, motion surveillance and computer-assisted dose optimisation can improve workflow and support reproducible positioning over multiple visits. Automated plans still require clinical and physics review."
+    },
+    {
+     "t": "p",
+     "x": "A May 2026 publication studied a five-fraction Gamma Knife approach in 100 patients with large brain metastases considered unsuitable for resection. This adds evidence for selected non-surgical patients, but does not establish that fractionated Gamma Knife should replace indicated surgery. [9]"
+    },
+    {
+     "t": "p",
+     "x": "Research on treating many metastases and on shortened fractionation schedules continues. These strategies require careful consideration of cumulative tumour volume, dose to healthy brain, competing systemic illness and access to follow-up. Confirm the platform and regulatory status locally; avoid selection based solely on advertised lesion counts."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously irradiated cases",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A new lesion after cancer treatment is not necessarily recurrence at the original target. New metastases, tumour progression, temporary inflammatory enlargement and radiation necrosis require different responses. Specialists may compare serial MRI, use advanced imaging or recommend tissue sampling if the diagnosis remains unclear."
+    },
+    {
+     "t": "p",
+     "x": "Repeat treatment near the optic apparatus or brainstem may be constrained by previous radiation exposure. Patients with multiple lesions may need staged assessment, further systemic therapy or a different radiation approach. In AVMs with residual abnormal flow after radiosurgery, the team must review the time elapsed and current haemorrhage risk before considering another intervention."
+    },
+    {
+     "t": "p",
+     "x": "For pituitary disease, a residual tumour near the optic chiasm may favour fractionated treatment or another operation. Decisions about repeat treatment should balance achievable control against accumulated injury rather than assuming additional radiation is harmless."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Gamma Knife success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no meaningful single success percentage for all Gamma Knife indications. Tumour stability, survival, vessel closure and freedom from pain measure very different outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Reported outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "JLGK0901 (2014); 1,194 selected patients with brain metastases [3]",
+       "Median survival was 10.8 months in both the 2-4 and 5-10 lesion groups; prospective observational study, not a randomised comparison with whole-brain radiation."
+      ],
+      [
+       "ISRS vestibular schwannoma guideline (2017) [4]",
+       "Five-year tumour control was 90-99% and hearing preservation 41-79% in relevant single-fraction Gamma Knife or LINAC series."
+      ],
+      [
+       "Pituitary meta-analysis (2021); 52 retrospective studies [5]",
+       "Non-functioning adenoma five-year progression-free survival was estimated at 95%; hormonal remission in secreting lesions is a separate endpoint."
+      ],
+      [
+       "AVM systematic review (2022); 29 cohorts for obliteration [6]",
+       "67.8% had confirmed closure at the end of follow-up after single-stage Gamma Knife; assessment method and follow-up varied."
+      ],
+      [
+       "Trigeminal neuralgia ISRS review (2019); 45 Gamma Knife series [7]",
+       "Mean initial medication-free pain freedom across series was 53.1%; two series reported 30% and 45.3% at ten years."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The metastasis study selected patients with limited cumulative tumour volume and relatively preserved functional status. Its historical survival figures cannot predict prognosis with today's systemic cancer treatments. Other studies vary in lesion size, protocol and follow-up; some combine platforms, and much evidence is retrospective. Ask which endpoint matters for your condition."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of Gamma Knife",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual evaluation, accurate positioning, dose verification and follow-up help the team manage treatment risks. Short-lived fatigue, headache, nausea or pin-site discomfort may occur. Radiation does not require an incision into the skull, but the absence of an incision does not mean the procedure is risk-free."
+    },
+    {
+     "t": "p",
+     "x": "Brain swelling may develop weeks or months later, sometimes causing seizures or worsening neurological symptoms. Radiation necrosis can damage healthy tissue and may require medication, surgery or other treatment. Nearby cranial nerves may be affected, resulting in changes in vision, hearing, balance or facial sensation. Pituitary treatment can cause delayed hormone deficiencies, necessitating replacement therapy."
+    },
+    {
+     "t": "p",
+     "x": "[8] Some effects are permanent; severe radiation injury can be life-threatening. A very small possibility of radiation-associated tumour formation over long follow-up should be discussed where relevant."
+    },
+    {
+     "t": "p",
+     "x": "An AVM may still bleed before complete obliteration. Trigeminal nerve treatment can produce troublesome numbness or altered pain sensation. The specific risks must be weighed against the untreated disease and other options."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery stage",
+      "What to discuss with the treating team"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Neurological observation, pin-site care and discharge with an attendant"
+      ],
+      [
+       "First few days",
+       "Rest as needed, gradual activity and prescribed medication instructions"
+      ],
+      [
+       "Following weeks",
+       "Symptom review, return to work or school as appropriate"
+      ],
+      [
+       "Subsequent months",
+       "Disease-specific imaging; monitor delayed swelling and radiation response"
+      ],
+      [
+       "Long term",
+       "Continued surveillance, hearing or hormone assessment and further treatment if required"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Short physical recovery does not indicate that the underlying lesion has resolved. Cancer patients often need early serial brain MRI; benign tumours may require surveillance for years. AVM closure must be confirmed by the vascular team, often with angiography. Facial pain medicines should be adjusted only when the treating clinician recommends it."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local emergency care for sudden severe headache, repeated vomiting with drowsiness, a seizure, new weakness, speech difficulty or abrupt vision change. Discuss driving, travel and work restrictions, particularly after seizures. Patients with pre-existing disability may benefit from physiotherapy, vestibular rehabilitation or speech and occupational therapy."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for Gamma Knife radiosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialised intracranial radiation"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary hospitals offer dedicated Gamma Knife services. Official hospital information documents the introduction of a newer mask-capable platform in Gurugram in 2024, illustrating local access to both conventional frame-based and newer approaches. [10] Not every radiation facility has a Gamma Knife unit; patients should confirm the actual model and whether it supports the intended treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary decision-making"
+    },
+    {
+     "t": "p",
+     "x": "The best value of a specialist centre may be its ability to compare approaches rather than offer radiation immediately. For a skull base tumour, collaboration between neurosurgery, radiation oncology and hearing or endocrine specialists can help clarify treatment priorities. For metastatic disease, medical oncology input and continuity of systemic treatment are important. Ensure the hospital can manage neurological complications."
+    },
+    {
+     "t": "h3",
+     "x": "Practical planning for overseas patients"
+    },
+    {
+     "t": "p",
+     "x": "An outpatient course may avoid some accommodation and hospital requirements associated with open surgery. However, a fractionated course, repeat imaging or admission for symptoms can extend a visit. Written estimates allow families to compare total expenses, including imaging, consultation and later follow-up, rather than treatment fees alone. Costs may be competitive, but savings cannot be guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "Safety and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Radiation facilities in India are regulated by the Atomic Energy Regulatory Board (AERB). [11] Confirm facility licensing and clinical capabilities before booking. International travel is appropriate only when the treating team considers the patient's neurological and general health sufficiently stable. A suitable local treatment option may be preferable if urgent intervention or ongoing intensive cancer care is needed."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of Gamma Knife radiosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on the indication, number and volume of targets, frame or mask requirements, session count and planning complexity. Prior radiation, anaesthetic assistance, admission for neurological symptoms and specialised scans may add to the cost."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Request an itemised estimate for",
+      "Clarify possible exclusions"
+     ],
+     "rows": [
+      [
+       "Specialist evaluation and planning MRI",
+       "Additional imaging or angiography"
+      ],
+      [
+       "Immobilisation and planned fractions",
+       "Extra fractions, repeat simulation or new targets"
+      ],
+      [
+       "Radiation delivery and physics checks",
+       "Sedation, anaesthesia and inpatient monitoring"
+      ],
+      [
+       "Initial review and discharge documentation",
+       "Later MRI, hormone testing, medicines and rehabilitation"
+      ],
+      [
+       "Local hospital services",
+       "Flights, accommodation, visas and attendant expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Obtain a personalised written quotation after scan review. Ask what happens if the target count changes on planning MRI or the treatment schedule changes. Cancer medicines and operations before or after radiosurgery should be estimated separately."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a team experienced in your particular diagnosis as well as stereotactic radiation. An appropriate facility should have qualified medical physicists, imaging integration, radiation quality assurance, emergency support and arrangements for managing delayed complications."
+    },
+    {
+     "t": "p",
+     "x": "Ask the clinicians to explain why Gamma Knife is proposed instead of another platform, observation or surgery, and what the target and treatment endpoints are. For AVMs, confirm access to neurovascular expertise; for pituitary lesions, endocrine follow-up is essential. Check applicable AERB licensing and the current hospital accreditation rather than relying solely on promotional descriptions. [11]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your Gamma Knife treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before departure, submit clinical history, images, prior radiation plans, pathology and medicines. Obtain a specialist opinion, provisional schedule and local travel clearance. Do not interrupt an ongoing cancer treatment schedule without agreement between clinicians."
+    },
+    {
+     "t": "p",
+     "x": "In India, allow for repeat imaging and possible changes in the treatment plan. Arrange a responsible attendant for discharge when recommended. Before returning home, obtain the radiation summary, follow-up dates, imaging requirements, medication instructions and a clear emergency plan. The treating team should assess fitness to fly, taking neurological symptoms, recent surgery, seizure control and other medical conditions into account."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning Gamma Knife in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When Gamma Knife radiosurgery is recommended, having an independent perspective brings reassurance, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send medical records and original imaging for specialist opinions across suitable centres evaluating the target, alternatives and any extra investigations, never assuming every referral needs radiosurgery. Personalised written estimates clarify planning scans, immobilisation, additional fractions and immediate follow-up so you can plan confidently, while visa decisions, hospital scheduling and clinical plans rest with authorities and doctors."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your attendant with medical visa documentation, airport transfers, accommodation, appointments, interpretation where required, admission or outpatient arrangements and oncology discussions. A dedicated contact supports hospital communication while clinicians manage prescriptions, planning and emergency care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate your treatment summary, follow-up instructions and the team's travel-fitness review. Because radiation effects require months or years of monitoring, we keep communication open with your local clinician afterwards. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about Gamma Knife",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is Gamma Knife an operation?"
+    },
+    {
+     "t": "p",
+     "x": "It is focused radiation, not open surgery. A frame may involve temporary pins, but the skull is not opened to remove the lesion."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it hurt?"
+    },
+    {
+     "t": "p",
+     "x": "Radiation delivery is not felt. Frame placement may cause pressure or discomfort; local anaesthesia and appropriate supportive care are used."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will my tumour disappear?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Stable size can be a satisfactory outcome in benign tumours. Cancer response is monitored with scans."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can all brain metastases be treated together?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Total volume, lesion location, functional status and cancer treatment options influence selection more than lesion count alone."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is Gamma Knife better than CyberKnife?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally superior. Compare the achievable plan, fractionation, disease-specific expertise and access to care."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can I avoid surgery for a large brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients may qualify for fractionated radiation. Significant pressure, uncertain pathology or urgent deterioration may favour surgery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I remain radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. The cobalt sources stay inside the treatment machine; external radiation does not make you radioactive."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can Gamma Knife cure an AVM immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. Closure is delayed and bleeding remains possible until complete obliteration is confirmed."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I stop facial pain medication afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Only with clinical guidance. Pain relief can take weeks or longer, and recurrence may occur."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is hearing guaranteed to remain normal?"
+    },
+    {
+     "t": "p",
+     "x": "No. Vestibular schwannoma and its treatment can both affect hearing. Baseline and follow-up audiometry are important."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can treatment be repeated?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes, after assessment of the diagnosis, previous dose distribution and risk to normal structures."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Your clinician determines this after assessing symptoms, recent interventions and fitness for the journey. There is no universal interval."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for Gamma Knife in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI images, reports, diagnosis, prior treatment details and current symptoms with Dr Dheeraj Bojwani Consultants to facilitate an appropriate specialist assessment. We can assist with a proposed treatment pathway, personalised estimate and international travel arrangements after medical review."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace an individual diagnosis or treatment recommendation. Independent qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Gamma Knife Radiosurgery in India - International Patient Guide",
+  "H1": "Gamma Knife Radiosurgery in India for International Patients",
+  "URL slug": "/gamma-knife-radiosurgery-in-india/",
+  "Primary keyword": "Gamma Knife radiosurgery in India",
+  "Secondary keywords": "Gamma Knife treatment cost in India; Gamma Knife brain tumour treatment; stereotactic Gamma Knife treatment",
+  "Search intent": "Clinical information and international treatment planning",
+  "Meta description": "Explore Gamma Knife radiosurgery in India, suitable conditions, clinical outcomes, risks, recovery and personalised treatment estimates.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "MedlinePlus. Stereotactic radiosurgery - Gamma Knife.",
+   "url": "https://www.medlineplus.gov/ency/article/007577.htm"
+  },
+  {
+   "n": 2,
+   "text": "ASTRO. Radiation therapy for brain metastases clinical guideline (2022).",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/rt-for-brain-metastases"
+  },
+  {
+   "n": 3,
+   "text": "Yamamoto et al. JLGK0901 prospective observational study (2014).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24621620/"
+  },
+  {
+   "n": 4,
+   "text": "ISRS. Vestibular schwannoma radiosurgery practice guideline (2017).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5675503/"
+  },
+  {
+   "n": 5,
+   "text": "Albano et al. Gamma Knife radiosurgery for pituitary tumors: meta-analysis (2021).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34638482/"
+  },
+  {
+   "n": 6,
+   "text": "Gamma Knife radiosurgery for cerebral AVMs: systematic review (2022).",
+   "url": "https://link.springer.com/article/10.1007/s10143-022-01751-1"
+  },
+  {
+   "n": 7,
+   "text": "Tuleasca et al. Stereotactic radiosurgery for trigeminal neuralgia (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29701555/"
+  },
+  {
+   "n": 8,
+   "text": "Palmisciano et al. Endocrine disorders after primary Gamma Knife radiosurgery (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35349010/"
+  },
+  {
+   "n": 9,
+   "text": "Hypofractionated Gamma Knife for large brain metastases (May 2026).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163019/"
+  },
+  {
+   "n": 10,
+   "text": "Fortis Healthcare. Gamma Knife Esprit introduction, Gurugram (2024).",
+   "url": "https://www.fortishealthcare.com/media-centre/press-release/fortis-memorial-research-institute-gurugram-unveils-south-asias-first-0"
+  },
+  {
+   "n": 11,
+   "text": "AERB. Radiation safety information for patients.",
+   "url": "https://www.aerb.gov.in/english/i-am-a-patient"
+  }
+ ]
+}

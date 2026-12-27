@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Percutaneous Cordotomy",
+ "fact_pills": [
+  "One-sided cancer pain",
+  "Spinal pain pathway",
+  "Through the skin",
+  "Less pain",
+  "Local + sedation",
+  "One to two hours",
+  "Often overnight",
+  "Often rapid",
+  "Individualised",
+  "Pain + cancer team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a needle reaching the upper spinal cord in the neck"
+  },
+  "surgical": {
+   "alt": "Illustrated cross-section of the spinal cord with a guided needle at the pain pathway",
+   "caption": "Treatment view: the guided needle reaches the pain pathway."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the spinal cord with strong pain signals",
+   "caption": "Before treatment: strong pain signals travel up the cord."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the spinal cord with the pain pathway interrupted",
+   "caption": "After treatment: the pain pathway is interrupted at one point."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point marked on the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of a needle entering the upper neck"
+  },
+  "step-3": {
+   "alt": "Illustration of a small treated area in the spinal cord"
+  },
+  "step-4": {
+   "alt": "Illustration of a small dressing on the neck"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Needle guided by imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Pain pathway treated."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Pain, movement, breathing checked."
+  }
+ ]
+}

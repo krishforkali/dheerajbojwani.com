@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Prenatal Fetal Spina Bifida Repair",
+ "fact_pills": [
+  "Selected fetuses",
+  "Protect spinal tissue",
+  "Mid-pregnancy",
+  "Open or fetoscopic",
+  "Mother + baby care",
+  "Several hours",
+  "Weeks",
+  "Possibly until birth",
+  "Mother + fetal team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a fetus in the womb during spina bifida repair"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a patch and skin closure over the fetal spine",
+   "caption": "Surgical view: a patch and skin cover the exposed spinal tissue."
+  },
+  "before": {
+   "alt": "Illustrated side view of a fetus with an open spinal defect and fluid leak",
+   "caption": "Before surgery: the open defect leaks spinal fluid."
+  },
+  "after": {
+   "alt": "Illustrated side view of a fetus with the back closed",
+   "caption": "After surgery: the closed back protects the spinal cord."
+  },
+  "step-1": {
+   "alt": "Illustration of the fetus reached in the womb"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed spinal tissue being freed"
+  },
+  "step-3": {
+   "alt": "Illustration of a covering being stitched over the defect"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Mother and baby prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Exposed tissue freed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering placed over the tissue."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Repair closed."
+  }
+ ]
+}

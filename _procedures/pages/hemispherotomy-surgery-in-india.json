@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Hemispherotomy",
+ "fact_pills": [
+  "One-sided epilepsy",
+  "Isolate one half",
+  "Vertical or lateral",
+  "General",
+  "Several hours",
+  "One to two weeks",
+  "Close observation",
+  "Weeks to months+",
+  "Several weeks+",
+  "Epilepsy + rehab team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain during hemispherotomy"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the disconnection line and ventricular corridor",
+   "caption": "Surgical view: a narrow corridor is used to divide connections."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with seizures spreading from one half",
+   "caption": "Before surgery: seizures spread from the diseased half."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a disconnection cut on one side",
+   "caption": "After surgery: the diseased half is isolated from the healthy half."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a narrow corridor through the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of brain connections being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Side and area confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Corridor to the pathways opened."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Connections divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Surgical site closed."
+  }
+ ]
+}

@@ -1,0 +1,846 @@
+{
+ "source": "Neuro_193_Intraoperative_MRI_Guided_Brain_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 193",
+ "title": "Intraoperative MRI-Guided Brain Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intraoperative MRI-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Brain tumour surgery balances removal against preservation of movement, speech and vision. Preoperative scans may become less accurate as the brain changes shape, and residual tumour may be difficult to see directly."
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative magnetic resonance imaging (iMRI) is an imaging technique used during selected neurosurgical procedures. It provides updated images while the patient is still undergoing surgery, allowing the team to reassess the operative findings, update navigation and decide whether additional tissue can be removed safely. It is an adjunct to surgery, not a separate cancer treatment, and does not involve ionising radiation."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment of whether iMRI is likely to change the surgical plan in your case."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intraoperative MRI-guided surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main purpose",
+       "Updated anatomical imaging and assessment of residual tumour during surgery"
+      ],
+      [
+       "Typical applications",
+       "Selected gliomas and pituitary tumours; other lesions on individual assessment"
+      ],
+      [
+       "Surgical access",
+       "Craniotomy or selected endoscopic transsphenoidal procedures"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; selected awake mapping protocols may incorporate iMRI"
+      ],
+      [
+       "Operating time",
+       "Several hours, depending on the operation and number of imaging sessions"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days; neurological or endocrine issues may extend admission"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; varies with diagnosis and functional status"
+      ],
+      [
+       "International stay",
+       "Allow several weeks and flexibility for pathology and postoperative reviews"
+      ],
+      [
+       "Specialist team",
+       "Cranial neurosurgeon, neuroradiologist, neuroanaesthetist and MR-trained staff"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations, not fixed timelines. The underlying surgery, rather than the MRI alone, determines most recovery requirements."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy, tumour margins and brain shift",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Brain networks support movement, language, memory and vision. Tumours may displace or infiltrate these networks and their connecting white matter pathways, making the functional boundary different from the visible tumour margin."
+    },
+    {
+     "t": "h3",
+     "x": "Why navigation can lose accuracy"
+    },
+    {
+     "t": "p",
+     "x": "Conventional neuronavigation matches a preoperative scan to the patient's anatomy. After the skull and membranes are opened, changes in fluid distribution, swelling, gravity and tissue removal can alter the relationship between the original images and current anatomy. This is called brain shift. Fresh imaging can help correct the navigational map, though registration and interpretation still need verification."
+    },
+    {
+     "t": "h3",
+     "x": "What the images show"
+    },
+    {
+     "t": "p",
+     "x": "Contrast-enhanced T1 imaging helps identify enhancing tumour, whereas T2 and FLAIR sequences can demonstrate non-enhancing abnormalities. In diffuse gliomas, these signals can reflect both tumour and other tissue changes. Microscopic infiltration extends beyond visible margins, so a scan without obvious residual tumour does not establish a cure. Functional mapping may identify tissue that must be preserved even when imaging suggests further removal is technically possible [1]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated using intraoperative MRI guidance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential role of imaging"
+     ],
+     "rows": [
+      [
+       "Diffuse lower-grade glioma",
+       "Reassess non-enhancing residual abnormalities and proximity to important pathways"
+      ],
+      [
+       "High-grade glioma or glioblastoma",
+       "Identify remaining contrast-enhancing tissue that may be safely accessible"
+      ],
+      [
+       "Selected recurrent glioma",
+       "Update anatomy altered by earlier surgery and treatment"
+      ],
+      [
+       "Pituitary macroadenoma",
+       "Assess suspected residual tumour beyond the endoscopic view"
+      ],
+      [
+       "Selected other intracranial tumours",
+       "Clarify residual volume or anatomical relationships when the findings could alter management"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Conventional surgery may suffice for well-defined lesions. Pituitary surgery must also preserve vision, hormonal function and nearby vascular structures [6]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for iMRI-guided brain surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates have surgically treatable lesions where a scan could alter resection. Specialists assess location, imaging, symptoms, previous treatment and independence. Glioma surgery must prioritise preservation of function."
+    },
+    {
+     "t": "p",
+     "x": "Existing implanted devices, previous aneurysm clips, metallic foreign bodies, limitations of anaesthetic monitoring and general medical fitness may affect eligibility. An implant described as MR Conditional can only be scanned under its specified conditions; its exact model and documentation must be reviewed. Some patients may need a conventional operating theatre instead [8]."
+    },
+    {
+     "t": "p",
+     "x": "A biopsy or non-operative treatment may be more appropriate when safe resection is unlikely to provide meaningful benefit. New seizures, sudden weakness, severe headache with vomiting, declining consciousness or rapidly worsening vision require urgent local medical assessment. Do not postpone emergency care to organise travel to India."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to intraoperative MRI",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some slow-growing lesions can be monitored. Medication, radiotherapy, chemotherapy or targeted therapy may be appropriate depending on diagnosis. For vulnerable locations, biopsy may be safer than extensive removal."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Surgical adjunct or strategy",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Preoperative neuronavigation",
+       "Suitable for many cases when anatomical changes are limited"
+      ],
+      [
+       "Intraoperative ultrasound",
+       "Provides repeated imaging with a different image quality and interpretation profile"
+      ],
+      [
+       "Fluorescence-guided surgery",
+       "Selected tumours where a suitable fluorescent agent can highlight abnormal tissue"
+      ],
+      [
+       "Awake mapping and stimulation",
+       "Evaluates essential language, motor or other functions during selected operations"
+      ],
+      [
+       "Endoscopic or microscopic surgery",
+       "Direct visualisation of the operative area; may be sufficient without updated MRI"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Methods may be combined. A multicentre comparison did not establish iMRI superiority over 5-ALA in newly diagnosed glioblastoma [5]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Preoperative evaluation establishes the surgical plan and MRI eligibility."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Establishes baseline strength, speech, vision, memory and independence"
+      ],
+      [
+       "Brain MRI with appropriate sequences",
+       "Defines location, tumour extent, oedema and relationship to important structures"
+      ],
+      [
+       "Functional MRI and diffusion tract imaging",
+       "May help anticipate functional regions and white matter pathways; not definitive substitutes for stimulation"
+      ],
+      [
+       "Previous scans and pathology",
+       "Distinguishes interval growth, recurrence and effects of previous treatment"
+      ],
+      [
+       "Visual and endocrine assessment",
+       "Important for lesions involving the pituitary gland or optic pathways"
+      ],
+      [
+       "MR safety screening",
+       "Checks implants, foreign bodies and conditions for safe imaging"
+      ],
+      [
+       "Blood tests and anaesthesia review",
+       "Evaluates bleeding risk, organ function and suitability for prolonged anaesthesia"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Contrast requires assessment of previous reactions and kidney function. Share all implant records and medication details; do not change prescriptions independently. Molecular pathology may guide further treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intraoperative MRI-guided brain surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation"
+    },
+    {
+     "t": "p",
+     "x": "The team screens patient and equipment, planning positioning and monitoring for surgery and imaging."
+    },
+    {
+     "t": "h3",
+     "x": "Initial tumour removal"
+    },
+    {
+     "t": "p",
+     "x": "The surgeon operates using the selected approach, such as craniotomy with microsurgical guidance or an endoscopic approach through the nose for a pituitary tumour. Navigation, stimulation mapping or other adjuncts may be used when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "Intraoperative scan"
+    },
+    {
+     "t": "p",
+     "x": "When assessment of the remaining lesion could be useful, surgery is paused. The team prepares the sterile field and ensures that monitoring and equipment meet the scanner's safety requirements. Depending on the suite design, the scanner or patient is moved into the imaging position. Appropriate sequences are obtained and reviewed."
+    },
+    {
+     "t": "h3",
+     "x": "Reassessment"
+    },
+    {
+     "t": "p",
+     "x": "The images may demonstrate unexpected residual tissue, changes in the surgical cavity or other findings. The navigation system can be updated. Further removal is considered only if it offers a worthwhile benefit without an unacceptable risk to neurological function."
+    },
+    {
+     "t": "h3",
+     "x": "Completion and observation"
+    },
+    {
+     "t": "p",
+     "x": "After reaching the safe endpoint, the team monitors neurological status and healing. Postoperative MRI and pathology may guide further treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of iMRI systems and associated techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "System or technique",
+      "Important considerations"
+     ],
+     "rows": [
+      [
+       "Integrated high-field MRI",
+       "Typically 1.5 or 3 tesla; supports detailed imaging but requires dedicated facilities and safety protocols"
+      ],
+      [
+       "Lower-field MRI",
+       "May allow a compact installation; image quality and available sequences differ by platform"
+      ],
+      [
+       "Movable magnet suite",
+       "Scanner moves to the operative area within a controlled environment"
+      ],
+      [
+       "Adjacent-room configuration",
+       "Patient is transferred to a linked imaging area using an approved workflow"
+      ],
+      [
+       "Updated neuronavigation",
+       "New scan data may improve anatomical localisation after tissue displacement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Field strength alone does not determine surgical quality. Experienced image interpretation, transfer protocols and functional assessment matter. Confirm suite suitability and a backup plan. iMRI itself involves no therapeutic implant."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Multimodal guidance combines anatomical imaging with tract imaging, mapping, ultrasound or fluorescence. Each dataset requires careful interpretation."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 Asia-Pacific review and expert consensus treated iMRI as an optional adjunct for high-grade glioma rather than an essential requirement for every centre, noting the limitations of regional evidence [7]. This is relevant when comparing hospitals with different equipment and resources."
+    },
+    {
+     "t": "p",
+     "x": "Image segmentation, automatic registration and computational models of tissue displacement are active areas of development. These tools may improve workflow but do not independently decide what tissue is safe to remove. Clinical validation and the approved intended use of the particular software and scanner matter. Confirm local device authorisation and institutional availability before planning treatment. No specific device approval in India is asserted here."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision brain surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumours close to functional networks"
+    },
+    {
+     "t": "p",
+     "x": "A scan may identify residual tumour near speech or motor pathways. Leaving a planned residual can be appropriate when further removal would threaten independence. The team should discuss how mapping results will influence its stopping point."
+    },
+    {
+     "t": "h3",
+     "x": "Previously treated tumours"
+    },
+    {
+     "t": "p",
+     "x": "Scarring and treatment-related enhancement complicate interpretation. Updated imaging may not distinguish viable tumour from treatment effects. Review prior pathology, operations and scans."
+    },
+    {
+     "t": "h3",
+     "x": "Large pituitary tumours"
+    },
+    {
+     "t": "p",
+     "x": "Residual tissue can be difficult to assess when it extends around the carotid artery or towards the cavernous sinus. Attempted removal must be balanced against the risk to vision, hormonal function and vascular structures. Further medication, observation or radiotherapy may be preferable."
+    },
+    {
+     "t": "h3",
+     "x": "Complex anaesthesia"
+    },
+    {
+     "t": "p",
+     "x": "Limited cardiopulmonary reserve or challenging monitoring may favour conventional guidance."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Assess residual tumour volume, neurological function, quality of life and progression-free or overall survival. The strongest direct evidence concerns radiographic resection."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Senft et al., 2011 randomised trial [2]",
+       "Among 49 eligible patients with contrast-enhancing gliomas, complete radiographic removal was achieved in 23/24 (96%) with iMRI versus 17/25 (68%) with conventional surgery. Small selected population."
+      ],
+      [
+       "High-field iMRI trial, 2024 [3]",
+       "In 321 glioma patients, median progression-free survival was 65.12 months with iMRI and 61.01 months with conventional navigation. Single-centre study with mixed glioma grades; results cannot be applied directly to every subtype."
+      ],
+      [
+       "Randomised-trial meta-analysis, 2025 [4]",
+       "Pooled odds of gross-total resection favoured iMRI (odds ratio 5.40; 95% CI 3.25–8.98). Surgery was longer by about 42 minutes on average; infection was increased in one study."
+      ],
+      [
+       "Pituitary surgery meta-analysis, 2022 [6]",
+       "Pooled complete removal rates were 66.8% with iMRI and 47.6% without it. Variation in tumour anatomy and study design limits individual predictions."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gross-total resection does not eliminate all tumour cells. Prognosis also depends on molecular diagnosis, grade, neurological status and further therapy. These endpoints cannot be combined into a universal success rate [1–6]."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intraoperative MRI-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful preparation and neurological observation support safety. Temporary fatigue, headache, swelling or functional changes may occur. Additional imaging can prolong anaesthesia, so its expected benefit must be weighed against patient tolerance."
+    },
+    {
+     "t": "p",
+     "x": "Brain surgery carries risks including bleeding, infection, seizures, CSF leakage, stroke and neurological injury that can cause lasting disability or death. Pituitary operations may also affect hormone production, vision and fluid balance. Updated imaging does not eliminate these risks. Further removal should not be undertaken merely to improve the appearance of a scan."
+    },
+    {
+     "t": "p",
+     "x": "MRI-specific precautions address magnetic attraction of unsafe objects, device malfunction, radiofrequency heating, burns and monitoring limitations. Contrast agents can cause adverse reactions when used. MR-compatible equipment, documented implant screening and emergency procedures are essential [8]. Your treating team will explain individual risks and how they plan to manage them."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, pain control and review of postoperative imaging where indicated"
+      ],
+      [
+       "First week",
+       "Gradual mobilisation, wound review and assessment of assistance needs"
+      ],
+      [
+       "Weeks 2–6",
+       "Progressive activity; pathology review and oncology or endocrine planning"
+      ],
+      [
+       "Following months",
+       "Individual rehabilitation, surveillance imaging and disease-specific treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Some patients need speech therapy, physiotherapy, occupational therapy or cognitive rehabilitation. Pituitary patients may require hormone testing and monitoring for disturbances of water and sodium balance. Follow the team's restrictions on driving, lifting and strenuous exercise, and clarify how medicines should be adjusted."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, confusion, seizure, severe or worsening headache, loss of consciousness, sudden visual change, chest pain or breathlessness requires emergency assessment. Fever, increasing wound redness or clear fluid leakage from the wound or nose warrants urgent medical review. After pituitary surgery, excessive thirst, marked urination or severe nausea also requires prompt assessment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for intraoperative MRI-guided brain surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialist neuro-oncology services"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary centres advertise dedicated iMRI-equipped neurosurgical facilities [9]. For patients with tumours near important brain networks, consultation with a team that regularly uses updated imaging alongside functional assessment may help clarify the surgical options. The relevant question is how the scan will alter decisions, not simply whether the centre has installed a scanner."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated multidisciplinary planning"
+    },
+    {
+     "t": "p",
+     "x": "Neuro-oncology care can involve neuroradiology, neuropathology, radiation oncology, medical oncology, neuroanaesthesia and rehabilitation. For pituitary disease, endocrine and ophthalmic expertise is especially relevant. Patients can seek a coordinated plan covering diagnosis, surgery and the next phase of treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Comparison of imaging alternatives"
+    },
+    {
+     "t": "p",
+     "x": "Specialist opinions can help establish whether iMRI, ultrasound, fluorescence, awake mapping or conventional navigation best suits a specific lesion. Where a scan adds little clinical value, a simpler approach may be preferable. Ask what additional capabilities are available at the proposed operation and whether they are routinely used together."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and logistical planning"
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may offer a different cost structure from care in a patient's home country. Evaluate the entire pathway, including further cancer therapy, molecular tests, rehabilitation and accommodation. Advance consultation may support scheduling, but urgent symptoms should always be assessed locally."
+    },
+    {
+     "t": "h3",
+     "x": "Quality and continuing care"
+    },
+    {
+     "t": "p",
+     "x": "Verify current hospital accreditation through the relevant directory"
+    },
+    {
+     "t": "p",
+     "x": "[10], and confirm the unit's imaging safety arrangements, critical care and emergency services. Accreditation alone does not establish procedure-specific expertise. Arrange access to rehabilitation and a local clinician for follow-up after returning home. A comprehensive care plan may be more valuable than an isolated technology-focused package."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of intraoperative MRI-guided brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the operation, lesion complexity, MRI suite usage, scan sessions, anaesthesia, monitoring, pathology and inpatient care. Confirm whether repeat scans incur additional charges."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgical and anaesthetic fees",
+       "Additional operating time or unplanned procedures"
+      ],
+      [
+       "Specified iMRI session or suite charge",
+       "Repeat scanning, contrast and navigation charges"
+      ],
+      [
+       "Standard hospital accommodation",
+       "Extended admission or intensive care"
+      ],
+      [
+       "Routine tests and inpatient medicines",
+       "Molecular pathology, specialised monitoring and devices"
+      ],
+      [
+       "Initial postoperative review",
+       "Radiotherapy, chemotherapy, rehabilitation and ongoing imaging"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised estimate including possible additional care, travel, accommodation and attendant support. We facilitate comparisons of equivalent clinical plans."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Assess experience with the specific tumour and approach. Ask how scan findings and mapping influence resection decisions. Verify trained MR personnel, neuroanaesthesia, pathology and critical care."
+    },
+    {
+     "t": "p",
+     "x": "Ask about audited neurological outcomes, residual volumes, emergency arrangements, scanner availability and implant screening. Seek a second opinion when surgical plans differ."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share original DICOM scans, radiology reports, pathology, prior treatment summaries, neurological symptoms, medication lists and implant identification cards. Clarify whether the proposed surgery is time-sensitive and whether you are fit to travel. Obtain a preliminary clinical plan and written estimate, with flexibility for the findings of in-person assessment."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the operative and imaging plan after examination. Allow time for postoperative pathology and discussion of further treatment. An attendant may help with mobility, communication and accommodation arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain explicit clearance for flying; recent cranial surgery, residual intracranial air, seizures, immobility and clot risk require individual assessment [11]. Carry operative records, original imaging, pathology and molecular results, medication instructions and the surveillance plan. Coordinate oncology or endocrine follow-up locally before leaving India."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning iMRI-guided brain surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering brain surgery with intraoperative MRI raises natural questions about advanced imaging, neurological safety and ongoing cancer care, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we transfer your MRI images and prior medical records for specialist review, arrange second opinions and identify teams experienced in your tumour type. We help clarify the surgical approach, expected role of intraoperative MRI and alternative guidance methods—as treating specialists, not our consultancy, determine suitability—alongside personalised written estimates comparing inclusions, admission and rehabilitation needs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we handle medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation where required, admission and discharge logistics, and postoperative rehabilitation planning. A dedicated contact facilitates smooth communication with your clinical team so your family can concentrate on healing."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up reviews, complete medical documentation and safe return preparations. Clinical decisions and fitness-to-travel clearance always remain with your treating doctors, and we endeavour to maintain communication between you and your specialists afterwards for a clear continuing-care pathway. Have questions or scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about intraoperative MRI",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is iMRI a separate operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is an imaging adjunct used during a planned neurosurgical operation to obtain updated anatomical information."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does the scanner operate on the tumour?"
+    },
+    {
+     "t": "p",
+     "x": "No. The surgeon performs the operation. The images support assessment and decision-making."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can iMRI detect every tumour cell?"
+    },
+    {
+     "t": "p",
+     "x": "No. Microscopic infiltration may extend beyond the visible imaging abnormality, particularly with diffuse glioma."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does it replace awake brain mapping?"
+    },
+    {
+     "t": "p",
+     "x": "No. MRI shows anatomy, whereas stimulation mapping helps identify essential functional regions. Both may be useful."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can I have iMRI with a pacemaker or other implant?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the exact device, approved scanning conditions and surgical monitoring requirements. Provide documentation for specialist review."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will iMRI make my surgery longer?"
+    },
+    {
+     "t": "p",
+     "x": "It can add time for safety preparation, scanning, interpretation and any further resection. The duration varies."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is high-field MRI always preferable?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Image requirements, the suite workflow, safety and expertise all influence the choice."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can it be used for recurrent tumours?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit, although prior surgery and radiation can make scan interpretation more challenging."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does a clear scan mean I do not need radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "No. Further treatment depends on pathology, molecular features and the overall oncology plan."
+    },
+    {
+     "t": "h3",
+     "x": "10. Do I still need postoperative imaging?"
+    },
+    {
+     "t": "p",
+     "x": "Often yes. The team determines the timing and sequences needed for a baseline assessment and ongoing surveillance."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I get a quotation before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We can facilitate a preliminary itemised estimate following specialist review. The plan may change after examination."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual clearance. Neurological stability, healing, intracranial air and further treatment needs may affect timing."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for iMRI-guided brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If you have been advised to undergo glioma, pituitary or other selected brain tumour surgery, share your recent MRI images and reports, pathology and medical history with us. We can facilitate specialist opinions, suitable hospital options and personalised estimates, including whether updated intraoperative imaging is expected to improve the operative plan."
+    },
+    {
+     "t": "p",
+     "x": "This information is educational and does not replace individual medical assessment. The final treatment recommendation and travel clearance must come from qualified treating clinicians. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intraoperative MRI-Guided Brain Surgery in India | iMRI",
+  "H1": "Intraoperative MRI-Guided Brain Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/intraoperative-mri-guided-brain-surgery-in-india/",
+  "Primary keyword": "Intraoperative MRI-guided brain surgery in India",
+  "Secondary keywords": "iMRI brain tumour surgery India; intraoperative MRI for glioma; MRI-guided neurosurgery cost in India",
+  "Search intent": "Clinical education, comparison of surgical guidance and international patient enquiries",
+  "Meta description": "Explore intraoperative MRI-guided brain surgery in India, clinical evidence, safety, costs, recovery and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; describe iMRI as a surgical adjunct."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. Nat Rev Clin Oncol, 2021.",
+   "url": "https://www.nature.com/articles/s41571-020-00447-z"
+  },
+  {
+   "n": 2,
+   "text": "Senft et al. Intraoperative MRI guidance and extent of resection in glioma surgery: randomised controlled trial. Lancet Oncol, 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21868284/"
+  },
+  {
+   "n": 3,
+   "text": "Effect of high-field iMRI guided resection in cerebral glioma surgery: randomised clinical trial. Eur J Cancer, 2024.",
+   "url": "https://doi.org/10.1016/j.ejca.2024.113528"
+  },
+  {
+   "n": 4,
+   "text": "Efficacy and safety of intraoperative MRI in glioma surgery: meta-analysis of prospective randomised trials. J Neurosurg, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39642374/"
+  },
+  {
+   "n": 5,
+   "text": "Intraoperative MRI-guided resection is not superior to 5-ALA guidance in newly diagnosed glioblastoma: prospective controlled multicentre trial, 2023.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730068/"
+  },
+  {
+   "n": 6,
+   "text": "Impact of intraoperative MRI on outcomes after transsphenoidal resection of pituitary adenoma: systematic review and meta-analysis, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35977684/"
+  },
+  {
+   "n": 7,
+   "text": "Intraoperative technologies in high grade glioma surgery: strategic implementation for Asia-Pacific centers, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42225018/"
+  },
+  {
+   "n": 8,
+   "text": "American College of Radiology. MR Safety Resources and 2026 Manual on MR Safety.",
+   "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/radiology-safety/mr-safety"
+  },
+  {
+   "n": 9,
+   "text": "Apollo Hospitals. Brain and Spine Suite: intraoperative MRI facility description. Availability source only.",
+   "url": "https://www.apollohospitals.com/procedures/brain-and-spine-suite"
+  },
+  {
+   "n": 10,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 11,
+   "text": "CDC Yellow Book. Medical tourism: international travel and surgical care.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

@@ -1,0 +1,813 @@
+{
+ "source": "Neuro_180_CyberKnife_Radiosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 180",
+ "title": "CyberKnife Radiosurgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of CyberKnife radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A diagnosis of a brain tumour, an abnormal cluster of blood vessels or persistent facial pain can raise difficult questions about the need for open surgery. CyberKnife is one way of delivering stereotactic radiation to carefully selected targets without making a surgical incision. It uses a compact linear accelerator mounted on a robotic arm and computer-guided imaging to direct high-energy X-rays towards a precisely defined area. The name describes a treatment platform, not a surgical blade."
+    },
+    {
+     "t": "p",
+     "x": "Treatment goals differ: control of tumour growth, AVM closure or relief of facial pain. This guide concentrates on intracranial treatment rather than stereotactic body radiotherapy."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review of your diagnosis, imaging and previous treatment before you decide whether travelling to India for CyberKnife is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "CyberKnife: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Treatment type",
+       "Robotic image-guided stereotactic radiation"
+      ],
+      [
+       "Intracranial targets",
+       "Selected brain tumours, postoperative cavities, AVMs and trigeminal nerve targets"
+      ],
+      [
+       "Incision or implant",
+       "Neither is ordinarily required for intracranial treatment"
+      ],
+      [
+       "Immobilisation",
+       "Individually fitted thermoplastic head mask"
+      ],
+      [
+       "Anaesthesia",
+       "Usually none in cooperative adults; sedation or anaesthesia may be needed in selected cases"
+      ],
+      [
+       "Treatment schedule",
+       "One session or several fractions, according to clinical indication"
+      ],
+      [
+       "Session duration",
+       "Commonly tens of minutes to an hour or longer, depending on the plan"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient if medically stable"
+      ],
+      [
+       "Initial recovery",
+       "Often days; neurological illness may require longer support"
+      ],
+      [
+       "India stay",
+       "Allow time for assessment, planning, all fractions and review; often several days to two weeks or longer"
+      ],
+      [
+       "Specialist team",
+       "Radiation oncologist, medical physicist, radiation therapists and relevant neurosurgical specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates vary with investigations, symptoms and planning complexity."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the target and radiation mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "CyberKnife delivers radiation through multiple paths that intersect at a planned target. The intention is to concentrate the therapeutic dose in the abnormal tissue while limiting exposure to surrounding structures. The brainstem, optic pathways, cochlea and normal brain require individual protection. Image guidance helps account for positioning changes, but cannot eliminate biological radiation effects or all uncertainty in identifying target boundaries. [1]"
+    },
+    {
+     "t": "p",
+     "x": "In a tumour, radiation damages cellular DNA and inhibits growth. A treated lesion may remain visible for years, and stable size can represent successful treatment. In an arteriovenous malformation (AVM), radiation gradually causes abnormal vessels to close. With trigeminal neuralgia, the target is a portion of the sensory nerve rather than a tumour. Radiation modifies pain transmission; it does not physically separate a compressing blood vessel from the nerve."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with CyberKnife radiosurgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential clinical objective"
+     ],
+     "rows": [
+      [
+       "Brain metastases",
+       "Control selected lesions while limiting radiation to uninvolved brain"
+      ],
+      [
+       "Resected brain metastasis",
+       "Reduce recurrence risk at the surgical cavity"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Arrest growth and preserve remaining function where possible"
+      ],
+      [
+       "Selected meningioma",
+       "Control a small or residual lesion without another operation"
+      ],
+      [
+       "Selected pituitary adenoma",
+       "Control residual or recurrent disease when safely separated from critical structures"
+      ],
+      [
+       "Cerebral AVM",
+       "Achieve gradual closure of abnormal vascular connections"
+      ],
+      [
+       "Trigeminal neuralgia",
+       "Reduce disabling attacks in selected medically refractory cases"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Diffuse infiltrating gliomas generally require disease-specific treatment rather than CyberKnife alone. Hormone-producing pituitary tumours require ongoing endocrine management."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for CyberKnife?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team considers the diagnosis, lesion volume, proximity to critical structures, neurological symptoms and the expected course of the underlying disease. For metastases, overall intracranial tumour burden, systemic cancer status, performance status and available systemic therapies matter alongside the number of lesions. International guidelines support SRS for selected patients with limited metastases and conditionally extend consideration to some patients with additional lesions. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "A patient with a small growing vestibular schwannoma may reasonably consider radiosurgery, observation or microsurgery. A large mass causing severe brainstem compression may require surgical decompression instead. Radiosurgery also cannot supply tissue for pathological diagnosis when the nature of a lesion is uncertain. Patients who cannot tolerate immobilisation or who have already received high radiation doses need additional assessment."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency local care for sudden weakness, severe new headache, a first seizure, declining consciousness or rapidly deteriorating vision. Do not delay urgent neurological treatment while arranging overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to CyberKnife",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "MRI surveillance",
+       "Small stable benign tumours without threatening symptoms"
+      ],
+      [
+       "Microsurgical removal",
+       "Need for tissue diagnosis, rapid relief of compression or removal of an accessible lesion"
+      ],
+      [
+       "Gamma Knife or other LINAC SRS",
+       "Equivalent therapeutic intent when a suitable plan and experienced team are available"
+      ],
+      [
+       "Conventional fractionated radiotherapy",
+       "Larger or diffuse targets, or proximity to radiosensitive structures"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Selected extensive metastatic disease; cognitive-sparing approaches when suitable"
+      ],
+      [
+       "Systemic cancer treatment",
+       "Tumour-specific targeted therapy, immunotherapy or other regimens as indicated"
+      ],
+      [
+       "AVM surgery or embolisation",
+       "Selected vascular anatomy or staged multimodal treatment"
+      ],
+      [
+       "Medication or nerve procedures",
+       "Trigeminal neuralgia, depending on diagnosis, response and operative fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For advanced cancer with limited functional reserve, symptom-directed supportive care may be preferable to further radiation."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Clinical and neurological examination",
+       "Establishes symptoms, functional status and baseline deficits"
+      ],
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines the number, size and boundaries of lesions"
+      ],
+      [
+       "Thin-slice planning CT",
+       "Supports radiation calculation and spatial registration"
+      ],
+      [
+       "Previous histology and cancer staging",
+       "Establishes disease type and wider treatment priorities"
+      ],
+      [
+       "Angiography for AVM",
+       "Identifies the nidus, feeding arteries and draining veins"
+      ],
+      [
+       "Audiogram for vestibular schwannoma",
+       "Records serviceable hearing before treatment"
+      ],
+      [
+       "Pituitary hormone and visual assessment",
+       "Identifies endocrine dysfunction or visual pathway vulnerability"
+      ],
+      [
+       "High-resolution cranial nerve MRI",
+       "Helps distinguish causes of trigeminal neuralgia"
+      ],
+      [
+       "Previous radiation plans",
+       "Enables assessment of cumulative exposure and overlapping targets"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MRI and CT are aligned for planning. If contrast or MRI is contraindicated, the team assesses alternatives. Disclose implanted devices, pregnancy possibility, allergies, claustrophobia and medicines."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is CyberKnife radiosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Assessment and simulation"
+    },
+    {
+     "t": "p",
+     "x": "After the treatment decision, staff fit a mask that holds the head in a reproducible position. Planning scans are acquired, and the team explains the schedule, comfort measures and how to communicate during delivery."
+    },
+    {
+     "t": "h3",
+     "x": "Individual treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "The radiation oncologist outlines the target and surrounding sensitive tissues. Medical physicists help calculate and evaluate the dose distribution. The team reviews target coverage, dose limits and the accuracy of the plan before delivery. This work can take longer than the actual treatment appointment."
+    },
+    {
+     "t": "h3",
+     "x": "Robotic radiation delivery"
+    },
+    {
+     "t": "p",
+     "x": "You lie on the treatment couch while the machine moves around you without touching the body. Imaging checks the position of the skull and enables corrections during treatment. Staff supervise from outside the shielded room and can communicate with you. Radiation is not felt as it is delivered. [1]"
+    },
+    {
+     "t": "h3",
+     "x": "Observation and discharge"
+    },
+    {
+     "t": "p",
+     "x": "Stable patients can generally leave after assessment. If treatment is divided into fractions, the next appointment is arranged. Your specialist explains medication, expected symptoms and when follow-up imaging is required. You do not become radioactive after external-beam CyberKnife treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of CyberKnife treatment and platform comparisons",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Single-fraction intracranial SRS",
+       "Suitable for selected compact targets; requires acceptable normal-tissue exposure"
+      ],
+      [
+       "Hypofractionated stereotactic radiotherapy",
+       "Distributes the total course over several sessions; useful for some larger or sensitive targets"
+      ],
+      [
+       "Staged treatment",
+       "Selected complex lesions treated in separate planned stages; not routine for all patients"
+      ],
+      [
+       "Robotic LINAC (CyberKnife)",
+       "Flexible beam directions and image-guided frameless delivery"
+      ],
+      [
+       "Gamma Knife",
+       "Dedicated intracranial system using cobalt sources; frame or mask depends on platform"
+      ],
+      [
+       "Other LINAC stereotactic systems",
+       "Use different beam-shaping and image-guidance strategies; may offer efficient treatment of multiple targets"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fractionation is not unique to one brand. Compare target coverage, normal-tissue exposure, verification, patient comfort and evidence for the indication."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Robotic delivery enables numerous non-coplanar beam directions, while repeated imaging supports position correction. Collimator options help shape dose around irregular lesions; more beams do not necessarily improve outcomes."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 CyberChallenge phase II trial protocol compares robotic stereotactic radiotherapy with a hippocampus-sparing whole-brain strategy incorporating a boost for patients with multiple brain metastases. The study is designed to clarify which patients benefit from the different approaches. A protocol describes planned research, not completed evidence of superiority. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian facilities advertise newer CyberKnife models. The specific equipment, commissioning, treatment expertise and regulatory permissions should be verified for the chosen facility, rather than inferred from the manufacturer or model name. [10,11]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multiple-target and repeat treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For multiple metastases, total exposed volume and protection of sensitive structures matter. New lesions do not necessarily indicate failure at an earlier target."
+    },
+    {
+     "t": "p",
+     "x": "When a previously irradiated tumour enlarges, recurrence and radiation injury can resemble each other on imaging. Advanced imaging, serial scans or occasionally tissue sampling may clarify the diagnosis. Repeat radiation must account for the earlier dose distribution and interval since treatment; alternative surgery or medical management may be preferable."
+    },
+    {
+     "t": "p",
+     "x": "For a residual AVM, further treatment depends on angiographic findings and bleeding history. Repeating trigeminal nerve irradiation can improve recurrent pain in selected patients but increases concern about bothersome sensory loss. [5,6]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Brain metastases"
+    },
+    {
+     "t": "p",
+     "x": "A February 2026 publication examined CyberKnife fractionated treatment of large metastases from lung or breast cancer in a single-centre cohort. Its restricted population and non-randomised design limit extrapolation to other diagnoses or to comparison with surgery. A separate April 2026 prospective single-centre study evaluated treatment in patients receiving immunotherapy or targeted therapy, emphasising the need to coordinate systemic treatment and surveillance. [7,8]"
+    },
+    {
+     "t": "h3",
+     "x": "Vestibular schwannoma"
+    },
+    {
+     "t": "p",
+     "x": "A March 2026 meta-analysis of 15 retrospective studies (2,018 patients, mean follow-up 40 months) estimated 96% local control and 73% hearing preservation. The authors noted that longer-term results remain underexplored. These outcomes cannot establish superiority over Gamma Knife; baseline hearing and tumour characteristics influence results. [9]"
+    },
+    {
+     "t": "h3",
+     "x": "Cerebral AVM"
+    },
+    {
+     "t": "p",
+     "x": "An August 2026 meta-analysis combined 15 retrospective cohorts involving 1,101 patients. Complete closure was estimated at 59% over a median follow-up of 38.6 months; bleeding after treatment was reported in a pooled 5%. Variation in lesion characteristics and lack of direct comparative trials limit certainty. [5]"
+    },
+    {
+     "t": "h3",
+     "x": "Trigeminal neuralgia"
+    },
+    {
+     "t": "p",
+     "x": "A prospective series of 138 patients reported estimated adequate pain control of 93.5% at six months and 76% at three years, using BNI grades I–IIIa. About 24% underwent another treatment. These endpoints do not all represent medication-free relief. [6]"
+    },
+    {
+     "t": "p",
+     "x": "Local control is distinct from overall survival; no single success rate applies."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of CyberKnife",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, precise planning and verification of radiation delivery help manage treatment risk. Temporary fatigue, headache, nausea or discomfort from the mask can occur. Swelling around a treated lesion may worsen existing symptoms and sometimes requires prescribed corticosteroids or additional hospital care."
+    },
+    {
+     "t": "p",
+     "x": "Delayed radiation injury, including radionecrosis, may cause seizures, neurological impairment or persistent symptoms. Tumours near the optic pathways, brainstem or auditory nerves pose particular planning challenges, and loss of vision or hearing can be permanent. Trigeminal neuralgia treatment can result in facial numbness, unpleasant altered sensation or rarely severe persistent pain. AVMs can still bleed until closure is confirmed."
+    },
+    {
+     "t": "p",
+     "x": "Serious radiation injury or haemorrhage can be life-threatening. The absence of a surgical incision does not make radiosurgery risk-free. Your team should explain the material risks of the specific plan, including the consequences of no treatment, and arrange monitoring appropriate to your diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Period",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Rest if tired; arrange accompaniment if advised, particularly after sedation"
+      ],
+      [
+       "First few days",
+       "Resume light activity as tolerated; follow the prescribed medicines plan"
+      ],
+      [
+       "Following weeks",
+       "Review symptoms, taper medicines only under supervision, and arrange rehabilitation if needed"
+      ],
+      [
+       "Subsequent months",
+       "MRI surveillance; hearing, endocrine or neurological tests as appropriate"
+      ],
+      [
+       "Longer term",
+       "Monitor delayed radiation effects, tumour growth or AVM closure"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pain relief in trigeminal neuralgia may take weeks or longer. Continue prescribed medication until the clinician advises tapering. Cancer patients may need further systemic treatment; patients with balance problems or neurological deficits may benefit from physiotherapy or occupational therapy. Do not assume that an unchanged early scan means treatment failure."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assessment for new seizures, sudden weakness, loss of vision, severe escalating headache, confusion, repeated vomiting or reduced consciousness. Obtain explicit fitness-to-fly advice, particularly if cerebral swelling, seizures or recent surgery are present."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for CyberKnife radiosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist assessment before treatment"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian cancer and neurosciences centres offer robotic stereotactic radiotherapy alongside other radiation platforms, neurosurgery and medical oncology. This can be valuable when a patient needs a choice between focused radiation, surgery or an alternative systemic treatment. The appropriate centre is one that has experience with your condition, rather than simply a facility that owns the machine. [11]"
+    },
+    {
+     "t": "h3",
+     "x": "Integrated radiation planning"
+    },
+    {
+     "t": "p",
+     "x": "For a lesion near the optic nerves or brainstem, access to high-quality imaging, medical physics expertise and multidisciplinary review is particularly important. Patients with brain metastases may benefit from coordinated medical oncology and radiation appointments, while those with vestibular schwannoma may require audiology and skull base assessment. For an AVM, availability of vascular neurosurgical and interventional neuroradiology expertise supports evaluation of the alternative treatments."
+    },
+    {
+     "t": "h3",
+     "x": "Practical care arrangements"
+    },
+    {
+     "t": "p",
+     "x": "A short outpatient radiation course may reduce the need for inpatient accommodation when compared with an indicated open operation, although these treatments are not interchangeable. India may offer a financially viable option for some international families, depending on the treatment plan, imaging needs and travel costs. Request comparable written estimates and check what follow-up is included. Accreditation and radiation-facility permissions should be checked individually. [10]"
+    },
+    {
+     "t": "p",
+     "x": "Acute raised intracranial pressure or neurological deterioration requires immediate local treatment, not travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of CyberKnife radiosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A personalised estimate depends on the number and complexity of targets, planning investigations, number of fractions and prior treatment. A small benign lesion and multiple metastatic targets may require very different planning resources even when the same equipment is used."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Specialist consultation",
+       "Multidisciplinary and second-opinion charges"
+      ],
+      [
+       "Simulation and imaging",
+       "Mask, planning CT, MRI and contrast charges"
+      ],
+      [
+       "Radiation planning and delivery",
+       "All intended fractions, physics checks and treatment fees"
+      ],
+      [
+       "Supportive treatment",
+       "Medicines, observation, anaesthesia if necessary"
+      ],
+      [
+       "Additional care",
+       "Unplanned admission, further procedures or repeat imaging"
+      ],
+      [
+       "Follow-up",
+       "Post-treatment consultation and reports; clarify overseas review arrangements"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Travel, visas, accommodation and an attendant's expenses should be budgeted separately. Ask whether changes in the treatment plan would alter the quotation. Never omit necessary fractions or tests to fit a package. We assist with itemised estimates."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a radiation oncologist experienced in intracranial stereotactic treatment and a dedicated medical physics team. Confirm that the radiotherapy facility has relevant Atomic Energy Regulatory Board (AERB) permissions, appropriate quality assurance and access to emergency neurological care. [10]"
+    },
+    {
+     "t": "p",
+     "x": "Ask who reviews target delineation and how the team checks the delivered plan. For brain metastases, discuss coordination with systemic treatment. For benign tumours, ask about long-term functional outcomes, not only radiographic control. For AVMs, confirm the arrangements for definitive assessment of closure. Assess experience and follow-up capacity alongside equipment specifications."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your CyberKnife treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before departure, share MRI images in DICOM format, the radiology report, pathology, current prescriptions and any earlier radiation plans. Obtain a preliminary specialist opinion and discuss urgency, expected session count, whether you need an attendant and possible alternatives. Confirm that local clinicians consider you medically stable for travel."
+    },
+    {
+     "t": "p",
+     "x": "In India, allow for new planning scans and possible changes in the recommended treatment after examination. Complete all prescribed sessions and have a final review before departure. Obtain a treatment summary that records targets, dose, fractionation and dates, together with relevant imaging and medication instructions. Arrange follow-up with a clinician in your home country and establish how the treating team can be contacted for specialist advice."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning CyberKnife in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering CyberKnife radiosurgery abroad brings many questions about timing and follow-up, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share diagnostic reports and digital images for specialist second opinions across suitable centres, clarifying whether CyberKnife, another radiation platform, observation or surgery is most suitable so you understand the proposed treatment course beforehand. Personalised written quotations detail inclusions and potential extra costs, helping you choose accommodation suited to repeated outpatient visits or supervised hospital care before committing to travel."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your attendant with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation where required, admission or discharge formalities and rehabilitation arrangements. A dedicated contact supports team communication while qualified clinicians retain responsibility for medical decisions, radiation prescriptions and emergency care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate final consultations, treatment summaries, relevant imaging records and the team's travel-fitness assessment. Because radiation outcomes evolve over months or years, we facilitate ongoing follow-up communication between your home-country doctors and Indian specialist afterwards. Have a question or scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about CyberKnife",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is CyberKnife a surgical operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It delivers focused external-beam radiation without an incision. It does not remove tissue or provide a pathology specimen."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it suitable for every brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "No. Diagnosis, size, location, previous radiation and the need for immediate decompression determine suitability."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is CyberKnife better than Gamma Knife?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally better. A clinically appropriate radiation plan and experienced team matter more than brand alone."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will I need a head frame?"
+    },
+    {
+     "t": "p",
+     "x": "Intracranial CyberKnife generally uses a fitted mask rather than a skull-fixed frame. You must still remain suitably positioned."
+    },
+    {
+     "t": "h3",
+     "x": "5. How many sessions will I need?"
+    },
+    {
+     "t": "p",
+     "x": "Some treatments use one session; others require several. Your radiation oncologist decides after evaluating the target and nearby tissues."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is the radiation painful?"
+    },
+    {
+     "t": "p",
+     "x": "The radiation itself is not felt. Tell staff about discomfort, anxiety or difficulty remaining still during planning and treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can a brain tumour disappear immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. The response is usually gradual. A stable lesion can represent successful control, and temporary enlargement may occur."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can CyberKnife treat several brain metastases?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients can receive treatment to multiple lesions. Overall tumour volume, systemic disease and normal brain exposure matter."
+    },
+    {
+     "t": "h3",
+     "x": "9. When is an AVM considered closed?"
+    },
+    {
+     "t": "p",
+     "x": "Closure is generally delayed and requires specialist imaging assessment, often catheter angiography. Bleeding risk persists until obliteration."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can facial pain medication stop after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Not immediately without advice. Pain relief may be delayed; taper medication only as directed by the treating clinician."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I receive CyberKnife after previous radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. The team must review previous dose distributions and assess cumulative radiation injury risk."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I travel home?"
+    },
+    {
+     "t": "p",
+     "x": "After the full course and clinical review, if the team confirms travel fitness. Swelling, seizures or recent surgery may delay travel."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for CyberKnife in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your medical history, recent imaging, diagnosis, previous treatment details and current symptoms with Dr Dheeraj Bojwani Consultants. We facilitate review by an appropriate specialist and help you obtain an individualised treatment plan and written estimate. Final recommendations depend on clinical assessment and radiation planning."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace medical advice. Independent specialist review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "CyberKnife Radiosurgery in India | International Patients",
+  "H1": "CyberKnife Radiosurgery in India for International Patients",
+  "URL slug": "/cyberknife-radiosurgery-in-india/",
+  "Primary keyword": "CyberKnife radiosurgery in India",
+  "Secondary keywords": "Robotic stereotactic radiosurgery India; CyberKnife brain tumour treatment; CyberKnife treatment cost in India",
+  "Search intent": "Clinical information and international treatment planning.",
+  "Meta description": "Explore CyberKnife radiosurgery in India, suitable conditions, clinical outcomes, risks, personalised costs and international patient assistance.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "CyberKnife: robotic radiation delivery and image guidance (manufacturer technical overview).",
+   "url": "https://cyberknife.com/cyberknife-how-it-works/"
+  },
+  {
+   "n": 2,
+   "text": "ASTRO. Radiation therapy for brain metastases guideline, 2022.",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/rt-for-brain-metastases"
+  },
+  {
+   "n": 3,
+   "text": "ASCO/ASTRO/SNO. Treatment of brain metastases guideline, 2021.",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/brain-metastases-joint-guideline"
+  },
+  {
+   "n": 4,
+   "text": "CyberChallenge trial protocol. Trials, 2026.",
+   "url": "https://doi.org/10.1186/s13063-026-10113-x"
+  },
+  {
+   "n": 5,
+   "text": "Hassan et al. CyberKnife cerebral AVM outcomes: systematic review and meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42541622/"
+  },
+  {
+   "n": 6,
+   "text": "Image-guided robotic radiosurgery for trigeminal neuralgia, 2018.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6195178/"
+  },
+  {
+   "n": 7,
+   "text": "Peng et al. CyberKnife for large brain metastases: cohort study, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41230821/"
+  },
+  {
+   "n": 8,
+   "text": "Di Franco et al. CyberKnife with immunotherapy or targeted therapy, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41791143/"
+  },
+  {
+   "n": 9,
+   "text": "Brown et al. CyberKnife for vestibular schwannomas: systematic review, 2026.",
+   "url": "https://scholar.barrowneuro.org/ent-and-skull-base-surgery/166/"
+  },
+  {
+   "n": 10,
+   "text": "AERB. Licensing and consenting of radiation facilities.",
+   "url": "https://www.aerb.gov.in/english/regulatory-process/licensing"
+  },
+  {
+   "n": 11,
+   "text": "Apollo Cancer Centres. CyberKnife S7 facility announcement, 2024 (availability evidence only).",
+   "url": "https://www.apollohospitals.com/cancer-centres/news/apollo-cancer-centre-bengaluru-launches-south-asias-first-cyberknifes7-fim-robotic-radio-surgery-system-with-an-academia"
+  }
+ ]
+}

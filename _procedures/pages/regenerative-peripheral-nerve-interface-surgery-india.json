@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Regenerative Peripheral Nerve Interface",
+ "fact_pills": [
+  "Less neuroma pain",
+  "Small muscle grafts",
+  "At amputation or later",
+  "General or regional",
+  "Varies",
+  "Individualised",
+  "Several weeks",
+  "After healing",
+  "Based on review",
+  "Nerve + limb team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a muscle graft wrapped around a nerve in the residual limb"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a muscle graft wrapped around a cut nerve end",
+   "caption": "Surgical view: a small muscle graft wraps the nerve end."
+  },
+  "before": {
+   "alt": "Illustrated view of the residual limb with a painful neuroma",
+   "caption": "Before surgery: the nerve end forms a painful neuroma."
+  },
+  "after": {
+   "alt": "Illustrated view of the residual limb with the nerve end inside a muscle graft",
+   "caption": "After surgery: nerve fibres can grow into the muscle graft."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the residual limb"
+  },
+  "step-2": {
+   "alt": "Illustration of the nerve end being prepared"
+  },
+  "step-3": {
+   "alt": "Illustration of a muscle graft being stitched around the nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of the wound being closed over the graft"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Nerve ends and graft planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerve end prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Muscle graft wrapped around it."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Covered with healthy tissue."
+  }
+ ]
+}

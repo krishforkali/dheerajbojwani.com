@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Epidural Haematoma Evacuation",
+ "fact_pills": [
+  "Extradural haematoma",
+  "Relieve pressure",
+  "Craniotomy",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "CT + nerve checks",
+  "Weeks to months+",
+  "Individualised",
+  "Trauma + ICU team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head during surgery for an epidural haematoma"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the cleared outer covering with a sealed artery",
+   "caption": "Surgical view: the clot is out and the torn artery is sealed."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain pressed by an epidural haematoma under a fracture",
+   "caption": "Before surgery: blood under the skull presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain after the clot is removed",
+   "caption": "After surgery: the clot is out and the brain can expand."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the bone flap lifted over a blood clot"
+  },
+  "step-3": {
+   "alt": "Illustration of the blood clot being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient stabilised, clot located."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull opened over the clot."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Clot removed, bleeding stopped."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone flap put back when safe."
+  }
+ ]
+}

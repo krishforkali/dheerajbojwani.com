@@ -1,0 +1,788 @@
+{
+ "source": "Neuro_136_Vein_of_Galen_Malformation_Embolisation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 136",
+ "title": "Vein of Galen Malformation Embolisation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of vein of Galen malformation embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A newborn who develops severe breathing difficulty, poor circulation or heart failure shortly after birth may have a rare congenital abnormality of the brain's blood vessels called a vein of Galen malformation (VOGM). Other children present later with an enlarging head, developmental difficulties, prominent scalp veins or seizures. Some lesions are identified before birth during routine pregnancy imaging."
+    },
+    {
+     "t": "p",
+     "x": "Endovascular embolisation is the principal definitive treatment for many children with this condition. A specialist uses small catheters within blood vessels to deliver materials that reduce or close abnormal connections between arteries and veins. The aim is to relieve excessive circulatory demand and protect the developing brain, while preserving normal blood supply and venous drainage."
+    },
+    {
+     "t": "p",
+     "x": "For international families, the timing of treatment is especially important. We facilitate specialist opinions for medically stable patients and coordinate planned treatment in India. A critically ill newborn requires immediate local specialist care, not a commercial flight or a delay while arranging overseas treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "VOGM embolisation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Vein of Galen aneurysmal malformation embolisation"
+      ],
+      [
+       "Principal indication",
+       "Clinically significant congenital cerebral arteriovenous shunting"
+      ],
+      [
+       "Approach",
+       "Image-guided endovascular treatment, usually through an arterial route"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia with paediatric specialist support"
+      ],
+      [
+       "Procedure duration",
+       "Variable; potentially several hours per session"
+      ],
+      [
+       "Hospitalisation",
+       "Days to weeks, depending on cardiac and neurological stability"
+      ],
+      [
+       "Number of procedures",
+       "One or more; staged treatment is frequently necessary"
+      ],
+      [
+       "Recovery",
+       "Depends on baseline organ function and brain injury"
+      ],
+      [
+       "Planning stay in India",
+       "Individualised for each stage, with medical clearance before travel"
+      ],
+      [
+       "Specialist team",
+       "Paediatric neurointervention, neonatology, cardiology, neurosurgery and anaesthesia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the anatomy and disease mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In true VOGM, abnormal arterial connections drain directly into a persistent embryonic vessel called the median prosencephalic vein, a precursor of the mature vein of Galen. The enlarged venous structure is therefore not simply a conventional arterial aneurysm. The abnormal circuit bypasses the small vessels that ordinarily regulate tissue blood flow [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Large-volume shunting can increase the workload of the heart, producing high-output cardiac failure and pulmonary hypertension. After birth, changes in the circulation may expose the severity of a previously compensated lesion. Impaired systemic perfusion may affect the kidneys and liver."
+    },
+    {
+     "t": "p",
+     "x": "Raised cerebral venous pressure can interfere with normal brain drainage, tissue perfusion and cerebrospinal fluid absorption. Consequently, hydrocephalus or progressive brain injury may occur even without an obvious haemorrhage. A dilated mature vein of Galen secondary to another brain arteriovenous malformation is anatomically different and needs a different treatment plan. Imaging must clarify whether normal deep cerebral veins share the abnormal drainage pathway."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Clinical presentations treated with embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Neonatal high-output heart failure",
+       "Reduce circulatory shunting when medical stabilisation is insufficient"
+      ],
+      [
+       "Pulmonary hypertension",
+       "Decrease the abnormal flow burden contributing to cardiopulmonary stress"
+      ],
+      [
+       "Progressive hydrocephalus",
+       "Address the vascular cause of raised venous pressure"
+      ],
+      [
+       "Developmental impairment",
+       "Reduce ongoing haemodynamic injury where feasible"
+      ],
+      [
+       "Seizures or focal neurological symptoms",
+       "Treat the responsible vascular lesion alongside symptom-directed care"
+      ],
+      [
+       "Residual shunting after earlier treatment",
+       "Assess further closure to reduce continuing risk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for VOGM embolisation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates include children with a confirmed malformation that causes clinically significant cardiac stress, neurological symptoms, hydrocephalus or concerning haemodynamic changes. Age, weight, vascular anatomy, organ function and the extent of brain injury influence whether immediate or delayed intervention is appropriate."
+    },
+    {
+     "t": "p",
+     "x": "A stable infant may benefit from carefully monitored postponement until treatment can be performed under more favourable conditions. Conversely, deteriorating circulation despite intensive support may require urgent intervention. Severe irreversible brain injury or refractory multiorgan failure can substantially change the balance of benefit and harm. Shared decision-making may include discussion of comfort-focused care when meaningful benefit is unlikely."
+    },
+    {
+     "t": "p",
+     "x": "The Bicêtre neonatal evaluation score summarises neurological, cardiac, respiratory, renal and hepatic function. It can support triage but should not act as an absolute eligibility threshold. Contemporary assessments combine imaging, serial clinical findings and multidisciplinary judgement [2,3,4]."
+    },
+    {
+     "t": "p",
+     "x": "Rapid breathing, bluish discolouration, inability to feed, marked lethargy or seizures in a newborn warrant emergency assessment. International referral must never replace immediate stabilisation."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Medical treatment and alternatives to embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Neonatal intensive care",
+       "Supports circulation, breathing and organ function; does not remove the abnormal connections"
+      ],
+      [
+       "Planned surveillance",
+       "Possible in stable patients under specialist monitoring before definitive treatment"
+      ],
+      [
+       "Transarterial embolisation",
+       "Usual primary approach to control abnormal arteriovenous flow"
+      ],
+      [
+       "Selected transvenous or combined treatment",
+       "May be considered when arterial access is inadequate; venous preservation is critical"
+      ],
+      [
+       "CSF diversion",
+       "May be required for selected persistent hydrocephalus; does not treat the vascular cause"
+      ],
+      [
+       "Open surgical intervention",
+       "Exceptional rescue or hybrid access situations, not routine first-line therapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medical therapy can provide valuable stabilisation before embolisation. It is not a reliable long-term substitute for closure of a significant vascular shunt. The team considers both the immediate cardiac demands and the risks of allowing abnormal cerebral venous pressure to persist."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Prenatal Doppler ultrasound",
+       "Identifies abnormal intracranial blood flow and follows fetal cardiac changes"
+      ],
+      [
+       "Fetal MRI",
+       "Evaluates brain development, injury and lesion anatomy before delivery"
+      ],
+      [
+       "Cranial ultrasound",
+       "Bedside assessment of ventricular size and vascular findings in infants"
+      ],
+      [
+       "Brain MRI and MRA/MRV",
+       "Defines brain injury, arterial supply, venous drainage and hydrocephalus"
+      ],
+      [
+       "Echocardiography",
+       "Evaluates cardiac function, pulmonary pressures and circulatory effects"
+      ],
+      [
+       "Catheter angiography",
+       "Provides detailed anatomy for definitive intervention planning"
+      ],
+      [
+       "Blood and organ-function tests",
+       "Assess clotting, anaemia, renal and hepatic function and metabolic stability"
+      ],
+      [
+       "Developmental evaluation",
+       "Documents baseline neurological and age-appropriate functional abilities"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In a child with previous embolisation, earlier angiograms and procedural reports may reveal which connections remain and what materials have been implanted."
+    },
+    {
+     "t": "p",
+     "x": "Genetic evaluation can be considered when other vascular anomalies or relevant family findings suggest an underlying syndrome. Most families should receive individual counselling rather than assume the condition is inherited."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is vein of Galen malformation embolisation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before treatment, the neurointerventional and intensive care teams agree on the immediate clinical objective, including the degree of flow reduction the child may tolerate. Anaesthesia is planned around the child's cardiovascular and respiratory status."
+    },
+    {
+     "t": "p",
+     "x": "Under imaging guidance, the specialist reaches the abnormal vascular connections using endovascular catheters. Angiography allows the team to distinguish the vessels contributing to the malformation from structures essential to normal brain circulation. Embolic material is delivered to selected abnormal connections to interrupt their flow. The precise technique is chosen by the treating specialist rather than being predetermined by the diagnosis alone."
+    },
+    {
+     "t": "p",
+     "x": "The team reassesses circulation and the remaining malformation during treatment. Complete occlusion is not necessarily appropriate at the first session: sudden haemodynamic changes or interference with venous outflow can be dangerous. After embolisation, intensive observation assesses breathing, heart function, neurological status, vascular access and organ perfusion."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of embolisation and relevant materials",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or material",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Transarterial approach",
+       "Established mainstay; treats abnormal arterial connections selectively"
+      ],
+      [
+       "Transvenous approach",
+       "Selected difficult residual lesions; risks include obstruction of essential venous pathways"
+      ],
+      [
+       "Combined or hybrid access",
+       "Specialised option for unusual anatomy or exhausted conventional access"
+      ],
+      [
+       "Liquid adhesive embolic agents",
+       "Can close selected fistulous connections; delivery requires precise specialist control"
+      ],
+      [
+       "Other liquid embolics or coils",
+       "May be used selectively depending on flow, anatomy and device suitability"
+      ],
+      [
+       "Staged embolisation",
+       "Allows reassessment of cardiac and cerebral responses between treatments"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The choroidal pattern usually contains multiple arterial connections, while the mural pattern has more localised fistulous connections along the venous wall. Both may vary considerably in complexity. The centre should confirm indication-specific regulatory status, availability and the treating team's experience."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern neurovascular imaging, biplane angiography where available, and small-profile catheter systems can assist treatment planning in very young children. Radiation and contrast exposure should be tailored to paediatric requirements. A 2026 international expert review highlighted advanced flow-sensitive MRI, more individualised risk assessment and standardised developmental follow-up as priorities [4]. These advances need continued validation; a sophisticated scan does not independently establish prognosis."
+    },
+    {
+     "t": "p",
+     "x": "Prenatal embolisation is a separate investigational intervention. A 2025 early human study reported experience in seven pregnancies, with successful fetal embolisation in five and three surviving treated children without reported developmental delay at short follow-up [5]. Pregnancy complications and deaths underline the uncertainty. The registered feasibility study is not evidence of routine regulatory approval [6]."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 preclinical report evaluated a different fetal endovascular approach in lambs [7]. Animal feasibility cannot establish human safety. Fetal treatment should not be advertised as a standard service or assumed to be available in India."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, staged and repeat embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children with multiple fistulas, difficult venous drainage or serious cardiac disease may require several sessions. The first may prioritise reducing dangerous shunt flow, while subsequent interventions address persistent connections. An interval between stages can permit cardiovascular recovery and further imaging, provided that the residual lesion remains safe to monitor."
+    },
+    {
+     "t": "p",
+     "x": "New symptoms after treatment may indicate persistent or recurrent shunting, altered venous drainage, hydrocephalus or another complication. An angiographic remnant is not automatically a technical failure; the original staged objective and current clinical status matter. Equally, apparently complete closure requires appropriate follow-up."
+    },
+    {
+     "t": "p",
+     "x": "A child with enlarged ventricles needs assessment of venous hypertension before CSF diversion is considered. Some hydrocephalus improves after control of the malformation; other cases require separate neurosurgical treatment. Prior shunt surgery can complicate interpretation of symptoms and imaging. Decisions are best coordinated by paediatric neurovascular and neurosurgical teams."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success should be described separately as control of heart failure, angiographic closure, survival and age-appropriate neurological function. These outcomes do not necessarily coincide."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Reported findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2024 systematic review; 15 studies, 400 patients [8]",
+       "339 received endovascular therapy; mean 2.1 procedures. Good functional outcome was reported in 68% of surviving patients, with mean follow-up about 43 months."
+      ],
+      [
+       "2017 meta-analysis of endovascular series [9]",
+       "Favourable long-term neurological outcome in over 60% of treated cases; neonatal presentations had less favourable results than later presentations."
+      ],
+      [
+       "UK neonatal cohort, 2006–2016 [3]",
+       "51 of 85 children survived. Among 34 assessed survivors, good and poor outcomes were approximately evenly distributed across developmental domains."
+      ],
+      [
+       "2022 individual participant data meta-analysis [10]",
+       "Neonatal treatment, incomplete embolisation and presenting heart failure were associated with poorer clinical outcomes."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The review populations overlap in era and may include similar cohorts; percentages cannot be combined. Differences in referral patterns, disease severity and outcome definitions limit comparisons. In particular, neonatal treatment is often a marker of severe disease rather than evidence that early treatment itself is harmful. School performance may reveal later difficulties despite apparently reassuring early development [11]."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of vein of Galen malformation embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, experienced paediatric anaesthesia and careful haemodynamic monitoring are central to safe treatment. Temporary access-site discomfort, bruising or a need for continued respiratory and circulatory support may occur. Recovery depends partly on organ injury present before the procedure."
+    },
+    {
+     "t": "p",
+     "x": "Material risks include intracranial bleeding, stroke, venous thrombosis, unintended embolisation of normal vessels, vascular access injury, infection, contrast-related kidney injury and anaesthesia complications. Changes in circulation can affect the heart and brain even after technically successful treatment. Some complications may result in lasting neurological disability or death. Critically ill neonates have substantial baseline risks from the malformation itself."
+    },
+    {
+     "t": "p",
+     "x": "Staged treatment can be appropriate when immediate full closure would be unsafe. Families should receive a clear explanation of the goal of each session, alternatives and contingency plans. Intensive observation and planned follow-up remain essential even when initial improvement is encouraging."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Clinical priorities"
+     ],
+     "rows": [
+      [
+       "Immediately after treatment",
+       "Intensive monitoring of circulation, respiration, neurological status and organ function"
+      ],
+      [
+       "Early inpatient recovery",
+       "Assess feeding, access-site healing, cardiac response and imaging when indicated"
+      ],
+      [
+       "After discharge",
+       "Review medicines, weight gain, head circumference and planned staged treatment"
+      ],
+      [
+       "Months to years",
+       "Monitor development, cardiac function, residual shunting and school performance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation may involve physiotherapy, occupational therapy, feeding support, speech therapy and developmental paediatrics. Children with neurological impairment may require specialised equipment and educational support. A normal early milestone assessment does not remove the need for later surveillance."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local medical attention for new seizures, sudden severe headache, repeated vomiting, increasing drowsiness, rapid breathing, poor feeding, blue lips or new weakness. A cold, pale or swollen limb after vascular access also requires prompt assessment. Follow the treating team's individual emergency instructions."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for VOGM embolisation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India has established neurointerventional and paediatric tertiary-care services. Published experience from Sree Chitra Tirunal Institute documents endovascular management of children with Galenic vascular malformations [12]. This demonstrates relevant domestic expertise, not a guarantee that every hospital offers neonatal VOGM treatment or accepts international referrals."
+    },
+    {
+     "t": "p",
+     "x": "For a medically stable child, a coordinated opinion may help determine whether further embolisation is needed, whether hydrocephalus should be managed separately and what neurological rehabilitation is appropriate. Selected tertiary centres can bring neurointerventional, paediatric cardiology and intensive care expertise together, but families should specifically confirm experience treating small infants with severe cardiac failure."
+    },
+    {
+     "t": "p",
+     "x": "Availability of specialised imaging, paediatric-sized endovascular equipment, blood products and emergency neurosurgical support should be established before admission. An accredited hospital may provide a useful quality framework; accreditation alone does not demonstrate procedure-specific experience. Current credentials and staffing require verification."
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may be financially practical for some families, particularly where a planned intervention and associated follow-up can be coordinated. However, multiple embolisations, prolonged intensive care and complex neonatal transfer may substantially increase overall expenses. Compare clinical capability and the entire expected course rather than the initial quote alone."
+    },
+    {
+     "t": "p",
+     "x": "A local team must assess the safety of transport. In an unstable neonate, the priority is immediate treatment in the closest suitably equipped service, with medically supervised transfer only when necessary. For children who can travel safely, a documented discharge and developmental follow-up plan helps connect care in India with ongoing support at home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of VOGM embolisation in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on age, lesion complexity, number of planned sessions, embolic materials, angiography, anaesthesia and intensive care requirements. A written estimate for one procedure should not be interpreted as the total cost of treating the malformation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "Clarification to request"
+     ],
+     "rows": [
+      [
+       "Clinical evaluation",
+       "Imaging review, cardiac assessment and investigations"
+      ],
+      [
+       "Intervention",
+       "Professional fees, angiography suite, anaesthesia and materials"
+      ],
+      [
+       "Inpatient care",
+       "Ward or intensive care, respiratory support and medicines"
+      ],
+      [
+       "Further procedures",
+       "Whether repeat embolisation, hydrocephalus treatment or complications are excluded"
+      ],
+      [
+       "Other expenses",
+       "Transport, accommodation, rehabilitation and follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request the expected stage-specific inclusions, exclusions and possible escalation in costs. We facilitate personalised written estimates after specialist review; final billing reflects the actual care required."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about specific experience with paediatric cerebral vascular malformations and neonatal intervention, rather than adult aneurysm experience alone. The service should have paediatric intensive care, cardiology, neuroanaesthesia, appropriate imaging, and access to emergency neurosurgical assistance."
+    },
+    {
+     "t": "p",
+     "x": "Discuss how the team assesses brain injury, chooses staged treatment, manages complications and measures long-term outcomes. Clarify who will review the child after discharge and coordinate subsequent interventions. Request information about radiation management and embolic material documentation."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your VOGM treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparations"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share prenatal or postnatal scans, echocardiograms, clinical history and prior procedure records"
+      ],
+      [
+       "Travel clearance",
+       "Obtain treating-team approval; specialist medical transport if clinically necessary"
+      ],
+      [
+       "On arrival",
+       "Complete coordinated cardiac, neurovascular and anaesthetic assessment"
+      ],
+      [
+       "Treatment",
+       "Agree on stage-specific goals, consent and expected monitoring"
+      ],
+      [
+       "Before departure",
+       "Obtain discharge summary, angiograms, device details and follow-up schedule"
+      ],
+      [
+       "After returning home",
+       "Arrange local cardiology, neurology and developmental review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Allow flexibility for additional admission or changes in treatment timing. For antenatal diagnoses, discuss delivery arrangements with maternal-fetal medicine and neonatal specialists close to an equipped centre."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning VOGM embolisation in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A rare Vein of Galen malformation diagnosis brings overwhelming choices about treatment, safety and travel, and you should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share original imaging, echocardiography results and previous embolisation reports for specialist opinions clarifying the proposed treatment stage, further investigations, whether a paediatric neurovascular centre fits your child's needs and local treatment alternatives whenever travel would be unsafe. We help compare suitable centres and obtain personalised written estimates detailing inclusions, especially intensive care and potential repeat procedures, so you can plan with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendants, suitable accommodation, airport transfers where medically appropriate, appointments, interpretation when required, and admission, discharge and rehabilitation coordination through a dedicated contact so your family can focus on your child."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange follow-up assessment, travel-fitness review and essential imaging, clinical summaries and medication records, encouraging strong links with local paediatric, cardiac and neurological teams. Once home, we keep communication open for planned reviews and further stages across your child's developmental journey without creating unnecessary pressure to travel; doctors make all medical decisions and perform procedures. Have scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about VOGM embolisation",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is VOGM a brain aneurysm?"
+    },
+    {
+     "t": "p",
+     "x": "Not in the usual arterial sense. It is a congenital abnormal arteriovenous connection involving a persistent embryonic vein."
+    },
+    {
+     "t": "h3",
+     "x": "2. Why does a brain malformation cause heart failure?"
+    },
+    {
+     "t": "p",
+     "x": "Excessive blood flow through the abnormal connection increases cardiac workload and can impair effective systemic circulation."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does every newborn need immediate embolisation?"
+    },
+    {
+     "t": "p",
+     "x": "No. Timing depends on organ function, brain imaging and response to medical support. Some stable infants can be monitored before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can the condition disappear naturally?"
+    },
+    {
+     "t": "p",
+     "x": "Spontaneous thrombosis can occur, but it is not a dependable treatment strategy. Specialist monitoring is essential."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will one embolisation cure the condition?"
+    },
+    {
+     "t": "p",
+     "x": "Some lesions can be treated in one session, but others require staged procedures to achieve safe closure."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can heart function improve after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, reduction of abnormal flow may improve cardiac function, though severe pre-existing organ injury may limit recovery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will my child need a hydrocephalus shunt?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. The team assesses whether controlling abnormal vascular flow improves CSF drainage before considering separate treatment."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can developmental delay be reversed?"
+    },
+    {
+     "t": "p",
+     "x": "Some children improve with treatment and rehabilitation. Established brain injury may cause lasting difficulties."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is fetal embolisation available as routine care?"
+    },
+    {
+     "t": "p",
+     "x": "No. It remains investigational, and routine access in India has not been verified."
+    },
+    {
+     "t": "h3",
+     "x": "10. Are coils always required?"
+    },
+    {
+     "t": "p",
+     "x": "No. Specialists choose embolic materials according to the anatomy, clinical goal and device suitability."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long must my child remain in India?"
+    },
+    {
+     "t": "p",
+     "x": "There is no standard stay. Each treatment stage and the child's medical stability determine discharge and travel clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can we request an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Share original scans and cardiac reports for coordinated review. Urgent symptoms require local medical assessment without delay."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for VOGM embolisation in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your child's brain imaging, echocardiography and treatment records through dheerajbojwani.com for coordinated specialist assessment. We facilitate individualised planning; the treating team determines suitability and timing. This educational guide does not replace medical advice and requires qualified paediatric neurovascular review before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Vein of Galen Malformation Embolisation in India",
+  "H1": "Vein of Galen Malformation Embolisation in India for International Patients",
+  "URL slug": "vein-of-galen-malformation-embolisation-india",
+  "Primary keyword": "Vein of Galen malformation embolisation in India",
+  "Secondary keywords": "VOGM treatment India; paediatric brain vascular malformation; neonatal embolisation; VOGM embolisation cost in India",
+  "Search intent": "Clinical education, specialist opinion and treatment planning",
+  "Meta description": "Understand vein of Galen malformation embolisation in India, staged treatment, cardiac risks, outcomes and personalised international patient coordination.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verify reviewer and publisher details."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Johns Hopkins Medicine. Vein of Galen Malformations: clinical overview.",
+   "url": "https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/pediatric-neurovascular/vein-of-galen-malformations"
+  },
+  {
+   "n": 2,
+   "text": "Epidemiology, diagnostics and management of vein of Galen malformation (2021).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33895584/"
+  },
+  {
+   "n": 3,
+   "text": "Lecce et al. UK neonatal VOGM cohort (2018).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30155909/"
+  },
+  {
+   "n": 4,
+   "text": "Vein of Galen malformation in newborns and children: contemporary advances and future directions (2026).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720373/"
+  },
+  {
+   "n": 5,
+   "text": "In utero embolization for fetal vein of Galen malformation (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40788723/"
+  },
+  {
+   "n": 6,
+   "text": "ClinicalTrials.gov. Fetal treatment of Galenic malformations, NCT04434729.",
+   "url": "https://clinicaltrials.gov/study/NCT04434729"
+  },
+  {
+   "n": 7,
+   "text": "FETTUS fetal lamb embolization technical note (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42711114/"
+  },
+  {
+   "n": 8,
+   "text": "Fuentes-Redondo et al. Endovascular treatment systematic review and meta-analysis (2024).",
+   "url": "https://doi.org/10.3390/medicina60121948"
+  },
+  {
+   "n": 9,
+   "text": "Brinjikji et al. Endovascular treatment systematic review and meta-analysis (2017).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28982789/"
+  },
+  {
+   "n": 10,
+   "text": "Outcomes of endovascular embolization: individual participant data meta-analysis (2022).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561813/"
+  },
+  {
+   "n": 11,
+   "text": "Long-term outcome of vein of Galen malformation (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31713850/"
+  },
+  {
+   "n": 12,
+   "text": "Evaluation, management and long-term follow-up of vein of Galen malformations (2006).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16874888/"
+  }
+ ]
+}

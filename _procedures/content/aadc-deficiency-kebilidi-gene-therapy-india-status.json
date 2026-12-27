@@ -1,0 +1,775 @@
+{
+ "source": "Neuro_204_Stereotactic_Gene_Therapy_Surgery_for_AADC_Deficiency_Kebilidi.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 204",
+ "title": "Stereotactic Gene Therapy Surgery for AADC Deficiency (Kebilidi): International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic gene therapy surgery for AADC deficiency",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Aromatic L-amino acid decarboxylase (AADC) deficiency is a rare inherited neurotransmitter disorder. Poor head control, episodes of upward eye deviation and severe motor developmental delay may prompt specialist assessment."
+    },
+    {
+     "t": "p",
+     "x": "Kebilidi (eladocagene exuparvovec-tneq) is a gene therapy delivered directly to specific regions of the brain by stereotactic neurosurgery. It introduces a functioning copy of the DDC gene into nerve cells to support dopamine production. Unlike conventional operations that remove a lesion, this procedure is designed to address an underlying biochemical defect. It is not a stem cell transplant or a cure for all manifestations of the disease."
+    },
+    {
+     "t": "p",
+     "x": "The United States granted accelerated approval in November 2024. The related European product Upstaza was authorised in 2022 under exceptional circumstances [1,2]. As of 21 December 2026, Indian marketing authorisation and routine clinical supply could not be independently verified. This guide explains the evidence and appropriate care pathways rather than offering an unverified gene therapy package in India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "AADC gene therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Product",
+       "Kebilidi; related EU product Upstaza (eladocagene exuparvovec)"
+      ],
+      [
+       "Disease",
+       "Genetically confirmed AADC deficiency"
+      ],
+      [
+       "Therapeutic approach",
+       "AAV2 vector-mediated gene addition to nerve cells"
+      ],
+      [
+       "Surgical approach",
+       "Image-guided infusion into the putamen on both sides of the brain"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia with specialised perioperative monitoring"
+      ],
+      [
+       "Treatment frequency",
+       "Single administration; routine repeat treatment not established"
+      ],
+      [
+       "Operating time",
+       "Depends on imaging, anaesthesia and delivery system; individual estimate required"
+      ],
+      [
+       "Hospitalisation",
+       "Individualised according to neurological and cardiorespiratory status"
+      ],
+      [
+       "Functional recovery",
+       "Developmental progress assessed over months and years"
+      ],
+      [
+       "International stay",
+       "Determined by authorised treatment pathway and travel clearance"
+      ],
+      [
+       "Specialist team",
+       "Metabolic neurology, functional or paediatric neurosurgery, genetics, critical care and rehabilitation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding AADC deficiency and the relevant brain anatomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The DDC gene encodes AADC, an enzyme needed to convert levodopa into dopamine and 5-hydroxytryptophan into serotonin. Reduced enzyme activity therefore affects multiple neurotransmitter systems, including the pathways that produce noradrenaline and adrenaline. The putamen is part of the basal ganglia, a group of interconnected structures involved in movement and motor learning."
+    },
+    {
+     "t": "p",
+     "x": "Children may have marked hypotonia, meaning reduced muscle tone, together with intermittent dystonia, involuntary muscle contractions that cause abnormal postures. Oculogyric crises are episodes of sustained abnormal eye position, sometimes accompanied by distress or other movements. They can be mistaken for seizures, although epilepsy may also occur."
+    },
+    {
+     "t": "p",
+     "x": "Autonomic symptoms may include sweating, temperature instability, nasal congestion and altered blood pressure. Feeding difficulties, sleep disturbance and developmental impairment may require support well beyond movement therapy. Some individuals have a milder phenotype and achieve independent walking. The severity varies, even among individuals with the same diagnosis [3,4]."
+    },
+    {
+     "t": "p",
+     "x": "Gene delivery into the putamen aims to restore local enzyme activity. It does not replace the missing enzyme throughout the body or directly correct every serotonergic pathway. This distinction explains why continued care for non-motor symptoms remains necessary."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and clinical problems addressed by gene therapy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical problem",
+      "Potential objective and limitations"
+     ],
+     "rows": [
+      [
+       "Severe motor developmental delay",
+       "Support acquisition of skills such as head control and sitting"
+      ],
+      [
+       "Dystonia and hypokinesia",
+       "Improve motor control where dopamine deficiency contributes"
+      ],
+      [
+       "Oculogyric crises",
+       "Possible reduction in burden; response varies"
+      ],
+      [
+       "Autonomic or sleep symptoms",
+       "May change after treatment; ongoing monitoring remains essential"
+      ],
+      [
+       "Feeding and communication limitations",
+       "Functional gains may assist care; dedicated therapy may still be needed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This approach specifically targets AADC deficiency, not cerebral palsy, idiopathic Parkinson's disease, autism or unrelated developmental delay. Similar outward symptoms do not establish a shared biochemical cause."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for stereotactic gene therapy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selection requires confirmation of disease-causing variants in both copies of DDC, assessment of the clinical phenotype and a review of the individual's ability to undergo intracranial surgery. The US indication includes children and adults, but the pivotal evidence was predominantly from severely affected children. Kebilidi is contraindicated when neuroimaging indicates insufficient skull maturity for safe delivery [1,5]."
+    },
+    {
+     "t": "p",
+     "x": "The EU indication is more narrowly defined: genetically confirmed severe AADC deficiency in patients aged at least 18 months [2]. Neither overseas indication establishes eligibility or legal access in India. A specialist should consider baseline motor skills, nutritional status, aspiration risk, previous medical treatment, anatomical suitability and the potential burden of long-term follow-up."
+    },
+    {
+     "t": "p",
+     "x": "For older patients or those with relatively preserved motor abilities, discuss how much evidence exists for that phenotype. Younger age has been associated with better motor outcomes in published cohorts, but age alone cannot guarantee benefit [6,7]. Children who are medically unstable may need treatment of respiratory, nutritional or autonomic problems first. Do not interrupt existing therapy while seeking a gene therapy opinion."
+    },
+    {
+     "t": "p",
+     "x": "Breathing difficulty, prolonged unresponsiveness, severe dehydration or an acute deterioration in movement accompanied by fever requires urgent local assessment rather than overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to gene therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Symptom-directed treatment remains essential, whether or not an individual ultimately receives gene therapy. A metabolic neurologist may select medicines to enhance remaining neurotransmitter function or reduce distressing symptoms. Responses vary and medication adverse effects can overlap with disease manifestations."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment or support",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Dopamine receptor agonists",
+       "Stimulate dopamine receptors despite reduced dopamine synthesis"
+      ],
+      [
+       "Monoamine oxidase inhibitors",
+       "Reduce breakdown of available monoamine neurotransmitters"
+      ],
+      [
+       "Pyridoxine (vitamin B6)",
+       "Supports enzyme cofactor availability under specialist supervision"
+      ],
+      [
+       "Symptom-directed medicines",
+       "May address dystonia, sleep or autonomic symptoms individually"
+      ],
+      [
+       "Physiotherapy and occupational therapy",
+       "Support positioning, mobility, contracture prevention and daily function"
+      ],
+      [
+       "Nutrition and swallowing assessment",
+       "Reduce aspiration risk and support adequate growth"
+      ],
+      [
+       "Speech and communication support",
+       "Develop accessible ways to express needs and preferences"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Levodopa is not a universally effective treatment because conversion to dopamine depends on the deficient enzyme. Selected variants may respond differently. Medication choices and combinations require specialist oversight [3,4]. Research into other delivery strategies is distinct from licensed intraputaminal gene therapy; no generic stem cell infusion can be considered an equivalent alternative."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "AADC deficiency can resemble cerebral palsy or epilepsy. Establish the molecular diagnosis before considering gene therapy."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "DDC genetic testing",
+       "Confirms biallelic pathogenic variants; supports family counselling"
+      ],
+      [
+       "CSF neurotransmitter analysis",
+       "Identifies characteristic biochemical abnormalities when needed"
+      ],
+      [
+       "Plasma AADC enzyme activity",
+       "Supports biochemical confirmation in appropriate cases"
+      ],
+      [
+       "Brain MRI and skull assessment",
+       "Evaluates anatomy, target suitability and skull maturity"
+      ],
+      [
+       "Developmental assessment",
+       "Establishes motor and communication baseline for future comparison"
+      ],
+      [
+       "Swallowing and nutrition review",
+       "Identifies aspiration, feeding difficulties and nutritional risk"
+      ],
+      [
+       "Anaesthetic and cardiac evaluation",
+       "Assesses respiratory, autonomic and haemodynamic vulnerabilities"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Investigation Clinical importance Blood tests and medication review Supports safe surgery and perioperative treatment planning Typical cerebrospinal fluid findings include reduced dopamine and serotonin metabolites with accumulation of their precursors. Where diagnostic genetic evidence is conclusive, additional invasive testing may not be required solely to establish the diagnosis [3,4]. A consented baseline video may complement formal developmental assessment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic gene therapy surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In an authorised programme, a multidisciplinary team first confirms eligibility, consent, the treatment plan and the availability of the specific gene therapy product. Product handling and delivery require specialised expertise."
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon uses brain imaging and stereotactic guidance to plan access to the putamen. Under general anaesthesia, the vector suspension is administered through a specialised infusion system to the intended brain targets. Imaging may confirm targeting and delivery according to the approved protocol."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, the child or adult receives neurological, respiratory and cardiovascular observation, with postoperative imaging when appropriate. The care team assesses wound healing, feeding, pain, blood pressure and changes in movement. Gene expression and subsequent developmental gains are evaluated over time rather than judged by the appearance of the surgical wound. The precise operative and product-handling requirements are governed by authorised prescribing information [5,8]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of gene therapy and relevant delivery technologies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Important distinction"
+     ],
+     "rows": [
+      [
+       "Kebilidi",
+       "US-approved AAV2 gene addition via bilateral putaminal infusion"
+      ],
+      [
+       "Upstaza",
+       "Related eladocagene exuparvovec product with its own EU indication and conditions"
+      ],
+      [
+       "Image-guided cannula systems",
+       "Support accurate delivery; device compatibility is product-specific"
+      ],
+      [
+       "Other brain targets or vectors",
+       "Research approaches; not interchangeable with the approved products"
+      ],
+      [
+       "Systemic gene delivery or gene editing",
+       "Distinct research strategies; not established equivalents for this indication"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gene addition supplies a working sequence rather than editing inherited variants or replacing neurons. Clinical vectors have defined manufacturing, quality-control and storage requirements."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Real-time imaging can help specialists assess whether an infusion system has reached its intended target. A phase II multicentre study (NCT04903288 [9]) published in March 2026 evaluated delivery through an MR-compatible cannula in 13 children. The investigators reported imaging confirmation of placement and distribution, biochemical evidence of increased dopamine metabolism and motor improvement at 48 weeks [8]. This is the same GT-002 study supporting the US clinical evidence, not a second independent patient cohort."
+    },
+    {
+     "t": "p",
+     "x": "Research priorities include durability, age-related responses and functional outcome measures. Biochemical or imaging changes do not establish lifelong clinical benefit."
+    },
+    {
+     "t": "p",
+     "x": "US accelerated approval remains contingent on confirmatory evidence; the EU authorisation under exceptional circumstances includes ongoing obligations reflecting the rarity of the disease [1,2]. Registry participation and long-term surveillance are important components of responsible gene therapy."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, previous treatment and unresolved disability",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Severe feeding impairment, recurrent aspiration, autonomic instability or longstanding contractures can complicate both anaesthesia and rehabilitation. These problems may need separate treatment before or after a gene therapy procedure. Improved central dopamine function may not immediately translate into movement if joints are restricted or muscles are weak."
+    },
+    {
+     "t": "p",
+     "x": "Patients with previous neurosurgery, unusual brain anatomy or uncertain genetic variants require individual multidisciplinary review. For patients previously treated with a vector, the safety and effectiveness of repeat administration are not established as routine care; immunological and technical questions require expert review."
+    },
+    {
+     "t": "p",
+     "x": "Older children and adults may have different goals, such as improved head control, easier positioning, communication access or reduced caregiver assistance. These goals may be meaningful without independent walking."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "US pivotal study, NCT04903288 [5,8]",
+       "At week 48, 8 of 12 assessed children achieved a new gross motor milestone; 13 had received treatment."
+      ],
+      [
+       "External natural history comparison [5]",
+       "The FDA label reports no documented motor milestone attainment in 43 severe untreated comparators at their last assessment. Non-randomised comparison limits causal certainty."
+      ],
+      [
+       "Long-term cohort, 2022 [6]",
+       "26 severely affected patients completed one-year assessments; motor gains and biochemical effects persisted in follow-up extending to five years and beyond for some participants."
+      ],
+      [
+       "International natural history study, 2020 [10]",
+       "63 patients showed a broad spectrum of motor and non-motor disability, emphasising phenotype differences and ongoing supportive needs."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The pivotal trial assessed development with the Peabody Developmental Motor Scales, second edition. Some children achieved head control or sitting; two demonstrated backward walking by the 48-week evaluation. Four assessed patients gained no new milestone. These results are encouraging for a disorder with severe developmental limitations, but small samples and historical comparisons limit predictions for an individual patient."
+    },
+    {
+     "t": "p",
+     "x": "No universal success percentage can describe all age groups, phenotypes or outcomes. Improvement in movement does not necessarily establish normal intellectual development, freedom from medication, improved survival or lifelong independence. Discuss plausible milestones and how they will be measured."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of AADC gene therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful anaesthetic preparation and specialist monitoring are central to safe care. The underlying disorder can itself affect breathing, blood pressure and temperature regulation. Transient pain, tiredness and changes in movement may occur after surgery."
+    },
+    {
+     "t": "p",
+     "x": "Dyskinesia, involving involuntary movements, is a recognised treatment-related adverse effect and may require medical management. Fever, low blood pressure, anaemia and electrolyte disturbances have also been reported. The US prescribing information documents respiratory and cardiac arrest following administration, underscoring the importance of close postoperative observation [5]."
+    },
+    {
+     "t": "p",
+     "x": "Intracranial surgery also carries risks of bleeding, infection, stroke, inflammation and cerebrospinal fluid leakage. Serious events may result in lasting neurological injury or death. The long-term safety profile of vector therapy continues to be evaluated. The treating team should discuss the individual's risks, how complications would be managed and what follow-up is required. New breathing difficulty or loss of consciousness requires immediate emergency assistance."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General objectives"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Monitor breathing, circulation, neurological function and wound"
+      ],
+      [
+       "Early weeks",
+       "Review feeding, medication, involuntary movement and positioning"
+      ],
+      [
+       "Subsequent months",
+       "Reassess motor skills, communication, growth and caregiver goals"
+      ],
+      [
+       "Longer term",
+       "Continue rehabilitation, developmental testing and safety surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Developmental progress is not a standard surgical timetable. Therapists can adapt movement, communication and swallowing programmes as skills emerge, while preventing complications of immobility."
+    },
+    {
+     "t": "p",
+     "x": "After discharge, urgent symptoms include reduced consciousness, new seizures, severe headache with vomiting, breathing problems, sudden weakness or a rapidly worsening general condition. Fever, wound leakage or unusually distressing movements need prompt clinical assessment. Do not change neuroactive medicines without the specialist's guidance."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for AADC deficiency assessment and care?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist diagnosis and multidisciplinary review"
+    },
+    {
+     "t": "p",
+     "x": "India may be considered for a coordinated second opinion. Confirm that the metabolic or paediatric neurologist can interpret genetic results alongside clinical findings and arrange biochemical investigations when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "Established care rather than unverified access"
+    },
+    {
+     "t": "p",
+     "x": "Indian neurosurgical expertise and availability of advanced imaging do not demonstrate access to Kebilidi or Upstaza. We could not confirm product-specific Indian authorisation or routine supply through publicly available sources [11]. India strengthened central regulatory oversight of advanced therapies in July 2026 [12]. Obtain written confirmation from competent authorities and the treating institution before considering any product-specific pathway."
+    },
+    {
+     "t": "h3",
+     "x": "Rehabilitation and family-centred planning"
+    },
+    {
+     "t": "p",
+     "x": "An appropriate multidisciplinary team can assess feeding, positioning, mobility, speech, sleep and caregiver training. Ask about paediatric intensive care, access to nutrition specialists and the ability to communicate with your local doctors. Coordinated consultations may clarify which investigations can be completed at home."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Compare consultation, investigations, equipment, rehabilitation and travel costs, not unverified gene therapy packages. A lower quoted price does not establish equivalence to a regulated product. If a patient is unstable, local urgent care takes priority. Long-term services may be more practical at home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A reliable estimate for Kebilidi in India cannot be provided without verified authorisation and supply. In jurisdictions where the product is authorised, the medicine, specialised delivery system, neurosurgery, inpatient care and long-term monitoring are distinct cost components. Funding and eligibility vary by healthcare system."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential cost component",
+      "Confirm in writing"
+     ],
+     "rows": [
+      [
+       "Diagnostic consultation and testing",
+       "Genetic interpretation, biochemical tests and repeat imaging"
+      ],
+      [
+       "Approved gene therapy product",
+       "Legal supply, funding and product-specific charges, if applicable"
+      ],
+      [
+       "Neurosurgical and anaesthetic care",
+       "Delivery equipment, theatre charges and critical care"
+      ],
+      [
+       "Rehabilitation and follow-up",
+       "Developmental assessments, therapy and caregiver education"
+      ],
+      [
+       "Additional care and travel",
+       "Complications, accommodation, transfers and home-country support"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "We can help obtain itemised estimates for confirmed services. Do not pay deposits for an unverified product, trial place or promised cure."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For AADC deficiency, seek expertise in inherited neurotransmitter disorders alongside paediatric or functional neurosurgery. For an authorised gene therapy pathway, ask about experience with the precise product and delivery system, genetic eligibility assessment, management of dyskinesia, intensive care and long-term surveillance. Verify current regulatory permissions, product traceability, clinician credentials and institutional authorisation. General hospital accreditation alone does not establish gene therapy capability."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, share genetic reports, developmental assessments, previous drug history, nutrition records and imaging. Ask whether a remote review is possible and whether additional testing is necessary. For any proposed clinical trial, confirm the official registry, recruiting site, ethics and regulatory approvals, eligibility criteria and study costs. Registration alone does not guarantee enrolment."
+    },
+    {
+     "t": "p",
+     "x": "If travelling for established care, arrange an attendant familiar with feeding and positioning requirements. The treating team should assess fitness to travel, especially where respiratory problems, aspiration or autonomic symptoms are present. Before returning home, obtain a medication list, clinical summary, rehabilitation recommendations and follow-up plan. Retain product administration records and long-term monitoring contacts if treated abroad."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning AADC deficiency care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Searching globally for care for a rare inherited condition like AADC deficiency brings immense worry, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send genetic reports, investigations and developmental assessments for specialist review to confirm diagnosis and explore established medicines or rehabilitation, rather than encouraging travel for unverified therapies. When exploring gene therapy, we urge verifying the exact product, local regulatory approval and authorised provider; we arrange written estimates for confirmed, established Indian care without manufacturing, administering or promising access to Kebilidi."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive for established care, we assist with medical visa documentation for patient and attendant, airport transfers, accessible accommodation, interpretation, admission, discharge and clinically recommended appointments for feeding evaluation, rehabilitation and caregiver training. A dedicated contact supports your family throughout."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate records and local follow-up, while clinical decisions and travel clearance always remain with your doctors. We cannot guarantee trial acceptance, funding, visa approval or clinical improvement, and we stay connected afterwards. Have reports ready? Send us your query today to begin."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about AADC gene therapy",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is Kebilidi a stem cell treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. It delivers genetic instructions using a modified viral vector, rather than transplanting cells."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it cure AADC deficiency?"
+    },
+    {
+     "t": "p",
+     "x": "It aims to restore local enzyme activity and improve function. Complete reversal of the disease is not established."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can adults receive the therapy?"
+    },
+    {
+     "t": "p",
+     "x": "The US label includes adults, but most direct evidence comes from children. Individual eligibility and local approval matter."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is it approved in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not independently verify Indian marketing authorisation or routine supply. Overseas approval is not Indian approval."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can my child receive treatment without genetic testing?"
+    },
+    {
+     "t": "p",
+     "x": "Product-specific assessment requires confirmation of the genetic diagnosis, including disease-causing DDC variants."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is the operation repeated regularly?"
+    },
+    {
+     "t": "p",
+     "x": "No. The authorised approach is a single administration; routine repeat dosing is not established."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will my child walk after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Some trial participants developed new motor milestones, but walking and independence cannot be guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "8. What is dyskinesia after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "It is involuntary movement that may emerge after therapy and requires specialist monitoring and management."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can medicines be stopped after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only the treating specialist should adjust medicines based on symptoms, recovery and safety."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is an offer of generic gene therapy equivalent to Kebilidi?"
+    },
+    {
+     "t": "p",
+     "x": "No. Product identity, approved indication, quality controls and delivery requirements must be verified."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can siblings be tested?"
+    },
+    {
+     "t": "p",
+     "x": "Genetic counselling can help families understand inheritance, testing and reproductive options."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can we seek an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Genetic reports and clinical records may support an initial review, although definitive decisions require individual assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for AADC deficiency",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share genetic reports, developmental history, medicines and relevant investigations with us to facilitate a qualified metabolic neurology opinion and appropriate care planning. This guide is educational, not a prescription or an offer of unverified gene therapy. Specialist clinical and regulatory review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Kebilidi Gene Therapy for AADC Deficiency: Evidence & India Status",
+  "H1": "Stereotactic Gene Therapy Surgery for AADC Deficiency (Kebilidi): International Patient Guide",
+  "URL slug": "/neurosurgery/aadc-deficiency-kebilidi-gene-therapy-india-status/",
+  "Primary keyword": "Kebilidi gene therapy for AADC deficiency",
+  "Secondary keywords": "eladocagene exuparvovec; stereotactic gene therapy; AADC deficiency treatment India status",
+  "Search intent": "Clinical evidence, regulatory status and established care options",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no Offer schema",
+  "Meta description": "Understand Kebilidi gene therapy for AADC deficiency, clinical outcomes, risks, overseas approvals and unverified availability in India."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "FDA. Kebilidi approval announcement, November 2024.",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-treatment-aromatic-l-amino-acid-decarboxylase-deficiency"
+  },
+  {
+   "n": 2,
+   "text": "EMA. Upstaza European public assessment report.",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/upstaza"
+  },
+  {
+   "n": 3,
+   "text": "Wassenberg et al. Consensus guideline for diagnosis and treatment of AADC deficiency, 2017.",
+   "url": "https://doi.org/10.1186/s13023-016-0522-z"
+  },
+  {
+   "n": 4,
+   "text": "GeneReviews. Aromatic L-amino acid decarboxylase deficiency.",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK595821/"
+  },
+  {
+   "n": 5,
+   "text": "DailyMed. Kebilidi US prescribing information.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d6a6401-c6b5-4f29-af11-67707d249482"
+  },
+  {
+   "n": 6,
+   "text": "Long-term efficacy and safety of eladocagene exuparvovec in AADC deficiency. Molecular Therapy, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34763085/"
+  },
+  {
+   "n": 7,
+   "text": "Patient selection considerations for AADC deficiency gene therapy, 2024.",
+   "url": "https://doi.org/10.1002/cns3.20052"
+  },
+  {
+   "n": 8,
+   "text": "Pharmacodynamics, efficacy and safety of intraputaminal eladocagene exuparvovec using an MR-compatible cannula: 48 weeks. JIMD, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41724580/"
+  },
+  {
+   "n": 9,
+   "text": "ClinicalTrials.gov. GT-002, NCT04903288.",
+   "url": "https://clinicaltrials.gov/study/NCT04903288"
+  },
+  {
+   "n": 10,
+   "text": "AADC deficiency from infancy to adulthood: international cohort of 63 patients, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32369189/"
+  },
+  {
+   "n": 11,
+   "text": "CDSCO. Approved new drugs directory; not exhaustive proof of absence.",
+   "url": "https://www.cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs/"
+  },
+  {
+   "n": 12,
+   "text": "Press Information Bureau. Central licensing oversight for advanced therapies, July 2026.",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280408&lang=1&noshow=1&reg=48"
+  }
+ ]
+}

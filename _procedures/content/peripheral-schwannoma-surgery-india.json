@@ -1,0 +1,822 @@
+{
+ "source": "Neuro_170_Peripheral_Schwannoma_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 170",
+ "title": "Peripheral Schwannoma Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of peripheral schwannoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A slowly enlarging lump that produces electric-shock sensations when touched may be a schwannoma. Other symptoms include radiating pain, altered sensation, impaired grip or foot weakness. A nerve tumour requires different assessment from an ordinary soft-tissue lump."
+    },
+    {
+     "t": "p",
+     "x": "Peripheral schwannoma surgery involves microsurgical removal of a growth arising from the supporting Schwann cells of a peripheral nerve. The objective is to relieve tumour-related symptoms and control the lesion while preserving useful nerve fibres. Most schwannomas are benign, and not every lesion needs removal."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions on observation, surgery and functional recovery. This guide concerns extracranial peripheral schwannomas, not acoustic neuromas or spinal canal tumours. [1]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Peripheral schwannoma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Remove a symptomatic growth while retaining nerve function"
+      ],
+      [
+       "Common locations",
+       "Arm, hand, leg, foot, peripheral nerve plexuses and trunk"
+      ],
+      [
+       "Surgical approach",
+       "Targeted microsurgical dissection and enucleation where feasible"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; selected superficial cases may use regional or local techniques"
+      ],
+      [
+       "Operating time",
+       "Often one to several hours, depending on depth and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Day surgery or short admission for selected cases; longer for complex lesions"
+      ],
+      [
+       "Early recovery",
+       "Wound healing and neurological assessment over the first weeks"
+      ],
+      [
+       "Functional recovery",
+       "Weeks to months; longer if significant nerve injury or repair is involved"
+      ],
+      [
+       "International stay",
+       "Allow time for pathology, wound review and travel clearance"
+      ],
+      [
+       "Treating specialist",
+       "Peripheral nerve neurosurgeon or specialist reconstructive/hand surgeon"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines vary, particularly for major nerve or plexus lesions."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding peripheral nerves and schwannoma formation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Peripheral nerves transmit signals between the central nervous system and the skin, muscles and other organs. Each nerve contains bundles of fibres called fascicles. Schwann cells form protective coverings around these fibres and support their function."
+    },
+    {
+     "t": "p",
+     "x": "A conventional schwannoma often develops off-centre, displacing fascicles around its surface and creating a possible surgical plane. Some fascicles may enter the tumour or become inseparable from it. Functional preservation depends on these relationships, not merely benign histology."
+    },
+    {
+     "t": "p",
+     "x": "Unlike many neurofibromas, which can incorporate multiple nerve fascicles, a typical schwannoma is often well circumscribed. Plexiform schwannomas have a nodular architecture that may complicate dissection. Multiple schwannomas can indicate a genetic predisposition, including NF2-, SMARCB1-or LZTR1-related schwannomatosis. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "Symptoms arise from stretching or compression of the involved nerve. A lesion can be painful despite its small size, and larger lesions occasionally remain relatively silent."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with peripheral schwannoma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Site or presentation",
+      "Potential objective of treatment"
+     ],
+     "rows": [
+      [
+       "Median nerve schwannoma",
+       "Reduce hand pain or sensory disturbance while protecting thumb and finger function"
+      ],
+      [
+       "Ulnar nerve schwannoma",
+       "Preserve fine hand control and sensation in the little finger"
+      ],
+      [
+       "Radial nerve schwannoma",
+       "Protect wrist and finger extension"
+      ],
+      [
+       "Common peroneal nerve schwannoma",
+       "Preserve ankle dorsiflexion and reduce local nerve irritation"
+      ],
+      [
+       "Tibial or sciatic nerve schwannoma",
+       "Relieve radiating leg pain while protecting mobility"
+      ],
+      [
+       "Brachial or lumbosacral plexus lesion",
+       "Preserve multiple nerve functions through specialised exposure"
+      ],
+      [
+       "Painful schwannomatosis-associated lesion",
+       "Address a specific symptomatic tumour within a broader care plan"
+      ],
+      [
+       "Recurrent schwannoma",
+       "Assess residual growth and feasibility of further nerve-sparing surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A Tinel sign (tingling when tapped) suggests nerve involvement but cannot confirm histology."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for schwannoma surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Removal may benefit patients with disabling symptoms, enlargement threatening neurological function or diagnostic uncertainty requiring tissue assessment. Location, baseline disability and potential for preserving fascicles guide selection."
+    },
+    {
+     "t": "p",
+     "x": "Observation is reasonable for stable, asymptomatic lesions with reassuring imaging. Risk to useful hand or foot function may outweigh the benefit of removing a small lump. Health and preferences also matter."
+    },
+    {
+     "t": "p",
+     "x": "In a 2022 imaging study, extracranial schwannomas showed different growth patterns; some enlarged considerably faster than others. Serial imaging can inform a decision rather than relying on size alone. [3]"
+    },
+    {
+     "t": "p",
+     "x": "Rapid enlargement, new persistent severe pain or progressive weakness raises concern for an alternative diagnosis, including malignant peripheral nerve sheath tumour. Prompt specialist investigation is particularly important in SMARCB1-related schwannomatosis. [2] Sudden major neurological loss or compromised limb circulation requires urgent local assessment. Do not delay care to arrange treatment abroad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Active surveillance",
+       "Small or stable lesions without disabling symptoms or concerning features"
+      ],
+      [
+       "Neuropathic pain medication",
+       "Symptom management while considering surgery or monitoring"
+      ],
+      [
+       "Occupational or physical therapy",
+       "Maintain function, adapt daily tasks and manage weakness"
+      ],
+      [
+       "Multidisciplinary pain treatment",
+       "Persistent pain, especially with multiple tumours or widespread sensitivity"
+      ],
+      [
+       "Planned limited resection",
+       "Selected lesions where complete removal would threaten critical nerve function"
+      ],
+      [
+       "Sarcoma-directed assessment",
+       "Atypical masses requiring diagnosis and potentially different oncological treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Surveillance involves scheduled examination and imaging. Growth or worsening symptoms may change the plan. Medication can address pain but does not remove the tumour."
+    },
+    {
+     "t": "p",
+     "x": "Radiotherapy is not a routine substitute for excision of a benign extremity schwannoma. In schwannomatosis, radiotherapy requires particular caution because of concern about malignant transformation. [2] Treatment of vestibular schwannoma follows separate evidence and should not be extrapolated to limb nerves."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Records individual muscle strength, sensation and functional limitations"
+      ],
+      [
+       "Contrast-enhanced MRI where appropriate",
+       "Defines the lesion, its relationship to the parent nerve and neighbouring structures"
+      ],
+      [
+       "High-resolution nerve ultrasound",
+       "Evaluates superficial fascicles, tumour dimensions and dynamic relationships"
+      ],
+      [
+       "Nerve conduction studies and EMG",
+       "Helps localise dysfunction and establish a baseline when weakness or neuropathy is present"
+      ],
+      [
+       "Serial imaging",
+       "Assesses actual growth and helps determine surveillance or intervention"
+      ],
+      [
+       "Genetic counselling/testing",
+       "Consider for multiple schwannomas, young presentation or relevant family history"
+      ],
+      [
+       "Histopathology",
+       "Confirms the tumour type; additional tests may be required for unusual lesions"
+      ],
+      [
+       "Anaesthetic evaluation",
+       "Reviews medical conditions and suitability for the planned operation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MRI can suggest a benign nerve sheath tumour, but cannot establish every diagnosis with certainty. A routine needle biopsy of a typical schwannoma may cause neuropathic symptoms or damage nerve fibres. If imaging or clinical findings suggest malignancy, tissue sampling may be necessary; the sarcoma and nerve teams should plan the biopsy route and subsequent treatment together. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Provide original imaging files, including earlier scans, for remote assessment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is peripheral schwannoma surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The specialist identifies the involved nerve, discusses functional risks and selects appropriate anaesthesia."
+    },
+    {
+     "t": "p",
+     "x": "Through an incision suited to the tumour's position, the surgeon exposes the parent nerve and adjacent structures. Magnification assists identification of nerve bundles and the tumour boundary. In appropriate cases, electrical stimulation helps map functioning motor fascicles. The surgeon carefully separates the tumour from the nerve, using a nerve-preserving approach where anatomy permits."
+    },
+    {
+     "t": "p",
+     "x": "When a fascicle cannot be separated safely, the surgical team weighs residual tumour against the consequences of sacrificing useful function. Selected injuries may require microsurgical repair or grafting. The removed tissue is sent for pathological assessment, and the wound is closed."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, clinicians compare movement and sensation with baseline, assess pain, wound and circulation, and review pathology to guide follow-up."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of schwannoma surgery and nerve preservation techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Application and limitation"
+     ],
+     "rows": [
+      [
+       "Intracapsular enucleation",
+       "Separates tumour within its capsule to protect surrounding fascicles when feasible"
+      ],
+      [
+       "Microsurgical extracapsular dissection",
+       "Selected well-defined lesions with a favourable tissue plane"
+      ],
+      [
+       "Excision of a small sensory branch lesion",
+       "May involve loss of a limited sensory territory; assess painful neuroma risk"
+      ],
+      [
+       "Subtotal removal",
+       "Selected complex benign tumours where further removal would endanger essential function"
+      ],
+      [
+       "Nerve repair or grafting",
+       "Consider when continuity is disrupted; useful regeneration is not guaranteed"
+      ],
+      [
+       "Combined specialist exposure",
+       "Deep pelvic, plexus or neurovascular lesions needing multidisciplinary access"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Implants are not routine. If reconstruction is needed, discuss repair materials, donor-site effects and expected recovery in relation to your functional priorities."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-resolution ultrasound and dedicated MR neurography can complement conventional imaging by clarifying the nerve of origin and the distribution of displaced fascicles. Imaging helps plan exposure but cannot reliably establish the function of every individual fascicle."
+    },
+    {
+     "t": "p",
+     "x": "Microsurgical instruments, operating microscopes and intraoperative nerve stimulation or electromyography may help identify motor fibres during dissection. A July 2026 technical series described use of magnification and monitoring during peripheral nerve sheath tumour surgery in patients with genetic tumour predisposition. It was retrospective and does not establish the independent benefit of each technology. [5]"
+    },
+    {
+     "t": "p",
+     "x": "Advanced diffusion imaging and fibre tract mapping remain developing tools for selected peripheral nerve applications. Their ability to predict individual postoperative deficits requires further validation. No technology guarantees nerve preservation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multiple and revision schwannoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Large tumours can distort fascicles. Brachial plexus lesions may affect several muscles; pelvic tumours near vessels or organs may require multidisciplinary access."
+    },
+    {
+     "t": "p",
+     "x": "Previous surgery or biopsy may complicate dissection through scarring. Recurrent symptoms require differentiation of tumour growth, scar pain, neuroma and other disorders; repeat excision may not resolve all pain."
+    },
+    {
+     "t": "p",
+     "x": "For schwannomatosis, multiple operations may carry cumulative functional consequences. The most disabling lesion should be identified rather than attempting to remove every visible tumour. Genetic assessment, pain care and surveillance of other sites remain important. A 2025 series reported less reliable pain relief and more postoperative motor problems with multinodular lesions than discrete tumours. [6]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Surgical success should include symptom relief, tumour control and preservation of meaningful movement and sensation. Complete removal on imaging is not synonymous with complete functional recovery."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Reported findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2021 cohort: 144 adults, 147 interventions",
+       "Complete removal in 92.5%; clinical improvement after 89.1% of procedures. Mean follow-up 3.1 years; included many spinal and neck lesions. [7]"
+      ],
+      [
+       "2024 extremity series: 123 patients",
+       "Among 99 cases with follow-up, 59% reported full symptom resolution. Mean follow-up 12.3 months; some developed new sensory symptoms. [8]"
+      ],
+      [
+       "2012 lower-limb major nerve series: 30 patients",
+       "At mean 58.8 months, 19 had no residual deficit; two had major residual deficits. [9]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The January 2026 study of common peroneal nerve schwannomas involved 44 patients, including eight with schwannomatosis. Two sporadic cases developed temporary weakness that resolved over months; one previously operated patient experienced worsening weakness. The literature review suggested larger lesions were more vulnerable to lasting motor deficits. [10]"
+    },
+    {
+     "t": "p",
+     "x": "An April 2026 retrospective series identified 531 solitary schwannomas and found preoperative biopsy associated with a higher risk of postoperative neurological symptoms (relative risk 1.36, 95% confidence interval 1.06–1.74). This association does not prove causation, because biopsied lesions may have been more challenging. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Different populations, locations and endpoints preclude a universal success percentage. Request individual estimates for pain, function and recurrence."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of peripheral schwannoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual neurological assessment, appropriate preparation and careful microsurgical planning help guide treatment. Monitoring may assist the surgical team in identifying functioning motor fibres. Temporary wound discomfort, swelling, tingling or altered sensation can occur after surgery. Some symptoms improve as nerve irritation settles."
+    },
+    {
+     "t": "p",
+     "x": "Because the tumour arises within a nerve, removal can cause new or worsened numbness, neuropathic pain or weakness. Depending on the nerve, lasting impairment may affect grip, walking or protective sensation. Occasionally a functioning nerve bundle cannot be preserved despite careful dissection. Residual tumour can enlarge and further intervention may be considered. A painful neuroma or scar-related sensitivity can also develop."
+    },
+    {
+     "t": "p",
+     "x": "Other potential complications include bleeding, infection, wound healing problems, blood clots and anaesthesia-related complications, which can occasionally be serious or life-threatening. Major deep lesions carry additional location-specific risks. Discuss your baseline function and the potential consequences of injury to the involved nerve before consenting to treatment. [8–10]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical focus, subject to clinical assessment"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Pain control, wound observation and checks of motor and sensory function"
+      ],
+      [
+       "First two weeks",
+       "Wound review, protected movement and review of pathology when available"
+      ],
+      [
+       "Subsequent weeks",
+       "Gradual activity, scar care after healing, sensory protection and therapist-guided exercises"
+      ],
+      [
+       "Following months",
+       "Strength and dexterity training, gait support and assessment of persistent deficits"
+      ],
+      [
+       "Longer follow-up",
+       "Clinical review and imaging according to pathology, residual tumour and symptoms"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hand therapy may address dexterity and sensitivity; foot weakness may require an ankle-foot orthosis and fall prevention. Nerve recovery can take months and remain incomplete."
+    },
+    {
+     "t": "p",
+     "x": "Do not return to heavy lifting, driving or strenuous exercise until the team confirms safe function and wound healing. Protect numb skin against burns, pressure and unnoticed injuries."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local care for rapidly worsening weakness, severe escalating pain, a tense swollen limb, fever with wound discharge or a cold or discoloured hand or foot. Sudden breathlessness or chest pain requires emergency assessment. Flight clearance depends on mobility, wound condition and any additional treatment needs."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for peripheral schwannoma surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialised peripheral nerve assessment"
+    },
+    {
+     "t": "p",
+     "x": "For patients travelling from abroad, a major consideration is whether the proposed team routinely treats tumours arising within nerves, rather than only performing general soft-tissue surgery. Selected Indian tertiary centres offer peripheral nerve microsurgery, including tumour-related procedures and nerve reconstruction. [11] Confirm the experience of the actual treating team with the affected nerve and tumour location."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated diagnostic and rehabilitation services"
+    },
+    {
+     "t": "p",
+     "x": "A centre with experienced musculoskeletal radiology, neuropathology and electrodiagnostic services may help distinguish a benign lesion from other conditions. Complex plexus or pelvic lesions may benefit from collaboration between peripheral nerve, orthopaedic, vascular and other specialists. For suspected malignancy, a sarcoma service should guide diagnosis and treatment before any excision."
+    },
+    {
+     "t": "p",
+     "x": "Access to hand therapy, orthotic support and neurological rehabilitation is particularly useful if preoperative weakness is already present or if nerve reconstruction may be required. Ask whether the rehabilitation team can provide written exercises and precautions suitable for continuation at home."
+    },
+    {
+     "t": "h3",
+     "x": "Planning value and continuity of care"
+    },
+    {
+     "t": "p",
+     "x": "India may offer treatment options at costs that suit some international patients, but the complexity of surgery and follow-up determines the actual expense. A written estimate should reflect the necessary imaging, monitoring, pathology and potential reconstruction. Check current accreditation and relevant clinical capabilities separately; neither a hospital's size nor accreditation alone establishes procedural expertise."
+    },
+    {
+     "t": "p",
+     "x": "For a stable lesion, there may be time to compare opinions and arrange appointments around family and work commitments. However, a rapidly progressing neurological deficit or concerning tumour growth needs prompt local assessment rather than waiting for overseas arrangements. Treatment abroad is worthwhile only when the clinical plan and subsequent care are practical for the individual patient."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of peripheral schwannoma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on tumour size, location, dissection complexity, anaesthesia, admission and reconstruction needs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quote component",
+      "Points to clarify"
+     ],
+     "rows": [
+      [
+       "Evaluation",
+       "Consultation, MRI, ultrasound and electrodiagnostic tests if indicated"
+      ],
+      [
+       "Operation",
+       "Surgical, anaesthetic, theatre and monitoring charges"
+      ],
+      [
+       "Pathology",
+       "Routine histology and additional immunohistochemical or molecular tests if needed"
+      ],
+      [
+       "Reconstruction",
+       "Possible grafts, repair materials and additional specialist fees"
+      ],
+      [
+       "Recovery",
+       "Room charges, medicines, wound review, therapy and orthoses"
+      ],
+      [
+       "Additional expenses",
+       "Unplanned admission, complications, further procedures and travel expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate after review, clarifying exclusions, additional care and possible treatment after pathology. Budget separately for travel, accommodation, attendants and home rehabilitation."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek experience with the affected nerve. Ask how function is assessed and how inseparable fascicles are managed."
+    },
+    {
+     "t": "p",
+     "x": "Confirm imaging, magnification, indicated monitoring, pathology, rehabilitation and repair capability. For multiple tumours, ask about genetic counselling and surveillance."
+    },
+    {
+     "t": "p",
+     "x": "Discuss realistic outcomes, including the possibility of persistent symptoms after technically successful excision. Review the surgeon's proposed management of residual tumour and follow-up needs. Seek a second opinion if extensive nerve sacrifice is proposed for a presumed benign lesion."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your schwannoma treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share MRI files, ultrasound, pathology, operative notes, medication lists and functional limitations. Identify a local follow-up clinician."
+    },
+    {
+     "t": "p",
+     "x": "In India, confirm the neurological baseline, operative plan and consent, including possible incomplete removal. Arrange help with daily activities if needed."
+    },
+    {
+     "t": "p",
+     "x": "Before discharge, request wound-care, medication and activity instructions, operative summary and pathology follow-up. Obtain travel clearance, allow for unexpected delays and follow the agreed neurological and imaging review schedule at home."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning peripheral schwannoma surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Discovering a peripheral schwannoma can raise difficult questions about nerve safety, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your scans, symptom history and previous treatment records, especially if a lump has already been biopsied or surgery proposed without a clear discussion of the parent nerve. We coordinate second opinions on observation, nerve-sparing excision and reconstruction across teams experienced with the tumour's exact location. Personalised written estimates clarify inclusions, potential additional tests, monitoring and rehabilitation needs so you can compare centres and plan confidently."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your accompanying attendant with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation where required, admission and discharge. A dedicated contact supports team communication and arranges recommended therapy and practical attendant support when limb function is restricted, letting your family focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate postoperative review, medical documentation, clear plans for sharing pending pathology results and the treating team's fitness-to-travel assessment. Your treating specialist determines diagnosis and care, and we encourage identifying a local clinician for wound healing, nerve recovery and surveillance while staying connected afterwards. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about peripheral schwannoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is a peripheral schwannoma cancer?"
+    },
+    {
+     "t": "p",
+     "x": "Most are benign. A rapidly growing or atypical lesion needs further evaluation to exclude other diagnoses."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does every schwannoma require surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. A stable lesion with few symptoms may be monitored through examination and imaging."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can the tumour be removed without cutting my nerve?"
+    },
+    {
+     "t": "p",
+     "x": "Often a microsurgical plane permits separation, but some fascicles may be inseparable. Preservation cannot be guaranteed."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is a biopsy always necessary before surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Typical lesions may proceed to surveillance or planned excision. Suspicious lesions require specialist-directed diagnostic assessment."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will my shooting pain disappear immediately?"
+    },
+    {
+     "t": "p",
+     "x": "It may improve after removal, but nerve irritation can persist. Longstanding neuropathic pain may require additional treatment."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can surgery cause foot drop?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, particularly for lesions affecting the common peroneal or sciatic nerve. Risk depends on anatomy and existing function."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is an implant required?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. A nerve repair or graft may be considered if continuity cannot be preserved."
+    },
+    {
+     "t": "h3",
+     "x": "8. What if I have multiple schwannomas?"
+    },
+    {
+     "t": "p",
+     "x": "A genetic and multidisciplinary assessment can guide treatment of symptomatic lesions and surveillance of others."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can a schwannoma come back?"
+    },
+    {
+     "t": "p",
+     "x": "Recurrence or growth of residual tumour is possible. Follow-up depends on the extent of removal and diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "10. How long before I can use my hand normally?"
+    },
+    {
+     "t": "p",
+     "x": "Recovery varies from weeks to months. Persistent nerve damage may require rehabilitation or adaptation of activities."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I return home by air?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team assesses wound healing, mobility, neurological function and travel-related risks before clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive an opinion before booking travel?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We facilitate review of your original imaging and reports, subject to confirmation through clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for peripheral schwannoma surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI files, earlier imaging, neurological reports, previous biopsy or operative results and your main functional concerns through dheerajbojwani.com. We can facilitate specialist assessment and an individualised treatment estimate. Final recommendations depend on the treating team's evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This information is not personal medical advice. Seek urgent local assessment when indicated. Independent qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Peripheral Schwannoma Surgery in India | Treatment and Cost",
+  "H1": "Peripheral Schwannoma Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/peripheral-schwannoma-surgery-india/",
+  "Primary keyword": "Peripheral schwannoma surgery in India",
+  "Secondary keywords": "Schwannoma removal surgery India; peripheral nerve schwannoma treatment; schwannoma surgery cost in India; nerve-sparing schwannoma excision",
+  "Search intent": "Procedure-specific information, nerve preservation, outcomes and personalised costs.",
+  "Meta description": "Explore peripheral schwannoma surgery in India, including nerve-sparing techniques, diagnosis, recovery, outcomes and personalised cost guidance.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Mayo Clinic. Schwannoma: diagnosis and treatment.",
+   "url": "https://www.mayoclinic.org/diseases-conditions/schwannoma/diagnosis-treatment/drc-80012038"
+  },
+  {
+   "n": 2,
+   "text": "ERN GENTURIS. Schwannomatosis clinical practice guidelines (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35361920/"
+  },
+  {
+   "n": 3,
+   "text": "Lubelski et al. Natural history of brachial plexus, peripheral nerve and spinal schwannomas (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36069570/"
+  },
+  {
+   "n": 4,
+   "text": "Simpson et al. Peripheral nerve schwannomas: anatomical distribution, biopsy risks and surgical outcomes (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41795570/"
+  },
+  {
+   "n": 5,
+   "text": "Technical considerations for peripheral nerve sheath tumor excision with intraoperative neuromonitoring and magnification (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42422248/"
+  },
+  {
+   "n": 6,
+   "text": "Peyre et al. Surgical management of peripheral nerve schwannomas in non-NF2 schwannomatosis (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40293327/"
+  },
+  {
+   "n": 7,
+   "text": "Zipfel et al. Surgical management of sporadic peripheral nerve schwannomas in adults (2021).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33804463/"
+  },
+  {
+   "n": 8,
+   "text": "Currie et al. Solitary extremity schwannoma: a 20-year review of outcomes (2024).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39430267/"
+  },
+  {
+   "n": 9,
+   "text": "Kim et al. Surgical outcome of schwannomas arising from major peripheral nerves in the lower limb (2012).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22562391/"
+  },
+  {
+   "n": 10,
+   "text": "de Ruiter et al. Common peroneal nerve schwannomas around the knee: case series and systematic review (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41043186/"
+  },
+  {
+   "n": 11,
+   "text": "Aster Hospitals. Spinal tumors and peripheral nerve surgery service.",
+   "url": "https://www.asterhospitals.in/specialities/neuro-surgery/services/spinal-tumors-peripheral-nerve-surgery"
+  }
+ ]
+}

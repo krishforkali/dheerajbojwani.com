@@ -1,0 +1,74 @@
+{
+ "publish": false,
+ "short_name": "Brain Tumour Removal Surgery",
+ "fact_pills": [
+  "Maximum safe removal",
+  "Open or endoscopic",
+  "General or awake",
+  "Often several hours",
+  "2–5 days if simple",
+  "When stable",
+  "Weeks to months",
+  "Several weeks",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated view from above of an open skull after removal of a brain tumour"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the space left after tumour removal beside healthy brain",
+   "caption": "Surgical view: the space left after tumour removal, beside healthy brain."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a brain tumour and swelling around it",
+   "caption": "Before surgery: a brain tumour with swelling around it."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with an empty space in the brain and a replaced bone flap",
+   "caption": "After surgery: the tumour space below the replaced bone flap."
+  },
+  "step-1": {
+   "alt": "Illustration of a head with a planned skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of a brain tumour seen through the skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of two gloved hands removing a tumour with fine instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull opened over the planned area."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour identified in the brain."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed with fine instruments."
+  },
+  {
+   "first_step": 6,
+   "label": "Step 6",
+   "caption": "Operative site closed."
+  }
+ ],
+ "crop": {
+  "hero": [
+   0.2102,
+   0.0,
+   0.7884,
+   1.0
+  ]
+ }
+}

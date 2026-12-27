@@ -1,0 +1,771 @@
+{
+ "source": "Neuro_064_Spinal_AVM_and_AVF_Embolisation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 064",
+ "title": "Spinal AVM and AVF Embolisation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of spinal AVM and AVF embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Progressive leg weakness, unexplained numbness, difficulty walking and changes in bladder function can occasionally arise from abnormal blood vessels around or within the spinal cord. Some vascular lesions present abruptly with haemorrhage, while others produce a slowly worsening spinal cord disorder that resembles degenerative spinal disease."
+    },
+    {
+     "t": "p",
+     "x": "Spinal arteriovenous malformation (AVM) and arteriovenous fistula (AVF) embolisation is a catheter-based treatment that blocks selected abnormal vascular connections. Its purpose may be complete closure of a fistula, reduction of abnormal blood flow, protection against further bleeding or preparation for surgery. The appropriate goal depends on the exact vascular anatomy and the relationship to normal spinal cord circulation."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Spinal AVM and AVF embolisation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Procedure",
+       "Catheter-directed occlusion of abnormal spinal vascular connections"
+      ],
+      [
+       "Principal indications",
+       "Selected spinal AVMs and AVFs with bleeding or neurological risk"
+      ],
+      [
+       "Access",
+       "Usually arterial catheterisation through a peripheral vessel"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or monitored sedation, depending on complexity"
+      ],
+      [
+       "Procedure duration",
+       "Often several hours; detailed angiography or staged treatment may extend this"
+      ],
+      [
+       "Hospitalisation",
+       "Frequently several days for uncomplicated treatment; longer with neurological injury"
+      ],
+      [
+       "Early mobilisation",
+       "Following access-site and neurological assessment"
+      ],
+      [
+       "Functional recovery",
+       "Weeks to months or longer, depending on cord injury"
+      ],
+      [
+       "Planning stay in India",
+       "Allow flexibility for investigations, intervention and rehabilitation; potentially several weeks"
+      ],
+      [
+       "Treating specialist",
+       "Neurointerventional specialist with spinal vascular expertise, working with vascular neurosurgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning descriptions rather than fixed schedules."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding spinal cord circulation and abnormal vascular connections",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The spinal cord depends on a delicate network of arteries supplying oxygenated blood. The anterior and posterior spinal arteries receive additional segmental arterial contributions. The great anterior radiculomedullary artery, commonly called the artery of Adamkiewicz, is an important source of blood supply to the lower cord in many people."
+    },
+    {
+     "t": "h3",
+     "x": "AVM versus AVF"
+    },
+    {
+     "t": "p",
+     "x": "A true AVM contains a network of abnormal vessels, called a nidus, between feeding arteries and draining veins. A fistula instead involves direct abnormal communication between artery and vein. A spinal dural AVF usually develops near a nerve root sleeve and raises pressure in veins draining the cord. A perimedullary AVF lies on the cord surface and may have a different flow pattern and bleeding risk. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Venous congestion reduces effective tissue perfusion and causes swelling, eventually damaging the cord. Intramedullary AVMs can also bleed or disturb normal circulation. Established spinal cord damage can persist even when the abnormal shunt has been treated."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with spinal vascular embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vascular lesion",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Spinal dural AVF",
+       "Close the shunt and its abnormal venous drainage to relieve congestion"
+      ],
+      [
+       "Intramedullary glomus AVM",
+       "Reduce bleeding risk or close a safely accessible nidus"
+      ],
+      [
+       "Perimedullary AVF",
+       "Eliminate the direct connection while preserving normal cord vessels"
+      ],
+      [
+       "Spinal epidural AVF",
+       "Interrupt abnormal drainage or reduce symptomatic vascular mass effect"
+      ],
+      [
+       "Extensive juvenile or metameric AVM",
+       "Selectively address dangerous compartments or troublesome flow when feasible"
+      ],
+      [
+       "Residual or recurrent shunt",
+       "Reassess the anatomy and consider further embolisation or surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These lesions should not be confused with nonshunting cavernous malformations, which generally lack a suitable arterial embolisation target. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for embolisation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates may have a symptomatic fistula, an AVM associated with haemorrhage, a dangerous associated aneurysm or progressive neurological impairment. The decision requires a vascular target that can be reached without unacceptable danger to arteries supplying the spinal cord. A shared arterial origin with a critical normal vessel can make catheter-based treatment unsafe."
+    },
+    {
+     "t": "p",
+     "x": "Microsurgery may offer a more dependable cure for many dural fistulas. For diffuse AVMs, an attempt at total closure can be more hazardous than leaving a planned residual lesion. A stable incidental abnormality may warrant observation after expert assessment rather than immediate intervention."
+    },
+    {
+     "t": "p",
+     "x": "New severe spinal pain accompanied by weakness, sudden paralysis, loss of bladder or bowel control, or rapid deterioration requires immediate local emergency evaluation. Do not wait for an international appointment or arrange flights during an acute neurological emergency."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Observation and surveillance",
+       "Selected stable lesions where intervention risk outweighs expected benefit"
+      ],
+      [
+       "Microsurgical disconnection",
+       "Many dural AVFs and accessible surface fistulas"
+      ],
+      [
+       "Microsurgical AVM resection",
+       "Selected compact lesions with a favourable surgical relationship to the cord"
+      ],
+      [
+       "Combined treatment",
+       "Complex lesions where embolisation and surgery address different components"
+      ],
+      [
+       "Staged embolisation",
+       "Selected extensive shunts when one-session treatment is unsuitable"
+      ],
+      [
+       "Radiosurgery",
+       "Exceptional selected nidus-type lesions; delayed effect and limited spinal evidence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication, physiotherapy and bladder care can support function but do not eliminate abnormal vascular connections. Radiosurgery is not an immediate solution for venous congestive myelopathy or an actively bleeding lesion. [2,3] For an operable spinal dural fistula, discuss surgical disconnection even if a minimally invasive approach seems attractive."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Establishes baseline strength, sensation, reflexes, walking and sphincter function"
+      ],
+      [
+       "Spinal MRI",
+       "Detects cord oedema, haemorrhage, abnormal vessels and other causes of symptoms"
+      ],
+      [
+       "Contrast MRI and MR angiography",
+       "May help localise the shunt and guide angiographic investigation"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines feeding arteries, shunt architecture, venous drainage and normal cord circulation"
+      ],
+      [
+       "Blood count, coagulation and renal tests",
+       "Identifies bleeding, anaesthetic and contrast-related concerns"
+      ],
+      [
+       "Anaesthetic evaluation",
+       "Assesses medical fitness, positioning and monitoring requirements"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Spinal DSA remains the reference investigation for detailed treatment planning. A lesion may be located away from the most prominent MRI signal change. A technically incomplete angiogram can miss an abnormal connection, so persistent clinical suspicion warrants specialist reassessment. [1]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is spinal AVM and AVF embolisation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Angiographic mapping and treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "After consent and anaesthetic preparation, the specialist obtains vascular access and uses live X-ray imaging to study the relevant spinal arteries. The team identifies the abnormal connection and assesses whether normal arterial supply can be preserved."
+    },
+    {
+     "t": "h3",
+     "x": "Targeted catheter treatment"
+    },
+    {
+     "t": "p",
+     "x": "A small catheter is guided towards the selected abnormal vascular territory. The specialist delivers a suitable embolic material to obstruct the intended abnormal connection. The aim is not to block all nearby vessels, but to treat the abnormal shunt while maintaining normal tissue perfusion. Some AVMs are deliberately treated only in part, according to a predefined clinical objective. If safe access cannot be established, the intervention may be stopped or an alternative recommended."
+    },
+    {
+     "t": "h3",
+     "x": "Confirmation and monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Further angiographic images assess the immediate result and normal circulation. The access site is managed and the patient transferred to monitored care. Repeated neurological examinations help detect changes in limb strength or sensation."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of embolisation and relevant materials",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Method or material",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "N-butyl cyanoacrylate (NBCA)",
+       "Adhesive liquid agent used in selected abnormal vascular connections; distribution must be carefully controlled"
+      ],
+      [
+       "Ethylene-vinyl alcohol (EVOH) agents",
+       "Nonadhesive liquid embolics used in selected anatomy; product-specific indications apply"
+      ],
+      [
+       "Detachable coils",
+       "Mechanical occlusion in selected vascular configurations, sometimes with liquid agents"
+      ],
+      [
+       "Calibrated particles",
+       "Selected flow-reduction strategies; may require repeat treatment and do not necessarily produce permanent closure"
+      ],
+      [
+       "Targeted embolisation",
+       "Addresses a high-risk component rather than assuming the entire AVM can be cured"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For dural AVFs, durable treatment requires interruption of the fistulous connection and the relevant proximal draining vein; merely blocking a feeding artery can permit reopening through other vessels. Material choice depends on flow, vessel geometry and the intended endpoint, not the patient's preference for a particular brand. [2,4]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern biplane angiography, improved microcatheters and three-dimensional vascular imaging can support assessment of difficult spinal anatomy. Selected teams use neurophysiological monitoring under anaesthesia to detect changes in neural function. These tools assist planning but cannot eliminate the risk of spinal cord injury."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA's Onyx approval record includes presurgical brain AVM embolisation, not spinal AVM or AVF embolisation as an explicit indication. [5] The treating centre must confirm the relevant Indian authorisation, exact product labelling and any proposed off-label use during consent."
+    },
+    {
+     "t": "p",
+     "x": "Recent comparative reviews emphasise the need for lesion-specific assessment rather than a uniform preference for the newest embolic agent. [3,6] Evidence for novel techniques in rare spinal lesions remains predominantly observational."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously treated spinal vascular lesions",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A residual AVM may contain vessels that were intentionally preserved because of their relationship to normal cord circulation. This is different from an unsuccessful attempt to cure a fistula."
+    },
+    {
+     "t": "p",
+     "x": "High-flow perimedullary fistulas, diffuse intramedullary AVMs and metameric lesions extending into adjacent tissues can require several interventions. Prior embolisation may alter the vascular routes available for further treatment. Repeat DSA is often necessary to distinguish persistent shunting, reopening of a treated connection or another vascular compartment. A large clinical cohort reported ongoing neurological risk after incomplete treatment, particularly for complex metameric lesions. [7]"
+    },
+    {
+     "t": "p",
+     "x": "A second procedure should be based on expected clinical benefit and updated anatomy rather than an assumption that all residual vessels must be eliminated."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Different lesion types must be assessed separately. Angiographic closure, freedom from recurrent shunting, prevention of haemorrhage and improvement in mobility are distinct endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2026 SPIDER registry, 1,916 spinal dural AVF patients [8]",
+       "One-year recurrence-free survival was 97.8% after surgery and 83.6% after endovascular treatment. The retrospective comparison favours surgical durability in this lesion type; it does not establish the best option for every patient."
+      ],
+      [
+       "October 2026 intramedullary AVM meta-analysis, 26 studies [6]",
+       "Complete closure was about 80% after microsurgery versus 27% after embolisation. Symptom improvement and complete recovery did not differ significantly in pooled comparisons. Treatment selection and lesion complexity limit causal conclusions."
+      ],
+      [
+       "2018 spinal cord AVM embolisation series, 61 patients [4]",
+       "At a median six-year follow-up, angiographic cure was reported in 18% overall, including 11% of nidal and 63% of fistulous lesions. The series included repeated and combined treatments, not a single uniform intervention."
+      ],
+      [
+       "2010 perimedullary AVF series, 30 treated patients [9]",
+       "Residual shunting on follow-up angiography was associated with poorer neurological progress. Most patients received surgery or combined therapy, limiting conclusions about embolisation alone."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A 2023 systematic review also reported more favourable closure and recurrence outcomes after surgery across pooled spinal vascular malformation subtypes. [10] Existing spinal cord injury, timing and treatment feasibility influence individual recovery."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of spinal AVM and AVF embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, detailed angiographic mapping and careful postoperative neurological observation are central to safe treatment. Temporary soreness or bruising at the vascular access site can occur. Existing sensory symptoms and weakness may persist during recovery, even after effective closure of the abnormal connection."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, blood vessel injury, contrast reactions, kidney injury and anaesthetic problems. Unintended interruption of normal spinal cord blood supply or changes in venous drainage can cause spinal cord infarction, haemorrhage or worsening neurological function. These effects can be permanent, including paralysis or loss of bladder and bowel function; life-threatening complications and death are possible. Incomplete closure and recurrence may require additional intervention."
+    },
+    {
+     "t": "p",
+     "x": "Radiation exposure and cumulative contrast use are considered when planning prolonged or repeated procedures. Your treating team should discuss the material risks of the particular lesion, including those of observation and surgery, before consent. New weakness after intervention requires urgent assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "First day",
+       "Access-site observation, neurological checks and monitored mobilisation when cleared"
+      ],
+      [
+       "Early inpatient recovery",
+       "Assessment of walking, bladder function, pain and need for additional care"
+      ],
+      [
+       "Following weeks",
+       "Gradual activity progression, physiotherapy and occupational therapy as indicated"
+      ],
+      [
+       "Subsequent months",
+       "Functional reassessment, personalised rehabilitation and vascular surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Some patients improve gradually as venous congestion subsides. Those recovering from haemorrhage or longstanding myelopathy may need assistive devices, bladder management and longer rehabilitation. Follow the team's instructions on wound care, lifting, driving and medication."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, new severe spinal pain, urinary retention, loss of sensation, expanding access-site swelling, uncontrolled bleeding or breathlessness requires immediate local medical assessment. Do not wait for a scheduled remote consultation. The timing of follow-up MRI and angiography depends on the lesion and the intended result."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for spinal AVM and AVF embolisation?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialist spinal vascular assessment"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary hospitals provide spinal angiography and neurointerventional services for spinal AVMs and fistulas. Official departmental listings confirm that both spinal embolisation and dedicated neuroangiography infrastructure are available at certain centres. [11,12]"
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary options for complex cases"
+    },
+    {
+     "t": "p",
+     "x": "A centre offering both vascular neurosurgery and catheter-based intervention can evaluate whether a fistula is better treated by disconnection or whether an AVM requires staged flow reduction. Access to neurological monitoring, neuroanaesthesia, intensive care and appropriate rehabilitation allows planning beyond the immediate procedure."
+    },
+    {
+     "t": "h3",
+     "x": "Individual financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "India may offer financially accessible options for some international patients, but the complexity of angiography, number of embolisation sessions and need for rehabilitation can alter the overall budget. Compare treatment proposals on equivalent clinical objectives and included services. Accredited hospitals may provide an additional quality framework; check the current accreditation and its scope independently."
+    },
+    {
+     "t": "p",
+     "x": "For patients travelling with impaired mobility, accessible accommodation and coordinated transport can make the recovery period more manageable. Discuss wheelchair assistance, attendant needs and the possibility of a longer stay before booking. Rapid neurological decline requires urgent local treatment rather than waiting to travel abroad."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of spinal AVM and AVF embolisation in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the lesion's complexity, duration of angiography, embolic materials, number of sessions, anaesthesia, hospital care and any additional surgery. A written estimate should specify whether the intended endpoint is complete closure or staged treatment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Investigations",
+       "Specialist review, MRI, spinal DSA and laboratory testing"
+      ],
+      [
+       "Intervention",
+       "Angiography suite, professional fees, anaesthesia and monitoring"
+      ],
+      [
+       "Consumables",
+       "Catheters, embolic agents, coils and additional devices"
+      ],
+      [
+       "Admission",
+       "Room, intensive care and medicines"
+      ],
+      [
+       "Further treatment",
+       "Repeat angiography, surgery, rehabilitation and surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask what is excluded, including unexpected intensive care, repeat procedures, travel, accessible accommodation and attendant expenses. A quotation prepared before detailed angiography may need revision. We assist in obtaining personalised estimates rather than suggesting a standard package for all spinal vascular lesions."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a neurointerventional specialist with documented spinal angiography and embolisation experience, working with a cerebrovascular or spinal vascular neurosurgeon. Ask whether both approaches are available and how the team evaluates risks to normal cord vessels."
+    },
+    {
+     "t": "p",
+     "x": "Confirm access to neurological monitoring, emergency surgical support, critical care and rehabilitation. Ask how the centre documents immediate closure, neurological change and recurrence. Verify credentials and any current accreditation directly rather than using advertised success claims as evidence of quality."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your spinal vascular treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, collect original MRI and angiography files, procedure reports, medication details, allergies and a summary of walking and bladder function. Arrange a specialist review to clarify urgency, suitability for air travel and anticipated investigations."
+    },
+    {
+     "t": "p",
+     "x": "During admission, confirm the intended endpoint and the plan if safe embolisation is not feasible. Before departure, collect angiographic results, implant or agent details, discharge instructions and the written surveillance schedule. Arrange follow-up with a local neurological specialist and accessible rehabilitation services at home. Travel only after treating-team clearance."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning spinal AVM and AVF embolisation with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dealing with a spinal AVM or AVF can leave families feeling uncertain about next steps, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your clinical summaries, spinal MRI and complete angiographic images for specialist assessment of the exact shunt type, catheter feasibility and whether surgery or a staged approach fits best. We also provide written estimates separating diagnostic angiography from embolic materials, admission and possible further sessions so you can plan clearly."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patients and attendants, airport transfers, appropriate accommodation, appointments, interpretation, admission, discharge and suitable rehabilitation, with a dedicated contact helping relay your questions to the clinical team."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we facilitate the doctors' fitness-to-travel assessment, procedural reports, medication instructions and follow-up imaging guidance, while clinical decisions and emergency care remain with qualified healthcare teams. Afterwards, we keep communication open with your treating specialists alongside local care. Have a question or a spinal MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is spinal embolisation the same as spine surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is a catheter-based intervention through a blood vessel, rather than an open spinal operation. Some patients need microsurgery instead or afterwards."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is an AVM the same as an AVF?"
+    },
+    {
+     "t": "p",
+     "x": "No. An AVM has an abnormal intervening vascular network; an AVF is a direct arterial-venous connection. The risks and treatment goals differ."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can embolisation cure a spinal dural fistula?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when durable closure is feasible. However, surgery generally has more favourable recurrence outcomes in this lesion type, so both options should be assessed."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can an intramedullary AVM be completely closed?"
+    },
+    {
+     "t": "p",
+     "x": "Some can, but complete occlusion may threaten normal cord circulation. Partial targeted treatment can be a deliberate clinical choice."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will my walking improve after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement is possible, especially when reversible congestion contributes to weakness. Established cord injury may limit recovery despite successful closure."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will I need more than one embolisation?"
+    },
+    {
+     "t": "p",
+     "x": "Complex lesions can require multiple sessions or combined surgery. The number cannot be reliably determined until detailed vascular imaging is reviewed."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can the abnormal vessels return?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Residual connections or recanalisation can cause renewed shunting. Follow-up angiography may be recommended even when symptoms improve."
+    },
+    {
+     "t": "h3",
+     "x": "8. Do I need general anaesthesia?"
+    },
+    {
+     "t": "p",
+     "x": "Many complex spinal interventions use general anaesthesia, but the approach is individualised according to the procedure and monitoring requirements."
+    },
+    {
+     "t": "h3",
+     "x": "9. Are embolic materials permanent?"
+    },
+    {
+     "t": "p",
+     "x": "Many liquid agents and coils are intended to remain in the body. Obtain product details and MRI compatibility instructions from your treating team."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is embolisation suitable for children?"
+    },
+    {
+     "t": "p",
+     "x": "Selected paediatric vascular lesions may benefit. Age-specific vascular anatomy, anaesthetic needs, radiation exposure and long-term follow-up require specialist planning."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "The treating team must assess neurological stability, access-site recovery, mobility and further treatment needs. A fixed travel interval is not appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "12. What happens if embolisation is too risky?"
+    },
+    {
+     "t": "p",
+     "x": "Specialists may recommend microsurgery, a combined approach, carefully selected observation or another treatment depending on anatomy and clinical urgency."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for spinal AVM and AVF embolisation in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your complete spinal MRI, DSA images, clinical history and previous treatment records with Dr Dheeraj Bojwani Consultants. We facilitate specialist assessment and individual treatment estimates. Final recommendations depend on clinician evaluation."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Spinal AVM and AVF Embolisation in India",
+  "H1": "Spinal AVM and AVF Embolisation in India for International Patients",
+  "URL slug": "/neurosurgery/spinal-avm-avf-embolisation-india/",
+  "Primary keyword": "spinal AVM and AVF embolisation in India",
+  "Secondary keywords": "spinal vascular malformation treatment; spinal AVF embolisation; spinal AVM embolisation cost",
+  "Search intent": "Treatment comparison, recovery, risks and personalised cost planning",
+  "Meta description": "Explore spinal AVM and AVF embolisation in India, treatment options, clinical outcomes, recovery and personalised cost estimates.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Spinal Vascular Shunts: A Patterned Approach. AJNR, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34649916/"
+  },
+  {
+   "n": 2,
+   "text": "Endovascular treatment of spinal arteriovenous lesions: beyond the dural fistula. AJNR, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20651018/"
+  },
+  {
+   "n": 3,
+   "text": "Outcomes of Microsurgical, Endovascular, Multimodal, and Radiosurgical Management of Spinal Intramedullary Arteriovenous Malformations: systematic review. Brain Spine, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42662817/"
+  },
+  {
+   "n": 4,
+   "text": "Collin et al. Long term follow-up of endovascular management of spinal cord arteriovenous malformations with emphasis on particle embolization. J Neurointerv Surg, 2018.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29970619/"
+  },
+  {
+   "n": 5,
+   "text": "US FDA. Onyx Liquid Embolic System, PMA P030004.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030004"
+  },
+  {
+   "n": 6,
+   "text": "Maroufi et al. Microsurgical Resection versus Endovascular Embolization for Intramedullary Spinal Arteriovenous Malformations: systematic review and meta-analysis. AJNR, 9 October 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42855267/"
+  },
+  {
+   "n": 7,
+   "text": "Yu et al. The efficacy and deficiency of contemporary treatment for spinal cord arteriovenous shunts. Brain, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34156437/"
+  },
+  {
+   "n": 8,
+   "text": "El-Hajj et al. Insights From the Spinal Dural Arteriovenous Fistula International Data and Outcomes Registry. JAMA Neurology, December 2026.",
+   "url": "https://doi.org/10.1001/jamaneurol.2026.4757"
+  },
+  {
+   "n": 9,
+   "text": "Long-term outcome in the repair of spinal cord perimedullary arteriovenous fistulas. AJNR, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20813874/"
+  },
+  {
+   "n": 10,
+   "text": "Recurrence Rates Following Treatment of Spinal Vascular Malformations: systematic review and meta-analysis. World Neurosurg, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36787855/"
+  },
+  {
+   "n": 11,
+   "text": "Grant Government Medical College. Brain and spinal AVM embolization, India.",
+   "url": "https://gmcjjh.edu.in/speciality-wise-services/?pg=13&service=531"
+  },
+  {
+   "n": 12,
+   "text": "Mahatma Gandhi University of Medical Sciences and Technology. Neuro Radiology services, India.",
+   "url": "https://www.mgumst.org/department/neuro-radiology/overview"
+  }
+ ]
+}

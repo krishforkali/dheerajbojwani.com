@@ -1,0 +1,825 @@
+{
+ "source": "Neuro_207_Intracranial_CAR_T_Cell_Therapy_for_Glioblastoma.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 207",
+ "title": "Intracranial CAR-T Cell Therapy for Glioblastoma: International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intracranial CAR-T cell therapy for glioblastoma",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intracranial chimeric antigen receptor T-cell (CAR-T) therapy is an investigational form of immunotherapy in which engineered immune cells are delivered within the skull to target proteins expressed by tumour cells."
+    },
+    {
+     "t": "p",
+     "x": "Unlike conventional tumour removal, its objective is to generate an immune response against malignant cells. Neurosurgery may be needed to obtain tissue or implant an access device, but implantation alone is not cancer treatment."
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, we could not verify marketing authorisation in India or the United States for intracranial CAR-T treatment of glioblastoma. Published early-phase studies show biological activity, but durable benefit and comparative survival remain uncertain. This is an educational research guide, not an offer of an experimental treatment package."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intracranial CAR-T therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Target condition",
+       "Predominantly recurrent glioblastoma in early clinical research"
+      ],
+      [
+       "Therapeutic aim",
+       "Redirect T cells to recognise tumour-associated antigens"
+      ],
+      [
+       "Cell source",
+       "Usually autologous (patient-derived); donor-derived products also under investigation"
+      ],
+      [
+       "Delivery approach",
+       "Into tumour tissue, resection cavity or cerebral ventricles, according to protocol"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia for associated cranial surgery; infusion requirements vary"
+      ],
+      [
+       "Procedure duration",
+       "Depends on associated operation; no established universal duration"
+      ],
+      [
+       "Hospitalisation",
+       "Protocol-defined observation, with longer admission if medically necessary"
+      ],
+      [
+       "Treatment course",
+       "Manufacturing, possible surgery, one or repeated infusions and monitoring"
+      ],
+      [
+       "Recovery and international stay",
+       "Variable; may require weeks or longer near the research site"
+      ],
+      [
+       "Specialist team",
+       "Neuro-oncology, neurosurgery, cellular therapy, immunology and critical care"
+      ],
+      [
+       "Clinical status",
+       "Investigational for glioblastoma; not routine approved therapy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding glioblastoma and the CAR-T mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glioblastoma is an aggressive infiltrative brain cancer. In current molecular classification, adult glioblastoma is IDH-wildtype; IDH-mutant grade 4 astrocytoma is a distinct diagnosis. Cancer cells infiltrate surrounding brain, affecting movement, language, cognition and seizure control"
+    },
+    {
+     "t": "p",
+     "x": "[1]."
+    },
+    {
+     "t": "p",
+     "x": "CAR engineering gives them an artificial receptor designed to bind a chosen surface antigen. When appropriate recognition occurs, the cells can activate immune mechanisms that injure target-bearing cells."
+    },
+    {
+     "t": "p",
+     "x": "Glioblastoma presents particular challenges. Tumour cells within one lesion may express different antigens; expression can change over time. Immunosuppressive signalling and limited immune-cell persistence can reduce activity. Delivering cells into the central nervous system may improve local exposure, but does not ensure that they reach or eliminate every malignant cell. Normal tissue injury and inflammatory swelling also require attention."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and clinical settings under investigation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Research question"
+     ],
+     "rows": [
+      [
+       "Recurrent IDH-wildtype glioblastoma",
+       "Can targeted cells be delivered safely and produce meaningful tumour control?"
+      ],
+      [
+       "EGFR-amplified recurrent glioblastoma",
+       "Can dual-target constructs address antigen variability?"
+      ],
+      [
+       "B7-H3-positive recurrent glioblastoma",
+       "Can a selected target support repeated local immunotherapy?"
+      ],
+      [
+       "Multifocal or disseminated disease",
+       "Can ventricular delivery reach more than one disease site?"
+      ],
+      [
+       "Selected newly diagnosed glioblastoma",
+       "Can experimental approaches complement timely standard treatment?"
+      ],
+      [
+       "Other recurrent high-grade gliomas",
+       "Separate molecularly defined cohorts require their own evidence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Evidence from other brain tumours, including childhood diffuse midline glioma, should not be directly transferred to adults with glioblastoma. A target detected on a tissue sample does not by itself establish clinical suitability."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who might be an appropriate research candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Trial eligibility depends on integrated pathology, measurable disease, recurrence history, treatment timing, functional status and the antigen or molecular profile required by the particular product. Some protocols require another operation; others have different access requirements."
+    },
+    {
+     "t": "p",
+     "x": "Investigators assess whether a patient can tolerate cell collection, manufacturing delays, surgery and monitoring. Poorly controlled seizures, substantial intracranial swelling, active infection, severe organ dysfunction or requirements for high-dose immunosuppression may limit participation. Corticosteroids can influence immune activity, but they may be essential for controlling brain oedema. Never stop or reduce them independently to qualify for a study."
+    },
+    {
+     "t": "p",
+     "x": "Clinical deterioration can occur during the screening period. Rapidly worsening weakness, a new seizure, severe headache with vomiting, confusion or reduced consciousness requires immediate local emergency assessment. International travel or trial screening must not delay stabilisation or necessary cancer treatment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established treatment and alternatives to intracranial CAR-T therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Standard and recurrence-management options include [1]:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Maximal safe resection or biopsy",
+       "Obtain diagnosis and, where possible, reduce tumour burden"
+      ],
+      [
+       "Radiotherapy with temozolomide",
+       "Established postoperative pathway for many suitable newly diagnosed adults"
+      ],
+      [
+       "Tumour treating fields",
+       "Additional option in selected patients where authorised and appropriate"
+      ],
+      [
+       "Repeat surgery",
+       "Selected accessible recurrences where tissue or decompression may help"
+      ],
+      [
+       "Reirradiation",
+       "Individualised assessment of previous radiation exposure and tumour location"
+      ],
+      [
+       "Salvage systemic therapy",
+       "Options such as lomustine or bevacizumab where appropriate and authorised"
+      ],
+      [
+       "Clinical research",
+       "Consider suitable trials with transparent safety and efficacy limitations"
+      ],
+      [
+       "Symptom-directed and palliative care",
+       "Support function, seizure management, comfort and family needs throughout treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MGMT promoter methylation informs expected temozolomide responsiveness. There is no single optimal recurrence regimen for all patients. CAR-T research should not replace an established treatment merely because it uses a newer biological technology."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before participation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Integrated neuropathology and IDH status",
+       "Confirms the disease classification and trial-specific diagnosis"
+      ],
+      [
+       "Antigen testing or molecular profiling",
+       "Identifies required targets using the assay specified by investigators"
+      ],
+      [
+       "Contrast-enhanced MRI and serial scans",
+       "Evaluates distribution, mass effect, ventricular anatomy and possible progression"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Documents speech, cognition, strength, seizures and independence"
+      ],
+      [
+       "Blood counts and organ function",
+       "Assesses fitness for collection, surgery and protocol medications"
+      ],
+      [
+       "Infection screening",
+       "Reduces avoidable risks associated with immune-cell treatment"
+      ],
+      [
+       "Medication and steroid review",
+       "Identifies immunosuppression, interactions and necessary symptom control"
+      ],
+      [
+       "Surgical and anaesthetic assessment",
+       "Determines whether planned cranial access is feasible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tissue collected at original diagnosis may not reflect the antigen profile at recurrence. Ask whether archived blocks suffice or fresh tissue is required, and whether repeat sampling is medically justified."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intracranial CAR-T therapy performed in research?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Screening and informed consent"
+    },
+    {
+     "t": "p",
+     "x": "The research team confirms eligibility, explains uncertain benefits and discusses safety monitoring, alternative treatment and withdrawal rights. Consent for surgery and consent for investigational cell therapy are distinct decisions."
+    },
+    {
+     "t": "h3",
+     "x": "Cell collection and preparation"
+    },
+    {
+     "t": "p",
+     "x": "For autologous products, blood-derived immune cells are collected by leukapheresis, modified and expanded in a specialised facility. Product identity, quality and release criteria must be satisfied before treatment. Manufacturing can take time or fail to yield a suitable product. The team plans disease management while patients wait."
+    },
+    {
+     "t": "h3",
+     "x": "Neurosurgical access"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the study, a catheter and reservoir may provide access to a ventricular space or tumour cavity. Some patients undergo resection for diagnostic or therapeutic reasons at the same time. Imaging and clinical review help confirm the access device is appropriate before use."
+    },
+    {
+     "t": "h3",
+     "x": "Investigational cell administration"
+    },
+    {
+     "t": "p",
+     "x": "Trained clinical staff administer the specified cell product under the research protocol. Some studies include preparatory chemotherapy; others do not. The product, delivery route, timing and repeat-infusion schedule are not interchangeable."
+    },
+    {
+     "t": "h3",
+     "x": "Monitoring and reassessment"
+    },
+    {
+     "t": "p",
+     "x": "Teams observe neurological function, temperature, circulation, laboratory results and imaging. Subsequent infusions depend on the protocol and patient condition."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of intracranial CAR-T delivery and cell constructs",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach or construct",
+      "Important considerations"
+     ],
+     "rows": [
+      [
+       "Intratumoural or intracavitary",
+       "Direct exposure near a defined tumour or resection cavity; distribution may be limited"
+      ],
+      [
+       "Intraventricular",
+       "Delivery into cerebrospinal fluid through ventricular access; penetration into solid tumour remains variable"
+      ],
+      [
+       "Combined local and ventricular",
+       "Investigated to address different patterns of disease; may require additional access devices"
+      ],
+      [
+       "Single-antigen CAR-T",
+       "Recognises one chosen antigen; target loss can permit tumour escape"
+      ],
+      [
+       "Dual-target or engager-secreting cells",
+       "Designed to broaden antigen recognition; clinical superiority remains unproven"
+      ],
+      [
+       "Donor-derived engineered cells",
+       "Investigational alternative to individual manufacturing; additional immunological considerations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Intravenous cell therapy is a distinct delivery strategy. Evidence from one route, construct or manufacturing process cannot establish equivalent safety or efficacy for another [2–5]."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dual-target constructs are designed to address tumour heterogeneity. The CARv3-TEAM-E approach couples recognition of EGFRvIII with a secreted molecule that recruits T cells against wild-type EGFR [3]. Other investigators are evaluating bivalent EGFR and IL-13Rα2 constructs"
+    },
+    {
+     "t": "p",
+     "x": "[4]."
+    },
+    {
+     "t": "p",
+     "x": "The August 2026 peer-reviewed TX103 trial investigated B7-H3-directed autologous cells administered intracranially in a selected recurrent glioblastoma population [5]. Further research includes altering cell signalling to counter immunosuppression, such as a phase I study of TGFβR2-modified IL-13Rα2 CAR-T cells [8]."
+    },
+    {
+     "t": "p",
+     "x": "The FDA's approved cellular and gene therapy product directory does not establish an approved glioblastoma CAR-T indication [7]. Clinical trial permission, orphan designation or expedited regulatory designation does not amount to marketing approval. Registration does not guarantee recruitment; confirm details with investigators [10]."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and treatment-resistant disease",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "After previous radiation, increasing enhancement can reflect viable tumour, radiation injury, inflammatory change or a combination. Specialist imaging interpretation, serial assessments and sometimes tissue review are needed to clarify the cause. Following immunotherapy, inflammation can also complicate response evaluation."
+    },
+    {
+     "t": "p",
+     "x": "Multifocal recurrence may present a delivery challenge because tumour deposits can have different antigen profiles. Ventricular access does not assure penetration into each lesion. Deep or functionally sensitive locations can limit safe surgery; hydrocephalus or abnormal cerebrospinal fluid circulation may influence access decisions."
+    },
+    {
+     "t": "p",
+     "x": "Patients who progress after investigational therapy need an individualised plan. Repeat infusion is not automatically appropriate; the team considers disease pattern, prior toxicity, device function and protocol criteria. Supportive care remains important whether research participation continues or stops."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Early-phase studies primarily evaluate feasibility, adverse effects and dose selection. Tumour shrinkage on MRI, progression-free survival (PFS) and overall survival (OS) answer different questions."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "IL-13Rα2 phase I, 2024 [2]",
+       "65 recurrent high-grade glioma patients; median OS in the recurrent glioblastoma subgroup was 7.7 months, and 10.2 months in the optimised treatment arm. Nonrandomised cohorts."
+      ],
+      [
+       "CARv3-TEAM-E, 2024 [3]",
+       "Three recurrent glioblastoma participants showed rapid radiographic regression; two subsequently progressed. Very small first-in-human study."
+      ],
+      [
+       "Bivalent EGFR/IL-13Rα2 phase I, 2025 [4]",
+       "Of 18 treated patients, 13 had measurable disease; eight showed regression and one had a confirmed partial response. Median PFS 1.9 months; median follow-up 8.1 months."
+      ],
+      [
+       "Bivalent phase I follow-up, May 2026 [6]",
+       "Same 18-patient cohort: median OS 12.0 months at median follow-up 18.5 months. Conference abstract, not a new independent trial."
+      ],
+      [
+       "TX103 B7-H3 phase I, August 2026 [5]",
+       "15 treated patients; median OS from first infusion 19.1 months (95% CI 8.93 months to not reached). Eight of 14 measurable cases achieved stable disease or better. No randomised comparator."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These survival figures should not be compared directly: inclusion criteria, prior therapy, disease burden and timing differ. Uncontrolled studies cannot isolate the contribution of CAR-T from surgery, selection or subsequent treatments. No universal success rate or personal survival prediction is justified."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intracranial CAR-T therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual screening, product quality controls, careful access planning and specialist monitoring are essential. Temporary fatigue, fever, nausea and headache may occur. Immune activation can cause cytokine release syndrome, potentially involving low blood pressure, breathing problems or organ dysfunction."
+    },
+    {
+     "t": "p",
+     "x": "Inflammation around a brain tumour may increase intracranial pressure or worsen neurological function. Neurotoxicity, including confusion, seizures and reduced consciousness, can be serious. In the 2025 bivalent phase I study, 10 of 18 participants had grade 3 neurotoxicity; none had grade 4 or 5 neurotoxicity [4]. In the 2026 TX103 study, serious grade 3 events included raised intracranial pressure, epilepsy and depressed consciousness [5]. Different products have different safety profiles."
+    },
+    {
+     "t": "p",
+     "x": "Surgical access may cause bleeding, infection, catheter malfunction or neurological injury. Preparatory treatment can suppress immunity and blood counts. Long-term gene-modified cell risks remain incompletely characterised. Some complications may cause permanent disability or death. Emergency treatment capability and follow-up are necessary; small studies cannot exclude uncommon or delayed harm."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "After cell collection",
+       "Review blood counts, access-site issues and ongoing tumour treatment"
+      ],
+      [
+       "After cranial access surgery",
+       "Wound and neurological checks; imaging as directed"
+      ],
+      [
+       "After infusion",
+       "Protocol-defined close observation for systemic and neurological toxicity"
+      ],
+      [
+       "Subsequent weeks",
+       "Scheduled MRI, laboratory tests and assessment of function; additional infusions only if appropriate"
+      ],
+      [
+       "Longer-term",
+       "Cancer follow-up, device management and gene-therapy safety surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation can address walking, communication, swallowing and cognitive difficulties. A caregiver may be needed for medication supervision and daily activities. Driving, work and physical exertion depend on neurological function, seizure restrictions and specialist clearance."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency help for a new seizure, sudden weakness, worsening confusion, severe headache with vomiting, breathing difficulty or decreased consciousness. Fever, wound leakage or redness near the device also require urgent medical contact. Do not manipulate the reservoir or change medicines without specialist guidance."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for glioblastoma specialist assessment?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India has multidisciplinary neuro-oncology services and expertise in brain tumour surgery, pathology, radiotherapy and systemic treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Clarifying molecular diagnosis and recurrence"
+    },
+    {
+     "t": "p",
+     "x": "A specialist review of tissue and serial MRI may clarify whether repeat surgery, additional molecular testing or another established treatment is appropriate. Patients whose original pathology was performed before current classification may benefit from an updated integrated diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "Evaluating research responsibly"
+    },
+    {
+     "t": "p",
+     "x": "India's NexCAR19 approval concerns relapsed or refractory B-cell lymphomas and leukaemia, not glioblastoma [9]. We could not independently verify Indian marketing authorisation or an accessible authorised intracranial CAR-T glioblastoma programme. Research access, if identified, must be confirmed directly with the sponsor, ethics committee and relevant regulatory authorities."
+    },
+    {
+     "t": "h3",
+     "x": "Practical multidisciplinary care"
+    },
+    {
+     "t": "p",
+     "x": "When comparing established care in India and at home, assess access to neurocritical care, radiation planning, rehabilitation, seizure management and palliative services. Request itemised estimates and verify current hospital credentials. Potential affordability is not evidence of clinical quality or research legitimacy. A local treatment pathway may be more appropriate when travel would disrupt care or family support."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Costs of intracranial CAR-T research and established care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified routine Indian package price for this investigational indication. Study sponsors may cover protocol-specific interventions, while other expenses may remain the patient's responsibility. Obtain written clarification before travel or payment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Possible cost component",
+      "Confirm in writing"
+     ],
+     "rows": [
+      [
+       "Screening and molecular testing",
+       "Whether non-eligible patients pay for testing"
+      ],
+      [
+       "Cell collection and manufacturing",
+       "Sponsor coverage and arrangements if production fails"
+      ],
+      [
+       "Cranial surgery and access device",
+       "Whether these are study procedures or separately billed care"
+      ],
+      [
+       "Inpatient care and monitoring",
+       "Responsibility for extended admission or critical care"
+      ],
+      [
+       "Imaging and repeated visits",
+       "Coverage of scheduled and unscheduled assessments"
+      ],
+      [
+       "Travel, attendant and accommodation",
+       "Length of stay, repeat trips and cancellation expenses"
+      ],
+      [
+       "Research-related injury",
+       "Compensation, insurance and emergency treatment arrangements"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Established glioblastoma care can be quoted separately based on surgery, pathology, radiation, systemic medicines and rehabilitation. Avoid payments to intermediaries promising a guaranteed trial place or cure."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing an appropriate clinical and research team",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for expertise in molecular neuro-oncology, stereotactic neurosurgery, cellular product quality, immune toxicity and neurocritical care. Ask for the exact trial registration and product name, regulatory and ethics approvals, current recruitment, inclusion criteria and independent safety oversight. The centre should explain how progression and inflammatory complications are managed, who provides urgent care and how follow-up continues after discharge. A hospital accreditation or experience treating blood cancers cannot substitute for indication-specific authorisation."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your international patient journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share original MRI files, pathology and molecular results, operative records, radiation plans and medication details. Obtain a preliminary specialist opinion and, for research, written screening instructions directly from the site. Do not interrupt standard treatment while waiting for eligibility decisions."
+    },
+    {
+     "t": "p",
+     "x": "During care, keep a flexible travel schedule and arrange an attendant if needed. Confirm accommodation near the treating centre and access to emergency services."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain individual fitness-to-fly clearance, including assessment of neurological stability, seizure control, postoperative recovery and device status. Carry discharge records, cell-product and trial information, medication instructions, MRI and contact details for urgent concerns. Coordinate local oncology and neurosurgical follow-up; international follow-up may be required by the study."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning glioblastoma assessment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recurrent glioblastoma brings intense urgency and uncertainty, yet families should not have to sift through treatment claims or plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical reports, imaging and pathology for neuro-oncology second opinions on established care, repeat surgery or radiation. We do not manufacture or administer CAR-T cells, decide trial eligibility or guarantee access, though we help frame credible questions for investigators alongside personalised written estimates and hospital comparisons for established Indian treatment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation planning. A dedicated contact facilitates communication with your treating team so your family can focus on comfort."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise medical records and safe return planning, while clinical decisions and travel fitness always belong to your doctors. We remain connected with local and Indian specialists afterwards. Have questions or reports ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is intracranial CAR-T therapy a cure for glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No. Early studies show activity in some patients, but durable control and comparative survival benefit have not been established."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it the same as CAR-T for leukaemia?"
+    },
+    {
+     "t": "p",
+     "x": "No. Glioblastoma products recognise different targets and may use direct central nervous system delivery. Blood cancer approval does not authorise brain tumour treatment."
+    },
+    {
+     "t": "h3",
+     "x": "3. Why administer cells inside the skull?"
+    },
+    {
+     "t": "p",
+     "x": "Researchers seek to improve exposure at disease sites. Local delivery does not guarantee uniform penetration throughout the tumour."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does every patient need another craniotomy?"
+    },
+    {
+     "t": "p",
+     "x": "No. Access and tissue requirements depend on the study and clinical situation. Some protocols involve tumour removal; others use different access arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can my existing Ommaya reservoir be used?"
+    },
+    {
+     "t": "p",
+     "x": "Only if the study team confirms device location, function and protocol suitability. Existing access does not confer eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "6. What if my tumour lacks the target antigen?"
+    },
+    {
+     "t": "p",
+     "x": "The particular product may be unsuitable. The investigators determine eligibility using their required tests and thresholds."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I need chemotherapy before infusion?"
+    },
+    {
+     "t": "p",
+     "x": "Some protocols use lymphodepleting treatment while others do not. Ask about its purpose and risks in the specific trial."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I continue dexamethasone?"
+    },
+    {
+     "t": "p",
+     "x": "Your clinical team must decide. Steroid restrictions may apply, but brain swelling treatment must not be stopped without supervision."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does tumour shrinkage mean permanent remission?"
+    },
+    {
+     "t": "p",
+     "x": "No. Regression may be temporary; inflammation and other imaging changes can complicate assessment."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is CAR-T for glioblastoma routinely available in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not verify indication-specific authorisation or routine access. Seek written confirmation rather than relying on advertisements."
+    },
+    {
+     "t": "h3",
+     "x": "11. Is a clinical trial always free?"
+    },
+    {
+     "t": "p",
+     "x": "No. Sponsors differ in what they cover. Request details of screening, care, travel and research-related injury arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if I do not qualify for a trial?"
+    },
+    {
+     "t": "p",
+     "x": "Your neuro-oncology team can discuss other research or established treatment, symptom control and supportive care."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for glioblastoma",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your recent MRI, integrated pathology, prior radiation and chemotherapy records, and current symptoms with us for coordination of a qualified specialist opinion. We can help clarify established treatment alternatives and credible research questions before any international travel decision."
+    },
+    {
+     "t": "p",
+     "x": "This information is educational and does not replace individual clinical advice. Investigational treatments require appropriate oversight and informed consent. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intracranial CAR-T for Glioblastoma: Trials and Evidence",
+  "H1": "Intracranial CAR-T Cell Therapy for Glioblastoma: International Patient Guide",
+  "URL slug": "/neurosurgery/intracranial-car-t-cell-therapy-glioblastoma/",
+  "Primary keyword": "Intracranial CAR-T cell therapy for glioblastoma",
+  "Secondary keywords": "CAR-T glioblastoma clinical trials; brain tumour immunotherapy; glioblastoma treatment in India",
+  "Search intent": "Research evidence, clinical trial education and specialist assessment",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no commercial offer markup",
+  "Meta description": "Understand intracranial CAR-T research for glioblastoma, clinical trial outcomes, safety, approval status and specialist assessment for international patients."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "NCI. Adult central nervous system tumours treatment (PDQ), health professional version.",
+   "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq"
+  },
+  {
+   "n": 2,
+   "text": "Brown et al. Locoregional IL-13Rα2 CAR-T in recurrent high-grade glioma, phase I. Nature Medicine, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38454126/"
+  },
+  {
+   "n": 3,
+   "text": "Choi et al. Intraventricular CARv3-TEAM-E T cells in recurrent glioblastoma. NEJM, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38477966/"
+  },
+  {
+   "n": 4,
+   "text": "Bagley et al. Intracerebroventricular bivalent CAR-T targeting EGFR and IL-13Rα2. Nature Medicine, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40451950/"
+  },
+  {
+   "n": 5,
+   "text": "Zhang et al. Intracranial B7-H3-targeting CAR-T in recurrent glioblastoma, phase I. Nature Medicine, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42562965/"
+  },
+  {
+   "n": 6,
+   "text": "Hollander et al. Updated bivalent CAR-T survival and neurological outcomes. JCO, ASCO abstract 2013, 2026.",
+   "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.2013"
+  },
+  {
+   "n": 7,
+   "text": "FDA. Approved cellular and gene therapy products.",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+  },
+  {
+   "n": 8,
+   "text": "NCI. TGFβR2KO/IL13Rα2 CAR T-cell phase I study, NCI-2025-00342.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-00342&r=1"
+  },
+  {
+   "n": 9,
+   "text": "IIT Bombay. CDSCO approval of NexCAR19 for relapsed/refractory B-cell lymphomas and leukaemia, 2024.",
+   "url": "https://www.iitb.ac.in/award/cell-and-gene-therapy-nexcar19-treatment-rr-b-cell-lymphomas-and-leukemia-receives-approval"
+  },
+  {
+   "n": 10,
+   "text": "NCI. INCIPIENT study: intraventricular CARv3-TEAM-E for glioblastoma.",
+   "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2023-02226&r=1"
+  }
+ ]
+}

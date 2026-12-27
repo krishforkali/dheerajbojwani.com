@@ -1,0 +1,834 @@
+{
+ "source": "Neuro_201_iPSC_Derived_Dopaminergic_Cell_Transplantation_AMCHEPRY.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 201",
+ "title": "iPSC-Derived Dopaminergic Cell Transplantation for Parkinson’s Disease (AMCHEPRY): International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of iPSC-derived dopaminergic cell transplantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When Parkinson's disease causes unpredictable movement despite medication, researchers are exploring transplantation of laboratory-produced progenitors that develop into dopamine-producing neurons."
+    },
+    {
+     "t": "p",
+     "x": "AMCHEPRY (raguneprocel) is a specific donor-derived cell product developed for Parkinson's disease. Japan granted conditional, time-limited marketing approval on 6 March 2026 for motor symptoms inadequately controlled by existing drug therapy, including levodopa [1,2]. It is neither a proven cure nor a treatment that has established worldwide approval."
+    },
+    {
+     "t": "p",
+     "x": "Important for international patients: we could not verify marketing authorisation or routine clinical availability of AMCHEPRY in India as of 21 December 2026. This educational guide explains the evidence, appropriate questions and established alternatives. It is not an offer to arrange unapproved cell transplantation."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Dopaminergic cell transplantation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Product",
+       "AMCHEPRY; generic name raguneprocel"
+      ],
+      [
+       "Cell source",
+       "Donor-derived induced pluripotent stem cells differentiated into dopaminergic progenitors"
+      ],
+      [
+       "Target",
+       "Putamen on both sides of the brain"
+      ],
+      [
+       "Goal",
+       "Improve dopamine-responsive motor function"
+      ],
+      [
+       "Approach",
+       "Image-guided stereotactic intracranial transplantation"
+      ],
+      [
+       "Anaesthesia",
+       "Specialist-directed; generally general anaesthesia for this type of surgery"
+      ],
+      [
+       "Duration and hospitalisation",
+       "Protocol and centre dependent; no reliable universal estimate"
+      ],
+      [
+       "Immune management",
+       "Tacrolimus with laboratory monitoring under Japanese product instructions"
+      ],
+      [
+       "Recovery and follow-up",
+       "Surgical recovery followed by prolonged assessment of graft development and safety"
+      ],
+      [
+       "Japan",
+       "Conditional approval for seven years; further evidence required [2]"
+      ],
+      [
+       "India",
+       "Product approval and routine availability not verified"
+      ],
+      [
+       "Specialist team",
+       "Movement disorder neurologist, functional neurosurgeon, cell therapy and immune-monitoring specialists"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding Parkinson's disease and dopamine cell replacement",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Parkinson's disease involves progressive dysfunction and loss of dopamine-producing neurons in the substantia nigra, a region of the midbrain. Their projections supply dopamine to the striatum, including the putamen, to regulate movement. Reduced dopamine signalling contributes to slowness, stiffness and some forms of tremor."
+    },
+    {
+     "t": "p",
+     "x": "Levodopa is converted into dopamine within the body and can substantially improve motor function. Over time, patients may experience wearing-off between doses, periods when movement is difficult (OFF time), and involuntary movements known as dyskinesias."
+    },
+    {
+     "t": "p",
+     "x": "Induced pluripotent stem cells (iPSCs) are reprogrammed mature cells capable of developing into specialised cells. Laboratory differentiation produces neural progenitors intended to establish a local dopamine source after transplantation."
+    },
+    {
+     "t": "p",
+     "x": "Parkinson's also affects networks beyond dopamine circuits. Constipation, sleep disturbance, cognitive decline, autonomic dysfunction and levodopa-resistant balance problems may persist. Replacing one cell population does not establish that the underlying neurodegenerative process has stopped."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Symptoms and conditions relevant to AMCHEPRY",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical feature",
+      "Relevance to cell replacement"
+     ],
+     "rows": [
+      [
+       "Levodopa-responsive slowness and rigidity",
+       "Principal motor features that may benefit from restored dopamine signalling"
+      ],
+      [
+       "Troublesome OFF periods",
+       "Important target for research and clinical evaluation"
+      ],
+      [
+       "Tremor",
+       "Response may vary; other targeted therapies can be considered"
+      ],
+      [
+       "Existing dyskinesia",
+       "Requires careful assessment because added dopamine activity can worsen involuntary movement"
+      ],
+      [
+       "Cognitive impairment or hallucinations",
+       "May limit suitability; not established treatment targets"
+      ],
+      [
+       "Levodopa-resistant falls or freezing",
+       "Benefit uncertain; rehabilitation and diagnostic review remain important"
+      ],
+      [
+       "Atypical parkinsonism",
+       "Evidence for Parkinson's disease cannot be generalised to these disorders"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who may be an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidate assessment should begin with confirmation of the diagnosis by a movement disorder neurologist. The specialist reviews symptom patterns, disease duration, levodopa response and daily disability during OFF periods."
+    },
+    {
+     "t": "p",
+     "x": "The Japanese confirmatory study registered in July 2026 illustrates the degree of selection involved. Its September registry version requires established or probable Parkinson's disease, at least five years of illness, objective dopaminergic imaging changes and a documented levodopa response. It excludes, among other factors, dementia, certain severe psychiatric or medical conditions, problematic dyskinesia and contraindications to immunosuppression [4]. These are study rules, not a universal commercial eligibility checklist."
+    },
+    {
+     "t": "p",
+     "x": "Patients need sufficient medical stability for intracranial surgery and prolonged surveillance. Significant infection, impaired kidney function, bleeding disorders or inability to attend follow-up may make participation inappropriate. Previous deep brain stimulation or other advanced therapies can also affect research eligibility."
+    },
+    {
+     "t": "p",
+     "x": "Sudden inability to move accompanied by fever, confusion, severe swallowing difficulty or new stroke-like symptoms requires immediate local medical assessment, not medical travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Optimised Parkinson's care remains essential, guided by treatment response, cognition and patient priorities [6]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Levodopa-based treatment",
+       "Foundation of motor symptom management; schedules and adjunct medicines may reduce fluctuations"
+      ],
+      [
+       "Dopamine agonists or enzyme inhibitors",
+       "Selected adjuncts; behavioural, sleep and other adverse effects require assessment"
+      ],
+      [
+       "Continuous dopaminergic delivery",
+       "Infusion or intestinal delivery may help selected advanced cases; local product access varies"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Established surgical option for selected medication-responsive motor symptoms; ongoing programming required"
+      ],
+      [
+       "Focused ultrasound or lesion surgery",
+       "Selected symptom-specific indications; creates an irreversible lesion"
+      ],
+      [
+       "Physiotherapy and occupational therapy",
+       "Gait, balance, transfers, daily tasks and fall prevention"
+      ],
+      [
+       "Speech and swallowing therapy",
+       "Communication, swallowing safety and nutrition"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DBS changes circuit activity using electrical stimulation; it does not replace neurons. Cell transplantation introduces living biological material and entails different risks, including immune treatment and uncertain durability. There is no established head-to-head evidence demonstrating that AMCHEPRY is superior to DBS. Patients should not discontinue proven treatments while waiting for experimental access."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before considering cell transplantation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Movement disorder examination",
+       "Confirm diagnosis and distinguish dopamine-responsive symptoms"
+      ],
+      [
+       "MDS-UPDRS motor assessment",
+       "Quantify motor findings in defined medication states"
+      ],
+      [
+       "Symptom diaries",
+       "Document OFF time, useful ON time and troublesome dyskinesia"
+      ],
+      [
+       "Brain MRI",
+       "Assess anatomy, vascular lesions and suitability for surgery"
+      ],
+      [
+       "Dopaminergic imaging",
+       "DAT imaging supports selected diagnostic assessment; fluorodopa PET may assess graft activity in research"
+      ],
+      [
+       "Cognitive and psychiatric assessment",
+       "Identify cognitive decline, mood disorders or impaired consent capacity"
+      ],
+      [
+       "Blood and infection screening",
+       "Evaluate blood counts, renal and liver function and immune-treatment risks"
+      ],
+      [
+       "Anaesthetic evaluation",
+       "Assess cardiovascular, respiratory and other perioperative concerns"
+      ],
+      [
+       "Rehabilitation and caregiver review",
+       "Establish functional baseline and capacity for long-term follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Levodopa challenges require clinical supervision. Do not attempt medication withdrawal independently; consistent testing conditions help distinguish changes from medication fluctuations."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is dopaminergic cell transplantation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before the operation"
+    },
+    {
+     "t": "p",
+     "x": "A specialised team confirms eligibility and consent, reviews brain imaging and checks that the intended cell product meets regulated manufacturing and release standards. The team plans surgery, anaesthesia, observation and immune treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Intracranial transplantation"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon uses stereotactic guidance to deliver prepared neural progenitors into the putamen. Precise delivery requires protection of surrounding brain tissue and blood vessels; this is not an intravenous injection."
+    },
+    {
+     "t": "h3",
+     "x": "Monitoring and biological recovery"
+    },
+    {
+     "t": "p",
+     "x": "After transplantation, neurological examinations and imaging assess postoperative safety. The team supervises immunosuppression, medication reconciliation and laboratory monitoring. Clinical changes, if any, may emerge gradually as progenitors mature and establish functional connections. Imaging findings alone cannot establish how much a patient benefits."
+    },
+    {
+     "t": "p",
+     "x": "The Japanese instructions describe tacrolimus therapy with approximately a year of treatment before a planned taper, subject to clinical circumstances [2]. Individual doses and discontinuation decisions require specialist supervision."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of cell replacement approaches and product differences",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Important distinction"
+     ],
+     "rows": [
+      [
+       "Allogeneic iPSC-derived progenitors",
+       "Donor-derived manufactured cells; AMCHEPRY is one particular product"
+      ],
+      [
+       "Autologous iPSC-derived progenitors",
+       "Generated from a patient's own cells; personalised manufacturing remains under investigation"
+      ],
+      [
+       "Embryonic stem-cell-derived progenitors",
+       "Different source and product; separate clinical evidence and regulatory pathway"
+      ],
+      [
+       "Fetal ventral midbrain grafts",
+       "Historical research approach; variable outcomes and limited tissue supply"
+      ],
+      [
+       "Mesenchymal or other cell infusions",
+       "Biologically distinct; not an interchangeable substitute for dopaminergic neural progenitors"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cell identity, maturity, purity, viability and consistency are central to evaluating a product. Evidence for one cell product cannot validate an unrelated preparation. Do not assume autologous cells eliminate all safety concerns."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies, regulatory status and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Japan's decision is a significant milestone in translating iPSC research into a regulated product. Its conditional framework includes trained providers, suitable institutions and surveillance of treated patients. The seven-year period is a regulatory term, not a promise of seven years of clinical improvement [2]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Region or programme",
+      "Status and evidence boundary"
+     ],
+     "rows": [
+      [
+       "Japan",
+       "Conditional, time-limited approval from 6 March 2026; confirmatory evaluation required"
+      ],
+      [
+       "Japanese post-marketing study",
+       "jRCT2053260117, registered July 2026; planned enrolment of 35 in the September registry version [4]"
+      ],
+      [
+       "United States",
+       "Developer pipeline dated 30 October 2026 lists raguneprocel phase I/II clinical development [5]"
+      ],
+      [
+       "India",
+       "No product-specific marketing authorisation or routine access verified in this review [7]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The confirmatory Japanese study is designed around a motor score measured in the OFF state at week 96. Its single-arm design, as recorded in September, will still require careful interpretation. Other cell products, including bemdaneprocel, have separate early clinical evidence [8]."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex disease, previous surgery and repeat transplantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Severe freezing, dementia, orthostatic hypotension or swallowing impairment may cause greater disability than rigidity. Increasing dopamine supply may not address these symptoms; supportive care remains important."
+    },
+    {
+     "t": "p",
+     "x": "Previous DBS, lesioning procedures and infusion therapy may affect surgical anatomy, imaging compatibility and study eligibility. The Japanese confirmatory protocol lists several of these previous interventions as exclusion criteria [4]. Evidence in these populations is limited."
+    },
+    {
+     "t": "p",
+     "x": "If motor benefit fades, potential explanations include progression of Parkinson's disease, inadequate graft function, medication effects or another neurological condition. Repeat transplantation is not an established rescue pathway. Unlike a DBS generator, living grafts cannot simply be switched off or routinely replaced. Long-term monitoring and realistic expectations are essential."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes: what does the international evidence show?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The principal published iPSC clinical study enrolled seven people aged 50–69 and followed them for two years. It prioritised safety; six patients were evaluable for motor efficacy [3]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Endpoint",
+      "Reported findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Safety at 24 months",
+       "No serious adverse events were reported in seven participants; this small cohort cannot exclude uncommon harms"
+      ],
+      [
+       "Motor function in OFF state",
+       "Mean improvement of 9.5 MDS-UPDRS III points in six assessed patients; four improved"
+      ],
+      [
+       "Motor function in ON state",
+       "Five of six improved; mean change was 4.3 points"
+      ],
+      [
+       "Dopaminergic activity",
+       "Putaminal fluorodopa PET uptake measure increased 44.7%; biological evidence, not a cure rate"
+      ],
+      [
+       "MRI",
+       "No graft overgrowth observed during study follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The uncontrolled, open-label design limits inference. Motor score changes do not necessarily mean fewer falls or improved independence. There is no established long-term success percentage, proven disease modification or demonstrated survival benefit."
+    },
+    {
+     "t": "p",
+     "x": "In a separate 12-person phase I study of embryonic stem-cell-derived bemdaneprocel, the higher-dose cohort showed a mean 23-point OFF motor score improvement at 18 months [8]. That was exploratory and uncontrolled, and involved a different product. Comparing numerical changes between these trials would be misleading."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of dopaminergic cell transplantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, regulated cell manufacturing, careful surgical planning and ongoing observation are important parts of safety. Temporary headache, fatigue or wound discomfort may follow intracranial surgery. Potential surgical complications include bleeding, infection, seizures, stroke, anaesthesia-related events and neurological injury that may cause permanent disability or death."
+    },
+    {
+     "t": "p",
+     "x": "Biological risks include immune rejection, insufficient graft function, unwanted cell growth and abnormal movement. The absence of tumour formation in a small early study does not eliminate delayed tumour or overgrowth risk. Worsening dyskinesia was noted in the Kyoto study [3]. Tacrolimus can increase infection risk and cause kidney dysfunction, blood pressure or metabolic disturbances; monitoring is necessary."
+    },
+    {
+     "t": "p",
+     "x": "The full frequency and long-term severity of these risks are not yet well established. Your clinical team should discuss uncertainty, emergency arrangements and the possibility of no benefit. Do not obtain unregulated cell injections or stop immunosuppression without specialist guidance."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "General objectives; not a fixed timeline"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Neurological observation, imaging and medication continuity"
+      ],
+      [
+       "Early weeks",
+       "Wound review, gradual mobility, fall prevention and immune-treatment monitoring"
+      ],
+      [
+       "Following months",
+       "Repeat motor assessments, laboratory tests and rehabilitation"
+      ],
+      [
+       "Around one year and beyond",
+       "Clinician-directed immune-treatment review and prolonged graft surveillance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Continue prescribed medicines unless your specialist adjusts them. Rehabilitation should continue to address gait, strength, speech and swallowing. Discuss driving, work, exercise and independent living with the treating team."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, sudden speech difficulty, a seizure, severe headache, confusion or loss of consciousness requires emergency assessment. Fever, wound redness or new infection symptoms during immunosuppression also require prompt attention; serious infection may present subtly. Keep an up-to-date medication list and emergency contact details."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for established Parkinson's care, rather than unverified transplantation?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist assessment and realistic treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "India may be considered for a movement disorder consultation, review of diagnosis, medication optimisation and evaluation of established advanced treatment options. For an international patient with prolonged OFF time or disabling dyskinesia, a detailed review may identify a practical treatment pathway without exposing the patient to unproven biological interventions."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary care and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "When comparing centres, look for movement disorder neurologists, functional neurosurgical expertise where relevant, anaesthesia, rehabilitation, speech and swallowing assessment, and access to follow-up services. For patients with impaired balance, falls or cognitive changes, caregiver training and home safety may matter more than access to a new device."
+    },
+    {
+     "t": "h3",
+     "x": "Regulatory and financial transparency"
+    },
+    {
+     "t": "p",
+     "x": "Japan's conditional approval does not authorise AMCHEPRY in India. A hospital's accreditation, advanced imaging or ability to perform stereotactic surgery cannot substitute for specific legal authorisation of a cell product. India's national stem-cell research framework emphasises controlled and ethically approved research [9]. Verify current approvals directly rather than relying on promotional descriptions."
+    },
+    {
+     "t": "p",
+     "x": "For established care, compare written quotations, medication availability, programming needs if DBS is considered, rehabilitation and travel costs. A lower initial price does not demonstrate clinical quality or long-term affordability."
+    },
+    {
+     "t": "h3",
+     "x": "Access to legitimate information"
+    },
+    {
+     "t": "p",
+     "x": "Patients can ask independent specialists about emerging research and whether an authorised clinical study is relevant. Do not travel for an unconfirmed intervention, and do not delay urgent medical assessment at home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No verified AMCHEPRY treatment package in India is available for quotation in this guide. A hypothetical price would be misleading. In an authorised setting, cell manufacturing, neurosurgery, imaging, monitoring and immunosuppressive treatment can all contribute to expense, depending on the applicable healthcare or research arrangements."
+    },
+    {
+     "t": "table",
+     "head": [
+      "For established Parkinson's care",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Specialist evaluation and diagnostics",
+       "Additional movement assessments or imaging"
+      ],
+      [
+       "Approved treatment and hospital services",
+       "Device, programming, medication and extended inpatient care"
+      ],
+      [
+       "Rehabilitation assessment",
+       "Long-term therapy and follow-up at home"
+      ],
+      [
+       "International travel planning",
+       "Attendant, accommodation, visa and emergency costs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For research, request the ethics-approved consent document and written details of sponsor-funded procedures, incidental expenses and injury compensation. Indian stem-cell research guidance specifies that participants should not be charged for trial-related procedures"
+    },
+    {
+     "t": "p",
+     "x": "[9]. Do not pay a deposit for an unverified cell product."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing an appropriate specialist, hospital or research centre",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For biological interventions, ask for the precise product name, regulator authorisation, study identifier, eligibility rules, consent process and monitoring plan. Verify that the institution has an approved cell handling pathway and emergency neurosurgical capability. A registry number alone is not regulatory approval or proof of benefit."
+    },
+    {
+     "t": "p",
+     "x": "Avoid providers who advertise the same cells for numerous unrelated diseases, promise complete recovery, rely exclusively on testimonials or cannot explain who bears responsibility for complications [10]. For established surgical care, ask about experience, alternative therapies, postoperative programming and local follow-up."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your Parkinson's treatment journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, share a current medication schedule, clinical records, motor symptom diary, previous surgery details and relevant imaging. Obtain a written opinion on likely alternatives and whether travel is medically appropriate. Arrange mobility assistance and an attendant when necessary."
+    },
+    {
+     "t": "p",
+     "x": "For any authorised cell therapy programme abroad, confirm actual access directly with its clinical team. Clarify eligibility for non-residents, language support, repeated hospital visits and responsibility for immune-treatment monitoring. Do not book a trip based on a registry entry or conditional approval announcement."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home after established treatment, obtain treating-team travel clearance, discharge records, prescription details and a follow-up plan. Confirm access to medicines and specialist services in your country, including device programming if applicable. Recent brain surgery, immobility and infection can change travel fitness. For research participation, ensure that cross-border follow-up is explicitly accepted by the study team."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning established Parkinson's care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Searching for new Parkinson's options when medication becomes unpredictable is exhausting, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your neurological reports, medication history and imaging for specialist second opinions on diagnosis, medical optimisation, advanced established therapies and rehabilitation. We facilitate honest assessment rather than promoting unverified regenerative treatments: if an experimental therapy like AMCHEPRY is being explored, we encourage independent verification of product and regulatory status, as authorised investigators alone decide trial eligibility and enrolment, while we arrange written estimates for confirmed, established Indian care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive for established treatment, we assist with medical visa documentation for patient and attendant, airport transfers, accommodation, appointments, interpretation where needed, admission, discharge and team-guided rehabilitation. A dedicated contact supports communication with your clinicians so your family can focus comfortably on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up visits, medical records and safe return planning. We cannot guarantee trial access, clinical benefit, visas or product availability, and clinical decisions plus travel clearance always rest with your doctors, while we endeavour to support continuity afterwards. Have reports ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about AMCHEPRY",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is AMCHEPRY a cure for Parkinson's disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. Its objective is motor symptom improvement. There is no proof that it stops the overall neurodegenerative process or reverses every symptom."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it approved in Japan?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, conditionally for a limited seven-year regulatory period from the 2026 approval. Further clinical evidence and surveillance are required."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is AMCHEPRY available in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not verify Indian marketing approval or routine access. Do not equate other stem-cell services with this specific product."
+    },
+    {
+     "t": "h3",
+     "x": "4. Are the cells taken from my own body?"
+    },
+    {
+     "t": "p",
+     "x": "No. AMCHEPRY uses donor-derived iPSCs. Personalised autologous approaches are different research programmes."
+    },
+    {
+     "t": "h3",
+     "x": "5. How are the cells delivered?"
+    },
+    {
+     "t": "p",
+     "x": "They are placed into the putamen through stereotactic brain surgery by a specialised team, not by a routine intravenous infusion."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can I stop levodopa afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Not independently. Medication requirements may change, but ongoing treatment and careful review remain essential."
+    },
+    {
+     "t": "h3",
+     "x": "7. How soon can movement improve?"
+    },
+    {
+     "t": "p",
+     "x": "Potential improvement may take months as grafts mature. There is no dependable individual recovery schedule or guarantee of benefit."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is it safer or better than DBS?"
+    },
+    {
+     "t": "p",
+     "x": "There is no definitive comparative evidence. DBS has established indications and a different safety and follow-up profile."
+    },
+    {
+     "t": "h3",
+     "x": "9. Why is immunosuppression necessary?"
+    },
+    {
+     "t": "p",
+     "x": "The cells come from a donor. Immune treatment helps limit rejection but introduces its own risks and monitoring requirements."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can the cells form a tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Unwanted growth is a recognised theoretical and biological concern. Early reassuring imaging does not exclude delayed risk."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I enrol in the Japanese study?"
+    },
+    {
+     "t": "p",
+     "x": "Only the authorised investigators can determine eligibility, including any restrictions on overseas participation. Entry is not assured."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion in India?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, a movement disorder specialist can evaluate established alternatives and discuss the evidence for emerging treatments without promising access."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion about Parkinson's treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your neurological history, medication list and relevant reports with Dr Dheeraj Bojwani Consultants to facilitate an independent specialist review of appropriate established treatment options. Do not delay standard care while seeking experimental therapy. This guide is educational, not a prescription or offer of unapproved cell therapy. Qualified clinical and regulatory review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "AMCHEPRY for Parkinson's Disease: Evidence & India Status",
+  "H1": "iPSC-Derived Dopaminergic Cell Transplantation for Parkinson's Disease (AMCHEPRY): International Patient Guide",
+  "URL slug": "/neurosurgery/amchepry-parkinsons-cell-therapy-india-status/",
+  "Primary keyword": "AMCHEPRY Parkinson's disease",
+  "Secondary keywords": "iPSC dopaminergic cell transplantation; Parkinson's stem cell therapy India status; raguneprocel approval",
+  "Search intent": "Emerging treatment education; regulatory status and established care options",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no offer or price schema",
+  "Meta description": "Understand AMCHEPRY for Parkinson's, Japan's conditional approval, clinical evidence, safety, unverified India availability and established treatment alternatives."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Sumitomo Pharma. Japanese marketing approval announcement, 6 March 2026.",
+   "url": "https://www.sumitomo-pharma.com/news/20260306.html"
+  },
+  {
+   "n": 2,
+   "text": "PMDA. AMCHEPRY (raguneprocel) review and deliberation report, February 2026.",
+   "url": "https://www.pmda.go.jp/files/000281617.pdf"
+  },
+  {
+   "n": 3,
+   "text": "Sawamoto et al. Phase I/II trial of iPS-cell-derived dopaminergic cells for Parkinson's disease. Nature, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40240591/"
+  },
+  {
+   "n": 4,
+   "text": "Japan Registry of Clinical Trials. Raguneprocel confirmatory study jRCT2053260117, September 2026 registry version.",
+   "url": "https://jrct.mhlw.go.jp/pages/en-detail/10826260/jRCT/3"
+  },
+  {
+   "n": 5,
+   "text": "Sumitomo Pharma. Development pipeline, 30 October 2026.",
+   "url": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
+  },
+  {
+   "n": 6,
+   "text": "NICE NG71. Parkinson's disease in adults: recommendations.",
+   "url": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations"
+  },
+  {
+   "n": 7,
+   "text": "CDSCO. Approved new drugs directory (not exhaustive proof of absence).",
+   "url": "https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs"
+  },
+  {
+   "n": 8,
+   "text": "Tabar et al. Phase I trial of hES cell-derived dopaminergic neurons for Parkinson's disease. Nature, 2025.",
+   "url": "https://www.nature.com/articles/s41586-025-08845-y"
+  },
+  {
+   "n": 9,
+   "text": "ICMR and DBT. National Guidelines for Stem Cell Research, 2017.",
+   "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Guidelines_for_stem_cell_research_2017.pdf"
+  },
+  {
+   "n": 10,
+   "text": "ISSCR. Updated Guide to Stem Cell Treatments announcement, 2026.",
+   "url": "https://www.isscr.org/isscr-news/new-isscr-guide-to-stem-cell-treatments-promotes-patient-safety-and-public-health"
+  }
+ ]
+}

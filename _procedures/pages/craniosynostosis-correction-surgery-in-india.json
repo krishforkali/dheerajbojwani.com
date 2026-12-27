@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Craniosynostosis Correction Surgery",
+ "fact_pills": [
+  "Early joined suture",
+  "Skull reshaping",
+  "Often in infancy",
+  "General",
+  "Endoscopic or open",
+  "Varies",
+  "Often some nights",
+  "Gradual",
+  "Individualised",
+  "Child skull team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an infant's skull after reshaping with small plates"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a released suture and reshaped bone with small plates",
+   "caption": "Surgical view: reshaped bone is held with small plates."
+  },
+  "before": {
+   "alt": "Illustrated view of an infant's skull with a fused suture and crowded brain",
+   "caption": "Before surgery: a fused suture limits the space for the brain."
+  },
+  "after": {
+   "alt": "Illustrated view of an infant's skull with a released suture and more space",
+   "caption": "After surgery: the reshaped skull gives the brain more room."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on an infant's head"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed skull with a fused suture"
+  },
+  "step-3": {
+   "alt": "Illustration of skull bone being released with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of skull bone held with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Skull shape and surgery planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull area exposed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone released and reshaped."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone fixed in the new shape."
+  }
+ ]
+}

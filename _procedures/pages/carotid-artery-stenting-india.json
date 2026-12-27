@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Carotid Artery Stenting",
+ "fact_pills": [
+  "CAS",
+  "Lower stroke risk",
+  "Through an artery",
+  "Self-expanding stent",
+  "Often local + sedation",
+  "Often 1–2 hours",
+  "Overnight or days",
+  "Light activity in days",
+  "Individualised",
+  "Stent + stroke team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head and neck with a stent in the carotid artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a carotid stent and a protection filter inside the artery",
+   "caption": "Treatment view: a stent holds the carotid artery open beside a filter."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head and neck with plaque narrowing the carotid artery",
+   "caption": "Before treatment: plaque narrows the carotid artery in the neck."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head and neck with a stent in the carotid artery",
+   "caption": "After treatment: the stent holds the carotid artery open."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route from the body to the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of a filter opened beyond the narrowed artery"
+  },
+  "step-3": {
+   "alt": "Illustration of the narrowed artery being widened from inside"
+  },
+  "step-4": {
+   "alt": "Illustration of the stent opened inside the carotid artery"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access and route prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Protection filter opened."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Narrow part widened."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Stent placed in the artery."
+  }
+ ]
+}

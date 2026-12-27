@@ -1,0 +1,797 @@
+{
+ "source": "Neuro_205_Focused_Ultrasound_Blood_Brain_Barrier_Opening_for_Brain_Tumours.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 205",
+ "title": "Focused Ultrasound Blood-Brain Barrier Opening for Brain Tumours: International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of focused ultrasound blood-brain barrier opening",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glioblastoma cells can infiltrate surrounding brain tissue beyond the visible tumour, where many medicines reach inadequate concentrations."
+    },
+    {
+     "t": "p",
+     "x": "Focused ultrasound blood-brain barrier opening (FUS-BBBO) uses targeted acoustic energy, generally in conjunction with intravenously administered microbubbles, to temporarily increase the permeability of selected brain blood vessels. It is a drug-delivery strategy, not an operation that removes a tumour or an established standalone cancer treatment. Different experimental systems deliver ultrasound through the skull or through a surgically implanted emitter."
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, clinical evidence remains developing. We could not verify routine marketing authorisation for this oncology indication in India. This guide therefore explains the research, its limitations and established neuro-oncology options, rather than advertising a focused ultrasound treatment package."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "FUS blood-brain barrier opening: important facts at a glance",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Planning depends on the study protocol and accompanying cancer treatment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Temporarily improve access of selected medicines to targeted brain tissue"
+      ],
+      [
+       "Principal research population",
+       "Adults with newly diagnosed or recurrent high-grade glioma, especially glioblastoma"
+      ],
+      [
+       "Approach",
+       "External transcranial focused ultrasound or surgically implanted ultrasound emitter"
+      ],
+      [
+       "Associated agents",
+       "Intravenous microbubbles and a protocol-specific cancer therapy"
+      ],
+      [
+       "Anaesthesia",
+       "External sessions may be performed awake; implant placement generally requires general anaesthesia"
+      ],
+      [
+       "Session duration",
+       "Varies with system, target volume, imaging and observation; obtain a protocol-specific estimate"
+      ],
+      [
+       "Hospitalisation",
+       "Depends on whether craniotomy or other inpatient care is required"
+      ],
+      [
+       "Frequency",
+       "Repeated sessions may accompany scheduled drug cycles; no universal schedule"
+      ],
+      [
+       "Recovery and stay",
+       "Depend on tumour status, surgery, drug effects and study follow-up"
+      ],
+      [
+       "Specialist team",
+       "Neuro-oncology, neurosurgery, neuroradiology, oncology pharmacy and research personnel"
+      ],
+      [
+       "Clinical status",
+       "Investigational oncology application; not established routine cancer care"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the blood-brain barrier and tumour biology",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Specialised endothelial cells lining brain capillaries, their tight junctions and associated cells regulate entry of substances into the brain. This protects neurological function but restricts many medicines."
+    },
+    {
+     "t": "p",
+     "x": "A brain tumour can disturb this barrier in some areas, which may contribute to enhancement on contrast MRI. However, an enhancing tumour core is not equivalent to unrestricted drug access throughout the disease. In diffuse gliomas, microscopic cancer cells can extend beyond visible enhancement into tissue with a relatively intact barrier."
+    },
+    {
+     "t": "p",
+     "x": "Microbubbles are small gas-filled particles that circulate within blood vessels. When exposed to appropriately controlled ultrasound, their oscillation can produce temporary changes in vascular permeability. The aim is to increase local exposure to a selected drug without deliberately destroying normal brain tissue. The barrier generally reseals, but its time course varies with the approach and biological conditions [2,3]."
+    },
+    {
+     "t": "p",
+     "x": "Contrast enhancement indicates altered permeability, not sufficient drug exposure in every cancer cell. Drug metabolism, tumour heterogeneity and treatment resistance may still limit anticancer activity."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and clinical problems under investigation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research eligibility varies by tumour type and study."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Research objective and limitation"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed glioblastoma",
+       "Study whether greater drug access during adjuvant therapy improves disease control"
+      ],
+      [
+       "Recurrent glioblastoma",
+       "Explore delivery of selected systemic agents after progression, including after repeat surgery"
+      ],
+      [
+       "Other diffuse high-grade gliomas",
+       "Evaluate feasibility in defined molecular subgroups; evidence cannot be assumed equivalent"
+      ],
+      [
+       "Brain metastases",
+       "Investigate delivery of relevant systemic agents; tumour origin and biology matter"
+      ],
+      [
+       "Paediatric brain tumours",
+       "Separate research protocols are needed; adult results do not establish safety in children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Adult glioma findings do not establish indications for benign meningioma, pituitary adenoma or other neurological disorders."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who might be an appropriate research candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Trial eligibility depends on tumour type, molecular findings, prior treatment, disease distribution, functional status and capacity for follow-up."
+    },
+    {
+     "t": "p",
+     "x": "For example, the BT008NA study enrolled adults with newly diagnosed high-grade glioma who had undergone maximal safe resection and chemoradiotherapy and were ready for maintenance temozolomide. Participants needed adequate organ function and a Karnofsky performance score of at least 70, reflecting reasonable functional independence [2]. These criteria are study-specific, not universal treatment eligibility."
+    },
+    {
+     "t": "p",
+     "x": "An inaccessible acoustic target, incompatible implanted hardware, active bleeding, significant uncontrolled swelling, relevant contrast or microbubble hypersensitivity, or inability to tolerate required imaging may exclude participation. Drug-specific blood count, liver, kidney and cardiac criteria also apply. Patients should disclose all medicines and previous operations; never stop anticoagulants independently."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, seizures, worsening drowsiness, persistent vomiting or rapidly deteriorating neurological function require urgent local assessment. Investigation of a research option should never postpone treatment of raised intracranial pressure or a time-sensitive cancer diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established treatment and alternatives to barrier opening",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the integrated histological and molecular diagnosis. For newly diagnosed glioblastoma, maximal safe resection or biopsy, radiotherapy and temozolomide are established components for appropriate patients. Age, performance status and MGMT promoter methylation help guide individualised decisions [1]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Role in clinical decision-making"
+     ],
+     "rows": [
+      [
+       "Maximal safe tumour resection",
+       "Obtain tissue, relieve mass effect and reduce tumour burden while preserving function"
+      ],
+      [
+       "Radiotherapy and systemic therapy",
+       "Established treatment backbone for appropriate newly diagnosed glioblastoma patients"
+      ],
+      [
+       "Tumour treating fields",
+       "A possible additional treatment in selected settings; availability and suitability vary"
+      ],
+      [
+       "Repeat surgery or reirradiation",
+       "Selected recurrent disease after review of location, prior radiation and function"
+      ],
+      [
+       "Systemic salvage therapy",
+       "Options vary with prior treatment, molecular findings and local authorisation"
+      ],
+      [
+       "Symptom-directed and palliative care",
+       "Manage neurological symptoms, distress and functional needs alongside disease-directed care"
+      ],
+      [
+       "Clinical research",
+       "Consider a properly authorised study when eligibility and standard alternatives have been discussed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Assess the experimental component separately from standard chemotherapy. Ask whether participation would disrupt established treatment."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before research participation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines tumour extent, postoperative cavity, oedema and potential targets"
+      ],
+      [
+       "Diffusion and susceptibility MRI",
+       "Helps assess ischaemic changes and possible blood products"
+      ],
+      [
+       "CT or device-specific planning imaging",
+       "Evaluates skull and acoustic access where required"
+      ],
+      [
+       "Integrated neuropathology",
+       "Confirms tumour classification, including IDH status when relevant"
+      ],
+      [
+       "MGMT promoter methylation",
+       "Helps interpret expected benefit from temozolomide in glioblastoma"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Establishes baseline language, movement, cognition and independence"
+      ],
+      [
+       "Blood tests",
+       "Assess marrow reserve, clotting and organ function for associated drugs"
+      ],
+      [
+       "Safety screening",
+       "Reviews implanted devices, allergies, medicines and cardiopulmonary status"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Compare serial scans: radiation-related changes can resemble progression, and reduced enhancement does not always indicate tumour control. Trials may require central pathology review or additional tissue testing."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is focused ultrasound blood-brain barrier opening performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and preparation"
+    },
+    {
+     "t": "p",
+     "x": "After consent and eligibility checks, the team plans accessible imaging targets and positions and monitors the patient."
+    },
+    {
+     "t": "h3",
+     "x": "Ultrasound and drug delivery"
+    },
+    {
+     "t": "p",
+     "x": "Microbubbles are administered into the bloodstream under protocol-defined conditions. The ultrasound system directs controlled acoustic energy towards selected targets. Some platforms use acoustic feedback to help assess microbubble behaviour. The accompanying anticancer medicine is administered according to its study schedule so researchers can evaluate the intended delivery effect."
+    },
+    {
+     "t": "h3",
+     "x": "Assessment and observation"
+    },
+    {
+     "t": "p",
+     "x": "Contrast MRI may document increased permeability and check for unexpected findings. The team observes neurological function and relevant physiological measurements before discharge or return to the ward. Follow-up imaging and laboratory assessment depend on the drug and protocol."
+    },
+    {
+     "t": "p",
+     "x": "Implantable systems require a separate surgical component, often associated with tumour resection. Subsequent activation sessions take place under specialist supervision. Neither technique should be attempted with ordinary diagnostic ultrasound equipment or outside a validated clinical research pathway."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of focused ultrasound and delivery technologies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Clinical and practical distinctions"
+     ],
+     "rows": [
+      [
+       "MRI-guided transcranial focused ultrasound",
+       "External acoustic delivery with MRI-based targeting and assessment; skull properties and MRI safety influence suitability"
+      ],
+      [
+       "Neuronavigation-guided external ultrasound",
+       "Uses image-based navigation to locate targets; imaging verification and monitoring depend on platform"
+      ],
+      [
+       "Skull-implantable pulsed ultrasound",
+       "Emitter placed during neurosurgery, allowing repeated activation without transmitting through intact skull at that site"
+      ],
+      [
+       "Thermal focused ultrasound ablation",
+       "Intentionally creates a thermal lesion; a different mechanism and not interchangeable with barrier opening"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Platforms differ in coverage, monitoring and logistics. No system has demonstrated superiority for every glioma; the drug-device combination matters."
+    },
+    {
+     "t": "p",
+     "x": "An implantable device may reduce some acoustic limitations of the skull, but introduces operative, wound and device-related considerations. External treatment avoids implantation but may still require specialised positioning and lengthy imaging. Both approaches require trained operators and appropriately validated equipment."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies, recent developments and regulatory status",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research explores improved targeting, acoustic feedback, drug exposure and circulating tumour biomarkers. It has not established a replacement for biopsy or MRI surveillance."
+    },
+    {
+     "t": "p",
+     "x": "A November 2026 Neuro-Oncology publication examined changes in circulating extracellular vesicles following ultrasound opening, without finding an increase in their concentration [8]. A registered study, NCT07343986, investigates low-intensity ultrasound combined with experimental cell-based immunotherapy in selected newly diagnosed glioblastoma patients [7]. Neither research direction establishes routine clinical benefit."
+    },
+    {
+     "t": "p",
+     "x": "The FDA's November 2026 transcranial ultrasound research workshop included barrier opening and oncology among developing applications [9]. A workshop, clinical trial authorisation or approval of a focused ultrasound device for a different neurological disorder does not establish marketing approval for tumour drug delivery. We have not verified such authorisation in India. Check device, drug, indication and regulatory jurisdiction independently [10]."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrence and treatment challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Previous surgery and radiotherapy can alter anatomy, tissue integrity and imaging. Implant placement should not justify an otherwise unsuitable repeat resection."
+    },
+    {
+     "t": "p",
+     "x": "Focal opening may leave multifocal or infiltrative disease untreated. Targets near language or motor pathways need careful assessment; some protocols exclude particular locations."
+    },
+    {
+     "t": "p",
+     "x": "Prior chemotherapy can reduce marrow reserve, and a medicine that reaches the brain at greater concentration may have different local toxicity. Researchers must consider the cumulative effects of repeated sessions and treatment interactions. Progressive disease during a study calls for reassessment rather than automatic continuation. The treating oncologist should explain when the protocol requires suspension or withdrawal and what care remains available afterwards."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and interpretation of success rates",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Technical success means the intended barrier region becomes temporarily more permeable. Pharmacokinetic success means measurable drug exposure increases. Clinical success requires meaningful evidence of survival, disease control, neurological function or quality of life. These endpoints are not interchangeable."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Sonabend et al., phase I, 2023 [3]",
+       "17 recurrent glioblastoma patients; tissue analyses showed 3.7-fold higher paclitaxel and 5.9-fold higher carboplatin concentrations in exposed versus unexposed brain. Drug delivery endpoint, not proof of survival benefit."
+      ],
+      [
+       "BT008NA phase I/II, 2025 [2]",
+       "34 newly diagnosed high-grade glioma participants; median overall survival 31.3 months and progression-free survival 13.5 months. Single-arm study with external comparisons, not random assignment."
+      ],
+      [
+       "Chen et al., pilot study, 2026 issue [4]",
+       "Six recurrent glioblastoma patients received repeated ultrasound with bevacizumab; small uncontrolled study, inadequate to establish comparative efficacy."
+      ],
+      [
+       "Ciaffi et al., systematic review, October 2026 [5]",
+       "Seven independent clinical studies in eight publications; target-opening success ranged from 92.4% to 100%. Cohort overlap and limited comparative evidence restrict certainty about clinical benefit."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "BT008NA used matched external controls; selection and unmeasured confounding may influence the apparent benefit. The 2026 review found only one comparative study. A registered randomised pivotal trial, NCT05902169, compares implantable ultrasound plus carboplatin against standard salvage chemotherapy at first recurrence [6]. Its design is not evidence of a positive result. There is no established individual survival probability or cure rate attributable to FUS-BBBO."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of focused ultrasound barrier opening",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful target planning, equipment-specific safety controls and neurological observation are essential. Temporary headache or discomfort can occur. In the 2023 implantable-system study, transient headache was a frequent ultrasound-associated effect; significant blood count abnormalities were also reported during combined treatment [3]."
+    },
+    {
+     "t": "p",
+     "x": "Potential material risks include unwanted vascular injury, microhaemorrhage or larger intracranial bleeding, oedema, seizures, new neurological deficits, and reactions to intravenous microbubbles or contrast. Brain exposure to systemic medicines may introduce additional toxicity. Implantation also carries risks of infection, wound problems, anaesthesia complications and device malfunction. Serious events may cause lasting disability or threaten life. Small early trials cannot reliably quantify uncommon harms or long-term cumulative risks."
+    },
+    {
+     "t": "p",
+     "x": "The research team should explain the safety monitoring plan, alternatives and emergency arrangements. The absence of treatment-related deaths in a small study does not establish that the approach is risk-free. Report unexpected symptoms promptly."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "General expectations"
+     ],
+     "rows": [
+      [
+       "Immediately after an external session",
+       "Neurological observation, imaging and assessment of unexpected symptoms"
+      ],
+      [
+       "Following an implant operation",
+       "Wound and neurological care, mobilisation and postoperative assessment as directed"
+      ],
+      [
+       "Between drug cycles",
+       "Blood tests, side-effect review and symptom management"
+      ],
+      [
+       "Subsequent weeks and months",
+       "Serial MRI, neurological assessment, rehabilitation and oncology follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tailored rehabilitation may help fatigue, weakness, speech or cognition. Follow wound-care and infection precautions, medical driving restrictions and the planned cancer-treatment schedule."
+    },
+    {
+     "t": "p",
+     "x": "New seizures, sudden weakness, severe or rapidly worsening headache, confusion, collapse or persistent vomiting require emergency assessment. Fever during chemotherapy can be an emergency even without obvious infection. Use the oncology team's urgent contact instructions and seek immediate local care when required."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for specialist brain tumour care?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "For international patients, the priority is a clear integrated diagnosis and a coherent treatment plan. Specialist neuro-oncology assessment in India may provide another opinion on resectability, pathology, radiation planning and systemic treatment. A suitable centre should be able to coordinate those disciplines rather than focus on a single device."
+    },
+    {
+     "t": "h3",
+     "x": "Evidence-based treatment options"
+    },
+    {
+     "t": "p",
+     "x": "Patients may enquire about image-guided resection, functional mapping, radiation techniques and appropriate drug therapy. These are distinct from experimental ultrasound-mediated delivery. Ask whether a proposed technology addresses your specific tumour biology and whether it is supported by clinical guidelines."
+    },
+    {
+     "t": "h3",
+     "x": "Affordability and care continuity"
+    },
+    {
+     "t": "p",
+     "x": "Established oncology services may be more affordable than comparable services in some higher-cost systems. Compare the entire course, including pathology, radiation, medicines, scans and rehabilitation, not an isolated procedure. If maintenance treatment can safely continue at home, this may reduce travel burden. Obtain a written plan before committing to travel."
+    },
+    {
+     "t": "h3",
+     "x": "Quality and research governance"
+    },
+    {
+     "t": "p",
+     "x": "Evaluate current hospital accreditation, clinical expertise, emergency services, radiotherapy quality assurance and follow-up arrangements. If a research opportunity is proposed, verify the registered study, regulatory permission, ethics oversight and actual recruiting site. Indian device regulations require applicable authorisation for clinical investigation [10]. No Indian trial site or routine BBBO service is confirmed by this guide."
+    },
+    {
+     "t": "p",
+     "x": "Access to standard care should never depend on purchasing an investigational procedure. Patients with urgent symptoms need local treatment rather than international travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified routine Indian package price for FUS-BBBO in brain tumours. Research-related charges depend on sponsor arrangements and approved consent documents. Do not assume a trial covers all medical or travel costs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Written estimate should clarify",
+      "Potential additional expenditure"
+     ],
+     "rows": [
+      [
+       "Standard oncology consultation and diagnostic review",
+       "Repeat imaging, molecular testing and external pathology review"
+      ],
+      [
+       "Established surgery or radiotherapy where indicated",
+       "Extended admission, critical care and unplanned procedures"
+      ],
+      [
+       "Prescribed medicines and routine laboratory monitoring",
+       "Additional drug cycles, supportive medication and toxicity management"
+      ],
+      [
+       "Any approved study-specific costs and sponsor coverage",
+       "Travel, local accommodation, caregiver needs and follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request separate estimates for established treatment and any legitimate study participation. A quotation should not be interpreted as evidence that a device or indication is authorised. Ask who is responsible for treatment of research-related injury, insurance and care if participation ends early."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist team and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for multidisciplinary neuro-oncology, neuropathology, imaging, surgery and radiation expertise. Confirm who interprets molecular results and coordinates ongoing therapy."
+    },
+    {
+     "t": "p",
+     "x": "For experimental ultrasound, ask for the precise device model and indication, study identifier, authorised site, eligibility criteria, investigator responsibilities and adverse-event reporting process. Independent ethics review and appropriate emergency support are essential. Avoid providers who guarantee tumour destruction or survival improvements on the basis of barrier-opening images alone. Obtain an independent oncology opinion if offered an expensive intervention without comparative evidence."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your brain tumour care journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, assemble MRI and CT images, pathology including molecular results, operative notes, radiotherapy records with dose details, chemotherapy history, current medicines and neurological status. A preliminary consultation should establish whether travel is medically appropriate and whether local treatment can continue without interruption."
+    },
+    {
+     "t": "p",
+     "x": "Confirm the clinical plan and caregiver support. Research screening can result in exclusion; do not travel assuming acceptance."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, request the treating team's fitness-to-fly assessment, discharge summary, imaging, pathology and treatment schedule. Discuss seizure control, recent surgery, clot risk and any mobility assistance. Arrange local oncology and emergency contacts before departure. If trial participation requires repeated visits, clarify whether follow-up can legally and safely occur across borders."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning specialist neuro-oncology care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Families exploring emerging brain tumour technologies often face difficult, time-sensitive choices, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical reports and imaging for qualified specialist review on tumour classification, established therapies, repeat surgery and how experimental blood-brain barrier opening differs from standard oncology care. Any research enquiries must be confirmed directly with authorised investigators before travel, as doctors decide trial eligibility, while we arrange personalised written estimates clarifying hospitalisation, tests, medicines and follow-up for established treatment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and rehabilitation coordination. A dedicated contact keeps communication smooth with your treating team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise review appointments, records and safe return planning, and support local clinician communication for ongoing chemotherapy or imaging. We cannot guarantee investigational device access, trial acceptance, visas or outcomes, and clinical decisions plus travel clearance always rest with doctors. Have reports ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does focused ultrasound remove a brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Not in this application. It aims to increase temporary vascular permeability to support drug delivery."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is barrier opening the same as thermal ablation?"
+    },
+    {
+     "t": "p",
+     "x": "No. Thermal ablation destroys targeted tissue; barrier opening aims to alter permeability without deliberate thermal destruction."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can it cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No cure has been established. Early findings need confirmation in controlled trials."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can it replace radiotherapy or temozolomide?"
+    },
+    {
+     "t": "p",
+     "x": "No. Do not discontinue established treatment in order to pursue an experimental approach."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does the barrier remain open permanently?"
+    },
+    {
+     "t": "p",
+     "x": "The intended effect is temporary. Duration and recovery vary by protocol and patient."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is a craniotomy always necessary?"
+    },
+    {
+     "t": "p",
+     "x": "No. External platforms transmit ultrasound through the skull; implantable systems require surgery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is contrast enhancement proof of successful cancer treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. It can indicate permeability changes but does not establish tumour response or survival benefit."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can patients with recurrent glioblastoma participate?"
+    },
+    {
+     "t": "p",
+     "x": "Some studies specifically enrol recurrent disease, subject to strict eligibility and investigator assessment."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is the procedure approved in India?"
+    },
+    {
+     "t": "p",
+     "x": "Routine indication-specific Indian authorisation could not be independently verified. Ask for official documentation."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can any chemotherapy be combined with ultrasound?"
+    },
+    {
+     "t": "p",
+     "x": "No. Each drug combination requires its own safety, dosing and efficacy evidence."
+    },
+    {
+     "t": "h3",
+     "x": "11. Are repeated sessions risk-free?"
+    },
+    {
+     "t": "p",
+     "x": "No. Repeated exposure, associated drugs and underlying disease require continued safety monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion without travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. A specialist can initially review your reports remotely, although definitive decisions require individual assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain tumour care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your imaging, pathology and treatment history with us to facilitate a neuro-oncology opinion and clarify established care options. This educational guide is not a prescription or an offer of investigational treatment. Qualified specialist and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Focused Ultrasound Blood-Brain Barrier Opening: Evidence & India Status",
+  "H1": "Focused Ultrasound Blood-Brain Barrier Opening for Brain Tumours: International Patient Guide",
+  "URL slug": "/neurosurgery/focused-ultrasound-blood-brain-barrier-opening/",
+  "Primary keyword": "Focused ultrasound blood-brain barrier opening for brain tumours",
+  "Secondary keywords": "glioblastoma drug delivery; FUS-BBBO clinical trials; focused ultrasound brain tumour treatment India status",
+  "Search intent": "Emerging technology research, clinical evidence and established care options",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; no Offer schema",
+  "Meta description": "Explore focused ultrasound blood-brain barrier opening for brain tumours, clinical trials, safety, outcomes and unverified Indian availability."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "NCI. Adult central nervous system tumours treatment (PDQ), health professional version.",
+   "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq"
+  },
+  {
+   "n": 2,
+   "text": "Woodworth et al. BT008NA phase I/II ultrasound plus temozolomide study. Lancet Oncology, December 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41308679/"
+  },
+  {
+   "n": 3,
+   "text": "Sonabend et al. Implantable ultrasound and albumin-bound paclitaxel, phase I. Lancet Oncology, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37142373/"
+  },
+  {
+   "n": 4,
+   "text": "Chen et al. Neuronavigation-guided focused ultrasound plus bevacizumab pilot. Neurosurgery, July 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41283685/"
+  },
+  {
+   "n": 5,
+   "text": "Ciaffi et al. Systematic review of ultrasound-mediated barrier opening in diffuse gliomas. Biomedicines, October 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42940057/"
+  },
+  {
+   "n": 6,
+   "text": "ClinicalTrials.gov. Randomised pivotal SonoCloud-9 trial, NCT05902169.",
+   "url": "https://clinicaltrials.gov/study/NCT05902169?viewType=Table"
+  },
+  {
+   "n": 7,
+   "text": "ClinicalTrials.gov. Low-intensity focused ultrasound with immunotherapy, NCT07343986.",
+   "url": "https://clinicaltrials.gov/study/NCT07343986"
+  },
+  {
+   "n": 8,
+   "text": "Neuro-Oncology. Extracellular vesicle size distribution after focused ultrasound barrier opening, November 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noag155"
+  },
+  {
+   "n": 9,
+   "text": "FDA. Transcranial ultrasound research roundtable, November 2026.",
+   "url": "https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-and-focused-ultrasound-foundation-co-sponsored-public-workshop-research-roundtable-development"
+  },
+  {
+   "n": 10,
+   "text": "CDSCO. Medical devices and diagnostics: Indian regulatory pathways.",
+   "url": "https://www.cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/"
+  }
+ ]
+}

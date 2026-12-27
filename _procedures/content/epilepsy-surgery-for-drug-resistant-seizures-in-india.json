@@ -1,0 +1,819 @@
+{
+ "source": "Neuro_091_Epilepsy_Surgery_for_Drug_Resistant_Seizures_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 091",
+ "title": "Epilepsy Surgery for Drug-Resistant Seizures in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of epilepsy surgery for drug-resistant seizures",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated seizures despite appropriate medication can interrupt education, employment, sleep and independent living."
+    },
+    {
+     "t": "p",
+     "x": "Epilepsy surgery is not one operation. It encompasses procedures that remove, disconnect or ablate seizure-generating brain tissue, as well as implanted stimulation therapies intended to reduce seizures. The choice depends on where seizures originate, how they spread and whether treatment can preserve essential neurological functions."
+    },
+    {
+     "t": "p",
+     "x": "The International League Against Epilepsy (ILAE) defines drug-resistant epilepsy by failure of two adequately tried, appropriately selected and tolerated antiseizure medication regimens to achieve sustained seizure freedom [1]. This is a reason to consider specialist surgical evaluation, not an automatic indication for an operation [2]. We assist international patients in obtaining an assessment of their diagnosis, treatment history and realistic options before travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Epilepsy surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal indication",
+       "Drug-resistant epilepsy after specialist confirmation"
+      ],
+      [
+       "Main objective",
+       "Seizure freedom where feasible; otherwise meaningful seizure reduction"
+      ],
+      [
+       "Approaches",
+       "Resection, disconnection, thermal ablation or neuromodulation"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general; selected mapping procedures may require awake participation"
+      ],
+      [
+       "Operating time",
+       "Several hours for many resections; varies considerably by technique"
+      ],
+      [
+       "Hospitalisation",
+       "Several days for uncomplicated resection; diagnostic admissions may be separate"
+      ],
+      [
+       "Initial recovery",
+       "Often several weeks after open surgery; varies with neurological status"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks; staged evaluation may substantially extend the stay"
+      ],
+      [
+       "Treating team",
+       "Epileptologist, epilepsy neurosurgeon and multidisciplinary specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "All timelines are indicative; invasive monitoring and implantation may require additional admissions and reviews."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding seizure networks and brain anatomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A seizure arises from abnormal electrical activity within brain networks. Focal seizures begin in one region or network and may spread to both sides of the brain. Generalised seizures engage bilateral networks from onset. Distinguishing these patterns is central to surgical planning."
+    },
+    {
+     "t": "p",
+     "x": "The temporal lobes contain structures important for memory, including the hippocampus. The epileptogenic zone is the tissue or network whose treatment is necessary to stop seizures. It is not always identical to an MRI lesion or the area showing the earliest scalp EEG change."
+    },
+    {
+     "t": "p",
+     "x": "Conversely, an apparently normal MRI does not rule out focal epilepsy. The team integrates multiple investigations to estimate the seizure network and the risks of intervening near functional brain areas [3]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with epilepsy surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Underlying condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Mesial temporal sclerosis",
+       "Treat a confirmed temporal seizure network"
+      ],
+      [
+       "Focal cortical dysplasia",
+       "Remove or ablate abnormal seizure-generating cortex when safe"
+      ],
+      [
+       "Low-grade epilepsy-associated tumour",
+       "Control seizures within a coordinated tumour treatment plan"
+      ],
+      [
+       "Selected cavernous malformation",
+       "Address a lesion and associated epileptogenic tissue"
+      ],
+      [
+       "Post-injury or post-infectious scarring",
+       "Treat a localised focus if adequately demonstrated"
+      ],
+      [
+       "Severe unilateral hemispheric epilepsy",
+       "Disconnect a broadly affected hemisphere in selected cases"
+      ],
+      [
+       "Disabling drop attacks",
+       "Consider disconnection to reduce injurious falls"
+      ],
+      [
+       "Multifocal or unresectable focal epilepsy",
+       "Consider stimulation to reduce seizure burden"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Progressive tumours, inflammatory conditions and active infection require their own disease-specific management."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Referral should be offered promptly when drug resistance is established. ILAE expert consensus supports evaluation in cooperative patients up to age 70, with consideration of older patients according to medical fitness [2]. Referral is appropriate even when initial tests do not identify a single focus; it may uncover non-surgical options."
+    },
+    {
+     "t": "p",
+     "x": "A potentially suitable resection candidate has disabling seizures arising from a region that can be treated with acceptable functional risk. Clinicians review adherence, drug selection, doses, duration and whether recorded events are epileptic. Functional seizures may coexist with epilepsy and require their own treatment. They are not treated by removing brain tissue."
+    },
+    {
+     "t": "p",
+     "x": "Severe uncontrolled illness may require optimisation before elective surgery. If a focus overlaps indispensable language or motor networks, a destructive procedure may carry unacceptable risk."
+    },
+    {
+     "t": "p",
+     "x": "A convulsive seizure lasting five minutes or longer, or repeated seizures without recovery, requires emergency local care [10]. Never postpone emergency treatment to organise overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Optimised antiseizure medication",
+       "Review diagnosis, tolerability, interactions and appropriate regimens"
+      ],
+      [
+       "Dietary therapy",
+       "Specialist-supervised ketogenic or modified dietary approaches for selected patients"
+      ],
+      [
+       "Resective surgery",
+       "Potential seizure freedom if a treatable focus can be safely removed"
+      ],
+      [
+       "Thermal ablation",
+       "Selected compact targets; comparative outcomes and anatomy matter"
+      ],
+      [
+       "Corpus callosotomy",
+       "Reduces selected disabling seizure types rather than curing all epilepsy"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "Adjunctive treatment when curative resection is unsuitable"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Network stimulation for selected refractory focal epilepsy"
+      ],
+      [
+       "Responsive neurostimulation (RNS)",
+       "Targeted stimulation for selected localised focal epilepsy; access varies"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication remains important even when surgery is planned. Dietary treatment requires monitoring of nutrition and metabolic effects. Neuromodulation may require repeated adjustments, battery replacement and continuing medication."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A presurgical evaluation begins with a history of typical events, examination, previous medication trials and review of original imaging. The team may recommend the following investigations [3]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Long-term video EEG",
+       "Correlates electrical activity with typical clinical events"
+      ],
+      [
+       "Epilepsy-protocol brain MRI",
+       "Identifies subtle cortical abnormalities, hippocampal changes and lesions"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Establishes baseline memory, language, attention and cognitive risks"
+      ],
+      [
+       "Functional MRI",
+       "Helps determine language dominance and functional relationships"
+      ],
+      [
+       "FDG-PET",
+       "May identify regional metabolic abnormalities in selected cases"
+      ],
+      [
+       "Ictal SPECT",
+       "May help localise seizure-associated blood flow changes when indicated"
+      ],
+      [
+       "MEG or source imaging",
+       "Provides complementary localisation information in selected programmes"
+      ],
+      [
+       "Stereo-EEG (SEEG)",
+       "Intracranial recording for a specific unresolved localisation hypothesis"
+      ],
+      [
+       "Medical and anaesthetic evaluation",
+       "Assesses operative fitness, medicines and coexisting conditions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Not everyone needs every test. If non-invasive evidence is insufficient or discordant, an invasive study may be proposed only when it can answer a meaningful clinical question. Medication changes during monitoring must occur under clinical supervision, not at home before travel."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is epilepsy surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment planning: The multidisciplinary conference reviews seizure recordings, images, cognition and functional maps. The team explains the proposed target, alternatives and likely functional consequences before obtaining consent."
+    },
+    {
+     "t": "p",
+     "x": "Diagnostic stage, when necessary: Intracranial electrodes may be placed to record seizures in a monitored hospital setting. The recordings guide a subsequent decision; electrode removal does not guarantee that a therapeutic operation will follow."
+    },
+    {
+     "t": "p",
+     "x": "Therapeutic stage: During resection, the surgeon accesses the selected brain region and removes the planned tissue while protecting nearby structures. Disconnection interrupts pathways that allow seizures to spread. Laser ablation uses image-guided heating of a defined target. Stimulation procedures implant electrodes and a pulse generator or responsive device without intending to remove the seizure focus."
+    },
+    {
+     "t": "p",
+     "x": "Postoperative observation: The team checks neurological function, seizure activity, wounds and medication administration. Imaging or pathological examination may be required. Device recipients need programming and education. Discharge follows clinical stability and a practical home-care plan."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of epilepsy surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Procedure",
+      "Typical clinical purpose"
+     ],
+     "rows": [
+      [
+       "Anterior temporal lobectomy",
+       "Treat appropriately localised temporal lobe epilepsy"
+      ],
+      [
+       "Selective amygdalohippocampectomy",
+       "Target mesial temporal structures in selected patients"
+      ],
+      [
+       "Extratemporal resection or lesionectomy",
+       "Treat a confirmed focus outside the usual mesial temporal region or a focal lesion"
+      ],
+      [
+       "Hemispherotomy",
+       "Disconnect a severely affected hemisphere in carefully selected patients"
+      ],
+      [
+       "Corpus callosotomy",
+       "Limit seizure spread between hemispheres, particularly injurious drop attacks"
+      ],
+      [
+       "MRI-guided laser ablation",
+       "Treat a suitable, circumscribed target with thermal monitoring"
+      ],
+      [
+       "VNS, DBS or RNS",
+       "Reduce seizure frequency through different stimulation strategies"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selective surgery does not eliminate the possibility of memory or other deficits."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Robot-assisted SEEG can support accurate electrode placement when a centre has appropriate expertise; robotics cannot determine the epileptogenic zone independently."
+    },
+    {
+     "t": "p",
+     "x": "MRI-guided laser interstitial thermal therapy (LITT) offers a less invasive route to selected targets, including mesial temporal structures. A retrospective international multicentre study published in 2023 provides useful longer-term outcome data, but does not establish equivalence to open resection [7]."
+    },
+    {
+     "t": "p",
+     "x": "In the United States, the FDA approved RNS in 2013 for selected adults with refractory focal seizures localised to no more than two epileptogenic foci [8]. In 2018, it approved anterior thalamic DBS for selected adults with focal-onset epilepsy refractory to at least three medications [9]. These indication-specific authorisations are not proof of Indian approval, local availability or suitability. Device supply, programming and long-term servicing must be confirmed before committing to treatment abroad."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrent seizures and revision treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "MRI-negative epilepsy, multiple suspected foci, previous surgery and seizures near eloquent cortex require additional care in planning. A repeat evaluation may distinguish residual epileptogenic tissue, a previously unrecognised network, a new lesion or non-epileptic events."
+    },
+    {
+     "t": "p",
+     "x": "Revision resection or ablation is sometimes possible when the reason for recurrence is demonstrable. Scar tissue, altered anatomy and accumulated cognitive risks can change the balance of benefit and harm. If further removal is unsafe, stimulation or continuing medical treatment may be more appropriate."
+    },
+    {
+     "t": "p",
+     "x": "In children, developmental progress, schooling, baseline movement and family support are particularly important. Decisions about hemispheric disconnection require detailed discussion of existing and anticipated motor and visual impairments, rather than an assumption that seizure control alone defines success."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Freedom from disabling seizures is not necessarily absence of all auras or withdrawal of medication. Results from selected surgical candidates should not be extrapolated to every person with drug-resistant epilepsy."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and context"
+     ],
+     "rows": [
+      [
+       "Wiebe et al., 2001 [4]",
+       "Randomised trial, 80 temporal lobe epilepsy patients: 58% in the surgical group versus 8% with medical therapy were free of seizures impairing awareness at one year."
+      ],
+      [
+       "Dwivedi et al., 2017 [5]",
+       "Randomised trial, 116 children and adolescents: 77% versus 7% seizure-free at 12 months with surgery plus medication versus medication alone."
+      ],
+      [
+       "de Tisi et al., 2011 [6]",
+       "Cohort of 615 adults after varied operations, predominantly temporal resections: estimated 52% at five years and 47% at ten years free of seizures other than simple partial seizures."
+      ],
+      [
+       "Youngerman et al., 2023 [7]",
+       "Retrospective cohort of 268 mesial temporal LITT patients: Engel class I outcome in 55.8% at one year and 49.3% at last follow-up (median 47 months)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The randomised trials support surgery in appropriately selected patients but do not compare every surgical technique. The paediatric trial included differing operations and had only one year of controlled follow-up. Cohort findings are influenced by selection, technique and follow-up. Engel class I generally indicates freedom from disabling seizures and may include persistent auras. For stimulation, seizure reduction and quality of life are usually more relevant endpoints than complete remission."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of epilepsy surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful localisation, functional mapping where indicated and monitored recovery help manage surgical risks. Temporary headache, fatigue, scalp discomfort and changes in concentration may occur. Some patients experience early postoperative seizures or need medication adjustment."
+    },
+    {
+     "t": "p",
+     "x": "Depending on the target, surgery may affect memory, language, visual fields, movement, sensation or mood. Some changes can be permanent. Material risks include bleeding, infection, stroke, brain swelling, cerebrospinal fluid leakage, anaesthetic complications and, in severe cases, death. Intracranial monitoring carries its own bleeding and infection risks. Disconnection can be associated with specific neurological deficits and, in hemispheric procedures, later hydrocephalus."
+    },
+    {
+     "t": "p",
+     "x": "Implanted stimulators may cause stimulation-related symptoms, wound problems, hardware failure or a need for further surgery. Seizures may persist or recur after any treatment; ongoing safety precautions and a personalised emergency plan remain important [3,5]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "Hospital stay",
+       "Neurological checks, seizure monitoring, pain control and mobilisation as tolerated"
+      ],
+      [
+       "First weeks",
+       "Wound care, rest, gradual activity and reliable medication administration"
+      ],
+      [
+       "Following weeks to months",
+       "Cognitive, physical or speech rehabilitation if indicated; gradual return to studies or work"
+      ],
+      [
+       "Long-term follow-up",
+       "Seizure diary, medication review, mood and cognitive evaluation; device programming if needed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not independently reduce or stop antiseizure medicines even if seizures disappear. Medication withdrawal decisions depend on seizure history, procedure and follow-up findings. Driving restrictions depend on local law and medical clearance. Discuss bathing, swimming, heights, machinery and supervision with the epilepsy team."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assessment for a prolonged convulsive seizure, repeated seizures without recovery, new weakness, speech difficulty, severe worsening headache, confusion, fever with wound drainage or reduced consciousness. Use prescribed rescue medication according to the individual plan and call local emergency services when indicated. Travel only after the treating clinician assesses seizure stability, wound healing and fitness to fly."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for epilepsy surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Comprehensive epilepsy care is available in selected Indian tertiary centres. A government announcement in 2026 confirmed the introduction of epilepsy surgery services within an established comprehensive programme in north-eastern India [11]. Published Indian randomised research also contributes to the international evidence for surgery in children [5]. Neither establishes the outcome of an individual hospital or patient."
+    },
+    {
+     "t": "p",
+     "x": "Integrated assessment is especially valuable when patients have accumulated years of medication trials, conflicting reports or an unclear diagnosis. An appropriate programme can coordinate prolonged video EEG, specialist imaging, neuropsychology and a multidisciplinary conference. If required, selected teams can evaluate whether invasive monitoring is justified before discussing an operation. Patients should ask specifically about the proposed technique and whether the necessary equipment and expertise are available during their visit."
+    },
+    {
+     "t": "p",
+     "x": "Potential affordability is relevant because epilepsy treatment involves more than the operation. Diagnostic admissions, rehabilitation, pathology and medication or device follow-up may contribute substantially to overall expenditure. Comparing equivalent clinical plans and requesting written inclusions is more useful than comparing advertised package prices. Accreditation, emergency support and documented experience should be considered alongside costs."
+    },
+    {
+     "t": "p",
+     "x": "For families travelling with children or adults needing supervision, accommodation near the treating centre, language support and coordinated appointments may simplify a prolonged evaluation. Follow-up in the home country should be arranged before any implanted treatment. We encourage patients to establish the feasibility of continued prescriptions, specialist monitoring and device support locally. India is an option for planned specialist care, not a substitute for immediate emergency treatment close to home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of epilepsy surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on whether initial non-invasive investigations are sufficient, whether intracranial EEG is required and what therapeutic procedure is recommended."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written estimate"
+     ],
+     "rows": [
+      [
+       "Diagnostic work-up",
+       "Video EEG duration, MRI, PET and neuropsychology charges"
+      ],
+      [
+       "Invasive monitoring",
+       "Electrodes, implantation, monitoring admission and removal"
+      ],
+      [
+       "Therapeutic operation",
+       "Surgeon, anaesthesia, theatre, imaging and consumables"
+      ],
+      [
+       "Implant or ablation equipment",
+       "Device model, accessories and programming where applicable"
+      ],
+      [
+       "Hospital and rehabilitation",
+       "Room category, intensive care, medicines, pathology and therapy"
+      ],
+      [
+       "Additional care",
+       "Longer monitoring, complications, repeat procedures and future battery replacement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the quotation covers both diagnostic and therapeutic admissions. Budget separately for travel, lodging, attendants, extended observation and follow-up at home. We facilitate a personalised estimate after the treating team reviews your case; an initial quotation may change with new clinical findings."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for an epilepsy-focused multidisciplinary team rather than relying on general neurosurgical volume. The programme should have access to specialist EEG interpretation, epilepsy imaging, neuropsychology, anaesthesia and postoperative neurological care. Paediatric patients need age-appropriate facilities and developmental expertise."
+    },
+    {
+     "t": "p",
+     "x": "Ask how the proposed target was identified, what the alternatives are and how cognitive or functional risks will be assessed. For invasive monitoring, ask how electrode placement decisions and emergency management are coordinated. For devices, establish who will programme the system and provide long-term support. Request procedure-specific outcomes with definitions and follow-up, not a single advertised success percentage."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your epilepsy surgery treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Patient preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share medical history, medication trials, seizure diary, MRI images and EEG reports"
+      ],
+      [
+       "Specialist review",
+       "Clarify likely diagnostic stages, alternatives, costs and expected stay"
+      ],
+      [
+       "Arrival",
+       "Complete clinical examination and agreed investigations"
+      ],
+      [
+       "Treatment decision",
+       "Review conference recommendation and consent; confirm revised estimate"
+      ],
+      [
+       "Discharge and departure",
+       "Obtain medication plan, seizure precautions, reports and fitness-to-travel advice"
+      ],
+      [
+       "After returning home",
+       "Arrange local neurology, rehabilitation and device reviews when applicable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Carry medicines in original labelled packaging with prescriptions and sufficient supply, subject to destination rules. Discuss time-zone changes, sleep and rescue plans with your clinician. A companion familiar with your seizures may help during travel and recovery."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning epilepsy surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with drug-resistant seizures strains every family, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we compile seizure histories, EEG recordings, MRI files and medication trials for specialist opinions and programmes suited to your age and seizure network, arranging extra review when views differ. Written estimates clarify staged monitoring, surgery, implants, rehabilitation and follow-up."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patients and attendants, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and rehabilitation through a dedicated contact so recovery stays your focus."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up review, discharge summaries, imaging, EEG records, medication instructions and fitness-to-travel assessment. Clinical decisions, consent, emergency care and clearance always rest with doctors. Have an MRI or question ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. When should I consider surgical evaluation?"
+    },
+    {
+     "t": "p",
+     "x": "After two suitable medication regimens fail to produce sustained seizure freedom, seek specialist evaluation. Referral does not commit you to surgery."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can surgery cure epilepsy completely?"
+    },
+    {
+     "t": "p",
+     "x": "Some appropriately selected patients achieve sustained seizure freedom, but recurrence is possible. Other procedures primarily reduce disabling seizures."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can I be evaluated if my MRI is normal?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Expert MRI review, video EEG and complementary tests may identify a target. Sometimes no safe surgical target can be established."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will I need stereo-EEG?"
+    },
+    {
+     "t": "p",
+     "x": "Only if invasive recordings are expected to resolve a specific localisation question. Many candidates can be evaluated without implanted diagnostic electrodes."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is laser ablation better than open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally preferable. Target anatomy, cognitive risks, expected seizure control and available expertise determine suitability."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can children undergo epilepsy surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, selected children may benefit. Development, seizure type, underlying disease and potential neurological consequences guide decisions."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I have memory problems after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Memory changes are possible, particularly with temporal procedures. Baseline neuropsychology and functional assessment help estimate risk."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I stop medicines after becoming seizure-free?"
+    },
+    {
+     "t": "p",
+     "x": "Not independently. Your epilepsy specialist decides whether and when a gradual supervised reduction is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "9. What if seizures return after an operation?"
+    },
+    {
+     "t": "p",
+     "x": "Seek reassessment. Medication adjustment, repeat investigations, revision surgery or stimulation may be considered depending on the cause."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is a stimulator suitable for everyone?"
+    },
+    {
+     "t": "p",
+     "x": "No. Indications, seizure network, medical fitness and long-term programming access differ among devices."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long should I remain in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow several weeks initially, with flexibility for seizure capture and staged procedures. Departure depends on clinical clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive follow-up after returning home?"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate communication where appropriate. Arrange a local neurologist and device support before departure; urgent symptoms need local care."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for epilepsy surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your seizure history, current and previous medicines, EEG reports and original MRI images through dheerajbojwani.com. We can facilitate a specialist opinion, an individual diagnostic plan and a written estimate where treatment is appropriate. Final recommendations depend on clinical assessment and informed consent."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; not a substitute for individual medical advice. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Epilepsy Surgery in India for Drug-Resistant Seizures",
+  "H1": "Epilepsy Surgery for Drug-Resistant Seizures in India for International Patients",
+  "URL slug": "/epilepsy-surgery-for-drug-resistant-seizures-in-india/",
+  "Primary keyword": "Epilepsy surgery in India",
+  "Secondary keywords": "Drug-resistant epilepsy surgery in India; epilepsy surgery cost in India; presurgical epilepsy evaluation; refractory seizures treatment",
+  "Search intent": "Clinical education, treatment comparison, international consultation",
+  "Meta description": "Explore epilepsy surgery in India, patient selection, video EEG, surgical options, outcomes, personalised costs and international patient support.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure (umbrella description); BreadcrumbList. Use only verified provider details; no unsupported ratings."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy: consensus proposal. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19889013/"
+  },
+  {
+   "n": 2,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE expert consensus. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 3,
+   "text": "Seminars in epileptology: Presurgical epilepsy evaluation. Epileptic Disorders, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40991343/"
+  },
+  {
+   "n": 4,
+   "text": "Wiebe S et al. A randomized, controlled trial of surgery for temporal-lobe epilepsy. NEJM, 2001.",
+   "url": "https://www.nejm.org/doi/10.1056/NEJM200108023450501"
+  },
+  {
+   "n": 5,
+   "text": "Dwivedi R et al. Surgery for drug-resistant epilepsy in children. NEJM, 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29069568/"
+  },
+  {
+   "n": 6,
+   "text": "de Tisi J et al. The long-term outcome of adult epilepsy surgery, patterns of seizure remission, and relapse. Lancet, 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22000136/"
+  },
+  {
+   "n": 7,
+   "text": "Youngerman BE et al. Long-term outcomes of mesial temporal LITT for drug-resistant epilepsy. JNNP, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37336643/"
+  },
+  {
+   "n": 8,
+   "text": "US FDA. NeuroPace RNS System: PMA P100026, 2013.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/devicesatfda/index.cfm?db=pma&id=320449"
+  },
+  {
+   "n": 9,
+   "text": "US FDA. DBS therapy for epilepsy: PMA P960009/S219, 2018.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=p960009s219"
+  },
+  {
+   "n": 10,
+   "text": "NICE NG217. Treating status epilepticus, repeated or cluster seizures, and prolonged seizures.",
+   "url": "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures"
+  },
+  {
+   "n": 11,
+   "text": "Press Information Bureau, Government of India. AIIMS Guwahati introduces epilepsy surgery services, 2026.",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267269&lang=2&reg=48"
+  }
+ ]
+}

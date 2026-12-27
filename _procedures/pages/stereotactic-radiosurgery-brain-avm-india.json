@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Stereotactic Radiosurgery for Brain AVMs",
+ "fact_pills": [
+  "Focused radiation",
+  "Close the AVM",
+  "Selected small AVMs",
+  "Usually local",
+  "Often one day",
+  "Usually outpatient",
+  "Often several days",
+  "Often a few years",
+  "Several days or longer",
+  "AVM team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of focused beams meeting at a brain AVM"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of radiation beams crossing at a tangle of vessels",
+   "caption": "Treatment view: beams meet at the tangled vessels."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tangled group of vessels",
+   "caption": "Before treatment: arteries and veins form an abnormal tangle."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a closed AVM",
+   "caption": "After treatment: the AVM may close slowly over two to three years."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a head frame and a scan"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan over the AVM"
+  },
+  "step-3": {
+   "alt": "Illustration of beams meeting at the AVM"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient thinking of a follow-up scan"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Head frame fitted, scans taken."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Dose planned on the scan."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Focused radiation delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Follow-up scans planned."
+  }
+ ]
+}

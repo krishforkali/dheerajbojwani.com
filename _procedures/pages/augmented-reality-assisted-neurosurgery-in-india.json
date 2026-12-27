@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Augmented Reality-Assisted Neurosurgery",
+ "fact_pills": [
+  "Digital map of anatomy",
+  "Tumour or vessel",
+  "Depends on the lesion",
+  "Usually general",
+  "Often several hours",
+  "Often several days",
+  "Weeks to months",
+  "Allow several weeks",
+  "Brain surgeon",
+  "Checked AR system"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of digital outlines shown over the brain during surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a digital outline around a brain tumour cavity",
+   "caption": "Surgical view: a digital outline is shown over the real brain."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour and nerve pathways",
+   "caption": "Before surgery: the tumour lies close to nerve pathways."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain after tumour removal",
+   "caption": "After surgery: the tumour has been removed."
+  },
+  "step-1": {
+   "alt": "Illustration of a digital tumour outline on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of digital outlines over the brain"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour removal with digital outlines"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Digital plan made from scans."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Digital view matched to patient."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Surgery guided by the display."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Skull closed, patient monitored."
+  }
+ ]
+}

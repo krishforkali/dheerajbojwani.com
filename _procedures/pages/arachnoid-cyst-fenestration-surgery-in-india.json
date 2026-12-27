@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Arachnoid Cyst Fenestration",
+ "fact_pills": [
+  "Relieve pressure",
+  "Cyst with symptoms",
+  "Endoscope or open",
+  "General",
+  "Often several hours",
+  "Usually several days",
+  "Moving when safe",
+  "Several weeks+",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope opening an arachnoid cyst beside the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of a window being made in the cyst wall near a nerve",
+   "caption": "Surgical view: a window is made in the cyst wall."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain pressed by a large arachnoid cyst",
+   "caption": "Before surgery: a tense cyst presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a smaller cyst and open windows",
+   "caption": "After surgery: fluid leaves the cyst and the brain can expand."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the cyst seen beside the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of the cyst wall being opened with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the small closed wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point planned on images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Cyst area reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Window made in the cyst wall."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed after final checks."
+  }
+ ]
+}

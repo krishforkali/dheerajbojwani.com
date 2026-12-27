@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Kebilidi Gene Therapy",
+ "fact_pills": [
+  "Kebilidi",
+  "AADC deficiency",
+  "Adds a working gene",
+  "Both brain sides",
+  "General",
+  "Given once",
+  "Individual estimate",
+  "Individualised",
+  "Months to years",
+  "By treatment pathway",
+  "Gene therapy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head frame guiding gene therapy into the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a fine tube giving gene therapy into the putamen",
+   "caption": "Surgical view: a fine tube gives the gene therapy slowly."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with missing dopamine in the putamen",
+   "caption": "Before treatment: the brain cannot make enough dopamine."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with active dopamine in the putamen",
+   "caption": "After treatment: the new gene is meant to help make dopamine."
+  },
+  "step-1": {
+   "alt": "Illustration of a child with a planning head frame"
+  },
+  "step-2": {
+   "alt": "Illustration of small openings on the head"
+  },
+  "step-3": {
+   "alt": "Illustration of gene therapy entering the putamen"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed wound on the head"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Eligibility and target confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small openings made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Gene therapy given slowly."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Closed and closely observed."
+  }
+ ]
+}

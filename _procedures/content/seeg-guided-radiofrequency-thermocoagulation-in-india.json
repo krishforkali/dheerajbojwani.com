@@ -1,0 +1,793 @@
+{
+ "source": "Neuro_106_SEEG_Guided_Radiofrequency_Thermocoagulation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 106",
+ "title": "SEEG-Guided Radiofrequency Thermocoagulation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of SEEG-guided radiofrequency thermocoagulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated focal seizures can disrupt education, employment and independence. Deep or distributed seizure networks may be difficult to remove surgically, requiring invasive recording before treatment decisions."
+    },
+    {
+     "t": "p",
+     "x": "Stereoelectroencephalography-guided radiofrequency thermocoagulation (SEEG-RFTC) uses selected contacts of temporarily implanted depth electrodes to create small, permanent areas of thermal injury within an identified epileptic network. It is generally performed towards the end of invasive monitoring, after the team has reviewed recordings and functional information. It may reduce seizures, occasionally provide sustained seizure freedom, or contribute information to a subsequent surgical decision [3]."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment of whether ablation or another approach offers an appropriate balance of benefit and risk."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "SEEG-RFTC: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Stereoelectroencephalography-guided radiofrequency thermocoagulation"
+      ],
+      [
+       "Primary indication",
+       "Selected drug-resistant focal epilepsy after invasive localisation"
+      ],
+      [
+       "Approach",
+       "Thermal lesions through existing intracerebral recording electrodes"
+      ],
+      [
+       "Main objectives",
+       "Seizure reduction, possible seizure freedom or additional localisation information"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia for electrode implantation; ablation conditions vary by centre and patient"
+      ],
+      [
+       "Procedure duration",
+       "Depends on the planned targets; confirm with the treating team"
+      ],
+      [
+       "Hospitalisation",
+       "Includes inpatient video-SEEG monitoring, often several days to two weeks or longer"
+      ],
+      [
+       "Implants",
+       "Temporary depth electrodes; no permanent stimulator for RFTC itself"
+      ],
+      [
+       "Recovery",
+       "Variable; depends on electrode implantation, ablation and any subsequent surgery"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for evaluation and monitoring, with flexibility for staged treatment"
+      ],
+      [
+       "Specialist team",
+       "Epileptologist, functional neurosurgeon, neurophysiology and neuropsychology teams"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative; additional monitoring or separate surgery may be necessary."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding epileptic networks and thermal lesions",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Focal seizures originate within a network in one hemisphere. The seizure-onset zone is where recorded seizure activity first appears; the epileptogenic zone is the tissue whose treatment is necessary for sustained control. Neither necessarily matches a visible MRI lesion."
+    },
+    {
+     "t": "p",
+     "x": "SEEG records electrical activity from selected deep and superficial brain regions through temporary electrodes. It samples a hypothesis about seizure origin rather than recording every part of the brain. Electrical stimulation may help identify functional areas and clarify how recorded activity relates to habitual seizures."
+    },
+    {
+     "t": "p",
+     "x": "Radiofrequency energy produces local heating around selected contacts, interrupting tissue and connections thought to contribute to seizures. Unlike neuromodulation, this effect is permanent. A small lesion may disrupt a critical network node but may not treat a larger epileptogenic region. Proximity to motor, language, visual or memory pathways limits the tissue that can safely be treated [3,4]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for SEEG-RFTC",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Potential role and limitation"
+     ],
+     "rows": [
+      [
+       "Periventricular nodular heterotopia",
+       "Treat selected deep nodules or network nodes when recordings support their involvement"
+      ],
+      [
+       "Focal cortical dysplasia",
+       "Target a limited seizure-generating region; extensive dysplasia may need resection"
+      ],
+      [
+       "Mesial temporal lobe epilepsy",
+       "Selected cases with concordant invasive findings; compare with established temporal surgery"
+      ],
+      [
+       "MRI-negative focal epilepsy",
+       "May target a well-defined electrical onset despite no visible lesion; uncertainty can remain substantial"
+      ],
+      [
+       "Selected deep insular or sulcal foci",
+       "Consider when access by conventional resection is difficult and safe ablation is feasible"
+      ],
+      [
+       "Residual focal epilepsy after surgery",
+       "Assess a newly localised residual network; prior treatment may alter anatomy"
+      ],
+      [
+       "Selected hypothalamic hamartoma",
+       "Specialised disconnection or ablation strategy, with separate endocrine and anatomical considerations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tumours requiring tissue diagnosis or oncological removal may need a different operation. Generalised epilepsy without a suitable focal target is not a routine indication for this treatment."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drug-resistant epilepsy is generally defined by failure of two suitable, tolerated antiseizure medication regimens to achieve sustained seizure freedom [1]. International expert consensus supports timely referral for surgical evaluation once resistance is established [2]. Referral does not commit a patient to an operation or invasive testing."
+    },
+    {
+     "t": "p",
+     "x": "RFTC may be reasonable when clinically relevant seizures have been captured during SEEG, the intended target is sufficiently defined, and functional assessment suggests an acceptable risk. The team should determine whether a limited lesion has a credible therapeutic or decision-making purpose. Patients with widespread or poorly localised onset, unsafe proximity to essential pathways, uncontrolled infection or uncorrected bleeding risk may not be candidates."
+    },
+    {
+     "t": "p",
+     "x": "Children require developmental and consent assessment; adults should discuss work and independence. Explain possible monitoring without ablation, continued medication and later treatment."
+    },
+    {
+     "t": "p",
+     "x": "A prolonged convulsive seizure lasting five minutes or more, repeated seizures without recovery, serious injury or breathing difficulty requires emergency local care. Do not delay treatment for overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "How it differs from SEEG-RFTC"
+     ],
+     "rows": [
+      [
+       "Optimised antiseizure medication",
+       "Continues throughout the pathway; review diagnosis, adherence and tolerability"
+      ],
+      [
+       "Dietary therapy",
+       "Specialist-supervised ketogenic approaches for suitable patients, particularly children"
+      ],
+      [
+       "Resective surgery",
+       "Removes a defined epileptogenic region and can offer durable seizure freedom in suitable cases"
+      ],
+      [
+       "MRI-guided laser ablation (LITT)",
+       "Uses a separate laser applicator and MRI thermal monitoring; different lesion geometry and resources"
+      ],
+      [
+       "Vagus nerve stimulation (VNS)",
+       "Implanted stimulation intended mainly to reduce seizures without ablating brain tissue"
+      ],
+      [
+       "Deep brain stimulation (DBS)",
+       "Network stimulation for selected drug-resistant epilepsy; requires programming and long-term care"
+      ],
+      [
+       "Responsive neurostimulation (RNS)",
+       "Detects and responds to epileptic activity; jurisdiction-specific indications and availability"
+      ],
+      [
+       "SEEG without ablation",
+       "Diagnostic monitoring only when a safe or useful thermal target is not established"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Less invasive does not mean more effective. Compare safe resection with limited ablation. Confirm device authorisation and programming support for stimulation alternatives; medical care remains appropriate when intervention risks outweigh benefits."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Confirm the diagnosis, disabling seizure types and previous medication doses, duration and tolerability."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed history and seizure diary",
+       "Characterises habitual seizures, frequency, injuries and treatment response"
+      ],
+      [
+       "Prolonged scalp video-EEG",
+       "Correlates behaviour with electrical activity and helps formulate localisation hypotheses"
+      ],
+      [
+       "High-resolution epilepsy-protocol MRI",
+       "Identifies subtle structural lesions and their relationship to nearby brain structures"
+      ],
+      [
+       "FDG-PET or ictal SPECT",
+       "Provides complementary metabolic or perfusion information in selected discordant cases"
+      ],
+      [
+       "MEG or source imaging",
+       "May refine the suspected network when available and clinically useful"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Establishes memory, language, executive function and developmental baseline"
+      ],
+      [
+       "Functional MRI or other mapping",
+       "Assesses functional organisation when relevant to the planned intervention"
+      ],
+      [
+       "Vascular imaging and stereotactic planning",
+       "Helps select safe electrode trajectories avoiding blood vessels"
+      ],
+      [
+       "Laboratory and anaesthetic assessment",
+       "Checks bleeding risk, infection, organ function and operative fitness"
+      ],
+      [
+       "Inpatient SEEG and stimulation mapping",
+       "Tests network hypotheses and identifies functional constraints before any ablation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring original DICOM images and EEG recordings. Multidisciplinary review may recommend additional testing instead of immediate treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is SEEG-guided thermocoagulation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Electrode implantation and recording: Temporary electrodes are placed stereotactically under anaesthesia and their location checked. Inpatient monitoring captures habitual seizures; medication adjustments occur under supervision."
+    },
+    {
+     "t": "p",
+     "x": "Treatment review: Specialists integrate recordings, mapping and anatomy. Separate ablation consent addresses alternatives, uncertainty and permanent tissue effects."
+    },
+    {
+     "t": "p",
+     "x": "Thermocoagulation: A compatible radiofrequency system delivers energy through selected electrode contacts to produce controlled focal thermal lesions. Not every contact implicated in seizures is suitable for treatment, and the extent is limited by safety considerations."
+    },
+    {
+     "t": "p",
+     "x": "Removal and observation: Electrodes are removed according to the clinical plan. Neurological checks, wound assessment and imaging when indicated evaluate the immediate result. Further decisions depend on seizure response and the original treatment objective. No permanent generator remains [3]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of SEEG-RFTC and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or strategy",
+      "Potential purpose"
+     ],
+     "rows": [
+      [
+       "Conventional focal RFTC",
+       "Small local lesions through individual electrodes at selected network sites"
+      ],
+      [
+       "Multiple focal lesions",
+       "Treat several relevant sites when the additional tissue injury is considered acceptable"
+      ],
+      [
+       "Cross-electrode RFTC",
+       "Creates larger thermal lesions between separate electrodes; emerging approach with limited comparative evidence"
+      ],
+      [
+       "Definitive treatment intent",
+       "Aim for durable control when a compact critical target can be treated safely"
+      ],
+      [
+       "Palliative or staged intent",
+       "Reduce seizure burden or gather additional information before another treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Verify electrode-generator compatibility for the intended use. The temporary electrode admission is substantial despite the absence of a permanent implant."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Robotic stereotaxy and image fusion support placement and anatomical interpretation, not automatic identification of epileptogenic tissue."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review evaluated cross-electrode RFTC, an approach intended to overcome the limited volume of conventional lesions. Preliminary reports suggest potentially greater tissue coverage and seizure control, but robust comparisons and long-term cognitive evidence remain limited"
+    },
+    {
+     "t": "p",
+     "x": "[5]. Larger ablation volumes also demand careful consideration of nearby functional pathways."
+    },
+    {
+     "t": "p",
+     "x": "Network connectivity and SEEG biomarkers remain evolving tools. Discuss novel approaches during consent; published experience does not establish Indian device authorisation or intended use."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multifocal and repeat treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Distributed networks, bilateral onset or overlap with essential functional regions may favour non-ablative treatment. Prior surgery complicates localisation."
+    },
+    {
+     "t": "p",
+     "x": "Seizures may recur after initial improvement because untreated portions of the network remain active. Repeat thermocoagulation may be considered in selected cases, but it involves renewed assessment and potentially another invasive admission. A temporary response may inform the discussion of further surgery without proving that the same area is the sole cause of seizures."
+    },
+    {
+     "t": "p",
+     "x": "A November 2026 systematic review examined whether early RFTC response predicts favourable outcomes after subsequent surgery. The pooled association was imprecise and not statistically significant; nonresponse should not automatically exclude a patient from further evaluation [8]."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Distinguish seizure freedom, at least 50% seizure reduction, fewer injuries and quality of life. Early improvement may not persist."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2018 systematic review [4]",
+       "Six retrospective studies, 296 patients; permanent neurological deficit pooled at 2.5%. Evidence varied across aetiologies."
+      ],
+      [
+       "2025 meta-analysis [6]",
+       "437 unique patients from 12 nonoverlapping cohorts; at one year, pooled seizure freedom 37.8% and responder rate 69.7%. High heterogeneity limits individual prediction."
+      ],
+      [
+       "2026 long-term cohort [7]",
+       "244 patients treated during 2001–2024; among 135 receiving RFTC alone, 14.1% seizure-free at one year; reported five-year seizure freedom 6.1% with RFTC alone."
+      ],
+      [
+       "2026 subsequent-surgery review [8]",
+       "Three studies in the responder comparison; odds ratio 3.86 (95% CI 0.80–18.57). Prognostic value remains uncertain."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The 2025 review found differences between underlying pathologies, with more favourable estimates in selected nodular heterotopia and hippocampal sclerosis than cortical dysplasia. These subgroups were observational and may reflect differences in target size, selection and technique [6]. The long-term cohort illustrates that early results should not be extrapolated indefinitely [7]."
+    },
+    {
+     "t": "p",
+     "x": "Differences in selection, technique and follow-up prevent direct ranking against resection or laser ablation. Discuss individual expectations and a fallback plan."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of SEEG-RFTC",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, safe trajectory planning, functional evaluation and inpatient neurological monitoring help manage risk during both electrode implantation and thermocoagulation. Temporary headache, scalp discomfort, fatigue or transient neurological symptoms may occur. Seizure monitoring can also provoke seizure clusters when medications are adjusted under supervision."
+    },
+    {
+     "t": "p",
+     "x": "Depth-electrode placement and removal carry risks of intracranial bleeding, infection and injury to brain tissue or blood vessels. Thermal injury may cause swelling, seizures or new weakness, sensory, speech, visual or memory difficulties, depending on the treated area. Some deficits can be permanent. Serious bleeding, severe infection, status epilepticus and anaesthetic complications can be life-threatening [4,7,9]."
+    },
+    {
+     "t": "p",
+     "x": "Small incisions do not eliminate risk. Unsafe mapping findings may preclude ablation. Discuss incomplete control and potential further surgery."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "What to expect"
+     ],
+     "rows": [
+      [
+       "During monitoring",
+       "Inpatient supervision, seizure precautions and assistance with mobility as advised"
+      ],
+      [
+       "After ablation and removal",
+       "Neurological observation, wound care and restoration of prescribed medication schedule"
+      ],
+      [
+       "Early weeks",
+       "Gradual return to ordinary activities; monitor headaches, fatigue and any new functional difficulties"
+      ],
+      [
+       "Following months",
+       "Seizure diaries, medication review, cognitive assessment and consideration of further therapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation may include physiotherapy, occupational therapy, speech or cognitive support if deficits arise. Children may need a gradual school return. Maintain seizure precautions around water, heights, machinery and driving according to local law and clinician advice. Do not discontinue antiseizure medicines independently, even if seizures stop."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency local assessment for a sudden severe headache, new weakness, speech disturbance, worsening confusion, fever with neck stiffness, prolonged seizures or repeated seizures without recovery. Contact the treating team promptly for wound redness, leakage or increasing pain. Air travel requires individual clearance after electrode removal and review of complications and seizure stability."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for SEEG-guided thermocoagulation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India offers specialist epilepsy services in selected tertiary centres where neurologists, functional neurosurgeons and neurophysiology teams can coordinate complex presurgical investigations. A published 2025 clinical report from AIIMS New Delhi documents experience with SEEG-guided radiofrequency treatment of epileptogenic networks [10]. This establishes experience within India, not universal availability or guaranteed access for international patients."
+    },
+    {
+     "t": "p",
+     "x": "For patients who have previously undergone inconclusive investigations, an integrated review may clarify whether invasive recording is necessary, whether a focal ablation target is realistic and whether resection or another therapy is preferable. Selected programmes may have advanced imaging, stereotactic equipment and inpatient monitoring facilities; confirm each capability and its relevance before booking travel."
+    },
+    {
+     "t": "p",
+     "x": "Compare total costs for monitoring, ablation, possible subsequent surgery and follow-up. Potential affordability depends on the individual plan; quality and safety take priority over price."
+    },
+    {
+     "t": "p",
+     "x": "International patients should look for a centre able to manage intracranial bleeding, seizure emergencies and neurological rehabilitation. Neuropsychology and written reports support continuity of care. Confirm whether the hospital accepts overseas referrals, the proposed equipment is suitable and authorised, and whether a later procedure can be arranged if required. Patients with unstable seizures or new neurological deterioration need local urgent assessment before considering travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of SEEG-guided RFTC in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the complete invasive epilepsy pathway. The number and type of electrodes, stereotactic planning, operating theatre, inpatient video-EEG duration and ablation equipment influence expenditure. Additional imaging, intensive care, seizure complications or later resection can change the estimate substantially."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Initial evaluation",
+       "Consultations, MRI, EEG, PET or neuropsychology where indicated"
+      ],
+      [
+       "SEEG implantation",
+       "Electrodes, navigation, anaesthesia, theatre and imaging"
+      ],
+      [
+       "Monitoring and ablation",
+       "Daily monitoring charges, specialist interpretation, RF consumables and removal"
+      ],
+      [
+       "Additional treatment",
+       "Whether repeat recording, complications, resection or rehabilitation are excluded"
+      ],
+      [
+       "Non-medical expenses",
+       "Attendant accommodation, transport, visas, meals and extended stay"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised personalised written quotation, including the scenario in which monitoring concludes without ablation. Ask how charges change if extra monitoring days or another admission become necessary. We assist in obtaining estimates based on records, subject to clinical assessment and the hospital's final plan."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for an established multidisciplinary epilepsy programme with experience in invasive recording and RF treatment, not just a facility offering stereotactic equipment. Ask who reviews the recordings, how functional risks are assessed and whether alternative surgical options are available. Confirm experienced monitoring staff, emergency imaging and neurosurgical support, anaesthetic services and an appropriate paediatric team where needed."
+    },
+    {
+     "t": "p",
+     "x": "Ask about outcomes for comparable pathology and treatment intent, how follow-up is measured, and whether the centre tracks permanent deficits and subsequent procedures. Review applicable hospital accreditation independently. Equipment compatibility, device authorisation and a clear post-discharge seizure plan are essential. Technology does not guarantee outcomes."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your SEEG-RFTC treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share seizure diaries, medication history, imaging and EEG files, surgical records and neuropsychological reports. Obtain specialist guidance on the need for repeat non-invasive studies and likely monitoring duration. Agree a flexible itinerary and bring enough prescribed medication with appropriate documentation."
+    },
+    {
+     "t": "p",
+     "x": "After arrival, clinicians confirm the diagnosis and monitoring plan. Recording habitual seizures may take extra time. Ablation requires a separate decision. At discharge request treatment records, medication instructions, emergency contacts and further-treatment plans."
+    },
+    {
+     "t": "p",
+     "x": "Arrange follow-up and fitness-to-fly review before departure. Share records and seizure diaries with your home neurologist; keep return flights flexible."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning SEEG-RFTC in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring SEEG-guided radiofrequency thermocoagulation abroad can feel complex, and you should not have to plan epilepsy care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we securely transfer MRI images, EEG reports, medication history and prior surgical records for specialist opinions and second views on whether SEEG-RFTC is diagnostic, definitive or one stage of a wider epilepsy pathway. We identify programmes experienced in SEEG recording and thermocoagulation, clarify alternatives, equipment and follow-up, and request personalised estimates separating invasive monitoring, ablation and subsequent procedures so families can budget for extra inpatient days or a second intervention."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and attendants with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and rehabilitation. A designated contact supports clear communication with your hospital team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange follow-up review, medical records, fitness-to-travel assessment and ongoing local epilepsy team communication. We cannot guarantee a particular procedure, visa, cost or seizure outcome, and clinical decisions, consent and emergencies rest with qualified doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is SEEG-RFTC the same as diagnostic SEEG?"
+    },
+    {
+     "t": "p",
+     "x": "No. SEEG records brain activity. RFTC adds irreversible thermal treatment through selected recording electrodes when clinical findings support it."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does everyone undergoing SEEG receive thermocoagulation?"
+    },
+    {
+     "t": "p",
+     "x": "No. Monitoring may identify an unsafe target, a broader network or a more appropriate alternative. Some patients undergo electrode removal without ablation."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can RFTC cure epilepsy permanently?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients achieve sustained seizure freedom, but recurrence is possible and long-term outcomes vary. Medication and follow-up remain important."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is it suitable when MRI appears normal?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, if invasive evaluation identifies a sufficiently localised and safely treatable network. A normal MRI alone is not an indication."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can it treat periventricular nodular heterotopia?"
+    },
+    {
+     "t": "p",
+     "x": "Selected nodules and connected regions may be targets. The electrical network must be assessed rather than treating every visible nodule automatically."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will I need an implanted device afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Not for thermocoagulation itself. Depth electrodes are temporary. A separate neuromodulation procedure may be discussed for persistent seizures."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is the procedure performed under general anaesthesia?"
+    },
+    {
+     "t": "p",
+     "x": "Electrode implantation generally requires anaesthesia. The conditions for ablation and electrode removal vary by age, clinical circumstances and centre protocol."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can memory or speech be affected?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Risk depends on electrode trajectories, treated structures and functional organisation. Mapping and neuropsychological evaluation help inform consent."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is laser ablation the same treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. LITT uses laser energy with MRI thermal monitoring; RFTC uses radiofrequency energy through selected electrodes. Suitability and availability differ."
+    },
+    {
+     "t": "h3",
+     "x": "10. What happens if seizures return?"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews seizure patterns, imaging and the original recordings. Options may include medication changes, resection, neuromodulation or selected repeat treatment."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I stop medication after successful ablation?"
+    },
+    {
+     "t": "p",
+     "x": "Only under specialist supervision. Early seizure freedom does not establish that medication withdrawal is safe."
+    },
+    {
+     "t": "h3",
+     "x": "12. How long should I plan to stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow flexibility for presurgical tests, monitoring, ablation and follow-up. The team determines discharge and travel clearance individually."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for SEEG-RFTC in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contact us at dheerajbojwani.com to arrange secure sharing of seizure history, medication trials, MRI, EEG and prior surgical records. We facilitate specialist review of monitoring, ablation, alternatives and personalised estimates."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace medical advice, examination or informed consent. Clinical review by a qualified epilepsy specialist is recommended before website publication. Emergencies require immediate local care."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "SEEG-Guided Radiofrequency Thermocoagulation in India",
+  "H1": "SEEG-Guided Radiofrequency Thermocoagulation in India for International Patients",
+  "URL slug": "/seeg-guided-radiofrequency-thermocoagulation-in-india/",
+  "Primary keyword": "SEEG-guided radiofrequency thermocoagulation in India",
+  "Secondary keywords": "SEEG-RFTC epilepsy treatment; radiofrequency ablation for focal epilepsy; SEEG-RFTC cost in India",
+  "Search intent": "Eligibility, seizure outcomes, risks, costs and specialist access",
+  "Meta description": "Explore SEEG-guided radiofrequency thermocoagulation in India, patient selection, seizure outcomes, safety and personalised epilepsy treatment planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Verify local availability before publication."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy: ILAE consensus. Epilepsia, 2010.",
+   "url": "https://doi.org/10.1111/j.1528-1167.2009.02397.x"
+  },
+  {
+   "n": 2,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE consensus. Epilepsia, 2022.",
+   "url": "https://doi.org/10.1111/epi.17350"
+  },
+  {
+   "n": 3,
+   "text": "Bourdillon P et al. SEEG-guided radiofrequency thermocoagulation. Neurophysiol Clin, 2018.",
+   "url": "https://doi.org/10.1016/j.neucli.2017.11.011"
+  },
+  {
+   "n": 4,
+   "text": "Bourdillon P et al. SEEG-guided radiofrequency thermocoagulation in focal epilepsy: systematic review and meta-analysis. Epilepsia, 2018.",
+   "url": "https://doi.org/10.1111/epi.14584"
+  },
+  {
+   "n": 5,
+   "text": "Campbell et al. SEEG-guided cross-electrode radiofrequency thermocoagulation in focal epilepsy: review. Epilepsia, 2026.",
+   "url": "https://doi.org/10.1002/epi.70261"
+  },
+  {
+   "n": 6,
+   "text": "Pichardo-Rojas PS et al. SEEG-guided radiofrequency thermocoagulation for drug-resistant epilepsy: meta-analysis. Epilepsia, 2025.",
+   "url": "https://doi.org/10.1111/epi.18524"
+  },
+  {
+   "n": 7,
+   "text": "Spessatto Pesente F et al. SEEG-guided radiofrequency thermocoagulation: results from more than 20 years of experience. Epilepsia, 2026.",
+   "url": "https://doi.org/10.1002/epi.70524"
+  },
+  {
+   "n": 8,
+   "text": "Mojtahedzadeh A et al. Subsequent epilepsy surgery after SEEG-guided RFTC: systematic review and meta-analysis. Neurosurg Rev, 2026.",
+   "url": "https://doi.org/10.1007/s10143-026-04561-x"
+  },
+  {
+   "n": 9,
+   "text": "Mullin JP et al. Is SEEG safe? Systematic review and meta-analysis of complications. Epilepsia, 2016.",
+   "url": "https://doi.org/10.1111/epi.13298"
+  },
+  {
+   "n": 10,
+   "text": "Chandra PS et al. SEEG-guided radio-frequency thermocoagulation of epileptogenic networks. Stereotact Funct Neurosurg, 2025.",
+   "url": "https://doi.org/10.1159/000548196"
+  }
+ ]
+}

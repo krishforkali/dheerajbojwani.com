@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Gamma Knife for Vestibular Schwannoma",
+ "fact_pills": [
+  "Vestibular schwannoma",
+  "Stop tumour growth",
+  "Focused gamma beams",
+  "Small to medium size",
+  "Local for the frame",
+  "Often one day",
+  "Often outpatient",
+  "Usually days",
+  "Several days or longer",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of gamma beams meeting at a tumour near the inner ear"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of gamma beams meeting at a schwannoma beside the facial nerve",
+   "caption": "Treatment view: beams meet at the tumour beside the facial nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base with a tumour on the hearing nerve",
+   "caption": "Before treatment: the tumour lies close to the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base with a smaller tumour",
+   "caption": "After treatment: the aim is long-term control of the growth."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a head frame"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan on a skull base scan"
+  },
+  "step-3": {
+   "alt": "Illustration of a patient under the gamma beams"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Head frame fitted."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour and nerves outlined."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Gamma radiation delivered."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Frame removed, patient checked."
+  }
+ ]
+}

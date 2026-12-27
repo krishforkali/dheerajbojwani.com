@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Split Cord Malformation Surgery",
+ "fact_pills": [
+  "Divided spinal cord",
+  "Free the cord",
+  "Spinal microsurgery",
+  "General",
+  "Often several hours",
+  "Usually several days",
+  "Several weeks",
+  "Allow several weeks",
+  "Spinal cord surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the spine opened to show a split spinal cord"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of two half cords after removal of the bony spur",
+   "caption": "Surgical view: the bony spur between the half cords is removed."
+  },
+  "before": {
+   "alt": "Illustrated back view of the spine with a bony spur between two half cords",
+   "caption": "Before surgery: a bony spur holds the split cord in place."
+  },
+  "after": {
+   "alt": "Illustrated back view of the spine with the spur removed and one covering",
+   "caption": "After surgery: the spur is removed and the cord can relax."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut along the spine"
+  },
+  "step-2": {
+   "alt": "Illustration of the split spinal cord with a bony spur"
+  },
+  "step-3": {
+   "alt": "Illustration of the bony spur being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the covering being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach planned from the back."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Split cord and spur identified."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Spur removed under magnification."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering repaired."
+  }
+ ]
+}

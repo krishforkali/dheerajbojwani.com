@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Focused Ultrasound Blood-Brain Barrier Opening",
+ "fact_pills": [
+  "Help medicine get in",
+  "High-grade glioma",
+  "Focused ultrasound",
+  "Bubbles + medicine",
+  "May be awake",
+  "Varies",
+  "Depends on care",
+  "Repeated sessions",
+  "Depends on study",
+  "Brain tumour team",
+  "Still in research"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ultrasound beams reaching a brain tumour through a helmet"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of microbubbles and medicine passing through a vessel wall",
+   "caption": "Treatment view: tiny bubbles help medicine leave the vessel."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour and a closed vessel barrier",
+   "caption": "Before treatment: the closed barrier keeps medicine out."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with medicine inside the tumour",
+   "caption": "After treatment: more medicine may reach the tumour area."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient wearing an ultrasound helmet"
+  },
+  "step-2": {
+   "alt": "Illustration of ultrasound beams entering the brain"
+  },
+  "step-3": {
+   "alt": "Illustration of medicine leaving a blood vessel"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned, helmet fitted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ultrasound aimed at the target."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Medicine passes the barrier."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient observed afterwards."
+  }
+ ]
+}

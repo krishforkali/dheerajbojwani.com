@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Cubital Tunnel Release",
+ "fact_pills": [
+  "Pressed elbow nerve",
+  "Relieve pressure",
+  "Open or endoscopic",
+  "Regional or general",
+  "Often around an hour",
+  "Often day surgery",
+  "Guided elbow movement",
+  "Weeks to months",
+  "Time for wound review",
+  "Hand or nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ulnar nerve release at the elbow"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the freed ulnar nerve at the inner elbow",
+   "caption": "Surgical view: the tight band is divided and the nerve is freed."
+  },
+  "before": {
+   "alt": "Illustrated view of the arm with a pinched ulnar nerve at the elbow",
+   "caption": "Before surgery: the ulnar nerve is pinched at the elbow."
+  },
+  "after": {
+   "alt": "Illustrated view of the arm with a freed ulnar nerve at the elbow",
+   "caption": "After surgery: the freed nerve can glide more easily."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked at the elbow"
+  },
+  "step-2": {
+   "alt": "Illustration of tight tissue being released at the elbow"
+  },
+  "step-3": {
+   "alt": "Illustration of the freed ulnar nerve being checked"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed wound at the elbow"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Elbow prepared and marked."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tight tissue released."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerve movement checked."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed, arm checked."
+  }
+ ]
+}

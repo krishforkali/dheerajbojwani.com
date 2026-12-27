@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Stentrode Brain-Computer Interface",
+ "fact_pills": [
+  "Stentrode",
+  "Control by thought",
+  "Vein near the brain",
+  "Through a neck vein",
+  "Set by the study",
+  "Varies",
+  "Set by the study",
+  "Training and practice",
+  "Set by the study",
+  "Vessel + tech team",
+  "Still in research"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a stent sensor in a brain vein joined to a chest device"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a mesh sensor inside a large brain vein",
+   "caption": "Treatment view: the mesh sensor sits inside the brain vein."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a blocked movement pathway",
+   "caption": "Before treatment: movement signals cannot reach the body."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a stent sensor in the vein",
+   "caption": "After treatment: the sensor sends signals without open brain surgery."
+  },
+  "step-1": {
+   "alt": "Illustration of the vein route from the neck to the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter in the brain veins"
+  },
+  "step-3": {
+   "alt": "Illustration of a mesh sensor inside the vein"
+  },
+  "step-4": {
+   "alt": "Illustration of the device under the skin of the chest"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Vein route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter guided to the vein."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Mesh sensor opened."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Chest device connected."
+  }
+ ]
+}

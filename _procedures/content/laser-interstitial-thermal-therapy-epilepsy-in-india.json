@@ -1,0 +1,803 @@
+{
+ "source": "Neuro_101_LITT_for_Epilepsy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 101",
+ "title": "Laser Interstitial Thermal Therapy (LITT) for Epilepsy in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of laser interstitial thermal therapy for epilepsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated focal seizures may interrupt work, education, sleep and independent living even when appropriate antiseizure medicines have been prescribed. For selected patients whose seizures arise from a defined brain region, treatment directed at that region may offer an opportunity for better seizure control."
+    },
+    {
+     "t": "p",
+     "x": "Magnetic resonance-guided laser interstitial thermal therapy (MRgLITT), also called LITT or laser ablation, uses controlled heat delivered through a narrow probe to destroy targeted tissue inside the brain. Unlike open resection, the operation does not normally remove a large piece of brain tissue. MRI temperature monitoring helps the team assess the evolving treatment area."
+    },
+    {
+     "t": "p",
+     "x": "The procedure is still intracranial surgery, with potentially permanent effects. We facilitate specialist opinions before travel to clarify whether laser ablation, open epilepsy surgery or another strategy is appropriate for your condition."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "LITT for epilepsy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "MRI-guided laser interstitial thermal therapy"
+      ],
+      [
+       "Principal objective",
+       "Ablate or disconnect a selected seizure-generating region"
+      ],
+      [
+       "Typical indication",
+       "Selected drug-resistant focal epilepsy"
+      ],
+      [
+       "Approach",
+       "Stereotactically guided laser probe through a small skull opening"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours, including imaging and monitoring [3]"
+      ],
+      [
+       "Hospitalisation",
+       "Often one or two nights in uncomplicated cases [3]; longer when needed"
+      ],
+      [
+       "Permanent implant",
+       "No routine retained laser probe or stimulator"
+      ],
+      [
+       "Initial recovery",
+       "Days to weeks; neurological recovery varies"
+      ],
+      [
+       "Planning stay in India",
+       "Allow time for specialist assessment, surgery and review; several weeks may be needed if invasive monitoring is required"
+      ],
+      [
+       "Treating specialists",
+       "Epileptologist and neurosurgeon experienced in stereotactic epilepsy surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning considerations, not guaranteed timelines. Separate diagnostic admissions may be necessary before an ablation decision."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the anatomy and seizure mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Focal epilepsy begins in a network within one cerebral hemisphere. In mesial temporal lobe epilepsy (MTLE), seizures often involve the hippocampus, amygdala and connected structures. Hippocampal sclerosis, a pattern of tissue damage and scarring, is a common underlying abnormality."
+    },
+    {
+     "t": "p",
+     "x": "These deep structures participate in memory and emotional processing. Nearby pathways contribute to vision and other functions. A seizure can spread beyond its origin, producing altered awareness, automatisms or bilateral convulsions."
+    },
+    {
+     "t": "p",
+     "x": "Laser ablation aims to interrupt the critical seizure-generating tissue while limiting injury to surrounding structures. MRI-based thermometry estimates temperature changes during treatment. It cannot ensure that every epileptogenic connection is interrupted or that all functional tissue is preserved."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with LITT for epilepsy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Unilateral mesial temporal epilepsy",
+       "Target implicated mesial temporal structures"
+      ],
+      [
+       "Hippocampal sclerosis",
+       "Ablate a concordant seizure-generating mesial temporal region"
+      ],
+      [
+       "Hypothalamic hamartoma",
+       "Disconnect an abnormal deep attachment contributing to seizures"
+      ],
+      [
+       "Selected focal cortical dysplasia",
+       "Treat a discrete, adequately localised abnormality where feasible"
+      ],
+      [
+       "Selected deep focal lesions",
+       "Consider ablation when access and functional safety are favourable"
+      ],
+      [
+       "Tuberous sclerosis with a dominant focus",
+       "Treat a clearly implicated tuber or region after network evaluation"
+      ],
+      [
+       "Residual focal epilepsy after surgery",
+       "Consider a limited remaining target after reassessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For brain tumours associated with epilepsy, pathology, tumour control and the need for tissue diagnosis may change the treatment strategy. LITT is not a general treatment for all epilepsies or every MRI abnormality."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for LITT?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drug resistance is generally established when two adequately used, tolerated and appropriately selected antiseizure medication regimens fail to provide sustained seizure freedom [1]. The International League Against Epilepsy recommends timely referral for surgical evaluation once drug resistance is recognised [2]. This does not mean that every referred patient should undergo ablation."
+    },
+    {
+     "t": "p",
+     "x": "A suitable candidate has a credible seizure target that can be treated safely, with expected benefit that outweighs the potential neurological and cognitive effects. The team reviews prior treatments, MRI findings, seizure recordings and functional anatomy. Some patients require intracranial recordings to establish whether a deep focus is responsible."
+    },
+    {
+     "t": "p",
+     "x": "Diffuse or generalised seizure networks, independent bilateral onsets and unsafe access may favour other treatment options. MRI incompatibility, infection, bleeding risk or unstable medical conditions may prevent or postpone the procedure. Children require specialist assessment of development and anatomy."
+    },
+    {
+     "t": "p",
+     "x": "A convulsion lasting five minutes or longer, repeated seizures without recovery or serious injury needs urgent local care. Follow the individual's emergency plan and do not delay treatment for overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to LITT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Medication optimisation",
+       "Diagnostic uncertainty, incomplete medication trials or continuing benefit from medication"
+      ],
+      [
+       "Anterior temporal lobectomy (ATL)",
+       "Selected unilateral temporal epilepsy when wider resection is appropriate"
+      ],
+      [
+       "Selective amygdalohippocampectomy",
+       "Mesial temporal focus suited to microsurgical resection"
+      ],
+      [
+       "Lesionectomy or tailored resection",
+       "Discrete lesion or network requiring tissue removal and possible pathology"
+      ],
+      [
+       "SEEG-guided radiofrequency thermocoagulation",
+       "Selected focal targets accessible through diagnostic electrodes"
+      ],
+      [
+       "Vagus nerve stimulation or other neuromodulation",
+       "When safe curative-intent treatment is unsuitable; usually aims at seizure reduction"
+      ],
+      [
+       "Dietary therapy",
+       "Selected patients, particularly some children, under specialist supervision"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Open surgery can address a larger epileptogenic region and obtain tissue for pathological assessment. LITT can be appealing when a confined deep target is suitable and avoiding a craniotomy is important. Neither preference should replace assessment of seizure control, cognition, risk and long-term priorities [4,5]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before LITT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed seizure and medication history",
+       "Establish typical events, drug resistance and treatment goals"
+      ],
+      [
+       "Prolonged video-EEG",
+       "Correlate habitual seizures with electrical patterns"
+      ],
+      [
+       "High-resolution epilepsy-protocol MRI",
+       "Identify structural lesions and relationships to surrounding anatomy"
+      ],
+      [
+       "FDG-PET or ictal SPECT",
+       "Support localisation in selected discordant or MRI-negative cases"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Document baseline memory, language, attention and mood"
+      ],
+      [
+       "Functional MRI or selected Wada testing",
+       "Assess language dominance and relevant functional reserve"
+      ],
+      [
+       "Stereoelectroencephalography (SEEG)",
+       "Test deep or complex seizure hypotheses when non-invasive findings are insufficient"
+      ],
+      [
+       "Visual field assessment",
+       "Establish baseline vision when temporal pathways may be at risk"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Review bleeding risk, medication, MRI safety and fitness for surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary epilepsy meeting integrates the evidence. Bring original DICOM imaging and actual EEG recordings when available, rather than relying only on written reports. An MRI-negative scan does not rule out surgery, but an uncertain target may make ablation inappropriate. Never stop prescribed medicines without instructions from your clinical team."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is laser interstitial thermal therapy performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team first confirms the treatment target and discusses the expected extent of ablation, neurological risks and alternatives. Imaging is reviewed to assess a suitable route that avoids critical structures and blood vessels. Anaesthesia and MRI compatibility are checked."
+    },
+    {
+     "t": "p",
+     "x": "During surgery, the neurosurgeon uses stereotactic image guidance to introduce a laser probe through a small skull opening. MRI confirms its position. Thermal energy is then delivered within the target while specialised MRI sequences display estimated temperature changes and the evolving treatment zone. Treatment may be paused or adjusted if safety concerns arise."
+    },
+    {
+     "t": "p",
+     "x": "After imaging assessment, the probe is removed and the small wound is closed. The patient is monitored for seizures, alertness, neurological changes and pain. Post-treatment imaging evaluates the ablated region and possible complications. Tissue is not routinely obtained by laser ablation alone; a separate biopsy may be needed when diagnosis depends on pathology"
+    },
+    {
+     "t": "p",
+     "x": "[3]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of LITT and treatment techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or target",
+      "Clinical distinction"
+     ],
+     "rows": [
+      [
+       "Stereotactic laser amygdalohippocampotomy",
+       "Focused treatment of mesial temporal structures in selected MTLE"
+      ],
+      [
+       "Hamartoma laser disconnection",
+       "Interrupts seizure-related attachment rather than necessarily destroying the entire lesion"
+      ],
+      [
+       "Focal extratemporal ablation",
+       "Treats a carefully defined non-temporal target when safe coverage is feasible"
+      ],
+      [
+       "Staged or multiple-target ablation",
+       "Selected complex cases requiring more than one treatment, with additional risk assessment"
+      ],
+      [
+       "Repeat ablation",
+       "May address residual target after renewed seizure localisation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "MRI-compatible probes, cooling systems and temperature-monitoring software vary by platform. No chronic stimulation hardware is ordinarily left in place."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contemporary platforms combine stereotactic guidance, MRI temperature mapping and software estimates of thermal injury. Some workflows incorporate robotic positioning or advanced imaging."
+    },
+    {
+     "t": "p",
+     "x": "In the United States, FDA 510(k) record K253391 documents a March 2026 substantially equivalent decision for Visualase cooled laser applicators. The associated indications include intracranial soft-tissue ablation involving identified epileptic foci [6]. This is device clearance, not a guarantee of effectiveness for every epilepsy syndrome. It does not establish authorisation, supply or trained-user availability in India."
+    },
+    {
+     "t": "p",
+     "x": "Research continues into target selection, thermal monitoring and predicting cognitive outcomes. The 2026 AES/CNS guideline conditionally favours LITT over medical therapy for drug-resistant MTLE, with very low certainty of evidence and a requirement for appropriately equipped, trained teams [4]. It does not establish superiority over open temporal surgery."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision epilepsy cases",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seizures can persist or return because the treated region was not the entire epileptogenic network, because untreated tissue remains, or because another focus becomes evident. Persistent early seizures also need evaluation for medication issues and postoperative factors."
+    },
+    {
+     "t": "p",
+     "x": "Repeat MRI, seizure recordings and updated cognitive assessment may be required. A second laser treatment is not an automatic response to residual tissue. The benefit of extending ablation must be weighed against nearby visual, memory and other functional pathways. Open temporal resection remains an option for some patients after unsuccessful mesial temporal ablation [7]."
+    },
+    {
+     "t": "p",
+     "x": "Bilateral temporal epilepsy, multifocal cortical dysplasia and large irregular lesions require particular caution. Previous operations may change safe access and increase planning complexity."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "LITT success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Study population and evidence",
+      "Reported outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "2023 retrospective multicentre MTLE cohort; 268 patients [7]",
+       "Engel I: 55.8% at one year, 52.5% at two years and 49.3% at median 47 months; denominators differ across visits"
+      ],
+      [
+       "2025 prospective MTLE registry [8]",
+       "Engel I in 45 of 77 assessed at two years (58.4%); follow-up attrition limits interpretation"
+      ],
+      [
+       "2026 comparative meta-analysis; 389 LITT and 557 open surgery patients [5]",
+       "Complete seizure freedom 53.7% versus 68.1%; overall difference not statistically significant (p=0.07), sensitive to analysis choices"
+      ],
+      [
+       "2024 hypothalamic hamartoma meta-analysis; 17 articles [9]",
+       "Pooled seizure freedom 77.1%; variable studies and follow-up limit comparisons"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Engel I generally denotes freedom from disabling seizures, not necessarily absence of every aura. Complete seizure freedom and meaningful reduction are different endpoints. In the 2026 comparative review, hospital stays averaged 3.4 days for LITT versus 6.8 for open surgery, and reported complications were less frequent with LITT [5]. Observational differences in eligibility, pathology and follow-up prevent direct prediction for an individual."
+    },
+    {
+     "t": "p",
+     "x": "The 2026 guideline's MTLE recommendation relies on low-quality non-randomised evidence [4]. Long-term seizure control, memory and quality of life should all enter the discussion."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of LITT for epilepsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, imaging-based planning, careful temperature monitoring and postoperative observation help manage the risks of laser ablation. Temporary headache, fatigue, nausea and local scalp discomfort may occur. Swelling around the treated area may cause transient neurological symptoms or require prescribed treatment."
+    },
+    {
+     "t": "p",
+     "x": "As with other intracranial operations, bleeding, infection, seizures, anaesthesia-related problems and injury to surrounding brain structures are possible. Heat-related injury can cause visual field loss, weakness, memory impairment, naming difficulties or other neurological changes. Some effects may be permanent. Treatment near the hypothalamus can affect hormonal regulation, fluid balance and appetite [9]. Serious complications, including life-threatening bleeding or swelling, can occur."
+    },
+    {
+     "t": "p",
+     "x": "Less invasive access does not mean risk-free treatment. Cognitive changes can occur after mesial temporal ablation despite preservation of much of the temporal lobe [10]. The treating team should explain your individual risks, alternatives and emergency care plan before consent."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General considerations"
+     ],
+     "rows": [
+      [
+       "First day or two",
+       "Neurological monitoring, pain control, imaging and supervised mobilisation"
+      ],
+      [
+       "First one to two weeks",
+       "Wound review, gradual activity, adequate sleep and seizure diary"
+      ],
+      [
+       "Following weeks",
+       "Individual return to study or work; assess memory, mood and visual symptoms"
+      ],
+      [
+       "Months and longer",
+       "Epilepsy review, medication decisions, functional testing and imaging as indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Continue antiseizure medicines unless the treating neurologist changes them. A seizure-free period does not itself establish that medication can safely be withdrawn. Discuss driving restrictions, bathing, heights, swimming and machinery according to local rules and individual seizure risk."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assessment for prolonged or repeated seizures, new weakness, worsening confusion, severe escalating headache, persistent vomiting, fever with wound changes or sudden visual symptoms. Do not wait for a scheduled overseas appointment. Flight clearance depends on clinical stability, wound healing, postoperative imaging when indicated and seizure management."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for LITT for epilepsy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India offers specialist epilepsy services within tertiary neuroscience programmes, including diagnostic imaging, prolonged video-EEG and multidisciplinary surgical evaluation. The suitability of a particular programme should be established before making travel commitments."
+    },
+    {
+     "t": "p",
+     "x": "A specialist may recommend an alternative if the seizure network is too extensive or the predicted cognitive impact makes laser therapy less appropriate. Apollo Hospitals’ neuroscience service describes LITT for focal lesions [11], but this does not verify epilepsy-specific treatment at any particular campus or current availability of the required platform."
+    },
+    {
+     "t": "p",
+     "x": "Patients should confirm access to compatible MRI facilities, temperature-monitoring equipment, trained laser epilepsy surgeons and appropriate paediatric services where necessary. Ask whether neuropsychology, visual assessment and postoperative rehabilitation can be coordinated. For international families, interpretation, flexible appointments and hospital accreditation may also be relevant; verify the facility's current accreditation independently."
+    },
+    {
+     "t": "p",
+     "x": "An individual estimate may be financially attractive, but equipment and disposable probe costs may narrow the difference compared with conventional surgery. Compare the whole pathway, including diagnostic monitoring, possible additional treatment and follow-up. Urgent neurological or seizure emergencies must be managed locally."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of LITT for epilepsy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A personalised estimate depends on the extent of presurgical evaluation, whether SEEG is needed, the number of ablation targets and the equipment and consumables used. MRI-compatible anaesthesia, operating facilities, postoperative observation and additional care also influence costs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Diagnostic assessment",
+       "MRI, video-EEG, neuropsychology, PET and invasive monitoring if indicated"
+      ],
+      [
+       "Laser surgery",
+       "Surgeon, anaesthesia, theatre, MRI and disposable probe charges"
+      ],
+      [
+       "Hospital stay",
+       "Room, monitoring, medicines and routine postoperative imaging"
+      ],
+      [
+       "Additional treatment",
+       "Extra probes, repeat ablation, intensive care or further surgery if needed"
+      ],
+      [
+       "Non-medical expenses",
+       "Visa, flights, accommodation, attendant and local transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written estimate identifying inclusions, exclusions, applicable taxes, payment requirements and the approach to unexpected costs. A quote for ablation alone may exclude a separate diagnostic admission or revision treatment. Compare clinical suitability before choosing on price."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a multidisciplinary epilepsy programme experienced in evaluating drug-resistant seizures and treating the relevant anatomy. Ask about the team's experience with laser ablation for your particular condition, not simply its overall neurosurgical volume."
+    },
+    {
+     "t": "p",
+     "x": "Confirm whether the facility has an authorised, functioning laser platform, MRI safety protocols, temperature monitoring, neurophysiology services, anaesthesia expertise and emergency neurosurgical support. Ask how visual and cognitive outcomes are measured, how failures are reviewed and what alternatives are available if ablation cannot safely cover the target. For children, assess paediatric epilepsy, anaesthesia and rehabilitation support."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your LITT treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical planning"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share seizure history, medication trials, original MRI and EEG data; obtain specialist opinion and provisional estimate"
+      ],
+      [
+       "Arrival and assessment",
+       "Confirm diagnosis and complete any necessary investigations"
+      ],
+      [
+       "Treatment decision",
+       "Review target, alternatives, expected outcomes, risks and consent; schedule ablation only if suitable"
+      ],
+      [
+       "After surgery",
+       "Obtain wound and seizure guidance, prescriptions and imaging summaries"
+      ],
+      [
+       "Before departure",
+       "Attend follow-up, confirm fitness to fly and arrange local care"
+      ],
+      [
+       "At home",
+       "Continue medication and seizure tracking; coordinate specialist review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Keep travel dates flexible, especially if diagnostic monitoring or further treatment may be necessary. Carry an adequate supply of prescribed medicines, check medication import rules and discuss a rescue plan with your neurologist."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning LITT in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Exploring laser interstitial thermal therapy for epilepsy abroad can feel daunting, and you should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we organise seizure records, medication history, original brain imaging and prior operation reports for specialist opinions on laser target suitability, invasive monitoring needs or open surgery and neuromodulation alternatives. We confirm equipment availability and obtain personalised estimates separating diagnostic admissions from ablation, laser consumables, MRI use and postoperative care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and attendants with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation, admission and discharge. A dedicated contact keeps communication smooth with your treating team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate review appointments, medical summaries, fitness-to-travel discussions and rehabilitation for memory, vision or functional needs, sharing follow-up recommendations with your local clinician. Clinical decisions, seizure management, emergency care and clearance always rest with doctors. Have an MRI or question ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is LITT the same as laser surgery for a brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "The technology may be similar, but epilepsy treatment targets a seizure network. Tumour management has separate diagnostic and oncological objectives."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does LITT require a large craniotomy?"
+    },
+    {
+     "t": "p",
+     "x": "Usually no. A small opening allows probe placement, but it remains brain surgery and requires anaesthesia and careful monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can LITT cure epilepsy permanently?"
+    },
+    {
+     "t": "p",
+     "x": "Some selected patients achieve sustained seizure freedom, but recurrence is possible even years later. Outcomes vary by diagnosis and target."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is LITT better than temporal lobectomy?"
+    },
+    {
+     "t": "p",
+     "x": "Not universally. Open surgery may offer greater seizure control, whereas laser ablation may reduce the recovery burden in selected patients [5]."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will laser surgery protect my memory?"
+    },
+    {
+     "t": "p",
+     "x": "It may spare some surrounding tissue, but memory and language can still decline. Baseline cognitive testing and functional anatomy guide counselling."
+    },
+    {
+     "t": "h3",
+     "x": "6. Do I need SEEG first?"
+    },
+    {
+     "t": "p",
+     "x": "Not always. Concordant non-invasive investigations may suffice; invasive recordings help when seizure localisation remains uncertain."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can children receive LITT?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children may be candidates, particularly with certain deep lesions. Paediatric specialist review is essential."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I need an implant or battery?"
+    },
+    {
+     "t": "p",
+     "x": "The laser probe is normally removed at surgery. Unlike stimulation treatments, routine LITT does not leave an implanted battery."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I stop medicines immediately after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Medication changes require neurologist supervision, taking seizure history and postoperative recovery into account."
+    },
+    {
+     "t": "h3",
+     "x": "10. What happens if seizures return?"
+    },
+    {
+     "t": "p",
+     "x": "Reassessment may lead to medication adjustment, repeat ablation, open surgery or neuromodulation, depending on the newly established findings."
+    },
+    {
+     "t": "h3",
+     "x": "11. Is LITT available everywhere in India?"
+    },
+    {
+     "t": "p",
+     "x": "No assumption should be made. Confirm the specific centre's epilepsy indication, device availability and trained team before travel."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after treating-team clearance. Allow flexibility for postoperative imaging, seizure stability, wound review and complications."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for LITT in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI images, EEG reports, medication trials and seizure history through dheerajbojwani.com. We facilitate a specialist opinion about laser ablation, alternatives and an individualised treatment estimate. Final recommendations depend on clinical examination and multidisciplinary review."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Laser Interstitial Thermal Therapy for Epilepsy in India",
+  "H1": "Laser Interstitial Thermal Therapy (LITT) for Epilepsy in India for International Patients",
+  "URL slug": "/laser-interstitial-thermal-therapy-epilepsy-in-india/",
+  "Primary keyword": "Laser interstitial thermal therapy for epilepsy in India",
+  "Secondary keywords": "LITT epilepsy surgery India; MRI-guided laser ablation; LITT treatment cost in India",
+  "Search intent": "Treatment eligibility, outcomes, alternatives and personalised consultation",
+  "Meta description": "Explore MRI-guided LITT for epilepsy in India: patient selection, seizure outcomes, safety, recovery, personalised costs and treatment planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Use verified provider details."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19889013/"
+  },
+  {
+   "n": 2,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE consensus. 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562030/"
+  },
+  {
+   "n": 3,
+   "text": "Johns Hopkins Medicine. Laser interstitial thermal therapy (LiTT): patient guide.",
+   "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/laser-interstitial-thermal-therapy"
+  },
+  {
+   "n": 4,
+   "text": "AES/CNS epilepsy surgery clinical practice guideline. 2026.",
+   "url": "https://journals.sagepub.com/doi/10.1177/15357597261465347"
+  },
+  {
+   "n": 5,
+   "text": "Maroufi SF et al. LITT versus open resective surgery for nontumoral epilepsy: systematic review and meta-analysis. J Neurosurg, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41576371/"
+  },
+  {
+   "n": 6,
+   "text": "US FDA. Visualase cooled laser applicators, K253391, 2026; indications and clearance letter.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253391.pdf"
+  },
+  {
+   "n": 7,
+   "text": "Long-term outcomes of mesial temporal laser interstitial thermal therapy and subsequent surgery for seizure recurrence. JNNP, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37336643/"
+  },
+  {
+   "n": 8,
+   "text": "Interstitial thermal therapy in mesial temporal lobe epilepsy. JAMA Neurol, 2025.",
+   "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835854"
+  },
+  {
+   "n": 9,
+   "text": "Ahmed S et al. MR-guided LITT in hypothalamic hamartomas: systematic review and meta-analysis. World Neurosurg, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39122113/"
+  },
+  {
+   "n": 10,
+   "text": "Outcomes after laser interstitial thermal ablation for temporal lobe epilepsy: systematic review and meta-analysis. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37779130/"
+  },
+  {
+   "n": 11,
+   "text": "Apollo Hospitals. Neuroscience services and technology overview.",
+   "url": "https://www.apollohospitals.com/departments/neurosciences"
+  }
+ ]
+}

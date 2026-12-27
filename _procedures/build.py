@@ -2,7 +2,7 @@
 
 Usage:  python _procedures/build.py            (all pages)
         python _procedures/build.py <slug> ... (only these)
-Writes  site/spine-surgery/<slug>/index.html
+Writes  site/<category>/<slug>/index.html (category = first part of the PDF's "URL slug")
 Never edit the output by hand: change content, config or this script and rebuild.
 """
 import html, json, re, sys
@@ -17,8 +17,38 @@ DOMAIN = "https://www.dheerajbojwani.com"
 esc = lambda t: html.escape(t, quote=True)
 CITE = re.compile(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]")   # owner: no bracket numbers on the page
 
+# One entry per first folder of the PDF's "URL slug". "options" replaces the spine list in the enquiry form.
+CATEGORIES = {
+    "spine-surgery": {"name": "Spine Surgery in India", "link": "/spine-surgery-India-low-cost-benefits.html"},
+    "neurosurgery": {
+        "name": "Neurosurgery in India", "link": "/neurosurgery-India-low-cost-benefits.html",
+        "options": ["Brain Tumour Surgery", "Brain Aneurysm Surgery", "Epilepsy Surgery", "Deep Brain Stimulation",
+                    "Spine Surgery", "Other Brain or Nerve Problem"],
+        "cond_icons": ["hi-neurology", "hi-nerve", "hi-neuro-surgery"],
+        "section_icons": {"hx-s3": "hi-neurology", "hx-s9": "hi-neuro-surgery"},
+        "types_label": "Types and techniques"},
+}
+
+
+def category(doc):
+    parts = doc["seo"]["URL slug"].replace(" ", "").strip("/").split("/")
+    name = parts[0] if len(parts) > 1 else "neurosurgery" if "NEURO" in doc["series"].upper() else "spine-surgery"
+    if name not in CATEGORIES:
+        raise SystemExit(f"new category '{name}': add it to CATEGORIES in build.py")
+    return name
+
+
 SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the",
          "to", "versus", "vs", "with"}
+
+
+def soft_breaks(page):
+    """Very long medical words may break (with a hyphen) after a word part, only when they do not fit."""
+    parts = r"(encephalo|duro|arterio|myo|syn|electro|stereo|ventriculo|cisterno|thrombo|radio|neuro|oligo|lipo|meningo|amygdalo)(?=[a-z]{4})"
+    def text(m):
+        return re.sub(r"[A-Za-z]{19,}", lambda w: re.sub(parts, "\\1&shy;", w[0], flags=re.I), m[0])
+    start, end = page.index("<main"), page.index("</main>")
+    return page[:start] + re.sub(r">[^<]+<", text, page[start:end]) + page[end:]
 
 
 def title_case(text):
@@ -52,6 +82,20 @@ def two_tone(text, short):
 # ---------------------------------------------------------------- content helpers
 def paras(blocks):
     return [b["x"] for b in blocks if b["t"] == "p"]
+
+
+def drop_staff_note(text):
+    """The PDFs end with a note for staff ("clinical review is recommended before website publication"). Not for patients."""
+    keep = []
+    for s in re.split(r"(?<=[.!?]) +", text):
+        if re.search(r"\bbefore (?:website )?publication\b", s, re.I):
+            new = re.sub(r"\bbefore (?:website )?publication and ", "before ", s)
+            new = re.sub(r" and (?:qualified )?clinical review before (?:website )?publication are\b", " is", new)
+            new = re.sub(r"(?:;| and (?:should receive|requires)\b)[^;]*\bbefore (?:website )?publication\.?$", ".", new)
+            s = "" if re.search(r"\bbefore (?:website )?publication\b", new, re.I) else new
+        if s:
+            keep.append(s)
+    return " ".join(keep)
 
 
 def table(blocks):
@@ -116,11 +160,16 @@ class Page:
     def __init__(self, slug):
         self.slug = slug
         self.doc = json.loads((HERE / "content" / f"{slug}.json").read_text(encoding="utf-8"))
+        for sec in self.doc["sections"]:                         # a line that is only a reference number, like "[2]"
+            sec["blocks"] = [b for b in sec["blocks"] if b["t"] != "p" or CITE.sub("", b["x"]).strip(" .")]
         cfg_path = HERE / "pages" / f"{slug}.json"
         if not cfg_path.exists():
             raise SystemExit(f"missing config {cfg_path} (run tools/new_page.py)")
         self.cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
         self.short = self.cfg["short_name"]
+        self.ask = self.short if re.search(r"surgery|therapy|resection|reoperation|\bLITT\b", self.short, re.I) else f"{self.short} surgery"
+        self.cat_id = category(self.doc)
+        self.cat = CATEGORIES[self.cat_id]
         self.icons = json.loads((TPL / "icons.json").read_text(encoding="utf-8"))
         self.missing = []
 
@@ -172,10 +221,14 @@ class Page:
         heading = self.cfg.get("headings", {}).get("1") or two_tone(sec["title"], self.short)
         form = (TPL / "enquiry.html").read_text(encoding="utf-8").replace(
             "ACDF (Cervical Discectomy &amp; Fusion)", esc(self.short))
+        if "options" in self.cat:
+            form = re.sub(r"(<option>" + re.escape(esc(self.short)) + r"</option>)(?:<option>[^<]*</option>)+",
+                          lambda m: m[1] + "".join(f"<option>{esc(o)}</option>" for o in self.cat["options"]), form)
         return (f'<section class="sf-sec" id="overview"><div class="sf-w sf-ov"><div><div class="sf-h">'
                 f'<p class="sf-eye">Overview</p><h2>{heading}</h2></div>{p(text[0], "sf-p")}'
                 + self.figure("surgical", 1560, 650, "ac-box ac-figIn")
-                + "".join(p(t, "sf-p") for t in text[1:])
+                + "".join(f'<h3 class="sf-ovH">{esc(b["x"])}</h3>' if b["t"] == "h3" else p(b["x"], "sf-p")
+                          for b in sec["blocks"] if b["t"] in ("p", "h3") and b["x"] != text[0])
                 + f"</div>{form}</div></section>\n")
 
     def facts(self, sec):
@@ -187,10 +240,12 @@ class Page:
             f'<td>{esc(r[1])}</td><td class="ac-ftC"><span class="ac-pill ac-c{i % 2 + 1}">{esc(pills[i])}</span></td></tr>'
             for i, r in enumerate(t["rows"]))
         lead = "".join(p(x, "sf-lead") for x in paras(sec["blocks"]))
+        n = len(t["rows"])                                    # phone header says "12 Total" unless told otherwise
+        total = "" if n == 12 else f' data-total="{n}"'
         heading = self.cfg.get("headings", {}).get("2") or two_tone(sec["title"], self.short)
         return (f'<section class="sf-sec sf-tint" id="facts"><div class="sf-w"><div class="sf-h">'
                 f'<p class="sf-eye">At a glance</p><h2>{heading}</h2>{lead}</div><div class="ac-ftW">'
-                f'<table class="ac-ft"><caption class="sr">{esc(sec["title"])}</caption><thead><tr>'
+                f'<table class="ac-ft"><caption class="sr">{esc(sec["title"])}</caption><thead><tr{total}>'
                 f'<th scope="col">{esc(t["head"][0])}</th><th scope="col">{esc(t["head"][1])}</th>'
                 f'<th scope="col" class="ac-ftC"><span class="sr">In short</span></th></tr></thead>'
                 f'<tbody>{rows}</tbody></table></div></div></section>\n')
@@ -204,9 +259,11 @@ class Page:
             f'<span class="ml">Read less</span></span></summary>{"".join(p(x) for x in paras(bs))}</details>'
             for i, (h, bs) in enumerate(groups))
         text = paras(lead)
+        tables = [b for b in sec["blocks"] if b["t"] == "table"]         # a table needs the full width, below both columns
+        wide = f'<div style="margin-top:34px">{prose(tables)}</div>' if tables else ""
         return self.section("s3", "alt", "Anatomy", sec,
                             f'<div class="ds-two"><div>{self.figure("before", 736, 494)}</div><div class="ds-stack">'
-                            + "".join(p(x, "ds-lede") for x in text) + acc + "</div></div>")
+                            + "".join(p(x, "ds-lede") for x in text) + acc + "</div></div>" + wide)
 
     def conditions(self, sec):
         t = table(sec["blocks"])
@@ -216,6 +273,8 @@ class Page:
         cards = ""
         for i, r in enumerate(t["rows"]):
             ic = next((s for w, s in words if re.search(w, r[0], re.I)), f"hc{i % 9 + 1}")
+            if "cond_icons" in self.cat:
+                ic = self.cat["cond_icons"][i % len(self.cat["cond_icons"])]
             cards += (f'<div class="ds-cond"><svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">'
                       f'<use href="#{ic}"/></svg><div><b>{esc(r[0])}</b><span>{esc(r[1])}</span></div></div>')
         notes = "".join(p(x, "ds-note") for x in paras(sec["blocks"]))
@@ -231,16 +290,33 @@ class Page:
 
     def procedure(self, sec):
         lead, groups = split(sec["blocks"])
+        after = []
+        lead = [b for b in lead if b["t"] != "p" or CITE.sub("", b["x"]).strip(" .")]
+        if not groups and len(lead) > 1 and all(b["t"] == "p" for b in lead):     # steps written as plain lines
+            named = [re.match(r"([A-Z][^:.;]{3,60}): *(\S.*)", x, re.S) for x in paras(lead)]
+            if not any(named):                                                   # "Planning. The team ..." in every line
+                dots = [re.match(r"([A-Z][^:.;]{3,45})\. +([A-Z].*)", x, re.S) for x in paras(lead)]
+                named = dots if all(dots) else named
+            last = max((i for i, m in enumerate(named) if m), default=len(lead))
+            for i, (m, b) in enumerate(zip(named, lead)):
+                if m:
+                    groups.append((m[1], [{"t": "p", "x": m[2][0].upper() + m[2][1:]}]))
+                elif i > last:                                                   # a closing line below the steps
+                    after.append(b)
+                else:
+                    groups.append(("", [b]))
+            lead = []
         shots = ""
         for i, s in enumerate(self.cfg["step_shots"], 1):
             fig = self.figure(f"step-{i}", 346, 310, "x", caption="")
             img = fig[fig.index("<img"): fig.index("</figure>")]
-            shots += (f'<li data-n="{s["first_step"]}">{img}<span><em>{esc(s["label"])}</em>'
+            n, label = (s["first_step"], s["label"]) if self.cat_id == "spine-surgery" else (i, f"Picture {i}")
+            shots += (f'<li data-n="{n}">{img}<span><em>{esc(label)}</em>'
                       f'{esc(s["caption"])}</span></li>')
-        steps = "".join(f'<li><b>{esc(re.sub(r"^Step +[0-9]+ *[–—-] *", "", h))}</b>'
+        steps = "".join("<li>" + (f'<b>{esc(re.sub(r"^(?:Step|Stage|Phase) +[0-9]+ *[–—-] *", "", h))}</b>' if h else "") +
                         f'{"".join(p(x) for x in paras(bs))}</li>' for h, bs in groups)
         return self.section("s8", "plain", "Procedure", sec,
-                            f'{prose(lead)}<ul class="ds-shots">{shots}</ul><ol class="ds-steps">{steps}</ol>')
+                            f'{prose(lead)}<ul class="ds-shots">{shots}</ul><ol class="ds-steps">{steps}</ol>{prose(after)}')
 
     def types(self, sec):
         lead, groups = split(sec["blocks"])
@@ -259,20 +335,27 @@ class Page:
             cards, extra = [], groups
         arts = "".join(f'<article class="ds-type"><h3>{esc(title_case(h))}</h3>{"".join(p(x) for x in paras(bs))}</article>'
                        for h, bs in cards)
-        body = prose([b for b in lead if b["t"] != "table"])
+        if t in lead:                                        # text before the table stays above, text after it below
+            at = lead.index(t)
+            body = prose(lead[:at])
+            note = "".join(p(x, "ds-note") for x in paras(lead[at + 1:]))
+        else:
+            body = prose(lead)
         if arts:
             body += f'<div class="ds-types">{arts}</div>'
         body += (f'<div class="ds-two ds-two--fig"><div>{fig}'
                  + "".join(f'<h3 class="ds-sub">{esc(title_case(h))}</h3>{"".join(p(x) for x in paras(bs))}' for h, bs in extra)
                  + f"</div><div>{side}</div></div>{note}")
-        return self.section("s9", "alt", "Types and implants", sec, body)
+        return self.section("s9", "alt", self.cat.get("types_label", "Types and implants"), sec, body)
 
     def complex_(self, sec):
         lead, groups = split(sec["blocks"])
+        if len(groups) == 1:                                 # one card alone looks empty: plain text with a sub-heading
+            return self.section("s11", "alt", "Complex cases", sec, prose(sec["blocks"]))
         cards = "".join(f'<div class="ds-card"><i class="ds-i t{i % 3 + 1} ">{self.icon("s11", i)}</i>'
                         f'<h3>{esc(title_case(h))}</h3>{"".join(p(x) for x in paras(bs))}</div>'
                         for i, (h, bs) in enumerate(groups))
-        return self.section("s11", "alt", "Complex cases", sec, f'{prose(lead)}<div class="ds-duo">{cards}</div>')
+        return self.section("s11", "alt", "Complex cases", sec, prose(lead) + (f'<div class="ds-duo">{cards}</div>' if groups else ""))
 
     def recovery(self, sec):
         lead, groups = split(sec["blocks"])
@@ -280,7 +363,13 @@ class Page:
         line = "".join(f'<li><i class="ds-i t{i % 3 + 1} ">{self.icon("s14", i)}</i><b>{esc(r[0])}</b>'
                        f'<span>{esc(r[1])}</span></li>' for i, r in enumerate(t["rows"]))
         after = "".join(p(x) for x in paras(lead))
-        warn = "".join(alert(h, bs) if is_warning(h) else prose([{"t": "h3", "x": h}] + bs) for h, bs in groups)
+        for h, bs in groups:                                 # other sub-headings join the text column
+            if not is_warning(h):
+                after += f'<h3 class="ds-sub">{esc(h)}</h3>' + "".join(p(x) for x in paras(bs))
+        warn = "".join(alert(h, bs) for h, bs in groups if is_warning(h))
+        if not warn:                                         # nothing for the second column: use the full width
+            return self.section("s14", "plain", "Recovery", sec,
+                                f'<ol class="ds-time">{line}</ol><div class="ds-prose" style="margin-top:44px">{after}</div>')
         return self.section("s14", "plain", "Recovery", sec,
                             f'<ol class="ds-time">{line}</ol><div class="ds-duo ds-duo--after"><div class="ds-prose">{after}</div>{warn}</div>')
 
@@ -293,6 +382,8 @@ class Page:
 
     def cost(self, sec):
         t = table(sec["blocks"])
+        if not t:                                             # a few PDFs describe the cost in sentences only
+            return self.section("s16", "plain", "Cost", sec, prose(sec["blocks"]))
         at = sec["blocks"].index(t)
         tick = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
                 'aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>')
@@ -317,7 +408,7 @@ class Page:
         items = "".join(f'<li><span class="ds-jn">{i + 1}</span><div class="ds-card"><i class="ds-i t{i % 3 + 1} ">'
                         f'{self.icon("s18", i)}</i><h3>{esc(title_case(h))}</h3>{"".join(p(x) for x in paras(bs))}</div></li>'
                         for i, (h, bs) in enumerate(groups))
-        return self.section("s18", "plain", "Your journey", sec, f'{prose(lead)}<ol class="ds-journey">{items}</ol>')
+        return self.section("s18", "plain", "Your journey", sec, prose(lead) + (f'<ol class="ds-journey">{items}</ol>' if groups else ""))
 
     def advantages(self, sec):
         # "advantages" in pages/<slug>.json = wording the owner approved in place of the PDF text
@@ -334,12 +425,13 @@ class Page:
                 f'</header><div class="ds-faq">{qs}</div></div></section>\n')
 
     def cta(self, sec):
-        text = paras(sec["blocks"])
+        text = [b["x"] for b in sec["blocks"] if b.get("x")]     # a bold line in the PDF is text here, not a heading
         heading = self.cfg.get("headings", {}).get(str(sec["n"])) or two_tone(sec["title"], self.short)
-        note = p(text[-1], "ds-ctaNote") if len(text) > 1 else ""
+        body, last = [drop_staff_note(x) for x in (text[:-1] or text)], drop_staff_note(text[-1]) if len(text) > 1 else ""
+        note = p(last, "ds-ctaNote") if last else ""
         return (f'<section id="s21" class="ds-cta"><div class="mk-w ds-ctaGrid">'
                 f'<p class="ds-kick" style="justify-content:center;color:#fff;margin:0 0 12px">Expert Opinion</p>'
-                f'<h2>{heading}</h2>{"".join(p(x) for x in (text[:-1] or text))}<p class="ds-ctaBtns">'
+                f'<h2>{heading}</h2>{"".join(p(x) for x in body if x)}<p class="ds-ctaBtns">'
                 f'<a class="n-btn gold" href="#enquiry">Request an Opinion<i class="ar">&rarr;</i></a>'
                 f'<a class="ds-ctaWa" href="{self.wa_link()}" target="_blank" rel="noopener">WhatsApp Us</a></p>'
                 f'{note}</div></section>\n')
@@ -352,7 +444,7 @@ class Page:
         return out.replace('href="#hx-s22"', 'href="#hx-s21"')     # the approved references icon
 
     def wa_link(self):
-        msg = f"Hello,\n\nI want a medical opinion for {self.short} surgery in India.\n\nThank you"
+        msg = f"Hello,\n\nI want a medical opinion for {self.ask} in India.\n\nThank you"
         return "https://api.whatsapp.com/send?phone=919860755000&amp;text=" + quote(msg)
 
     # ------------------------------------------------------------ page
@@ -363,7 +455,7 @@ class Page:
         (r"planning.*journey", "journey"), (r"choosing", "choosing"), (r"^cost", "cost"),
         (r"why choose", "why"), (r"recovery", "recovery"), (r"performed", "procedure"),
         (r"complex|revision", "complex_"), (r"^understanding", "anatomy"),
-        (r"conditions treated", "conditions"), (r"candidate", "candidate"),
+        (r"conditions (treated|considered)|clinical situations", "conditions"), (r"candidate", "candidate"),
         (r"^types", "types"),
         (r"alternative|non-surgical", ("s6", "plain", "Alternatives")),
         (r"diagnos|investigation", ("s7", "alt", "Diagnosis")),
@@ -372,20 +464,39 @@ class Page:
         (r"risk|safety", ("s13", "alt", "Safety")),
     ]
 
+    # every document has these 22 sections in this order, so the number decides; titles are only used for other documents
+    ORDER = ["overview", "facts", "anatomy", "conditions", "candidate", "alternative", "diagnos", "procedure", "types",
+             "technolog", "complex_", "outcome", "risk", "recovery", "why", "cost", "choosing", "journey", "advantages",
+             "faq", "cta", "refs"]
+
+    @classmethod
+    def kind(cls, doc, sec):
+        """The layout for one section, or None."""
+        if len(doc["sections"]) == len(cls.ORDER):
+            name = cls.ORDER[sec["n"] - 1]
+            return name if hasattr(cls, name) else next(how for p, how in cls.KINDS if name in p)
+        return next((how for p, how in cls.KINDS if re.search(p, sec["title"], re.I)), None)
+
     def render(self, sec):
-        for pattern, how in self.KINDS:
-            if re.search(pattern, sec["title"], re.I):
-                if isinstance(how, str):
-                    return getattr(self, how)(sec)
-                sid, tone, label = how
-                return self.section(sid, tone, label, sec, prose(sec["blocks"]))
+        out = self._render(sec)
+        for old, new in self.cat.get("section_icons", {}).items():
+            out = out.replace(f'href="#{old}"', f'href="#{new}"')
+        return out
+
+    def _render(self, sec):
+        how = self.kind(self.doc, sec)
+        if isinstance(how, str):
+            return getattr(self, how)(sec)
+        if how:
+            sid, tone, label = how
+            return self.section(sid, tone, label, sec, prose(sec["blocks"]))
         print(f"  note: {self.slug}: section {sec['n']} '{sec['title']}' used the plain layout")
         return self.section("s13", "plain", "Guide", sec, prose(sec["blocks"]))
 
     def head(self):
         seo = self.doc["seo"]
         title, desc = seo["Meta title"], seo["Meta description"]
-        url = f"{DOMAIN}/spine-surgery/{self.slug}/"
+        url = f"{DOMAIN}/{self.cat_id}/{self.slug}/"
         keys = ", ".join([seo.get("Primary keyword", "")] + re.split(r"[;,] *", seo.get("Secondary keywords", "")))
         robots = "index,follow" if self.cfg.get("publish") else "noindex,nofollow"
         schema = {"@context": "https://schema.org", "@graph": [
@@ -393,8 +504,8 @@ class Page:
              "about": {"@type": "MedicalProcedure", "name": self.short}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
-                {"@type": "ListItem", "position": 2, "name": "Spine Surgery in India",
-                 "item": DOMAIN + "/spine-surgery-India-low-cost-benefits.html"},
+                {"@type": "ListItem", "position": 2, "name": self.cat["name"],
+                 "item": DOMAIN + self.cat["link"]},
                 {"@type": "ListItem", "position": 3, "name": self.short, "item": url}]}]}
         meta = lambda kind, name, val: f'<meta {kind}="{name}" content="{esc(val)}">'
         return "\n".join([
@@ -411,12 +522,12 @@ class Page:
         bottom = (TPL / "bottom.html").read_text(encoding="utf-8")
         bottom = bottom.replace("Free Opinion", "Expert Opinion")
         for old in ("ACDF%20surgery", "Cervical%20Spine%20Surgery"):
-            bottom = bottom.replace(old, quote(f"{self.short} surgery"))
+            bottom = bottom.replace(old, quote(self.ask))
         sections = self.doc["sections"]
         first = [s for s in sections if re.search(r"^overview|facts", s["title"], re.I)]
         rest = [s for s in sections if s not in first]
         crumb = (f'<div class="n-crumb" role="navigation" aria-label="Breadcrumb"><ol class="n-wrap"><li><a href="/">Home</a></li>'
-                 f'<li><a href="/spine-surgery-India-low-cost-benefits.html">Spine Surgery in India</a></li>'
+                 f'<li><a href="{self.cat["link"]}">{self.cat["name"]}</a></li>'
                  f'<li aria-current="page">{esc(self.short)}</li></ol></div>')
         body, in_body = [], False
         for s in rest:
@@ -426,7 +537,7 @@ class Page:
             body.append(self.render(s))
         main = (f'<main>\n{crumb}\n<div class="mk">\n{self.hero()}{"".join(self.render(s) for s in first)}'
                 f'<div class="mk-body ds-root"><div class="ds-wrap">{"".join(body)}</div></div></div>\n</main>')
-        main = CITE.sub("", main)
+        main = re.sub(r"<p>\s*\.?\s*</p>", "", CITE.sub("", main))    # a line that held only a bracket number
         top = top.replace('href="assets/procedure/procedure.css" rel="stylesheet">',
                           'href="assets/procedure/procedure.css" rel="stylesheet">\n'
                           '<link href="assets/procedure/pages.css" rel="stylesheet">\n'
@@ -441,9 +552,9 @@ class Page:
         # pages live two folders deep, so relative links need ../../
         page = re.sub(r'\b(href|src|action)="(?!https?:|//|/|#|mailto:|tel:|data:|javascript:|\.\./)([^"]+)"',
                       rf'\1="{PREFIX}\2"', page)
-        out = SITE / "spine-surgery" / self.slug / "index.html"
+        out = SITE / self.cat_id / self.slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(page, encoding="utf-8")
+        out.write_text(soft_breaks(page), encoding="utf-8")
         print(f"built {out.relative_to(SITE.parent)}  ({len(page) // 1024} KB, {len(self.missing)} images missing)")
 
 

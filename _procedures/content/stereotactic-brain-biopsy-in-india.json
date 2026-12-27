@@ -1,0 +1,847 @@
+{
+ "source": "Neuro_015_Stereotactic_Brain_Biopsy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 015",
+ "title": "Stereotactic Brain Biopsy in India for International Patients",
+ "subtitle": "A clinical diagnostic guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic brain biopsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When MRI reveals a brain lesion in someone with seizures, weakness, headaches or cognitive changes, the cause may remain uncertain. A suspected tumour may instead represent infection, inflammation or earlier radiotherapy effects."
+    },
+    {
+     "t": "p",
+     "x": "Stereotactic brain biopsy is an image-guided neurosurgical procedure that obtains small tissue samples from a precisely localised brain lesion. Neuropathology and relevant molecular tests establish a diagnosis to guide treatment. Unlike tumour removal surgery, its purpose is primarily diagnostic, not to reduce tumour volume or relieve pressure [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate pre-travel assessment of biopsy suitability and its role in subsequent care."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Stereotactic brain biopsy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Obtain representative tissue for an accurate diagnosis"
+      ],
+      [
+       "Typical indication",
+       "Uncertain intracranial lesion or suspected tumour unsuitable for safe resection"
+      ],
+      [
+       "Approach",
+       "Image-guided needle sampling through a small skull opening"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or local anaesthesia with appropriate sedation in selected cases"
+      ],
+      [
+       "Procedure duration",
+       "Often around one to two hours; preparation and imaging may extend total time"
+      ],
+      [
+       "Hospitalisation",
+       "Frequently overnight observation; longer when clinically indicated"
+      ],
+      [
+       "Initial recovery",
+       "Several days to a few weeks, depending on baseline function"
+      ],
+      [
+       "Pathology turnaround",
+       "Preliminary findings may be available earlier; integrated molecular results can take weeks"
+      ],
+      [
+       "Planning stay in India",
+       "Individualised around recovery, pathology and oncology consultation"
+      ],
+      [
+       "Treating team",
+       "Stereotactic neurosurgeon, neuroanaesthetist and neuropathologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning estimates, not fixed timelines. Further treatment may require a longer stay [3,4]."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and the need for tissue diagnosis",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Deep structures such as the thalamus, basal ganglia and brainstem lie near vital pathways and blood vessels. Needle biopsy can obtain diagnostic tissue without the larger exposure of open removal."
+    },
+    {
+     "t": "p",
+     "x": "MRI features may overlap between diseases. Even within a glioma, some regions may contain more aggressive cells. Sampling aims to obtain representative viable tissue, avoiding reliance on necrotic material."
+    },
+    {
+     "t": "p",
+     "x": "Modern neuropathology integrates cellular appearance with genetic and molecular findings. For example, IDH mutation and 1p/19q codeletion help distinguish adult diffuse glioma types, while MGMT promoter methylation may inform treatment discussions in glioblastoma. The tests selected depend on the suspected disease [1,4]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions investigated with stereotactic brain biopsy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition or clinical situation",
+      "Diagnostic objective"
+     ],
+     "rows": [
+      [
+       "Diffuse or deep-seated glioma",
+       "Establish tumour type, grade and relevant molecular profile"
+      ],
+      [
+       "Suspected primary CNS lymphoma",
+       "Confirm lymphoma and guide haematological treatment"
+      ],
+      [
+       "Brainstem or thalamic lesion",
+       "Identify pathology when open removal is unsuitable"
+      ],
+      [
+       "Multiple or infiltrative brain lesions",
+       "Distinguish tumour, infection and inflammatory disease"
+      ],
+      [
+       "Suspected brain metastasis",
+       "Clarify origin when imaging and systemic investigations are inconclusive"
+      ],
+      [
+       "Possible tumour recurrence",
+       "Differentiate viable tumour from treatment-related injury"
+      ],
+      [
+       "Selected inflammatory or demyelinating lesion",
+       "Resolve uncertainty after less invasive investigations"
+      ],
+      [
+       "Selected intracranial infection",
+       "Identify organisms or tissue changes when other tests are insufficient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Biopsy is justified by accessibility and its expected effect on management."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for stereotactic brain biopsy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Biopsy may be appropriate when a tissue diagnosis would materially alter treatment but a larger operation is unlikely to offer sufficient benefit or presents disproportionate neurological risk. Examples include deep, multifocal or infiltrating lesions."
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon assesses functional status, coagulation, lesion visibility, vascular anatomy and anaesthetic risk. Uncorrected bleeding disorders, unsafe access or unstable medical conditions may necessitate postponement or a different diagnostic pathway. A suspected vascular malformation requires vascular assessment before tissue sampling. Severe intracranial pressure may require stabilisation or decompression instead of biopsy alone."
+    },
+    {
+     "t": "p",
+     "x": "In suspected primary CNS lymphoma, corticosteroids can obscure the tissue diagnosis. The treating team should decide whether they can safely be withheld before sampling; do not stop prescribed medication independently [5]. A prolonged seizure, rapidly worsening weakness, reduced consciousness or severe headache with repeated vomiting warrants urgent local assessment rather than overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical investigations and alternatives to stereotactic biopsy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Serial MRI surveillance",
+       "Selected indolent or uncertain lesions with low immediate risk"
+      ],
+      [
+       "Advanced MRI or amino-acid PET",
+       "Refine differential diagnosis or help choose a representative sampling region"
+      ],
+      [
+       "Blood and systemic investigations",
+       "Identify infection, autoimmune disease or an extracranial cancer"
+      ],
+      [
+       "Biopsy of an extracranial lesion",
+       "When a safer accessible site can establish the relevant diagnosis"
+      ],
+      [
+       "CSF examination",
+       "Selected suspected inflammatory, infectious or malignant disorders, only when safe"
+      ],
+      [
+       "Open brain biopsy",
+       "When larger samples or direct visual access are necessary"
+      ],
+      [
+       "Microsurgical tumour resection",
+       "When safe removal provides therapeutic as well as diagnostic benefit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A lumbar puncture may be hazardous in the presence of significant mass effect or obstructed cerebrospinal fluid circulation. Imaging and liquid biopsy approaches do not routinely replace tissue diagnosis in suspected glioma. Biopsy may be inappropriate if results would not alter supportive care [1,2,5]."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before biopsy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Documents baseline strength, speech, vision, coordination and cognition"
+      ],
+      [
+       "Contrast-enhanced MRI",
+       "Defines lesion boundaries, viable areas and relationship to critical structures"
+      ],
+      [
+       "Diffusion and perfusion MRI",
+       "Provides additional information about lesion composition and vascularity"
+      ],
+      [
+       "CT and vascular imaging when indicated",
+       "Identifies calcification, haemorrhage or suspected vascular abnormalities"
+      ],
+      [
+       "Functional imaging or tractography",
+       "May assist planning around vulnerable pathways in selected cases"
+      ],
+      [
+       "Blood count and coagulation testing",
+       "Assesses bleeding risk and correctable abnormalities"
+      ],
+      [
+       "Medication and anaesthetic review",
+       "Identifies anticoagulants, antiplatelets, steroids and other relevant medicines"
+      ],
+      [
+       "Systemic cancer or infection work-up",
+       "May identify a safer diagnostic site or alternative cause"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Original imaging is essential; outdated scans may need repeating. Coordinate tissue handling beforehand, especially when lymphoma or infection is suspected, as some tests require fresh material."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic brain biopsy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Specialist planning and consent"
+    },
+    {
+     "t": "p",
+     "x": "The team discusses the diagnostic goal, alternatives, risks and anaesthesia before consent."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Image-guided localisation"
+    },
+    {
+     "t": "p",
+     "x": "A stereotactic frame or frameless navigation system relates the brain scan to the patient's anatomy. The surgeon confirms that the planned access avoids vulnerable structures as far as possible."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Tissue sampling"
+    },
+    {
+     "t": "p",
+     "x": "Through a small opening in the skull, the neurosurgeon uses a dedicated biopsy instrument to obtain representative tissue. Multiple samples may be obtained when safe."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Initial tissue assessment"
+    },
+    {
+     "t": "p",
+     "x": "Where available, rapid pathology assessment can help determine whether diagnostic material has been obtained. Further sampling is balanced against risk."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Closure and monitoring"
+    },
+    {
+     "t": "p",
+     "x": "After closure, the team monitors neurological function and anaesthetic recovery; imaging follows symptoms and local protocol. Laboratory evaluation establishes the diagnosis [3,4]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of stereotactic biopsy and diagnostic techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Frame-based stereotactic biopsy",
+       "Rigid reference frame; established approach for accurately localised targets"
+      ],
+      [
+       "Frameless navigated biopsy",
+       "Uses image registration and tracked instruments; avoids a traditional stereotactic frame"
+      ],
+      [
+       "Robot-assisted stereotactic biopsy",
+       "Robot supports instrument alignment; surgeon retains planning and operative responsibility"
+      ],
+      [
+       "MRI-or CT-guided stereotaxy",
+       "Imaging modality chosen for target visibility, equipment and workflow"
+      ],
+      [
+       "Endoscopic biopsy",
+       "Selected ventricular lesions; may also address associated CSF obstruction"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Depth, anatomy and team experience influence the choice; neither frameless nor robotic biopsy is universally superior [6,7]."
+    },
+    {
+     "t": "h3",
+     "x": "What happens to the tissue?"
+    },
+    {
+     "t": "p",
+     "x": "Routine microscopy and immunohistochemistry establish cellular characteristics. Targeted genetic assays, sequencing or DNA methylation profiling may refine the diagnosis. If lymphoma is suspected, immunophenotyping or flow cytometry may be useful. Microbiology may require separate sterile material. Ask about required tests and storage of remaining tissue."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "MRI, navigation and metabolic imaging can aid target selection. Accuracy requires correct registration and surgical judgement."
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-assisted sampling uses optical signals as an additional indication that tissue may contain tumour. An April 2026 retrospective study of 516 procedures reported more conclusive diagnoses with fluorophore assistance than without it, but its non-randomised design and diagnostic definitions limit generalisation [8]. A fluorescent sample is not itself a final diagnosis. In the United States, the FDA indication for Gleolan (5-ALA) concerns visualising malignant tissue during surgery for suspected grade III or IV glioma; this is not blanket authorisation for every biopsy use [9]. Verify indication-specific authorisation and availability in India."
+    },
+    {
+     "t": "p",
+     "x": "Sequencing and methylation profiling can clarify unusual lesions, depending on specimen quality and laboratory validation. Experimental liquid biopsy methods remain complementary rather than a routine replacement for tissue sampling."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, deep-seated and repeat brain biopsy",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Small or brainstem lesions"
+    },
+    {
+     "t": "p",
+     "x": "Small lesions may yield limited tissue; brainstem lesions lie near pathways controlling breathing, swallowing and movement. Assess individual benefit and risk [10]."
+    },
+    {
+     "t": "h3",
+     "x": "Biopsy following radiotherapy"
+    },
+    {
+     "t": "p",
+     "x": "New enhancement may be recurrent tumour, radiation necrosis or a mixture of both. Reviewing previous treatment plans and serial scans is essential. A negative sample does not always exclude active tumour elsewhere within the lesion."
+    },
+    {
+     "t": "h3",
+     "x": "Non-diagnostic or discordant results"
+    },
+    {
+     "t": "p",
+     "x": "Uncertain pathology may prompt additional tests, external review, interval imaging or repeat biopsy. Prior bleeding or neurological impairment may change the risk-benefit balance."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Diagnostic success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For biopsy, success usually means obtaining a clinically useful diagnosis. It does not mean that the lesion has been cured. A complete integrated diagnosis is also more demanding than merely identifying abnormal tissue."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International research",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Katzendobler et al., 2022 [4]",
+       "Among 1,214 biopsies for suspected new or recurrent glioma, 96.3% produced an integrated diagnosis; symptomatic grade 3 or higher complications occurred in 1.2%. Retrospective specialist-centre series."
+      ],
+      [
+       "Kesserwan et al., 2021 [6]",
+       "20 studies, 3,256 biopsies: no significant diagnostic yield difference between frame-based and frameless methods; evidence quality was very low."
+      ],
+      [
+       "Mallereau et al., January 2026 [7]",
+       "Matched adult cohorts, 690 procedures: diagnostic yield 97.4% with either robotic or frame-based biopsy. Temporary symptomatic complications were 6.5% versus 2.8%, respectively; retrospective comparison."
+      ],
+      [
+       "Du et al., September 2026 [10]",
+       "Brainstem lesions: pooled diagnostic yield 93.5% across 1,956 procedures; overall complications estimated at 10.5% in a separate denominator of 1,797. Heterogeneous cohorts and definitions."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These diagnostic and procedural outcomes do not measure cancer survival. Varying follow-up and complication definitions prevent individual predictions. The objective is actionable information while preserving neurological function."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of stereotactic brain biopsy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised imaging review, bleeding-risk assessment, careful localisation and postoperative observation help manage the risks of brain biopsy. Temporary wound discomfort, headache, fatigue or nausea may occur during early recovery. Existing neurological symptoms may persist because the procedure does not normally remove the underlying lesion."
+    },
+    {
+     "t": "p",
+     "x": "Important risks include intracranial bleeding, swelling, seizure, infection, anaesthesia-related complications and injury to nearby neurological structures. New weakness, speech disturbance or other functional impairment may be temporary or permanent. Serious bleeding may require emergency surgery, and death is a possible outcome. Deep or highly vascular lesions can present additional challenges."
+    },
+    {
+     "t": "p",
+     "x": "A biopsy may also fail to obtain sufficient representative tissue, resulting in an uncertain diagnosis or the need for further investigations. The team should explain the expected diagnostic benefit, reasonable alternatives and the particular risks associated with your lesion before you consent. Appropriate follow-up is essential even if the wound heals quickly [4,10]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First day",
+       "Neurological observation, pain relief and assessment for bleeding or seizure"
+      ],
+      [
+       "Following days",
+       "Wound care, gentle mobility and gradual return to basic activities"
+      ],
+      [
+       "First one to two weeks",
+       "Clinical review, wound assessment and discussion of available pathology"
+      ],
+      [
+       "Subsequent weeks",
+       "Integrated molecular results, treatment planning and rehabilitation if needed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Follow instructions on bathing, activity, driving and medication. Driving restrictions may depend on seizures, local law and neurological function. Patients with pre-existing weakness, swallowing difficulty or cognitive changes may need rehabilitation and assistance beyond the biopsy recovery itself."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for sudden weakness, speech or vision change, a prolonged or repeated seizure, increasing drowsiness or severe headache with vomiting. Fever or wound discharge requires prompt medical assessment. Do not wait for an overseas consultation if these symptoms develop."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for stereotactic brain biopsy?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Integrated neurological diagnosis"
+    },
+    {
+     "t": "p",
+     "x": "A coordinated second opinion may resolve conflicting imaging or inconclusive initial biopsy findings. Selected Indian tertiary neuro-oncology centres can be evaluated for their combination of stereotactic neurosurgery, neuroradiology, neuropathology and oncology capabilities. The priority is access to a complete diagnostic pathway, not simply the needle procedure."
+    },
+    {
+     "t": "h3",
+     "x": "Choice of technique and diagnostic facilities"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the referral centre, options may include conventional frame-based or navigated biopsy, specialist pathology and selected molecular testing. Ask whether advanced assays are performed in-house or sent to a reference laboratory, and how specimen quality and reporting are managed. Confirm device availability and expertise."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and scheduling considerations"
+    },
+    {
+     "t": "p",
+     "x": "An itemised Indian estimate may offer a potentially affordable option when advanced investigations are costly or difficult to access locally. Compare the entire episode of care, including imaging, pathology, additional genetic tests, postoperative reviews and possible subsequent therapy. Timely scheduled assessment may be valuable, but urgent neurological deterioration needs immediate care close to home."
+    },
+    {
+     "t": "h3",
+     "x": "Hospital quality and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Patients can consult the NABH directory and verify current accreditation scope and appropriate neurosurgical emergency facilities [11]. Accreditation alone does not establish biopsy expertise or laboratory quality. Coordinated oncology consultation can help translate pathology into treatment decisions. For patients travelling with family, accessible accommodation and language support can make a complex diagnostic journey easier. Local clinicians should remain involved in ongoing treatment planning, particularly if pathology takes longer than expected."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of stereotactic brain biopsy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on navigation technique, anaesthesia, imaging, lesion complexity, inpatient monitoring and the extent of pathology testing. Molecular investigations may substantially change the overall quotation, especially if samples are referred externally."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Confirm separately in writing"
+     ],
+     "rows": [
+      [
+       "Neurosurgery and anaesthesia fees",
+       "Additional imaging or specialist consultations"
+      ],
+      [
+       "Operating theatre and navigation charges",
+       "Robot-specific or additional equipment charges"
+      ],
+      [
+       "Standard hospital accommodation",
+       "Extended observation, ICU care or complication management"
+      ],
+      [
+       "Routine tissue processing and histology",
+       "Immunohistochemistry, sequencing and methylation profiling"
+      ],
+      [
+       "Routine inpatient medicines",
+       "Repeat biopsy, external pathology review and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a quotation specifying which diagnostic tests are included, anticipated reporting times and potential additional expenditure. Subsequent chemotherapy, radiotherapy or tumour removal is normally a separate treatment decision. Budget for an attendant, flexible accommodation, international travel and follow-up at home."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for experience with lesions of comparable location and complexity, not simply a large general neurosurgery practice. Ask how the team selects between biopsy and resection, evaluates bleeding risk and manages an insufficient specimen. Confirm access to emergency neurosurgical intervention, neurological monitoring and intensive care when necessary."
+    },
+    {
+     "t": "p",
+     "x": "Evaluate the neuropathology service alongside surgical credentials. Ask who interprets the tissue, how multidisciplinary findings are reconciled and whether molecular tests can be performed on small samples. Establish who will explain the final integrated diagnosis, how records are released and whether slides or tissue blocks can be transferred under applicable rules. Plan for unexpected findings."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your stereotactic brain biopsy journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share MRI and CT images in DICOM format, radiology reports, symptoms, medication details, previous pathology and any radiotherapy records. Obtain preliminary review, an estimate and advice on the safety of travel. Do not independently change steroids, anticoagulants or antiseizure medicines."
+    },
+    {
+     "t": "h3",
+     "x": "During your stay"
+    },
+    {
+     "t": "p",
+     "x": "The treating team confirms the diagnostic strategy after examination and updated tests. Clarify consent for molecular analysis and tissue storage. Arrange an attendant and flexible accommodation; pathology may take longer than the hospital stay."
+    },
+    {
+     "t": "h3",
+     "x": "Returning to your home country"
+    },
+    {
+     "t": "p",
+     "x": "Obtain explicit medical clearance before flying, considering seizures, intracranial air or bleeding, neurological status and clot risk [12]. Carry operative and discharge summaries, pathology and molecular reports when available, imaging, medication instructions and follow-up details. If testing remains pending, agree on a secure method of receiving results and an oncology appointment locally."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning stereotactic brain biopsy in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing an uncertain neurological diagnosis in an unfamiliar healthcare system is daunting, and you should not have to plan diagnostic care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your original imaging and available medical records for specialist second opinions comparing stereotactic biopsy, open surgery or non-invasive evaluation—or checking whether reviewing an existing tissue sample could answer the question without another operation. We help compare suitable neurosurgeons and centres and obtain personalised written estimates clarifying proposed pathology tests, which molecular investigations may cost extra, turnaround times and whether oncology consultation fits the same visit."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation where required, hospital admission, discharge and clinically recommended rehabilitation. A dedicated contact supports communication with your treating team throughout your stay so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we assist with postoperative reviews and complete medical documentation. Clinical decisions and fitness-to-travel assessments always rest with qualified treating specialists. Once home, we facilitate communication regarding pending results and follow-up when appropriate. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about stereotactic brain biopsy",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is stereotactic biopsy a major brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "It usually involves a smaller opening than craniotomy, but it is still an intracranial operation with potentially serious risks."
+    },
+    {
+     "t": "h3",
+     "x": "2. Will the biopsy remove my tumour?"
+    },
+    {
+     "t": "p",
+     "x": "No. Tissue sampling is primarily diagnostic; decompression or tumour removal requires a different treatment plan."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will I be awake during the procedure?"
+    },
+    {
+     "t": "p",
+     "x": "General anaesthesia or local anaesthesia with sedation may be used. The approach depends on the team, technique and your clinical condition."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can a biopsy distinguish cancer from infection?"
+    },
+    {
+     "t": "p",
+     "x": "Often it can, provided representative tissue is obtained and the relevant laboratory tests are performed."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is a robot more accurate than a stereotactic frame?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Comparative research shows similar diagnostic yields in selected patients. Experience, equipment and anatomy matter."
+    },
+    {
+     "t": "h3",
+     "x": "6. How long will my biopsy report take?"
+    },
+    {
+     "t": "p",
+     "x": "Initial pathology may be available within days. Specialised molecular tests can extend reporting into subsequent weeks."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can a biopsy be inconclusive?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Further tests, pathology review, surveillance or repeat sampling may be appropriate depending on the suspected disease."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can tissue be tested for genetic markers?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if sufficient suitable material is available. The relevant markers depend on the tumour type and clinical question."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is biopsy possible after radiation treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit when imaging cannot distinguish recurrence from treatment effects. Sampling limitations must be considered."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will I need further treatment immediately?"
+    },
+    {
+     "t": "p",
+     "x": "That depends on the integrated diagnosis, symptoms and urgency. Your specialists will explain which treatments should begin and where they can be delivered."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly after a brain biopsy?"
+    },
+    {
+     "t": "p",
+     "x": "There is no universal safe interval. Your treating team must evaluate intracranial findings, recovery and travel risks before clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I receive a second opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original scans, previous pathology and treatment records help specialists determine whether biopsy is likely to be useful."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for stereotactic brain biopsy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain MRI images, medical history and previous pathology with us. We facilitate neurosurgical opinions, suitable diagnostic pathways and personalised treatment estimates so you can make an informed decision before travelling. Final recommendations require clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "Educational information, not a substitute for medical consultation. Qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Stereotactic Brain Biopsy in India – Procedure, Cost & Recovery",
+  "H1": "Stereotactic Brain Biopsy in India for International Patients",
+  "URL slug": "/neurosurgery/stereotactic-brain-biopsy-in-india/",
+  "Primary keyword": "Stereotactic brain biopsy in India",
+  "Secondary keywords": "Brain tumour biopsy in India; stereotactic needle biopsy; brain biopsy cost in India; robot-assisted brain biopsy",
+  "Search intent": "Diagnostic procedure information and international patient planning",
+  "Meta description": "Explore stereotactic brain biopsy in India, diagnostic accuracy, molecular testing, recovery, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure (diagnostic), BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Weller et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. Nat Rev Clin Oncol, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33293629/"
+  },
+  {
+   "n": 2,
+   "text": "Goldbrunner et al. EANS-EANO guidelines on the extent of resection in gliomas. Neuro Oncol, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 3,
+   "text": "AANS. Stereotactic brain biopsy: patient information.",
+   "url": "https://www.aans.org/patients/conditions-treatments/stereotactic-brain-biopsy/"
+  },
+  {
+   "n": 4,
+   "text": "Katzendobler et al. Diagnostic yield and complication rate of stereotactic biopsies in precision medicine of gliomas. Front Neurol, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35432168/"
+  },
+  {
+   "n": 5,
+   "text": "EHA–ESMO. Primary CNS lymphoma clinical practice guideline, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38839484/"
+  },
+  {
+   "n": 6,
+   "text": "Kesserwan et al. Frame-based versus frameless stereotactic brain biopsies: systematic review and meta-analysis. Surg Neurol Int, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33654555/"
+  },
+  {
+   "n": 7,
+   "text": "Mallereau et al. Frame-based versus robot-assisted stereotactic brain biopsy: matched cohort analysis. Neurosurg Rev, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41577860/"
+  },
+  {
+   "n": 8,
+   "text": "Fluorescence-aided stereotactic needle biopsies for brain tumors: experience on 516 cases. Neurol Sci, 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079475/"
+  },
+  {
+   "n": 9,
+   "text": "FDA. Gleolan approved labelled indication.",
+   "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=387312"
+  },
+  {
+   "n": 10,
+   "text": "Du et al. Diagnostic yield, safety, and molecular-era clinical utility of stereotactic biopsy for brainstem lesions: meta-analysis. Front Surg, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42780640/"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Accredited healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026. Medical tourism.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "source": "Neuro_048_STA_MCA_Cerebral_Bypass_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 048",
+ "title": "STA-MCA Cerebral Bypass Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of STA-MCA cerebral bypass surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Transient weakness, speech difficulty or visual disturbance may indicate inadequate cerebral blood supply. In moyamoya disease, progressive arterial narrowing can make circulation dependent on fragile collateral vessels. Complex vascular lesions may also require reconstruction of blood flow."
+    },
+    {
+     "t": "p",
+     "x": "Superficial temporal artery to middle cerebral artery (STA-MCA) bypass is a direct cerebral revascularisation operation. A small artery in the scalp is connected to a branch of an artery supplying the brain, establishing an additional route for blood. The operation aims to protect viable tissue rather than restore brain cells already destroyed by stroke."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review for medically stable international patients to clarify bypass suitability and future stroke risk."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "STA-MCA cerebral bypass: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Superficial temporal artery to middle cerebral artery bypass"
+      ],
+      [
+       "Objective",
+       "Direct augmentation or selected replacement of cerebral blood flow"
+      ],
+      [
+       "Donor artery",
+       "Superficial temporal artery in the scalp"
+      ],
+      [
+       "Recipient artery",
+       "Usually a small cortical branch of the middle cerebral artery"
+      ],
+      [
+       "Approach",
+       "Open microsurgical revascularisation through a cranial opening"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours; varies with anatomy and additional procedures"
+      ],
+      [
+       "Hospitalisation",
+       "Often 3–5 days in uncomplicated moyamoya cases [1]"
+      ],
+      [
+       "Initial recovery",
+       "Often several weeks; longer following neurological injury"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks, with flexibility for staged treatment"
+      ],
+      [
+       "Treating specialist",
+       "Cerebrovascular neurosurgeon experienced in microvascular bypass"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative; stroke, bilateral disease or complications may extend recovery."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the superficial temporal and middle cerebral arteries",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The superficial temporal artery (STA), an external carotid branch, supplies the scalp. The middle cerebral artery (MCA) normally receives blood from the internal carotid system and supplies regions involved in movement, sensation and language."
+    },
+    {
+     "t": "p",
+     "x": "When the normal arterial route narrows, collateral vessels may sustain adequate perfusion. Cerebrovascular reserve is the ability to increase blood supply when demand rises. Impaired reserve means this compensation is limited; a blocked artery alone does not establish that reserve is exhausted."
+    },
+    {
+     "t": "h3",
+     "x": "Moyamoya versus atherosclerotic disease"
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya angiopathy features narrowing around the terminal internal carotid arteries and compensatory vascular networks. It can present with ischaemia or bleeding. Moyamoya syndrome describes a similar vascular pattern associated with another condition, such as previous cranial radiation or sickle cell disease. Atherosclerosis instead involves plaque-related vascular disease and can produce embolic as well as haemodynamic strokes. These mechanisms require different treatment strategies. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with STA-MCA bypass",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Ischaemic moyamoya disease",
+       "Supply selected areas with impaired perfusion"
+      ],
+      [
+       "Haemorrhagic moyamoya disease",
+       "Reduce dependence on vulnerable collateral pathways in selected patients"
+      ],
+      [
+       "Moyamoya syndrome",
+       "Improve blood supply alongside management of associated disease"
+      ],
+      [
+       "Selected complex cerebral aneurysms",
+       "Protect downstream flow when normal arterial circulation must be interrupted"
+      ],
+      [
+       "Recurrent symptoms after indirect bypass",
+       "Supplement inadequate revascularisation when technically feasible"
+      ],
+      [
+       "Atherosclerotic ICA or MCA occlusion",
+       "Exceptional individualised or research consideration; not routine treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Scalp donor flow must match the recipient territory. Larger flow requirements may need another bypass. Headache or dizziness alone does not justify surgery."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for STA-MCA bypass?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The decision depends on the diagnosis, symptoms, imaging, existing disability, cerebral perfusion and likelihood of future vascular events. In symptomatic moyamoya, impaired haemodynamics and the presence of usable donor and recipient arteries support consideration of direct or combined revascularisation. For adults presenting with haemorrhage, the configuration of deep collateral vessels and bleeding history helps guide selection. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "The timing after stroke is individualised. Extensive recent infarction, severe medical illness, poor donor anatomy or satisfactory existing circulation may make surgery unsuitable or warrant deferral. The European Stroke Organisation guideline suggests an interval of six to twelve weeks after a cerebrovascular event for selected ischaemic moyamoya patients; recurrent symptoms may justify a different specialist plan. [2]"
+    },
+    {
+     "t": "p",
+     "x": "For atherosclerotic occlusion, a technically possible bypass is not necessarily beneficial. Randomised evidence does not support routine use for secondary stroke prevention. [4,5]"
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, facial droop, speech disturbance, vision loss or an abrupt severe headache requires emergency assessment locally, even if symptoms resolve. Do not delay acute stroke care for international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to STA-MCA bypass",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Medical stroke prevention",
+       "Standard management for most atherosclerotic occlusion; medicines and risk-factor treatment according to diagnosis"
+      ],
+      [
+       "Surveillance",
+       "Selected stable or asymptomatic moyamoya patients after risk assessment"
+      ],
+      [
+       "Indirect revascularisation (EDAS or related techniques)",
+       "Gradual collateral formation, particularly when small recipient vessels limit direct bypass"
+      ],
+      [
+       "Combined bypass",
+       "Direct flow augmentation plus indirect collateral development"
+      ],
+      [
+       "High-flow EC-IC bypass",
+       "Selected reconstructions requiring more blood flow than a scalp donor can provide"
+      ],
+      [
+       "Vessel-preserving aneurysm treatment",
+       "Suitable aneurysms where clipping or endovascular therapy can preserve circulation"
+      ],
+      [
+       "Emergency stroke reperfusion",
+       "Time-sensitive thrombolysis or thrombectomy for eligible acute stroke patients"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Antiplatelet therapy may be considered in non-haemorrhagic moyamoya but cannot reverse arterial narrowing. Treatment differs after haemorrhage. Never change blood pressure or antithrombotic medicines without clinical advice. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and functional assessment",
+       "Establishes baseline speech, movement, cognition and independence"
+      ],
+      [
+       "Brain MRI with diffusion imaging",
+       "Identifies recent infarction, previous injury and affected territories"
+      ],
+      [
+       "CT or MR angiography",
+       "Maps stenosis and occlusion; helps assess donor circulation"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines collateral routes, donor calibre, recipient anatomy and disease stage"
+      ],
+      [
+       "CT or MR perfusion",
+       "Characterises regional blood delivery and delayed transit"
+      ],
+      [
+       "SPECT or PET with reserve testing where indicated",
+       "Evaluates haemodynamic compromise under an appropriate protocol"
+      ],
+      [
+       "Scalp vessel ultrasound or vascular mapping",
+       "Assesses donor artery course and suitability"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Identifies anaemia, bleeding, renal and cardiopulmonary considerations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Angiography also identifies collateral routes that should be preserved. Disclose prior scalp surgery, radiation, kidney disease and contrast reactions. Testing is individualised. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is STA-MCA cerebral bypass performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and preparation"
+    },
+    {
+     "t": "p",
+     "x": "Vascular images guide donor and recipient selection. Anaesthesia planning addresses circulation, oxygen delivery and carbon dioxide; medicines are reviewed before admission."
+    },
+    {
+     "t": "h3",
+     "x": "Creating the direct connection"
+    },
+    {
+     "t": "p",
+     "x": "Through a scalp incision and a limited opening in the skull, the surgeon exposes the chosen vessels. Using an operating microscope and very fine sutures, the scalp artery is joined to the brain artery. Blood flow is briefly interrupted in the recipient during the connection. After circulation is restored, the team assesses whether the bypass is open and supplying its intended territory."
+    },
+    {
+     "t": "h3",
+     "x": "Checking flow and postoperative monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence angiography or a Doppler assessment can assist confirmation of flow. The cranial opening is reconstructed with attention to protecting the donor artery. Postoperative neurological checks and blood pressure monitoring are particularly important during adaptation to the new supply. Further imaging helps assess the graft and surrounding brain. [1,6]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of STA-MCA bypass and related techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Principal distinction"
+     ],
+     "rows": [
+      [
+       "Single-barrel direct bypass",
+       "One scalp donor branch connected to one MCA branch"
+      ],
+      [
+       "Double-barrel direct bypass",
+       "Two donor-recipient connections to supply selected territories"
+      ],
+      [
+       "End-to-side anastomosis",
+       "Donor end joined to the side of a recipient artery"
+      ],
+      [
+       "Side-to-side anastomosis",
+       "Alternative configuration in selected suitable vascular anatomy"
+      ],
+      [
+       "Combined STA-MCA and indirect bypass",
+       "Immediate direct supply alongside potential gradual collateral development"
+      ],
+      [
+       "Staged bilateral revascularisation",
+       "Separate operations when both hemispheres require treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Direct scalp artery bypass uses the patient's own vessel. A second connection is not automatically better; anatomy and perfusion guide selection. Small childhood vessels may limit direct reconstruction. [2,7,8]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intraoperative indocyanine green (ICG) videoangiography enables visual assessment of blood passage through exposed vessels. Micro-Doppler and flow probes provide complementary information. These tools cannot independently predict long-term stroke protection. Perfusion imaging, including arterial spin labelling MRI, may help evaluate postoperative changes without injecting contrast for that sequence. [6]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 comparative meta-analysis evaluated side-to-side versus end-to-side STA-MCA configurations in five studies involving 495 patients. This is an evolving evidence base for technical selection, not proof that every patient should receive a new configuration. [8]"
+    },
+    {
+     "t": "p",
+     "x": "Direct bypass is established surgery, not a newly approved implant. Quantitative imaging thresholds need further validation; verify local software availability before travel."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, bilateral disease and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Moyamoya may affect hemispheres unevenly. One bypass does not necessarily protect the other side; staged surgery allows reassessment of perfusion and recovery."
+    },
+    {
+     "t": "p",
+     "x": "After a previous direct or indirect procedure, recurrent symptoms require evaluation for graft narrowing or closure, progression of disease, inadequate regional coverage and unrelated causes of stroke. A patent connection may still provide insufficient flow to an adjacent territory. Conversely, reduced flow through a graft does not automatically require intervention if alternative circulation has developed."
+    },
+    {
+     "t": "p",
+     "x": "When treating a complex aneurysm, surgeons estimate whether the STA can provide enough flow if the original artery is sacrificed. Some reconstructions instead require a larger donor graft or a vessel-preserving approach. Revision planning should account for scar tissue, prior scalp incisions and existing collateral pathways. New surgery is justified only when expected clinical benefit outweighs added risk."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Technical success means the bypass remains open (patency). Clinical success is measured by future vascular events, functional independence and, where relevant, improved perfusion. These are related but distinct outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Japan Adult Moyamoya Trial, 2014 [9]",
+       "80 adults with haemorrhagic moyamoya, randomised to surgery or conservative care; annual rebleeding rates over five years were 2.7% versus 7.6%. Small trial; applies to selected haemorrhagic patients."
+      ],
+      [
+       "Adult moyamoya systematic review, 2022 [7]",
+       "143 articles in pooled analysis; average follow-up about 3.6 years. Direct and combined procedures showed favourable late stroke outcomes versus indirect surgery; evidence quality was low."
+      ],
+      [
+       "CMOSS trial, 2023 [4]",
+       "324 patients with symptomatic atherosclerotic ICA/MCA occlusion; two-year composite endpoint 8.6% with surgery plus medical care versus 12.3% with medical care alone, not statistically significant."
+      ],
+      [
+       "CMOSS extended follow-up, 2025 [5]",
+       "Approximately 7.6 years of median observation suggested possible later benefit despite early operative risk; follow-up limitations prevent treating the finding as definitive."
+      ],
+      [
+       "Canadian case series, 2026 [10]",
+       "Nine moyamoya patients had patent grafts at median imaging follow-up of 14 months; no subsequent ischaemic events reported, but one patient had substantial neurological decline. Small uncontrolled cohort."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya evidence cannot be applied automatically to atherosclerotic occlusion. Individual predictions depend on diagnosis, baseline condition and reconstruction."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of STA-MCA cerebral bypass",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual vascular assessment, careful anaesthetic preparation and postoperative observation are central to safe bypass care. Temporary scalp discomfort, fatigue or swelling around the incision may occur during recovery. The team assesses wound healing, neurological function and the adaptation of cerebral circulation to the new arterial supply."
+    },
+    {
+     "t": "p",
+     "x": "A bypass can narrow or become blocked. Reduced blood flow, clot formation or temporary interruption of circulation during surgery may cause an ischaemic stroke. Excessive local blood flow, called cerebral hyperperfusion, can produce headaches, seizures, neurological symptoms or intracranial bleeding. Clinical assessment and imaging help distinguish these problems because their management may differ."
+    },
+    {
+     "t": "p",
+     "x": "Other material risks include infection, wound-healing difficulties, bleeding, anaesthesia-related complications and injury to nearby structures. Some complications can require further intervention, prolonged rehabilitation or result in permanent disability or death. Careful monitoring helps identify problems, but cannot eliminate these risks. [2,3,6] New neurological symptoms require immediate medical evaluation."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Neurological observations, blood pressure and fluid management, imaging when indicated"
+      ],
+      [
+       "Following discharge",
+       "Wound review, prescribed medication, rest and gradual supervised activity"
+      ],
+      [
+       "Following weeks",
+       "Reassessment of symptoms, functional recovery and rehabilitation needs"
+      ],
+      [
+       "Months and beyond",
+       "Graft surveillance, monitoring of untreated territories and long-term vascular care"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery following an uncomplicated operation may take two to six weeks before previous activities are resumed; an existing or new stroke can extend rehabilitation substantially. [1] Walking, work, driving and physical exertion should resume according to the treating team's advice. Ask how to protect the scalp donor artery and whether headwear or pressure over the incision needs temporary modification."
+    },
+    {
+     "t": "p",
+     "x": "New facial weakness, speech difficulty, sudden visual change, severe headache, seizures, unusual drowsiness or repeated vomiting needs emergency assessment. Fever, wound discharge or increasing swelling also requires prompt medical attention. Do not assume new symptoms are normal recovery or wait for an overseas consultation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for STA-MCA cerebral bypass surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialised vascular assessment"
+    },
+    {
+     "t": "p",
+     "x": "For patients whose home healthcare systems have limited access to direct cerebral bypass expertise, India can be an option for an additional cerebrovascular opinion. The value is not simply availability of an operating microscope; it is access to a team able to interpret the different causes of impaired blood flow and advise whether intervention is warranted."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "A suitable tertiary neuroscience programme should offer catheter angiography, brain imaging, neuroanaesthesia and postoperative neurological monitoring. Access to both vascular neurosurgery and interventional neuroradiology is helpful when aneurysm reconstruction is part of the plan. Some patients may benefit from an indirect or combined operation instead of an isolated STA-MCA connection. Confirm the actual team's experience with the proposed technique, including paediatric care if relevant."
+    },
+    {
+     "t": "h3",
+     "x": "Practical considerations for families"
+    },
+    {
+     "t": "p",
+     "x": "An itemised estimate from an appropriate Indian centre may help families compare treatment expenses with other destinations. Accredited hospital options, access to interpreters and arrangements for relatives may also influence the decision; accreditation alone does not establish bypass expertise. Rehabilitation availability is important when patients have existing weakness or language difficulties. Appointment timing, hospital capacity and specialised equipment must be checked individually."
+    },
+    {
+     "t": "p",
+     "x": "Compare clinical plans, risks and follow-up arrangements rather than promised savings or success rates. Patients with unstable neurological symptoms need local emergency treatment rather than a planned overseas journey."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of STA-MCA cerebral bypass surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on whether treatment is unilateral, bilateral, direct alone or combined with indirect revascularisation. A previous operation, complex aneurysm treatment or neurological rehabilitation can change resource requirements."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estimate component",
+      "What to clarify in writing"
+     ],
+     "rows": [
+      [
+       "Specialist assessment and imaging",
+       "Angiography, perfusion studies, repeat tests and anaesthetic assessment"
+      ],
+      [
+       "Operation and anaesthesia",
+       "Surgeon and team fees, operating theatre, microscopy and flow assessment"
+      ],
+      [
+       "Hospital stay",
+       "Intensive or high-dependency monitoring, ward category and included days"
+      ],
+      [
+       "Additional treatment",
+       "Second-side surgery, revision, extended care and management of complications"
+      ],
+      [
+       "Discharge and rehabilitation",
+       "Medicines, imaging, therapy, follow-up visits and reports"
+      ],
+      [
+       "Non-medical expenses",
+       "Visa, flights, local transport, accommodation and attendant costs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the quote covers one hemisphere only, whether it includes surveillance imaging and how additional days are charged. We facilitate personalised written estimates after clinical review; a remote estimate may change after investigations in India."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a cerebrovascular neurosurgeon with specific experience in direct arterial anastomosis and the underlying diagnosis. Ask how the team evaluates donor and recipient suitability, assesses bypass flow and manages postoperative cerebral hyperperfusion or ischaemia. Request diagnosis-specific outcomes and follow-up duration."
+    },
+    {
+     "t": "p",
+     "x": "Consider access to neurocritical care, emergency imaging, interventional neuroradiology, stroke specialists and rehabilitation. Confirm bilateral or paediatric expertise when relevant, current accreditation, emergency arrangements and record-sharing. Accreditation does not substitute for bypass experience."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your STA-MCA bypass treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send DICOM imaging, angiography, perfusion results, stroke timeline, medicines and previous operation records"
+      ],
+      [
+       "Specialist opinion",
+       "Clarify diagnosis, indication, alternatives, one-sided versus staged surgery and expected follow-up"
+      ],
+      [
+       "Arrival and evaluation",
+       "Confirm clinical fitness, complete necessary tests and review consent and revised estimate"
+      ],
+      [
+       "Admission and recovery",
+       "Arrange an attendant, understand monitoring needs and organise rehabilitation"
+      ],
+      [
+       "Before departure",
+       "Obtain discharge summary, graft imaging, medication list, travel clearance and emergency plan"
+      ],
+      [
+       "After returning home",
+       "Arrange local neurological and vascular follow-up; share imaging with treating team as appropriate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Flight clearance depends on neurological stability, imaging, wound recovery and travel risks. Keep return bookings flexible and ask about airline documentation."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning STA-MCA bypass in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering STA-MCA bypass surgery can bring understandable apprehension for any family, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your vascular imaging, neurological reports and previous records for specialist assessment. We clarify whether the proposed connection addresses moyamoya, a complex aneurysm or another vascular condition, and arrange second opinions on alternatives, donor suitability and staged surgery while the treating specialist decides if bypass is indicated. We also obtain personalised hospital estimates detailing angiography, postoperative monitoring, follow-up imaging and a possible second operation."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive in India, we arrange medical visa documentation for you and an attendant, airport transfers, suitable accommodation, appointments and interpretation when needed, while a dedicated contact coordinates hospital admission, discharge and rehabilitation so your family can focus on healing."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange specialist reviews, medical records and the clinicians' fitness-to-travel assessment, always respecting that clinical decisions rest with your doctors. We encourage a clear written plan for medicines, graft surveillance and new symptoms, and keep you connected with Indian and local care providers. Have a question or vascular scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does STA-MCA bypass remove the blocked artery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It creates another route for blood to reach selected brain tissue without necessarily opening the original artery."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is it the same as EC-IC bypass?"
+    },
+    {
+     "t": "p",
+     "x": "It is a specific direct EC-IC technique. Other EC-IC operations use different donor vessels, recipients or interposed grafts."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does blood flow improve immediately?"
+    },
+    {
+     "t": "p",
+     "x": "A functioning direct connection delivers blood when opened. Regional perfusion and collateral adaptation vary; indirect procedures develop over months."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can it cure moyamoya disease?"
+    },
+    {
+     "t": "p",
+     "x": "It can reduce vascular risk in selected patients but does not cure the underlying progressive arteriopathy. Continued surveillance remains important."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will bypass reverse an earlier stroke?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Established tissue injury may be permanent. Rehabilitation supports functional recovery where possible."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is a double-barrel bypass better?"
+    },
+    {
+     "t": "p",
+     "x": "Only in selected anatomy. The appropriate number of connections depends on recipient territories, donor capacity and clinical objectives."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can children undergo direct bypass?"
+    },
+    {
+     "t": "p",
+     "x": "Some can, particularly when usable vessels are present. Indirect or combined treatment may be more appropriate after paediatric specialist assessment."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is bypass recommended for every blocked MCA?"
+    },
+    {
+     "t": "p",
+     "x": "No. Standard stroke prevention remains the usual approach for atherosclerotic occlusion. The cause and haemodynamic findings matter."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can the scalp artery close after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Follow-up imaging evaluates patency and the overall adequacy of cerebral circulation. Not every change requires repeat surgery."
+    },
+    {
+     "t": "h3",
+     "x": "10. Do I need surgery on both sides?"
+    },
+    {
+     "t": "p",
+     "x": "Not automatically. Each hemisphere is assessed independently, and staged operations may be considered when bilateral treatment is indicated."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long will I need to stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow several weeks for assessment and recovery, with flexibility for additional treatment. Flight clearance depends on clinical and imaging findings."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an estimate before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist record review and a written estimate. Additional imaging and examination may be necessary to confirm the plan."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for STA-MCA cerebral bypass surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share MRI, angiography, perfusion studies, stroke history and surgical records with Dr Dheeraj Bojwani Consultants for specialist review, discussion of alternatives and a personalised estimate."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace clinical assessment. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "STA-MCA Cerebral Bypass Surgery in India | Direct Bypass",
+  "H1": "STA-MCA Cerebral Bypass Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/sta-mca-cerebral-bypass-surgery-in-india/",
+  "Primary keyword": "STA-MCA cerebral bypass surgery in India",
+  "Secondary keywords": "Direct cerebral revascularisation; moyamoya bypass surgery; STA-MCA bypass cost in India; superficial temporal artery bypass",
+  "Search intent": "Understand direct cerebral bypass, eligibility, outcomes, recovery and specialist review before travel",
+  "Meta description": "Explore STA-MCA cerebral bypass surgery in India, moyamoya indications, alternatives, clinical evidence, recovery and personalised cost guidance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Direct revascularization: patient guide. Stanford Health Care.",
+   "url": "https://stanfordhealthcare.org/medical-conditions/brain-and-nerves/moyamoya/treatments/direct-revascularization.html"
+  },
+  {
+   "n": 2,
+   "text": "European Stroke Organisation guidelines on moyamoya angiopathy. Eur Stroke J, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37021176/"
+  },
+  {
+   "n": 3,
+   "text": "2021 Japanese Guidelines for the Management of Moyamoya Disease. Neurol Med Chir, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9093674/"
+  },
+  {
+   "n": 4,
+   "text": "Extracranial-intracranial bypass and risk of stroke and death: CMOSS randomised trial. JAMA, 2023.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2808521"
+  },
+  {
+   "n": 5,
+   "text": "Long-term follow-up of extracranial-intracranial bypass surgery for symptomatic cerebral artery occlusion. JAMA, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40402492/"
+  },
+  {
+   "n": 6,
+   "text": "Superficial temporal artery to middle cerebral artery (STA-MCA) bypass: How I do it. Acta Neurochir, 2026.",
+   "url": "https://link.springer.com/article/10.1007/s00701-026-06799-2"
+  },
+  {
+   "n": 7,
+   "text": "Direct, indirect, and combined extracranial-to-intracranial bypass for adult moyamoya disease: updated systematic review and meta-analysis. Stroke, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36134563/"
+  },
+  {
+   "n": 8,
+   "text": "Side-to-side versus traditional end-to-side approach to STA-MCA bypass in moyamoya disease: comparative meta-analysis. J Neurol Surg Rep, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42741794/"
+  },
+  {
+   "n": 9,
+   "text": "Effects of extracranial-intracranial bypass for patients with hemorrhagic moyamoya disease: Japan Adult Moyamoya Trial. Stroke, 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24668203/"
+  },
+  {
+   "n": 10,
+   "text": "Outcomes of superficial temporal artery to middle cerebral artery bypass in moyamoya disease and syndrome: contemporary Canadian experience. Can J Neurol Sci, 2026.",
+   "url": "https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/outcomes-of-superficial-temporal-artery-to-middle-cerebral-artery-bypass-in-moyamoya-disease-and-syndrome-contemporary-experience-in-a-canadian-university-hospital/4EA1BCD9FDE9557B60AA107C690B8E63"
+  }
+ ]
+}

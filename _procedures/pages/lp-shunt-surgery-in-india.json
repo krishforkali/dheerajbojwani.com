@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "LP Shunt Surgery",
+ "fact_pills": [
+  "LP shunt",
+  "Lower back to abdomen",
+  "Relieve pressure",
+  "Selected cases",
+  "Valve + catheters",
+  "Usually general",
+  "One to several hours",
+  "Usually several days",
+  "Days to weeks",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a shunt running from the lower spine to the abdomen"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of a lumbar catheter, valve and abdominal tubing",
+   "caption": "Surgical view: the shunt leads spinal fluid towards the abdomen."
+  },
+  "before": {
+   "alt": "Illustrated side view of the body with high fluid pressure on the brain and optic nerve",
+   "caption": "Before surgery: high fluid pressure strains the optic nerve."
+  },
+  "after": {
+   "alt": "Illustrated side view of the body with a shunt from the lower back to the abdomen",
+   "caption": "After surgery: fluid drains to the abdomen and pressure falls."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient on the side with the route marked"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter entering the lumbar fluid space"
+  },
+  "step-3": {
+   "alt": "Illustration of tubing being passed around the side of the body"
+  },
+  "step-4": {
+   "alt": "Illustration of tubing being placed in the abdomen"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Position and route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter placed in the lower back."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tubing passed to the abdomen."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "End placed in the abdomen."
+  }
+ ]
+}

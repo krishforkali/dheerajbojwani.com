@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Tethered Spinal Cord Release",
+ "fact_pills": [
+  "Tethered cord",
+  "Free the spinal cord",
+  "Tight filum or fat",
+  "Spinal microsurgery",
+  "General",
+  "Variable",
+  "Often several days",
+  "Weeks to months",
+  "Allow several weeks",
+  "Spinal cord surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the lower back opened to show the spinal cord and nerves"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a divided filum between the nerves",
+   "caption": "Surgical view: the tight band is divided and the nerves are kept."
+  },
+  "before": {
+   "alt": "Illustrated side view of the lower spine with a tight band pulling the cord",
+   "caption": "Before surgery: a tight band pulls the spinal cord down."
+  },
+  "after": {
+   "alt": "Illustrated side view of the lower spine with the band divided and nerves relaxed",
+   "caption": "After surgery: the band is divided and the cord is relaxed."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the lower back"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened covering and nerves"
+  },
+  "step-3": {
+   "alt": "Illustration of the tight band being divided"
+  },
+  "step-4": {
+   "alt": "Illustration of the stitched covering"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lower back approach planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering opened, nerves seen."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tight band divided."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Covering closed."
+  }
+ ]
+}

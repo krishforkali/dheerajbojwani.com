@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brachial Plexus Reconstruction",
+ "fact_pills": [
+  "Severe nerve injury",
+  "Better arm use",
+  "Nerve microsurgery",
+  "Usually general",
+  "Often several hours",
+  "Often several days",
+  "Several weeks",
+  "Many months",
+  "Individually planned",
+  "Nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brachial plexus nerves at the shoulder during surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of nerve grafts joining torn nerves with fine stitches",
+   "caption": "Surgical view: nerve grafts bridge the torn nerves."
+  },
+  "before": {
+   "alt": "Illustrated view of the shoulder with torn nerve trunks and a scar gap",
+   "caption": "Before surgery: torn nerves cannot carry signals to the arm."
+  },
+  "after": {
+   "alt": "Illustrated view of the shoulder with grafted nerves",
+   "caption": "After surgery: grafted nerves give a path for regrowth."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut near the collarbone"
+  },
+  "step-2": {
+   "alt": "Illustration of the nerves being explored at the shoulder"
+  },
+  "step-3": {
+   "alt": "Illustration of nerve grafts being stitched"
+  },
+  "step-4": {
+   "alt": "Illustration of the wound near the collarbone being closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Priority movements planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Injured nerves explored."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerves repaired with grafts."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed, arm supported."
+  }
+ ]
+}

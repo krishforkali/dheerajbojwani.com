@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Focused Ultrasound for Parkinson’s Disease",
+ "fact_pills": [
+  "Parkinson’s symptoms",
+  "Ultrasound with MRI",
+  "Selected targets",
+  "Usually awake",
+  "Often several hours",
+  "Day care or overnight",
+  "None",
+  "Days to weeks+",
+  "Time for checks",
+  "Movement + MRI team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ultrasound beams from a helmet meeting deep in the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of ultrasound beams passing the skull to a small target spot",
+   "caption": "Treatment view: ultrasound beams meet at one small target."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with irregular movement signals",
+   "caption": "Before treatment: irregular signals disturb the movement circuit."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a small treated spot and a calmer circuit",
+   "caption": "After treatment: a small treated spot helps to calm the circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with an ultrasound helmet in a scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of an ultrasound beam at the target with a hand test"
+  },
+  "step-3": {
+   "alt": "Illustration of an ultrasound beam reaching the deep target"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient holding out a hand after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient prepared in the scanner."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Movement tested during treatment."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ultrasound focused on the target."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Movement checked afterwards."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Directional Deep Brain Stimulation",
+ "fact_pills": [
+  "Shaped stimulation",
+  "Selected patients",
+  "STN, GPi or VIM",
+  "Segmented leads",
+  "Awake or asleep",
+  "Several hours",
+  "Often several days",
+  "Weeks or months",
+  "Several weeks",
+  "Brain + movement team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a directional lead in a deep brain target"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a lead with segmented contacts and a steered field",
+   "caption": "Surgical view: segmented contacts steer the field to the target."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a wide round field around a standard lead",
+   "caption": "Before steering: a standard ring field spreads to nearby areas."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a narrow field around a directional lead",
+   "caption": "After steering: the field is shaped to cover the target."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used to plan the target"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of a directional lead placed deep in the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a chest generator beside a programming tablet"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned with a frame."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Directional lead placed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Generator connected in the chest."
+  }
+ ]
+}

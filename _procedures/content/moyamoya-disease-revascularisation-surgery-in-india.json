@@ -1,0 +1,765 @@
+{
+ "source": "Neuro_050_Moyamoya_Disease_Revascularisation_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 050",
+ "title": "Moyamoya Disease Revascularisation Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of moyamoya disease revascularisation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Moyamoya disease may cause recurrent weakness, speech difficulty, seizures, transient ischaemic attacks (TIAs), stroke or declining school performance in children. Some patients have no symptoms at diagnosis."
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya revascularisation surgery establishes alternative routes for blood to reach brain tissue affected by progressive narrowing of its major arteries. Direct bypass provides an immediate additional blood supply, while indirect surgery encourages new connections to develop gradually. Combined surgery uses both mechanisms. The principal aim is to reduce future cerebrovascular injury rather than reverse every existing stroke deficit. [1–4]"
+    },
+    {
+     "t": "p",
+     "x": "For international patients, we facilitate assessment of the diagnosis, the territories requiring treatment and whether travel for planned surgery is medically appropriate."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Moyamoya revascularisation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Improve cerebral blood supply and reduce future stroke risk in selected patients"
+      ],
+      [
+       "Approaches",
+       "Direct, indirect or combined cerebral revascularisation"
+      ],
+      [
+       "Typical candidates",
+       "Symptomatic patients, particularly those with compromised cerebral circulation; selected haemorrhagic cases"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia with specialist cerebral perfusion management"
+      ],
+      [
+       "Operating time",
+       "Often several hours per side; varies by technique and anatomy"
+      ],
+      [
+       "Hospitalisation",
+       "Several days or longer depending on recovery and neurological status"
+      ],
+      [
+       "Blood-flow improvement",
+       "Immediate through a functioning direct bypass; indirect connections develop over months"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; longer if stroke rehabilitation is required"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks, potentially longer for bilateral or staged surgery"
+      ],
+      [
+       "Treating specialist",
+       "Cerebrovascular neurosurgeon with relevant adult or paediatric expertise"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates vary with medical stability, recent strokes and bilateral treatment needs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding moyamoya disease and cerebral circulation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In moyamoya disease, the intracranial ends of the internal carotid arteries and nearby branches progressively narrow. Compensatory collateral vessels produce a characteristic smoke-like angiographic appearance."
+    },
+    {
+     "t": "p",
+     "x": "Collateral vessels may provide insufficient blood during increased demand. Reduced cerebral vascular reserve means the brain has limited capacity to increase perfusion. Fragile collateral networks can also bleed. Symptoms may differ between brain territories, and the posterior circulation can become involved."
+    },
+    {
+     "t": "h3",
+     "x": "Disease versus syndrome"
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya disease can involve one or both sides. Moyamoya syndrome describes a similar vascular pattern associated with another condition, such as sickle cell disease, Down syndrome, neurofibromatosis type 1 or previous cranial radiotherapy. Other causes of arterial narrowing must be considered, especially atherosclerosis in adults. Treatment of an associated disorder remains important even when surgery is planned. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with moyamoya revascularisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Recurrent TIAs related to moyamoya",
+       "Improve perfusion and reduce future episodes"
+      ],
+      [
+       "Ischaemic stroke with impaired reserve",
+       "Reduce the likelihood of additional injury after stabilisation"
+      ],
+      [
+       "Paediatric symptomatic moyamoya",
+       "Protect vulnerable developing brain tissue and support function"
+      ],
+      [
+       "Selected adult haemorrhagic moyamoya",
+       "Reduce dependence on fragile collateral vessels and lower recurrent bleeding risk"
+      ],
+      [
+       "Progressive contralateral disease",
+       "Reassess the untreated hemisphere for a separate intervention"
+      ],
+      [
+       "Selected symptomatic moyamoya syndrome",
+       "Improve blood flow alongside management of the underlying disorder"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Headache or an abnormal angiogram alone does not establish surgical benefit."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A specialist considers surgery when a confirmed diagnosis is accompanied by recurring cerebral ischaemia, demonstrable haemodynamic compromise or selected bleeding presentations. Children may have episodes triggered by crying or exertion. After haemorrhage, assessment includes the bleeding site and collateral anatomy."
+    },
+    {
+     "t": "p",
+     "x": "Patients without symptoms may be monitored, particularly when blood supply remains adequate. A large recent infarct, ongoing acute bleeding, severe systemic illness or unsuitable recipient vessels may change the timing or type of surgery. The European guideline suggests considering an interval of 6–12 weeks after a cerebrovascular event when appropriate, but recurrent events, age and individual stability can change the plan. [3]"
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, facial droop, speech disturbance, severe new headache, seizure or reduced consciousness requires immediate local emergency care. Do not wait for an overseas consultation or board a flight with suspected acute stroke."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Management option",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Specialist observation",
+       "Selected asymptomatic or stable cases with clinical and imaging surveillance"
+      ],
+      [
+       "Antiplatelet medication",
+       "May be considered in non-haemorrhagic presentations; does not reopen narrowed arteries"
+      ],
+      [
+       "Management of associated disease",
+       "Important in moyamoya syndrome, including disease-specific haematology care"
+      ],
+      [
+       "Stroke rehabilitation",
+       "Helps address existing movement, speech and cognitive impairment; not a substitute for flow assessment"
+      ],
+      [
+       "Direct or combined bypass",
+       "May suit patients needing immediate perfusion augmentation where anatomy permits"
+      ],
+      [
+       "Indirect revascularisation",
+       "An established alternative, particularly in children with small vessels"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication may reduce selected risks but no established drug reliably stops the underlying arterial narrowing. Angioplasty or stenting is not routine treatment for moyamoya stenosis. Antiplatelet decisions require particular caution after bleeding, and prescribed medicines should not be changed without specialist advice. [2–4]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and developmental assessment",
+       "Documents baseline strength, speech, cognition, school function and prior events"
+      ],
+      [
+       "MRI brain",
+       "Identifies acute or old infarcts, haemorrhage and tissue injury"
+      ],
+      [
+       "MR angiography (MRA)",
+       "Evaluates major arterial narrowing and progression without catheter angiography"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Maps collateral vessels, disease stage and potential donor and recipient arteries"
+      ],
+      [
+       "Perfusion imaging with reserve assessment",
+       "Identifies territories vulnerable to reduced blood supply using suitable MRI, SPECT, PET or CT protocols"
+      ],
+      [
+       "Blood tests and disease-specific evaluation",
+       "Investigates associated disorders, anaesthetic risk and potentially treatable abnormalities"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Establishes cognitive baseline, especially when learning or executive function is affected"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Suzuki angiographic stages describe evolution of the vascular pattern, not a universal severity score that alone determines surgery. Angiography may be particularly important in unilateral or diagnostically uncertain disease. Reserve testing, including any vasodilator challenge, must be selected by experienced clinicians because testing may carry risks in severe disease. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is moyamoya revascularisation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and anaesthesia"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews the affected territories, selects donor vessels and plans anaesthesia to avoid unnecessary disruption of cerebral circulation. Blood pressure, oxygenation, carbon dioxide and fluid status are carefully managed, with particular attention to the opposite hemisphere."
+    },
+    {
+     "t": "h3",
+     "x": "Direct and indirect reconstruction"
+    },
+    {
+     "t": "p",
+     "x": "Through an opening in the skull, the surgeon accesses the appropriate brain surface. For direct bypass, a scalp artery is connected microsurgically to a suitable cerebral artery. For indirect surgery, vascularised tissue is positioned next to the brain to encourage additional blood vessels to grow. A combined operation incorporates both. The surgical opening is reconstructed while preserving the new blood supply."
+    },
+    {
+     "t": "h3",
+     "x": "Monitoring after surgery"
+    },
+    {
+     "t": "p",
+     "x": "The team checks neurological function and assesses perfusion or graft flow as indicated. New symptoms require prompt investigation because reduced blood flow and excessive local blood flow can produce similar clinical changes but require different management. [3,4]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of moyamoya revascularisation surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "STA-MCA direct bypass",
+       "Provides additional blood flow immediately if patent; requires suitable small arteries and microsurgical expertise"
+      ],
+      [
+       "EDAS (encephaloduroarteriosynangiosis)",
+       "Uses vascularised scalp artery and adjacent tissues to promote delayed collateral development"
+      ],
+      [
+       "EMS (encephalomyosynangiosis)",
+       "Uses vascularised temporal muscle as a source of indirect circulation"
+      ],
+      [
+       "Pial synangiosis",
+       "Indirect approach often considered in children; depends on biological collateral growth"
+      ],
+      [
+       "Combined bypass",
+       "Provides immediate flow and a potential wider long-term collateral network"
+      ],
+      [
+       "Additional territory revascularisation",
+       "Selected frontal or posterior territory procedures when conventional coverage is insufficient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Typical STA-MCA surgery uses native vessels rather than a manufactured vascular implant. In adults, indirect growth can be less predictable; in small children, direct vessel size can be limiting. A technically successful operation does not eliminate the need for long-term surveillance. [3,4]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intraoperative fluorescence angiography and micro-Doppler assessment can help confirm blood movement across a direct bypass. Monitoring and flow measurements complement rather than replace surgical expertise."
+    },
+    {
+     "t": "p",
+     "x": "Non-invasive perfusion MRI, including arterial spin labelling, can support assessment of brain blood supply without injected contrast in selected protocols. Delayed arterial arrival in moyamoya can complicate interpretation, so imaging must be correlated with other findings. Research continues into genetic susceptibility, including RNF213 variants, and mechanisms underlying collateral development. Genetic findings do not independently establish the need for surgery; testing is individualised. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "The 2025 AMORE registry analysis reported disease progression at 5.9% per patient-year in its initially asymptomatic cohort, emphasising the value of continued follow-up. [8] No gene therapy or regenerative injection is established as a replacement for conventional revascularisation. Any proposed experimental intervention requires separate evidence and regulatory assessment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Bilateral, progressive and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treating one hemisphere does not automatically protect the other. Staged surgery permits recovery and reassessment; simultaneous treatment may suit selected cases. Both hemispheres require evaluation."
+    },
+    {
+     "t": "p",
+     "x": "If symptoms persist after surgery, the cause may be insufficient collateral formation, a narrowed or blocked direct bypass, disease progression, another stroke mechanism or a territory not covered by the original reconstruction. MRI, perfusion testing and angiography can clarify whether revision or additional revascularisation is warranted. Previous incisions, existing collaterals and operative records inform revision planning."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Stroke prevention, independence, cognition, bypass flow and surgical safety are distinct outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "JAM randomised trial, 2014 [5]",
+       "In 80 Japanese adults with prior haemorrhage, annual recurrent bleeding was 2.7% after direct bypass versus 7.6% with conservative care over five years. The small trial had borderline statistical results; it does not establish benefit for every presentation."
+      ],
+      [
+       "AMORE registry, 2023 [6]",
+       "Among initially asymptomatic patients followed for five years, confirmed moyamoya hemispheres had an annual stroke risk of about 1%. This observational result supports individualised surveillance, not a universal indication for preventive surgery."
+      ],
+      [
+       "Paediatric meta-analysis, 2024 online publication [7]",
+       "Across 22 studies (1,091 children, median follow-up 35.7 months), surgery was associated with lower odds of ischaemic stroke than conservative care (OR 0.33 in the relevant comparison). No clear clinical advantage of direct/combined over indirect surgery was established."
+      ],
+      [
+       "Adult proportional meta-analysis, 2026 [9]",
+       "In 31 case series involving 3,788 patients, mean follow-up was approximately 31 months. Differences in reported postoperative stroke, seizure, haemorrhage and hyperperfusion across the three approaches were not statistically significant."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selection differences and heterogeneous reporting limit these pooled studies. Individual benefit depends on presentation, anatomy and existing injury. Ask about audited outcomes in comparable patients rather than a single success percentage."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of moyamoya revascularisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment and careful management of brain perfusion before, during and after surgery help reduce avoidable risk. Temporary scalp discomfort, fatigue, swelling or numbness near the incision may occur. Children may need additional support with hydration, anxiety and pain control during recovery."
+    },
+    {
+     "t": "p",
+     "x": "Important risks include ischaemic stroke, intracranial bleeding, seizures and cerebral hyperperfusion syndrome, in which excessive local blood flow can cause neurological symptoms or haemorrhage. A direct bypass may narrow or close; indirect collaterals may develop inadequately. Wound healing difficulties, infection, fluid leakage and anaesthetic complications are also possible. Some complications may lead to permanent neurological disability or death."
+    },
+    {
+     "t": "p",
+     "x": "New neurological symptoms should never be assumed to represent normal recovery. The treating team uses clinical assessment and suitable imaging to distinguish causes and guide management. Risk varies with age, prior stroke, disease distribution and the planned reconstruction. [4,9]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Neurological observation, wound care, perfusion assessment, safe mobilisation"
+      ],
+      [
+       "Following weeks",
+       "Gradual activity, medication review, symptom monitoring and outpatient wound assessment"
+      ],
+      [
+       "Following months",
+       "Assess bypass and collateral development; continue rehabilitation or educational support"
+      ],
+      [
+       "Long-term",
+       "Monitor disease progression, untreated territories, cognition and recurrent symptoms"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy, occupational therapy and speech therapy may be needed after stroke. Children may need a graded school return and learning support. Families should receive specific instructions on maintaining hydration, managing fever or vomiting, and activity restrictions. Return to sport, work and driving requires clinical clearance. Existing neurological injury may persist."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for sudden weakness, speech difficulty, severe new headache, seizure, unusual drowsiness or loss of consciousness. Contact the treating team promptly for fever, wound discharge or increasing redness. Flying requires explicit medical clearance based on neurological stability, wound condition and follow-up plans."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for moyamoya revascularisation surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to appropriate vascular expertise"
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya is uncommon and its management requires more than general brain surgery. Selected Indian specialist centres provide direct and indirect cerebral revascularisation, with experience in adult and childhood disease. An Indian public specialist institute's moyamoya programme describes both approaches for patients. [10] This supports local availability, not a claim of uniform expertise or outcomes across India."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated evaluation and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "For families travelling from overseas, the ability to arrange vascular imaging, cerebral perfusion assessment, stroke consultation and neurosurgical review within one care pathway may be useful. Paediatric neuroanaesthesia, intensive care and rehabilitation are particularly important when a young child has recurrent ischaemia or developmental difficulties. Adults who have experienced a haemorrhage may need a different pathway involving vascular neurology and critical care. Confirm that the specific tests and support required are available at the proposed facility."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may offer an affordable option for some patients, but costs should be compared for the entire episode, including investigations, possible bilateral operations and follow-up. Accreditation can inform hospital assessment; it does not replace procedure-specific experience. Confirm current accreditation directly if it matters to your decision. Ask about planned admission dates, emergency arrangements and rehabilitation access before booking travel. A safe plan should include a local neurologist or neurosurgeon who can continue surveillance after your return. If urgent stroke treatment is required, seek it locally instead of travelling internationally."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of moyamoya revascularisation in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs vary by bypass technique, number of hemispheres treated and existing neurological injury. Paediatric anaesthesia, repeat angiography, intensive monitoring and rehabilitation may affect the total."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation item",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Preoperative investigations",
+       "Whether angiography, reserve testing and blood tests are included"
+      ],
+      [
+       "Surgical and anaesthetic fees",
+       "Technique, side, number of operations and consumables"
+      ],
+      [
+       "Hospital stay",
+       "Room category, neurocritical care and expected duration"
+      ],
+      [
+       "Postoperative care",
+       "Imaging, medicines, rehabilitation and follow-up appointments"
+      ],
+      [
+       "Additional expenses",
+       "Extended admission, unexpected intervention, accommodation, flights and attendant expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised estimate distinguishing each operation and potential changes after investigation. Additional care may change the final expense."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a cerebrovascular team experienced in both direct and indirect reconstruction, including age-appropriate care. Ask whether the team routinely evaluates perfusion, has access to neuroangiography and can investigate acute postoperative neurological changes. Experience with fragile collateral networks, complex bilateral disease and preservation of donor arteries is particularly relevant."
+    },
+    {
+     "t": "p",
+     "x": "Ask why the operation is proposed and how outcomes will be measured. Confirm paediatric intensive care and developmental rehabilitation for children, or haemorrhage and vascular management for adults. Seek an independent opinion if indications remain uncertain. Reputation alone does not establish suitability."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your moyamoya treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, collect original MRI/MRA and angiography files in DICOM format, perfusion reports, stroke discharge summaries, current medicines and details of associated diseases. Parents should include developmental and educational assessments where available. The local treating doctor should advise whether the patient is stable for international travel."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, further imaging may change the plan. Choose flexible accommodation near the hospital. Before discharge, request written instructions on medicines, hydration, activity, wound care and emergency symptoms. Arrange follow-up imaging and a local specialist appointment before departure. Take operative reports and imaging copies home."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning moyamoya surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A moyamoya diagnosis, whether in a child or an adult, brings immense worry for the whole family, yet you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your angiography, perfusion studies and stroke records for specialist evaluation. For children, we arrange age-appropriate opinions; for adults, we facilitate assessment of ischaemic or haemorrhagic presentation and discussion of direct, indirect, combined or non-operative care, clarifying bilateral surgery and extra tests while specialists decide suitability and timing. We also provide personalised written estimates specifying one-side coverage, further angiography, neurocritical care and rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation, admission, discharge and rehabilitation, thoughtfully supporting parents' needs during extended paediatric recovery through a dedicated hospital contact."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange follow-up reviews, records and the doctors' fitness-to-travel assessment, as medical decisions always rest with clinicians. We encourage a clear plan for future perfusion imaging, medication, developmental or stroke rehabilitation and monitoring the untreated side, staying connected afterwards. Have a question or scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is moyamoya disease curable with surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Surgery can improve blood supply and reduce future stroke risk in selected patients. It does not reliably reverse the underlying progressive arterial disease."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is moyamoya always inherited?"
+    },
+    {
+     "t": "p",
+     "x": "No. Genetic susceptibility can contribute, but many patients have no known family history. Discuss whether family assessment is appropriate with your specialist."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does my child need direct or indirect surgery?"
+    },
+    {
+     "t": "p",
+     "x": "The choice depends on vessel size, affected territory, perfusion, prior strokes and the team's experience. Both methods are established in paediatric care."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can an adult have indirect surgery alone?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected circumstances. Direct or combined techniques may be preferred when suitable because indirect collateral growth can be less predictable in adults."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can surgery prevent another brain haemorrhage?"
+    },
+    {
+     "t": "p",
+     "x": "Direct bypass has evidence of reducing recurrent bleeding in selected adults with haemorrhagic moyamoya. Individual risks and likely benefit require assessment. [5]"
+    },
+    {
+     "t": "h3",
+     "x": "6. Is surgery necessary if there are no symptoms?"
+    },
+    {
+     "t": "p",
+     "x": "Not automatically. Surveillance may be suitable; impaired circulation, high-risk vascular findings or progression may change the recommendation."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will both sides need surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Each hemisphere requires assessment of symptoms, anatomy and perfusion. Treatment may be staged if both sides need intervention."
+    },
+    {
+     "t": "h3",
+     "x": "8. How soon do indirect bypass vessels develop?"
+    },
+    {
+     "t": "p",
+     "x": "New collateral connections generally develop over several months. Follow-up imaging determines whether adequate circulation has developed."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will aspirin be needed after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "It depends on the presentation, bypass technique and bleeding risk. Follow the individual prescription and do not stop medication independently."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can surgery restore lost speech or movement?"
+    },
+    {
+     "t": "p",
+     "x": "Some improvement may occur with recovery and rehabilitation, but established brain injury may be permanent. Prevention of further damage remains the principal objective."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can a patient fly shortly after a TIA or stroke?"
+    },
+    {
+     "t": "p",
+     "x": "Travel must be assessed by the treating team. New or recurrent symptoms require immediate local medical attention rather than overseas travel."
+    },
+    {
+     "t": "h3",
+     "x": "12. Will follow-up be needed after returning home?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Clinical and imaging surveillance helps assess revascularisation, progression and further treatment needs, even when the patient feels well."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for moyamoya surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original brain MRI, angiography, perfusion findings, neurological history and treatment records with Dr Dheeraj Bojwani Consultants for coordination of specialist review, an individualised treatment plan and a written estimate."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Moyamoya Surgery in India | Revascularisation Patient Guide",
+  "H1": "Moyamoya Disease Revascularisation Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/moyamoya-disease-revascularisation-surgery-in-india/",
+  "Primary keyword": "Moyamoya disease revascularisation surgery in India",
+  "Secondary keywords": "Moyamoya surgery cost in India; direct and indirect bypass; paediatric moyamoya treatment; combined cerebral bypass",
+  "Search intent": "Compare surgery options, indications, outcomes, risks, recovery and cost planning",
+  "Meta description": "Learn about moyamoya revascularisation surgery in India, direct and indirect bypass, stroke prevention, recovery and personalised treatment cost guidance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Diagnostic Criteria for Moyamoya Disease – 2021 Revised Version. Neurol Med Chir, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35613882/"
+  },
+  {
+   "n": 2,
+   "text": "Adult Moyamoya Disease and Syndrome: Current Perspectives and Future Directions. AHA/ASA scientific statement. Stroke, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37609846/"
+  },
+  {
+   "n": 3,
+   "text": "European Stroke Organisation guidelines on moyamoya angiopathy. Eur Stroke J, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37021176/"
+  },
+  {
+   "n": 4,
+   "text": "2021 Japanese Guidelines for the Management of Moyamoya Disease. Neurol Med Chir, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9093674/"
+  },
+  {
+   "n": 5,
+   "text": "Effects of extracranial-intracranial bypass for patients with hemorrhagic moyamoya disease: results of the Japan Adult Moyamoya Trial. Stroke, 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24668203/"
+  },
+  {
+   "n": 6,
+   "text": "Five-Year Stroke Risk and Its Predictors in Asymptomatic Moyamoya Disease: AMORE. Stroke, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37216455/"
+  },
+  {
+   "n": 7,
+   "text": "The Management of Symptomatic Moyamoya Disease in Pediatric Patients: A Systematic Review and Meta-Analysis. Neurosurgery, online 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39560368/"
+  },
+  {
+   "n": 8,
+   "text": "Disease progression, transient ischemic attack, and de novo parenchymal lesions in asymptomatic moyamoya disease: five-year AMORE analysis. J Neurosurg, 2025 online.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40367646/"
+  },
+  {
+   "n": 9,
+   "text": "Postoperative seizure, stroke, hemorrhage, and cerebral hyperperfusion syndrome rates in adult patients with moyamoya disease undergoing revascularization: systematic review and proportional meta-analysis. Neurosurg Rev, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41545764/"
+  },
+  {
+   "n": 10,
+   "text": "Sree Chitra Tirunal Institute for Medical Sciences and Technology. Moyamoya disease portal: patient information.",
+   "url": "https://moyamoya.sctimst.ac.in/Information_patients.php"
+  }
+ ]
+}

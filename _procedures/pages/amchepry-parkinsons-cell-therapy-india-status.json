@@ -1,0 +1,69 @@
+{
+ "publish": false,
+ "short_name": "AMCHEPRY Cell Therapy",
+ "fact_pills": [
+  "AMCHEPRY",
+  "Donor stem cells",
+  "Both brain sides",
+  "Better movement",
+  "Image-guided implant",
+  "Usually general",
+  "Depends on the centre",
+  "Immune medicine",
+  "Long follow-up",
+  "Conditional approval",
+  "Not verified in India",
+  "Parkinson's team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head frame guiding cells into the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a fine tube placing cells in the putamen",
+   "caption": "Surgical view: a fine tube places cells in the putamen."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with low dopamine supply in the putamen",
+   "caption": "Before treatment: the putamen has lost its dopamine supply."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with transplanted cells in the putamen",
+   "caption": "After treatment: the cells are meant to make dopamine."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used for planning"
+  },
+  "step-2": {
+   "alt": "Illustration of small openings on the head"
+  },
+  "step-3": {
+   "alt": "Illustration of cells being placed in the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed wound on the head"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Brain target planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small openings made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cells placed in the putamen."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Closed and followed up."
+  }
+ ]
+}

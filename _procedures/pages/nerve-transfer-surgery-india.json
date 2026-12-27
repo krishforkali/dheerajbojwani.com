@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Nerve Transfer Surgery",
+ "fact_pills": [
+  "Wake up muscles",
+  "Donor to target nerve",
+  "Severe nerve injury",
+  "Usually general",
+  "Often several hours",
+  "Short or day surgery",
+  "Splint + training",
+  "Months to over a year",
+  "Based on review",
+  "Nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a donor nerve being joined in the arm"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a donor nerve branch stitched to a muscle nerve",
+   "caption": "Surgical view: a donor branch is joined to the muscle nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of the arm with a high nerve injury and a paralysed muscle",
+   "caption": "Before surgery: a high nerve injury leaves the muscle weak."
+  },
+  "after": {
+   "alt": "Illustrated view of the arm with a transferred branch reaching the muscle",
+   "caption": "After surgery: the new branch can bring signals to the muscle."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the arm"
+  },
+  "step-2": {
+   "alt": "Illustration of nerves being tested with a stimulator"
+  },
+  "step-3": {
+   "alt": "Illustration of the donor and target nerves being joined"
+  },
+  "step-4": {
+   "alt": "Illustration of the arm wound being closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Donor and target nerves planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerves tested."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerves joined under magnification."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Wound closed."
+  }
+ ]
+}

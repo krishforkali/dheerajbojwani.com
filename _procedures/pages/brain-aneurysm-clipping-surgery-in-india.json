@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brain Aneurysm Clipping Surgery",
+ "fact_pills": [
+  "Close off aneurysm",
+  "Open microsurgery",
+  "Permanent clip",
+  "General",
+  "Several hours",
+  "Several days+",
+  "When stable",
+  "Weeks to months",
+  "Several weeks",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull with a clip placed on a brain aneurysm"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of a titanium clip across the neck of a collapsed aneurysm",
+   "caption": "Surgical view: a titanium clip closes the neck of the aneurysm."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a round aneurysm on a brain artery",
+   "caption": "Before surgery: a balloon-like aneurysm on a brain artery."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a clip on the aneurysm and a closed bone flap",
+   "caption": "After surgery: the clip shuts off the aneurysm and the artery stays open."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned skull opening on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments separating an aneurysm from nearby tissue"
+  },
+  "step-3": {
+   "alt": "Illustration of a clip being placed on the neck of the aneurysm"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Skull opening planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Aneurysm identified and separated."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Clip placed on the aneurysm neck."
+  },
+  {
+   "first_step": 6,
+   "label": "Step 6",
+   "caption": "Skull opening closed."
+  }
+ ]
+}

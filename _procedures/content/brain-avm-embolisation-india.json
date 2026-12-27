@@ -1,0 +1,829 @@
+{
+ "source": "Neuro_062_Brain_AVM_Embolisation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 062",
+ "title": "Brain AVM Embolisation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of brain AVM embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain arteriovenous malformation (AVM) is an abnormal arterial-to-venous connection that may cause seizures, neurological symptoms or intracranial bleeding. Some AVMs are discovered incidentally."
+    },
+    {
+     "t": "p",
+     "x": "Brain AVM embolisation is a catheter-based procedure that reduces or stops circulation through selected abnormal vessels using a material delivered from inside the blood vessels. Unlike open removal of an AVM, this treatment usually does not require a craniotomy. However, it may form one stage of a treatment programme that also includes surgery or focused radiation."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment of treatment goals, alternatives and recovery requirements before stable international patients travel to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Brain AVM embolisation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Endovascular embolisation of a cerebral arteriovenous malformation"
+      ],
+      [
+       "Primary objective",
+       "Close selected abnormal vascular connections or, in suitable cases, the entire AVM"
+      ],
+      [
+       "Access",
+       "Usually an artery at the wrist or groin; selected procedures use venous access"
+      ],
+      [
+       "Anaesthesia",
+       "Frequently general anaesthesia; individual assessment determines suitability"
+      ],
+      [
+       "Procedure duration",
+       "Often several hours, depending on anatomy and treatment extent"
+      ],
+      [
+       "Number of sessions",
+       "One or multiple sessions, according to the overall treatment plan"
+      ],
+      [
+       "Hospitalisation",
+       "Often a few days for uncomplicated elective care; longer after haemorrhage or neurological complications"
+      ],
+      [
+       "Early recovery",
+       "Days to weeks; rehabilitation may extend over months after brain injury"
+      ],
+      [
+       "Closure assessment",
+       "Cerebral angiography and subsequent imaging as appropriate"
+      ],
+      [
+       "Planning stay in India",
+       "Depends on treatment stages, neurological status and fitness to travel"
+      ],
+      [
+       "Treating specialists",
+       "Neurointerventional specialist, cerebrovascular neurosurgeon and multidisciplinary team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative estimates, not fixed schedules."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain AVMs and abnormal blood flow",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Normally, blood flows from arteries through capillaries, supplying oxygen to tissue, before entering veins. In a typical brain AVM, a tangled network called the nidus bypasses this capillary circulation. Feeding arteries supply the nidus and draining veins carry blood away."
+    },
+    {
+     "t": "p",
+     "x": "High-flow shunting can expose veins to abnormal haemodynamic stress. Some lesions contain aneurysms within the nidus or on associated arteries, while others have restricted venous drainage. These features can affect bleeding risk and procedural planning. Haemorrhage can injure brain tissue and cause sudden neurological disability. Seizures may arise from irritation of adjacent brain tissue, including after previous bleeding. [1]"
+    },
+    {
+     "t": "p",
+     "x": "An AVM differs from an isolated brain aneurysm, a cavernous malformation or a dural arteriovenous fistula. Each requires a different assessment."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and treatment objectives for brain AVM embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical scenario",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Ruptured brain AVM",
+       "Address a suspected source of bleeding and plan definitive treatment"
+      ],
+      [
+       "AVM with associated aneurysm",
+       "Treat a selected vulnerable vascular component where feasible"
+      ],
+      [
+       "AVM planned for microsurgery",
+       "Reduce difficult-to-control arterial supply before removal"
+      ],
+      [
+       "Selected AVM planned for radiosurgery",
+       "Reduce a suitable target or treat a particular high-risk feature"
+      ],
+      [
+       "Small, favourably configured AVM",
+       "Consider complete endovascular closure when appropriate"
+      ],
+      [
+       "Complex high-flow AVM",
+       "Individualised staged treatment or limited symptom-directed intervention"
+      ],
+      [
+       "Residual AVM after earlier treatment",
+       "Evaluate persistent shunting and the feasibility of further treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Partial embolisation is not equivalent to elimination of future haemorrhage risk. Its purpose should be explained before intervention."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for embolisation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selection considers prior bleeding, age, health, neurological function and vascular anatomy. Specialists assess whether abnormal vessels can be treated while preserving normal circulation and whether the overall benefit justifies the risks."
+    },
+    {
+     "t": "p",
+     "x": "The Spetzler-Martin grading system uses nidus size, proximity to functionally important brain regions and deep venous drainage to estimate microsurgical difficulty. It is not a standalone embolisation suitability score. Catheter accessibility, associated aneurysms and the relationship between normal and abnormal vessels also matter."
+    },
+    {
+     "t": "p",
+     "x": "Not every incidentally identified AVM warrants intervention. Observation may be more appropriate where the likely harm of treatment outweighs its benefit. Contrast reactions, impaired kidney function, pregnancy or significant medical instability can affect investigation or treatment planning."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent local care"
+    },
+    {
+     "t": "p",
+     "x": "A sudden severe headache, new weakness, speech disturbance, loss of consciousness or a first seizure requires immediate medical assessment. Suspected brain haemorrhage or stroke must be treated locally without waiting for overseas arrangements."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical management and treatment alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Management option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Clinical observation",
+       "Selected unruptured AVMs with unfavourable intervention risk"
+      ],
+      [
+       "Antiseizure treatment",
+       "Management of associated seizures; does not eliminate the AVM"
+      ],
+      [
+       "Microsurgical resection",
+       "Accessible lesions where removal offers an acceptable risk profile"
+      ],
+      [
+       "Stereotactic radiosurgery (SRS)",
+       "Selected smaller lesions, including some in deep or functionally important regions"
+      ],
+      [
+       "Embolisation followed by surgery",
+       "Selected lesions where reducing specific arterial supply may help resection"
+      ],
+      [
+       "Embolisation followed by SRS",
+       "Selected cases with a specific target-reduction or risk-directed objective"
+      ],
+      [
+       "Embolisation alone",
+       "Carefully selected anatomy where complete closure appears achievable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The ARUBA randomised trial supports caution with preventive intervention for unruptured AVMs. It compared observation and medical treatment against various invasive strategies, rather than testing one embolisation technique in isolation. [3]"
+    },
+    {
+     "t": "p",
+     "x": "Radiosurgery closes vessels gradually; bleeding risk persists during this interval. After rupture, the timing of definitive treatment depends on clinical stability and anatomy."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before embolisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Documents existing deficits and functional baseline"
+      ],
+      [
+       "Non-contrast CT brain",
+       "Detects acute haemorrhage, swelling or hydrocephalus"
+      ],
+      [
+       "MRI brain",
+       "Defines surrounding brain tissue, prior injury and anatomical relationships"
+      ],
+      [
+       "CT or MR angiography",
+       "Provides non-invasive vascular mapping and follow-up information"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Detailed dynamic assessment of feeding arteries, nidus, draining veins and residual shunting"
+      ],
+      [
+       "Three-dimensional angiographic imaging",
+       "Helps clarify complex vascular relationships when required"
+      ],
+      [
+       "Blood tests and kidney function",
+       "Assess clotting, blood counts and contrast-related considerations"
+      ],
+      [
+       "Anaesthetic and medical assessment",
+       "Identifies medical conditions affecting procedural safety"
+      ],
+      [
+       "Seizure and functional assessment",
+       "Guides medication, rehabilitation and baseline outcome evaluation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DSA reveals the sequence of abnormal circulation. [2] Recent haemorrhage may obscure part of the lesion, requiring repeat assessment. Bring original DICOM images, not just written reports."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is brain AVM embolisation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Treatment planning and preparation"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews angiography, confirms treatment goals and plans anaesthesia, access and neurological monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Catheter-based access"
+    },
+    {
+     "t": "p",
+     "x": "A specialist introduces a catheter through a blood vessel and guides it using live X-ray imaging. A finer catheter reaches a selected part of the abnormal circulation. Contrast images help confirm the relevant vascular anatomy."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Embolisation and circulation assessment"
+    },
+    {
+     "t": "p",
+     "x": "An appropriate embolic material is delivered to block the intended abnormal vascular component. The team monitors circulation and assesses whether the planned endpoint can be achieved without unacceptable risk to nearby vessels."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Completion imaging and observation"
+    },
+    {
+     "t": "p",
+     "x": "Angiographic images document the result and any remaining abnormal flow. The access site is secured and the patient is transferred for neurological observation, blood pressure management and assessment of recovery from anaesthesia. Further imaging is arranged as clinically indicated."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of embolisation and materials",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or material",
+      "Role and considerations"
+     ],
+     "rows": [
+      [
+       "Transarterial embolisation",
+       "Most established access route for delivery to abnormal arterial supply"
+      ],
+      [
+       "Presurgical embolisation",
+       "Adjunct intended to make selected aspects of resection more manageable"
+      ],
+      [
+       "Targeted embolisation",
+       "Addresses a specific feature, such as a suspected bleeding-related aneurysm"
+      ],
+      [
+       "Staged embolisation",
+       "Divides treatment into separate sessions when judged appropriate"
+      ],
+      [
+       "Ethylene vinyl alcohol (EVOH) copolymer",
+       "Non-adhesive liquid embolic material that forms a cast within treated vessels"
+      ],
+      [
+       "N-butyl cyanoacrylate (NBCA)",
+       "Adhesive liquid embolic agent with different handling characteristics"
+      ],
+      [
+       "Coils",
+       "May be used for particular vascular targets or as adjuncts; not a substitute for nidus closure"
+      ],
+      [
+       "Transvenous embolisation",
+       "Specialised approach for highly selected lesions; comparative evidence remains limited"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Choice of agent is influenced by vessel anatomy, the desired treatment endpoint, local authorisation and operator experience. More extensive deposition of material is not necessarily a better result if normal circulation is endangered. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Three-dimensional neuroangiography, modern microcatheters and different embolic formulations can assist treatment planning and access. Benefit depends on anatomy and operator experience."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA approved the Onyx Liquid Embolic System in 2005 for presurgical brain AVM embolisation. [4] This indication should not be interpreted as universal approval for stand-alone curative treatment or for every newer formulation. India-specific authorisation, device availability and the proposed use should be confirmed with the hospital."
+    },
+    {
+     "t": "p",
+     "x": "Transvenous approaches and other specialised flow-control methods have broadened the technical possibilities for certain difficult lesions. Their place relative to surgery, radiosurgery and observation remains an evolving area of investigation. [2] They should not be advertised as routine solutions for otherwise untreatable AVMs."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex AVMs, staged and repeat treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Large or diffuse lesions can share blood supply with functional brain tissue, have multiple arterial sources or drain through deep veins. These features may make complete embolisation hazardous. A team may recommend limited treatment of a selected component, several procedures, direct surgery, radiosurgery or observation instead of attempting closure at all costs."
+    },
+    {
+     "t": "p",
+     "x": "A residual AVM can remain after apparently substantial flow reduction. Previous embolic material may affect visibility or catheter access during subsequent procedures. Recanalisation and recurrence can occur even after an initially reassuring result, particularly requiring attention in younger patients. The next step depends on repeat imaging and the risks of further intervention."
+    },
+    {
+     "t": "p",
+     "x": "Before travel, clarify treatment intent, anticipated intervals between stages and criteria for reassessment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success has different meanings: successful delivery of embolic material, elimination of a selected risk feature, complete angiographic obliteration, absence of subsequent bleeding, and preserved neurological independence. These endpoints should be reported separately."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "Intent-to-cure review, 2019 [5]",
+       "Among 597 patients with 598 AVMs, immediate complete closure was reported in 45.8% of the entire cohort; clinical complications occurred in 24.1%. Heterogeneous historical series limit individual prediction."
+      ],
+      [
+       "ARUBA final follow-up, 2020 [3]",
+       "In 226 adults with unruptured AVMs, death or symptomatic stroke affected 15/110 medically managed patients versus 41/116 assigned to intervention over a mean 50.4 months. Mixed treatment strategies limit technique-specific conclusions."
+      ],
+      [
+       "Pre-SRS meta-analysis, 2024 [6]",
+       "Across 12,088 patients, obliteration was 49.44% with prior embolisation versus 61.42% with SRS alone. Larger and previously ruptured AVMs were more often embolised."
+      ],
+      [
+       "Long-term comparative study, Nov 2026 [7]",
+       "In 218 matched patients (573 eligible overall; median follow-up 6.3 years), complete closure was 94.4% after surgery versus 67.0% after transarterial embolisation. Functional dependence (mRS >2) was 6.4% in both groups. Non-randomised comparison."
+      ],
+      [
+       "Preoperative cohort, 2026 [8]",
+       "In 104 patients, adjusted 90-day outcomes showed no clear advantage from adding embolisation. Only 13 underwent combined treatment, limiting precision."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A 2022 systematic review also identified insufficient comparative evidence to establish routine preoperative embolisation benefit. [9] Discuss the individual likelihood of full closure, permanent disability and additional treatment separately."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of brain AVM embolisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised vascular assessment, careful treatment planning and close neurological observation help manage procedural risks. Temporary fatigue, headache, nausea or discomfort at the catheter entry site may occur. Monitoring is particularly important when a substantial change in cerebral circulation has been produced."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding from the AVM or a blood vessel, ischaemic stroke from unintended blockage of normal circulation, seizures and brain swelling. Disturbance of venous outflow can cause dangerous changes in pressure. Some complications can lead to lasting neurological disability or death. Other risks include vascular access injury, contrast reactions, kidney injury, infection, radiation exposure and anaesthesia-related problems. A catheter or embolic material may occasionally become displaced or retained."
+    },
+    {
+     "t": "p",
+     "x": "Treatment may be stopped or modified when safe completion becomes doubtful. Remaining abnormal circulation requires an explicit follow-up plan. The clinical team explains the material risks for your lesion, including the combined risk when further surgery or radiosurgery is intended."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "First hours to days",
+       "Neurological checks, access-site observation and blood pressure management"
+      ],
+      [
+       "Early period after discharge",
+       "Gradual activity, wound care and medication review according to instructions"
+      ],
+      [
+       "Following weeks",
+       "Review of headaches, seizures, stamina and any new or pre-existing deficits"
+      ],
+      [
+       "Between treatment stages",
+       "Reassessment of vascular findings and readiness for further intervention"
+      ],
+      [
+       "Longer-term follow-up",
+       "Imaging confirmation of closure, seizure review and rehabilitation where needed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients without neurological injury may recover relatively quickly after elective embolisation. Recovery following brain haemorrhage or stroke can be substantially longer. Physiotherapy, speech and language therapy, occupational therapy and cognitive rehabilitation may be appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency medical care for sudden severe headache, weakness, difficulty speaking, seizure, altered consciousness or significant access-site bleeding. Follow the treating team's instructions about lifting, driving, bathing and prescribed medicines. Do not discontinue antiseizure medication without clinical advice. Air travel requires individual clearance, particularly after recent bleeding, new neurological symptoms or planned additional treatment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brain AVM embolisation?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary neurovascular assessment"
+    },
+    {
+     "t": "p",
+     "x": "Complex AVMs may benefit from review by both an endovascular specialist and a cerebrovascular neurosurgeon, with radiosurgery expertise available when relevant. Selected Indian tertiary services offer cerebral angiography, AVM embolisation and intensive care; an official Indian neurointerventional service listing documents these capabilities. [10] This does not establish equivalent experience across all hospitals."
+    },
+    {
+     "t": "h3",
+     "x": "Access to integrated care"
+    },
+    {
+     "t": "p",
+     "x": "For patients with a difficult lesion, the ability to coordinate imaging, anaesthetic assessment and alternative treatments in one programme can be important. Ask whether the same team will review the angiographic endpoint after each embolisation and whether emergency neurosurgical treatment is available if required. Where radiosurgery is being considered, confirm access and the likely interval before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "India may offer competitive written estimates for selected elective procedures. However, a quotation for one embolisation session may not reflect the full cost of AVM treatment. Compare the planned sequence, material requirements, expected admission and follow-up arrangements before choosing. Accreditation can support institutional quality assessment but does not replace procedure-specific experience or published evidence."
+    },
+    {
+     "t": "p",
+     "x": "For families travelling from abroad, rehabilitation access, accommodation near the treating centre and a coordinated schedule can reduce logistical difficulties. Stable patients may explore these options through specialist review before departure. If an AVM has recently ruptured or neurological symptoms are worsening, immediate local care takes priority over travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brain AVM embolisation in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on the number of planned sessions, complexity of angiography, catheter and embolic material requirements, anaesthesia, hospitalisation and neurocritical care. Additional surgery, radiosurgery or rehabilitation can change the overall budget considerably."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Diagnostic angiography",
+       "Whether a separate study and specialist consultation are included"
+      ],
+      [
+       "Embolisation",
+       "Professional fees, angiography suite, anaesthesia and consumables"
+      ],
+      [
+       "Embolic materials",
+       "Whether the anticipated quantity and any additional materials are covered"
+      ],
+      [
+       "Admission",
+       "Room category, monitoring, intensive care and routine investigations"
+      ],
+      [
+       "Additional treatment",
+       "Separate cost of further sessions, surgery or radiosurgery"
+      ],
+      [
+       "Aftercare",
+       "Follow-up imaging, rehabilitation, medication and extended admission"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Accommodation, international transport, attendant expenses and unexpected treatment may be excluded. We assist with personalised written estimates rather than a fixed package price, particularly when the final number of sessions cannot be predicted before angiographic assessment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a neurointerventional team experienced in brain AVM treatment rather than general vascular procedures alone. Ask about the proposed treatment intent, relevant case experience, the availability of cerebrovascular surgery and how the team reviews adverse events and angiographic outcomes."
+    },
+    {
+     "t": "p",
+     "x": "Confirm neuroangiography, anaesthesia, neurocritical care, emergency neurosurgery, accreditation, device procurement and rehabilitation pathways. A multidisciplinary case discussion is especially useful when embolisation alone is recommended despite complex anatomy."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, gather original CT, MRI and angiographic studies, medical summaries, seizure history and previous treatment details. Obtain a specialist opinion and establish whether the case is stable enough for elective travel. Clarify the possible need for a companion, repeated admission and local follow-up."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, repeat investigations may be needed. Keep return bookings flexible. Before discharge, request procedure reports, embolic material details, medication instructions, follow-up imaging dates and a plan for emergency care after returning home."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning brain AVM embolisation in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Planning brain AVM embolisation involves understanding whether treatment is single-step or staged, yet you should not have to sort this out alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your vascular images for specialist review and second opinions comparing observation, embolisation, open surgery and radiosurgery across suitable centres. We encourage written clarity on whether embolisation aims to close the entire AVM or prepare for another procedure, and obtain personalised estimates detailing angiography, embolic materials, anaesthesia, additional sessions and planned treatments—noting schedules and estimates may change after clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patients and attendants, airport transfers, suitable accommodation, language interpretation where required, appointments, admission and discharge through a dedicated contact, supporting families staying between treatment stages and organising advised neurological rehabilitation so you can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange the clinicians' travel-fitness review—as clinical decisions always remain with qualified doctors—and help you collect complete records and imaging. Afterwards, we facilitate ongoing communication with your Indian specialists alongside local clinical follow-up. Have a question or vascular images ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is brain AVM embolisation open brain surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is usually performed through a blood vessel using catheters. Some patients subsequently need open microsurgical removal."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can embolisation permanently cure an AVM?"
+    },
+    {
+     "t": "p",
+     "x": "Complete closure is possible in selected cases. Follow-up vascular imaging is needed to confirm the result and assess recurrence."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does every unruptured AVM need treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. Observation can be appropriate when intervention risks exceed the expected benefit. A specialist team assesses the individual circumstances."
+    },
+    {
+     "t": "h3",
+     "x": "4. Why might embolisation be performed before surgery?"
+    },
+    {
+     "t": "p",
+     "x": "It may reduce blood supply from selected vessels that are challenging to address during resection. It is not routinely beneficial for every lesion."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is embolisation required before radiosurgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not always. Some smaller AVMs are better suited to radiosurgery alone. The team should explain any particular reason to add embolisation."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will the procedure stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "Seizure control may change after treatment, but improvement is not guaranteed. Medication and neurological follow-up may still be necessary."
+    },
+    {
+     "t": "h3",
+     "x": "7. Why do I need multiple sessions?"
+    },
+    {
+     "t": "p",
+     "x": "Some lesions cannot be treated safely in one session. A staged strategy may be considered, with reassessment after each procedure."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is Onyx suitable for all AVMs?"
+    },
+    {
+     "t": "p",
+     "x": "No. The appropriate embolic agent depends on anatomy, clinical objectives, authorisation and operator judgement."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can an AVM bleed after partial embolisation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Persistent shunting can remain a source of haemorrhage. Ask about the intended definitive treatment and interval precautions."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will I need another angiogram?"
+    },
+    {
+     "t": "p",
+     "x": "Often yes. DSA can confirm whether abnormal flow remains, even when other imaging appears reassuring. Timing is individualised."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I fly home after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Only when the treating team considers travel safe, taking into account neurological stability, recent haemorrhage, access-site healing and further planned treatment."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can a child undergo embolisation?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children may benefit, but paediatric neurovascular expertise and longer-term surveillance are particularly important. Adult outcome data do not directly predict childhood results."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain AVM embolisation in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original angiograms, MRI and CT studies, clinical history and previous treatment reports with Dr Dheeraj Bojwani Consultants. We facilitate specialist review, treatment-option comparison and an individual estimate. Recommendations remain subject to assessment by qualified clinicians."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brain AVM Embolisation in India | Treatment and Recovery",
+  "H1": "Brain AVM Embolisation in India for International Patients",
+  "URL slug": "/neurosurgery/brain-avm-embolisation-india/",
+  "Primary keyword": "brain AVM embolisation in India",
+  "Secondary keywords": "cerebral AVM embolisation; brain AVM endovascular treatment; AVM embolisation cost in India",
+  "Search intent": "Clinical treatment options, outcomes, recovery and personalised cost planning",
+  "Meta description": "Explore brain AVM embolisation in India, treatment options, risks, recovery, clinical evidence and personalised cost estimates for international patients.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "AHA/ASA. Management of Brain Arteriovenous Malformations: Scientific Statement. 2017.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28642352/"
+  },
+  {
+   "n": 2,
+   "text": "SNIS. Endovascular treatment in the multimodality management of brain AVMs: standards and guidelines. 2022.",
+   "url": "https://jnis.bmj.com/content/14/11/1118"
+  },
+  {
+   "n": 3,
+   "text": "ARUBA trial: final follow-up of medical management with or without intervention. 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32562682/"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. Onyx Liquid Embolic System, PMA P030004. 2005.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030004"
+  },
+  {
+   "n": 5,
+   "text": "Embolization of brain arteriovenous malformations with intent to cure: systematic review. 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30717053/"
+  },
+  {
+   "n": 6,
+   "text": "Radiosurgery with prior embolization versus radiosurgery alone: systematic review and meta-analysis. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37796184/"
+  },
+  {
+   "n": 7,
+   "text": "Long-term outcomes of brain AVMs after microsurgery or transarterial embolization. 30 November 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129562/"
+  },
+  {
+   "n": 8,
+   "text": "Microsurgical resection with or without preoperative embolization: 10-year observational cohort. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41690057/"
+  },
+  {
+   "n": 9,
+   "text": "Preoperative embolisation of brain arteriovenous malformations: systematic review and meta-analysis. 2022.",
+   "url": "https://link.springer.com/article/10.1007/s10143-022-01766-8"
+  },
+  {
+   "n": 10,
+   "text": "Mahatma Gandhi University of Medical Sciences and Technology. Neuro Radiology services, India.",
+   "url": "https://www.mgumst.org/department/neuro-radiology/overview"
+  }
+ ]
+}

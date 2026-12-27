@@ -1,0 +1,779 @@
+{
+ "source": "Neuro_085_Staged_Bilateral_Focused_Ultrasound_Treatment_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 085",
+ "title": "Staged Bilateral Focused Ultrasound Treatment in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of staged bilateral focused ultrasound treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "After successful treatment of one shaking hand, patients may still struggle with tasks requiring both hands. Staged bilateral magnetic resonance-guided focused ultrasound (MRgFUS) offers selected adults a separate procedure to treat symptoms on the previously untreated side. A different target may address Parkinson’s motor complications."
+    },
+    {
+     "t": "p",
+     "x": "Unlike deep brain stimulation (DBS), focused ultrasound creates permanent thermal lesions rather than delivering adjustable electrical stimulation. Staging allows recovery and assessment between procedures; it does not eliminate the cumulative neurological risks. Successful first treatment does not justify a second automatically. We facilitate independent specialist assessment of both the expected functional benefit and the potential consequences of bilateral treatment before international travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Staged bilateral focused ultrasound: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal indications",
+       "Selected medication-refractory essential tremor (ET); specific Parkinson’s motor complications"
+      ],
+      [
+       "Approach",
+       "MRI-guided transcranial thermal ablation in two separate sessions"
+      ],
+      [
+       "ET target",
+       "Ventral intermediate nucleus (VIM) of the thalamus"
+      ],
+      [
+       "Parkinson’s target",
+       "Pallidothalamic tract for the specific staged indication"
+      ],
+      [
+       "Minimum interval",
+       "US Exablate label: nine months for ET; six months for Parkinson’s tractotomy [1]"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake with local frame-site anaesthesia and supportive medication"
+      ],
+      [
+       "Treatment time",
+       "Several hours per session including preparation and imaging"
+      ],
+      [
+       "Hospitalisation",
+       "Day care or overnight observation when medically suitable"
+      ],
+      [
+       "Recovery",
+       "Days to weeks or longer if neurological effects persist"
+      ],
+      [
+       "International stay",
+       "Separate travel plans; allow screening, recovery and medical clearance"
+      ],
+      [
+       "Specialists",
+       "Movement disorder neurologist, functional neurosurgeon and MRgFUS team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are minimum US label intervals, not travel dates; local authorisation and clinical recovery govern timing."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding bilateral movement symptoms and brain pathways",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Essential tremor is primarily an action tremor, often affecting both upper limbs. The VIM is part of a network carrying signals between cerebellar and motor systems. Interrupting selected pathways can reduce tremor on the opposite side of the body."
+    },
+    {
+     "t": "p",
+     "x": "Parkinson’s disease involves a broader disturbance of movement circuits, with slowness, rigidity, tremor and, in some patients, fluctuations in response to levodopa or involuntary movements. The pallidothalamic tract carries output from the basal ganglia towards the thalamus. Targeting this tract is not equivalent to VIM thalamotomy, and neither procedure restores lost dopamine-producing neurons."
+    },
+    {
+     "t": "p",
+     "x": "Bilateral motor circuits also contribute to articulation, swallowing, coordination and walking. A person who compensates adequately after one lesion may have less reserve after the second. Baseline function and changes following the first procedure matter as much as symptom severity."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and symptoms considered for staged treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential objective or limitation"
+     ],
+     "rows": [
+      [
+       "Bilateral medication-refractory ET",
+       "Reduce disabling tremor in the untreated hand after successful first-side treatment"
+      ],
+      [
+       "Residual two-handed task disability",
+       "Improve activities requiring coordination of both hands"
+      ],
+      [
+       "ET with head or voice tremor",
+       "Possible additional benefit, but less predictable; not a guaranteed indication"
+      ],
+      [
+       "Selected advanced idiopathic Parkinson’s disease",
+       "Address persistent contralateral motor complications through staged tractotomy"
+      ],
+      [
+       "Tremor-dominant Parkinson’s disease",
+       "US VIM indication is unilateral; do not extrapolate the ET bilateral indication"
+      ],
+      [
+       "Atypical parkinsonism or uncertain tremor diagnosis",
+       "Reassess the diagnosis rather than assume benefit from another lesion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for staged bilateral treatment?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Confirm the diagnosis and disabling residual symptoms despite appropriate medical care. Clinicians review the first treatment’s target, imaging, clinical response and complications. They establish whether the untreated side is responsible for disability that matters to the patient."
+    },
+    {
+     "t": "p",
+     "x": "Suitable candidates generally have stable neurological function after the first treatment, sufficient cognitive ability to participate in testing and acceptable speech, swallowing, gait and balance. Skull characteristics, MRI compatibility, bleeding risk, cardiovascular fitness and ability to tolerate the treatment position also matter. Persistent troublesome imbalance, dysarthria, swallowing problems or cognitive deterioration may make a second lesion unsuitable [1,2,3]."
+    },
+    {
+     "t": "p",
+     "x": "Age alone is not a selection test. Frailty, falls, neuropathy and other neurological disease can increase the consequences of even modest changes in walking. For Parkinson’s disease, levodopa response and the nature of residual motor complications require specialist review. Sudden new weakness, difficulty speaking or swallowing, or acute deterioration requires urgent local assessment, not elective medical travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Medication review",
+       "Reassess ET medicines such as propranolol or primidone; optimise Parkinson’s therapy individually"
+      ],
+      [
+       "Occupational therapy",
+       "Adaptive utensils, writing aids and task-specific strategies for residual tremor"
+      ],
+      [
+       "Physiotherapy and speech therapy",
+       "Address gait, balance, communication or swallowing concerns before further intervention"
+      ],
+      [
+       "Botulinum toxin",
+       "Selected focal tremor patterns; weakness or other local effects may limit use"
+      ],
+      [
+       "Unilateral treatment alone",
+       "Sufficient functional improvement or unacceptable additional risk"
+      ],
+      [
+       "DBS",
+       "Adjustable unilateral or bilateral stimulation for suitable patients; requires implants and follow-up"
+      ],
+      [
+       "Radiofrequency lesioning",
+       "Selected cases; invasive lesion creation with permanent effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DBS offers the possibility of changing stimulation if side effects occur, although surgery and device complications remain possible. For advanced Parkinson’s disease, other specialist-directed drug delivery options may also be relevant. [2,4]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before second-side treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation or assessment",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Prior treatment report and MRI",
+       "Confirms the first lesion’s location and identifies unexpected findings"
+      ],
+      [
+       "Neurological examination",
+       "Separates residual tremor from weakness, ataxia or disease progression"
+      ],
+      [
+       "Tremor rating and functional tasks",
+       "Documents untreated-side disability and realistic goals"
+      ],
+      [
+       "Parkinson’s motor assessment",
+       "Evaluates medication response, fluctuations and dyskinesia when relevant"
+      ],
+      [
+       "Gait, stance and falls history",
+       "Identifies baseline imbalance and reduced mobility reserve"
+      ],
+      [
+       "Speech and swallowing evaluation",
+       "Detects problems that may worsen after bilateral intervention"
+      ],
+      [
+       "Cognitive and mood assessment",
+       "Establishes capacity for participation and identifies vulnerable patients"
+      ],
+      [
+       "Skull CT and brain MRI",
+       "Assesses acoustic transmission, accessible targets and MRI safety"
+      ],
+      [
+       "Medical review and laboratory tests",
+       "Evaluates bleeding risk, medicines, anaesthetic needs and general fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Remote videos of functional tasks may supplement, not replace, examination. A formal swallowing study may be appropriate for suspected aspiration. Never discontinue anticoagulants, antiplatelet drugs or Parkinson’s medication independently."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is staged bilateral focused ultrasound performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "First stage and recovery interval"
+    },
+    {
+     "t": "p",
+     "x": "The first procedure targets more disabling contralateral symptoms. Follow-up documents benefit, neurological changes and rehabilitation needs. The interval before second-side treatment permits recovery and reassessment, not merely the passage of a specified number of months."
+    },
+    {
+     "t": "h3",
+     "x": "Second stage"
+    },
+    {
+     "t": "p",
+     "x": "If candidacy is confirmed, the patient undergoes repeat planning and preparation. A stereotactic head frame and ultrasound coupling system maintain positioning and transmit acoustic energy. MRI identifies the target and monitors temperature changes during treatment. The clinical team uses incremental testing and neurological assessment while the patient is awake, where appropriate. The objective is to produce a controlled thermal lesion within the intended pathway while limiting injury to adjacent tissue."
+    },
+    {
+     "t": "p",
+     "x": "[2]"
+    },
+    {
+     "t": "p",
+     "x": "After treatment, neurological examination and imaging assess the immediate result. Walking and safe swallowing may need reassessment before discharge. An incomplete procedure may be safer than continuing when treatment conditions become unfavourable."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of staged bilateral focused ultrasound treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Staged VIM thalamotomy",
+       "Treats medication-refractory ET in the opposite arm after earlier unilateral thalamotomy"
+      ],
+      [
+       "Staged pallidothalamic tractotomy",
+       "Specific option for selected Parkinson’s patients with persistent motor complications"
+      ],
+      [
+       "Unilateral VIM thalamotomy for Parkinson’s tremor",
+       "Different indication; does not establish safety of bilateral VIM treatment in Parkinson’s disease"
+      ],
+      [
+       "Other lesion targets or combinations",
+       "Require separate clinical evidence and regulatory assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "No battery or electrode requires maintenance, but the permanent lesion cannot be adjusted. Bilateral treatment in one session is not equivalent to a staged approach and should not be marketed as interchangeable."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Researchers are examining lesion location, imaging markers and patient-level predictors of response to improve selection. Imaging advances cannot guarantee avoidance of neurological complications. [2,5]"
+    },
+    {
+     "t": "p",
+     "x": "The corrected US FDA Exablate Neuro approval letter dated 8 July 2025 specifies staged contralateral VIM thalamotomy for medication-refractory idiopathic ET in adults aged at least 22, after a minimum of nine months. The same letter specifies staged pallidothalamic tractotomy for qualifying Parkinson’s motor complications in adults aged at least 30, separated by at least six months. Unilateral Parkinson’s VIM thalamotomy and unilateral pallidotomy have separate indications. [1]"
+    },
+    {
+     "t": "p",
+     "x": "These are device-specific US authorisations, not blanket approval for every form of bilateral lesioning. Indian licensing, permitted targets, software configuration and institutional readiness must be confirmed independently. Low-intensity ultrasound neuromodulation and blood-brain barrier opening are different research applications, not substitutes for established thermal ablation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, incomplete response and previous treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A repeat treatment on the original side is a different decision from treating the previously untreated side. Existing lesions, cumulative effects and uncertainty about durability require careful discussion."
+    },
+    {
+     "t": "p",
+     "x": "Patients who have undergone DBS, radiofrequency ablation or radiosurgery need a detailed record of prior procedures. The presence of implanted hardware requires device-specific MRI compatibility review. Low skull transmission may prevent effective heating; additional energy cannot be assumed to overcome all limitations safely."
+    },
+    {
+     "t": "p",
+     "x": "For persistent head or voice tremor, the potential benefits of further intervention must be weighed against speech and swallowing risks. In patients with Parkinson’s disease, freezing, postural instability and cognitive decline may reflect features less responsive to lesioning. Prior persistent adverse effects warrant a second opinion; rehabilitation or medical care may be preferable."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A 76-patient sham-controlled ET trial demonstrated unilateral benefit at three months. Among 40 participants assessed five years later, treated-hand postural tremor remained 73.1% better than baseline, while combined hand tremor and motor performance improved by 40.4%. These are unilateral outcomes, not proof of equivalent bilateral durability. [6,7]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Study",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2024 multicentre open-label ET trial [3]",
+       "Second-side tremor/motor score improved from 17.4 to 6.4 at three months (66% reduction). Follow-up extended to one year; no sham comparison."
+      ],
+      [
+       "March 2026 prospective ET cohort [8]",
+       "In 15 patients, treated-hand tremor/motor score decreased from 21.0 to 8.8 at one year. Small observational cohort."
+      ],
+      [
+       "August 2026 ET meta-analysis [9]",
+       "Seven cohorts (149 patients) showed substantial tremor reduction; evidence certainty rated very low. Three-month gait disturbance and dysarthria estimates were 27.5% and 22%."
+      ],
+      [
+       "November 2026 real-world ET study [10]",
+       "At six months, 15 of 33 patients had at least one adverse event; sensory changes, instability and dysarthria were reported."
+      ],
+      [
+       "July 2026 Parkinson’s tractotomy trial [11]",
+       "Forty of 54 initially treated patients proceeded to stage two. Median bilateral limb motor improvement was 32% at three months from baseline; 25% had persistent moderate or severe treatment-related adverse events at one year."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Parkinson’s trial was uncontrolled and manufacturer-funded. The additional motor benefit from the second stage was small relative to the increased cumulative risk; speech, gait and balance were particularly affected. ET studies excluded many patients with residual deficits. Neither diagnosis-specific outcome predicts personal success."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of staged bilateral focused ultrasound",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful target planning, MRI monitoring and neurological testing help guide treatment. Temporary headache, nausea, scalp discomfort, tingling or unsteadiness may occur around the procedure. Some patients need walking assistance and therapy."
+    },
+    {
+     "t": "p",
+     "x": "Both lesions are permanent. Potential neurological effects include altered sensation, limb incoordination, impaired balance, changes in taste, slurred speech and swallowing difficulties. Such symptoms can persist or worsen with bilateral treatment. In the prospective Parkinson’s tractotomy study, severe persistent inability to articulate speech occurred in one participant after the second procedure [11]. Swallowing impairment may lead to aspiration. Unintended tissue injury, weakness, bleeding and other serious neurological complications are also possible."
+    },
+    {
+     "t": "p",
+     "x": "The cumulative risk depends on the target, prior lesion, baseline reserve and individual response. A second treatment may reasonably be deferred or declined even after an excellent first-side result. The treating team should discuss potential lasting disability and emergency care arrangements during informed consent."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First day",
+       "Observation, neurological assessment, safe mobility and swallowing"
+      ],
+      [
+       "First days to weeks",
+       "Gradual activity as advised; fall prevention and review of sensory changes"
+      ],
+      [
+       "Subsequent weeks",
+       "Repeat tremor and functional scoring; gait, occupational or speech therapy as needed"
+      ],
+      [
+       "Following months",
+       "Review residual effects, medication needs and long-term benefit"
+      ],
+      [
+       "Before a second procedure",
+       "Confirm stability, functional goals and eligibility afresh"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not drive or resume hazardous activities until cleared. New facial droop, sudden weakness, severe headache, confusion, breathing difficulty or inability to swallow warrants immediate emergency assessment. Persistent symptoms also require prompt contact with the treating team. Travel clearance is separate after each stage and may be delayed if symptoms develop."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for staged bilateral focused ultrasound treatment?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist review before committing to two procedures"
+    },
+    {
+     "t": "p",
+     "x": "India has functional neurosurgery and movement disorder services that can evaluate medication-resistant tremor and Parkinson’s motor complications. Selected hospitals advertise MRgFUS treatment for ET and Parkinson’s tremor [12]. This supports the existence of relevant infrastructure, but not universal access to staged bilateral treatment, or to the specific Parkinson’s tractotomy indication. A centre should confirm its actual experience with the planned second-side target, and its ability to provide follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "Comparing treatment options in one clinical pathway"
+    },
+    {
+     "t": "p",
+     "x": "An international patient may benefit from comparing focused ultrasound with DBS and non-operative management through a multidisciplinary service. A hospital offering only one technique may not be the most appropriate setting for a complex second-side decision. Consider the availability of MRI expertise, trained nursing, physiotherapy, swallowing assessment and emergency neurological care. Verify current accreditation and relevant service standards rather than relying on marketing descriptions."
+    },
+    {
+     "t": "h3",
+     "x": "Planning affordability and continuity"
+    },
+    {
+     "t": "p",
+     "x": "A personalised written estimate can help compare costs of assessment, each procedure and possible additional care. Total international expenses may include two journeys and a prolonged period of local follow-up between stages. Some patients may find a suitable treatment pathway in India financially practical; others may be better served near home, particularly if repeated assessment is difficult. Our objective is to help patients evaluate the clinical value of treatment rather than promote a lower price as evidence of quality. Timely access should never override the minimum interval, neurological reassessment or the need for local emergency care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of staged bilateral focused ultrasound in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeat evaluation, MRI and skull CT requirements, device usage, team fees, hospital observation and rehabilitation influence the estimate for each stage. Clarify whether prior imaging is acceptable."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Pre-treatment assessment",
+       "Specialist opinions, imaging, gait and swallowing review"
+      ],
+      [
+       "Procedure",
+       "Device and MRI use, professional fees and consumables"
+      ],
+      [
+       "Hospital care",
+       "Observation, medicines and planned follow-up"
+      ],
+      [
+       "Additional care",
+       "Unplanned admission, investigations or rehabilitation"
+      ],
+      [
+       "Non-medical costs",
+       "Flights, visas, accommodation and attendant expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request separate written estimates for each stage, with the second contingent on reassessment. Ask about cancellation charges if eligibility is not confirmed. We assist in obtaining individual quotations; no package guarantees that both procedures will take place."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for experience with the exact disease and target, particularly second-side treatment rather than solely unilateral thalamotomy. Ask how outcomes and adverse effects are assessed and what criteria lead to cancellation. A functional neurosurgeon, movement disorder neurologist and specialist MRI team should coordinate selection. Ensure there is access to rehabilitation, speech and swallowing expertise and urgent neurological care."
+    },
+    {
+     "t": "p",
+     "x": "Request confirmation of the device’s current Indian authorisation for the proposed use, and a plan for reporting and managing persistent symptoms. An informed team should explain alternatives, including DBS, and provide a written follow-up pathway. Avoid choosing solely by advertised tremor reduction percentages or an incisionless label."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your staged treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, send the diagnosis, treatment history, medication list, imaging in original digital format, first-procedure report and relevant videos. Share any residual adverse effects honestly. Arrange local neurological follow-up during the interval between stages."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, the treating team repeats essential examinations and determines whether to proceed. Schedule accommodation flexibly because discharge and flying depend on recovery. Do not book the second procedure as a fixed commitment before reassessment."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain a treatment summary, imaging, medication instructions, emergency guidance and follow-up dates. Ensure local clinicians know the target treated and the symptoms that need monitoring. A companion may help with mobility and communication."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning staged focused ultrasound in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Planning staged bilateral focused ultrasound across borders requires careful coordination, and you should not have to manage that journey alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we share your earlier focused ultrasound records, diagnostic reports and medication history with appropriate specialists, even if your first procedure took place abroad. We seek clear opinions on residual symptoms, alternative treatments and second-lesion suitability, compare specialised hospitals and obtain separate personalised estimates explaining inclusions and how extra assessment or rehabilitation could adjust timing."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and relatives with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation and admission coordination. A dedicated contact supports daily communication with your treating team so your family can concentrate on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and between stages, we arrange discharge records, follow-up, rehabilitation and fitness-to-travel assessment, transmitting updated symptom scores and scans for any second trip or seeking alternatives if further treatment is inadvisable. Clinical decisions and clearance always rest with qualified doctors. Have a question or report ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Q1. Must I have both sides treated?"
+    },
+    {
+     "t": "p",
+     "x": "No. Many patients find one-side treatment sufficient. Further benefit must justify the additional neurological risk."
+    },
+    {
+     "t": "h3",
+     "x": "Q2. How long must I wait between treatments?"
+    },
+    {
+     "t": "p",
+     "x": "US Exablate labelling requires at least nine months for ET thalamotomy and six months for Parkinson’s pallidothalamic tractotomy. Individual assessment may require a longer interval. [1]"
+    },
+    {
+     "t": "h3",
+     "x": "Q3. Is the second procedure reversible?"
+    },
+    {
+     "t": "p",
+     "x": "No. Thermal ablation creates a permanent lesion. Unlike DBS, it cannot be reprogrammed."
+    },
+    {
+     "t": "h3",
+     "x": "Q4. Can both sides be treated on the same day?"
+    },
+    {
+     "t": "p",
+     "x": "Simultaneous bilateral lesioning is not equivalent to the studied staged procedures. The interval allows essential safety reassessment."
+    },
+    {
+     "t": "h3",
+     "x": "Q5. Will both hands become completely steady?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Tremor may improve substantially, but residual symptoms and recurrence are possible."
+    },
+    {
+     "t": "h3",
+     "x": "Q6. What if I still have balance problems after stage one?"
+    },
+    {
+     "t": "p",
+     "x": "Report them before travel. Persistent imbalance may make another lesion unsafe or inappropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Q7. Can Parkinson’s tremor be treated bilaterally like ET?"
+    },
+    {
+     "t": "p",
+     "x": "The US indications differ. Staged pallidothalamic tractotomy addresses selected motor complications; this does not authorise bilateral VIM thalamotomy for Parkinson’s tremor."
+    },
+    {
+     "t": "h3",
+     "x": "Q8. Can I stop medication after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Only with your treating neurologist’s guidance. Parkinson’s treatment usually continues, and ET medicines may still be necessary."
+    },
+    {
+     "t": "h3",
+     "x": "Q9. Do I need another MRI or CT?"
+    },
+    {
+     "t": "p",
+     "x": "Updated imaging may be required for planning or safety."
+    },
+    {
+     "t": "h3",
+     "x": "Q10. Is DBS still an alternative?"
+    },
+    {
+     "t": "p",
+     "x": "Potentially. Prior lesion location and neurological function influence whether DBS is suitable. Discuss its adjustable stimulation and hardware-related risks."
+    },
+    {
+     "t": "h3",
+     "x": "Q11. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "After the treating team confirms safe mobility, neurological stability and appropriate follow-up. There is no universal flight timetable."
+    },
+    {
+     "t": "h3",
+     "x": "Q12. Can I arrange a second opinion from overseas?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can facilitate review of your previous treatment records, scans and current symptoms before you commit to travel."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for staged bilateral focused ultrasound in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, current medicines, first-side treatment details, brain MRI and skull CT, and any ongoing difficulties with speech, swallowing, walking or hand function. We can help arrange specialist review and a personalised estimate if appropriate. Final eligibility depends on in-person clinical assessment and local regulatory requirements. Educational information only; qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Staged Bilateral Focused Ultrasound Treatment in India",
+  "H1": "Staged Bilateral Focused Ultrasound Treatment in India for International Patients",
+  "URL slug": "/neurosurgery/staged-bilateral-focused-ultrasound-india/",
+  "Primary keyword": "Staged bilateral focused ultrasound treatment in India",
+  "Secondary keywords": "Second-side MRgFUS; bilateral essential tremor thalamotomy; staged pallidothalamic tractotomy; bilateral focused ultrasound cost",
+  "Search intent": "Evaluate second-side eligibility, risks, timing, outcomes and personalised costs",
+  "Meta description": "Explore staged bilateral focused ultrasound in India, second-side eligibility, treatment intervals, clinical evidence, alternatives and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US FDA. Exablate Neuro P150038/S037, corrected indication, 8 July 2025.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037A.pdf"
+  },
+  {
+   "n": 2,
+   "text": "Shah et al. State of practice on transcranial MR-guided focused ultrasound. AJNR, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39572202/"
+  },
+  {
+   "n": 3,
+   "text": "Kaplitt et al. Safety and efficacy of staged bilateral focused ultrasound thalamotomy in ET. JAMA Neurol, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39073822/"
+  },
+  {
+   "n": 4,
+   "text": "Bilateral focused ultrasound thalamotomy compared with bilateral DBS. Movement Disorders, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40318052/"
+  },
+  {
+   "n": 5,
+   "text": "Imaging and procedural features of staged bilateral MRgFUS thalamotomy. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41971181/"
+  },
+  {
+   "n": 6,
+   "text": "Elias et al. A randomized trial of focused ultrasound thalamotomy for essential tremor. NEJM, 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27557301/"
+  },
+  {
+   "n": 7,
+   "text": "Cosgrove et al. MRI-guided focused ultrasound thalamotomy: five-year follow-up. J Neurosurg, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35932269/"
+  },
+  {
+   "n": 8,
+   "text": "Staged bilateral MRgFUS thalamotomy: prospective cohort and meta-analysis. Eur J Neurol, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41914664/"
+  },
+  {
+   "n": 9,
+   "text": "Sherpa et al. Staged bilateral MRgFUS for ET: systematic review and meta-analysis. August 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42572385/"
+  },
+  {
+   "n": 10,
+   "text": "Real-world evaluation of bilateral MRgFUS thalamotomy in ET. November 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42548156/"
+  },
+  {
+   "n": 11,
+   "text": "Dalvi et al. Staged bilateral MRgFUS pallidothalamic tractotomy for Parkinson’s disease. Lancet Neurol, July 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42309086/"
+  },
+  {
+   "n": 12,
+   "text": "KIMS Hospitals. MRgFUS service information.",
+   "url": "https://www.kimshospitals.com/surgeries/mrgfus-magnetic-resonance-guided-focussed-ultrasound/"
+  }
+ ]
+}

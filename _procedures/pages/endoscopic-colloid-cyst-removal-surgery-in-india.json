@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Colloid Cyst Removal",
+ "fact_pills": [
+  "Colloid cyst",
+  "Reopen fluid path",
+  "Endoscope",
+  "General",
+  "Several hours",
+  "Several days+",
+  "Several weeks",
+  "Usually none",
+  "Flexible",
+  "Endoscopy surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope reaching a colloid cyst in the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of the cleared cyst site and open fluid path",
+   "caption": "Surgical view: the cyst is cleared and the fluid path is open."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a colloid cyst blocking the fluid path",
+   "caption": "Before surgery: the cyst blocks the fluid path in the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the cyst removed and fluid flowing",
+   "caption": "After surgery: the cyst is removed and fluid flows again."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of an endoscope reaching the cyst"
+  },
+  "step-3": {
+   "alt": "Illustration of the cyst being removed through the endoscope"
+  },
+  "step-4": {
+   "alt": "Illustration of the small wound being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry route planned on images."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Endoscope guided to the cyst."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cyst emptied and removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Small opening closed."
+  }
+ ]
+}

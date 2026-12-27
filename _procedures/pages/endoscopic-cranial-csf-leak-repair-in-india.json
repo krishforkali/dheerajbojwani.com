@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Cranial CSF Leak Repair",
+ "fact_pills": [
+  "Repair through nose",
+  "Front or centre base",
+  "Seal brain from nose",
+  "Usually general",
+  "Often a few hours",
+  "Usually several days",
+  "Several weeks",
+  "Several weeks",
+  "ENT + neurosurgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope reaching a leak at the skull base"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of layered graft tissue closing a bone defect",
+   "caption": "Surgical view: layers of graft tissue close the bone defect."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with fluid leaking through a bone defect into the nose",
+   "caption": "Before surgery: brain fluid leaks through a bone defect into the nose."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a graft sealing the bone defect",
+   "caption": "After surgery: a graft seals the defect between the brain and the nose."
+  },
+  "step-1": {
+   "alt": "Illustration of an endoscope route through the nose"
+  },
+  "step-2": {
+   "alt": "Illustration of instruments at the bone defect"
+  },
+  "step-3": {
+   "alt": "Illustration of a graft being placed over the defect"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap covering the repair"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Endoscope passed through the nose."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Leak site identified."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Graft placed over the defect."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Barrier closed with a tissue flap."
+  }
+ ]
+}

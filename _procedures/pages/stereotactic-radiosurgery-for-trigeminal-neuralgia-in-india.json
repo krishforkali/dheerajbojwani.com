@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Stereotactic Radiosurgery for Trigeminal Neuralgia",
+ "fact_pills": [
+  "Fewer pain attacks",
+  "Focused radiation",
+  "Gamma Knife + others",
+  "Usually awake",
+  "Often within one day",
+  "Usually outpatient",
+  "Weeks to months",
+  "Often brief",
+  "Individualised",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of focused radiation beams meeting at the trigeminal nerve"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of radiation beams meeting at a small spot on the trigeminal nerve",
+   "caption": "Treatment view: many beams meet at one small spot on the nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base with pain signals from the trigeminal nerve",
+   "caption": "Before treatment: the nerve sends sudden pain signals."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base with a small treated spot on the nerve",
+   "caption": "After treatment: pain can ease slowly over weeks or months."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask in a scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of planned radiation beams over the head"
+  },
+  "step-3": {
+   "alt": "Illustration of radiation beams meeting at the nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head held still for treatment."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Beams planned on images."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Focused radiation delivered."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient observed afterwards."
+  }
+ ]
+}

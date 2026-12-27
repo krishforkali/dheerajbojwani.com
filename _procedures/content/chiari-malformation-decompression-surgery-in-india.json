@@ -1,0 +1,770 @@
+{
+ "source": "Neuro_128_Chiari_Malformation_Decompression_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 128",
+ "title": "Chiari Malformation Decompression Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of Chiari malformation decompression surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Headaches at the back of the head that intensify with coughing, sneezing or straining, difficulty swallowing, altered balance or progressive weakness can sometimes reflect crowding where the brain meets the spinal cord. In Chiari I malformation, the lower part of the cerebellum extends through the opening at the base of the skull, potentially obstructing the movement of cerebrospinal fluid (CSF)."
+    },
+    {
+     "t": "p",
+     "x": "Chiari decompression, also called posterior fossa or foramen magnum decompression, aims to relieve this crowding and restore fluid circulation. Surgery may help prevent further neurological injury and improve selected symptoms. Not everyone with low-lying cerebellar tonsils requires an operation."
+    },
+    {
+     "t": "p",
+     "x": "This guide principally concerns Chiari I in children and adults; other Chiari types require distinct clinical pathways."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Chiari decompression: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal indication",
+       "Symptomatic Chiari I or selected progressive associated abnormalities"
+      ],
+      [
+       "Surgical site",
+       "Posterior skull base and upper cervical junction"
+      ],
+      [
+       "Main objective",
+       "Relieve crowding and restore CSF circulation"
+      ],
+      [
+       "Approaches",
+       "Bone decompression with or without duraplasty"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Frequently several days; longer for complications or complex cases"
+      ],
+      [
+       "Initial recovery",
+       "Usually several weeks, depending on neurological status"
+      ],
+      [
+       "International stay",
+       "Allow several weeks, with individual review before travel"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon experienced in craniovertebral junction surgery; paediatric specialist for children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Associated hydrocephalus, swallowing impairment, spinal cord injury or stabilisation surgery may extend care."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding Chiari malformation and CSF obstruction",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebellum coordinates movement and balance. Its lower projections, the cerebellar tonsils, lie near the foramen magnum, the opening through which the brainstem continues into the spinal cord. In Chiari I, tonsillar descent and a crowded posterior fossa may interfere with normal fluid circulation. A descent of at least five millimetres is a conventional imaging criterion, but the measurement alone does not determine symptom severity or surgical need [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Altered pressure dynamics can contribute to syringomyelia, a fluid-filled cavity within the spinal cord. A growing syrinx may damage pathways responsible for strength, sensation and coordination, and can be associated with scoliosis in children. Established cord injury may persist even when fluid flow improves."
+    },
+    {
+     "t": "p",
+     "x": "Chiari II is a different hindbrain abnormality frequently associated with myelomeningocele and hydrocephalus. Acquired tonsillar descent may also result from abnormal intracranial pressure or CSF leakage. These conditions should not be treated automatically as primary Chiari I."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with Chiari decompression",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Typical exertional or cough headache",
+       "Reduce symptoms attributable to foramen magnum crowding"
+      ],
+      [
+       "Chiari I with progressive syringomyelia",
+       "Restore CSF flow and limit further spinal cord injury"
+      ],
+      [
+       "Progressive weakness or sensory loss",
+       "Address a confirmed compressive or CSF-related mechanism"
+      ],
+      [
+       "Brainstem-related swallowing problems",
+       "Relieve relevant compression after specialist assessment"
+      ],
+      [
+       "Selected central sleep apnoea",
+       "Address hindbrain dysfunction when clearly implicated"
+      ],
+      [
+       "Syrinx-associated scoliosis",
+       "Treat the contributing neurological disorder; assess spinal curvature separately"
+      ],
+      [
+       "Recurrent symptomatic crowding after surgery",
+       "Restore adequate decompression where a correctable cause exists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Migraine, tension-type headache and unrelated neck pain may coexist. Decompression does not reliably relieve symptoms that arise from another disorder."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for Chiari decompression?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An operation may be appropriate when examination, symptom pattern and imaging together demonstrate clinically significant Chiari-related dysfunction. Progressive neurological deficits, an enlarging syrinx or disabling characteristic cough headaches warrant careful assessment. In children, an enlarging syrinx may influence the decision even when symptoms are difficult to describe [3,4]."
+    },
+    {
+     "t": "p",
+     "x": "Incidentally discovered Chiari I without symptoms or syringomyelia usually does not justify preventive surgery. Stable mild symptoms can sometimes be managed without an operation."
+    },
+    {
+     "t": "p",
+     "x": "Before elective surgery, clinicians address medical instability, infection and anaesthetic concerns. Hydrocephalus, intracranial hypertension and suspected skull-base instability may change the order or nature of treatment. New severe breathing or swallowing difficulty, rapidly worsening weakness, or sudden loss of consciousness requires urgent local medical assessment rather than overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to decompression",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Clinical and MRI surveillance",
+       "Incidental or stable findings without a compelling surgical indication"
+      ],
+      [
+       "Headache-directed treatment",
+       "Migraine or other coexisting headache disorders"
+      ],
+      [
+       "Supervised rehabilitation",
+       "Stable functional limitations, tailored to neurological assessment"
+      ],
+      [
+       "Hydrocephalus treatment",
+       "When enlarged ventricles or pressure disturbance requires independent intervention"
+      ],
+      [
+       "Craniovertebral stabilisation",
+       "Demonstrated instability or selected complex bony abnormalities"
+      ],
+      [
+       "Syrinx drainage",
+       "Selected persistent or recurrent syrinx after evaluation of CSF obstruction"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Observation requires a defined follow-up plan rather than simply ignoring the scan. A 2025 longitudinal cohort of conservatively managed, initially stable Chiari I with syringomyelia recorded deterioration in some patients over prolonged observation [5]. Medication may address pain but cannot enlarge the posterior fossa. Forceful neck manipulation is inappropriate where instability or neurological compression is suspected."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed neurological examination",
+       "Documents strength, gait, coordination, sensation and cranial nerve function"
+      ],
+      [
+       "Brain and cervical MRI",
+       "Defines hindbrain descent, crowding and associated intracranial findings"
+      ],
+      [
+       "Whole-spine MRI",
+       "Identifies syrinx extent and associated spinal pathology when indicated"
+      ],
+      [
+       "Cine phase-contrast MRI",
+       "Assesses CSF movement in selected cases; not a definitive predictor alone"
+      ],
+      [
+       "CT of skull base and upper neck",
+       "Defines bony anatomy, basilar invagination and relevant anomalies"
+      ],
+      [
+       "Selected dynamic imaging",
+       "Evaluates suspected instability under specialist supervision"
+      ],
+      [
+       "Sleep study",
+       "Assesses central or obstructive apnoea when suspected"
+      ],
+      [
+       "Swallowing and respiratory assessment",
+       "Determines aspiration risk and perioperative support needs"
+      ],
+      [
+       "Anaesthetic and laboratory assessment",
+       "Identifies conditions requiring optimisation before surgery"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Prior scans help determine whether the tonsillar position or syrinx is changing. In children, spinal alignment, developmental milestones and school function can be important baseline measures. Not every patient needs every test [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is Chiari decompression performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The surgical team confirms the chosen approach and discusses whether the dura, the protective covering of the brain, will be opened. Under general anaesthesia, the patient is positioned to permit safe access to the back of the head and upper neck. The anaesthetic team pays particular attention to airway management and positioning when brainstem symptoms or instability are present."
+    },
+    {
+     "t": "p",
+     "x": "Through an incision behind the head, the neurosurgeon creates additional space at the skull base, often including removal of part of the posterior arch of the first cervical vertebra. In selected cases the outer covering remains intact. If duraplasty is planned, the covering is expanded with a patch to provide additional CSF space. Further intradural treatment is reserved for relevant obstruction or anatomical findings."
+    },
+    {
+     "t": "p",
+     "x": "After closure, the team monitors breathing, swallowing, neurological function, pain and wound healing. The objective is adequate decompression without unnecessary disruption of surrounding structures; excessive bone removal can itself create problems."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of Chiari decompression and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Key considerations"
+     ],
+     "rows": [
+      [
+       "Bone-only posterior fossa decompression (PFD)",
+       "Avoids opening the dura; may reduce CSF-related complications"
+      ],
+      [
+       "Decompression with duraplasty (PFDD)",
+       "Expands the dural space; may improve syrinx reduction in selected cases"
+      ],
+      [
+       "Dural splitting",
+       "Selected extradural approach retaining the inner dural layer"
+      ],
+      [
+       "Arachnoid-preserving duraplasty",
+       "Attempts to minimise manipulation within CSF spaces"
+      ],
+      [
+       "Tonsillar reduction",
+       "Additional procedure for selected crowding or syrinx; not routine"
+      ],
+      [
+       "Decompression with stabilisation",
+       "Reserved for relevant instability or complex craniovertebral anatomy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dural patches may be prepared from the patient's own tissue or manufactured graft material. Choice depends on the reconstruction and surgeon's judgement. Ask about closure methods, graft suitability, and whether an implant will need later monitoring. The CNS guideline allows either PFD or PFDD as first-line surgery in symptomatic Chiari I, based on limited evidence available at the time [1]."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intraoperative ultrasound can help the team evaluate hindbrain movement and residual crowding after bone removal. Operative microscopes support detailed visualisation when intradural surgery is required. Selected neurophysiological monitoring may provide information about neural pathway function, although evidence that routine monitoring improves Chiari outcomes remains limited [1]."
+    },
+    {
+     "t": "p",
+     "x": "Three-dimensional imaging and image guidance can support planning for unusual skull-base anatomy or associated stabilisation."
+    },
+    {
+     "t": "p",
+     "x": "Research continues to assess how imaging, symptoms and syrinx characteristics can guide duraplasty selection. A 2026 meta-analysis of tonsillar manipulation found better clinical outcome scores but increased meningitis risk, with low-certainty evidence [6]. This supports selective use rather than adoption for every patient. The availability and local authorisation of particular devices and graft products should be confirmed with the treating hospital."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex Chiari, associated conditions and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Persistent symptoms after decompression can reflect inadequate space, scarring around CSF pathways, an unrelated headache disorder, instability or established spinal cord damage. A persistent syrinx does not necessarily indicate immediate operative failure. Neurological assessment and serial MRI are important before deciding on further treatment."
+    },
+    {
+     "t": "p",
+     "x": "For a stable patient whose syrinx has not improved, the CNS guideline suggests that additional intervention may be considered after six to twelve months [1]. Earlier review is essential if function deteriorates. Revision may involve further decompression, selected adhesiolysis or another procedure addressing the confirmed cause. Syrinx shunting is generally reserved for selected cases rather than used as the initial substitute for restoring CSF circulation [4]."
+    },
+    {
+     "t": "p",
+     "x": "Basilar invagination, abnormal upper cervical joints, syndromic craniosynostosis and previous spinal fluid diversion can complicate treatment. Patients may need coordinated craniofacial, spine or hydrocephalus expertise. Fusion is not routinely indicated for uncomplicated Chiari I."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Chiari decompression success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Clinical improvement, syrinx reduction, avoidance of repeat surgery and quality of life are distinct outcomes. A May 2026 cluster-randomised trial enrolled 162 patients aged 21 or younger with Chiari I and a syrinx measuring 3.0–9.9 mm. It compared PFD with duraplasty against PFD alone [7]."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Trial outcome",
+      "Duraplasty versus bone-only PFD"
+     ],
+     "rows": [
+      [
+       "Complications within six months",
+       "14% versus 6%; primary comparison not statistically significant (p = 0.11)"
+      ],
+      [
+       "Clinical improvement at 24 months",
+       "58% versus 46%"
+      ],
+      [
+       "Mean syrinx diameter reduction",
+       "3.08 mm versus 1.22 mm at 24 months"
+      ],
+      [
+       "Repeat decompression",
+       "3% versus 14% at 24 months"
+      ],
+      [
+       "Quality of life",
+       "Similar changes between groups"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The secondary results are informative but do not establish superiority for all patients. The primary confidence interval was wide; absence of statistical significance does not establish identical safety. The findings should not be extrapolated directly to adults or patients without syringomyelia."
+    },
+    {
+     "t": "p",
+     "x": "A December 2026 meta-analysis of 13 studies (1,481 patients with syringomyelia) found greater syrinx reduction with duraplasty (risk ratio 1.27), but no statistically significant advantage for overall clinical improvement. Overall perioperative complications were higher in a limited subset of studies [8]. Another 2026 paediatric review of 5,977 patients found no significant differences in symptom improvement, syrinx improvement or reoperation, but more CSF-related morbidity with duraplasty [9]. Differences in inclusion criteria and predominantly retrospective evidence limit comparisons. These group findings cannot predict an individual's recovery."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of Chiari decompression",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful preparation and postoperative neurological observation help the team manage surgical risks. Temporary neck soreness, stiffness, headache and fatigue may occur during early recovery. Patients with swallowing or breathing concerns may need additional monitoring and support."
+    },
+    {
+     "t": "p",
+     "x": "When the dura is opened, fluid leakage, a collection of CSF beneath the wound (pseudomeningocele) or inflammation of the meninges can occur. Some patients require additional wound treatment or surgery. Infection, bleeding, anaesthesia-related problems and injury to neurological or vascular structures are other material risks. Neurological deterioration, persistent disability or, in serious cases, death is possible."
+    },
+    {
+     "t": "p",
+     "x": "Occasionally symptoms or a syrinx persist or recur, and additional treatment may be necessary. Associated hydrocephalus or instability can require a separate operation. The individual risk discussion should account for previous operations, existing brainstem or spinal cord impairment and the proposed extent of decompression. No technique eliminates all risks."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First postoperative days",
+       "Pain control, neurological checks, swallowing assessment and gradual mobilisation"
+      ],
+      [
+       "Early weeks",
+       "Wound review, gentle activity and recovery of daily routines"
+      ],
+      [
+       "Following weeks to months",
+       "Individualised physiotherapy, school or work return and functional reassessment"
+      ],
+      [
+       "Longer-term surveillance",
+       "MRI monitoring of syrinx and decompression, neurological and spinal review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid strenuous exercise, heavy lifting and contact sports until the surgical team advises that they are appropriate. Physiotherapy may address weakness, balance and mobility; swallowing therapy may be required. Children with scoliosis need continued orthopaedic follow-up even after successful decompression."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent local care for rapidly worsening headache, repeated vomiting, fever with neck stiffness, clear fluid from the wound, new weakness, severe drowsiness, or new breathing or swallowing difficulty. Do not wait for an overseas appointment. The treating team determines fitness to fly based on healing, neurological stability and any complications. Improvement in spinal cord symptoms may be gradual and incomplete."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for Chiari decompression surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India offers specialist neurosurgical assessment for children and adults with Chiari malformation, including evaluation of syringomyelia and complex skull-base disorders. Selected tertiary centres bring together neurosurgery, neuroradiology, specialist anaesthesia, intensive care and rehabilitation. This is particularly valuable when the diagnosis involves both neurological compression and a structural abnormality of the upper spine."
+    },
+    {
+     "t": "p",
+     "x": "Documented Indian experience includes published surgical treatment of Chiari I and hospital reporting of foramen magnum decompression with duraplasty [10,11]. Such evidence establishes that these procedures have been performed in India, not that every centre provides the same techniques or results. Patients should confirm current specialist availability and whether the hospital can manage revision surgery, CSF complications and relevant paediatric needs."
+    },
+    {
+     "t": "p",
+     "x": "International families may benefit from access to a second opinion and a coordinated assessment of the appropriate surgical approach. For elective treatment, a written estimate may help compare the potential overall financial burden, including travel and recovery accommodation. Affordability varies and does not establish clinical quality."
+    },
+    {
+     "t": "p",
+     "x": "When choosing a destination, consider arrangements for MRI surveillance, therapy and management of persistent symptoms after returning home. Where urgent neurological decline occurs, immediate treatment locally takes priority over travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of Chiari decompression surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a personalised quotation"
+     ],
+     "rows": [
+      [
+       "Specialist assessment and imaging",
+       "Existing MRI review, repeat scans and any additional tests"
+      ],
+      [
+       "Surgery and anaesthesia",
+       "Bone decompression, duraplasty or complex reconstruction"
+      ],
+      [
+       "Graft and implant materials",
+       "Dural patch, fixation implants when indicated, consumables"
+      ],
+      [
+       "Hospital and intensive care",
+       "Room category, planned stay and monitoring requirements"
+      ],
+      [
+       "Rehabilitation and follow-up",
+       "Therapy, postoperative reviews and follow-up imaging"
+      ],
+      [
+       "Additional treatment",
+       "Prolonged stay, CSF leakage management or revision if required"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the estimate includes medicines, investigations, blood products and unplanned care. Separate medical costs from accommodation, transport, flights and attendant expenses. A straightforward initial decompression and a complex revision with stabilisation may have very different resource requirements. We facilitate an itemised estimate following specialist assessment rather than a fixed treatment price."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Choose a team experienced in Chiari I and associated syringomyelia, with expertise in complex craniovertebral anatomy when relevant. Ask how the surgeon determines whether the dura should be opened, how neurological and respiratory risks are assessed, and what would prompt a revision."
+    },
+    {
+     "t": "p",
+     "x": "For children, confirm paediatric anaesthesia, intensive care and age-appropriate rehabilitation. If swallowing or sleep-related breathing problems are present, ask about the availability of relevant specialists. Check the hospital's approach to infection prevention, postoperative CSF leak management and access to emergency imaging."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your Chiari treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share complete MRI studies in DICOM format, radiology reports, a symptom timeline and previous operative notes. Include medication information, sleep or swallowing assessments, neurological examination findings and any history of shunt surgery. Ask whether the condition is stable enough for travel."
+    },
+    {
+     "t": "p",
+     "x": "During the stay, the team confirms the diagnosis and discusses alternatives before consent. Allow flexibility for medical preparation, postoperative observation and the first follow-up review."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, obtain the operation report, baseline and postoperative imaging, graft or implant details when relevant, medication instructions and a written plan for local follow-up. Arrange a clinician at home who can review neurological changes and serial imaging."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning Chiari decompression in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with Chiari malformation, longstanding headaches, a spinal cord syrinx or conflicting advice is deeply stressful, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share existing scans and clinical records so specialists can clarify whether decompression, observation or another approach fits best and whether further tests are needed. We help compare suitable centres, explain expected hospital recovery and provide personalised written estimates comparing inclusions for bone decompression, duraplasty or more complex treatment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we arrange medical visa documentation for patient and attendants, appointments, airport transfers, accommodation and interpretation when required, coordinating admission, discharge and advised rehabilitation or swallowing assessments through a dedicated contact so your family can focus on healing."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we facilitate postoperative reviews, medical records and your team's travel-fitness assessment, and support future MRI surveillance or specialist communication once home. Treating neurosurgeons make all clinical decisions; we do not perform surgery or guarantee neurological recovery. Have an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about Chiari decompression",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does a Chiari finding on MRI always require surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. An incidental finding without clinically relevant symptoms or a syrinx often requires observation rather than decompression."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does greater tonsillar descent mean more severe disease?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Crowding, CSF flow, neurological findings and associated abnormalities are also important."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is duraplasty always necessary?"
+    },
+    {
+     "t": "p",
+     "x": "No. Both bone-only decompression and duraplasty are options. The decision depends on individual findings and their respective risks."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can decompression cure syringomyelia?"
+    },
+    {
+     "t": "p",
+     "x": "A syrinx may shrink after fluid circulation improves, but complete resolution is not guaranteed and monitoring remains important."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will my cough headaches disappear?"
+    },
+    {
+     "t": "p",
+     "x": "Characteristic Chiari-related headaches may improve. Migraine and other unrelated headache types can persist."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can existing hand weakness recover?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients improve, but longstanding damage to spinal cord pathways may result in permanent weakness or sensory changes."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is fusion part of routine Chiari surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Stabilisation is considered for specific instability or complex craniovertebral pathology."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is Chiari II treated in the same way?"
+    },
+    {
+     "t": "p",
+     "x": "No. Associated myelomeningocele, hydrocephalus and brainstem problems require a distinct assessment and treatment pathway."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can a child with scoliosis avoid spinal surgery after decompression?"
+    },
+    {
+     "t": "p",
+     "x": "Some curves may stabilise, especially in selected younger children, but scoliosis can progress and needs independent follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can Chiari symptoms return after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recurrence, scarring, persistent syrinx or another disorder may require reassessment. Revision is not automatically indicated."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I have an opinion before travelling to India?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We facilitate review of existing records and imaging; an examination may still be necessary before final recommendations."
+    },
+    {
+     "t": "h3",
+     "x": "12. How soon can I return home?"
+    },
+    {
+     "t": "p",
+     "x": "Travel depends on wound healing, neurological stability and the treating team's clearance, with arrangements for local follow-up."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for Chiari decompression in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI images, symptoms and previous treatment records through dheerajbojwani.com for coordinated specialist assessment and an individualised estimate. This educational guide does not replace medical advice. Qualified neurosurgical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Chiari Malformation Decompression Surgery in India",
+  "H1": "Chiari Malformation Decompression Surgery in India for International Patients",
+  "URL slug": "/chiari-malformation-decompression-surgery-in-india/",
+  "Primary keyword": "Chiari malformation decompression surgery in India",
+  "Secondary keywords": "Foramen magnum decompression India; posterior fossa decompression India; Chiari surgery cost India; duraplasty for Chiari I",
+  "Search intent": "Surgical eligibility, options, outcomes, cost and specialist opinion",
+  "Meta description": "Explore Chiari malformation decompression in India, surgical options, syringomyelia outcomes, risks, recovery and personalised specialist assessment.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Congress of Neurological Surgeons. Evidence-based Chiari malformation guidelines. 2023.",
+   "url": "https://www.cns.org/guidelines/guidelines-for-chiari-malformation/"
+  },
+  {
+   "n": 2,
+   "text": "Tam et al. Assessment of patients with a Chiari malformation type I. 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36248113/"
+  },
+  {
+   "n": 3,
+   "text": "International consensus document on Chiari malformation type 1 in children. 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8789635/"
+  },
+  {
+   "n": 4,
+   "text": "Visocchi et al. WFNS recommendations on surgical indications and options. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39927413/"
+  },
+  {
+   "n": 5,
+   "text": "Yuan et al. Natural history of Chiari I malformation-syringomyelia. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40675800/"
+  },
+  {
+   "n": 6,
+   "text": "Lima et al. Cerebellar tonsil manipulation in Chiari I surgery: meta-analysis. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41317435/"
+  },
+  {
+   "n": 7,
+   "text": "Limbrick et al. Decompression with or without duraplasty for Chiari I and syringomyelia. NEJM. 2026.",
+   "url": "https://doi.org/10.1056/NEJMoa2402821"
+  },
+  {
+   "n": 8,
+   "text": "Nazwar et al. Chiari I with syringomyelia: decompression with and without duraplasty. Meta-analysis. 8 December 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153148/"
+  },
+  {
+   "n": 9,
+   "text": "Nischal et al. Posterior fossa decompression in pediatric Chiari I: meta-analysis and meta-regression. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43024877/"
+  },
+  {
+   "n": 10,
+   "text": "Chiari 1 malformations: an Indian hospital experience. 2008.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19122957/"
+  },
+  {
+   "n": 11,
+   "text": "Fortis Healthcare. Foramen magnum decompression with duraplasty: Indian case report. 2026.",
+   "url": "https://www.fortishealthcare.com/media-centre/press-release/fortis-hospital-nagarbhavi-successfully-treats-tumkur-woman-suffering"
+  }
+ ]
+}

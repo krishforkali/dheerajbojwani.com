@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Supramaximal Resection of Gliomas",
+ "fact_pills": [
+  "Selected gliomas",
+  "Less residual tumour",
+  "Mapped craniotomy",
+  "General or awake",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks+",
+  "Glioma + mapping team",
+  "MRI + pathology"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of supramaximal glioma resection: a cavity beside a protected functional area of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view showing a cavity, a marked margin around it and a protected functional zone",
+   "caption": "Surgical view: removal extends to a margin beside a protected area."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a glioma, its infiltrated rim and the nearby motor pathway",
+   "caption": "Before surgery: tumour cells extend beyond the visible core."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain after surgery with a wider cavity and the motor area intact",
+   "caption": "After surgery: a wider cavity that stops short of the motor area."
+  },
+  "step-1": {
+   "alt": "Illustration of a tumour outline and planned skull opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a stimulation probe testing the brain surface beside white marker strips"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing tumour beside white marker strips"
+  },
+  "step-4": {
+   "alt": "Illustration of the dura stitched and the bone flap fixed with plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tumour and safe limits planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Stimulation checks functional areas."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed under magnification."
+  },
+  {
+   "first_step": 6,
+   "label": "Step 6",
+   "caption": "Dura closed and bone flap replaced."
+  }
+ ]
+}

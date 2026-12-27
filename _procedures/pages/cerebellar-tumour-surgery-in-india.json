@@ -1,0 +1,103 @@
+{
+ "publish": false,
+ "short_name": "Cerebellar Tumour Surgery",
+ "fact_pills": [
+  "Cerebellum",
+  "Maximum safe removal",
+  "Back of the skull",
+  "Usually general",
+  "Often several hours",
+  "Several days+",
+  "Nerves + coordination",
+  "Weeks to months",
+  "Several weeks",
+  "Neuro-oncology team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated view of an opening at the back of the skull after cerebellar tumour surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the cerebellum through an opening at the back of the skull",
+   "caption": "Surgical view: the cerebellum seen through the back of the skull."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour in the cerebellum near the fourth ventricle",
+   "caption": "Before surgery: a tumour in the cerebellum, close to the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with plates over the closed opening at the back of the skull",
+   "caption": "After surgery: the opening at the back of the skull closed with plates."
+  },
+  "step-1": {
+   "alt": "Illustration of the back of the head positioned for surgery"
+  },
+  "step-2": {
+   "alt": "Illustration of the cerebellum and tumour seen through the opening"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing a tumour from the cerebellum"
+  },
+  "step-4": {
+   "alt": "Illustration of plates placed around the skull opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Position and access planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull opened over the cerebellum."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour removed under magnification."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull opening reconstructed."
+  }
+ ],
+ "erase": {
+  "before": [
+   [
+    0.11,
+    0.06,
+    0.21,
+    0.135
+   ],
+   [
+    0.775,
+    0.06,
+    0.89,
+    0.135
+   ],
+   [
+    0.185,
+    0.9,
+    0.29,
+    0.975
+   ],
+   [
+    0.71,
+    0.9,
+    0.81,
+    0.975
+   ]
+  ]
+ },
+ "crop": {
+  "hero": [
+   0.2273,
+   0.0013,
+   0.772,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,852 @@
+{
+ "source": "Neuro_009_Brainstem_Tumour_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 009",
+ "title": "Brainstem Tumour Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of brainstem tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Double vision, swallowing difficulty, facial weakness, imbalance or progressive limb weakness may indicate a brainstem tumour. Even small lesions in this compact region can have substantial neurological consequences."
+    },
+    {
+     "t": "p",
+     "x": "Brainstem tumour surgery includes biopsy, selected tumour removal and procedures to relieve hydrocephalus. An infiltrating glioma may lack a safe surgical boundary. Preserving critical neurological functions takes priority over extensive removal."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review to clarify surgical suitability, treatment objectives and travel safety."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Brainstem tumour surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Tissue diagnosis, safe tumour reduction or relief of cerebrospinal fluid obstruction"
+      ],
+      [
+       "Common indications",
+       "Selected focal or outward-growing lesions; uncertain diagnosis; obstructive hydrocephalus"
+      ],
+      [
+       "Surgical approach",
+       "Image-guided stereotactic biopsy, tailored microsurgical access or CSF diversion"
+      ],
+      [
+       "Anaesthesia",
+       "Generally general anaesthesia for resection; biopsy anaesthesia varies"
+      ],
+      [
+       "Operating time",
+       "Biopsy may be shorter; resection often takes several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Several days for uncomplicated resection; longer if intensive care or rehabilitation is needed"
+      ],
+      [
+       "Early assessment",
+       "Neurological, airway and swallowing evaluation; postoperative imaging as indicated"
+      ],
+      [
+       "Functional recovery",
+       "Weeks to months; some deficits may persist"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for assessment, pathology and recovery; longer for oncology care"
+      ],
+      [
+       "Treating team",
+       "Brainstem-experienced neurosurgeon, neuro-oncologist, neuroradiologist and rehabilitation team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines vary substantially between biopsy, resection and radiotherapy."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the brainstem and tumour behaviour",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The midbrain, pons and medulla contain motor and sensory pathways and cranial nerve nuclei controlling eye movements, facial function, speech and swallowing. Medullary networks regulate breathing and cardiovascular function."
+    },
+    {
+     "t": "h3",
+     "x": "Location matters"
+    },
+    {
+     "t": "p",
+     "x": "Midbrain tumours may affect eye movements or obstruct the cerebral aqueduct, producing hydrocephalus. Pontine lesions can impair facial movement, gaze, coordination and limb strength. Medullary lesions may compromise voice, swallowing, coughing and breathing. Symptoms overlap, so MRI and examination are essential."
+    },
+    {
+     "t": "h3",
+     "x": "Focal versus diffuse disease"
+    },
+    {
+     "t": "p",
+     "x": "Circumscribed lesions may displace nearby structures; exophytic tumours grow outward. Diffuse intrinsic lesions infiltrate functioning tissue. These patterns inform surgical planning but do not establish molecular diagnosis. Diffuse intrinsic pontine glioma (DIPG) describes a clinical and imaging pattern; diffuse midline glioma, H3 K27-altered, is a defined pathological entity of CNS WHO grade 4. They overlap but are not interchangeable. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with brainstem tumour surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Focal pilocytic astrocytoma",
+       "Maximal safe removal or tissue diagnosis"
+      ],
+      [
+       "Selected exophytic glioma",
+       "Reduce symptomatic outward-growing tumour"
+      ],
+      [
+       "Cervicomedullary tumour",
+       "Decompress selected accessible lesions while protecting swallowing and motor function"
+      ],
+      [
+       "Selected ependymoma involving brainstem surface",
+       "Remove accessible tumour without sacrificing critical attachments"
+      ],
+      [
+       "Brainstem haemangioblastoma",
+       "Consider removal of a discrete symptomatic lesion; assess vascular anatomy"
+      ],
+      [
+       "Atypical intrinsic brainstem lesion",
+       "Obtain tissue to distinguish glioma, metastasis, lymphoma or non-neoplastic disease"
+      ],
+      [
+       "Diffuse midline glioma or DIPG",
+       "Consider diagnostic biopsy; resection generally inappropriate"
+      ],
+      [
+       "Tumour-associated hydrocephalus",
+       "Restore cerebrospinal fluid circulation when necessary"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cerebellar, fourth ventricular or skull base masses can compress the brainstem without originating within it."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for brainstem tumour surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resection may suit a symptomatic, growing focal lesion where meaningful reduction is achievable without unacceptable neurological injury. A surface-reaching tumour may be more accessible than deep infiltrative disease. Existing deficits, age, biology, respiratory reserve and medical fitness matter."
+    },
+    {
+     "t": "p",
+     "x": "Biopsy may clarify diagnosis, molecular treatment options or trial eligibility when benefit justifies sampling risk. Stable characteristic tectal lesions may warrant surveillance, with hydrocephalus treatment if necessary. Extensive infiltration usually precludes resection. [1,2]"
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "Sudden or rapidly worsening weakness, choking, difficulty breathing, reduced consciousness, severe headache with repeated vomiting or new inability to walk requires urgent local assessment. Do not delay emergency treatment to organise overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "MRI surveillance",
+       "Stable selected low-grade appearing lesions without threatening progression"
+      ],
+      [
+       "Focal radiotherapy",
+       "Principal treatment for many diffuse midline gliomas; selected other tumours"
+      ],
+      [
+       "Chemotherapy",
+       "Histology-and age-specific treatment, including selected paediatric low-grade gliomas"
+      ],
+      [
+       "Molecularly targeted treatment",
+       "Eligible tumours with actionable alterations; depends on evidence and authorisation"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Diagnostic alternative when tumour removal is unsafe"
+      ],
+      [
+       "CSF diversion",
+       "Symptomatic obstructive hydrocephalus without necessarily removing the tumour"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom control, swallowing and mobility assistance, quality of life throughout treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For childhood DIPG, radiotherapy generally provides temporary disease or symptom control rather than cure; conventional chemotherapy has not established a consistent survival benefit. [1] Adults require an individual pathology-directed plan. Corticosteroids may help selected patients with symptomatic oedema, but do not eradicate tumour. Avoid self-adjusting these medicines."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines tumour location, extent, enhancement, hydrocephalus and surrounding structures"
+      ],
+      [
+       "Diffusion, susceptibility and perfusion MRI",
+       "Helps assess tissue characteristics, haemorrhage and differential diagnosis"
+      ],
+      [
+       "Tractography when appropriate",
+       "Estimates relationships to motor and sensory pathways; not an exact functional map"
+      ],
+      [
+       "Neurological assessment",
+       "Records cranial nerve function, strength, sensation, coordination and gait"
+      ],
+      [
+       "Swallowing and airway assessment",
+       "Identifies aspiration risk and postoperative respiratory support requirements"
+      ],
+      [
+       "Additional systemic or spinal imaging",
+       "Evaluates suspected metastasis or dissemination when indicated"
+      ],
+      [
+       "Tissue pathology and molecular tests",
+       "Distinguishes tumour entities and informs prognosis and oncology treatment"
+      ],
+      [
+       "Anaesthetic and medical evaluation",
+       "Assesses fitness and anticipated intensive care needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Molecular tests may include H3 K27, IDH or BRAF alterations. Adequate tissue is essential. Inflammation, demyelination and infection can mimic tumours. Lumbar puncture may be unsafe with raised intracranial pressure. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is brainstem tumour surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Multidisciplinary planning"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews imaging, neurological baseline and alternatives. Consent includes possible partial resection or biopsy instead."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and localisation"
+    },
+    {
+     "t": "p",
+     "x": "Anaesthesia, physiological monitoring and image guidance support access. Functional monitoring is tailored to structures at risk."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Tissue sampling or exposure"
+    },
+    {
+     "t": "p",
+     "x": "Stereotactic biopsy obtains tissue through a limited skull opening. Resection requires tailored craniotomy access."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Maximal safe tumour removal"
+    },
+    {
+     "t": "p",
+     "x": "Under magnification, accessible tumour is separated where feasible. Tumour attached to functional structures or vessels may be deliberately left. Monitoring changes may prompt cessation."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Closure and postoperative observation"
+    },
+    {
+     "t": "p",
+     "x": "After closure, the team assesses breathing, neurological status and swallowing. Prolonged ventilation or intensive care may be necessary. Imaging and pathology guide subsequent care."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of brainstem tumour surgery and techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Frame-based or frameless stereotactic biopsy",
+       "Diagnostic sampling; does not reduce tumour bulk substantially"
+      ],
+      [
+       "Microsurgical resection",
+       "Selected well-defined or exophytic lesions; extent depends on safe tissue separation"
+      ],
+      [
+       "Subtotal resection or debulking",
+       "Reduces mass effect when complete removal would carry unacceptable risk"
+      ],
+      [
+       "Open biopsy",
+       "Selected cases where direct visual assessment or access is preferable"
+      ],
+      [
+       "Endoscopic third ventriculostomy",
+       "Bypasses selected CSF obstructions; does not remove infiltrating tumour"
+      ],
+      [
+       "Ventriculoperitoneal shunt",
+       "Diverts CSF when appropriate; requires long-term device follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The bone flap is generally replaced after craniotomy. A tumour-specific implant is not usually required; a shunt is used only when indicated. Discuss device follow-up."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Functional protection during surgery"
+    },
+    {
+     "t": "p",
+     "x": "Motor and sensory evoked potentials, auditory brainstem responses and cranial nerve monitoring provide functional feedback. Mapping helps identify vulnerable structures but cannot guarantee preserved swallowing or breathing. Intraoperative ultrasound or MRI can update image guidance as tissue shifts."
+    },
+    {
+     "t": "h3",
+     "x": "Molecular diagnosis and precision oncology"
+    },
+    {
+     "t": "p",
+     "x": "Modern classification increasingly determines eligibility for treatments and research. A December 2026 adult brainstem glioma reference framework emphasises specialist assessment of biopsy versus resection and preservation of tissue for molecular analysis. [2]"
+    },
+    {
+     "t": "p",
+     "x": "In August 2025 the US FDA granted accelerated approval to dordaviprone for patients aged one year or older with progressive H3 K27M-mutant diffuse midline glioma after prior treatment. This is a drug, not a surgical cure. Confirmatory evidence is required, and Indian regulatory status, access and individual eligibility must be checked separately. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Robotic biopsy assistance can improve workflow precision, but comparative evidence does not establish superior neurological outcomes for all brainstem lesions. Convection-enhanced delivery and other experimental approaches should be considered only through appropriately authorised clinical research, not marketed as established treatment. [3]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously treated brainstem tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Multiregional tumours or those surrounding critical vessels may require conservative surgical objectives. Enlargement after radiation may represent progression or treatment effects; imaging, clinical evolution and sometimes biopsy clarify the cause."
+    },
+    {
+     "t": "p",
+     "x": "Reoperation requires an accessible target and meaningful benefit. Scarring and previous radiation may complicate access and healing. Deliberate residual tumour does not necessarily indicate surgical failure."
+    },
+    {
+     "t": "p",
+     "x": "Children require developmental and specialist oncology assessment. Lymphoma, metastasis and non-neoplastic lesions require distinct treatment. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diagnostic yield, neurological preservation, decompression and survival are distinct outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Du et al., 2026 [3]",
+       "Across selected published biopsy cohorts, pooled diagnostic yield was 93.5% (1,956 procedures assessed); pooled overall complications were 10.5% (1,797 assessed). These are diagnostic and perioperative outcomes, not tumour cure rates."
+      ],
+      [
+       "2021 biopsy meta-analysis [5]",
+       "41 studies, 2,792 participants; weighted diagnostic yield 97.0%. Differences from the newer review reflect study selection, methods and definitions; neither guarantees adequate molecular tissue."
+      ],
+      [
+       "Ius et al., 2023 [6]",
+       "Review of adult high-grade brainstem glioma found an association between resection and survival but greater complications than biopsy. Non-randomised selection and anatomical differences limit causal interpretation."
+      ],
+      [
+       "Paediatric focal low-grade glioma cohort, 2013 [7]",
+       "Among 52 children treated with biopsy or resection with additional treatment as needed, five-year survival was 98% and event-free survival 59%; median follow-up ten years. Not a resection-only outcome."
+      ],
+      [
+       "FDA dordaviprone assessment, 2025 [4]",
+       "In 50 selected patients with progressive H3 K27M-mutant disease, objective response was 22%, with median response duration 10.3 months. Non-randomised evidence excluded DIPG; this is a drug response endpoint, not a surgical outcome."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Historically, childhood DIPG median survival is under one year. [1] This differs substantially from focal low-grade glioma. A technically successful operation may not reverse established injury or prevent progression."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of brainstem tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful choice of surgical objective, functional monitoring and specialised postoperative observation are particularly important around the brainstem. Fatigue, headache, dizziness, temporary swallowing difficulty or worsening coordination may occur during recovery. Some patients need assisted feeding, respiratory support or intensive rehabilitation while neurological function is reassessed."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding, infection, cerebrospinal fluid leakage, hydrocephalus, injury to cranial nerves or motor pathways, vascular injury, aspiration pneumonia, blood clots and anaesthesia-related problems. Injury affecting swallowing, breathing, movement or consciousness can be permanent or life-threatening. Both biopsy and resection carry a risk of death. These risks differ substantially by tumour location and procedure."
+    },
+    {
+     "t": "p",
+     "x": "The treating team should explain anticipated functional changes, the possibility of stopping before complete removal, and plans for airway and nutritional support. New breathing difficulty or inability to protect the airway requires immediate emergency care."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–72 hours",
+       "Neurological, airway and swallowing assessment; manage pain and swelling"
+      ],
+      [
+       "Inpatient recovery",
+       "Safe feeding plan, mobilisation, wound care and assessment of rehabilitation needs"
+      ],
+      [
+       "First weeks",
+       "Gradual activity, pathology discussion, review of cranial nerve function"
+      ],
+      [
+       "Weeks to months",
+       "Physiotherapy, occupational therapy and speech/swallow rehabilitation; oncology care if indicated"
+      ],
+      [
+       "Longer-term follow-up",
+       "MRI surveillance, functional assessment, medication and treatment review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Biopsy recovery may be shorter than resection. Swallowing assessment may precede oral intake. Return to school, work and driving depends on function, clearance and local rules."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for breathing or choking episodes, new weakness, seizures, reduced alertness, sudden severe headache, repeated vomiting or chest pain. Fever, wound leakage or worsening swallowing requires prompt assessment. Follow the team's written feeding and medication instructions."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brainstem tumour surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialised neurological assessment"
+    },
+    {
+     "t": "p",
+     "x": "India can be considered for planned specialist opinions on complex brainstem lesions, particularly when families need clarification about the safety of resection or the value of molecular diagnosis. A centre experienced in posterior fossa and intrinsic brainstem surgery can evaluate both options, including a recommendation against surgery when appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Advanced infrastructure and coordinated oncology"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary centres offer high-resolution MRI, microsurgical equipment, stereotactic systems, neurophysiological monitoring and neurocritical care. Ask whether the proposed team routinely uses the specific techniques needed for your lesion. Access to neuropathology and molecular testing is important because two similar-looking masses may require different treatment. For children, confirm that paediatric neuro-oncology and anaesthesia are available within the proposed pathway."
+    },
+    {
+     "t": "h3",
+     "x": "Rehabilitation and financial planning"
+    },
+    {
+     "t": "p",
+     "x": "A coordinated programme may include swallowing evaluation, speech therapy, respiratory support and mobility rehabilitation. These services can be as important as the operation itself. Treatment costs may be more affordable than in some other destinations, but a shorter hospital package is not necessarily suitable for a patient requiring extended neurological care. Compare the total expected expenditure and potential rehabilitation needs."
+    },
+    {
+     "t": "h3",
+     "x": "Hospital quality and timely access"
+    },
+    {
+     "t": "p",
+     "x": "Check current accreditation through the official NABH directory [8], and confirm procedure-specific competence, emergency support and availability of the treating team. Timely elective assessment may be useful when access to specialist services is limited at home. However, patients with unstable breathing, raised intracranial pressure or rapidly declining function need urgent local treatment. A cross-border plan should also account for the timing of radiation and access to continued oncology treatment after returning home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brainstem tumour surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on whether biopsy, open resection or CSF diversion is planned; lesion accessibility, monitoring requirements, operating time, intensive care and molecular pathology also influence expenditure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Confirm separately in writing"
+     ],
+     "rows": [
+      [
+       "Surgeon, anaesthesia and theatre fees",
+       "Additional or staged operations"
+      ],
+      [
+       "Specified imaging and monitoring",
+       "Advanced imaging or additional monitoring"
+      ],
+      [
+       "Planned hospital accommodation",
+       "Extended intensive care and ventilation"
+      ],
+      [
+       "Routine histopathology",
+       "Molecular panels, external laboratory testing"
+      ],
+      [
+       "Routine inpatient medication and nursing",
+       "Shunts, feeding access, unexpected complications"
+      ],
+      [
+       "Standard postoperative review",
+       "Radiotherapy, systemic therapy, extended rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Confirm molecular testing and neurocritical care inclusions. Budget for visas, accommodation, an attendant, transport and flexible return flights. We assist with personalised written estimates; actual costs depend on clinical requirements."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evaluate experience with the precise brainstem region and tumour type rather than general brain surgery volume. Ask about criteria for biopsy, resection and intentional residual disease, and how the surgeon measures neurological outcomes. Confirm access to specialised anaesthesia, cranial nerve monitoring, emergency imaging, neurocritical care, neuropathology and swallowing rehabilitation. For children, verify paediatric expertise. Accreditation is one quality indicator, not a guarantee of outcome. An independent second opinion is valuable when one surgeon proposes removal and another recommends biopsy or radiotherapy."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your brainstem tumour treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI images in DICOM format, reports, symptom chronology, medication list, previous pathology and treatment records. Include details of swallowing problems, aspiration, oxygen requirements and mobility. Obtain clinical travel assessment before booking. Arrange local stabilisation if hydrocephalus or neurological deterioration is suspected."
+    },
+    {
+     "t": "h3",
+     "x": "During your stay in India"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms the diagnosis and treatment plan after examination. Allow time for tissue analysis and multidisciplinary review. A companion may need accessible accommodation and training in safe feeding or transfers. Avoid committing to a fixed return date before recovery needs are clear."
+    },
+    {
+     "t": "h3",
+     "x": "Returning to your home country"
+    },
+    {
+     "t": "p",
+     "x": "The treating team must assess fitness to fly, including respiratory stability, intracranial air after craniotomy, mobility and clot risk. [9] Carry operative notes, MRI images, pathology and molecular reports, medication and rehabilitation plans. Arrange timely oncology and neurological follow-up locally; do not interrupt essential treatment to fit a flight schedule."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning brainstem tumour surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing a brainstem tumour when walking, eating or communicating is already difficult can feel overwhelming, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your brain MRI and existing pathology for specialist second opinions without assuming every lesion requires an operation. We help identify suitable neurosurgical and neuro-oncology centres, clearly explaining whether a limited biopsy, safe resection, hydrocephalus treatment or a non-surgical pathway is being considered. You also receive personalised written estimates comparing inclusions and possible intensive care, molecular testing, rehabilitation or subsequent radiotherapy needs so you can plan realistically."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, appropriate accommodation, appointments, language interpretation where required, hospital admission, discharge and medically advised rehabilitation. Where mobility or swallowing support is needed, we clarify practical attendant arrangements and provide a dedicated contact to facilitate hospital communication."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we coordinate follow-up consultations and medical records to support smooth continuity with your local clinicians. Diagnosis, consent, treatment decisions and travel-fitness assessments always rest with qualified treating doctors. Once home, we remain available to connect you with specialists in India. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about brainstem tumour surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Can every brainstem tumour be removed?"
+    },
+    {
+     "t": "p",
+     "x": "No. Some focal tumours can be safely reduced or removed. Diffuse infiltrative lesions usually cannot be resected without unacceptable neurological risk."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is a brainstem tumour always cancerous?"
+    },
+    {
+     "t": "p",
+     "x": "No. Some are low-grade tumours with prolonged disease control. Other masses may be aggressive malignancies or non-neoplastic conditions. Imaging and pathology guide diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is DIPG the same as diffuse midline glioma?"
+    },
+    {
+     "t": "p",
+     "x": "DIPG describes a diffuse pontine imaging pattern. Diffuse midline glioma, H3 K27-altered, is a molecularly defined tumour that can occur at other midline sites."
+    },
+    {
+     "t": "h3",
+     "x": "4. Why would a surgeon recommend biopsy alone?"
+    },
+    {
+     "t": "p",
+     "x": "Tissue can clarify the diagnosis and guide oncology care without attempting extensive removal. Biopsy still has neurological and anaesthetic risks."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can a child have brainstem surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children with focal lesions or hydrocephalus may benefit from surgery. A paediatric multidisciplinary team should assess the clinical indication and developmental risks."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will double vision or swallowing difficulty improve?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement depends on the cause and extent of neurological injury. Symptoms can persist or worsen; rehabilitation and supportive measures may help."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is radiotherapy necessary after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not for every tumour. Pathological type, molecular findings, residual disease and age determine whether observation, radiation or systemic treatment is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can hydrocephalus be treated without removing the tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Selected patients may require an endoscopic ventriculostomy or shunt to relieve CSF obstruction."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does neuromonitoring eliminate surgical risks?"
+    },
+    {
+     "t": "p",
+     "x": "No. It provides useful functional feedback but cannot detect or prevent every neurological injury."
+    },
+    {
+     "t": "h3",
+     "x": "10. How long will I need to remain in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow flexibility for recovery, pathology and follow-up. Intensive care, rehabilitation or radiotherapy may substantially extend the stay."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I obtain a second opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original imaging and previous reports can support preliminary specialist review. Examination and further investigations may change recommendations."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can recurrent brainstem tumours be operated on again?"
+    },
+    {
+     "t": "p",
+     "x": "Occasionally, when an accessible target and meaningful benefit justify risk. Repeat biopsy, radiation, systemic treatment or supportive care may be preferable."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brainstem tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If you or your family member has a suspected focal brainstem tumour, diffuse glioma or recurrent lesion, share the MRI images, reports and available pathology with us. We facilitate specialist opinions, suitable treatment pathways, personalised quotations and international patient coordination. Final recommendations depend on the treating team's assessment."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical consultation. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brainstem Tumour Surgery in India – Biopsy, Treatment & Cost",
+  "H1": "Brainstem Tumour Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/brainstem-tumour-surgery-in-india/",
+  "Primary keyword": "Brainstem tumour surgery in India",
+  "Secondary keywords": "Brainstem glioma treatment in India; brainstem tumour biopsy; focal brainstem tumour removal; DIPG treatment",
+  "Search intent": "Clinical education and specialist treatment evaluation for international patients",
+  "Meta description": "Explore brainstem tumour surgery in India, biopsy, focal glioma removal, treatment alternatives, risks, recovery, cost factors and patient assistance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "NCI. Childhood astrocytomas and other gliomas treatment (PDQ), professional edition.",
+   "url": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq"
+  },
+  {
+   "n": 2,
+   "text": "Laigle-Donadey et al. Reference frame for adult brainstem gliomas. The Oncologist, 2026.",
+   "url": "https://doi.org/10.1093/oncolo/oyag403"
+  },
+  {
+   "n": 3,
+   "text": "Du et al. Stereotactic biopsy for brainstem lesions: contemporary systematic review and meta-analysis. Front Surg, 2026.",
+   "url": "https://doi.org/10.3389/fsurg.2026.1953479"
+  },
+  {
+   "n": 4,
+   "text": "FDA. Accelerated approval of dordaviprone for diffuse midline glioma, 6 August 2025.",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+  },
+  {
+   "n": 5,
+   "text": "Stereotactic biopsy for brainstem lesions: a meta-analysis with noncomparative binary data. Cancer Control, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34875878/"
+  },
+  {
+   "n": 6,
+   "text": "Ius et al. Surgical management of adult brainstem gliomas: a systematic review and meta-analysis. Curr Oncol, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37999129/"
+  },
+  {
+   "n": 7,
+   "text": "Management and outcome of focal low-grade brainstem tumors in pediatric patients. J Neurosurg Pediatr, 2013.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23289916/"
+  },
+  {
+   "n": 8,
+   "text": "NABH. Official healthcare organisation accreditation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 9,
+   "text": "CDC Yellow Book 2026. Medical tourism and travel-associated risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

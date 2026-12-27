@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Mechanical Thrombectomy",
+ "fact_pills": [
+  "Blocked brain artery",
+  "Restore blood flow",
+  "Through an artery",
+  "General or sedation",
+  "As early as possible",
+  "Often about an hour",
+  "Several days+",
+  "Weeks to months",
+  "After clearance",
+  "Stroke team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a clot-removal device in a brain artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a stent retriever holding a clot inside a brain artery",
+   "caption": "Treatment view: a stent retriever holds the clot in the brain artery."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a clot blocking an artery",
+   "caption": "Before treatment: a clot blocks blood flow in a brain artery."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the arteries open",
+   "caption": "After treatment: the artery is open and blood flows again."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route from the body to the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter reaching a clot in an artery"
+  },
+  "step-3": {
+   "alt": "Illustration of a stent retriever holding the clot"
+  },
+  "step-4": {
+   "alt": "Illustration of an open artery with blood flowing"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Artery route prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter reaches the clot."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Clot held by the device."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Blood flow checked again."
+  }
+ ]
+}

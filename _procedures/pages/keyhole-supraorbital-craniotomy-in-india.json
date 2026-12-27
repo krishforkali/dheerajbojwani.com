@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Keyhole Supraorbital Craniotomy",
+ "fact_pills": [
+  "Front of skull base",
+  "Small, above the eye",
+  "Safe access",
+  "Usually general",
+  "Often several hours",
+  "Often several days",
+  "Several weeks",
+  "Several weeks",
+  "By diagnosis"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head with the brain shown and a small keyhole route above the eye"
+  },
+  "surgical": {
+   "alt": "Illustrated view through a small opening above the eye showing the optic nerve and cleared tumour bed",
+   "caption": "Surgical view: the tumour bed seen through a small opening above the eye."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a tumour at the front of the skull base",
+   "caption": "Before surgery: a tumour at the front of the skull base, near the optic nerve."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the space cleared and a small bone flap above the eye",
+   "caption": "After surgery: the space cleared and the small bone flap fixed back."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned incision line along the eyebrow"
+  },
+  "step-2": {
+   "alt": "Illustration of a small bone opening above the eye"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a tumour through the small opening"
+  },
+  "step-4": {
+   "alt": "Illustration of the small bone flap fixed with plates above the eye"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access planned near the eyebrow."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small bone opening made above the eye."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Lesion treated under magnification."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Bone reconstructed."
+  }
+ ]
+}

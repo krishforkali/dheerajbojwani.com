@@ -1,0 +1,833 @@
+{
+ "source": "Neuro_076_Deep_Brain_Stimulation_for_Essential_Tremor_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 076",
+ "title": "Deep Brain Stimulation for Essential Tremor in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of deep brain stimulation for essential tremor",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When shaking makes it difficult to hold a cup, sign documents, use a mobile phone or eat independently, essential tremor (ET) can become a significant source of disability. Medicines help many people, but others experience inadequate control or unacceptable side effects."
+    },
+    {
+     "t": "p",
+     "x": "Deep brain stimulation (DBS) is an implanted treatment that modifies activity within brain circuits involved in tremor. For ET, stimulation usually targets the ventral intermediate nucleus (VIM) of the thalamus or, in selected cases, nearby cerebellothalamic pathways. The goal is practical improvement in daily activities, not elimination of the underlying disorder."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Essential tremor DBS: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main indication",
+       "Disabling essential tremor inadequately controlled by appropriate medicines"
+      ],
+      [
+       "Typical target",
+       "VIM thalamus; selected posterior subthalamic area (PSA) targets"
+      ],
+      [
+       "Treatment approach",
+       "Image-guided implantation of brain electrodes and pulse generator"
+      ],
+      [
+       "Laterality",
+       "One-sided or two-sided stimulation, individualised"
+      ],
+      [
+       "Anaesthesia",
+       "Awake technique or general anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with complexity and staging"
+      ],
+      [
+       "Hospitalisation",
+       "Generally several days, depending on clinical recovery"
+      ],
+      [
+       "Initial response",
+       "May be evident during testing or programming; optimisation takes longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for assessment, implantation and initial review"
+      ],
+      [
+       "Treating specialists",
+       "Functional neurosurgeon and movement disorders neurologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These planning estimates vary by patient and device."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding essential tremor and brain circuits",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Essential tremor is predominantly an action tremor: shaking appears when maintaining a posture or performing a movement. Writing, pouring liquids and bringing a spoon towards the mouth can be particularly challenging. The hands are typically affected, sometimes unequally; head or voice tremor may coexist."
+    },
+    {
+     "t": "p",
+     "x": "The International Parkinson and Movement Disorder Society classification describes ET as an isolated action tremor of both upper limbs lasting at least three years, without other defining neurological signs. ET-plus describes a similar presentation accompanied by additional signs of uncertain significance. [1]"
+    },
+    {
+     "t": "p",
+     "x": "The thalamus relays signals between the cerebellum and motor areas of the brain. Abnormal oscillatory activity in these networks contributes to tremor. Stimulation can modify this activity without intentionally creating a permanent brain lesion. It does not prevent the disease from progressing."
+    },
+    {
+     "t": "h3",
+     "x": "Differentiating other tremor syndromes"
+    },
+    {
+     "t": "p",
+     "x": "Parkinsonian tremor commonly appears at rest alongside slowness or rigidity. Dystonic tremor may be irregular, position-dependent and associated with abnormal postures. Medication effects, thyroid disease and enhanced physiological tremor can mimic ET. Diagnosis matters because an implant directed at the wrong circuit may provide limited benefit."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with essential tremor DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Medication-refractory hand tremor",
+       "Improve feeding, drinking, handwriting and personal care"
+      ],
+      [
+       "Asymmetric bilateral hand tremor",
+       "Prioritise the most disabling hand"
+      ],
+      [
+       "Severe tremor affecting both hands",
+       "Consider bilateral stimulation when appropriate"
+      ],
+      [
+       "Associated head tremor",
+       "Assess possible benefit and competing speech or gait risks"
+      ],
+      [
+       "Associated voice tremor",
+       "Evaluate individually; response is less predictable"
+      ],
+      [
+       "ET-plus with additional signs",
+       "Reassess diagnosis and realistic functional goals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Isolated voice or head tremor is not automatically ET. A movement disorders specialist should evaluate focal dystonia and other possible diagnoses before surgery. [1]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for DBS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally have a confirmed tremor syndrome that significantly interferes with everyday activities despite appropriate medication trials, or cannot tolerate effective medicines. Severity should be considered alongside personal priorities, such as using utensils, performing professional tasks or dressing without assistance."
+    },
+    {
+     "t": "p",
+     "x": "The team assesses the contribution of tremor relative to weakness, arthritis, poor coordination or visual impairment. If tremor is only one reason for disability, reducing it may not restore independence. Pre-existing imbalance, swallowing or speech difficulties are especially relevant when considering bilateral stimulation."
+    },
+    {
+     "t": "p",
+     "x": "Uncontrolled infection, unacceptable surgical or anaesthetic risk and inability to manage the device safely may preclude implantation. Cognitive difficulties and psychiatric conditions require individualised assessment. Advanced age alone is not an absolute exclusion; frailty and postoperative support matter."
+    },
+    {
+     "t": "p",
+     "x": "Sudden new shaking with weakness, speech disturbance, confusion or severe headache requires immediate local assessment. These symptoms should not be assumed to represent longstanding ET or managed by arranging international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Propranolol or primidone",
+       "Established first-line medicines when medically suitable"
+      ],
+      [
+       "Topiramate and other selected medicines",
+       "Inadequate response or intolerance to first-line agents"
+      ],
+      [
+       "Botulinum toxin",
+       "Selected hand, head or voice tremor; weakness or swallowing effects require consideration"
+      ],
+      [
+       "Occupational therapy",
+       "Adaptive utensils, writing aids and task-specific strategies"
+      ],
+      [
+       "Wrist-worn stimulation",
+       "Selected hand tremor; access and benefit vary"
+      ],
+      [
+       "MRI-guided focused ultrasound (MRgFUS)",
+       "Selected patients seeking lesion-based treatment without an implanted stimulator"
+      ],
+      [
+       "Radiofrequency thalamotomy",
+       "Selected circumstances; creates an irreversible lesion"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The American Academy of Neurology guideline identifies propranolol and primidone as effective therapies and topiramate as probably effective. [2] Medication suitability depends on other conditions, including asthma, low blood pressure, sedation and cognitive effects. Do not stop prescribed treatment independently."
+    },
+    {
+     "t": "p",
+     "x": "Focused ultrasound avoids implanted hardware and ongoing programming, but its lesion cannot be adjusted after treatment. Eligibility depends on imaging, skull characteristics and other clinical factors. DBS entails surgery and device maintenance but allows stimulation settings to be modified. Neither is universally preferable."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation or assessment",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Movement disorders examination",
+       "Confirm diagnosis, distribution and associated neurological signs"
+      ],
+      [
+       "Tremor rating scales (CRST or TETRAS)",
+       "Establish measurable severity and functional impact"
+      ],
+      [
+       "Writing, spiral drawing and pouring tasks",
+       "Document practical limitations and treatment goals"
+      ],
+      [
+       "Medication history",
+       "Review adequate trials, adverse effects and contraindications"
+      ],
+      [
+       "Brain MRI",
+       "Assess anatomy, structural disease and suitability for targeting"
+      ],
+      [
+       "Thyroid or metabolic tests when indicated",
+       "Exclude potentially reversible causes"
+      ],
+      [
+       "Neuropsychological and psychiatric assessment",
+       "Evaluate cognition, expectations and support needs"
+      ],
+      [
+       "Speech, gait and balance assessment",
+       "Identify baseline difficulties that may influence target and laterality"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess infection, bleeding and general operative risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring medication doses, previous responses and videos of everyday tasks. Imaging alone cannot predict DBS response."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is deep brain stimulation performed for essential tremor?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Image-guided planning and implantation"
+    },
+    {
+     "t": "p",
+     "x": "The team selects a target and treatment side according to the clinical findings and brain imaging. Stereotactic guidance helps the surgeon place a fine electrode in the intended region. Awake clinical testing may demonstrate tremor reduction and stimulation-related effects; selected patients undergo surgery under general anaesthesia using imaging-based confirmation."
+    },
+    {
+     "t": "p",
+     "x": "A pulse generator, commonly placed beneath the skin in the chest, connects to the brain electrodes through insulated extensions. Implantation can be completed in one operation or staged. Postoperative imaging and neurological observation help assess placement and detect early problems."
+    },
+    {
+     "t": "h3",
+     "x": "Activation and programming"
+    },
+    {
+     "t": "p",
+     "x": "After initial healing, a trained clinician activates the device and evaluates tremor during relevant tasks. Settings are adjusted to balance symptom improvement against changes in speech, sensation or coordination. Temporary early improvement before stimulation is activated may reflect the implantation effect rather than lasting benefit."
+    },
+    {
+     "t": "p",
+     "x": "Several programming sessions may be needed. The clinician defines safe patient-controller options and advises whether medicines can be reduced. You should not change stimulation beyond the prescribed limits."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of DBS targets and implanted systems",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or configuration",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "VIM stimulation",
+       "Established thalamic target for disabling upper-limb ET"
+      ],
+      [
+       "PSA or caudal zona incerta stimulation",
+       "Alternative pathway target in selected patients"
+      ],
+      [
+       "Unilateral DBS",
+       "Primarily treats the opposite side of the body; may suit dominant-hand disability"
+      ],
+      [
+       "Bilateral DBS",
+       "May address both hands but can increase speech and balance problems"
+      ],
+      [
+       "Conventional ring electrodes",
+       "Deliver stimulation around the electrode contact"
+      ],
+      [
+       "Directional electrodes",
+       "Allow current steering to selected directions"
+      ],
+      [
+       "Rechargeable generator",
+       "Requires regular charging and sufficient patient or caregiver capability"
+      ],
+      [
+       "Non-rechargeable generator",
+       "Requires replacement surgery when battery capacity declines"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A 2025 comparative meta-analysis of VIM and PSA stimulation highlights the need for long-term monitoring. [3] Target selection depends on anatomy and expertise."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Directional leads offer additional programming choices when effective stimulation lies close to regions producing unwanted effects. A November 2026 systematic review included nine comparative studies with 149 patients. Directional systems generally permitted a wider usable stimulation range, but the evidence was insufficient to establish greater tremor reduction. Certainty was very low. [4]"
+    },
+    {
+     "t": "p",
+     "x": "Advanced MRI sequences and tract-based targeting may help visualise relevant fibre pathways. Their usefulness depends on image quality, individual anatomy and surgical expertise. Automated targeting is not a replacement for clinical judgement. Adaptive stimulation that changes delivery according to measured signals is an evolving research area for ET; results and approvals for Parkinson’s disease cannot automatically be applied to tremor."
+    },
+    {
+     "t": "h3",
+     "x": "Device authorisation"
+    },
+    {
+     "t": "p",
+     "x": "In February 2024, the US FDA expanded the indication of specified Vercise DBS systems to include bilateral thalamic stimulation for disabling essential tremor not adequately controlled by medication. [5] This is a device-specific US approval, not blanket authorisation of all targets or implants. Indian authorisation, local availability, compatible accessories and technical support should be confirmed independently before booking."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, bilateral and revision DBS surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some patients achieve satisfactory function with one-sided DBS. Others have severe bilateral disability and may consider implantation on both sides, either together or at separate operations. Staging can provide time to evaluate first-side benefit, speech and balance before deciding on another lead."
+    },
+    {
+     "t": "p",
+     "x": "When previously effective stimulation appears less helpful, a careful review should precede revision. Potential explanations include progression of tremor, stimulation tolerance, battery depletion, lead displacement, device malfunction and competing neurological disorders. A poorly chosen setting may itself produce coordination problems that resemble worsening tremor."
+    },
+    {
+     "t": "p",
+     "x": "Reprogramming or generator replacement may suffice; lead repositioning or infected-system removal requires surgery. Prior focused ultrasound lesions merit individual assessment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A 2020 meta-analysis of 46 studies and 1,714 patients reported a pooled 61.3% improvement in objective tremor scores after VIM stimulation at an average follow-up of approximately 20 months. The figure represents an average change in a rating scale, not the percentage of patients cured. Study methods and patient characteristics varied. [6]"
+    },
+    {
+     "t": "p",
+     "x": "An observer-blinded study of 20 patients evaluated stimulation at follow-up ranging from 32 to 120 months. Tremor and functional measures improved with stimulation, but the magnitude of benefit declined with time. The investigators identified evidence consistent with habituation in addition to progression. [7]"
+    },
+    {
+     "t": "p",
+     "x": "A March 2026 meta-analysis of five cohort studies involving 463 patients found similar response rates for DBS and MRgFUS, with total tremor scores favouring DBS. Differences in unilateral versus bilateral treatment limit direct interpretation. [8] An October 2026 review comparing unilateral procedures found average total tremor-score improvements of 56% with DBS and 53% with focused ultrasound at six to twelve months, without a significant difference. The comparison was indirect, not randomised. [9]"
+    },
+    {
+     "t": "p",
+     "x": "These results support meaningful potential benefit for selected patients, not a guaranteed personal outcome. Hand function, independence, speech and balance should be evaluated alongside tremor scores."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of essential tremor DBS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, accurate imaging, appropriate operative planning and close postoperative monitoring help manage treatment risks. Temporary scalp discomfort, fatigue or swelling around incisions may occur. Stimulation may cause tingling, slurred speech or unsteadiness, sometimes improving after programming changes. Bilateral stimulation deserves particular attention to walking and speech."
+    },
+    {
+     "t": "p",
+     "x": "Implantation carries risks of bleeding within the brain, stroke, seizures, infection, anaesthetic complications and neurological injury. Serious complications can cause permanent disability or death. Infection or hardware problems may necessitate further procedures, including system removal. Tremor can return with battery depletion or device failure."
+    },
+    {
+     "t": "p",
+     "x": "Patients need clear written guidance on device use, charging, electromagnetic interference and MRI conditions. Certain treatments, including diathermy, can be unsafe with an implanted system. [5] Always inform healthcare providers about the implant before investigations or procedures."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "First hospital days",
+       "Neurological observation, imaging, pain control and supervised mobilisation"
+      ],
+      [
+       "First one to two weeks",
+       "Wound healing, gradual daily activity and review of restrictions"
+      ],
+      [
+       "Following weeks",
+       "Device activation or optimisation according to the centre protocol"
+      ],
+      [
+       "Subsequent months",
+       "Refine settings, review functional benefit and monitor speech or balance"
+      ],
+      [
+       "Long-term",
+       "Battery checks, periodic programming and assessment of tremor progression"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These phases are indicative and may overlap. Occupational therapy can help translate reduced shaking into practical skills, while physiotherapy may address balance concerns. Speech therapy is useful when communication difficulties emerge. Avoid strenuous activity or driving until the treating team provides individual clearance."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, severe headache, seizures, confusion, fever, wound drainage or sudden deterioration require prompt local medical assessment. Sudden stroke-like symptoms warrant emergency care. Contact the DBS team about abrupt loss of benefit or device alarms; do not assume all new symptoms are caused by battery depletion."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for essential tremor DBS?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Movement disorders assessment and treatment options"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary centres offer multidisciplinary evaluation and functional neurosurgery for medication-refractory essential tremor. Such services can bring together movement disorders neurology, stereotactic neurosurgery, neuropsychology, speech assessment and rehabilitation. The publicly documented NIMHANS DBS programme, for example, includes essential tremor among its indications and describes comprehensive presurgical evaluation. [10]"
+    },
+    {
+     "t": "p",
+     "x": "A useful consultation considers whether an implant is necessary, whether one-sided treatment may meet your goals, and whether alternatives such as focused ultrasound merit evaluation. Access to a specific procedure or device must be checked at the proposed centre."
+    },
+    {
+     "t": "h3",
+     "x": "Technology and practical affordability"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the hospital, patients may have access to image-guided implantation, different electrode configurations and rechargeable or non-rechargeable systems. Compare actual device models, programming arrangements and institutional quality standards."
+    },
+    {
+     "t": "p",
+     "x": "India may provide an economically attractive option for some overseas patients, depending on the proposed implant, hospital and travel expenses. However, a cheaper initial operation can be less practical if compatible programming or replacement parts are unavailable near home. Compare the long-term care costs as well as the admission estimate."
+    },
+    {
+     "t": "h3",
+     "x": "Continuity across borders"
+    },
+    {
+     "t": "p",
+     "x": "Travel arrangements should include a caregiver when appropriate, accessible accommodation and enough time for wound review and initial programming. Confirm a local specialist who can manage the chosen system before committing to treatment. A coordinated plan is particularly important for patients whose livelihood depends on fine hand movements or who have baseline balance problems."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of essential tremor DBS in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the selected implant, number of leads, generator type, staging, imaging, operating facilities and individual medical requirements. A rechargeable system may have a different upfront cost and future replacement schedule from a non-rechargeable system."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estimate component",
+      "Clarify in writing"
+     ],
+     "rows": [
+      [
+       "Implant and accessories",
+       "Exact model, leads, extensions, controller, charger if applicable"
+      ],
+      [
+       "Preoperative assessment",
+       "Specialist reviews, imaging, laboratory and anaesthetic tests"
+      ],
+      [
+       "Surgery and admission",
+       "Professional fees, theatre, anaesthesia, room and monitoring"
+      ],
+      [
+       "Programming",
+       "Number of initial visits and subsequent charges"
+      ],
+      [
+       "Additional treatment",
+       "Extended admission, complications, rehabilitation or revision"
+      ],
+      [
+       "Long-term support",
+       "Battery replacement, compatible programming and spare accessories"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Airfare, accommodation, attendants, meals and local transport may not be included. Ask how changes in the treatment plan affect the quote. We assist in obtaining personalised written estimates after specialist review rather than offering a fixed package before assessment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a functional neurosurgeon experienced in tremor surgery and a movement disorders neurologist who regularly manages implanted stimulation systems. Ask how the team evaluates speech and balance, decides between unilateral and bilateral treatment, confirms electrode placement and manages limited response."
+    },
+    {
+     "t": "p",
+     "x": "The hospital should have appropriate neuroimaging, stereotactic equipment, anaesthetic support and facilities for neurological complications. Confirm the proposed device can be programmed both during your stay and after you return home. Verify accreditation and implant authorisation directly rather than relying on promotional rankings."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your essential tremor DBS treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical arrangements"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share examination records, videos, medication history and brain imaging"
+      ],
+      [
+       "Specialist opinion",
+       "Confirm probable candidacy, target, laterality and alternatives"
+      ],
+      [
+       "Arrival and assessment",
+       "Complete clinical examinations, investigations and informed consent"
+      ],
+      [
+       "Treatment admission",
+       "Implantation and postoperative observation as indicated"
+      ],
+      [
+       "Early recovery",
+       "Wound checks, initial programming as scheduled and rehabilitation advice"
+      ],
+      [
+       "Departure planning",
+       "Obtain device details, medication plan and fitness-to-travel assessment"
+      ],
+      [
+       "At home",
+       "Attend compatible programming appointments and monitor function"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Return dates depend on healing and programming. Carry implant identification and written instructions."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning essential tremor DBS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with disabling essential tremor can disrupt everyday independence, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we help gather your neurological consultations, medication records, tremor videos and brain imaging for specialist review. You receive clear opinions on whether DBS or another therapy fits best, which target and side may be treated, and realistic daily priorities. We also obtain personalised estimates detailing the implant, admission and early programming, plus charging, generator replacement and home-country programming compatibility."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for you and your attendant, airport transfers, suitable accommodation, consultations and hospital admission. Interpretation is arranged when required, and a dedicated contact coordinates wound review, programming and rehabilitation appointments so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help arrange your pre-departure review, discharge summary, medication list, implant identification details and fitness-to-travel assessment, keeping communication open with your local clinicians. Clinical decisions and travel clearance always rest with your doctors. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Can DBS cure essential tremor?"
+    },
+    {
+     "t": "p",
+     "x": "No. DBS suppresses tremor symptoms while stimulation is effective; it does not remove the underlying disorder or guarantee lifelong control."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is surgery appropriate for mild tremor?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. Medication and practical adaptations are preferred when symptoms are manageable. Surgery is considered for substantial disability."
+    },
+    {
+     "t": "h3",
+     "x": "3. Which side of the brain is stimulated?"
+    },
+    {
+     "t": "p",
+     "x": "One-sided stimulation generally improves the opposite hand. Your specialist assesses whether one or both sides require treatment."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will DBS improve my handwriting?"
+    },
+    {
+     "t": "p",
+     "x": "It may improve writing when shaking is the main limitation. Arthritis, weakness or impaired coordination can restrict improvement."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does DBS control head or voice tremor?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients benefit, but response is less predictable than for hand tremor. Speech-related adverse effects also require consideration."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is focused ultrasound better than DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally superior. Focused ultrasound creates a permanent lesion; DBS is adjustable but requires implanted hardware and continuing care."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I need medicines after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Some patients continue treatment for residual symptoms. Changes must be supervised by the movement disorders specialist."
+    },
+    {
+     "t": "h3",
+     "x": "8. How soon will tremor improve?"
+    },
+    {
+     "t": "p",
+     "x": "Benefit may appear during stimulation testing or early programming. Finding a comfortable, effective setting can require several visits."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I have an MRI with DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Only when the exact implanted system and proposed scan meet applicable safety conditions. Always provide implant identification details."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if the battery stops working?"
+    },
+    {
+     "t": "p",
+     "x": "Tremor may return. Contact the device team promptly and arrange charging, replacement or troubleshooting as appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long do I need to stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow several weeks initially; actual timing depends on assessment, wound recovery, programming and clinician clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I continue programming in my country?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, if a qualified clinician with compatible equipment agrees to manage your system. Arrange this before travelling."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for essential tremor DBS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your neurological records, medication history, movement videos and available scans through dheerajbojwani.com. We facilitate specialist review and a personalised estimate. Final recommendations depend on individual examination and a feasible long-term care plan."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only; qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Deep Brain Stimulation for Essential Tremor in India",
+  "H1": "Deep Brain Stimulation for Essential Tremor in India for International Patients",
+  "URL slug": "/neurosurgery/deep-brain-stimulation-essential-tremor-india/",
+  "Primary keyword": "deep brain stimulation for essential tremor in India",
+  "Secondary keywords": "essential tremor DBS cost in India; VIM DBS; bilateral DBS for tremor; DBS versus focused ultrasound",
+  "Search intent": "Clinical education, specialist opinion and personalised treatment estimate",
+  "Meta description": "Explore essential tremor DBS in India: candidacy, stimulation targets, focused ultrasound alternatives, outcomes, recovery, programming and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Bhatia et al. Consensus statement on the classification of tremors. Mov Disord, 2018.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29193359/"
+  },
+  {
+   "n": 2,
+   "text": "AAN. Evidence-based guideline update: treatment of essential tremor. 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22013182/"
+  },
+  {
+   "n": 3,
+   "text": "Comparative efficacy of PSA and VIM DBS in essential tremor: network and multilevel meta-analysis. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41160184/"
+  },
+  {
+   "n": 4,
+   "text": "Prasad et al. Directional versus omnidirectional DBS for essential tremor: systematic review and exploratory meta-analysis. November 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43033153/"
+  },
+  {
+   "n": 5,
+   "text": "US FDA. Vercise DBS systems, PMA P150031/S064. February 29, 2024.",
+   "url": "https://www.fda.gov/medical-devices/recently-approved-devices/vercise-pc-vercise-gevia-and-vercise-genus-deep-brain-stimulation-systems-p150031s064"
+  },
+  {
+   "n": 6,
+   "text": "Outcomes and adverse effects of VIM DBS in essential tremor. Meta-analysis, 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32802034/"
+  },
+  {
+   "n": 7,
+   "text": "Paschen et al. Long-term efficacy of DBS for essential tremor: an observer-blinded study. Neurology, 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30787161/"
+  },
+  {
+   "n": 8,
+   "text": "Sabet et al. DBS and MR-guided focused ultrasound for essential tremor: meta-analysis. March 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41801476/"
+  },
+  {
+   "n": 9,
+   "text": "Blomstedt et al. Is unilateral focused ultrasound thalamotomy as effective and safe as unilateral DBS for essential tremor? October 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42886615/"
+  },
+  {
+   "n": 10,
+   "text": "NIMHANS. Deep brain stimulation clinical service.",
+   "url": "https://pdmd.nimhans.ac.in/clinical-services/deep-brain-stimulation/"
+  }
+ ]
+}

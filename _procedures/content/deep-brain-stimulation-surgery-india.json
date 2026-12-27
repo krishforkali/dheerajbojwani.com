@@ -1,0 +1,805 @@
+{
+ "source": "Neuro_073_Deep_Brain_Stimulation_DBS_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 073",
+ "title": "Deep Brain Stimulation (DBS) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of deep brain stimulation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When Parkinson’s disease medication wears off too quickly, disabling tremor interferes with eating or writing, or dystonia causes painful involuntary muscle contractions, specialist assessment may identify a role for deep brain stimulation (DBS). This treatment uses implanted electrodes to deliver controlled electrical impulses to carefully selected brain circuits."
+    },
+    {
+     "t": "p",
+     "x": "DBS is an adjustable form of functional neurosurgery, not a cure for a progressive neurological disorder. It may improve particular symptoms, reduce disability and, in selected Parkinson’s disease patients, reduce medication requirements. Its benefits depend on the diagnosis, brain target and ongoing programming."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate coordinated specialist opinions before you travel to India, including assessment of whether the expected improvements justify surgery and lifelong device management. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "DBS surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Deep brain stimulation (DBS)"
+      ],
+      [
+       "Main indications",
+       "Selected Parkinson’s disease, essential tremor and dystonia"
+      ],
+      [
+       "Approach",
+       "Stereotactic implantation of brain electrodes and an internal pulse generator"
+      ],
+      [
+       "Brain targets",
+       "STN, GPi or thalamic VIM, among others, according to diagnosis"
+      ],
+      [
+       "Anaesthesia",
+       "Awake technique with local anaesthesia and sedation or general anaesthesia"
+      ],
+      [
+       "Procedure duration",
+       "Several hours; single-stage or staged implantation"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days, depending on recovery and centre protocol"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; stimulation optimisation may take months"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks, allowing for evaluation, surgery and early programming; individual clearance required"
+      ],
+      [
+       "Treating specialists",
+       "Functional neurosurgeon and movement disorders neurologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines are indicative; complexity or additional programming may extend the stay."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain circuits and movement disorders",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Movement depends on networks linking the cerebral cortex, basal ganglia and thalamus. In Parkinson’s disease, the loss of dopamine-producing neurons disrupts movement regulation. Bradykinesia (slowness), rigidity and tremor may respond to dopaminergic medication, although its effect can fluctuate during the day."
+    },
+    {
+     "t": "p",
+     "x": "Essential tremor commonly affects voluntary actions such as holding a cup. It involves different networks from Parkinson’s disease and does not automatically imply dopamine deficiency. Dystonia produces sustained or intermittent muscle contractions, abnormal postures and twisting movements. Its causes may be genetic, idiopathic or acquired."
+    },
+    {
+     "t": "p",
+     "x": "Electrical stimulation modifies activity within the chosen network. It does not replace dopamine-producing cells, remove the cause of dystonia or stop neurodegeneration. The target must match the diagnosis. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with DBS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Principal treatment objective"
+     ],
+     "rows": [
+      [
+       "Parkinson’s disease with troublesome motor fluctuations",
+       "Increase useful mobility and reduce disabling off periods or dyskinesia"
+      ],
+      [
+       "Medication-resistant Parkinsonian tremor",
+       "Reduce disabling tremor"
+      ],
+      [
+       "Essential tremor",
+       "Improve arm control and daily function when medication is insufficient"
+      ],
+      [
+       "Selected isolated generalised or segmental dystonia",
+       "Reduce involuntary movements, painful postures and disability"
+      ],
+      [
+       "Selected severe focal dystonia",
+       "Consider stimulation when other suitable treatments have failed"
+      ],
+      [
+       "Drug-resistant focal epilepsy",
+       "Selected thalamic stimulation to reduce seizure frequency, under separate epilepsy criteria"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Severe refractory obsessive-compulsive disorder has separate specialised indications in some jurisdictions. DBS for depression, dementia or other emerging uses should not be presented as established routine treatment. The present guide focuses on movement disorders."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for DBS?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally have a confirmed diagnosis, substantial disability despite appropriate treatment and specific symptoms likely to respond to stimulation. In Parkinson’s disease, a supervised levodopa challenge helps establish medication responsiveness; resistant tremor is an important exception. The 2026 referral consensus encourages timely assessment based on symptom burden rather than rigid referral thresholds alone. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Essential tremor candidates should have meaningful functional impairment despite reasonable medication trials. For dystonia, cause, distribution, fixed deformities and previous medication or botulinum toxin treatment matter. Children require paediatric expertise and separate device eligibility assessment."
+    },
+    {
+     "t": "p",
+     "x": "Dementia, uncontrolled psychiatric illness, active infection, substantial surgical risk or inability to maintain device follow-up may make DBS unsuitable. Falls, swallowing problems or balance impairment that persist during a good medication response are less predictable targets. Age alone does not establish suitability."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, altered consciousness, severe headache or acute neurological decline requires emergency assessment locally, not arrangements for overseas surgery."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Optimised oral medication",
+       "First-line treatment or adjustment for fluctuating Parkinson’s symptoms"
+      ],
+      [
+       "Continuous medication delivery",
+       "Selected Parkinson’s patients needing more consistent drug effect"
+      ],
+      [
+       "Propranolol or primidone",
+       "Suitable essential tremor patients, according to tolerability"
+      ],
+      [
+       "Botulinum toxin injections",
+       "Many focal dystonias and selected tremor patterns"
+      ],
+      [
+       "Physiotherapy and occupational therapy",
+       "Mobility, balance, adaptation and preservation of daily function"
+      ],
+      [
+       "MRI-guided focused ultrasound",
+       "Selected tremor or other specifically indicated cases where permanent lesioning is appropriate"
+      ],
+      [
+       "Radiofrequency lesioning",
+       "Selected cases where an implant is unsuitable and target-specific risks are acceptable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DBS is adjustable and may treat both sides, but requires implanted hardware and maintenance. Lesioning creates a permanent change and has different risks, particularly with bilateral treatment. Continuous drug delivery avoids intracranial electrodes but introduces other device or medication burdens. A movement disorders team should compare options in relation to your diagnosis, preferences and available follow-up. [2]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Movement disorders examination",
+       "Confirms diagnosis, dominant symptoms and functional disability"
+      ],
+      [
+       "Medication response assessment",
+       "Documents fluctuations and response to levodopa or other appropriate therapies"
+      ],
+      [
+       "Motor rating scales and diaries",
+       "Establish a baseline for subsequent outcome assessment"
+      ],
+      [
+       "Brain MRI",
+       "Identifies anatomy, structural abnormalities and potential targets"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Evaluates memory, executive function and cognitive risk"
+      ],
+      [
+       "Psychiatric evaluation",
+       "Assesses mood, impulse control, expectations and treatment readiness"
+      ],
+      [
+       "Speech, swallowing and gait assessment",
+       "Identifies problems needing separate rehabilitation or management"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Evaluates bleeding, infection and general medical risk"
+      ],
+      [
+       "Device and caregiver assessment",
+       "Determines ability to operate a controller or rechargeable system"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selected patients need genetic or other diagnostic testing. Do not change prescribed medication or blood thinners independently to prepare for an assessment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is deep brain stimulation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and electrode implantation"
+    },
+    {
+     "t": "p",
+     "x": "The team uses high-resolution imaging and stereotactic guidance to plan the position of the electrode in the selected brain target. The operation may be performed with the patient awake for clinical testing or under general anaesthesia with imaging-based confirmation. Small skull openings provide access for placement of the leads."
+    },
+    {
+     "t": "h3",
+     "x": "Connecting the stimulation system"
+    },
+    {
+     "t": "p",
+     "x": "Extension wires connect the electrodes to an implantable pulse generator, usually placed beneath the skin of the upper chest. Implantation may occur in one or two stages. Imaging and neurological examination help assess placement and detect early complications."
+    },
+    {
+     "t": "h3",
+     "x": "Initial programming"
+    },
+    {
+     "t": "p",
+     "x": "After an appropriate healing interval, the specialist activates and adjusts the device. Programming involves selecting electrode contacts and stimulation settings according to symptom response and side effects. Medication is reviewed alongside stimulation; adjustments are gradual and supervised. Repeated programming appointments are often needed."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of DBS and implant options",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Target or device option",
+      "Potential role and limitations"
+     ],
+     "rows": [
+      [
+       "Subthalamic nucleus (STN)",
+       "Parkinson’s motor symptoms; medication reduction may be possible"
+      ],
+      [
+       "Globus pallidus internus (GPi)",
+       "Parkinson’s motor complications and selected dystonia; target choice depends on clinical goals"
+      ],
+      [
+       "Ventral intermediate thalamic nucleus (VIM)",
+       "Tremor control; does not comprehensively treat Parkinson’s slowness and rigidity"
+      ],
+      [
+       "Posterior subthalamic area (PSA)",
+       "Alternative tremor target in selected specialist programmes"
+      ],
+      [
+       "Unilateral or bilateral leads",
+       "Depends on side of disability, diagnosis and speech or balance risks"
+      ],
+      [
+       "Non-rechargeable generator",
+       "Avoids regular charging; surgical replacement when depleted"
+      ],
+      [
+       "Rechargeable generator",
+       "May reduce replacement frequency; requires reliable charging and patient training"
+      ],
+      [
+       "Directional leads",
+       "May steer stimulation away from structures producing unwanted effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A rechargeable battery is not automatically preferable if dexterity, cognition, access to electricity or caregiver support presents difficulties. Battery lifespan varies with settings and use. [2,4]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Image-guided targeting, robotic assistance and intraoperative imaging can support accurate placement. Directional stimulation may widen the range of useful settings, although a newer lead does not guarantee better symptom relief."
+    },
+    {
+     "t": "p",
+     "x": "Adaptive DBS uses recorded brain signals to adjust stimulation within clinician-defined limits. In February 2025, the US FDA authorised an optional adaptive feature for a specified DBS system for eligible Parkinson’s patients. The ADAPT-PD study assessed longer-term home use in 45 people who had already received stable conventional stimulation. Its nonrandomised design limits conclusions about universal superiority. [7,8]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review of movement disorder DBS discusses emerging network-based targeting, sensing and remote programming, while emphasising the importance of diagnosis and clinical selection. [2] Remote programming depends on device, jurisdiction and service. Experimental targets for resistant gait problems and other neurological or psychiatric symptoms require further evidence."
+    },
+    {
+     "t": "p",
+     "x": "Indian authorisation, model availability and programming support should be checked separately from US regulatory decisions."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, battery replacement and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Patients with previous stimulation may return with reduced benefit, uncomfortable stimulation, infection or suspected hardware problems. A specialist checks whether symptoms reflect disease progression, incorrect settings, depleted battery, lead position or a damaged extension. Programming and medication review may resolve some problems without another intracranial operation."
+    },
+    {
+     "t": "p",
+     "x": "Generator replacement may be sufficient when an otherwise functional system reaches the end of its battery life. Lead revision, removal or reimplantation may be considered for confirmed displacement, persistent infection or other hardware complications. Revision requires original imaging and device records."
+    },
+    {
+     "t": "p",
+     "x": "Abrupt interruption of stimulation can cause marked symptom recurrence and, in severe cases, dangerous withdrawal syndromes. A contingency plan is especially important for advanced Parkinson’s disease and severe dystonia."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcomes should be measured against the symptom targeted by DBS, not a single overall success percentage. Controlled trials demonstrate meaningful benefits in selected populations but also document surgical and stimulation-related adverse events."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "Parkinson’s randomised trial, 2009; 255 participants [3]",
+       "At six months, DBS produced an average gain of 4.6 hours daily with useful mobility and no troublesome dyskinesia; medical treatment alone showed no average gain. Serious adverse events were more frequent after DBS."
+      ],
+      [
+       "STN versus GPi trial, 2010; 299 participants [4]",
+       "Motor outcomes at 24 months were broadly similar; medication and non-motor outcomes differed, supporting individual target choice."
+      ],
+      [
+       "Isolated generalised or segmental dystonia trial, 2006; 40 participants [5]",
+       "At three months, movement scores improved by 39.3% with stimulation and 4.9% with sham stimulation."
+      ],
+      [
+       "Arm action tremor trial follow-up, 2026; 45 implanted participants [6]",
+       "At one year, the essential tremor subgroup had a median 83% action tremor improvement; mixed diagnoses and small subgroups limit generalisation."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rating-scale improvement does not guarantee independence. Parkinson’s disease may progress despite effective stimulation. Dystonia response can develop over months, and fixed joint changes may remain. Tremor may recur or progress. Continued treatment, rehabilitation and device follow-up are essential."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of DBS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful planning, appropriate infection prevention and postoperative observation support safe treatment. Temporary discomfort, swelling, fatigue or headache may occur following implantation. Stimulation-related speech difficulty, tingling, muscle contractions or imbalance can sometimes improve after adjustment, but not every symptom is reversible."
+    },
+    {
+     "t": "p",
+     "x": "Potential surgical complications include intracranial bleeding, stroke, infection, seizures and anaesthetic problems. These can cause permanent disability or, in severe cases, death. Changes in mood, cognition or behaviour also require monitoring. Hardware problems, skin erosion, wire breakage and battery depletion may require further surgery or interruption of treatment."
+    },
+    {
+     "t": "p",
+     "x": "Learn to recognise device alerts and avoid incompatible procedures. MRI is permitted only under the conditions specified for the entire implanted system. Certain therapies, including diathermy, may be contraindicated. Inform every healthcare professional of your DBS implant and never attempt unsupervised changes outside the prescribed controller limits."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical focus"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Neurological monitoring, wound assessment, safe mobilisation and medication review"
+      ],
+      [
+       "First few weeks",
+       "Wound healing, gradual activity and scheduled device activation or adjustment"
+      ],
+      [
+       "Following months",
+       "Repeated programming, supervised medication changes and functional rehabilitation"
+      ],
+      [
+       "Long-term",
+       "Battery monitoring, periodic specialist reviews and assessment of disease progression"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Follow restrictions on lifting, activity, driving and wound care. Physiotherapy may help gait and balance; speech and swallowing therapy can address symptoms that stimulation does not adequately control. Keep a symptom diary for programming reviews."
+    },
+    {
+     "t": "p",
+     "x": "Fever with wound redness or drainage, severe new headache, seizure, sudden weakness, confusion or abrupt severe worsening of movement symptoms requires urgent local medical assessment. Seek emergency care for swallowing or breathing difficulty. Travel only after the treating team confirms fitness and an appropriate destination follow-up plan."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for deep brain stimulation surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary evaluation and target selection"
+    },
+    {
+     "t": "p",
+     "x": "India has specialist functional neurosurgery and movement disorder programmes. For example, the National Institute of Mental Health and Neuro Sciences describes a multidisciplinary DBS assessment involving neurological, neurosurgical, psychiatric, neuropsychological and speech expertise. [9] This breadth matters when symptoms involve cognition, speech, mobility or behaviour as well as tremor."
+    },
+    {
+     "t": "h3",
+     "x": "Implant options and programming support"
+    },
+    {
+     "t": "p",
+     "x": "Established programmes can assess different brain targets, conventional stimulation and compatible generator options. In April 2026, Apollo Hospitals Chennai reported clinical activation of adaptive DBS for Parkinson’s disease. [10] This is evidence of use at that centre, not confirmation of availability everywhere or of superiority over conventional stimulation."
+    },
+    {
+     "t": "p",
+     "x": "International patients should ask whether the team offers awake or asleep implantation as appropriate, postoperative imaging, ongoing programming and a pathway for troubleshooting hardware. A compatible device that can be serviced near home may be more useful than a newer implant without local support."
+    },
+    {
+     "t": "h3",
+     "x": "Planning the full treatment commitment"
+    },
+    {
+     "t": "p",
+     "x": "A personalised estimate from an Indian centre may make evaluation and implantation financially feasible for some families. However, the cost of programming, later battery replacement and travel must be included in comparisons. Accreditation, clinical experience and postoperative services should be checked independently. Coordinate early programming and identify a qualified clinician at home. Lower pricing does not establish quality. Prioritise sustainable care and individual functional goals."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of DBS surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "DBS pricing depends substantially on the proposed implanted system, whether one or both sides require stimulation, the use of staged surgery and the complexity of preoperative testing. Rechargeable and non-rechargeable generators have different initial and future maintenance costs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation item",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Assessment",
+       "Consultations, MRI, medication challenge and cognitive testing"
+      ],
+      [
+       "Implant",
+       "Exact generator, leads, extensions, controller and charging equipment"
+      ],
+      [
+       "Procedure",
+       "Surgeon, anaesthesia, operating theatre and imaging charges"
+      ],
+      [
+       "Hospital stay",
+       "Room category, monitoring, medicines and additional care"
+      ],
+      [
+       "Follow-up",
+       "Included programming appointments and rehabilitation sessions"
+      ],
+      [
+       "Future expenses",
+       "Battery replacement, revision, repair, further programming and travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request written inclusions, exclusions and policies for complications or changes in treatment. Confirm all components and home-country warranty support. Accommodation, visas, flights and attendant expenses should be planned separately. A generic package cannot predict lifetime cost."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for an experienced functional neurosurgery team working closely with a movement disorders neurologist. The service should have appropriate stereotactic planning, imaging, anaesthesia, neurological monitoring and access to critical care. Ask about experience with your diagnosis, target and device model."
+    },
+    {
+     "t": "p",
+     "x": "Discuss realistic benefits, local follow-up, emergency support, programming access and implant replacement arrangements. Ask about outcome monitoring, hospital quality credentials and communication with your referring physician. For children, look for appropriate paediatric neurological and surgical services."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your DBS treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, provide original MRI images, clinical records, current medication doses, symptom diaries and videos of typical movements where appropriate. Obtain a preliminary opinion and clarify whether in-person testing could change the decision to operate."
+    },
+    {
+     "t": "p",
+     "x": "During your stay, allow time for assessments, consent, implantation, recovery and initial programming where scheduled. Arrange an accompanying adult who can help with transport and device education. Keep your departure flexible."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain the operative report, device identification card, implant model details, current programming record, medication plan and wound-care instructions. Arrange appointments with a local clinician who has access to compatible programming equipment. Ask the team to explain what to do if symptoms suddenly worsen or a device alert appears."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning DBS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering deep brain stimulation abroad can feel daunting, and you should not have to plan surgery alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we share your neurological history, imaging and medication response with suitable specialists for a second opinion if the diagnosis, brain target or need for surgery is uncertain. If medication optimisation or another treatment fits better, you learn this before travelling. We also obtain individual written quotations detailing the proposed device, hospital services and initial programming so you can plan your recovery stay."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments and hospital admission. Interpretation is arranged when needed, alongside discharge and rehabilitation coordination through a dedicated contact so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate your pre-departure review, device records and fitness-to-travel assessment, facilitating handover to your home specialist regarding medication, compatible programming and future device support. Clinical decisions always rest with qualified doctors. Have a question or MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does DBS cure Parkinson’s disease?"
+    },
+    {
+     "t": "p",
+     "x": "No. It can improve responsive symptoms and reduce motor fluctuations, but does not halt the underlying disease. Other symptoms may continue to progress."
+    },
+    {
+     "t": "h3",
+     "x": "2. Will I be awake during surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Awake and asleep implantation are established approaches. Selection depends on clinical needs, the surgeon’s technique and the available imaging and monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can medication be stopped after DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients reduce medication, particularly after STN stimulation. Others need ongoing therapy. Abrupt discontinuation may be dangerous; changes require supervision."
+    },
+    {
+     "t": "h3",
+     "x": "4. How soon does stimulation work?"
+    },
+    {
+     "t": "p",
+     "x": "Tremor may improve promptly during programming, whereas dystonia may improve gradually over months. Repeated adjustments are often necessary."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can DBS improve walking and balance?"
+    },
+    {
+     "t": "p",
+     "x": "Some medication-responsive gait problems improve. Persistent freezing, falls and balance problems may respond poorly or occasionally worsen with stimulation."
+    },
+    {
+     "t": "h3",
+     "x": "6. Are both sides of the brain always treated?"
+    },
+    {
+     "t": "p",
+     "x": "No. One-sided implantation may be appropriate for predominantly unilateral disability. Bilateral surgery can address both sides but requires careful evaluation of speech and balance effects."
+    },
+    {
+     "t": "h3",
+     "x": "7. How long does the battery last?"
+    },
+    {
+     "t": "p",
+     "x": "Lifespan depends on the model and settings. Rechargeable batteries need regular charging; non-rechargeable generators require surgical replacement when depleted."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can DBS be switched off or removed?"
+    },
+    {
+     "t": "p",
+     "x": "Stimulation can be adjusted or turned off under medical guidance. Removal requires surgery, and implanted electrodes are not without lasting procedural risks."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I have an MRI after DBS?"
+    },
+    {
+     "t": "p",
+     "x": "Only if the complete system meets the relevant MRI conditions and the imaging team follows the manufacturer’s protocol. Bring your implant identification information."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is DBS appropriate for every form of dystonia?"
+    },
+    {
+     "t": "p",
+     "x": "No. Isolated dystonia often responds better than some acquired or complex forms. Fixed contractures may limit functional improvement."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can programming be done after I return home?"
+    },
+    {
+     "t": "p",
+     "x": "Often, if a trained local clinician has compatible equipment. Confirm access in advance; remote programming is not universally available."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if the device stops working suddenly?"
+    },
+    {
+     "t": "p",
+     "x": "Contact the treating team promptly. Severe rigidity, fever, inability to move or breathing or swallowing difficulty warrants emergency care. Carry your device identification card."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for DBS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, brain imaging, medication history and previous assessments through dheerajbojwani.com. We facilitate specialist review and a personalised treatment plan. Final recommendations depend on clinical evaluation and follow-up feasibility."
+    },
+    {
+     "t": "p",
+     "x": "Educational information only, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Deep Brain Stimulation (DBS) Surgery in India",
+  "H1": "Deep Brain Stimulation (DBS) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/deep-brain-stimulation-surgery-india/",
+  "Primary keyword": "deep brain stimulation surgery in India",
+  "Secondary keywords": "DBS surgery cost in India; Parkinson’s DBS; essential tremor DBS; dystonia DBS",
+  "Search intent": "Patient education, specialist assessment and personalised treatment estimate",
+  "Meta description": "Explore DBS surgery in India for Parkinson’s disease, tremor and dystonia, including candidacy, implant options, risks, recovery and personalised costs.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Consensus expert recommendations for referral of Parkinson’s disease patients for DBS surgery. npj Parkinson’s Disease, 2026.",
+   "url": "https://www.nature.com/articles/s41531-025-01241-3"
+  },
+  {
+   "n": 2,
+   "text": "Deep brain stimulation in movement disorders. Deep Brain Stimulation, August 2026.",
+   "url": "https://doi.org/10.1016/j.jdbs.2026.02.003"
+  },
+  {
+   "n": 3,
+   "text": "Weaver et al. Bilateral DBS vs best medical therapy in advanced Parkinson disease. JAMA, 2009.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19126811/"
+  },
+  {
+   "n": 4,
+   "text": "Follett et al. Pallidal versus subthalamic DBS for Parkinson’s disease. NEJM, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20519680/"
+  },
+  {
+   "n": 5,
+   "text": "Kupsch et al. Pallidal DBS in primary generalized or segmental dystonia. NEJM, 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17093249/"
+  },
+  {
+   "n": 6,
+   "text": "Deep brain stimulation for arm tremor: one-year blinded follow-up of a randomized trial. 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13651327/"
+  },
+  {
+   "n": 7,
+   "text": "Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease. JAMA Neurology, 2025.",
+   "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2839117"
+  },
+  {
+   "n": 8,
+   "text": "US FDA. Adaptive DBS feature, PMA P960009/S478. February 20, 2025.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S478"
+  },
+  {
+   "n": 9,
+   "text": "NIMHANS. Deep brain stimulation clinical service.",
+   "url": "https://pdmd.nimhans.ac.in/clinical-services/deep-brain-stimulation/"
+  },
+  {
+   "n": 10,
+   "text": "Apollo Hospitals. Adaptive DBS activation in Chennai. April 11, 2026.",
+   "url": "https://www.apollohospitals.com/press-releases/indias-first-adaptive-deep-brain-stimulation-performed-at-apollo-hospitals-chennai"
+  }
+ ]
+}

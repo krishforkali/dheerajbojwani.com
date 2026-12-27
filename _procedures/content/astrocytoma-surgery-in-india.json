@@ -1,0 +1,875 @@
+{
+ "source": "Neuro_004_Astrocytoma_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 004",
+ "title": "Astrocytoma Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of astrocytoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A new seizure, difficulty finding words, persistent headaches or changes in movement may indicate an astrocytoma. Some tumours are found incidentally; others cause significant neurological impairment."
+    },
+    {
+     "t": "p",
+     "x": "Astrocytomas are a diverse group of tumours arising from glial-lineage cells. Their behaviour depends on the precise tumour type and molecular characteristics. Surgery can establish the diagnosis, relieve pressure and reduce the amount of tumour requiring subsequent treatment. For diffuse astrocytoma, the priority is maximum safe resection rather than removal at the expense of important brain function."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review of your imaging and pathology so that you understand the objectives of surgery, alternatives and likely oncology requirements before travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Astrocytoma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Obtain tissue, reduce tumour burden and preserve neurological function"
+      ],
+      [
+       "Approach",
+       "Image-guided craniotomy; biopsy if removal is unsuitable"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or selected awake mapping"
+      ],
+      [
+       "Operating time",
+       "Often several hours; depends on access, size and mapping"
+      ],
+      [
+       "Hospitalisation",
+       "Typically several days; complex cases may require longer care"
+      ],
+      [
+       "Postoperative MRI",
+       "Usually within 24–48 hours to assess resection [2]"
+      ],
+      [
+       "Functional recovery",
+       "Several weeks or longer, depending on neurological needs"
+      ],
+      [
+       "Planning stay in India",
+       "Several weeks or longer; consider oncology and travel clearance"
+      ],
+      [
+       "Specialists",
+       "Neurosurgeon, neuropathologist, neuro-oncologist, radiation oncologist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates vary with pathology, complications and rehabilitation needs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding astrocytomas and molecular tumour grading",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Frontal astrocytomas may affect planning; temporal lesions can cause seizures or memory difficulty. Tumours near motor pathways can cause weakness. Swelling or obstructed cerebrospinal fluid circulation may increase intracranial pressure."
+    },
+    {
+     "t": "h3",
+     "x": "Diffuse versus circumscribed tumours"
+    },
+    {
+     "t": "p",
+     "x": "Diffuse astrocytomas infiltrate surrounding brain tissue. Abnormal cells can persist beyond the boundaries visible on MRI, even when the scan suggests complete removal. Pilocytic astrocytoma, often encountered in younger patients, is a different entity that may have a more distinct boundary and sometimes be controlled by surgery alone."
+    },
+    {
+     "t": "h3",
+     "x": "Why the pathology report matters"
+    },
+    {
+     "t": "p",
+     "x": "The modern WHO classification recognises adult-type IDH-mutant astrocytoma as one tumour type with CNS grades 2, 3 and 4. Grade 4 can be assigned when both copies of CDKN2A/B are deleted, even without certain high-grade microscopic features. The old term “anaplastic astrocytoma” commonly corresponds to grade 3 IDH-mutant astrocytoma, but older diagnoses require reassessment. IDH-wildtype glioblastoma is classified separately. [1]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with astrocytoma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tumour or clinical situation",
+      "Surgical objective"
+     ],
+     "rows": [
+      [
+       "IDH-mutant astrocytoma, grade 2",
+       "Reduce infiltrating tumour, establish diagnosis and potentially improve seizure control"
+      ],
+      [
+       "IDH-mutant astrocytoma, grade 3",
+       "Obtain tissue and reduce disease burden before oncology treatment"
+      ],
+      [
+       "IDH-mutant astrocytoma, grade 4",
+       "Relieve mass effect and remove safely accessible tumour"
+      ],
+      [
+       "Pilocytic astrocytoma, usually grade 1",
+       "Achieve durable local control when complete removal is feasible"
+      ],
+      [
+       "Other circumscribed astrocytic tumours",
+       "Establish diagnosis and tailor removal to biological behaviour"
+      ],
+      [
+       "Recurrent or progressive astrocytoma",
+       "Consider repeat tissue sampling or resection for selected patients"
+      ],
+      [
+       "Deep or diffuse midline lesions",
+       "Consider biopsy or non-resection strategies when functional risk is high"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This guide principally addresses adult intracranial astrocytoma; paediatric and spinal tumours require distinct pathways. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for astrocytoma surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resection may be appropriate for an accessible lesion requiring tissue diagnosis or treatment of symptoms or growth. Even slow-growing lesions deserve specialist assessment."
+    },
+    {
+     "t": "p",
+     "x": "The surgeon considers tumour volume and location, pre-existing neurological function, seizure control, general health and the anticipated benefit of removal. A lesion extending through essential motor or language networks may justify planned partial removal. Deep bilateral disease or significant medical frailty may favour biopsy instead. [2]"
+    },
+    {
+     "t": "p",
+     "x": "Discuss bilingual communication, musical ability or occupational dexterity if relevant. Functional tests can be tailored to individual priorities."
+    },
+    {
+     "t": "h3",
+     "x": "When to seek urgent medical attention"
+    },
+    {
+     "t": "p",
+     "x": "A first seizure needs prompt local medical assessment. A seizure lasting five minutes or more, repeated seizures without recovery, sudden weakness, severe headache with repeated vomiting or impaired consciousness requires emergency care. Do not postpone urgent assessment to arrange international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to resection",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Role in astrocytoma care"
+     ],
+     "rows": [
+      [
+       "Stereotactic biopsy",
+       "Tissue diagnosis when safe resection is not feasible"
+      ],
+      [
+       "Structured MRI surveillance",
+       "Selected stable lesions or favourable postoperative situations"
+      ],
+      [
+       "Radiotherapy",
+       "Local disease control, particularly for higher-risk diffuse tumours"
+      ],
+      [
+       "Temozolomide or PCV chemotherapy",
+       "Selected diffuse astrocytomas according to grade and risk"
+      ],
+      [
+       "IDH-targeted treatment",
+       "Selected postoperative grade 2 IDH-mutant tumours"
+      ],
+      [
+       "Symptom-directed medication",
+       "Control seizures or symptomatic swelling; not curative"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For grade 2 IDH-mutant astrocytoma, postoperative radiotherapy and chemotherapy are important options; selected patients may defer them after specialist review. Grade 3 commonly requires radiotherapy followed by temozolomide. Grade 4 treatment is individually planned, often involving radiotherapy and temozolomide. [4,7]"
+    },
+    {
+     "t": "p",
+     "x": "For certain circumscribed tumours, further treatment may not be necessary after complete removal. Molecularly targeted therapies may have a role in selected progressive tumours with relevant alterations. [3]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and cognitive assessment",
+       "Establish baseline movement, sensation, speech, memory and independence"
+      ],
+      [
+       "Brain MRI with and without contrast",
+       "Define the lesion, swelling, enhancement and mass effect"
+      ],
+      [
+       "T2/FLAIR MRI sequences",
+       "Estimate non-enhancing infiltrative tumour burden"
+      ],
+      [
+       "Diffusion and perfusion MRI",
+       "Assist characterisation and identify suspicious regions"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Estimate proximity to language, motor and other important networks"
+      ],
+      [
+       "Seizure assessment and selected EEG",
+       "Characterise events when clinically necessary"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess operative fitness, bleeding risks and medical conditions"
+      ],
+      [
+       "Neuropathology and molecular testing",
+       "Establish tumour identity, grade and treatment-relevant markers"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "IDH testing, ATRX expression, 1p/19q status where required and CDKN2A/B analysis help distinguish adult diffuse tumour subtypes and risk. For an atypical lesion, additional testing for H3 or MAPK pathway alterations, or methylation profiling, may be appropriate. A limited biopsy may not capture every region of a heterogeneous tumour; the pathology team interprets tissue together with imaging. [1]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is astrocytoma surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Planning the surgical approach"
+    },
+    {
+     "t": "p",
+     "x": "MRI and neurological findings guide access, anaesthesia and mapping."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Access to the tumour"
+    },
+    {
+     "t": "p",
+     "x": "A temporary skull opening permits image-guided microsurgical access."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Functional assessment during surgery"
+    },
+    {
+     "t": "p",
+     "x": "Stimulation mapping helps identify essential pathways; selected awake patients perform tasks such as naming or speaking."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Maximum safe tumour resection"
+    },
+    {
+     "t": "p",
+     "x": "Accessible tumour is removed while protecting essential neural and vascular structures."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Tissue examination and closure"
+    },
+    {
+     "t": "p",
+     "x": "Tissue is sent for molecular and microscopic analysis; the skull and wound are closed after bleeding is controlled."
+    },
+    {
+     "t": "h3",
+     "x": "Step 6 – Postoperative monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Neurological observation and early MRI assess recovery and resection. [2]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of astrocytoma surgery and surgical techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Microsurgical craniotomy",
+       "Accessible tumour requiring removal and tissue diagnosis"
+      ],
+      [
+       "Awake mapped resection",
+       "Selected tumours near language or other testable functional networks"
+      ],
+      [
+       "Asleep mapped resection",
+       "Selected lesions near motor pathways or patients unsuitable for awake testing"
+      ],
+      [
+       "Stereotactic needle biopsy",
+       "Deep, multifocal or high-risk lesions requiring tissue"
+      ],
+      [
+       "Planned subtotal resection",
+       "When critical structures limit the safe extent of removal"
+      ],
+      [
+       "Repeat craniotomy",
+       "Selected progression or symptomatic residual disease"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Complete radiological resection of diffuse IDH-mutant tumours includes both enhancing and relevant non-enhancing abnormalities. [2] The surgical target for pilocytic tumours may be different, particularly when there is a cyst associated with a solid tumour nodule. [3]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Neuronavigation integrates MRI data with the operative field. Intraoperative ultrasound or MRI can update anatomical information when brain movement reduces navigation accuracy."
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-guided surgery with 5-ALA is more established for suspected high-grade gliomas. Many lower-grade astrocytomas do not fluoresce reliably; absence of fluorescence does not establish absence of tumour. [2]"
+    },
+    {
+     "t": "h3",
+     "x": "Molecularly directed postoperative treatment"
+    },
+    {
+     "t": "p",
+     "x": "In August 2024, the US FDA approved vorasidenib for patients aged 12 years and older with grade 2 astrocytoma or oligodendroglioma harbouring susceptible IDH1 or IDH2 mutations after surgery. The 2025 ASCO–SNO update supports offering it in selected grade 2 cases when radiotherapy and chemotherapy can be deferred. This is a drug treatment, not a surgical technique or a demonstrated cure. Liver monitoring is required. [4,8,9]"
+    },
+    {
+     "t": "p",
+     "x": "US approval does not establish Indian regulatory status, supply or reimbursement. Ask the treating team to verify local authorisation and availability."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision astrocytoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumours in functional brain regions"
+    },
+    {
+     "t": "p",
+     "x": "Insular and thalamic tumours may involve major vessels or critical pathways, limiting safe resection."
+    },
+    {
+     "t": "h3",
+     "x": "Recurrent disease after previous treatment"
+    },
+    {
+     "t": "p",
+     "x": "Serial MRI, advanced imaging and sometimes tissue sampling distinguish recurrent tumour, grade progression and treatment-related changes. Repeat surgery is selective."
+    },
+    {
+     "t": "h3",
+     "x": "Changing molecular diagnosis"
+    },
+    {
+     "t": "p",
+     "x": "Review of stored tissue or new sampling may update older diagnoses. Prior radiotherapy, chemotherapy and neurological injury influence reoperation decisions."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Astrocytoma surgery success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success includes obtaining adequate tissue, preserving neurological function, improving symptoms and achieving appropriate tumour reduction. Overall survival and progression-free survival reflect tumour biology and the complete treatment pathway, not just the operation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International clinical evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "RANO resect group, grade 2 study [6]",
+       "Among 1,391 adults with newly diagnosed IDH-mutant grade 2 glioma, smaller postoperative tumour volumes were associated with better survival. The surgery-only subset included 379 astrocytomas. Associations became apparent earlier in astrocytoma than oligodendroglioma. Retrospective design limits causal conclusions."
+      ],
+      [
+       "Grade 4 astrocytoma cohort, 2025 [5]",
+       "In 128 adults with newly diagnosed IDH-mutant grade 4 disease, median overall survival was 5.9 years and progression-free survival 2.7 years. Age, CDKN2A/B and resection of enhancing disease helped stratify prognosis. These are cohort outcomes, not surgery-alone results."
+      ],
+      [
+       "CATNON final analysis, 2026 [7]",
+       "In the IDH-mutant subgroup of a randomised anaplastic glioma trial, median overall survival was 12.5 years with adjuvant temozolomide versus 6.0 without it. This supports postoperative chemotherapy, not a comparison of surgical approaches."
+      ],
+      [
+       "INDIGO randomised trial, 2023 [8]",
+       "In 331 selected patients with previously operated grade 2 IDH-mutant glioma, median progression-free survival was 27.7 months with vorasidenib versus 11.1 months with placebo at the original analysis. This was a mixed astrocytoma/oligodendroglioma population."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These studies differ in populations, endpoints and treatment. None supplies a universal success percentage. Prognosis depends on grade, molecular findings, residual tumour, function and continuing care."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of astrocytoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual neurological assessment, anaesthetic preparation, imaging review and careful operative planning help the surgical team balance tumour removal against functional preservation. Monitoring and mapping may support decision-making when the lesion lies near important brain networks."
+    },
+    {
+     "t": "p",
+     "x": "Temporary fatigue, headache, scalp discomfort, swelling or changes in concentration may occur during recovery. Speech or limb function can also fluctuate following an operation, and some patients need additional rehabilitation. Seizures and medication-related effects require individual monitoring."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include infection, bleeding, brain swelling, blood clots, stroke, cerebrospinal fluid leakage and anaesthesia-related problems. Injury to important brain pathways can result in lasting weakness, speech, visual or cognitive impairment. Serious complications can be life-threatening or fatal. No technology eliminates these risks."
+    },
+    {
+     "t": "p",
+     "x": "Your specialist should explain the risks associated with your particular tumour location and the expected extent of removal. Sometimes leaving residual tumour is the most appropriate way to protect independence. Prompt assessment of new symptoms and planned follow-up are essential."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, postoperative imaging and pain management"
+      ],
+      [
+       "First hospital days",
+       "Mobilisation, seizure review, wound assessment and functional evaluation"
+      ],
+      [
+       "First 2–4 weeks",
+       "Gradual activity, wound review and integrated pathology discussion"
+      ],
+      [
+       "Following weeks",
+       "Neuro-oncology planning; physiotherapy, speech or cognitive rehabilitation as indicated"
+      ],
+      [
+       "Longer-term follow-up",
+       "Serial MRI, medication review, rehabilitation and assessment of treatment effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid driving until the treating specialist confirms eligibility under applicable local rules, particularly after seizures. Do not independently stop antiseizure medicines or steroids. Rehabilitation can include language exercises, memory strategies, occupational therapy and gait training. Coordinate rehabilitation with oncology treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech difficulty, prolonged or repeated seizures, severe worsening headache, reduced alertness, chest pain or breathlessness require emergency assessment. Fever, wound leakage, redness or escalating discomfort require prompt medical review."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for astrocytoma surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialised neuro-oncology assessment"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary cancer centres provide multidisciplinary assessment for astrocytic tumours, bringing together neurosurgery, neuropathology, neuro-oncology and radiotherapy. [10] This can help clarify whether a resection, biopsy or another treatment plan is appropriate, especially if the diagnosis was made using older terminology."
+    },
+    {
+     "t": "h3",
+     "x": "Functional preservation and advanced imaging"
+    },
+    {
+     "t": "p",
+     "x": "For a lesion near the language or motor network, patients can enquire about awake or asleep stimulation mapping, neuronavigation and intraoperative imaging. Confirm that the proposed tools are available for your specific case, and that the team has appropriate experience. Technology alone is not a measure of quality."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated diagnosis and oncology planning"
+    },
+    {
+     "t": "p",
+     "x": "Access to molecular pathology and radiotherapy planning is important because the next stage may depend on IDH status, tumour grade and residual volume. Ask whether testing is performed in-house or referred elsewhere, the turnaround time and how results will be shared with your local oncologist."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment affordability and access"
+    },
+    {
+     "t": "p",
+     "x": "India may offer a financially accessible pathway for some international patients. Compare the full cost of molecular investigations, mapping, surgery, rehabilitation and possible radiotherapy rather than the operation alone. Scheduled specialist access can help with stable cases, but urgent symptoms should always be assessed locally."
+    },
+    {
+     "t": "h3",
+     "x": "Hospital quality and rehabilitation"
+    },
+    {
+     "t": "p",
+     "x": "Evaluate current NABH accreditation, critical care capabilities, seizure management, rehabilitation and infection prevention. [11] Patients with language or cognitive needs should verify suitable communication support and therapy. A written plan for continuing care in your country can reduce disruption to surveillance or adjuvant treatment."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of astrocytoma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs reflect location, approach, mapping, imaging, hospital stay, molecular testing and revision needs. Rehabilitation and oncology treatment affect the overall budget."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Confirm separately in writing"
+     ],
+     "rows": [
+      [
+       "Neurosurgical and anaesthesia charges",
+       "Additional specialist consultations or procedures"
+      ],
+      [
+       "Operating theatre and routine inpatient care",
+       "Specialised mapping or intraoperative imaging"
+      ],
+      [
+       "Standard pathology",
+       "Molecular panels and external laboratory charges"
+      ],
+      [
+       "Planned ward stay and routine medicines",
+       "Extended ICU, unexpected complications or additional surgery"
+      ],
+      [
+       "Routine discharge review",
+       "Radiation, chemotherapy, targeted drugs and outpatient rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "We assist with written estimates, exclusions and travel expenses. Costs may change after assessment or pathology."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for experience with the specific tumour location and type. Ask how the surgeon measures residual tumour and identifies boundaries where removal could affect speech, movement or cognition. Discuss whether mapping is feasible in your preferred language."
+    },
+    {
+     "t": "p",
+     "x": "Confirm neuropathology expertise, molecular testing availability, critical care, emergency neurosurgery, neuro-oncology and rehabilitation. Confirm tumour board coordination and access to records. Accreditation does not guarantee results. [11]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your astrocytoma treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, share MRI scans in DICOM format, radiology reports, seizure history, medicines, previous treatment details and any pathology results. Arrange transfer of tissue blocks if appropriate, and seek local medical travel advice."
+    },
+    {
+     "t": "p",
+     "x": "Allow time for surgery, imaging and pathology. An attendant may help; avoid rigid return bookings."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain individual fitness-to-fly clearance. Residual intracranial air, swelling, neurological instability and clot risk may delay travel. Recent surgery and long flights increase thrombotic risk. [12] Carry your operative report, discharge summary, MRI images, integrated pathology, medication plan and oncology recommendations. Arrange local follow-up and emergency care plans."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning astrocytoma surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Receiving an astrocytoma diagnosis brings weighty questions about surgery, future independence and prolonged cancer treatment, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your brain MRI, previous pathology and molecular reports for specialist review and second opinions on safe tumour removal, biopsy or alternatives, including additional opinions when earlier advice differs. We help compare suitable centres based on the proposed operation, neurological mapping requirements, diagnostic resources and anticipated oncology care, and obtain personalised written estimates clarifying molecular testing costs, likely hospital stay, rehabilitation and follow-up needs so you can plan with clarity."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, our team coordinates medical visa documentation for patient and attendant, airport transfers, suitable accommodation, consultation scheduling and language interpretation where required. During your stay, we manage hospital admission, discharge and rehabilitation appointments through a dedicated contact, allowing your family to focus comfortably on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before you leave India, we arrange postoperative reviews and clinical documentation, and support planning for local radiotherapy or surveillance. All clinical decisions and travel fitness assessments always rest with your treating doctors. Once home, we keep you connected with your specialists in India for continuing care. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about astrocytoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is astrocytoma always cancerous?"
+    },
+    {
+     "t": "p",
+     "x": "Astrocytic tumours vary widely. Pilocytic astrocytoma is generally circumscribed; diffuse IDH-mutant astrocytoma can infiltrate, recur and progress even at grade 2."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is grade 4 astrocytoma the same as glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "Not under current WHO classification. Adult IDH-mutant grade 4 astrocytoma and IDH-wildtype glioblastoma are separate molecular entities."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can surgery completely cure astrocytoma?"
+    },
+    {
+     "t": "p",
+     "x": "Complete removal of some circumscribed tumours may achieve durable control. Diffuse tumours can leave microscopic disease and require long-term follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can I avoid an awake operation?"
+    },
+    {
+     "t": "p",
+     "x": "Many operations are performed under general anaesthesia. Awake mapping is considered when reliable functional testing may help preserve important abilities."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will surgery stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "Seizure control may improve after resection, but some patients continue to need antiseizure treatment. Medication changes require neurological guidance."
+    },
+    {
+     "t": "h3",
+     "x": "6. Why might some tumour be left behind?"
+    },
+    {
+     "t": "p",
+     "x": "Removing tumour within essential pathways may cause permanent impairment. Planned residual disease can be preferable to unsafe removal."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is chemotherapy always needed?"
+    },
+    {
+     "t": "p",
+     "x": "No. Subsequent therapy depends on the integrated diagnosis, residual disease, age and other risk factors. Grade 3 and 4 diffuse disease commonly needs further oncology treatment."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can vorasidenib replace radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "It is an option for selected grade 2 IDH-mutant cases when radiotherapy and chemotherapy can be deferred. It is not an established substitute for higher-grade treatment."
+    },
+    {
+     "t": "h3",
+     "x": "9. How long will my pathology report take?"
+    },
+    {
+     "t": "p",
+     "x": "Initial histology may be available earlier than molecular results. Specialised testing can take additional days or weeks; ask for the expected laboratory timeline."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can recurrent astrocytoma be operated on again?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. The team considers accessibility, previous treatments, tumour progression and expected neurological benefit."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly home after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual clinical clearance. Intracranial air, swelling, seizures, mobility and flight duration can influence the timing."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recent MRI, integrated pathology and medical history support preliminary assessment; final decisions require treating-specialist evaluation."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for astrocytoma surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original brain MRI, pathology and molecular reports, previous treatment history and current symptoms. We facilitate appropriate specialist opinions and personalised estimates for astrocytoma surgery and subsequent care in India."
+    },
+    {
+     "t": "p",
+     "x": "This guide provides patient education, not an individual treatment recommendation. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Astrocytoma Surgery in India – Treatment, Cost & Recovery",
+  "H1": "Astrocytoma Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/astrocytoma-surgery-in-india/",
+  "Primary keyword": "Astrocytoma surgery in India",
+  "Secondary keywords": "Astrocytoma treatment in India; IDH-mutant astrocytoma surgery; astrocytoma surgery cost in India; grade 2, 3 and 4 astrocytoma treatment",
+  "Search intent": "Clinical education, treatment comparison and international patient planning",
+  "Meta description": "Explore astrocytoma surgery in India, molecular diagnosis, surgical options, outcomes, recovery, cost factors and international patient assistance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Louis et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. Neuro-Oncology, 2021.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8328013/"
+  },
+  {
+   "n": 2,
+   "text": "EANS–EANO guidelines on the extent of resection in gliomas. Neuro-Oncology, 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noaf217"
+  },
+  {
+   "n": 3,
+   "text": "EANO–EURACAN–SNO guidelines on circumscribed astrocytic gliomas, glioneuronal and neuronal tumors. Neuro-Oncology, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35908833/"
+  },
+  {
+   "n": 4,
+   "text": "ASCO–SNO therapy guideline rapid recommendation update, 2025.",
+   "url": "https://doi.org/10.1200/JCO-25-00250"
+  },
+  {
+   "n": 5,
+   "text": "Clinical, molecular, and radiological predictors of prognosis in newly diagnosed astrocytoma, IDH-mutant, WHO grade 4, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40440464/"
+  },
+  {
+   "n": 6,
+   "text": "RANO resect group. Prognostic classification of extent of resection in IDH-mutant grade 2 glioma, 2025/2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41308678/"
+  },
+  {
+   "n": 7,
+   "text": "van den Bent et al. CATNON final and exploratory analyses. Lancet Oncology, 2026.",
+   "url": "https://doi.org/10.1016/S1470-2045(25)00614-X"
+  },
+  {
+   "n": 8,
+   "text": "Mellinghoff et al. Vorasidenib in IDH1-or IDH2-mutant low-grade glioma. NEJM, 2023.",
+   "url": "https://doi.org/10.1056/NEJMoa2304194"
+  },
+  {
+   "n": 9,
+   "text": "US FDA. Vorasidenib approval for susceptible IDH-mutant grade 2 glioma, 2024.",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+  },
+  {
+   "n": 10,
+   "text": "RGCIRC. Astrocytoma treatment and multidisciplinary services in India (availability context).",
+   "url": "https://www.rgcirc.org/patient-family/types-of-cancer/astrocytoma-treatment/"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Official healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026. Medical tourism and travel-associated risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

@@ -1,0 +1,795 @@
+{
+ "source": "Neuro_053_Cerebral_Revascularisation_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 053",
+ "title": "Cerebral Revascularisation Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of cerebral revascularisation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated episodes of arm weakness, speech difficulty or other transient neurological symptoms may reflect inadequate blood supply to the brain. In some patients, a progressive blood vessel disorder or a complex aneurysm creates a need to establish an alternative source of circulation. Cerebral revascularisation surgery is a group of operations designed to augment or replace blood flow to vulnerable brain tissue."
+    },
+    {
+     "t": "p",
+     "x": "This category includes direct microsurgical bypass, indirect collateral-building procedures and combined approaches. It may also preserve circulation during complex aneurysm treatment."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review before elective care in India. An arterial blockage alone does not justify bypass."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Cerebral revascularisation: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Augment or replace blood supply to threatened brain tissue"
+      ],
+      [
+       "Common indication",
+       "Selected symptomatic moyamoya angiopathy; complex vascular reconstruction"
+      ],
+      [
+       "Surgical approach",
+       "Direct, indirect, combined or reconstructive bypass"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Several hours; longer for complex reconstruction"
+      ],
+      [
+       "Hospitalisation",
+       "Often several days; longer after stroke or complications"
+      ],
+      [
+       "Immediate circulation",
+       "Direct bypass may provide flow immediately if patent"
+      ],
+      [
+       "Indirect circulation",
+       "Collateral development typically takes months"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; rehabilitation may continue longer"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks, subject to medical and travel clearance"
+      ],
+      [
+       "Specialist",
+       "Cerebrovascular neurosurgeon with multidisciplinary stroke expertise"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines vary with bilateral disease, disability, aneurysm complexity and staged treatment."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding cerebral circulation and reduced blood flow",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The internal carotid and vertebral arteries supply the brain. Natural connecting vessels can redirect blood when a major artery narrows; this is collateral circulation."
+    },
+    {
+     "t": "p",
+     "x": "Cerebrovascular reserve is the capacity to increase blood delivery as needed. Reduced reserve can threaten tissue. Ischaemic stroke causes brain injury; transient ischaemic attack (TIA) causes temporary neurological symptoms without acute infarction."
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya angiopathy is characterised by progressive narrowing near the ends of the internal carotid arteries and development of abnormal collateral vessels. These may not provide enough blood and can also bleed. Atherosclerosis, in contrast, involves plaque-related vascular disease. The two conditions require different evidence-based management [1,2]. In complex aneurysm surgery the problem may be anticipated interruption of an artery during definitive treatment rather than chronic low flow."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions considered for cerebral revascularisation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Symptomatic ischaemic moyamoya",
+       "Improve blood delivery and reduce future ischaemic events"
+      ],
+      [
+       "Selected haemorrhagic moyamoya",
+       "Reduce demand on fragile collateral circulation and risk of rebleeding"
+      ],
+      [
+       "Moyamoya syndrome",
+       "Assess revascularisation in context of associated disease"
+      ],
+      [
+       "Complex fusiform or giant aneurysm",
+       "Preserve downstream circulation when a parent artery must be excluded"
+      ],
+      [
+       "Selected skull base vascular reconstruction",
+       "Maintain perfusion if arterial sacrifice is unavoidable"
+      ],
+      [
+       "Failed previous bypass",
+       "Restore adequate supply where symptoms and imaging justify revision"
+      ],
+      [
+       "Atherosclerotic ICA or MCA occlusion",
+       "Not routine bypass; medical management remains central"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Moyamoya syndrome accompanies conditions such as prior cranial radiation or sickle cell disease. Associated disease management remains important."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For moyamoya, specialists consider recurrent symptoms, previous ischaemic or haemorrhagic events, haemodynamic impairment, age and angiographic distribution. In selected aneurysms, they assess whether standard treatment can preserve the vessel without reconstruction."
+    },
+    {
+     "t": "p",
+     "x": "European guidelines support revascularisation in selected symptomatic moyamoya patients and recommend direct bypass for certain adults with haemorrhagic presentation; evidence strength differs by presentation [1]. Asymptomatic disease does not automatically justify an operation. Extensive recent infarction, unstable medical conditions, unsuitable donor vessels or excessive operative risk may change the plan."
+    },
+    {
+     "t": "p",
+     "x": "Sudden facial droop, weakness, speech or visual disturbance, severe abrupt headache or loss of consciousness requires emergency local assessment, even if symptoms resolve. Do not wait for an overseas opinion or travel to India."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Medical management",
+       "Most atherosclerotic disease; vascular prevention tailored to diagnosis"
+      ],
+      [
+       "Imaging surveillance",
+       "Selected stable or asymptomatic moyamoya or aneurysms"
+      ],
+      [
+       "Carotid endarterectomy or stenting",
+       "Suitable extracranial carotid stenosis, not routine chronic total occlusion"
+      ],
+      [
+       "Acute mechanical thrombectomy",
+       "Eligible acute large-vessel ischaemic stroke; emergency pathway"
+      ],
+      [
+       "Aneurysm clipping or endovascular treatment",
+       "Where safe exclusion can preserve necessary circulation"
+      ],
+      [
+       "Indirect revascularisation",
+       "Selected moyamoya where immediate direct connection is unsuitable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Antiplatelet therapy and treatment of vascular risk factors may reduce ischaemic events in appropriate patients, but medication choices differ after bleeding. Intracranial angioplasty or stenting is not a routine substitute for moyamoya bypass. AHA/ASA secondary prevention guidance does not recommend EC-IC bypass for stroke or TIA attributable to atherosclerotic major intracranial artery stenosis or occlusion [3]. Acute stroke treatments are time-sensitive and must be evaluated locally."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Documents speech, strength, vision, cognition and functional independence"
+      ],
+      [
+       "Brain MRI",
+       "Identifies previous infarction, recent injury and haemorrhagic changes"
+      ],
+      [
+       "CT angiography or MR angiography",
+       "Maps narrowing, occlusion, aneurysms and potential donor vessels"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines collateral pathways, disease distribution and reconstructive anatomy"
+      ],
+      [
+       "CT or MR perfusion",
+       "Assesses regional blood delivery and transit abnormalities"
+      ],
+      [
+       "SPECT or PET in selected cases",
+       "Evaluates haemodynamic impairment and, where appropriate, reserve"
+      ],
+      [
+       "Graft vessel assessment",
+       "Evaluates donor artery or vein suitability if an interposition graft is planned"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Identifies medical, bleeding and perioperative risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Specialists select reserve testing. Balloon test occlusion may help assess tolerance of planned artery closure but cannot eliminate later ischaemic risk. Children may need developmental assessment. Do not independently stop medicines before assessment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is cerebral revascularisation performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning the circulation target"
+    },
+    {
+     "t": "p",
+     "x": "The team selects the target region and donor vessels, coordinating flow preservation with aneurysm exclusion when applicable. Anaesthetic planning addresses cerebral perfusion."
+    },
+    {
+     "t": "h3",
+     "x": "Direct or indirect reconstruction"
+    },
+    {
+     "t": "p",
+     "x": "Through a tailored cranial opening, a direct bypass connects a suitable donor artery to a recipient artery using microsurgical techniques. A graft may be required when the vessels cannot reach each other or when greater flow is needed. Indirect surgery brings vascularised tissue into contact with the brain surface so new connecting vessels can develop. Combined surgery incorporates both mechanisms."
+    },
+    {
+     "t": "h3",
+     "x": "Verification and observation"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses circulation using available intraoperative imaging or flow measurements. The cranial opening is closed and the patient moves to monitored postoperative care. Neurological observations and appropriate imaging help detect bleeding, inadequate flow or excessive perfusion. Indirect collateral growth requires later assessment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of cerebral revascularisation and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Principal role and limitations"
+     ],
+     "rows": [
+      [
+       "STA-MCA direct bypass",
+       "Supplies a cortical region from a scalp artery; immediate flow if patent"
+      ],
+      [
+       "Indirect EDAS or related synangiosis",
+       "Encourages gradual collateral growth; variable response and delayed protection"
+      ],
+      [
+       "Combined revascularisation",
+       "Immediate augmentation plus potential longer-term collateral development"
+      ],
+      [
+       "High-flow EC-IC graft",
+       "Replaces larger flow requirements using an interposition artery or vein"
+      ],
+      [
+       "Intracranial-intracranial bypass",
+       "Reconstructs flow using intracranial vessels in selected complex lesions"
+      ],
+      [
+       "Territory-specific reconstruction",
+       "Targets ACA or PCA regions when conventional MCA coverage is insufficient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "STA means superficial temporal artery; MCA means middle cerebral artery; ACA and PCA are anterior and posterior cerebral arteries. EC-IC describes an extracranial-to-intracranial connection. IC-IC uses vessels within the skull. EDAS is encephaloduroarteriosynangiosis. Bypass generally redirects flow rather than opening the original narrowing. Selection depends on flow demand."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Indocyanine green videoangiography can help visualise blood flow through exposed vessels. Micro-Doppler or quantitative flow measurement can complement this information. In selected centres, intraoperative angiography and neurophysiological monitoring may support complex reconstruction. Intraoperative results cannot guarantee lasting patency."
+    },
+    {
+     "t": "p",
+     "x": "Contemporary perfusion imaging supports planning beyond the conventional MCA territory. A 2026 report on tailored multiterritorial adult moyamoya revascularisation described direct and indirect treatment of compromised ACA and PCA territories [4]. This is specialised cohort evidence, not proof that every patient benefits from more extensive surgery."
+    },
+    {
+     "t": "p",
+     "x": "Research into indirect bypass for atherosclerotic disease includes the ERSIAS phase II study. Its encouraging observations support further investigation but do not establish EDAS as standard treatment for plaque-related occlusion [5]. Confirm local availability and the rationale for new technologies; technical feasibility does not establish regulatory approval."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, bilateral and revision revascularisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bilateral moyamoya may require staging based on symptoms and reserve. An MCA bypass does not necessarily protect posterior circulation territories."
+    },
+    {
+     "t": "p",
+     "x": "Previous surgery can alter scalp blood supply, potential donor vessels and collateral pathways. Revision evaluation must distinguish graft closure, progression in another territory and symptoms unrelated to blood flow. Reoperation is not automatically required for a narrowed graft if the region is adequately supplied through other pathways."
+    },
+    {
+     "t": "p",
+     "x": "Complex aneurysms may require high-flow grafts or intracranial connections. Surveillance must assess the graft and aneurysm separately [6]."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Clinical outcomes must be interpreted according to the diagnosis and purpose of surgery. A patent bypass is a technical outcome; preventing strokes, remaining functionally independent and avoiding repeat procedures are patient-centred outcomes."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Main finding and interpretation"
+     ],
+     "rows": [
+      [
+       "JAM trial, 2014 [7]",
+       "In 80 adults with previous moyamoya-related bleeding, annual rebleeding was 2.7% with surgery versus 7.6% without surgery over five years; statistical significance was marginal."
+      ],
+      [
+       "COSS trial, 2011 [8]",
+       "For symptomatic atherosclerotic carotid occlusion, two-year primary event rates were 21.0% with bypass versus 22.7% with medical therapy; no significant benefit."
+      ],
+      [
+       "CMOSS trial, 2023 [9]",
+       "Among 324 eligible patients with symptomatic ICA/MCA occlusion and haemodynamic insufficiency, two-year composite rates were 8.6% versus 12.3%; difference not significant."
+      ],
+      [
+       "CMOSS extended follow-up, 2025 [10]",
+       "At median 7.6 years, post hoc primary event rates were 11.2% versus 19.6%. Loss to follow-up and neutral prespecified results limit conclusions."
+      ],
+      [
+       "Adult moyamoya review, 2026 [11]",
+       "31 case series, 3,788 patients; pooled mean follow-up 31 months. No statistically significant differences in postoperative stroke, seizure, bleeding or hyperperfusion across approaches."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Atherosclerotic trials measure early stroke or death and later ipsilateral ischaemic stroke. Their results cannot be extrapolated to moyamoya. The 2026 synthesis compared heterogeneous observational series rather than randomised treatment assignments. It cannot prove equivalence between direct, indirect and combined surgery."
+    },
+    {
+     "t": "p",
+     "x": "Aneurysm reconstruction evidence largely comes from selected cohorts. Ask how baseline disability, anatomy and the risks without intervention affect your own prognosis."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of cerebral revascularisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised vascular assessment, careful anaesthetic preparation and postoperative neurological monitoring help manage the risks of revascularisation. Temporary scalp discomfort, fatigue, swelling or altered sensation around the incision may occur. Follow-up imaging helps determine whether the intended circulation is developing or remains functional."
+    },
+    {
+     "t": "p",
+     "x": "In direct surgery, graft narrowing or closure, reduced circulation or excessive local blood flow (hyperperfusion syndrome) can occur. Indirect techniques may provide insufficient or delayed collateral development, leaving an ongoing stroke risk. Blood pressure and fluid management are particularly important around the operation, and treatment goals are set by the clinical team."
+    },
+    {
+     "t": "p",
+     "x": "Potential serious complications include ischaemic stroke, intracranial bleeding, seizures, infection, wound healing difficulties, blood clots, donor-site problems and anaesthetic complications. A complex reconstruction may require further intervention. Neurological injury can be permanent and death is possible. The balance of risk varies by the underlying disease and procedure; a technically successful operation cannot remove every future vascular risk [11]."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Usual priorities"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Neurological observation, circulation and blood pressure monitoring, pain control"
+      ],
+      [
+       "Hospital recovery",
+       "Mobilisation when safe, wound care, swallowing and functional assessment if indicated"
+      ],
+      [
+       "First several weeks",
+       "Gradual activity, medication review, outpatient checks and rehabilitation"
+      ],
+      [
+       "Subsequent months",
+       "Assessment of graft patency or collateral maturation and prevention of further events"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Stroke-related disability may require physiotherapy, occupational, speech or cognitive therapy. Children may need school reintegration support. Follow the team's activity, hydration and medication instructions; avoid strenuous activities until cleared."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech difficulty, severe or sudden headache, seizure, loss of consciousness or confusion requires emergency assessment. Fever with wound discharge or increasing swelling also warrants prompt clinical review. Never assume a new neurological symptom is part of normal recovery. Obtain specific guidance on flying and follow-up before leaving India."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for cerebral revascularisation surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to specialised vascular assessment"
+    },
+    {
+     "t": "p",
+     "x": "For patients who have received conflicting recommendations about a brain artery blockage or a complex aneurysm, a second opinion can clarify whether surgery has a realistic objective. Selected Indian tertiary neurosurgical services provide moyamoya revascularisation; the availability of these procedures is documented in academic departmental information [12]. Not every neurosurgical unit performs complex bypass, and the appropriate team must be selected according to the proposed technique."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated treatment options"
+    },
+    {
+     "t": "p",
+     "x": "A centre offering both open vascular neurosurgery and neurointerventional assessment can help evaluate whether flow augmentation, vascular reconstruction, medical treatment or another approach is suitable. Facilities with specialist neuroradiology, neuroanaesthesia, monitored neurological care and rehabilitation may be particularly valuable when previous stroke has affected independence. Ask whether perfusion assessment, intraoperative flow verification and postoperative angiography are available for the intended operation rather than assuming that every facility provides them."
+    },
+    {
+     "t": "h3",
+     "x": "Practical and financial considerations"
+    },
+    {
+     "t": "p",
+     "x": "International patients may find different care costs and scheduling options in India. Compare written estimates for the same clinical plan, including critical care and imaging, rather than treating price as an indicator of quality. Check current accreditation and clinical service capability independently. Availability of a particular graft technique, specialist or appointment must be confirmed before booking. For families travelling with children, paediatric neurological expertise, accommodation near the hospital and rehabilitation arrangements can be important. An elective overseas assessment should complement local medical care, not interrupt a time-sensitive stroke pathway. Choose a centre that addresses your vascular problem and supports continuing care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of cerebral revascularisation surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the intended operation, unilateral or bilateral treatment, complexity of vascular reconstruction, graft preparation, angiographic and perfusion investigations, anaesthesia and monitoring. A staged operation or additional aneurysm treatment may require separate estimates."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Preoperative evaluation",
+       "Consultation, vascular imaging, perfusion tests and fitness assessment"
+      ],
+      [
+       "Surgical care",
+       "Surgeon, anaesthesia, operating theatre, graft-related care and consumables"
+      ],
+      [
+       "Hospital stay",
+       "Planned ward and monitored care days, medicines and routine investigations"
+      ],
+      [
+       "Additional treatment",
+       "Unexpected ICU days, complications, repeat intervention, rehabilitation"
+      ],
+      [
+       "Non-medical expenses",
+       "Flights, visas, accommodation, local transport and attendant needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate stating inclusions, exclusions, payment arrangements and circumstances that may increase the bill. We assist in obtaining procedure-specific estimates following specialist review."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Choose a surgeon experienced in your proposed reconstruction, supported by stroke neurology, neuroradiology, neuroanaesthesia and critical care. Ask how the team assesses haemodynamic impairment, verifies graft flow and manages perioperative stroke or hyperperfusion."
+    },
+    {
+     "t": "p",
+     "x": "Discuss audited outcomes for comparable diagnoses, rather than generic brain surgery success rates. Confirm the availability of emergency imaging, rehabilitation, vascular follow-up and specialist paediatric support if applicable. Request a written explanation of alternatives, including the option of not operating, and clarify who will review future imaging after your return."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your cerebral revascularisation treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, send original DICOM imaging, angiography reports, symptom chronology, previous operative records and a complete medication list. Obtain local clinical clearance, especially after recent stroke or haemorrhage. Agree on whether additional testing or staged treatment may be necessary."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, expect reassessment and arrange support for mobility or communication limitations. Before departure, obtain the operative summary, postoperative images, medication instructions, rehabilitation recommendations and surveillance schedule. Identify a clinician at home who can provide continuing vascular and neurological care."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning cerebral revascularisation in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Planning cerebral revascularisation after strokes or vascular narrowing can feel overwhelming, yet you should not have to navigate care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your angiograms, MRI and perfusion reports, previous stroke records and existing bypass details with us. We facilitate specialist opinions clarifying your diagnosis, target circulation and whether direct, indirect, combined or non-surgical management fits best, while treating clinicians make all medical decisions. We also obtain personalised written estimates comparing investigations, hospital inclusions and possible staged treatment costs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we handle medical visa documentation for patients and attendants, airport transfers, suitable accommodation, appointments, interpretation where needed, admission and discharge coordination, and rehabilitation arrangements for stroke-related disability, supported by a dedicated contact."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we arrange follow-up visits, medical records and the doctors' fitness-to-travel clearance, encouraging a clear plan for graft or collateral imaging, medication responsibilities and emergency instructions. Afterwards, we facilitate communication with your Indian specialists alongside ongoing local neurological care. Have a question or perfusion scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is cerebral revascularisation the same as brain bypass?"
+    },
+    {
+     "t": "p",
+     "x": "Brain bypass is one form of revascularisation. The broader category also includes indirect techniques and combined or intracranial vascular reconstruction."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does surgery remove the arterial blockage?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. Bypass redirects or supplements circulation. Procedures such as carotid endarterectomy address certain original narrowings through a different mechanism."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can cerebral revascularisation cure moyamoya?"
+    },
+    {
+     "t": "p",
+     "x": "It aims to improve circulation and reduce vascular events, but it does not eliminate the underlying progressive disease. Long-term surveillance remains necessary."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is bypass suitable for atherosclerotic occlusion?"
+    },
+    {
+     "t": "p",
+     "x": "Routine bypass is not recommended for this indication. Randomised trials have not demonstrated significant benefit at their primary two-year endpoint. Seek stroke specialist advice."
+    },
+    {
+     "t": "h3",
+     "x": "5. How quickly does new circulation develop?"
+    },
+    {
+     "t": "p",
+     "x": "A patent direct bypass can deliver flow immediately. Indirect surgery relies on gradual vessel growth, typically over months, with individual variability."
+    },
+    {
+     "t": "h3",
+     "x": "6. What if both sides of my brain are affected?"
+    },
+    {
+     "t": "p",
+     "x": "Specialists assess each hemisphere separately. Staged bilateral treatment may be appropriate; an abnormal angiogram alone does not establish the timing of surgery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can a bypass reverse paralysis from a previous stroke?"
+    },
+    {
+     "t": "p",
+     "x": "Its primary objective is future protection or preservation of circulation. Existing injury may remain; functional recovery depends on rehabilitation and the extent of damage."
+    },
+    {
+     "t": "h3",
+     "x": "8. Why might an aneurysm need revascularisation?"
+    },
+    {
+     "t": "p",
+     "x": "If definitive treatment requires closing an artery, a bypass may preserve blood supply beyond it. Many aneurysms can be treated without reconstruction."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I need an artificial blood vessel?"
+    },
+    {
+     "t": "p",
+     "x": "Most cerebral bypasses use native vessels, sometimes with an artery or vein graft. Indirect operations use vascularised tissues rather than a conventional conduit."
+    },
+    {
+     "t": "h3",
+     "x": "10. How is the result monitored?"
+    },
+    {
+     "t": "p",
+     "x": "Clinical review and selected CTA, MRA, DSA or perfusion imaging assess circulation and symptoms. The schedule varies with diagnosis and technique."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I travel immediately after discharge?"
+    },
+    {
+     "t": "p",
+     "x": "Discharge and fitness for air travel are separate decisions. Your treating team must consider neurological stability, wound healing and complications before clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. What records are needed for a second opinion?"
+    },
+    {
+     "t": "p",
+     "x": "Provide original brain and vessel imaging, symptom dates, prior stroke or bleeding reports, medication details and any previous bypass operative records."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for cerebral revascularisation in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your neurological reports and original vascular imaging with Dr Dheeraj Bojwani Consultants. We can facilitate specialist assessment, clarification of treatment alternatives and a written personalised estimate for clinically appropriate elective care."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and is not a substitute for individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Cerebral Revascularisation Surgery in India | Patient Guide",
+  "H1": "Cerebral Revascularisation Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/cerebral-revascularisation-surgery-in-india/",
+  "Primary keyword": "Cerebral revascularisation surgery in India",
+  "Secondary keywords": "Brain revascularisation surgery; cerebral bypass surgery; cerebral revascularisation cost in India; direct and indirect brain bypass",
+  "Search intent": "Compare revascularisation indications, techniques, evidence, recovery and personalised cost",
+  "Meta description": "Learn about cerebral revascularisation surgery in India, direct and indirect bypass, indications, clinical evidence, recovery and personalised cost guidance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "European Stroke Organisation Guidelines on Moyamoya angiopathy. 2023.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069176/"
+  },
+  {
+   "n": 2,
+   "text": "Gonzalez et al. Adult Moyamoya Disease and Syndrome: AHA/ASA Scientific Statement. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37609846/"
+  },
+  {
+   "n": 3,
+   "text": "AHA/ASA Guideline for Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack. 2021.",
+   "url": "https://doi.org/10.1161/STR.0000000000000375"
+  },
+  {
+   "n": 4,
+   "text": "Multiterritorial tailored revascularization in adult Moyamoya patients: expanding revascularization approaches to ACA and PCA territories. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42661119/"
+  },
+  {
+   "n": 5,
+   "text": "Gonzalez et al. EDAS revascularization for symptomatic intracranial atherosclerotic steno-occlusive disease (ERSIAS) Phase-II trial. 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33115382/"
+  },
+  {
+   "n": 6,
+   "text": "Clinical and Technical Outcomes of Intracranial-Intracranial Bypass for Treating Complex Intracranial Aneurysms: An Analysis of 255 Patients. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38762027/"
+  },
+  {
+   "n": 7,
+   "text": "Miyamoto et al. Effects of EC-IC bypass for patients with hemorrhagic moyamoya disease: Japan Adult Moyamoya Trial. 2014.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24668203/"
+  },
+  {
+   "n": 8,
+   "text": "Powers et al. EC-IC bypass surgery for stroke prevention in hemodynamic cerebral ischemia: COSS randomized trial. 2011.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22068990/"
+  },
+  {
+   "n": 9,
+   "text": "Ma et al. Extracranial-Intracranial Bypass and Risk of Stroke and Death: CMOSS Randomized Clinical Trial. 2023.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2808521"
+  },
+  {
+   "n": 10,
+   "text": "Ma et al. Long-Term Follow-Up of Extracranial-Intracranial Bypass Surgery for Symptomatic Cerebral Artery Occlusion. 2025.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2834398"
+  },
+  {
+   "n": 11,
+   "text": "Luck et al. Postoperative seizure, stroke, hemorrhage and cerebral hyperperfusion syndrome rates in adult moyamoya revascularization: systematic review and proportional meta-analysis. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41545764/"
+  },
+  {
+   "n": 12,
+   "text": "AIIMS New Delhi. Department of Neurosurgery: cerebrovascular services and revascularisation.",
+   "url": "https://www.aiims.edu/index.php/en/introdution-irchpo/194-neuro_surgery"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Idiopathic Intracranial Hypertension Surgery",
+ "fact_pills": [
+  "Protect vision",
+  "Vision loss",
+  "Shunt, ONSF or stent",
+  "Often general",
+  "Variable",
+  "Often several days",
+  "Shunt or stent",
+  "Days to weeks",
+  "Allow several weeks",
+  "Eye + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain, eye and a shunt used to lower fluid pressure"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the eye and optic nerve with relieved pressure",
+   "caption": "Treatment view: lower pressure protects the optic nerve."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with high fluid pressure and a swollen optic disc",
+   "caption": "Before surgery: high fluid pressure swells the optic nerve."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a shunt and balanced fluid pressure",
+   "caption": "After surgery: extra fluid is led away and pressure falls."
+  },
+  "step-1": {
+   "alt": "Illustration of a brain scan, an eye image and a pressure test"
+  },
+  "step-2": {
+   "alt": "Illustration of a small cut being made behind the ear"
+  },
+  "step-3": {
+   "alt": "Illustration of a shunt valve and tubing being connected"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed wound with a view of the eye"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scans, eyes and pressure checked."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Shunt surgery started."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Drainage system connected."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Wound closed."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "DELYTACT Oncolytic Virus Therapy",
+ "fact_pills": [
+  "DELYTACT",
+  "Tumour-fighting virus",
+  "Adults, glioblastoma",
+  "Local tumour control",
+  "Straight into tumour",
+  "Set by the team",
+  "May be repeated",
+  "Individualised",
+  "Can be long",
+  "Brain tumour team",
+  "India not verified"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a guided needle giving virus therapy into a brain tumour"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a virus therapy entering tumour cells",
+   "caption": "Treatment view: the virus is given straight into the tumour."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a recurrent glioma",
+   "caption": "Before treatment: the glioma has come back in the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with virus particles and immune cells",
+   "caption": "After treatment: immune cells may also attack the tumour."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used for planning"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of virus therapy entering the tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed wound on the scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Tumour target confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Virus therapy injected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Patient checked before next dose."
+  }
+ ]
+}

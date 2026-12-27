@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "LITT for Brain Tumours",
+ "fact_pills": [
+  "MRI-guided laser",
+  "Heat treats the lesion",
+  "Selected lesions",
+  "Small skull opening",
+  "Usually general",
+  "Often several hours",
+  "Often 1–3 days",
+  "Days to weeks",
+  "Often several weeks",
+  "Brain + imaging team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of laser interstitial thermal therapy: a thin laser probe reaches a tumour inside the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated cross-section of the brain with a laser probe passing through a small skull opening and heating a deep target",
+   "caption": "Surgical view: a laser probe heats the target through a small opening."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a deep brain tumour surrounded by swelling",
+   "caption": "Before surgery: a deep tumour with swelling around it."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after laser treatment showing a small capped opening and the treated lesion",
+   "caption": "After surgery: the treated lesion below a small capped opening."
+  },
+  "step-1": {
+   "alt": "Illustration of a head positioned in a guidance frame for laser treatment planning"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening with an anchor bolt being placed"
+  },
+  "step-3": {
+   "alt": "Illustration of a laser probe heating a tumour inside the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed opening on the scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head positioned and route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Anchor bolt placed in a small opening."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Controlled laser heat within the lesion."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Applicator removed, small opening closed."
+  }
+ ]
+}

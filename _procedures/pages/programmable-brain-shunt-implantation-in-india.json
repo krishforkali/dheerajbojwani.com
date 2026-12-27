@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Programmable Brain Shunt Implantation",
+ "fact_pills": [
+  "Adjustable shunt",
+  "Control brain fluid",
+  "Usually VP shunt",
+  "Usually general",
+  "One to two hours",
+  "Usually several days",
+  "Outpatient check",
+  "Days to weeks",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a brain shunt being adjusted with a hand-held tool"
+  },
+  "surgical": {
+   "alt": "Illustrated close view inside a programmable shunt valve under the scalp",
+   "caption": "Surgical view: the magnetic valve lies safely under the scalp."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with unbalanced fluid spaces",
+   "caption": "Before surgery: brain fluid is not in balance."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with balanced fluid spaces",
+   "caption": "After surgery: steady drainage keeps the fluid in balance."
+  },
+  "step-1": {
+   "alt": "Illustration of a clinician preparing the valve and tool"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter being placed through a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of a valve being placed behind the ear"
+  },
+  "step-4": {
+   "alt": "Illustration of an external tool held near the closed wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Device and route selected."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Catheter placed in the ventricle."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Adjustable valve connected."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "First valve setting recorded."
+  }
+ ]
+}

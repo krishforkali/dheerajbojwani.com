@@ -1,0 +1,802 @@
+{
+ "source": "Neuro_089_Selective_Dorsal_Rhizotomy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 089",
+ "title": "Selective Dorsal Rhizotomy for Spasticity in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of selective dorsal rhizotomy surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children with spastic cerebral palsy may walk on their toes, cross their legs during stepping, struggle to straighten their knees or require assistance with transfers. Persistent muscle stiffness can also cause discomfort, restrict play and make dressing or hygiene difficult. These problems can arise from abnormal neurological control of muscle tone, but weakness, poor coordination and fixed joint deformities may contribute independently."
+    },
+    {
+     "t": "p",
+     "x": "Selective dorsal rhizotomy (SDR) is an irreversible neurosurgical treatment that reduces lower-limb spasticity by interrupting selected sensory nerve fibres entering the lower spinal cord. The aim is to create opportunities for more effective movement, comfort or care through a carefully designed rehabilitation programme. It does not repair the original brain injury or cure cerebral palsy."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate multidisciplinary assessment and help families compare treatment options before travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Selective dorsal rhizotomy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Selective dorsal rhizotomy (SDR)"
+      ],
+      [
+       "Main indication",
+       "Carefully selected children with bilateral spastic cerebral palsy"
+      ],
+      [
+       "Surgical approach",
+       "Lower spinal exposure and selective sensory rootlet division"
+      ],
+      [
+       "Principal objective",
+       "Reduce leg spasticity; support individual functional or comfort goals"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Usually several hours; varies with technique and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Several days or longer depending on medical needs and rehabilitation"
+      ],
+      [
+       "Early mobilisation",
+       "Supervised by the treating physiotherapy team"
+      ],
+      [
+       "Rehabilitation",
+       "Intensive initial therapy followed by months of ongoing rehabilitation"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks provisionally; confirm inpatient and outpatient therapy requirements"
+      ],
+      [
+       "Permanent implant",
+       "Not normally needed"
+      ],
+      [
+       "Treating specialists",
+       "Paediatric functional neurosurgeon, rehabilitation physician and multidisciplinary team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are broad planning considerations rather than guaranteed durations. The ability to continue rehabilitation at home is particularly important."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding spasticity and the spinal reflex pathway",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cerebral palsy is a lifelong movement and posture disorder arising from non-progressive disturbances in the developing brain."
+    },
+    {
+     "t": "p",
+     "x": "Spasticity describes an exaggerated response to muscle stretch that increases with the speed of movement. Sensory information travels from muscles to the spinal cord through dorsal nerve roots; motor signals leave through ventral roots. Reduced regulation from the brain can make spinal stretch reflexes excessively active. SDR reduces a portion of the sensory input contributing to this reflex activity [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Dystonia is different: involuntary sustained or intermittent muscle activity causes abnormal movements or postures. A child can have both dystonia and spasticity. Fixed contractures are structural shortening of muscles or other tissues and will not simply disappear when reflex activity is reduced."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions and functional problems addressed with SDR",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical presentation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Bilateral spastic cerebral palsy affecting mainly the legs",
+       "Improve opportunities for controlled stepping and movement"
+      ],
+      [
+       "GMFCS level II or III with suitable motor control",
+       "Reduce stiffness that restricts walking and participation"
+      ],
+      [
+       "Selected GMFCS IV or V presentations",
+       "Consider comfort, positioning, transfers and ease of care"
+      ],
+      [
+       "Pain associated with severe dynamic spasticity",
+       "Reduce the contribution of spastic muscle activity to discomfort"
+      ],
+      [
+       "Difficulty with hygiene or seating due to leg spasticity",
+       "Support individually agreed caregiving goals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "SDR is not a general operation for every form of hypertonia. Evidence for unilateral cerebral palsy, adult-onset spasticity or other neurological diagnoses is more limited; these situations require separate specialist consideration. Predominant dystonia or fixed skeletal deformity may need different management."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for selective dorsal rhizotomy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selection normally involves a paediatric neurosurgeon, rehabilitation specialists, physiotherapists and orthopaedic clinicians. NICE recommends considering SDR to improve walking in children at Gross Motor Function Classification System (GMFCS) levels II or III, with careful discussion of its permanent nature and uncertainty about long-term outcomes [1]. Children at level II walk with limitations; those at level III generally use a hand-held mobility aid to walk."
+    },
+    {
+     "t": "p",
+     "x": "The team evaluates whether dynamic spasticity meaningfully restricts function, whether there is sufficient underlying strength and selective motor control, and whether achievable goals can be agreed with the family. Age, neurological diagnosis, brain imaging, hip status, joint mobility, general health and access to postoperative therapy all influence the decision."
+    },
+    {
+     "t": "p",
+     "x": "For non-ambulant children, goals may focus on comfort or caregiving rather than independent walking; evidence and selection criteria differ [5]. Significant dystonia, marked weakness, severe fixed contractures or inability to undertake the necessary therapy may favour another pathway. New sudden weakness, acute severe pain, loss of bladder control or unexplained neurological deterioration requires local medical assessment, not an overseas elective surgery arrangement."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to SDR",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some children use stiffness to support standing or transfers. Removing that support without addressing underlying weakness may impair function."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be suitable"
+     ],
+     "rows": [
+      [
+       "Physiotherapy and occupational therapy",
+       "Strength, motor learning, mobility and participation goals at every functional level"
+      ],
+      [
+       "Orthoses, seating and mobility equipment",
+       "Improve alignment, positioning, independence or access"
+      ],
+      [
+       "Botulinum toxin injections",
+       "Selected focal dynamic spasticity; temporary effect, often combined with therapy"
+      ],
+      [
+       "Oral antispasticity medicines",
+       "More widespread symptoms when benefits outweigh adverse effects"
+      ],
+      [
+       "Intrathecal baclofen",
+       "Selected severe generalised spasticity or mixed tone; adjustable delivery with pump maintenance"
+      ],
+      [
+       "Orthopaedic surgery",
+       "Fixed contracture, hip displacement, torsional deformity or other structural problems"
+      ],
+      [
+       "SDR with rehabilitation",
+       "Selected lower-limb spasticity requiring a permanent reduction in reflex activity"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Intrathecal baclofen involves an implanted system and ongoing refills, whereas SDR is irreversible and does not require pump maintenance."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and developmental evaluation",
+       "Confirm cerebral palsy subtype and assess spasticity, dystonia and coordination"
+      ],
+      [
+       "GMFCS classification",
+       "Describe everyday gross motor function and mobility needs"
+      ],
+      [
+       "Gross Motor Function Measure (GMFM)",
+       "Record baseline abilities for comparison after treatment"
+      ],
+      [
+       "Strength and selective motor control testing",
+       "Determine capacity to move independently of abnormal tone"
+      ],
+      [
+       "Joint range and muscle length",
+       "Differentiate dynamic stiffness from fixed contractures"
+      ],
+      [
+       "Gait analysis when feasible",
+       "Clarify walking mechanics and possible orthopaedic contributors"
+      ],
+      [
+       "Brain MRI review",
+       "Understand injury pattern and investigate alternative diagnoses where necessary"
+      ],
+      [
+       "Hip and spine assessment",
+       "Identify displacement, deformity or other structural concerns"
+      ],
+      [
+       "Anaesthetic and medical assessment",
+       "Assess respiratory, nutritional, seizure and other perioperative issues"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Families can provide videos of walking, floor mobility, transfers or supported standing, together with therapy records. Baseline bladder and bowel function should be documented."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is selective dorsal rhizotomy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preparation and anaesthesia"
+    },
+    {
+     "t": "p",
+     "x": "The team confirms treatment goals and the planned spinal approach. Under general anaesthesia, the child is positioned for surgery with appropriate monitoring. The surgeon accesses the relevant nerve roots through a small opening in the lower spine."
+    },
+    {
+     "t": "h3",
+     "x": "Identification and selective treatment of sensory fibres"
+    },
+    {
+     "t": "p",
+     "x": "Using magnification and electrical stimulation with electromyographic monitoring, the surgical team distinguishes sensory from motor nerve structures and assesses responses associated with selected sensory rootlets. A planned portion of sensory fibres is divided while preserving the motor roots and other essential functions as far as possible."
+    },
+    {
+     "t": "h3",
+     "x": "Closure and early observation"
+    },
+    {
+     "t": "p",
+     "x": "The coverings of the spinal nerves and the wound are closed. The postoperative team observes pain, leg movement, sensation, bladder function and wound healing. Physiotherapy begins according to the surgeon's protocol and the child's recovery [7]. SDR is not a procedure that can be reversed if the outcome is unsatisfactory [2]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of SDR and relevant surgical techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or consideration",
+      "Clinical relevance"
+     ],
+     "rows": [
+      [
+       "Single-level exposure",
+       "Accesses relevant lower spinal roots through a limited bony opening"
+      ],
+      [
+       "Multilevel exposure",
+       "Provides access to roots across more than one spinal level; extent varies by protocol"
+      ],
+      [
+       "Intraoperative electrophysiological monitoring",
+       "Helps identify nerve responses and inform rootlet selection"
+      ],
+      [
+       "Goal-directed SDR in non-ambulant children",
+       "Focuses on carefully agreed comfort or care objectives in selected cases"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Limited exposure may reduce disruption of bony structures, but it does not remove all risks or guarantee superior long-term outcomes. SDR should not be confused with nerve procedures used for back pain or selective peripheral denervation of individual muscles."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Microsurgical visualisation and intraoperative neurophysiology support precise identification of neural structures. Ultrasound may assist localisation of the conus in limited-exposure approaches, depending on the centre's technique."
+    },
+    {
+     "t": "p",
+     "x": "Instrumented gait laboratories can quantify movement patterns, joint angles and muscle activity before and after treatment. Repeat functional testing and patient-reported measures can identify whether reduced tone translates into better participation, comfort or care. Research has increasingly investigated outcomes in children who do not walk independently, but the findings do not establish a universal indication for those children [5]."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, previous treatment and revision considerations",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children with severe motor impairment may have respiratory problems, feeding difficulties, epilepsy, hip displacement or scoliosis. Their assessment should consider perioperative safety and the possibility that goals can be achieved with less invasive measures. Mixed dystonia and spasticity deserve special attention because reducing spasticity may leave dystonic movements more apparent."
+    },
+    {
+     "t": "p",
+     "x": "Previous botulinum toxin treatment, tendon surgery or hip reconstruction does not automatically exclude SDR. The team reviews prior benefit and residual dynamic tone, deformity or weakness."
+    },
+    {
+     "t": "p",
+     "x": "Persistent stiffness after treatment warrants a fresh diagnosis of its cause. Repeat rhizotomy is not routine. Since the initial nerve division is permanent, a second operation requires exceptional justification and careful review of existing neurological function. Further rehabilitation, orthotic changes or other spasticity management may be more appropriate."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No single success percentage can capture SDR outcomes. Improvement in tone is not equivalent to improvement in walking, participation or independence. Studies use different selection criteria and outcome measures."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "McLaughlin et al., 2002 [3]",
+       "Pooled three randomised trials (90 children). At 9–12 months, SDR plus physiotherapy produced a 4-point greater GMFM change than physiotherapy alone. Functional benefit was modest on average."
+      ],
+      [
+       "Summers et al., 2019 [4]",
+       "Prospective English cohort of 137 children aged 3–9 with spastic diplegia. Estimated annual GMFM-66 improvement was 3.2 units over two years. No randomised concurrent control group."
+      ],
+      [
+       "Non-ambulant multicentre study, 2023/2024 [5]",
+       "Prospective observational cohort of 144 children at GMFCS IV or V; reported improvements in several measured domains, but follow-up data were incomplete and there was no untreated control group."
+      ],
+      [
+       "Tedroff et al., 2020 [6]",
+       "Review of 16 studies at ten years or more found insufficient robust evidence to establish superior long-term functional outcomes compared with routine therapy."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The randomised evidence is older and largely concerns selected children with spastic diplegia. Observational improvements may reflect therapy, maturation and selection as well as surgery. Families should ask which personal goals will be measured and how progress will be reviewed."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of selective dorsal rhizotomy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful operative planning, neurophysiological monitoring and structured rehabilitation help manage risks. Temporary back discomfort, altered leg sensation, fatigue or increased difficulty with movement may occur. Reduced stiffness can reveal weakness that was previously masked by tone, making early support particularly important."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include wound infection, bleeding, cerebrospinal fluid leakage, anaesthesia-related problems and injury to neural structures. Persistent sensory changes, neuropathic pain, weakness or bladder and bowel dysfunction are material risks and can have lasting effects. Serious neurological injury and life-threatening complications are possible. Longer-term spinal alignment changes and continuing orthopaedic problems may require surveillance. SDR permanently alters sensory pathways [2,6]. New significant neurological symptoms or breathing difficulty require immediate medical attention."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical focus, subject to individual clearance"
+     ],
+     "rows": [
+      [
+       "Initial inpatient days",
+       "Pain relief, wound and neurological observation, safe positioning and supported movement"
+      ],
+      [
+       "Early weeks",
+       "Frequent supervised exercises, transfers, gradual strengthening and motor retraining"
+      ],
+      [
+       "Following months",
+       "Progressive task-specific practice, standing or gait training, equipment review and home exercises"
+      ],
+      [
+       "Longer-term follow-up",
+       "Functional assessment, growth-related hip and spine surveillance, orthoses and school participation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation is integral to SDR rather than an optional extra. The child must learn to use muscles without relying on the previous degree of stiffness. Parents or caregivers should learn safe handling, exercises and equipment use, with written instructions for their local therapists."
+    },
+    {
+     "t": "p",
+     "x": "Return to school, sports or travel depends on healing, mobility and the clinical team's advice. Seek urgent local assessment for new or worsening leg weakness, loss of bladder or bowel control, fever with wound redness or drainage, clear fluid leaking from the wound, severe escalating pain or breathing difficulty. Do not wait for an overseas appointment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for selective dorsal rhizotomy?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "A multidisciplinary treatment pathway"
+    },
+    {
+     "t": "p",
+     "x": "India has tertiary healthcare services that describe surgical and rehabilitation approaches to spasticity, including SDR [8]. For international families, the relevant advantage is access to coordinated evaluation of neurosurgical, orthopaedic and rehabilitation needs, rather than access to an operation alone. Confirm paediatric SDR expertise, technique and therapy capacity before travel."
+    },
+    {
+     "t": "h3",
+     "x": "Rehabilitation and continuity of care"
+    },
+    {
+     "t": "p",
+     "x": "Families may benefit from arranging inpatient recovery and outpatient therapy within the same treatment journey. A suitable programme should include accessible equipment, caregiver instruction, measurable functional goals and communication with therapists at home. Ask whether the rehabilitation service regularly works with children after SDR and whether therapy can be scheduled at the required intensity. Children who need specialised seating or communication assistance should have those needs discussed in advance."
+    },
+    {
+     "t": "h3",
+     "x": "Individual costs and quality considerations"
+    },
+    {
+     "t": "p",
+     "x": "Treatment in India may offer a financially practical option for some families, but the entire rehabilitation pathway needs to be included when comparing estimates. Potential differences in expense should not override safety, specialist expertise or the child's interests. The accreditation directory provides a starting point for verifying hospital quality credentials [9]; accreditation alone does not establish competence in SDR. Families should understand alternatives and budget for additional care. Where local services can provide comparable treatment and sustained rehabilitation, staying closer to home may be preferable."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of selective dorsal rhizotomy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no universal SDR package."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in a written estimate"
+     ],
+     "rows": [
+      [
+       "Clinical assessment",
+       "Consultations, functional assessment, imaging and anaesthetic review"
+      ],
+      [
+       "Surgical admission",
+       "Surgeon, anaesthesia, theatre, monitoring, ward and medicines"
+      ],
+      [
+       "Rehabilitation",
+       "Inpatient and outpatient therapy sessions, duration and therapist availability"
+      ],
+      [
+       "Equipment",
+       "Orthoses, walking aids, wheelchair adaptations or seating if needed"
+      ],
+      [
+       "Additional care",
+       "Intensive monitoring, investigations, extended admission or complication treatment"
+      ],
+      [
+       "Non-medical expenses",
+       "Accommodation, flights, local transport, caregiver expenses and insurance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the quote covers preoperative gait evaluation, postoperative reviews and a written rehabilitation handover. We assist families in obtaining personalised estimates and comparing inclusions and exclusions before making travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a paediatric neurosurgical service with demonstrated experience in SDR and a multidisciplinary selection process. Ask how the team evaluates mixed tone, which operative techniques it uses, how neural function is monitored and how complications are handled. Suitable facilities should have paediatric anaesthesia, appropriate postoperative observation and access to medical support for children with complex needs."
+    },
+    {
+     "t": "p",
+     "x": "The rehabilitation pathway is equally important. Request a named clinical team, a proposed therapy schedule and information about coordination with orthopaedics, orthotics and local clinicians. Confirm current facility accreditation directly [9] and ask for outcome measures that are relevant to children with similar functional abilities. Avoid relying on advertised success percentages, testimonials or promises of a cure."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your SDR treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical arrangements"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send diagnosis, therapy records, imaging, medicines, functional videos and surgical history"
+      ],
+      [
+       "Preliminary review",
+       "Discuss goals, alternatives, eligibility, rehabilitation and written costs"
+      ],
+      [
+       "Arrival and assessment",
+       "Confirm examination findings and anaesthetic fitness before final consent"
+      ],
+      [
+       "Admission and recovery",
+       "Arrange family support, safe transfers and supervised rehabilitation"
+      ],
+      [
+       "Before departure",
+       "Obtain clinical clearance, operative records and a personalised home therapy plan"
+      ],
+      [
+       "After return",
+       "Continue rehabilitation and scheduled functional, hip and spine reviews"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Discuss accessible accommodation and transport, wheelchair handling during flights, medicine supplies and insurance exclusions. The treating team must determine fitness to fly. Arrange local clinical follow-up before leaving India, not after a problem develops [10]."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning SDR in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seeking selective dorsal rhizotomy abroad for your child is a deeply emotional decision, and your family should not have to plan care alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we arrange specialist review of your child's neurological reports, brain imaging, therapy assessments and prior interventions to clarify whether SDR, medical management, a baclofen pump or an orthopaedic pathway fits best. We compare written estimates including therapy and equipment needs, noting that preliminary opinions cannot guarantee surgery."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for child and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation. A dedicated contact streamlines communication with the team while qualified doctors decide eligibility, operative details and the therapy programme."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate final clinical review, operative notes, discharge instructions and rehabilitation handover, ensuring you know urgent local warning signs and follow-up plans. Travel clearance always rests with doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does SDR cure cerebral palsy?"
+    },
+    {
+     "t": "p",
+     "x": "No. It reduces a component of abnormal muscle tone but does not reverse the underlying brain injury, weakness or all movement difficulties."
+    },
+    {
+     "t": "h3",
+     "x": "2. Will my child walk independently after SDR?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Baseline function, strength, coordination and rehabilitation affect the outcome. Independence is not an appropriate promise for any child."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is there an ideal age for SDR?"
+    },
+    {
+     "t": "p",
+     "x": "Many established programmes treat young school-age children, but criteria vary. Age alone does not determine suitability; assessment of function and goals is essential."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can children who use wheelchairs benefit?"
+    },
+    {
+     "t": "p",
+     "x": "Some carefully selected children may experience improvements in comfort, positioning or care. Evidence is less certain than for selected ambulant children, and walking should not be assumed as the goal."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does SDR treat dystonia?"
+    },
+    {
+     "t": "p",
+     "x": "It primarily addresses spasticity, not dystonia. Mixed-tone disorders require specialist assessment and may be better managed using other approaches."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is the effect permanent?"
+    },
+    {
+     "t": "p",
+     "x": "The division of selected sensory fibres is irreversible. Functional outcomes can change during growth, and other treatment may still be needed."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will my child need a baclofen pump afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Not routinely because SDR itself uses no pump. Additional tone management depends on residual symptoms and specialist review."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can SDR straighten fixed contractures?"
+    },
+    {
+     "t": "p",
+     "x": "Not directly. Fixed muscle shortening and bony deformities may require orthopaedic evaluation, stretching strategies or surgery."
+    },
+    {
+     "t": "h3",
+     "x": "9. How much physiotherapy is required?"
+    },
+    {
+     "t": "p",
+     "x": "The schedule is tailored to the child. Expect frequent early therapy and continued rehabilitation for many months, with a sustainable home programme."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can SDR affect bladder function?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Temporary or persistent bladder changes are possible. Baseline assessment and postoperative monitoring are important."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long should we stay in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow time for assessment, surgery, recovery and early rehabilitation, often several weeks. Final timing depends on the care plan and travel clearance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can we get an opinion without travelling first?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Reports, imaging and videos support preliminary assessment. A full in-person multidisciplinary examination is normally required before the final decision."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for selective dorsal rhizotomy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your child's diagnosis, recent neurological reports, MRI images, functional videos, therapy assessments and medical history with Dr Dheeraj Bojwani Consultants through dheerajbojwani.com. We facilitate specialist opinions, personalised estimates and rehabilitation planning before your family commits to international travel."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified paediatric neurosurgical and rehabilitation review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Selective Dorsal Rhizotomy in India for Spasticity",
+  "H1": "Selective Dorsal Rhizotomy for Spasticity in India for International Patients",
+  "URL slug": "/neurosurgery/selective-dorsal-rhizotomy-spasticity-india/",
+  "Primary keyword": "selective dorsal rhizotomy for spasticity in India",
+  "Secondary keywords": "SDR surgery in India; cerebral palsy spasticity surgery; selective dorsal rhizotomy cost in India; SDR rehabilitation",
+  "Search intent": "Clinical education and international treatment planning",
+  "Meta description": "Learn about selective dorsal rhizotomy in India for spastic cerebral palsy, candidacy, evidence, risks, rehabilitation, costs and specialist review.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "NICE. Spasticity in under 19s: management (CG145). Recommendations, 2012.",
+   "url": "https://www.nice.org.uk/guidance/cg145/chapter/Recommendations"
+  },
+  {
+   "n": 2,
+   "text": "Johns Hopkins Medicine. Selective Dorsal Rhizotomy (SDR). Clinical patient guidance.",
+   "url": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/cerebral-palsy/selective-dorsal-rhizotomy"
+  },
+  {
+   "n": 3,
+   "text": "McLaughlin J et al. Selective dorsal rhizotomy: meta-analysis of three randomized controlled trials. Dev Med Child Neurol. 2002;44:17–25.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11811645/"
+  },
+  {
+   "n": 4,
+   "text": "Summers J et al. Selective dorsal rhizotomy in ambulant children with cerebral palsy: an observational cohort study. Lancet Child Adolesc Health. 2019;3:455–462.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31047843/"
+  },
+  {
+   "n": 5,
+   "text": "Selective dorsal rhizotomy in non-ambulant children with cerebral palsy: a multi-center prospective study. Published online 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37439914/"
+  },
+  {
+   "n": 6,
+   "text": "Tedroff K et al. Long-term effects of selective dorsal rhizotomy in children with cerebral palsy: a systematic review. Dev Med Child Neurol. 2020.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31342516/"
+  },
+  {
+   "n": 7,
+   "text": "Children's Health Queensland. Selective dorsal rhizotomy. Patient guidance.",
+   "url": "https://www.childrens.health.qld.gov.au/health-a-to-z/selective-dorsal-rhizotomy"
+  },
+  {
+   "n": 8,
+   "text": "Narayana Health. Surgery for spasticity and chronic pain: procedures. Official service information.",
+   "url": "https://www.narayanahealth.org/procedures/surgery-for-spasticity-and-chronic-pain-procedures-that-help-when-other-treatments-haven-t"
+  },
+  {
+   "n": 9,
+   "text": "NABH. Find an accredited healthcare organisation. Official directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 10,
+   "text": "CDC Yellow Book 2026. Medical tourism. 2025.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

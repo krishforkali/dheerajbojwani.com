@@ -1,0 +1,756 @@
+{
+ "source": "Neuro_143_Epidural_Haematoma_Evacuation_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 143",
+ "title": "Epidural Haematoma Evacuation Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of epidural haematoma evacuation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A head injury may be followed by increasing headache, vomiting, confusion or a decline in consciousness. One potentially life-threatening cause is an epidural haematoma (EDH), also called an extradural haematoma. Blood collects between the inner surface of the skull and the tough protective membrane covering the brain. Even someone who appears alert after an injury may deteriorate as the collection enlarges."
+    },
+    {
+     "t": "p",
+     "x": "Epidural haematoma evacuation removes accumulated blood, addresses the bleeding source and relieves pressure on the brain. Craniotomy, in which a section of skull is temporarily lifted and usually replaced, is the principal operation for a substantial acute clot. Selected smaller collections can be managed without surgery under specialist observation."
+    },
+    {
+     "t": "p",
+     "x": "Acute EDH is not an elective medical tourism condition. Seek emergency assessment locally rather than waiting for an overseas opinion. We facilitate specialist reviews for medically stable patients who need further neurological assessment, reconstruction or rehabilitation in India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Epidural haematoma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Alternative name",
+       "Intracranial extradural haematoma evacuation"
+      ],
+      [
+       "Principal objective",
+       "Relieve brain compression and secure haemostasis"
+      ],
+      [
+       "Typical approach",
+       "Craniotomy; selected decompressive craniectomy"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia for definitive open surgery"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with bleeding and associated injuries"
+      ],
+      [
+       "Hospitalisation",
+       "Several days for some uncomplicated cases; prolonged admission for severe trauma"
+      ],
+      [
+       "Monitoring",
+       "Serial neurological examinations, CT and selected intracranial pressure monitoring"
+      ],
+      [
+       "Recovery",
+       "Weeks to months or longer, depending on brain injury"
+      ],
+      [
+       "International stay",
+       "Individualised after stabilisation and transport assessment"
+      ],
+      [
+       "Treating specialists",
+       "Trauma neurosurgeon, anaesthetist, intensive care and rehabilitation team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the epidural space and brain compression",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The dura mater lines the inside of the skull. Trauma can separate it from the bone when blood accumulates in this potential space. Bleeding may originate from a meningeal artery, a dural venous sinus or vessels within a skull fracture. A fracture is common but not essential to the diagnosis."
+    },
+    {
+     "t": "p",
+     "x": "Because the adult skull is rigid, an enlarging collection can increase intracranial pressure, shift the brain and restrict its blood supply. Severe displacement may cause herniation, in which brain tissue is pushed across rigid internal boundaries. The resulting damage can persist even after the clot is removed."
+    },
+    {
+     "t": "p",
+     "x": "Unlike subdural haematoma, which lies beneath the dura, EDH commonly appears as a lens-shaped collection on CT. However, a scan may contain both lesions, bruising and swelling. A lucid interval, when someone temporarily seems well after injury, is possible but not obligatory. [1,2,3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with epidural haematoma evacuation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Large acute traumatic EDH",
+       "Remove the space-occupying clot before further neurological decline"
+      ],
+      [
+       "Expanding EDH during observation",
+       "Relieve newly developing compression"
+      ],
+      [
+       "EDH with skull fracture",
+       "Control bleeding and address selected associated bone injuries"
+      ],
+      [
+       "Posterior fossa EDH",
+       "Relieve pressure near the brainstem and cerebrospinal fluid pathways"
+      ],
+      [
+       "EDH with other intracranial bleeding",
+       "Treat lesions according to their combined effects"
+      ],
+      [
+       "Postoperative cranial EDH",
+       "Reassess and evacuate a significant collection when indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This guide concerns bleeding inside the skull. Spinal epidural haematoma, which can compress the spinal cord, requires a different diagnostic and treatment pathway. Infection in the epidural space is also distinct from a blood collection."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for evacuation?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The decision rests on the patient's neurological examination, CT findings, clinical trajectory and accompanying injuries. The Brain Trauma Foundation recommends evacuation of an acute EDH exceeding 30 cubic centimetres even if consciousness is relatively preserved. A comatose patient with unequal pupils and acute EDH requires evacuation as soon as possible. [1]"
+    },
+    {
+     "t": "p",
+     "x": "A smaller lesion may also require surgery if weakness, pupil changes, declining consciousness or progressive compression develops. Posterior fossa collections can be dangerous at smaller volumes because the space around the brainstem is limited. Children require age-appropriate assessment rather than automatic application of adult thresholds. [1,4]"
+    },
+    {
+     "t": "p",
+     "x": "Specialists also consider bleeding disorders, physiological stability, prior functional status and the extent of irreversible injury. A decision against surgery in a profoundly injured patient requires individual multidisciplinary assessment and sensitive discussion, not a judgement based on age or a single scan alone."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to evacuation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Not every epidural haematoma needs an operation. The Brain Trauma Foundation describes a monitored non-operative pathway for selected patients meeting all of these conditions: volume below 30 cubic centimetres, thickness below 15 mm, midline displacement below 5 mm, Glasgow Coma Scale (GCS) above 8 and no focal neurological deficit. This requires repeat CT and close observation in a neurosurgical centre. [1]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Role in patient management"
+     ],
+     "rows": [
+      [
+       "Hospital observation",
+       "Selected small, stable collections with immediate access to escalation"
+      ],
+      [
+       "Trauma resuscitation",
+       "Preserves oxygen delivery and circulation while definitive treatment is organised"
+      ],
+      [
+       "Medical pressure management",
+       "Temporary control of raised pressure or adjunct to surgery in selected cases"
+      ],
+      [
+       "Craniotomy",
+       "Direct evacuation and access to the bleeding source"
+      ],
+      [
+       "Decompressive craniectomy",
+       "Selected situations where replacement of the bone flap would be unsafe"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medication cannot dissolve a dangerous acute clot quickly enough to replace necessary surgery. Observation is an active hospital treatment plan, not a recommendation to wait at home or take a flight."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Urgent assessment establishes the source of deterioration and whether other injuries need simultaneous treatment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "GCS and pupil examination",
+       "Tracks consciousness and possible compression of neurological structures"
+      ],
+      [
+       "Non-contrast head CT",
+       "Identifies clot size, location, displacement, fractures and associated lesions"
+      ],
+      [
+       "Repeat CT",
+       "Assesses suspected enlargement or new bleeding according to clinical findings"
+      ],
+      [
+       "Blood count and coagulation tests",
+       "Identify anaemia, platelet abnormalities and impaired clotting"
+      ],
+      [
+       "Blood grouping and crossmatch",
+       "Supports preparation for possible transfusion"
+      ],
+      [
+       "Trauma assessment and spinal imaging",
+       "Detects accompanying injuries when clinically indicated"
+      ],
+      [
+       "CT angiography or venography",
+       "Selected suspected vascular or venous sinus injury"
+      ],
+      [
+       "MRI during later recovery",
+       "Investigates unexplained deficits or additional brain injury when appropriate"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "CT is preferred for urgent detection of acute traumatic intracranial bleeding. MRI is not normally required before emergency evacuation. Clinicians need a reliable history of anticoagulants, antiplatelet drugs, allergies and previous operations. Reversal of medicines affecting clotting must be directed by the emergency team. [2,5]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is epidural haematoma evacuation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The anaesthetic and trauma teams first support breathing, circulation and oxygenation. The neurosurgeon assesses the location of the clot and accompanying brain injury on CT. When urgent surgery is necessary, this preparation is coordinated without unnecessary delay."
+    },
+    {
+     "t": "p",
+     "x": "Under general anaesthesia, the surgeon reaches the collection through a cranial opening. The accumulated blood is removed and the accessible source of bleeding is controlled. The aim is to relieve compression while protecting the underlying dura and brain."
+    },
+    {
+     "t": "p",
+     "x": "If the brain can accommodate safe closure, the bone flap is replaced and secured. If severe swelling prevents safe replacement, the surgeon may leave it out to allow space for the brain, with reconstruction considered later."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, the team assesses consciousness, pupils, breathing and limb movements. A patient may require ventilation or intensive care, particularly when the original injury was severe. Follow-up CT checks residual or new bleeding and the degree of compression. Extubation and mobilisation depend on clinical stability."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of evacuation and relevant surgical techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Standard craniotomy",
+       "Usually permits effective clot clearance and direct control of bleeding"
+      ],
+      [
+       "Decompressive craniectomy",
+       "Leaves the bone flap out when swelling makes replacement unsafe"
+      ],
+      [
+       "Posterior fossa evacuation",
+       "Requires expertise around the brainstem and major venous structures"
+      ],
+      [
+       "Burr-hole decompression",
+       "Limited role; may be a temporising measure in exceptional emergencies rather than definitive treatment"
+      ],
+      [
+       "Combined cranial surgery",
+       "May be necessary for associated subdural bleeding or other traumatic lesions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bone fixation plates or screws may be used when replacing the flap. If craniectomy is required, later cranioplasty may use the patient's preserved bone or a suitable synthetic implant, depending on infection risk, bone condition and local practice."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern trauma care integrates rapid CT imaging, operating theatre access, neuroanaesthesia, physiological monitoring and intensive care. In complex skull fractures, vascular imaging may clarify whether important arteries or venous sinuses are involved. Selected severe injuries require intracranial pressure monitoring; the need depends on the broader brain injury rather than EDH alone. [5,6]"
+    },
+    {
+     "t": "p",
+     "x": "The 2026 PREDICT-AEDH randomised trial specifically compared standard craniotomy with decompressive craniectomy in large acute EDH complicated by tentorial herniation. It did not demonstrate superior functional recovery with routine decompressive craniectomy. This helps distinguish the need to evacuate the clot from the separate decision to leave the skull open. [7]"
+    },
+    {
+     "t": "p",
+     "x": "Image-guided planning and smaller approaches may be useful in selected circumstances, but do not automatically improve outcomes. A November 2026 retrospective study compared embolisation plus limited drainage with craniotomy in 135 patients. Selection bias and short-term outcome assessment limit the findings; the technique is not an established routine substitute for emergency craniotomy. [8]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An EDH near a major venous sinus can be challenging because removing the clot may uncover significant bleeding. A posterior fossa EDH can obstruct normal cerebrospinal fluid circulation. Bilateral lesions, multiple skull fractures and extensive bruising can complicate decisions about operative access and postoperative monitoring."
+    },
+    {
+     "t": "p",
+     "x": "Delayed or recurrent bleeding may develop at the original site or elsewhere, including after pressure has been relieved. Repeat imaging and correction of clotting abnormalities help the team decide whether further evacuation is necessary. Persistent swelling may require decompression or other intensive care measures."
+    },
+    {
+     "t": "p",
+     "x": "For patients who have already undergone craniectomy, later skull reconstruction is a distinct planned procedure. The condition of the scalp, infection history, brain swelling and rehabilitation needs guide timing."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcome is influenced by the original injury, associated brain lesions, physiological stability and neurological status."
+    },
+    {
+     "t": "p",
+     "x": "A 2024 prospective multicentre CENTER-TBI cohort included 461 patients with traumatic EDH; many had additional intracranial lesions. Among 389 with six-month outcome data, 289 (74%) reached Glasgow Outcome Scale-Extended (GOSE) scores of at least 5, while 41 (11%) died. These figures cover both operated and non-operated patients and are not a surgery-specific success rate. [3]"
+    },
+    {
+     "t": "p",
+     "x": "In the 2026 PREDICT-AEDH trial, 120 patients with large acute EDH and tentorial herniation were randomised. At six months, 46 of 58 (79%) assigned to decompressive craniectomy and 52 of 62 (84%) assigned to standard craniotomy reached GOSE 5 or above. The primary analysis found no statistically significant difference. Delayed intracranial bleeding was more frequent in the craniectomy group. The findings do not rule out rescue decompression for individual patients with severe swelling. [7]"
+    },
+    {
+     "t": "p",
+     "x": "GOSE 5 or above includes people with residual disability who can manage independently at home; it is not equivalent to full recovery. Results from selected studies cannot predict an individual patient's survival or future independence."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of epidural haematoma evacuation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, prompt treatment, careful anaesthesia and postoperative monitoring help manage surgical risks. Temporary wound discomfort, scalp swelling, fatigue and reduced concentration can occur. The severity of the underlying brain injury often has a greater influence on recovery than the wound itself."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include further intracranial bleeding, infection, seizures, brain swelling, injury to blood vessels or neurological structures, stroke and problems related to anaesthesia or prolonged immobility. A further operation or intensive care may be necessary. Some patients experience lasting weakness, cognitive impairment or other disability; severe injury or complications can be fatal."
+    },
+    {
+     "t": "p",
+     "x": "When the bone flap must remain out, protection of the unshielded area and later reconstruction need separate planning. The medical team discusses the expected benefits and material risks with the patient or family whenever circumstances permit. Emergency surgery may be essential to prevent irreversible damage, despite these risks."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical priorities"
+     ],
+     "rows": [
+      [
+       "First days",
+       "Neurological observation, breathing support if needed, imaging and pain management"
+      ],
+      [
+       "Early weeks",
+       "Wound healing, safe mobility, sleep, nutrition and assistance with daily activities"
+      ],
+      [
+       "Following months",
+       "Targeted physical, occupational, speech and cognitive rehabilitation"
+      ],
+      [
+       "Longer-term follow-up",
+       "Functional progress, return to school or work, seizure review and reconstruction if required"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Headaches, fatigue, slowed thinking and emotional changes may persist after discharge. A rehabilitation specialist can help identify barriers to independence even when strength and walking appear normal. Cognitive rehabilitation may address memory, communication and planning difficulties. [9]"
+    },
+    {
+     "t": "p",
+     "x": "Avoid contact sports, driving and activities risking another head injury until the treating team provides appropriate clearance. If the bone flap has not been replaced, follow individual head-protection instructions. Medication and seizure management must be reviewed before travel."
+    },
+    {
+     "t": "p",
+     "x": "Emergency warning signs include worsening headache, repeated vomiting, increasing drowsiness, new weakness, confusion, seizure or unequal pupils. Seek emergency care immediately. Fever, wound discharge or increasing redness also requires prompt assessment."
+    },
+    {
+     "t": "p",
+     "x": "[10]"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for epidural haematoma-related care?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Acute traumatic epidural bleeding requires the nearest capable emergency service. India's role for a patient currently overseas is mainly in planned assessment after stabilisation, management of residual problems and longer-term recovery when travel is medically appropriate."
+    },
+    {
+     "t": "p",
+     "x": "For a stable patient with persisting neurological symptoms, selected Indian tertiary centres can bring together cranial neurosurgery, neuroradiology, neurocritical care and specialist rehabilitation. This combination is important when the original injury involved more than a single clot. A second opinion may clarify whether a remaining collection requires further surgery, whether symptoms relate to brain bruising or another neurological problem, or whether rehabilitation is the more appropriate next step."
+    },
+    {
+     "t": "p",
+     "x": "If an earlier emergency operation left a skull defect, a reconstructive service can assess bone-flap condition, wound health and suitable cranioplasty options. Patients with significant cognitive or mobility difficulties may benefit from coordinated assessment by rehabilitation medicine, physiotherapy, occupational therapy and speech-language professionals. The availability of each service, including paediatric expertise when relevant, should be confirmed before booking."
+    },
+    {
+     "t": "p",
+     "x": "Written estimates may make planned treatment more financially manageable, although total expenditure depends on care intensity, investigations and rehabilitation needs. Compare facilities according to their relevant expertise, emergency backup and quality systems rather than price alone."
+    },
+    {
+     "t": "p",
+     "x": "An Indian treatment plan should include a realistic strategy for continuing therapy after returning home. Avoid travelling with an unstable clot, worsening symptoms or an unresolved need for emergency intervention."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of epidural haematoma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A fixed package is rarely appropriate for severe head trauma. Planned revision or reconstruction may be easier to estimate once the original operation, current scan and functional needs have been reviewed."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "What to clarify in the quotation"
+     ],
+     "rows": [
+      [
+       "Specialist and diagnostic review",
+       "Consultations, CT, additional imaging and blood tests"
+      ],
+      [
+       "Surgery and anaesthesia",
+       "Procedure scope, theatre charges and fixation materials"
+      ],
+      [
+       "Critical care and ward stay",
+       "Ventilation, monitoring, expected admission and additional days"
+      ],
+      [
+       "Rehabilitation",
+       "Assessment, therapy sessions, equipment and caregiver training"
+      ],
+      [
+       "Further treatment",
+       "Repeat surgery, cranioplasty or management of complications"
+      ],
+      [
+       "Travel and accommodation",
+       "Medical escort, accessible lodging, attendant costs and transport"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised estimate distinguishing expected services from contingency costs. The final bill depends on actual care. We facilitate personalised quotations after specialist review; no estimate should be used to delay emergency treatment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a neurosurgical team experienced in traumatic intracranial bleeding, revision cranial surgery and the management of complex skull injuries. For planned cranioplasty, ask about infection assessment, reconstructive options and postoperative surveillance."
+    },
+    {
+     "t": "p",
+     "x": "A suitable hospital should have appropriate imaging, anaesthesia, critical care, blood transfusion support and an escalation pathway for neurological deterioration. Paediatric patients need age-appropriate anaesthetic and rehabilitation expertise. Confirm whether specialist rehabilitation is available on site or through a coordinated referral."
+    },
+    {
+     "t": "p",
+     "x": "Ask who will review your scans, how changes in neurological status will be managed and who will oversee follow-up. A credible plan identifies whether further surgery is necessary at all and explains alternatives, realistic functional goals and continuity with clinicians in your home country."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, obtain the original CT images in DICOM format, recent scans, operation notes, discharge summaries, medication list and rehabilitation assessments. Include details of any skull defect, seizures, infection, other traumatic injuries or blood-thinning medication."
+    },
+    {
+     "t": "p",
+     "x": "A treating clinician must determine whether the patient is stable for transport. Commercial air travel may be inappropriate with uncontrolled intracranial pressure, residual intracranial air, respiratory instability or other significant problems. Where medically necessary, transfer requires coordination between referring and receiving clinical teams and suitable medical transport."
+    },
+    {
+     "t": "p",
+     "x": "During your stay, the specialist reassesses the neurological condition and explains the proposed investigations or treatment. Before departure, obtain a clear medication plan, rehabilitation instructions, wound follow-up arrangements and individual fitness-to-travel advice."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning treatment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recovering from a serious head injury raises tough choices about further surgery and rehabilitation, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share CT images, prior operation records and neurological assessments so specialists can advise clearly on residual bleeding, possible skull reconstruction and rehabilitation needs before travel arrangements begin. We help compare suitable hospitals and personalised written estimates detailing treatment inclusions, recovery requirements and potential extra expenditure so you plan confidently."
+    },
+    {
+     "t": "p",
+     "x": "For medically cleared patients and accompanying family, we arrange medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation where required, and admission, discharge and rehabilitation coordination through a dedicated contact so you can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we organise your specialist follow-up review, gather medical documents and coordinate your team's transport-fitness assessment, keeping communication open for ongoing rehabilitation once home. We do not provide emergency care or perform surgery, and clinical decisions rest with doctors. Have CT scans ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is an epidural haematoma the same as a subdural haematoma?"
+    },
+    {
+     "t": "p",
+     "x": "No. EDH forms between skull and dura; subdural bleeding forms beneath the dura. They have different bleeding patterns and often different operative considerations, although both may occur together after trauma."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can someone be awake with a dangerous EDH?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. A person may initially converse normally even with an enlarging collection. A reassuring appearance does not remove the need for assessment after concerning head injury symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does every EDH need surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Selected small, stable collections can be observed with repeat examinations and imaging in a neurosurgical facility. Any deterioration requires immediate reassessment."
+    },
+    {
+     "t": "h3",
+     "x": "4. How urgently must a large clot be removed?"
+    },
+    {
+     "t": "p",
+     "x": "When surgery is indicated for dangerous compression, it is an emergency. Timing is determined locally by the trauma team; do not postpone treatment to obtain an international quotation."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will the skull bone be replaced immediately?"
+    },
+    {
+     "t": "p",
+     "x": "Usually, if swelling permits safe replacement. Severe swelling may require leaving the bone flap out, followed by a separate reconstructive operation when appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is a smaller incision always better?"
+    },
+    {
+     "t": "p",
+     "x": "No. Adequate clot removal and safe bleeding control are the priorities. The most appropriate access depends on lesion location, associated injuries and operative findings."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can children undergo this operation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when indicated. Children need paediatric neurological assessment, appropriate anaesthesia and monitoring. Infants may show subtle symptoms and require particular vigilance."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will memory problems disappear after evacuation?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Memory, attention and processing difficulties may reflect associated brain injury. Neuropsychological assessment and cognitive rehabilitation can help guide recovery."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I need anti-seizure medication indefinitely?"
+    },
+    {
+     "t": "p",
+     "x": "Not routinely. The team considers injury severity, any actual seizures and other clinical factors. Do not stop prescribed medication without review."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can an epidural haematoma return after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Further bleeding can occur, including at another intracranial site. New symptoms require urgent reassessment and imaging when indicated."
+    },
+    {
+     "t": "h3",
+     "x": "11. When is it safe to fly after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "There is no universal interval. Recent imaging, neurological stability, intracranial air, oxygen needs and other injuries must be assessed by the treating team."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion in India after emergency treatment abroad?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, once stable, you can share imaging and records for planned specialist review. The opinion may recommend rehabilitation, surveillance, reconstruction or further treatment rather than another evacuation."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for epidural haematoma-related care in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For a planned opinion, share your CT images, operation details, recent neurological assessment and current medication list with Dr Dheeraj Bojwani Consultants through dheerajbojwani.com. Tell us about current mobility, communication difficulties and whether the bone flap has been replaced. We facilitate specialist review and personalised treatment planning after stabilisation."
+    },
+    {
+     "t": "p",
+     "x": "If symptoms are acute or worsening, seek emergency medical care locally now. This guide is educational and does not replace individual clinical assessment. Independent qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Epidural Haematoma Evacuation Surgery in India",
+  "H1": "Epidural Haematoma Evacuation Surgery in India for International Patients",
+  "URL slug": "/epidural-haematoma-evacuation-surgery-in-india/",
+  "Primary keyword": "Epidural haematoma evacuation surgery in India",
+  "Secondary keywords": "Extradural haematoma surgery; acute epidural haematoma craniotomy; head injury rehabilitation in India; epidural haematoma surgery cost in India",
+  "Search intent": "Clinical education; emergency awareness; planned specialist review for stable patients",
+  "Meta description": "Understand epidural haematoma evacuation, urgent treatment, surgical options, recovery and planned specialist care in India for stable patients.",
+  "Schema": "MedicalWebPage, MedicalProcedure and BreadcrumbList; use accurate publisher and reviewer information only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Brain Trauma Foundation. Surgical management of acute epidural haematomas. Surgical TBI guidelines.",
+   "url": "https://braintrauma.org/coma/guidelines/surgical"
+  },
+  {
+   "n": 2,
+   "text": "NICE. Head injury: assessment and early management (NG232). 2023.",
+   "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+  },
+  {
+   "n": 3,
+   "text": "CENTER-TBI. Clinical and imaging characteristics, care pathways, and outcomes of traumatic epidural hematomas. Neurosurgery. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38771081/"
+  },
+  {
+   "n": 4,
+   "text": "Brain Trauma Foundation. Guidelines for the Management of Pediatric Severe TBI, third edition. 2019.",
+   "url": "https://braintrauma.org/coma/guidelines/pediatric"
+  },
+  {
+   "n": 5,
+   "text": "American College of Surgeons. Revised best practices guidelines in management of traumatic brain injury: release and guideline access. 2024.",
+   "url": "https://www.facs.org/media-center/press-releases/2024/american-college-of-surgeons-releases-revised-best-practices-guidelines-in-management-of-traumatic-brain-injury/"
+  },
+  {
+   "n": 6,
+   "text": "Brain Trauma Foundation. Guidelines for the Management of Severe TBI, fourth edition.",
+   "url": "https://braintrauma.org/coma/guidelines/severe-tbi"
+  },
+  {
+   "n": 7,
+   "text": "PREDICT-AEDH investigators. Decompressive craniectomy versus standard craniotomy for large acute epidural haematoma with tentorial herniation: randomised trial. Lancet Neurology. 2026.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1474442226001432"
+  },
+  {
+   "n": 8,
+   "text": "Liu Z et al. Middle meningeal artery embolization combined with minimally invasive burr-hole drainage in acute epidural hematoma: multicenter study. Front Surg. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43163262/"
+  },
+  {
+   "n": 9,
+   "text": "INCOG 2.0. Guidelines for cognitive rehabilitation following traumatic brain injury: methods, overview and principles. J Head Trauma Rehabil. 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36594856/"
+  },
+  {
+   "n": 10,
+   "text": "CDC. Symptoms of mild TBI and concussion: emergency danger signs.",
+   "url": "https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html"
+  }
+ ]
+}

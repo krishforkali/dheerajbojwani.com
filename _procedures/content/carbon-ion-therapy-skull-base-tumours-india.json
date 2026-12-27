@@ -1,0 +1,733 @@
+{
+ "source": "Neuro_184_Carbon_Ion_Therapy_for_Skull_Base_Tumours_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 184",
+ "title": "Carbon Ion Therapy for Skull Base Tumours: India and International Treatment Options",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of carbon ion therapy for skull base tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A tumour arising from the bones at the base of the skull may affect vision, eye movement, hearing, swallowing or balance. Chordomas and chondrosarcomas in this region can be difficult to remove completely because they may extend around nerves, arteries and the brainstem. High-dose radiation is often considered after maximal safe surgery."
+    },
+    {
+     "t": "p",
+     "x": "Carbon ion radiotherapy (CIRT) uses accelerated carbon nuclei to deliver highly conformal radiation with distinctive biological effects. It is an established specialist treatment at certain international heavy-ion centres, not a surgical operation or an experimental cure for every brain tumour. The July 2026 global chordoma consensus emphasises multidisciplinary care, safe surgery and high-dose conformal radiotherapy."
+    },
+    {
+     "t": "p",
+     "x": "[1]"
+    },
+    {
+     "t": "h3",
+     "x": "Availability in India"
+    },
+    {
+     "t": "p",
+     "x": "As checked on 21 December 2026, the Particle Therapy Co-Operative Group (PTCOG) clinical facility register lists proton facilities in India but no operating carbon ion centre. [2] This guide explains the international evidence and available alternatives in India; it does not offer a domestic carbon ion treatment package."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Carbon ion therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Treatment type",
+       "External beam heavy-ion radiotherapy; no surgical incision"
+      ],
+      [
+       "Main indications",
+       "Selected skull base chordomas and chondrosarcomas"
+      ],
+      [
+       "Treatment objective",
+       "Durable control of local disease while protecting critical organs where feasible"
+      ],
+      [
+       "Anaesthesia",
+       "Usually none; selected patients may need sedation"
+      ],
+      [
+       "Course duration",
+       "Multiple weekday sessions, commonly over several weeks, depending on protocol"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient if medically stable; additional care may require admission"
+      ],
+      [
+       "Recovery",
+       "Acute effects may persist for weeks; late effects can develop years later"
+      ],
+      [
+       "India availability",
+       "No operating carbon ion facility verified; proton and photon alternatives are available"
+      ],
+      [
+       "Specialist",
+       "Particle radiation oncologist, skull base surgeon and medical physics team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding skull base anatomy and carbon ion radiation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The clivus is a bone in the central skull base, directly in front of the brainstem. Chordomas often originate in this region from remnants of the embryonic notochord. Skull base chondrosarcomas typically develop in cartilage-related structures further to one side. Although both may grow slowly, their biological behaviour, risk of recurrence and treatment strategies differ."
+    },
+    {
+     "t": "p",
+     "x": "Like protons, carbon ions deposit a large proportion of their energy near the end of their travel, forming a Bragg peak. Carbon ions also have higher linear energy transfer in relevant portions of the beam, producing densely clustered DNA damage. Their relative biological effectiveness (RBE) varies across the beam and with the biological model used in treatment planning. [3] Physical and biological advantages are not equivalent to proven clinical superiority. Healthy structures next to the tumour may still receive consequential radiation exposure; fragmentation can also produce dose beyond the main peak."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions for which carbon ion therapy may be considered",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential clinical objective"
+     ],
+     "rows": [
+      [
+       "Conventional skull base chordoma",
+       "High-dose postoperative treatment to control residual or microscopic disease"
+      ],
+      [
+       "Unresectable chordoma",
+       "Definitive radiotherapy when surgery would cause unacceptable harm"
+      ],
+      [
+       "Selected recurrent chordoma",
+       "Salvage treatment after careful assessment of previous care"
+      ],
+      [
+       "Low-or intermediate-grade skull base chondrosarcoma",
+       "Long-term local control after surgery or when resection is unsuitable"
+      ],
+      [
+       "Previously irradiated skull base disease",
+       "Highly selected re-irradiation with strict cumulative dose evaluation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A potential candidate has a confirmed diagnosis, a defined target and a reasonable prospect of benefit from local irradiation. The team assesses the extent of residual disease, expected natural history, previous operations, general health, current neurological function and the achievable radiation dose near sensitive tissues."
+    },
+    {
+     "t": "p",
+     "x": "An accessible tumour compressing the brainstem or optic pathways may first require decompression. When radiation is recommended, the suitability of a proton or photon plan should also be assessed rather than automatically pursuing a heavier particle."
+    },
+    {
+     "t": "p",
+     "x": "Patients with rapidly declining vision, new severe weakness, increasing drowsiness, sudden severe headache, repeated vomiting or difficulty breathing or swallowing require prompt local medical assessment. Do not postpone emergency care to seek a distant radiation appointment. Severe medical instability or inability to tolerate treatment positioning may require stabilisation or a different approach."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to carbon ions",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be suitable"
+     ],
+     "rows": [
+      [
+       "Maximal safe skull base surgery",
+       "Obtaining diagnosis, relieving compression and reducing residual tumour volume"
+      ],
+      [
+       "Proton beam therapy",
+       "High-dose conformal irradiation of suitable chordomas and chondrosarcomas; available in India"
+      ],
+      [
+       "Photon IMRT or VMAT",
+       "Conformal external beam treatment when a suitable plan meets clinical objectives"
+      ],
+      [
+       "Fractionated stereotactic radiotherapy",
+       "Selected well-defined targets near sensitive structures"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Selected small residual or recurrent lesions, not all extensive skull base tumours"
+      ],
+      [
+       "Observation",
+       "Selected stable, low-risk circumstances after specialist assessment"
+      ],
+      [
+       "Systemic or supportive treatment",
+       "Advanced, metastatic or unresectable disease requiring additional individualised management"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The choice is often a sequence of treatments rather than a competition between machines. Surgery can reduce tumour volume and create separation from a critical organ, allowing a more effective radiation plan. For chordoma, conventional chemotherapy generally has limited activity; systemic options and trials may be relevant in advanced disease. [1,4] Decisions for chondrosarcoma depend on subtype and grade."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced skull base MRI",
+       "Maps tumour extension, residual disease and relationships to nerves, brainstem and vessels"
+      ],
+      [
+       "Thin-section CT",
+       "Defines bony destruction, calcification and anatomy for radiation planning"
+      ],
+      [
+       "Specialist pathology review",
+       "Confirms histology and grade; appropriate immunohistochemistry can distinguish chordoma from mimics"
+      ],
+      [
+       "Visual and cranial nerve examination",
+       "Records baseline function and identifies urgent deficits"
+      ],
+      [
+       "Endocrine tests",
+       "Assesses pituitary function when the gland or its connections may be affected"
+      ],
+      [
+       "Staging investigations",
+       "Evaluates disease elsewhere when indicated by histology and clinical history"
+      ],
+      [
+       "Previous radiation plan and dose files",
+       "Permits reconstruction of cumulative dose for a potential second course"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Determines fitness for positioning, sedation or concurrent surgical care"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous preoperative and postoperative MRI scans help define the original tumour extent, which remains relevant even after apparently complete removal. For international referrals, original DICOM images and radiotherapy DICOM-RT files are more informative than screenshots or summaries."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is carbon ion therapy performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The process begins with a joint review of imaging, pathology and surgical findings. The radiation oncologist defines whether treatment is postoperative, definitive or salvage, and explains the intended goal. A simulation CT and suitable MRI are used for planning. A customised thermoplastic mask helps keep the head in a reproducible position without an incision."
+    },
+    {
+     "t": "p",
+     "x": "Medical physicists and clinicians calculate beam arrangements, target coverage and doses to critical structures. They account for range uncertainty, tissue density and biological effectiveness. Different centres use different RBE models; their prescriptions cannot be directly substituted on the basis of numerical dose alone."
+    },
+    {
+     "t": "p",
+     "x": "During each visit, staff verify identity and positioning using appropriate imaging. The patient remains still while the machine delivers the planned radiation. Beam delivery is painless, and staff can communicate with the patient during the session. No radioactive material remains in the body following external beam therapy."
+    },
+    {
+     "t": "p",
+     "x": "Regular clinical reviews assess fatigue, headaches, skin changes, nutrition, neurological symptoms and the need for supportive treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of carbon ion techniques and treatment schedules",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or strategy",
+      "Clinical relevance and limitation"
+     ],
+     "rows": [
+      [
+       "Active scanning carbon ion therapy",
+       "Magnetically directed narrow beams shape the dose; requires precise range and biological modelling"
+      ],
+      [
+       "Passive beam delivery",
+       "Uses beam-shaping equipment; may be used at established facilities depending on system design"
+      ],
+      [
+       "Intensity-modulated carbon ion therapy",
+       "Optimises dose across complex targets; does not eliminate dose to overlapping organs"
+      ],
+      [
+       "Fractionated CIRT",
+       "Divides the treatment into multiple sessions; schedules differ by protocol"
+      ],
+      [
+       "Combined or sequential particle approaches",
+       "May be considered under a specific centre protocol; not routinely necessary for every patient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Carbon ions are not the same as Gamma Knife, CyberKnife or conventional proton therapy."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A 2025 phase II randomised conference report compared intensity-modulated proton and carbon ion treatment for adults with skull base chordoma or chondrosarcoma. [5] This is important comparative research, but initial conference reporting is not a substitute for mature, disease-specific long-term evidence. The 2026 global consensus for newly diagnosed localised chordoma provides updated recommendations across diagnosis, surgery, radiation and follow-up. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Research into improved biological modelling, mixed-ion delivery and ultra-high-dose-rate radiation should be distinguished from currently established clinical protocols. An announcement about a planned accelerator or research collaboration does not establish that patients can receive carbon ion treatment at that site. The treating centre must confirm its actual operating status and authorisation."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously irradiated tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recurrent disease requires careful review of the original pathology, first treatment, recurrence interval and previous radiation. Some recurrences are amenable to further surgery; others are difficult to remove because of scar tissue or vascular and cranial nerve involvement. The 2017 international recurrent chordoma position paper emphasises individualised multidisciplinary decisions. [4]"
+    },
+    {
+     "t": "p",
+     "x": "A second course of radiation may be considered in selected circumstances but is not automatically safer with carbon ions. The brainstem, optic apparatus, temporal lobes and major vessels may have already received substantial dose. Previous biological dose modelling can complicate the interpretation of cumulative exposure. Patients should request review of the original radiation plans, not simply the total prescribed dose."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Local control means that the treated tumour has not progressed at its original site; it does not necessarily mean disappearance on MRI, recovery of cranial nerve function or cure. Long follow-up is important because chordoma may recur years after apparently successful treatment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Research population and endpoint",
+      "Reported outcomes and interpretation"
+     ],
+     "rows": [
+      [
+       "2020 meta-analysis, 632 patients, carbon ions [6]",
+       "Pooled 5-and 10-year local control estimates: 80% and 56% for chordoma; 89% and 88% for chondrosarcoma. Mainly observational studies with limited centre diversity."
+      ],
+      [
+       "2020 long-term skull base chordoma cohort [7]",
+       "Estimated local control 76.9% at five years and 69.2% at nine years; serious late toxicity occurred in some patients."
+      ],
+      [
+       "2024 meta-analysis, 1,145 skull base chordoma patients, protons versus carbon ions [8]",
+       "No significant difference detected in five-year local control or overall survival; publication bias and non-randomised comparisons limit inference."
+      ],
+      [
+       "2022 comparative cohort, 147 skull base chordomas [9]",
+       "Five-year local control estimates were 61% with protons and 65% with carbon ions; no statistically significant difference."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Differences in residual volume, prior treatment, histology, target coverage and follow-up influence reported outcomes. The estimates are not an individual prognosis or proof that two modalities are interchangeable. A 2023 evidence review also concluded that further research is needed to define comparative benefit and cost-effectiveness. [3]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of carbon ion therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Careful individual assessment, imaging, treatment planning and verification help the team balance tumour control against normal tissue exposure. Temporary fatigue, local hair loss, skin irritation, headache or nausea may occur, depending on the treated area. Some patients need treatment for swelling or nutritional difficulties. Existing nerve problems may persist despite successful local control."
+    },
+    {
+     "t": "p",
+     "x": "Important later effects can include pituitary hormone deficiencies, hearing changes, cranial nerve dysfunction, radiation injury to brain tissue or the brainstem, and deterioration of vision. Tissue ulceration, vascular injury and other severe complications may occasionally have lasting or life-threatening consequences. Long-term series document serious late reactions, including optic nerve injury and a fatal mucosal ulcer. [7] Prior radiotherapy can increase the complexity of safe planning. The individual risks must be discussed before consent, including the limitations of evidence and the alternatives. Regular follow-up is important even when symptoms improve."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to daily activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical care priorities"
+     ],
+     "rows": [
+      [
+       "During treatment",
+       "Attend scheduled reviews; report new symptoms; maintain nutrition and prescribed medicines"
+      ],
+      [
+       "First weeks afterwards",
+       "Monitor fatigue, skin reactions, headache and changes in neurological function"
+      ],
+      [
+       "Following months",
+       "MRI assessment, review of vision, hearing and endocrine function when indicated"
+      ],
+      [
+       "Long-term surveillance",
+       "Risk-adapted imaging and monitoring for recurrence and delayed radiation effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation may include vestibular therapy, speech and swallowing support, vision adaptations or physiotherapy, according to deficits. Continuing prescribed hormone replacement and attending endocrine review may be essential. Do not stop steroids or change their dose without advice."
+    },
+    {
+     "t": "p",
+     "x": "Sudden loss of sight, new double vision with severe headache, seizures, confusion, weakness, persistent vomiting or difficulty swallowing or breathing warrants urgent local assessment. The treating clinician determines when international flight is medically appropriate."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for skull base tumour care?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India offers specialist evaluation, skull base neurosurgery and modern photon radiotherapy, and selected centres provide proton therapy. It does not currently have a verified operating carbon ion facility according to the international register reviewed for this article. [2] The clinical question for a patient considering India is therefore whether a suitable treatment plan can be delivered using available approaches, or whether an overseas carbon ion opinion is genuinely needed."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary treatment"
+    },
+    {
+     "t": "p",
+     "x": "A skull base team can review the feasibility of endoscopic or open surgery, the need for pathology confirmation and the extent of residual disease. Radiation specialists can assess whether a high-dose proton or photon plan meets organ constraints."
+    },
+    {
+     "t": "h3",
+     "x": "Access and practical planning"
+    },
+    {
+     "t": "p",
+     "x": "The PTCOG register identifies operating proton facilities in Chennai and Mumbai. Their presence does not guarantee acceptance of every tumour or immediate availability. Patients should request a confirmed diagnosis-specific consultation, equipment details and appointment schedule before making reservations. In India, radiation facilities require applicable consent from the Atomic Energy Regulatory Board (AERB). [10]"
+    },
+    {
+     "t": "h3",
+     "x": "Continuity of care"
+    },
+    {
+     "t": "p",
+     "x": "An appropriate plan should consider the whole course, including visual assessment, endocrine support, rehabilitation and long-term imaging. Potential affordability depends on the actual treatment proposal and travel needs. If carbon ion therapy is specifically recommended, discuss a referral to a verified operating facility outside India rather than delaying an appropriate available treatment."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of carbon ion therapy and available alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified domestic carbon ion treatment tariff to quote. An overseas provider must supply its own written estimate after clinical review. For treatment in India, the cost depends on whether the recommendation is surgery, proton therapy, photon radiation or a combined pathway. It also depends on pathology review, investigations, complexity of planning, number of sessions, anaesthesia needs and medical conditions."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Clinical assessment",
+       "Specialist consultations, imaging, pathology and multidisciplinary review"
+      ],
+      [
+       "Radiotherapy planning and delivery",
+       "Simulation, immobilisation, dose planning, imaging and all prescribed fractions"
+      ],
+      [
+       "Additional treatment",
+       "Surgery, medicines, inpatient care, management of complications or replanning"
+      ],
+      [
+       "International arrangements",
+       "Accommodation, transport, attendant expenses, insurance and follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether unexpected admissions, repeat investigations and longer stays are excluded. A written estimate should identify the actual radiation modality; a proton quotation must not be represented as carbon ion pricing. Compare the clinical objectives and inclusions of each option rather than price alone."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a multidisciplinary service with experience in the particular skull base diagnosis, not solely access to sophisticated equipment. The team should include skull base surgeons, radiation oncologists, radiologists, pathologists, medical physicists and relevant neuro-ophthalmology and endocrine services."
+    },
+    {
+     "t": "p",
+     "x": "For a carbon ion referral outside India, verify that the facility is operating, accepts the relevant indication and has a formal clinical pathway for international patients. Ask about the treating team's experience in primary and recurrent disease, quality assurance and management of late effects. For Indian radiation services, verify relevant AERB consent and the actual available modality. [2,10]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before booking travel, collect pathology reports, original scans, operation notes, medication lists and any earlier radiotherapy records. Obtain a preliminary opinion explaining the treatment goal, likely sequence and need for urgent care. If surgery is advised, the radiation plan may depend on postoperative findings. Build flexibility into accommodation and return flights because preparation, recovery and replanning can change schedules."
+    },
+    {
+     "t": "p",
+     "x": "Before leaving, obtain a treatment summary, dose and fraction details, imaging reports and follow-up instructions. For complex cases, arrange communication between your home-country clinicians and the treating team. Travel clearance is individual; medically unstable patients should receive local care first."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning skull base tumour care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A suspected chordoma, chondrosarcoma or skull base tumour leaves families facing complex choices, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your pathology, MRI and prior surgery or radiation records for specialist review. We help you compare surgery, proton radiation, photon therapy or an overseas carbon ion consultation, alongside realistic schedules and written estimates. We never present an Indian proton centre as a carbon ion facility or promise overseas programme access, as any overseas referral, acceptance or service scope requires separate confirmation."
+    },
+    {
+     "t": "p",
+     "x": "When confirmed care proceeds in India, we arrange medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation where required, admission, discharge and rehabilitation coordination. A dedicated contact handles practical details so your family can focus fully on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help organise follow-up appointments, medical documentation and safe departure planning. Clinical decisions and fitness-to-travel clearance always rest with your doctors, and we remain connected to support ongoing continuity of care. Have questions or reports ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is carbon ion therapy available in India?"
+    },
+    {
+     "t": "p",
+     "x": "No operating facility was verified in the PTCOG register checked in December 2026. Proton therapy is available at selected Indian centres; confirm the exact modality before travel."
+    },
+    {
+     "t": "h3",
+     "x": "2. Are protons and carbon ions the same?"
+    },
+    {
+     "t": "p",
+     "x": "No. Both are charged particles, but their physical properties and biological effects differ. The treatment planning models and schedules are also different."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is carbon ion therapy better for chordoma?"
+    },
+    {
+     "t": "p",
+     "x": "Comparative research has not established superior five-year control or survival over protons. A specialist should assess your actual treatment plan and clinical needs."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is an operation always necessary first?"
+    },
+    {
+     "t": "p",
+     "x": "Not always. Maximal safe surgery is commonly advised, but definitive radiation may be considered where surgery is unsuitable."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does carbon ion treatment hurt?"
+    },
+    {
+     "t": "p",
+     "x": "The radiation itself is painless. Remaining still in a mask can feel uncomfortable; side effects may develop during or after the course."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can it restore lost vision?"
+    },
+    {
+     "t": "p",
+     "x": "Tumour control may help preserve function, but established optic nerve injury may not recover. Rapid visual decline requires urgent assessment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can children receive carbon ions?"
+    },
+    {
+     "t": "p",
+     "x": "Paediatric use requires exceptional care and diagnosis-specific expertise. Long-term effects and established proton or photon alternatives must be evaluated."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can treatment be repeated?"
+    },
+    {
+     "t": "p",
+     "x": "Only selected cases qualify. Prior radiation records and cumulative organ doses determine whether re-irradiation is feasible."
+    },
+    {
+     "t": "h3",
+     "x": "9. How long does the treatment take?"
+    },
+    {
+     "t": "p",
+     "x": "Many courses span several weeks, plus simulation and planning. The centre must confirm its schedule individually."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will I become radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. External carbon ion treatment does not leave a radioactive source in your body."
+    },
+    {
+     "t": "h3",
+     "x": "11. What if the MRI shows residual tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Stable residual tissue does not necessarily indicate failure. Serial scans and clinical findings help determine whether further intervention is necessary."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I get an opinion without travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We can coordinate review of your original reports and images. A final recommendation depends on specialist assessment and, where relevant, formal radiation planning."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, imaging and prior treatment records through dheerajbojwani.com. We can help arrange an Indian skull base specialist opinion and clarify locally available radiation options. Please do not book carbon ion treatment in India without confirmed facility availability. This guide is educational, not individual medical advice; qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Carbon Ion Therapy in India: Skull Base Tumour Options",
+  "H1": "Carbon Ion Therapy for Skull Base Tumours: India and International Treatment Options",
+  "URL slug": "carbon-ion-therapy-skull-base-tumours-india",
+  "Primary keyword": "Carbon ion therapy for skull base tumours in India",
+  "Secondary keywords": "Carbon ion radiotherapy availability in India; skull base chordoma treatment; carbon ion versus proton therapy",
+  "Search intent": "Clinical education, availability verification and treatment alternatives",
+  "Meta description": "Learn about carbon ion therapy for skull base chordoma and chondrosarcoma, clinical outcomes, risks, India availability and proton therapy alternatives.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; no domestic CIRT service or offer markup"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Radaelli et al. Global consensus on primary localized chordoma (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42424068/"
+  },
+  {
+   "n": 2,
+   "text": "PTCOG. Facilities in clinical operation; checked 21 December 2026.",
+   "url": "https://ptcog.online/facilities-in-clinical-operation-3/"
+  },
+  {
+   "n": 3,
+   "text": "Carbon ion radiotherapy: evidence-based review for skull base chordomas and chondrosarcomas (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37894388/"
+  },
+  {
+   "n": 4,
+   "text": "Chordoma Global Consensus Group. Best practices for recurrent chordoma (2017).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5452071/"
+  },
+  {
+   "n": 5,
+   "text": "Proton versus carbon ion radiotherapy: initial phase II randomised trial outcomes, conference abstract (2025).",
+   "url": "https://doi.org/10.1016/j.annonc.2025.08.1231"
+  },
+  {
+   "n": 6,
+   "text": "Lu et al. Carbon ion radiotherapy meta-analysis for skull base chordoma and chondrosarcoma (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32206977/"
+  },
+  {
+   "n": 7,
+   "text": "Long-term outcomes of skull base chordoma treated with high-dose carbon ions (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32472716/"
+  },
+  {
+   "n": 8,
+   "text": "Proton and carbon ion radiotherapy in skull base chordoma: meta-analysis (2024).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39644344/"
+  },
+  {
+   "n": 9,
+   "text": "Proton and carbon ion raster scanning in 147 skull base chordoma patients (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36149438/"
+  },
+  {
+   "n": 10,
+   "text": "AERB. Radiotherapy regulatory requirements in India.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  }
+ ]
+}

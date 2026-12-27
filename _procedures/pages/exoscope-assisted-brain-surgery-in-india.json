@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Exoscope-Assisted Brain Surgery",
+ "fact_pills": [
+  "Magnified view",
+  "Tumour or vessel",
+  "Skull opening",
+  "Usually general",
+  "Camera and screen",
+  "Often several hours",
+  "Usually several days",
+  "Weeks to months",
+  "Allow several weeks",
+  "Brain surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an exoscope camera above a brain operation"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the brain under exoscope light during tumour removal",
+   "caption": "Surgical view: the camera gives a bright, magnified view."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a deep lesion",
+   "caption": "Before surgery: the lesion lies close to fine vessels."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain after lesion removal",
+   "caption": "After surgery: the lesion has been removed."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of an exoscope over the open skull"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour tissue being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Camera placed above the opening."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Lesion treated under magnification."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bleeding checked, skull closed."
+  }
+ ]
+}

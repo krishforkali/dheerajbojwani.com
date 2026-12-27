@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "EC-IC Bypass Surgery",
+ "fact_pills": [
+  "Artery bypass",
+  "Improve brain supply",
+  "Scalp to brain artery",
+  "Selected graft",
+  "General",
+  "Several hours+",
+  "Several days+",
+  "When tests permit",
+  "Weeks to months",
+  "Several weeks",
+  "Bypass surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull with a scalp artery leading to the brain surface"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a scalp artery and a brain artery with fine stitches",
+   "caption": "Surgical view: fine stitches join the vessels on the brain surface."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a blocked artery and an area of reduced blood flow",
+   "caption": "Before surgery: a blocked artery reduces blood flow to the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a donor artery bringing blood to the brain",
+   "caption": "After surgery: the donor artery brings more blood to the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of the scalp artery and planned skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of the scalp artery being prepared through an incision"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments stitching two small arteries together"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Donor artery and opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Donor artery prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Vessels joined under magnification."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull opening closed."
+  }
+ ]
+}

@@ -6,8 +6,28 @@ For whoever runs this (person or any Claude model). Follow the steps in order. D
 Follow `GEMINI-PROMPT.md`, then run `python _procedures/make.py "<pdf>"`.
 Use Claude only when `make.py` or `check.py` reports a problem. The steps below are the manual way.
 
+## Starting a new session?
+Read `NEW-SESSION.md`. It is all you need for a normal batch.
+
+## The standard
+Every new page must look and behave like these two (owner approved 2026-12-24):
+`site/spine-surgery/cervical-laminectomy-and-fusion-in-india/` and
+`site/spine-surgery/posterior-cervical-instrumented-fusion-in-india/`.
+Long text is handled by **Read more** (`site/assets/procedure/pages.js`). Do not change that behaviour.
+The ACDF page was the first try: do not use it as the model for new pages.
+Pages may be built before their pictures exist; pictures are added later.
+
+## Labelled folder (PDF + pictures together)
+Put the PDF and ONE poster PNG (8 numbered panels, see `GEMINI-POSTER-PROMPT.md`) in one folder under `_procedures/source/`, then run
+`python _procedures/make.py "_procedures/source/<folder>"`.
+It needs `page.json` in the folder (from Gemini) or an existing `pages/<slug>.json`.
+The page goes to `site/<category>/<slug>/`; the category is the first part of the PDF's "URL slug".
+A new category must be added to `CATEGORIES` in `build.py` once (name, parent page, form options, icons).
+If the name is a disease (Glioma), keep "Surgery" in `short_name`.
+Several folders can run at the same time, at most 3.
+
 ## Rules that are never broken
-1. **Never write or edit page HTML by hand.** `site/spine-surgery/**` is output; it gets overwritten.
+1. **Never write or edit page HTML by hand.** `site/spine-surgery/**` and `site/neurosurgery/**` are output; it gets overwritten.
 2. **Never rewrite, shorten or "improve" medical text.** It is copied from the PDF by `parse.py`.
 3. **Never edit `content/*.json`** to make a check pass.
 4. **Never edit** `build.py`, `check.py`, `tools/`, `template/`, `procedure.css` during a batch. If they seem wrong, stop and report.

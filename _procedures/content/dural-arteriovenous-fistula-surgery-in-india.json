@@ -1,0 +1,818 @@
+{
+ "source": "Neuro_046_Dural_Arteriovenous_Fistula_DAVF_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 046",
+ "title": "Dural Arteriovenous Fistula (DAVF) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of dural arteriovenous fistula (DAVF) surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pulse-synchronous tinnitus, visual disturbance, seizures or neurological decline may result from a cranial dural arteriovenous fistula (DAVF), an abnormal vascular connection in the brain covering. Some fistulas are low risk; others threaten neurological function or cause bleeding."
+    },
+    {
+     "t": "p",
+     "x": "Microsurgical disconnection interrupts abnormal blood flow while preserving healthy brain drainage. Many DAVFs instead receive endovascular embolisation. Vascular anatomy, not size alone, guides treatment."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions for international patients who are medically stable and seeking an individualised treatment plan. Acute bleeding or new neurological symptoms require immediate local care."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "DAVF surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Intracranial dural arteriovenous fistula microsurgical disconnection"
+      ],
+      [
+       "Primary objective",
+       "Eliminate abnormal shunting or dangerous cortical venous reflux while preserving normal drainage"
+      ],
+      [
+       "Common surgical sites",
+       "Anterior cranial fossa, tentorium and selected other locations"
+      ],
+      [
+       "Approach",
+       "Tailored craniotomy; sometimes combined with embolisation"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia for open surgery"
+      ],
+      [
+       "Operating time",
+       "Usually several hours; varies with location and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Several days or longer if neurological injury or complications occur"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; longer after haemorrhage or stroke"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks, adjusted to imaging, rehabilitation and travel clearance"
+      ],
+      [
+       "Treating specialists",
+       "Cerebrovascular neurosurgeon and neurointerventional specialist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are indicative planning considerations, not promised timelines. This guide concerns cranial fistulas; spinal DAVFs have a different clinical pathway."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the dura and abnormal venous drainage",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The dura mater lines the skull. Its venous sinuses collect blood from the brain. A DAVF sends arterial blood directly into a dural vein or sinus, bypassing the normal capillary network."
+    },
+    {
+     "t": "p",
+     "x": "Many DAVFs are acquired. Previous venous sinus thrombosis, trauma or surgery may be associated with their development, although a cause is not always identified. Unlike a brain arteriovenous malformation (AVM), a typical DAVF has no tangled vascular nidus within brain tissue. [1,2]"
+    },
+    {
+     "t": "h3",
+     "x": "Why venous drainage matters"
+    },
+    {
+     "t": "p",
+     "x": "Arterial flow redirected into brain-surface veins increases venous pressure. This cortical venous reflux may cause swelling, haemorrhage or neurological decline. Venous dilatation can indicate additional risk."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Borden classification",
+      "Implication for management"
+     ],
+     "rows": [
+      [
+       "Type I",
+       "Sinus drainage without cortical venous reflux; often suitable for surveillance if symptoms are tolerable"
+      ],
+      [
+       "Type II",
+       "Sinus drainage with cortical venous reflux; active treatment commonly considered"
+      ],
+      [
+       "Type III",
+       "Direct cortical venous drainage; generally requires prompt specialist treatment assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Cognard system further distinguishes venous flow direction, venous dilatation and drainage towards spinal veins. The angiographic pattern can change over time, so a previous low-risk classification does not make new symptoms irrelevant. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with DAVF surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential surgical objective"
+     ],
+     "rows": [
+      [
+       "Anterior cranial fossa (ethmoidal) DAVF",
+       "Interrupt direct cortical venous drainage when anatomy favours surgery"
+      ],
+      [
+       "Tentorial DAVF",
+       "Close a high-risk connection near the dural fold separating brain regions"
+      ],
+      [
+       "Convexity or parasagittal DAVF",
+       "Disconnect a suitable abnormal draining vein without impairing normal venous return"
+      ],
+      [
+       "Selected transverse-sigmoid sinus DAVF",
+       "Address a persistent shunt where other options are unsuitable"
+      ],
+      [
+       "Residual fistula after embolisation",
+       "Eliminate remaining dangerous venous drainage"
+      ],
+      [
+       "Haemorrhagic DAVF",
+       "Secure the bleeding source; manage associated haematoma when indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cavernous sinus DAVFs can cause red or bulging eyes, double vision and visual decline; embolisation is often preferred. [2,4]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for DAVF surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Surgery may suit accessible fistulas with hazardous cortical drainage, particularly when embolisation is unsuitable or leaves residual reflux, or haematoma surgery is required."
+    },
+    {
+     "t": "p",
+     "x": "Selection considers bleeding, disability, vascular anatomy, general health and procedural risks. Shared drainage with normal brain may make surgery unsuitable; frailty may favour alternatives."
+    },
+    {
+     "t": "p",
+     "x": "A low-grade DAVF with tolerable symptoms may not warrant an invasive procedure. A prospective registry of Borden type I lesions supports surveillance in appropriately selected patients, although its small sample and incomplete follow-up limit certainty. [5] Conversely, the risk of repeat bleeding after haemorrhage with cortical venous drainage is elevated early, supporting timely local treatment. [6]"
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe headache, seizure, weakness, speech disturbance, loss of vision or reduced consciousness needs immediate emergency assessment. Do not arrange international travel instead of urgent treatment."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to DAVF surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Management option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Active surveillance",
+       "Selected low-risk fistulas without dangerous reflux and with acceptable symptoms"
+      ],
+      [
+       "Symptom-directed care",
+       "Management of headache, seizures or other associated problems; does not close the fistula"
+      ],
+      [
+       "Transarterial embolisation",
+       "A suitable arterial route allows closure of the shunt using catheter-delivered material"
+      ],
+      [
+       "Transvenous embolisation",
+       "A safe venous route permits treatment without compromising normal drainage"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Selected lesions unsuitable for direct intervention; closure is delayed"
+      ],
+      [
+       "Combined treatment",
+       "Complex anatomy or residual shunting requiring complementary approaches"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Embolisation is often first-line, but safe catheter access is not always possible. Radiosurgery may take months or years to close a fistula, and is generally unsuitable as the sole immediate treatment for a recently bleeding high-risk lesion. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "Medication alone cannot reliably remove the abnormal connection. Surveillance should include a specialist-defined imaging plan and clear instructions for symptom changes. Do not attempt neck compression or alter prescribed anticoagulants independently."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Records baseline strength, sensation, speech, coordination and cognition"
+      ],
+      [
+       "Non-contrast brain CT",
+       "Identifies acute bleeding, swelling and hydrocephalus in emergencies"
+      ],
+      [
+       "MRI brain",
+       "Demonstrates venous congestion, tissue injury, oedema and abnormal vascular signals"
+      ],
+      [
+       "MR or CT angiography",
+       "Provides non-invasive vascular information and helps identify suspected shunting"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Defines the fistulous point, feeding arteries, venous reflux and normal drainage"
+      ],
+      [
+       "Ophthalmic assessment",
+       "Documents vision, eye movement and pressure when orbital symptoms are present"
+      ],
+      [
+       "Blood tests and anaesthetic evaluation",
+       "Assesses coagulation, renal function, contrast-related concerns and operative fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Catheter angiography remains central to definitive classification and planning. A normal or inconclusive non-invasive scan does not necessarily exclude a DAVF when clinical suspicion remains. [1,3] DSA is invasive and has its own risks; the treating team determines when it is appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Bring original angiographic sequences, not only reports, so specialists can assess dynamic flow and normal venous drainage."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is DAVF surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and anaesthesia"
+    },
+    {
+     "t": "p",
+     "x": "Vascular specialists review angiography to select surgery, embolisation or staged treatment. Anaesthesia is tailored to neurological and general health."
+    },
+    {
+     "t": "h3",
+     "x": "Microsurgical disconnection"
+    },
+    {
+     "t": "p",
+     "x": "Under general anaesthesia, craniotomy provides access to the affected dura. Under magnification, the surgeon disconnects the abnormal connection while preserving essential venous pathways. Extensive brain tissue removal is not the objective."
+    },
+    {
+     "t": "h3",
+     "x": "Confirmation and monitoring"
+    },
+    {
+     "t": "p",
+     "x": "Vascular imaging checks abnormal flow. Catheter angiography during or after surgery confirms closure or detects residual shunting. Postoperative neurological monitoring, including intensive care when needed, reflects clinical condition. [4]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of DAVF surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical relevance"
+     ],
+     "rows": [
+      [
+       "Direct microsurgical disconnection",
+       "Interrupts a discrete fistulous draining connection in suitable anatomy"
+      ],
+      [
+       "Anterior cranial fossa surgery",
+       "Often considered for ethmoidal fistulas with direct cortical drainage"
+      ],
+      [
+       "Tentorial microsurgery",
+       "Addresses selected lesions with complex deep venous relationships"
+      ],
+      [
+       "Sinus-directed surgery",
+       "Reserved for carefully assessed lesions; functioning normal venous channels must be preserved"
+      ],
+      [
+       "Surgery-assisted endovascular access",
+       "Selected cases in which conventional catheter access is impractical"
+      ],
+      [
+       "Combined embolisation and surgery",
+       "May address complex shunting or a residual connection after initial treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Clips or coagulation may be used depending on the operative anatomy. Permanent implants are not universally necessary. If a clip is left in place, retain the implant record and MRI compatibility information. [4]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High-resolution rotational angiography helps reconstruct complex arterial and venous relationships. Neuronavigation may support anatomical orientation during craniotomy, while microscope-integrated indocyanine green fluorescence angiography can demonstrate blood flow within exposed vessels. Fluorescence is limited to structures within the field of view, so it does not replace comprehensive angiographic confirmation."
+    },
+    {
+     "t": "p",
+     "x": "Modern catheter technology, liquid embolic agents and combined surgical-endovascular facilities expand the options available for selected difficult fistulas. A 2025 management review highlights the complementary role of these techniques, microsurgery and radiosurgery. [3] Device suitability, local availability and applicable regulatory authorisation must be confirmed for the specific product and indication. No particular device guarantees cure."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, residual and recurrent DAVF surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Multiple feeders, shunting points or deep venous drainage complicate treatment. Previous embolisation may alter anatomy without eliminating reflux; repeat treatment requires updated angiography."
+    },
+    {
+     "t": "p",
+     "x": "Residual shunting may require further embolisation, surgery or both. Flow reduction is not complete closure; sometimes eliminating high-risk reflux is prioritised when full closure is unsafe."
+    },
+    {
+     "t": "p",
+     "x": "In a retrospective CONDOR analysis of patients with initial angiographic cure and follow-up angiography, 32 of 457 experienced recurrence. The authors recommended considering delayed angiography, particularly in higher-risk anatomical patterns. [7] A recurrent pulse-synchronous sound or new neurological symptom warrants reassessment even after an apparently successful intervention."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success includes closure, elimination of reflux, neurological independence, symptom relief and durability. Closure does not necessarily reverse previous brain injury."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International study",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "CONDOR multicentre microsurgery analysis, 2025 [8]",
+       "Angiographic closure was 100% for anterior cranial fossa and 85.5% for tentorial fistulas in the reported surgical subgroups. Outcomes differed by location; retrospective selection limits comparisons."
+      ],
+      [
+       "Retrospective surgical series, 2025 [9]",
+       "Among 82 treated DAVFs, 73 achieved complete closure after initial surgery; 79 after further treatment. Procedure-related permanent morbidity was reported in 3 cases. The series spans 1990–2025 and is not a randomised comparison."
+      ],
+      [
+       "CONDOR tentorial microsurgery analysis, 2026 [10]",
+       "Of 44 surgical patients, 23 had surgery after unsuccessful embolisation. Over a mean three-year follow-up, recurrence with cortical venous drainage occurred in 2 of 38 assessed patients."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These selected cohorts do not prove superiority over embolisation or predict individual recovery. Baseline neurological status and anatomy influence risk and functional outcome."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of DAVF surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, detailed angiographic planning and neurological monitoring help the team manage the risks of microsurgical disconnection. Temporary fatigue, scalp discomfort, swelling or headaches can occur after craniotomy. Symptoms related to venous congestion may improve gradually rather than immediately."
+    },
+    {
+     "t": "p",
+     "x": "Important risks include bleeding, infection, seizures, cerebrospinal fluid leakage, anaesthetic complications and injury to nearby arteries, veins or cranial nerves. Impairment of normal venous drainage can cause brain swelling, venous infarction or haemorrhage. Depending on the fistula's location, complications may affect vision, movement, speech, memory or coordination. Some neurological injuries may be permanent, and severe complications can be life-threatening."
+    },
+    {
+     "t": "p",
+     "x": "An incompletely closed or recurrent fistula may need further intervention. Follow-up vascular imaging helps assess this possibility. The treating team should explain how the proposed approach compares with endovascular treatment or observation in your particular case, including the risks of leaving the lesion untreated."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical care priorities"
+     ],
+     "rows": [
+      [
+       "Initial hospital days",
+       "Neurological checks, wound care, pain control and confirmation of vascular status"
+      ],
+      [
+       "Early weeks",
+       "Gradual activity, wound review, medication reconciliation and assessment of persistent symptoms"
+      ],
+      [
+       "Subsequent weeks to months",
+       "Individual rehabilitation for strength, balance, cognition, vision or communication as needed"
+      ],
+      [
+       "Longer-term review",
+       "Clinical assessment and vascular imaging according to residual or recurrence risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery after haemorrhage may require prolonged rehabilitation or home assistance. Tinnitus may improve quickly after closure; persistent symptoms need assessment."
+    },
+    {
+     "t": "p",
+     "x": "Discuss work, exercise, driving and flights with the team; follow local seizure-related driving restrictions. Travel clearance is individual."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for a sudden severe headache, new weakness, speech or vision changes, seizure, confusion, worsening drowsiness or repeated vomiting. Fever with wound redness, discharge or increasing pain also requires prompt clinical evaluation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for DAVF surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to complementary vascular expertise"
+    },
+    {
+     "t": "p",
+     "x": "For medically stable international patients, India offers the opportunity to seek assessment from teams working across cerebrovascular surgery and interventional neuroradiology. The relevant question is whether a particular centre can assess and treat your specific fistula location, not whether it advertises a broad range of neurological procedures. A multidisciplinary review may avoid an unnecessary craniotomy or help identify a lesion better suited to direct surgery."
+    },
+    {
+     "t": "h3",
+     "x": "Diagnostic and surgical infrastructure"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary centres can provide catheter angiography, operating microscopes, advanced vascular imaging and neurocritical care. Availability varies, and a proposed facility should confirm the required imaging and emergency support before admission. For complex lesions, enquire about access to both operative and endovascular care during the same admission, including the plan if the first treatment does not completely close the shunt."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised costs and continuity"
+    },
+    {
+     "t": "p",
+     "x": "A written estimate can help compare the overall expense of investigations, definitive treatment, intensive care and follow-up rather than the operation alone. Treatment in India may be financially practical for some families, but a lower initial quotation does not establish equivalent quality or eventual cost. Confirm current accreditation, relevant clinical experience and rehabilitation arrangements."
+    },
+    {
+     "t": "p",
+     "x": "International patient services may help families organise documentation and accommodation near the hospital, especially when recovery extends beyond discharge. A shared follow-up plan with your local clinician is essential because DAVFs may recur. Where neurological function has been affected, ask whether physiotherapy, occupational therapy and speech or vision rehabilitation can be coordinated before departure. Patients with recent unstable haemorrhage should receive local emergency care instead of attempting overseas travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of DAVF surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cost varies with anatomy, neurological injury and whether surgery is standalone or part of staged treatment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Clarification to request"
+     ],
+     "rows": [
+      [
+       "Specialist and diagnostic review",
+       "Consultation, repeat imaging and catheter angiography"
+      ],
+      [
+       "Procedure charges",
+       "Surgical team, anaesthesia, theatre and necessary materials"
+      ],
+      [
+       "Combined treatment",
+       "Additional catheter procedures, embolic devices or repeat angiography"
+      ],
+      [
+       "Hospital admission",
+       "Room category, intensive care, medicines and monitoring"
+      ],
+      [
+       "Recovery and follow-up",
+       "Rehabilitation, further imaging and outpatient reviews"
+      ],
+      [
+       "Additional expenses",
+       "Extended admission, unexpected intervention, travel and attendant accommodation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate identifying inclusions, exclusions and the assumptions behind the proposed treatment. Ask how the quotation changes if the fistula requires staged closure. We assist in obtaining personalised estimates after specialist assessment; these are not fixed-price guarantees."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for experience with cranial DAVFs specifically, including both direct microsurgical disconnection and catheter-based treatment selection. Ask how the team verifies preservation of normal venous drainage and confirms the treatment endpoint."
+    },
+    {
+     "t": "p",
+     "x": "Check angiography, vascular operating equipment, neuroanaesthesia, emergency imaging and intensive care, plus stroke rehabilitation when needed. Accreditation complements, not replaces, assessment of expertise."
+    },
+    {
+     "t": "p",
+     "x": "Discuss the team's experience with your anatomical subtype, how residual shunting would be handled and who will oversee follow-up. A second opinion can be valuable when recommendations differ between open and endovascular treatment."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your DAVF treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, gather DSA sequences in DICOM format, MRI and CT images, symptom chronology, previous embolisation or surgical reports, medication details and relevant medical history. Obtain local medical advice on whether travel is safe. For unstable or recently bleeding fistulas, urgent care must take priority."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, updated angiography may be required. Discuss closure goals, alternatives and monitoring. Discharge planning covers wound care, medication, emergency instructions and review dates."
+    },
+    {
+     "t": "p",
+     "x": "Before returning home, obtain the operative report, angiography results, discharge summary and a follow-up schedule. Arrange local neurological care and discuss where future catheter angiography can be performed if recommended. Keep travel bookings flexible until the team confirms fitness to fly."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning DAVF surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Navigating a cranial DAVF diagnosis and unfamiliar medical terms can feel daunting, yet you should not have to manage treatment abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your medical records and angiographic images with us for specialist review. Because distinguishing low-risk sinus drainage from dangerous cortical venous reflux guides treatment, we arrange opinions from vascular specialists explaining whether observation, embolisation, direct surgery or combined care is recommended. We also obtain personalised written estimates covering additional angiography, intensive care, staged procedures and rehabilitation so you can prepare confidently."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive in India, we coordinate medical visa documentation for patients and attendants (subject to relevant authorities' requirements), appointment scheduling, airport transfers, suitable accommodation, admission and language interpretation where needed. A dedicated contact bridges communication with your treating team, helping clarify any updates to your care plan."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise discharge documents, follow-up visits, rehabilitation coordination and a realistic stay around the clinicians' travel-fitness assessment, while medical decisions, informed consent and emergency care remain with qualified clinicians and the hospital. After return, we remain available to connect you with specialists for follow-up angiograms. Have a question or an angiogram ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is a DAVF the same as an AVM?"
+    },
+    {
+     "t": "p",
+     "x": "No. A typical DAVF is an abnormal connection in the dura without a nidus inside brain tissue. A brain AVM usually has an intervening abnormal vascular network. Treatment planning differs."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does every DAVF require surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. Some low-risk lesions can be observed, and many fistulas are treated by embolisation. Surgery is reserved for selected anatomical and clinical situations."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can a fistula cause pulsatile tinnitus?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Abnormal blood flow near the ear can produce a rhythmic sound matching the heartbeat. Other conditions also cause pulsatile tinnitus, so appropriate diagnostic evaluation is needed."
+    },
+    {
+     "t": "h3",
+     "x": "4. What does cortical venous reflux mean?"
+    },
+    {
+     "t": "p",
+     "x": "It means abnormal flow reaches veins draining the brain surface. This can elevate venous pressure and increase the risk of bleeding or neurological injury."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is embolisation safer than open surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Neither is universally safer. The answer depends on catheter access, location, normal vascular relationships, clinical presentation and the likelihood of durable closure."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can surgery be considered after unsuccessful embolisation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. An updated angiogram may reveal a residual connection that is accessible surgically. Further embolisation or combined treatment may also be appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will the operation restore my vision or movement?"
+    },
+    {
+     "t": "p",
+     "x": "Improvement is possible if symptoms arise from reversible venous congestion. Established infarction, haemorrhage or nerve injury may cause lasting impairment despite successful closure."
+    },
+    {
+     "t": "h3",
+     "x": "8. Is catheter angiography necessary after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "It is commonly used to establish whether the abnormal flow has stopped. The timing of immediate and later imaging depends on the lesion and treatment findings."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can a DAVF recur after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Recurrence is documented after apparent cure, making specialist-directed follow-up important, particularly for complex drainage patterns. [7]"
+    },
+    {
+     "t": "h3",
+     "x": "10. How long should I remain in India?"
+    },
+    {
+     "t": "p",
+     "x": "Allow flexibility for diagnostic assessment, intervention, recovery and follow-up. Patients with neurological disability may need a substantially longer stay. Your medical team determines travel fitness."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can I receive an estimate before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We can facilitate a provisional written estimate based on available records. Updated angiography or a change in treatment strategy may alter the final plan and expenses."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if I develop a sudden severe headache before my trip?"
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate emergency assessment locally. Do not wait for an overseas appointment, particularly if headache accompanies weakness, seizure, vomiting or reduced consciousness."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for DAVF surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your original angiography, brain scans, clinical history and previous treatment records with Dr Dheeraj Bojwani Consultants to facilitate a specialist opinion. We assist with understanding your proposed treatment options and obtaining a personalised plan before you make travel arrangements."
+    },
+    {
+     "t": "p",
+     "x": "This educational guide does not replace individual medical assessment. Final recommendations depend on the treating clinician's evaluation. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Dural Arteriovenous Fistula (DAVF) Surgery in India",
+  "H1": "Dural Arteriovenous Fistula (DAVF) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/dural-arteriovenous-fistula-surgery-in-india/",
+  "Primary keyword": "Dural arteriovenous fistula surgery in India",
+  "Secondary keywords": "DAVF microsurgical disconnection; cranial DAVF treatment; DAVF surgery cost in India; DAVF recovery",
+  "Search intent": "Clinical education, treatment comparison and specialist consultation for international patients",
+  "Meta description": "Explore DAVF surgery in India, indications, embolisation alternatives, recovery, cost factors and personalised specialist opinions.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Intracranial dural arteriovenous fistulas: classification, imaging findings, and treatment. AJNR, 2012.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8013238/"
+  },
+  {
+   "n": 2,
+   "text": "Endovascular management of intracranial dural AVFs: principles. AJNR, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8985683/"
+  },
+  {
+   "n": 3,
+   "text": "A practical approach to intracranial dural arteriovenous fistulas: pathogenesis, classification and management. J Clin Med, 2025.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12524896/"
+  },
+  {
+   "n": 4,
+   "text": "Role of surgery in management of intracranial dural arteriovenous fistulas. 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10318241/"
+  },
+  {
+   "n": 5,
+   "text": "A multicenter prospective registry of Borden type I dural arteriovenous fistula: results of a 3-year follow-up study. Neuroradiology, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34628528/"
+  },
+  {
+   "n": 6,
+   "text": "Risk of early versus later rebleeding from dural arteriovenous fistulas with cortical venous drainage. Stroke, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35420453/"
+  },
+  {
+   "n": 7,
+   "text": "Recurrence after cure in cranial dural arteriovenous fistulas: CONDOR. J Neurosurg, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34507283/"
+  },
+  {
+   "n": 8,
+   "text": "Microsurgical treatment of intracranial dural arteriovenous fistulas: multicentre CONDOR investigation. Neurosurgery, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39471093/"
+  },
+  {
+   "n": 9,
+   "text": "Microsurgical management of cranial dural arteriovenous fistulas: three decades of experience and lessons learned. Brain Spine, 2025.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12597301/"
+  },
+  {
+   "n": 10,
+   "text": "Microsurgical management of tentorial dural arteriovenous fistula: CONDOR analysis. J Neurosurg, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41996712/"
+  }
+ ]
+}

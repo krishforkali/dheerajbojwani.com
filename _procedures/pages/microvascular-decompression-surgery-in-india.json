@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Microvascular Decompression",
+ "fact_pills": [
+  "Free the nerve",
+  "Face nerve disorders",
+  "Behind the ear",
+  "General",
+  "Several hours",
+  "Often two–five days",
+  "Several weeks",
+  "Often several weeks",
+  "Skull nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of surgery behind the ear near a cranial nerve"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a Teflon cushion between an artery and a cranial nerve",
+   "caption": "Surgical view: a soft cushion keeps the artery off the nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base with an artery loop pressing a nerve",
+   "caption": "Before surgery: an artery loop presses on the nerve."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base with the artery moved and a cushion in place",
+   "caption": "After surgery: the artery is moved and the nerve is free."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut behind the ear"
+  },
+  "step-2": {
+   "alt": "Illustration of the nerve seen through a small opening"
+  },
+  "step-3": {
+   "alt": "Illustration of a cushion being placed beside the nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed opening behind the ear"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Side confirmed, cut planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerve and vessel identified."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cushion placed between them."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull opening rebuilt."
+  }
+ ]
+}

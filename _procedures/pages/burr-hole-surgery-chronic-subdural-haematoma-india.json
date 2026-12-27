@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Burr Hole Surgery",
+ "fact_pills": [
+  "Chronic subdural",
+  "Small skull openings",
+  "Local or general",
+  "Often about an hour",
+  "Often several days",
+  "About 24 hours",
+  "Days to weeks+",
+  "After clearance",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of old blood draining through small skull openings"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a burr hole being washed with a soft tube",
+   "caption": "Surgical view: old blood is washed out through a small opening."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain pressed by a chronic fluid clot",
+   "caption": "Before surgery: old fluid blood presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with small closed holes and more space",
+   "caption": "After surgery: the fluid is drained and the brain can expand."
+  },
+  "step-1": {
+   "alt": "Illustration of two planned small cuts on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of old blood being washed out"
+  },
+  "step-4": {
+   "alt": "Illustration of closed wounds with a soft drain"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Side and drainage sites confirmed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull openings made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Old blood washed out."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Drain placed and wounds closed."
+  }
+ ]
+}

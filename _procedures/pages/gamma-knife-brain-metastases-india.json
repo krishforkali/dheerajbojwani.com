@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Gamma Knife for Brain Metastases",
+ "fact_pills": [
+  "Gamma Knife SRS",
+  "Control each deposit",
+  "Focused gamma beams",
+  "No skull cut",
+  "Local for the frame",
+  "Often one session",
+  "Several hours",
+  "Often outpatient",
+  "Often days",
+  "Several days or longer",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of gamma beams reaching several brain metastases"
+  },
+  "surgical": {
+   "alt": "Illustrated cross-section of the brain with beams reaching two deposits",
+   "caption": "Treatment view: each deposit gets its own focused dose."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with several metastases",
+   "caption": "Before treatment: cancer deposits lie in different brain areas."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with smaller deposits",
+   "caption": "After treatment: treated deposits can shrink over time."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a head frame in a scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of dose plans on three brain targets"
+  },
+  "step-3": {
+   "alt": "Illustration of a patient under the gamma beams"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head held still with a frame."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Each target planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Gamma radiation delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Frame removed, patient checked."
+  }
+ ]
+}

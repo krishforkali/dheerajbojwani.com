@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Intracranial Angioplasty and Stenting",
+ "fact_pills": [
+  "Narrow brain artery",
+  "Fewer stroke events",
+  "Through an artery",
+  "Balloon or stent",
+  "Sedation or general",
+  "One to several hours",
+  "Usually several days",
+  "Days to weeks",
+  "Individualised",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a stent in a brain artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a balloon and stent opening a narrowed brain artery",
+   "caption": "Treatment view: a balloon and stent widen the narrowed brain artery."
+  },
+  "before": {
+   "alt": "Illustrated close view of plaque narrowing a brain artery",
+   "caption": "Before treatment: plaque narrows a brain artery and slows the flow."
+  },
+  "after": {
+   "alt": "Illustrated close view of a stent inside the widened brain artery",
+   "caption": "After treatment: the stent supports the widened brain artery."
+  },
+  "step-1": {
+   "alt": "Illustration of the artery route from the body to the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of a balloon inside the narrowed artery"
+  },
+  "step-3": {
+   "alt": "Illustration of a stent opening inside the narrowed artery"
+  },
+  "step-4": {
+   "alt": "Illustration of the opened stent in the brain artery"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Artery route reviewed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Balloon reaches the narrow part."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Stent opened in the artery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Blood flow checked on images."
+  }
+ ]
+}

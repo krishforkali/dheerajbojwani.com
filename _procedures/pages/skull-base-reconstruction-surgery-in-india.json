@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Skull Base Reconstruction Surgery",
+ "fact_pills": [
+  "Restore protection",
+  "Front, centre or side",
+  "Nose, open or both",
+  "Usually general",
+  "Several hours",
+  "Several days+",
+  "Gradual mobilisation",
+  "Weeks or months",
+  "Several weeks+",
+  "Reconstruction team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope reaching the skull base through the nose"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of a graft layer and a living tissue flap closing the skull base",
+   "caption": "Surgical view: a graft layer and a living tissue flap close the defect."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a defect in the skull base above the nose",
+   "caption": "Before surgery: a defect between the brain space and the nose."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a graft and flap covering the skull base",
+   "caption": "After surgery: a graft and flap separate the brain space from the nose."
+  },
+  "step-1": {
+   "alt": "Illustration of the nasal tissue planned for the repair"
+  },
+  "step-2": {
+   "alt": "Illustration of the opening in the skull base being examined"
+  },
+  "step-3": {
+   "alt": "Illustration of a graft layer placed over the opening"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap covering the skull base"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access and tissue flap planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Defect assessed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Inner graft layer placed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Living tissue flap covers the repair."
+  }
+ ]
+}

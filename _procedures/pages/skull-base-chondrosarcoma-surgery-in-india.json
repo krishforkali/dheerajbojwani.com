@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Skull Base Chondrosarcoma Surgery",
+ "fact_pills": [
+  "Cartilage bone tumour",
+  "Safe removal + relief",
+  "Nose or skull route",
+  "General",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Often radiotherapy",
+  "Several weeks+",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope reaching the skull base beside the carotid artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the cleared bone beside the carotid artery and cranial nerves",
+   "caption": "Surgical view: cleared bone beside the carotid artery and nerves."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base from above with a tumour beside the carotid artery and cranial nerves",
+   "caption": "Before surgery: the tumour lies beside the artery and nerves."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base from above after removal with the artery and nerves in place",
+   "caption": "After surgery: tumour area cleared, artery and nerves in place."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned route to one side of the skull base"
+  },
+  "step-2": {
+   "alt": "Illustration of a pale tumour exposed at the skull base"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments separating a tumour from the artery and nerves"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue graft sealing the opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Route chosen for the tumour's position."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour exposed at the skull base."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from nerves and artery."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull base repaired with tissue."
+  }
+ ]
+}

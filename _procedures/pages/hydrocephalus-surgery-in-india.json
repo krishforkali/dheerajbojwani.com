@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Hydrocephalus Surgery",
+ "fact_pills": [
+  "Better fluid drainage",
+  "VP shunt or ETV",
+  "All age groups",
+  "Usually general",
+  "Shunt often 1–2 hours",
+  "Often several days",
+  "Days to weeks",
+  "Allow several weeks",
+  "Brain surgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a catheter in the enlarged fluid spaces of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated front view of the brain with a ventricular catheter and a control valve",
+   "caption": "Surgical view: a catheter and valve drain the extra fluid."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with enlarged fluid spaces",
+   "caption": "Before surgery: extra fluid enlarges the ventricles."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with normal-sized fluid spaces",
+   "caption": "After surgery: the ventricles are smaller and the pressure is relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a small round skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of a catheter being placed in the fluid space"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed wound beside the valve"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Catheter placed in the ventricle."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Valve in place, wound closed."
+  }
+ ]
+}

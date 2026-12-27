@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Stereotactic Pallidotomy",
+ "fact_pills": [
+  "Globus pallidus (GPi)",
+  "Selected Parkinson’s",
+  "Small skull opening",
+  "Often local",
+  "Often several hours",
+  "Often a few days",
+  "May begin early",
+  "Days to weeks+",
+  "Time for checks",
+  "Brain + movement team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head frame guiding a probe to a deep brain target"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a radiofrequency probe making a small lesion in the globus pallidus",
+   "caption": "Surgical view: the probe tip makes a small lesion in the target."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with irregular signals from the globus pallidus",
+   "caption": "Before surgery: irregular signals disturb the movement circuit."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a small lesion in the globus pallidus",
+   "caption": "After surgery: a small lesion helps to calm the movement circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame beside a brain image"
+  },
+  "step-2": {
+   "alt": "Illustration of a small round opening in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of a probe guided into the brain through a frame"
+  },
+  "step-4": {
+   "alt": "Illustration of the covered skull opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned with a frame."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Probe guided to the target."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Opening closed before observation."
+  }
+ ]
+}

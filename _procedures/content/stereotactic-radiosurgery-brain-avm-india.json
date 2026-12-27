@@ -1,0 +1,805 @@
+{
+ "source": "Neuro_185_Stereotactic_Radiosurgery_for_Brain_AVMs_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 185",
+ "title": "Stereotactic Radiosurgery for Brain AVMs in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic radiosurgery for brain AVMs",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain arteriovenous malformation (AVM) connects arteries and veins without normal intervening capillaries. It can cause seizures, neurological symptoms or haemorrhage, or be discovered incidentally. Management balances natural history against intervention risks."
+    },
+    {
+     "t": "p",
+     "x": "Stereotactic radiosurgery (SRS) delivers precisely targeted radiation to the abnormal vascular network. Despite its name, it does not involve an incision or removal of the lesion. The intended effect is gradual closure of the abnormal vessels, known as obliteration, to reduce future haemorrhage risk. This process typically takes years rather than days. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment for international patients considering radiosurgery, microsurgery, embolisation or observation. An AVM that has just ruptured requires immediate local emergency care, not an overseas treatment booking."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "AVM radiosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Procedure",
+       "Focused external radiation to an intracranial AVM"
+      ],
+      [
+       "Principal objective",
+       "Complete obliteration of the abnormal vascular nidus"
+      ],
+      [
+       "Typical candidates",
+       "Selected compact AVMs, particularly when open removal carries substantial risk"
+      ],
+      [
+       "Anaesthesia",
+       "Usually local anaesthesia for frame placement if used; sedation or general anaesthesia in selected cases"
+      ],
+      [
+       "Treatment duration",
+       "Often one treatment day; imaging, planning and delivery can take several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient or short observation for stable patients; associated illness may require admission"
+      ],
+      [
+       "Early recovery",
+       "Often several days, depending on symptoms and prior interventions"
+      ],
+      [
+       "Obliteration timeframe",
+       "Frequently two to three years; sometimes longer"
+      ],
+      [
+       "International stay",
+       "Several days or longer for workup, planning and clinical clearance; no fixed timetable"
+      ],
+      [
+       "Treating specialists",
+       "Vascular neurosurgeon, radiation oncologist, neurointerventional specialist and medical physicist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates concern elective radiosurgery, not treatment of acute haemorrhage or a combined surgical admission."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain AVM anatomy and bleeding risk",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Feeding arteries supply the abnormal vascular network (nidus); draining veins return blood to circulation. Direct arterial-to-venous flow creates abnormal stresses. Rupture can cause bleeding within or around the brain or into its ventricles."
+    },
+    {
+     "t": "p",
+     "x": "A brain AVM differs from a saccular aneurysm, cavernous malformation or dural arteriovenous fistula. An aneurysm may coexist with an AVM and require a separate treatment decision. Prior rupture, deep location and certain drainage patterns influence future risk; an individual risk estimate is more useful than assuming the same annual bleeding rate for every lesion. [1,3]"
+    },
+    {
+     "t": "p",
+     "x": "The Spetzler-Martin scale assesses nidus size, involvement of functionally important brain tissue and deep venous drainage to estimate open surgical complexity. Radiosurgery-specific assessments also consider target volume, location and patient factors. A low surgical grade does not necessarily mean that radiation is preferable. Conversely, a high grade does not establish that radiosurgery is safe or worthwhile."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "AVM situations where radiosurgery may be considered",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential objective"
+     ],
+     "rows": [
+      [
+       "Compact AVM near speech or motor regions",
+       "Avoid direct surgical disruption where feasible"
+      ],
+      [
+       "Selected deep AVM",
+       "Provide treatment when surgical access is particularly challenging"
+      ],
+      [
+       "Stable previously ruptured AVM",
+       "Reduce future haemorrhage risk after acute recovery and specialist assessment"
+      ],
+      [
+       "Residual nidus after microsurgery",
+       "Treat clearly defined abnormal vessels that remain"
+      ],
+      [
+       "Residual AVM after embolisation",
+       "Address a suitable remaining target, with careful image review"
+      ],
+      [
+       "Selected larger or complex lesions",
+       "Consider staged treatment only after assessing alternatives and realistic closure probability"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Radiosurgery does not evacuate a haematoma, immediately relieve raised intracranial pressure or repair established brain injury. The aim is prevention of future events through vascular closure, not reversal of every existing symptom."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for AVM radiosurgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates need a confirmed AVM, defined target and favourable expected benefit-risk balance. Compact lesions generally respond more favourably than diffuse ones. Age, neurological status, bleeding history, associated aneurysms, seizures and follow-up access influence selection."
+    },
+    {
+     "t": "p",
+     "x": "A patient with an accessible, low-grade lesion may be better served by microsurgery if the likelihood of complete removal is high and operative risk is acceptable. For an unruptured AVM discovered during unrelated imaging, observation may be the most appropriate option. Treatment should not be recommended solely because a patient is young or has been told that all abnormal vessels must be eliminated."
+    },
+    {
+     "t": "p",
+     "x": "Severe sudden headache, new weakness, speech difficulty, seizure with impaired recovery or declining consciousness may indicate haemorrhage. Obtain emergency medical assistance locally. Patients with active bleeding, unstable neurological function or uncontrolled medical illness must be stabilised before elective international travel is considered."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical management and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Conservative management",
+       "Monitor selected lesions and treat symptoms without attempting immediate obliteration"
+      ],
+      [
+       "Antiseizure medication",
+       "Manage diagnosed epilepsy; does not close the AVM"
+      ],
+      [
+       "Microsurgical resection",
+       "Can provide immediate removal of a suitable lesion, confirmed with vascular imaging"
+      ],
+      [
+       "Endovascular embolisation",
+       "Selected definitive treatment or targeted treatment of risky components; sometimes used before surgery or SRS"
+      ],
+      [
+       "Stereotactic radiosurgery",
+       "Delayed closure of a defined target without open brain surgery"
+      ],
+      [
+       "Multimodal care",
+       "Individualised combination of procedures when a single approach is insufficient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The ARUBA randomised trial is an important reference for adults with unruptured AVMs. Its final follow-up in 2020 showed fewer strokes or deaths with medical management than with a mixed group of interventional strategies over approximately four years. [4] This does not prove that every specific intervention is inappropriate over a lifetime; it does mean elective intervention must have a convincing individual rationale. The results do not directly apply to previously ruptured AVMs."
+    },
+    {
+     "t": "p",
+     "x": "Embolisation before radiosurgery is not routinely beneficial for every patient. It can alter the appearance and configuration of the remaining nidus, making target definition more difficult. The 2022 Society of NeuroInterventional Surgery guidance describes the adjunctive role as not well established. [5] Each treatment stage should have a clearly articulated purpose."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological examination",
+       "Documents baseline function, seizures and existing deficits"
+      ],
+      [
+       "Brain MRI and MR angiography",
+       "Defines surrounding anatomy, evidence of previous bleeding and target relationships"
+      ],
+      [
+       "CT and CT angiography",
+       "Useful for acute blood, bony anatomy and vascular mapping when indicated"
+      ],
+      [
+       "Digital subtraction angiography (DSA)",
+       "Shows dynamic filling of the nidus, feeding arteries, venous drainage and associated aneurysms"
+      ],
+      [
+       "Functional MRI or tract imaging",
+       "May assist planning near important functional regions in selected cases"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Evaluates suitability for sedation, contrast imaging and associated procedures"
+      ],
+      [
+       "Previous angiograms and treatment records",
+       "Identify residual disease and changes following embolisation, surgery or radiation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Provide original images, not only reports. MRI may miss small residual shunts; catheter angiography provides dynamic vascular information but carries procedural risks. Discuss kidney disease, contrast reactions, pregnancy and medication history."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic radiosurgery performed for an AVM?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Consultation and target definition"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews the vascular anatomy and determines whether the entire intended nidus can be treated while protecting nearby normal tissue. When previous embolisation has changed its boundaries, updated imaging may be essential."
+    },
+    {
+     "t": "h3",
+     "x": "Immobilisation and simulation"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the platform and protocol, a stereotactic head frame or fitted mask holds the head in a reproducible position. Local anaesthesia is used for frame placement. Children or patients unable to remain still may require anaesthetic support."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment planning and verification"
+    },
+    {
+     "t": "p",
+     "x": "Clinicians combine appropriate angiographic and cross-sectional imaging, define the target and identify structures to protect. Medical physicists verify the treatment plan and equipment accuracy. Particular attention is paid to normal brain exposure, given the delayed effects of radiation."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation delivery and discharge"
+    },
+    {
+     "t": "p",
+     "x": "The patient lies on the treatment couch while the machine delivers radiation without touching the brain. Staff monitor the patient throughout. After treatment, the team assesses symptoms and provides medication and follow-up instructions. Any associated catheter angiogram or embolisation has separate recovery requirements."
+    },
+    {
+     "t": "p",
+     "x": "There is no radioactive implant left behind. The therapeutic vascular response develops gradually and cannot be judged by how the patient feels immediately after treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of AVM radiosurgery and treatment platforms",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Gamma Knife",
+       "Dedicated intracranial cobalt-source system; frame or compatible mask depending on platform"
+      ],
+      [
+       "LINAC-based SRS",
+       "Focused accelerator-generated photon beams with stereotactic localisation and image guidance"
+      ],
+      [
+       "CyberKnife",
+       "Robotic linear accelerator using image-guided beam delivery; typically frameless"
+      ],
+      [
+       "Single-session SRS",
+       "Common approach for a compact target with acceptable normal tissue exposure"
+      ],
+      [
+       "Volume-staged SRS",
+       "Treats selected portions of a larger nidus at separate sessions; prolonged period before possible closure"
+      ],
+      [
+       "Fractionated stereotactic treatment",
+       "Divides treatment across sessions in selected circumstances; not interchangeable with standard single-session AVM SRS"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Select a platform according to target coverage, image registration, team experience and surveillance access, rather than brand alone."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern planning combines MRI and three-dimensional vascular imaging to delineate the nidus. Validated image registration and motion monitoring support accurate targeting but cannot replace vascular specialist interpretation."
+    },
+    {
+     "t": "p",
+     "x": "The October 2026 systematic review of frameless AVM radiosurgery included 730 patients from 11 publications. Pooled complete closure was 64%, but the datasets included different fractionation approaches and limited direct comparison with frame-based treatment. [6] The evidence does not establish that mask-based treatment is equivalent in every anatomical setting."
+    },
+    {
+     "t": "p",
+     "x": "Automated segmentation and patient-specific modelling remain areas of research, not proven replacements for clinical review. In India, the Atomic Energy Regulatory Board (AERB) requires applicable regulatory consent for radiotherapy facilities. [7] Availability of a particular platform or workflow must be confirmed with the proposed centre."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex AVMs, residual lesions and repeat radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Large or diffuse AVMs may expose substantial normal brain to radiation. Volume staging can sometimes permit treatment but prolongs the period of vascular patency without guaranteeing closure. High-grade lesions may have an unfavourable benefit-risk balance despite advanced equipment."
+    },
+    {
+     "t": "p",
+     "x": "If a previously treated AVM remains patent, clinicians should compare current angiography with the original radiation plan. Partial regression at an early scan is not automatically a reason to irradiate again. The 2024 International Stereotactic Radiosurgery Society guidance supports consideration of repeat single-session treatment after an appropriate three-to-five-year interval for incomplete obliteration. [8] Residual volume, prior dose, interval bleeding and radiation-related injury determine whether repeat treatment, surgery, embolisation or observation is appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Children have a longer period during which recurrence and late radiation effects may become relevant. Their follow-up plans should involve paediatric specialists and address development, learning and long-term vascular surveillance."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Success means confirmed obliteration with preservation of neurological function. An angiographic endpoint is different from seizure control, symptom improvement or independence."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Reported findings"
+     ],
+     "rows": [
+      [
+       "ISRS review (2020), 1,102 grade I-II AVMs [2]",
+       "80% obliteration at a median of 37 months; 6% experienced haemorrhage across median follow-up of 68 months"
+      ],
+      [
+       "High-grade AVM review (2025), 562 lesions [9]",
+       "34.2% closure over median follow-up of 50 months; pooled subsequent haemorrhage 12.2%"
+      ],
+      [
+       "Prospective SRS registry (August 2026), 94 patients [10]",
+       "Three-year occlusion estimated at 54-65%; 5 of 94 experienced rupture over mean follow-up of 51 months"
+      ],
+      [
+       "Frameless SRS review (October 2026), 730 patients [6]",
+       "64% pooled closure; 3% pooled post-treatment haemorrhage; mixed schedules and follow-up"
+      ],
+      [
+       "Repeat SRS review (2024) [8]",
+       "59% pooled closure at final follow-up; study median follow-up ranged from 21 to 50 months"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The low-grade ISRS evidence was predominantly observational and the high-grade results came from more complex lesions. These figures cannot be compared as if patients had been randomly assigned to each approach. Pooled haemorrhage proportions are not annual rates. In the 2026 prospective registry, serious adverse events were recorded in 17% of participants, including rupture and symptomatic radiation-related changes. [10]"
+    },
+    {
+     "t": "p",
+     "x": "Discuss individual closure probability, disabling effects, latency and untreated risk. Published averages cannot guarantee personal outcomes."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of AVM radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Careful selection, accurate vascular imaging, treatment planning and monitoring help manage the risks of radiosurgery. Temporary fatigue, headache or local discomfort following immobilisation can occur. Some patients develop delayed swelling around the irradiated area, which may cause headache, seizures or neurological symptoms and require treatment."
+    },
+    {
+     "t": "p",
+     "x": "The AVM can still bleed before it is completely closed. Bleeding may result in permanent disability or death. Radiation-related effects can include oedema, tissue injury or necrosis, persistent neurological deficits and, occasionally, delayed cyst formation. Rare late complications may become apparent years after treatment. Catheter angiography and anaesthesia introduce separate risks when required."
+    },
+    {
+     "t": "p",
+     "x": "The team should explain how location, target volume and previous radiation affect the individual risk profile. An unexpected severe headache, sudden deficit or altered consciousness requires emergency local assessment even if radiosurgery has already been completed. Regular follow-up remains essential when the patient feels well."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day and following days",
+       "Observation, comfort measures and recovery from any sedation or angiography"
+      ],
+      [
+       "First weeks",
+       "Gradual return to ordinary activities according to neurological status and medical advice"
+      ],
+      [
+       "Following months",
+       "Monitor for delayed symptoms; attend scheduled clinical and MRI reviews"
+      ],
+      [
+       "Approximately two to three years or longer",
+       "Assess vascular response; angiography may be required to confirm complete closure"
+      ],
+      [
+       "Long-term",
+       "Individualised surveillance for residual disease, recurrence or late radiation effects"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not discontinue prescribed antiseizure medication merely because radiosurgery has been delivered. Driving restrictions depend on seizure history and local law. Patients recovering from a previous haemorrhage may need physiotherapy, occupational therapy, speech therapy or neuropsychological support independently of radiosurgery."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency help for sudden intense headache, repeated vomiting, new visual or speech disturbance, weakness, prolonged or repeated seizures, or loss of consciousness. New symptoms developing gradually also warrant timely specialist contact. Discuss flight safety with the treating team, especially after recent haemorrhage or a vascular procedure."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for stereotactic radiosurgery for brain AVMs?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Medically stable international patients can seek an integrated vascular opinion in India before deciding whether radiosurgery is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary selection"
+    },
+    {
+     "t": "p",
+     "x": "A vascular neurosurgeon, neurointerventional specialist and radiation oncologist should assess the same imaging. A centre that offers both open and non-open approaches may be better placed to discuss relative benefits, including choosing observation when an unruptured lesion is unlikely to benefit from intervention. Complex cases may warrant an additional independent opinion."
+    },
+    {
+     "t": "h3",
+     "x": "Planning infrastructure and safety"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian radiotherapy centres provide stereotactic treatment facilities. [7] Verify the proposed machine, experience with vascular lesions rather than only tumours, availability of angiography, physics support and emergency neurological care. The presence of a modern accelerator alone is not evidence of AVM expertise."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical planning"
+    },
+    {
+     "t": "p",
+     "x": "Individual quotations may help patients compare the actual costs of imaging, radiation and combined interventions. A lower initial quotation may omit essential investigations and later angiographic confirmation. Plan for the entire course of care, not simply one treatment day."
+    },
+    {
+     "t": "h3",
+     "x": "Continuity across borders"
+    },
+    {
+     "t": "p",
+     "x": "Because vascular closure may take years, patients need an agreed surveillance programme that can be implemented in their home country. We help arrange discussion of this requirement before travel. India should be considered only when the patient is clinically stable and the proposed approach offers a justified benefit."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brain AVM radiosurgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the number and complexity of targets, imaging requirements, treatment platform, immobilisation, anaesthesia, planning resources and whether additional procedures are needed. A staged or repeat course has different financial implications from a single treatment session."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Specialist evaluation",
+       "Whether multidisciplinary review and consultations are included"
+      ],
+      [
+       "Imaging and angiography",
+       "MRI, CT, DSA, contrast, hospital observation and reporting charges"
+      ],
+      [
+       "Radiosurgery",
+       "Simulation, planning, physics checks and treatment delivery"
+      ],
+      [
+       "Associated interventions",
+       "Embolisation, microsurgery or hospital admission if separately indicated"
+      ],
+      [
+       "Follow-up and additional care",
+       "Repeat scans, angiography, medication, complications and rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate identifying exclusions and potential changes after examination. Travel, attendant accommodation, visa expenses and follow-up in the home country should be budgeted separately. A personalised quotation is more meaningful than a fixed package for every AVM."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask whether the centre has specific experience treating intracranial vascular malformations and a multidisciplinary case review process. Request an explanation of why the proposed intervention is favoured, how its success is assessed and how adverse events are managed."
+    },
+    {
+     "t": "p",
+     "x": "Verify applicable AERB licensing, equipment quality assurance, imaging and angiography facilities, qualified staff and access to emergency neurosurgery. Check current accreditation independently if relevant. For a large or previously treated lesion, seek a plan that clearly addresses the limitations of radiosurgery. A centre should be willing to advise against intervention when appropriate."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your AVM treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before departure, provide original MRI and angiography files, prior procedures and radiation records, discharge summaries, medication lists and a description of current symptoms. Obtain local clearance for travel after recent bleeding. Arrange medical documentation and clarify whether further angiography is expected."
+    },
+    {
+     "t": "p",
+     "x": "In India, allow time for clinical assessment, review of alternatives, investigations, informed consent and treatment planning. If treatment proceeds, obtain discharge instructions and a written surveillance schedule before leaving. The treating team determines fitness to fly."
+    },
+    {
+     "t": "p",
+     "x": "At home, arrange a named clinician to coordinate scans, seizure management and urgent assessment if required. Retain original and follow-up imaging so different teams can compare results reliably over several years."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning AVM radiosurgery with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Living with a brain arteriovenous malformation brings understandable anxiety, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your vascular imaging so relevant specialists can evaluate whether observation, open surgery, embolisation or radiosurgery is safest. We help compare suitable centres, transfer records for second opinions and secure clear written estimates covering imaging, planning, hospital care, staged treatment and surveillance costs, without making promises of cure."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, accommodation, appointments, interpretation, admission, discharge and rehabilitation referrals. A dedicated contact coordinates daily logistics so your family can focus calmly on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we support communication with your treating team, review appointments, medical summaries and safe return planning. Clinical decisions and travel advice always rest with your doctors, and we remain connected for follow-up imaging reviews. Have scans ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is radiosurgery an operation?"
+    },
+    {
+     "t": "p",
+     "x": "It delivers external radiation without an incision. Frame placement or catheter angiography may involve separate invasive steps."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it close an AVM immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. The response develops over years; bleeding remains possible before closure."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can every unruptured AVM be treated?"
+    },
+    {
+     "t": "p",
+     "x": "Not every AVM should be treated. Observation may offer a better balance of risks for selected patients."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does a smaller AVM have a better outlook?"
+    },
+    {
+     "t": "p",
+     "x": "Compact smaller targets generally respond more favourably, but location, architecture and dose constraints matter."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is Gamma Knife better than LINAC?"
+    },
+    {
+     "t": "p",
+     "x": "No universal advantage is established. The team's AVM experience and the individual plan matter."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is angiography always necessary?"
+    },
+    {
+     "t": "p",
+     "x": "It is important for defining vascular anatomy and often confirming closure. The team individualises the timing and necessity."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can seizures disappear after SRS?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients improve, but seizures can persist or develop. Medication changes require specialist advice."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can a ruptured AVM receive SRS?"
+    },
+    {
+     "t": "p",
+     "x": "Selected stable patients may receive it after acute management; SRS is not emergency clot removal."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will radiation make me radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. External beam radiosurgery leaves no radioactive source in your body."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if closure is incomplete?"
+    },
+    {
+     "t": "p",
+     "x": "A residual nidus may require longer observation or a new treatment decision. Repeat SRS is only one option."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can children undergo radiosurgery?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children may qualify after paediatric multidisciplinary review and long-term risk assessment."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I arrange follow-up from my country?"
+    },
+    {
+     "t": "p",
+     "x": "Often yes, with an agreed local specialist and access to the necessary imaging. Confirm arrangements before travel."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for AVM radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain MRI, angiography and treatment history through dheerajbojwani.com. We can facilitate an individual specialist opinion on SRS, alternatives, estimated costs and surveillance. This guide provides education, not individual medical advice. Seek local emergency care for suspected bleeding. Qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brain AVM Radiosurgery in India: SRS, Outcomes and Costs",
+  "H1": "Stereotactic Radiosurgery for Brain AVMs in India for International Patients",
+  "URL slug": "stereotactic-radiosurgery-brain-avm-india",
+  "Primary keyword": "Stereotactic radiosurgery for brain AVMs in India",
+  "Secondary keywords": "Brain AVM radiosurgery cost in India; Gamma Knife for AVM; cerebral AVM treatment India",
+  "Search intent": "Procedure education, treatment comparison and international patient planning",
+  "Meta description": "Explore stereotactic radiosurgery for brain AVMs in India, patient selection, closure rates, risks, cost factors and long-term follow-up.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "AHA/ASA. Management of brain arteriovenous malformations: scientific statement (2017).",
+   "url": "https://professional.heart.org/en/science-news/management-of-brain-arteriovenous-malformations//top-things-to-know"
+  },
+  {
+   "n": 2,
+   "text": "ISRS. SRS for Spetzler-Martin grade I and II AVMs: practice guideline (2020).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426190/"
+  },
+  {
+   "n": 3,
+   "text": "Kim et al. Untreated brain AVM: patient-level meta-analysis of haemorrhage predictors (2014).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25015366/"
+  },
+  {
+   "n": 4,
+   "text": "ARUBA investigators. Final randomised trial follow-up (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32562682/"
+  },
+  {
+   "n": 5,
+   "text": "SNIS. Endovascular treatment in multimodality management of brain AVMs (2022).",
+   "url": "https://jnis.bmj.com/content/14/11/1118"
+  },
+  {
+   "n": 6,
+   "text": "Safari Dehnavi et al. Frameless SRS for brain AVMs: systematic review and meta-analysis (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42562109/"
+  },
+  {
+   "n": 7,
+   "text": "AERB. Radiotherapy techniques and licensed facilities: patient information.",
+   "url": "https://aerb.gov.in/english/i-am-a-patient"
+  },
+  {
+   "n": 8,
+   "text": "ISRS. Repeat single-session SRS for cerebral AVMs: systematic review and guideline (2024).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38912814/"
+  },
+  {
+   "n": 9,
+   "text": "Outcomes following SRS for high-grade brain AVMs: systematic review (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39919274/"
+  },
+  {
+   "n": 10,
+   "text": "SRS for brain AVMs: prospective registry of a pragmatic trial (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42140314/"
+  }
+ ]
+}

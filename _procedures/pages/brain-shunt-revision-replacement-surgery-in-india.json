@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brain Shunt Revision Surgery",
+ "fact_pills": [
+  "Revision or exchange",
+  "Blocked shunt",
+  "Restore drainage",
+  "Usually VP",
+  "Usually general",
+  "Varies",
+  "Often several days",
+  "Days to weeks",
+  "Flexible time",
+  "Shunt surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a brain shunt with a new valve"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a new shunt valve being joined to the tubing",
+   "caption": "Surgical view: the blocked part is replaced with a new valve."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a blocked shunt and swollen ventricles",
+   "caption": "Before surgery: a blocked shunt lets the ventricles swell again."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a new shunt and normal ventricles",
+   "caption": "After surgery: the new part restores the fluid drainage."
+  },
+  "step-1": {
+   "alt": "Illustration of the old shunt scar on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of shunt parts being tested during surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of a blocked valve being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of a new valve being tied in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Problem located, surgery planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Existing shunt checked."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Blocked part removed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "New part connected."
+  }
+ ]
+}

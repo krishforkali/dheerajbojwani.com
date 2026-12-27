@@ -1,0 +1,69 @@
+{
+ "publish": false,
+ "short_name": "EDAS Surgery",
+ "fact_pills": [
+  "Indirect bypass",
+  "Encourage new supply",
+  "Moyamoya",
+  "Through a craniotomy",
+  "Usually scalp artery",
+  "General",
+  "Several hours",
+  "Several days+",
+  "Several weeks+",
+  "Over several months",
+  "Several weeks+",
+  "Adult or child expert"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head positioned for EDAS surgery with a scalp artery on the brain surface"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of an intact scalp artery laid on the brain surface",
+   "caption": "Surgical view: the living scalp artery laid on the brain surface."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with narrowed vessels at the base of the brain",
+   "caption": "Before surgery: narrowed vessels reduce blood flow to the brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the laid-on artery and new small vessels",
+   "caption": "After surgery: new small vessels can grow from the donor artery."
+  },
+  "step-1": {
+   "alt": "Illustration of the scalp artery and planned skull opening"
+  },
+  "step-2": {
+   "alt": "Illustration of hands placing the scalp artery on the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments fixing tissue around the artery"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scalp artery chosen from the scans."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Donor artery laid on the brain."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tissue fixed beside the artery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone closed, donor artery protected."
+  }
+ ]
+}

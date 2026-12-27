@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "CyberKnife Radiosurgery",
+ "fact_pills": [
+  "Robotic radiosurgery",
+  "Selected brain targets",
+  "No cut or implant",
+  "Fitted head mask",
+  "Usually none",
+  "One or more sessions",
+  "Varies with the plan",
+  "Usually outpatient",
+  "Often days",
+  "Days to two weeks",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a robotic arm giving radiation to a patient in a mask"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of the head with robotic beams meeting at a tumour",
+   "caption": "Treatment view: robotic beams reach the tumour from many sides."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour near the brainstem",
+   "caption": "Before treatment: the tumour lies near important structures."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a controlled tumour",
+   "caption": "After treatment: the aim is to control the tumour growth."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask"
+  },
+  "step-2": {
+   "alt": "Illustration of planned beams from many directions"
+  },
+  "step-3": {
+   "alt": "Illustration of the robotic arm during treatment"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient sitting up after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Fitted mask made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Beams planned on scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Robotic radiation delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Patient checked, often home."
+  }
+ ]
+}

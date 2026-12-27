@@ -1,0 +1,867 @@
+{
+ "source": "Neuro_018_Fluorescence_Guided_Brain_Tumour_Surgery_5_ALA_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 018",
+ "title": "Fluorescence-Guided Brain Tumour Surgery (5-ALA) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of 5-ALA fluorescence-guided brain tumour surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When MRI suggests a malignant glioma, neurosurgeons face the challenge of removing infiltrating tumour without damaging brain networks responsible for speech, movement, vision and cognition. Tumour tissue may resemble surrounding brain under ordinary surgical illumination."
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-guided surgery with 5-aminolevulinic acid (5-ALA) helps specialists distinguish certain tumour tissues during a craniotomy. After a prescribed oral preparation, susceptible tumour cells accumulate a fluorescent substance that becomes visible under specialised illumination. This provides additional visual information during removal, rather than a separate cancer-destroying treatment."
+    },
+    {
+     "t": "p",
+     "x": "The objective is maximum safe resection, followed by pathology-directed oncology care."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Fluorescence-guided surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "5-aminolevulinic acid fluorescence-guided tumour resection"
+      ],
+      [
+       "Principal application",
+       "Selected suspected high-grade gliomas, particularly enhancing lesions"
+      ],
+      [
+       "Approach",
+       "Craniotomy with fluorescence-capable microscope or suitable optical system"
+      ],
+      [
+       "Preparation",
+       "Specialist-administered oral imaging agent before surgery"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia or selected awake mapping protocol"
+      ],
+      [
+       "Operating time",
+       "Often several hours; depends on tumour anatomy and mapping"
+      ],
+      [
+       "Hospitalisation",
+       "Typically several days; neurological complications can prolong admission"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks; varies with deficits and surgical extent"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for evaluation, pathology, recovery and clearance"
+      ],
+      [
+       "Specialist team",
+       "Neuro-oncology neurosurgeon, neuroanaesthesia, neuropathology and oncology"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning estimates, not a predetermined travel schedule."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding glioma anatomy and fluorescence",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Infiltration beyond the MRI boundary"
+    },
+    {
+     "t": "p",
+     "x": "Diffuse gliomas grow among existing brain cells and along white matter pathways. Contrast enhancement on MRI often reflects disruption of the blood-brain barrier; it is not a complete map of cancer cells. Non-enhancing regions may also contain infiltrative tumour."
+    },
+    {
+     "t": "h3",
+     "x": "How 5-ALA makes tissue visible"
+    },
+    {
+     "t": "p",
+     "x": "5-ALA participates in the body's haem production pathway. In many malignant gliomas, altered metabolism leads to accumulation of protoporphyrin IX (PpIX). With compatible blue-violet illumination and optical filters, accumulated PpIX emits a reddish signal. Surgeons can alternate between fluorescence and conventional views to assess anatomy and suspicious tissue."
+    },
+    {
+     "t": "h3",
+     "x": "Why fluorescence is not a definitive diagnosis"
+    },
+    {
+     "t": "p",
+     "x": "Intensity varies with cell density, tumour biology, optical access and other factors. Some malignant tissue does not fluoresce, while inflammatory or previously treated tissue can fluoresce. Histopathology and molecular testing remain essential. A visible signal cannot identify whether nearby brain tissue is functionally indispensable [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with 5-ALA-guided surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential role of fluorescence guidance"
+     ],
+     "rows": [
+      [
+       "Newly diagnosed glioblastoma",
+       "Identify enhancing malignant tissue during planned safe removal"
+      ],
+      [
+       "Suspected grade 3 or 4 glioma",
+       "Adjunct to visualisation where appropriate for the authorised indication"
+      ],
+      [
+       "Recurrent high-grade glioma",
+       "Assist selected repeat resections; treatment effects complicate interpretation"
+      ],
+      [
+       "Predominantly non-enhancing diffuse glioma",
+       "Visible fluorescence may be limited; selective sampling rather than reliance on colour"
+      ],
+      [
+       "Brain metastases or meningioma",
+       "Variable fluorescence; not routine approved indications for glioma-specific products"
+      ],
+      [
+       "Paediatric brain tumours",
+       "Specialist individual assessment; evidence and authorisation differ from adult practice"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for 5-ALA surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally have imaging suggestive of a high-grade glioma and a lesion that can be removed with acceptable neurological risk. The surgeon considers enhancement, location, tumour extent, baseline function, previous treatment and likely postoperative options."
+    },
+    {
+     "t": "p",
+     "x": "The imaging agent may not be appropriate for individuals with porphyria or relevant drug hypersensitivity. Pregnancy (contraindicated under the EU label), breastfeeding, liver or kidney problems and medicines that increase light sensitivity require product-specific assessment. Do not stop prescribed medication independently."
+    },
+    {
+     "t": "p",
+     "x": "For diffuse or deep lesions where removal would threaten essential networks, a stereotactic biopsy may provide diagnostic tissue with less disruption. A fluorescence-capable microscope cannot convert an unresectable tumour into a safely removable one [3]."
+    },
+    {
+     "t": "h3",
+     "x": "When urgent local care is necessary"
+    },
+    {
+     "t": "p",
+     "x": "A new prolonged seizure, rapid deterioration in consciousness, sudden weakness or severe escalating headache with vomiting requires immediate local emergency assessment, not delayed travel abroad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to fluorescence-guided surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "White-light microsurgical resection",
+       "Suitable resectable lesion when fluorescence is unnecessary or unsuitable"
+      ],
+      [
+       "Stereotactic biopsy",
+       "Deep, diffuse or high-risk lesions requiring tissue diagnosis"
+      ],
+      [
+       "Intraoperative MRI or ultrasound",
+       "Additional imaging to evaluate residual tumour and anatomical changes"
+      ],
+      [
+       "Functional mapping with conventional surgery",
+       "Tumours near language, movement or other critical pathways"
+      ],
+      [
+       "Radiotherapy and systemic treatment",
+       "Pathology-directed treatment, including after biopsy when resection is unsafe"
+      ],
+      [
+       "Supportive care",
+       "Symptom management and quality of life when invasive treatment offers limited benefit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Steroids may relieve clinically significant swelling and antiseizure medication may control seizures when indicated. These medicines do not substitute for definitive tumour management."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines enhancing tissue, non-enhancing abnormalities, swelling and mass effect"
+      ],
+      [
+       "Diffusion and perfusion MRI",
+       "May assist characterisation and interpretation of previously treated lesions"
+      ],
+      [
+       "Functional MRI and tractography",
+       "Support planning around language areas and white matter pathways"
+      ],
+      [
+       "Neurological and cognitive examination",
+       "Establishes baseline movement, speech, vision and cognition"
+      ],
+      [
+       "Blood count, coagulation and chemistry",
+       "Identify anaesthetic concerns, bleeding risk and organ dysfunction"
+      ],
+      [
+       "Medication and allergy assessment",
+       "Detect photosensitising drugs and contraindications to the imaging agent"
+      ],
+      [
+       "Previous pathology and molecular reports",
+       "Guide evaluation of recurrence, prior diagnosis and treatment choices"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Functional imaging helps plan a surgical route but cannot reliably replace direct functional testing where indicated."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is 5-ALA fluorescence-guided surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Medication and operative preparation"
+    },
+    {
+     "t": "p",
+     "x": "The hospital prepares and administers the authorised oral formulation before surgery according to its prescribing information. The anaesthesia team plans light protection, reviews drug interactions and confirms the surgical safety checklist."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Craniotomy and localisation"
+    },
+    {
+     "t": "p",
+     "x": "Under the selected anaesthetic technique, the surgeon accesses the lesion through a planned skull opening. Navigation and anatomical landmarks assist orientation; functional monitoring may be used according to the tumour location."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Fluorescence assessment and tissue sampling"
+    },
+    {
+     "t": "p",
+     "x": "The optical system displays fluorescence where sufficient PpIX is present. Representative tissue is submitted for pathological assessment. The surgeon interprets colour alongside normal-light anatomy, imaging and functional information."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Maximum safe resection"
+    },
+    {
+     "t": "p",
+     "x": "The team removes accessible tumour while protecting neurological structures. Functional mapping or monitoring may indicate a safe stopping point even when fluorescence remains. Further imaging can help evaluate areas not visible directly."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Closure and postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "After closure, the team observes neurological status, manages swelling and maintains the prescribed light precautions. Early postoperative MRI, generally within 24–48 hours when feasible, documents residual disease [3]. Definitive pathology determines subsequent treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of fluorescence and complementary surgical techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "5-ALA with surgical microscope",
+       "Established optical adjunct for selected malignant glioma resections"
+      ],
+      [
+       "5-ALA with compatible exoscope",
+       "External digital optical system; performance depends on the platform"
+      ],
+      [
+       "Sodium fluorescein",
+       "Different agent associated with blood-brain barrier leakage; indication and evidence differ"
+      ],
+      [
+       "Indocyanine green (ICG)",
+       "Primarily vascular imaging; not interchangeable with 5-ALA glioma guidance"
+      ],
+      [
+       "Awake cortical and subcortical mapping",
+       "Tests specific functions during selected operations; guides safe stopping decisions"
+      ],
+      [
+       "Intraoperative MRI or ultrasound",
+       "Assesses structural residual disease and changes during removal"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fluorescein and 5-ALA have different mechanisms and safety profiles. A direct comparison in a 2026 systematic review [4] does not justify treating these agents as interchangeable."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Established and evolving optical methods"
+    },
+    {
+     "t": "p",
+     "x": "Fluorescence-compatible digital microscopes and exoscopes provide different viewing arrangements. Quantitative fluorescence spectroscopy is being explored to detect PpIX signals below the threshold of ordinary visual assessment. Hyperspectral imaging and automated signal analysis are additional research directions."
+    },
+    {
+     "t": "p",
+     "x": "Combining fluorescence with awake mapping may help surgeons navigate lesions involving language networks. A 2026 systematic review examined this combined approach, but comparative evidence remains limited [5]."
+    },
+    {
+     "t": "h3",
+     "x": "Regulatory status of 5-ALA"
+    },
+    {
+     "t": "p",
+     "x": "Gleolan is authorised in the United States as a visualisation adjunct during surgery for suspected WHO grade III or IV glioma on imaging [1]. The European Union authorised Gliolan in 2007 for adults undergoing malignant glioma surgery [2]. These indications use terminology from the relevant product labels. They do not establish approval for every tumour, fluorescence-guided biopsy or photodynamic therapy. Indian licensing, permitted indication and reliable supply of the specific product must be confirmed locally."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and functionally sensitive glioma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumours near language and motor pathways"
+    },
+    {
+     "t": "p",
+     "x": "A fluorescent margin may extend towards essential cortical or subcortical networks. Surgeons may deliberately leave tissue when further removal would risk unacceptable disability."
+    },
+    {
+     "t": "h3",
+     "x": "Recurrent tumours after radiochemotherapy"
+    },
+    {
+     "t": "p",
+     "x": "Prior radiotherapy and surgery alter tissue appearance and may produce reactive changes. A second operation should have a defined purpose, such as relief of mass effect, clarification of diagnosis or local disease control. Fluorescent tissue alone does not prove active recurrence. Neuropathological evaluation remains necessary."
+    },
+    {
+     "t": "h3",
+     "x": "Non-enhancing and multifocal disease"
+    },
+    {
+     "t": "p",
+     "x": "Visible fluorescence is frequently limited in lower-grade gliomas. A 2025 retrospective series of 112 grade 2 and 3 cases did not support using visible 5-ALA and fluorescein signals to determine resection extent [6]. Multifocal disease may require biopsy or selective removal of a symptomatic component rather than attempted removal of every lesion."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The most direct outcome of fluorescence guidance is removal of radiologically enhancing tumour. Survival, functional independence, quality of life and ability to receive oncology treatment must be assessed separately."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and clinical interpretation"
+     ],
+     "rows": [
+      [
+       "Stummer et al., 2006 [7]",
+       "322 randomised; 270 eligible for analysis. Complete enhancing-tumour removal: 65% with 5-ALA versus 36% with white light. Six-month progression-free survival: 41% versus 21%. Earlier treatment era."
+      ],
+      [
+       "RESECT, published 2024 [8]",
+       "171 randomised across French centres. Assessable complete resection: 53/67 (79.1%) versus 33/69 (47.8%). Neurological deterioration at three months was similar between groups."
+      ],
+      [
+       "2026 survival meta-analysis [9]",
+       "Across 13 studies of high-grade glioma, survival associations weakened after adjustment. For 5-ALA versus white light, adjusted overall survival hazard ratio 0.61 (95% CI 0.24–1.53), statistically inconclusive."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These trials involved selected patients, not all individuals with brain tumours. The 2026 EANS–EANO guideline emphasises extent of resection while accounting for neurological safety [3]. Absence of visible residual enhancement does not establish microscopic clearance. Tumour biology, molecular findings, postoperative treatments and baseline health influence prognosis. No individual survival duration or universal cure rate can be inferred from these results."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of 5-ALA-guided surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful anaesthetic preparation and neurological monitoring help manage the risks of fluorescence-guided surgery. Headache, fatigue and temporary changes in speech or movement may occur after craniotomy. The treating team monitors recovery and the need for rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "5-ALA adds specific medication-related considerations, including light sensitivity, nausea, blood pressure changes, liver enzyme abnormalities and potentially serious allergic reactions. Under US prescribing information, exposure to sunlight and indoor lighting should be reduced for 48 hours after administration; follow the exact product instructions and hospital precautions [1]."
+    },
+    {
+     "t": "p",
+     "x": "Brain surgery can cause bleeding, infection, swelling, seizures, stroke, blood clots, cerebrospinal fluid leakage or injury affecting speech, movement, vision or cognition. Some complications may result in lasting disability or death. Fluorescence cannot eliminate these risks. Your specialist should explain anticipated benefits, the likely functional limits of removal and the response plan for any complication."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, light precautions and postoperative imaging when appropriate"
+      ],
+      [
+       "First week",
+       "Wound care, supervised mobilisation and symptom control"
+      ],
+      [
+       "Weeks 2–4",
+       "Review pathology, functional recovery and oncology planning"
+      ],
+      [
+       "Following weeks",
+       "Individual rehabilitation and initiation of prescribed cancer treatment"
+      ],
+      [
+       "Longer term",
+       "Surveillance imaging, functional support and monitoring for recurrence"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Speech therapy, occupational therapy, physiotherapy and cognitive rehabilitation may be valuable depending on the deficits. Driving, employment and exercise require individual clearance. Maintain planned cancer treatment appointments rather than waiting for complete surgical recovery if the oncologist recommends earlier treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Warning signs after discharge"
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech difficulty, prolonged or repeated seizures, severe headache with vomiting, loss of consciousness or breathing difficulty require emergency assessment. Fever, wound leakage, redness or worsening symptoms need prompt clinical review. A severe rash with facial swelling or breathing difficulty also requires emergency help."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for fluorescence-guided brain tumour surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist neuro-oncology services"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary neuroscience programmes offer multidisciplinary evaluation of malignant gliomas. Experienced teams can review whether fluorescence is likely to add useful information to your operation, particularly when imaging suggests a strongly enhancing lesion. They should also consider non-fluorescence alternatives when these better serve the patient."
+    },
+    {
+     "t": "h3",
+     "x": "Access to complementary technologies"
+    },
+    {
+     "t": "p",
+     "x": "Some centres describe 5-ALA guidance alongside neuronavigation, functional mapping and neurophysiological monitoring [10]. Confirm access to the actual drug and compatible optical equipment on your proposed surgery date. An optical system advertised as fluorescence-capable does not establish that the medication is stocked or authorised for your intended use."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated diagnosis and subsequent treatment"
+    },
+    {
+     "t": "p",
+     "x": "Neuro-oncology care may include molecular pathology, intensive care, rehabilitation, radiation oncology and medical oncology. Obtaining these services through a coordinated pathway can help families avoid fragmented appointments and unnecessary delays. Ask about the turnaround time for molecular results and options for subsequent radiochemotherapy near home."
+    },
+    {
+     "t": "h3",
+     "x": "Financial and practical planning"
+    },
+    {
+     "t": "p",
+     "x": "India may offer a more affordable overall treatment pathway depending on the country of origin, hospital and complexity. Compare full quotations and clinical capabilities, not only the cost of the fluorescence agent. Scheduled access to specialists may be helpful where local waiting periods are lengthy, but rapidly progressive neurological symptoms need urgent local care."
+    },
+    {
+     "t": "h3",
+     "x": "Quality and international patient support"
+    },
+    {
+     "t": "p",
+     "x": "Accreditation directories such as NABH assist preliminary hospital assessment [11]. Verify the current scope and clinical resources. Interpreter services, suitable accommodation and attendant support may ease the journey, especially for patients experiencing cognitive or communication difficulties. Long-term tumour management remains necessary after discharge and return home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of 5-ALA-guided brain tumour surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The estimate depends on lesion complexity, anaesthesia, the authorised fluorescence formulation, optical equipment, mapping, navigation, pathology, hospital stay and previous surgery. The agent may be quoted separately."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Neurosurgery and anaesthesia fees",
+       "Additional specialist assessments"
+      ],
+      [
+       "Operating theatre and standard equipment",
+       "Fluorescence drug and platform charges if excluded"
+      ],
+      [
+       "Routine inpatient care",
+       "Extended intensive care or additional procedures"
+      ],
+      [
+       "Standard histopathology",
+       "Molecular profiling and external laboratory charges"
+      ],
+      [
+       "Routine postoperative imaging",
+       "Additional imaging and prolonged rehabilitation"
+      ],
+      [
+       "Discharge review",
+       "Radiotherapy, chemotherapy, accommodation and travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a written procedure-specific quotation covering both ordinary and fluorescence-guided options when clinically appropriate. We assist with personalised estimates; no quotation can predict every complication."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a neuro-oncology neurosurgeon experienced in glioma resection and trained in the proposed fluorescence system. Ask how functional limits are assessed, what constitutes residual disease, and how the team manages unexpected neurological changes. A team should be able to explain why it may stop despite visible fluorescence."
+    },
+    {
+     "t": "p",
+     "x": "Confirm drug sourcing, local regulatory status, product-specific light protection protocols and trained anaesthesia staff. Check access to postoperative MRI, neurocritical care, neuropathology, molecular diagnostics and multidisciplinary cancer planning. Accreditation and sophisticated equipment alone do not guarantee outcomes."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI images in DICOM format, radiology reports, neurological history, medication list and previous surgical, radiation and pathology records. Discuss travel safety, likely surgical intent and the feasibility of obtaining the selected formulation. Confirm arrangements for a family attendant, particularly if you experience seizures or communication difficulties."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment in India"
+    },
+    {
+     "t": "p",
+     "x": "The clinical team confirms the plan after examination and necessary tests. Discuss consent, alternatives, expected neurological outcome and what happens if the drug cannot be administered. Keep accommodation flexible for pathology review, rehabilitation and oncology consultation."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain individual fitness-to-fly clearance. Recent brain surgery, intracranial air, seizures, limited mobility and clot risk can affect travel suitability [12]. Arrange a local oncology appointment and carry discharge notes, imaging, pathology results, molecular reports, medication instructions and follow-up plans."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning 5-ALA surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Facing a suspected malignant glioma forces complex decisions within a limited window, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your MRI scans and clinical records for specialist second opinions and comparisons of suitable neuro-oncology centres. We help clarify maximum safe removal, fluorescence guidance, functional mapping and alternatives such as biopsy or conventional surgery. We obtain personalised written estimates detailing fluorescence medication, equipment charges, anticipated hospital stay and oncology expenditure, confirming drug availability and the proposed optical platform directly rather than assuming availability."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointment scheduling, interpretation where required, hospital admission, discharge and clinically recommended rehabilitation. A dedicated contact supports communication with your treating team throughout your stay so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we arrange follow-up appointments and complete medical documentation. All clinical decisions and travel-fitness assessments always rest with your treating doctors. Once home, we facilitate communication regarding pathology, recommended radiochemotherapy and follow-up with local specialists. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about 5-ALA surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is 5-ALA a treatment that kills brain cancer?"
+    },
+    {
+     "t": "p",
+     "x": "No. In this procedure it helps visualise tissue; the surgeon removes tumour mechanically. It is not chemotherapy or therapeutic laser ablation."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does every brain tumour glow?"
+    },
+    {
+     "t": "p",
+     "x": "No. Fluorescence varies with tumour biology. Non-enhancing gliomas and other tumour types may show weak or absent visible signals."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can the surgeon remove every glowing cell?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Important neurological structures can limit safe removal. Fluorescence does not indicate whether tissue can be sacrificed safely."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will I need to be awake?"
+    },
+    {
+     "t": "p",
+     "x": "Not always. General anaesthesia is common. Awake mapping is considered when real-time assessment of language or other functions is useful."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does 5-ALA replace neuronavigation?"
+    },
+    {
+     "t": "p",
+     "x": "No. The techniques provide different information. Navigation localises anatomy; fluorescence provides optical information about some tissues."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is it suitable after radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Selected repeat operations may benefit, but reactive tissue can also fluoresce. Imaging and tissue analysis help distinguish recurrent tumour from injury."
+    },
+    {
+     "t": "h3",
+     "x": "7. Why must I avoid bright light?"
+    },
+    {
+     "t": "p",
+     "x": "The medication temporarily increases sensitivity to light. Your team will explain product-specific precautions, including the duration and safe room lighting."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will I still require radiotherapy or chemotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Often, yes. The definitive diagnosis, molecular findings, prior treatment and general condition determine the oncology plan."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does complete removal on MRI mean cure?"
+    },
+    {
+     "t": "p",
+     "x": "No. Diffuse gliomas may infiltrate beyond visible boundaries. Surveillance and further treatment may remain necessary even after complete enhancing-tumour removal."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can children receive 5-ALA?"
+    },
+    {
+     "t": "p",
+     "x": "This requires paediatric specialist assessment and review of local regulatory requirements. Adult evidence should not be assumed to apply directly to children."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly back home?"
+    },
+    {
+     "t": "p",
+     "x": "Only after individual clinical clearance. Neurological stability, wound recovery, intracranial air and travel-related risks influence the decision."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I confirm availability and cost before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "We can facilitate enquiries and a personalised estimate. The hospital must confirm the formulation, authorisation, supply and operative plan for your case."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for 5-ALA surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your brain MRI, pathology if available, and previous treatment records. We facilitate specialist review of fluorescence-guided resection, functional safety, alternatives and personalised treatment estimates before travel."
+    },
+    {
+     "t": "p",
+     "x": "This information is educational and does not replace individual medical assessment. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "5-ALA Brain Tumour Surgery in India – Fluorescence & Cost",
+  "H1": "Fluorescence-Guided Brain Tumour Surgery (5-ALA) in India for International Patients",
+  "URL slug": "/neurosurgery/5-ala-fluorescence-guided-brain-tumour-surgery-in-in dia/",
+  "Primary keyword": "5-ALA fluorescence-guided brain tumour surgery in India",
+  "Secondary keywords": "5-ALA glioma surgery India; fluorescence-guided glioblastoma resection; brain tumour fluorescence surgery cost; 5-ALA craniotomy",
+  "Search intent": "Treatment suitability, clinical outcomes, availability, costs and second opinion",
+  "Meta description": "Explore 5-ALA fluorescence-guided brain tumour surgery in India, eligibility, outcomes, safety, cost factors and international patient assistance.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US prescribing information: Gleolan (aminolevulinic acid hydrochloride), DailyMed.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cdeded66-0017-42cf-9471-13f231014323"
+  },
+  {
+   "n": 2,
+   "text": "European Medicines Agency. Gliolan: European public assessment report.",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gliolan"
+  },
+  {
+   "n": 3,
+   "text": "EANS–EANO guidelines on extent of resection in gliomas, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40973061/"
+  },
+  {
+   "n": 4,
+   "text": "5-ALA versus fluorescein guided resection for high-grade gliomas: meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41695318/"
+  },
+  {
+   "n": 5,
+   "text": "5-ALA-guided glioma resection during awake craniotomy: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42938897/"
+  },
+  {
+   "n": 6,
+   "text": "Double fluorescence guidance in grade 2 and 3 diffuse gliomas: 112 cases, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40487874/"
+  },
+  {
+   "n": 7,
+   "text": "Stummer et al. Fluorescence-guided malignant glioma resection: phase III trial, 2006.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16648043/"
+  },
+  {
+   "n": 8,
+   "text": "Picart et al. RESECT multicentre randomised phase III study. J Neurosurg, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37856381/"
+  },
+  {
+   "n": 9,
+   "text": "Fluorescence-guided versus non-fluorescence-guided high-grade glioma resection: survival meta-analysis, 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102904/"
+  },
+  {
+   "n": 10,
+   "text": "EPIC Hospital, Ahmedabad: brain tumour treatment and fluorescence facilities.",
+   "url": "https://epichospital.com/specialities/neuro-surgery/brain-tumor-treatment-ahmedabad/"
+  },
+  {
+   "n": 11,
+   "text": "NABH official healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026: medical tourism and travel-associated risks.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

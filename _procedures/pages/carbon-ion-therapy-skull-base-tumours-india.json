@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Carbon Ion Therapy for Skull Base Tumours",
+ "fact_pills": [
+  "Heavy-ion radiation",
+  "Selected rare tumours",
+  "Local tumour control",
+  "Usually none",
+  "Several weeks",
+  "Usually outpatient",
+  "May last for weeks",
+  "No centre verified",
+  "Particle therapy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a carbon ion beam reaching a skull base tumour"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a carbon ion beam stopping inside a skull base tumour",
+   "caption": "Treatment view: the beam stops at the tumour near the brainstem."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a skull base tumour",
+   "caption": "Before treatment: the tumour lies at the base of the skull."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a smaller skull base tumour",
+   "caption": "After treatment: the aim is long-term control of the tumour."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a mask in a scanner"
+  },
+  "step-2": {
+   "alt": "Illustration of a dose plan at the skull base"
+  },
+  "step-3": {
+   "alt": "Illustration of a beam aimed at the skull base"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient sitting up after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Head position fixed with a mask."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Beam directions planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Radiation given in sessions."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Regular checks during care."
+  }
+ ]
+}

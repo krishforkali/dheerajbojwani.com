@@ -1,0 +1,91 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Brain Tumour Removal Surgery",
+ "fact_pills": [
+  "Safe tumour removal",
+  "Nose or ventricle",
+  "Pituitary + skull base",
+  "Usually general",
+  "Often several hours",
+  "Several days",
+  "When stable",
+  "Several weeks",
+  "Several weeks",
+  "Brain + ENT team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope reaching a tumour at the skull base"
+  },
+  "surgical": {
+   "alt": "Illustrated view of an endoscope reaching a tumour near the optic nerve",
+   "caption": "Surgical view: an endoscope reaches the tumour near the optic nerve."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with the nasal passage, sphenoid sinus and optic nerve",
+   "caption": "Before surgery: the nasal route and the skull base near the optic nerve."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a repaired barrier at the skull base",
+   "caption": "After surgery: the skull base barrier repaired below the optic nerve."
+  },
+  "step-1": {
+   "alt": "Illustration of instruments passing through the nose to the skull base"
+  },
+  "step-2": {
+   "alt": "Illustration of an endoscope view of a tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing a tumour beside the optic nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue flap repairing the skull base"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour reached through the nose."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Camera shows the tumour."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed, nerves protected."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Skull base repaired."
+  }
+ ],
+ "erase": {
+  "before": [
+   [
+    0.12,
+    0.205,
+    0.205,
+    0.275
+   ],
+   [
+    0.775,
+    0.2,
+    0.87,
+    0.27
+   ]
+  ]
+ },
+ "crop": {
+  "hero": [
+   0.0895,
+   0.0,
+   0.9084,
+   1.0
+  ]
+ }
+}

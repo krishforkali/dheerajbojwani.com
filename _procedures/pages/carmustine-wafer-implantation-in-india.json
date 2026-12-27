@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Carmustine Wafer Implantation",
+ "fact_pills": [
+  "Local chemotherapy",
+  "Carmustine",
+  "Treat remaining cells",
+  "High-grade glioma",
+  "Usually general",
+  "Several hours",
+  "Usually several days",
+  "Weeks or longer",
+  "Individualised",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of chemotherapy wafers placed in the brain after tumour removal"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of carmustine wafers lining the tumour cavity",
+   "caption": "Surgical view: wafers line the cavity and release medicine."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a malignant glioma",
+   "caption": "Before surgery: the glioma spreads into nearby brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with wafers inside the cavity",
+   "caption": "After surgery: the wafers slowly release medicine nearby."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of tumour tissue being removed"
+  },
+  "step-3": {
+   "alt": "Illustration of a wafer being placed in the cavity"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Treatment plan agreed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour removed as safely possible."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Wafers placed in the cavity."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Skull closed."
+  }
+ ]
+}

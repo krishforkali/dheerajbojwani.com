@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Neuronavigation-Guided Brain Surgery",
+ "fact_pills": [
+  "Guided by scans",
+  "Tumours and biopsies",
+  "MRI or CT",
+  "Optical or magnetic",
+  "Usually general",
+  "Often several hours",
+  "Depends on surgery",
+  "Weeks to months",
+  "Allow several weeks",
+  "Brain surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a surgeon using a tracked pointer and a scan display"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a navigation pointer at the tumour edge",
+   "caption": "Surgical view: the tracked pointer shows the tumour edge."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a lesion",
+   "caption": "Before surgery: scans show the lesion and nearby pathways."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain after lesion removal",
+   "caption": "After surgery: the lesion is removed through a planned opening."
+  },
+  "step-1": {
+   "alt": "Illustration of a tracked pointer touching the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-3": {
+   "alt": "Illustration of the lesion being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Head position matched to scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Opening planned with guidance."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Lesion treated with guidance."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Skull closed, patient monitored."
+  }
+ ]
+}

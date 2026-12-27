@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Acoustic Neuroma Surgery",
+ "fact_pills": [
+  "Usually benign",
+  "Beside the brainstem",
+  "Preserve function",
+  "Three main routes",
+  "General",
+  "Several hours",
+  "Often 3–7 days",
+  "Several weeks",
+  "Several weeks",
+  "Skull base team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of acoustic neuroma surgery through an opening behind the ear"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view behind the ear showing the tumour cavity, facial nerve, cerebellum and brainstem",
+   "caption": "Surgical view: tumour cavity beside the facial nerve and brainstem."
+  },
+  "before": {
+   "alt": "Illustrated view from above of a tumour pressing on the brainstem and stretching the facial nerve",
+   "caption": "Before surgery: the tumour stretches the facial nerve."
+  },
+  "after": {
+   "alt": "Illustrated view from above after tumour removal showing the brainstem and the facial nerve",
+   "caption": "After surgery: the brainstem is relieved and the facial nerve kept."
+  },
+  "step-1": {
+   "alt": "Illustration of a curved incision line planned behind the ear"
+  },
+  "step-2": {
+   "alt": "Illustration of the cerebellum gently held back to show the tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments separating the tumour from the facial nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed behind the ear"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Incision planned behind the ear."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour exposed through a tailored opening."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour separated from the facial nerve."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Opening behind the ear closed."
+  }
+ ]
+}

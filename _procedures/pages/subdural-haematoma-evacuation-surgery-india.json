@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Subdural Haematoma Evacuation",
+ "fact_pills": [
+  "Relieve pressure",
+  "Burr hole or opening",
+  "General or local",
+  "An hour to several",
+  "Days to weeks",
+  "Regular checks",
+  "Weeks to months+",
+  "Individualised",
+  "Brain + ICU team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain with a subdural blood clot during surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the cleared brain surface and sealed bleeding vein",
+   "caption": "Surgical view: the clot is cleared and the bleeding vein sealed."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain pressed by a subdural haematoma",
+   "caption": "Before surgery: a layer of blood presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain after the clot is removed",
+   "caption": "After surgery: the clot is removed and the brain can expand."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the bone flap lifted over a blood clot"
+  },
+  "step-3": {
+   "alt": "Illustration of the blood clot being removed with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach selected from the scans."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Skull opened over the clot."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Blood clot removed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Bone flap put back."
+  }
+ ]
+}

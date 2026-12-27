@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Traumatic Brain Injury Surgery",
+ "fact_pills": [
+  "Serious head injury",
+  "Depends on injury",
+  "Usually general",
+  "Often several hours",
+  "Days to weeks+",
+  "Close monitoring",
+  "Weeks to months+",
+  "After stabilisation",
+  "Trauma + rehab team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain during surgery for a head injury"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the cleared clot space beside the relieved brain",
+   "caption": "Surgical view: the clot is cleared and the brain has more room."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a skull fracture and a blood clot",
+   "caption": "Before surgery: a blood clot presses and shifts the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the clot removed and the skull repaired",
+   "caption": "After surgery: the clot is out and the pressure is relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed brain with a clot"
+  },
+  "step-3": {
+   "alt": "Illustration of a blood clot being removed with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Injury checked, opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Injured area reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Blood clot removed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone flap put back when safe."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Syringomyelia Surgery",
+ "fact_pills": [
+  "Cavity in the cord",
+  "Restore fluid flow",
+  "Chiari, injury, scar",
+  "Depends on cause",
+  "Usually general",
+  "Usually several hours",
+  "Often several days",
+  "Several weeks+",
+  "Allow several weeks",
+  "Spinal cord surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the neck with a fluid cavity in the spinal cord"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the spinal cord with scar bands released",
+   "caption": "Surgical view: scar bands are released around the spinal cord."
+  },
+  "before": {
+   "alt": "Illustrated side view of the neck with a fluid cavity in the spinal cord",
+   "caption": "Before surgery: blocked fluid forms a cavity in the spinal cord."
+  },
+  "after": {
+   "alt": "Illustrated side view of the neck with open fluid flow and a smaller cavity",
+   "caption": "After surgery: fluid flows freely and the cavity gets smaller."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened covering around the spinal cord"
+  },
+  "step-3": {
+   "alt": "Illustration of scar bands being released with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of a patch stitched to the covering"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery planned from the cause."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Spinal cord area reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scar bands released."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering enlarged and closed."
+  }
+ ]
+}

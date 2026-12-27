@@ -1,0 +1,91 @@
+{
+ "publish": false,
+ "short_name": "Posterior Fossa Tumour Surgery",
+ "fact_pills": [
+  "Back of the skull",
+  "Growth or pressure",
+  "By tumour location",
+  "Usually general",
+  "Often several hours",
+  "Several days+",
+  "Breathing + nerves",
+  "Weeks to months",
+  "Several weeks",
+  "Posterior fossa team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated view of an open posterior fossa during tumour surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the cerebellum and brainstem through an opening at the back of the skull",
+   "caption": "Surgical view: the cleared area between the cerebellum and the brainstem."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain showing the ventricles, brainstem and posterior fossa",
+   "caption": "Before surgery: the posterior fossa, brainstem and enlarged ventricle."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with the posterior fossa decompressed",
+   "caption": "After surgery: the posterior fossa with pressure relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of an opening at the back of the skull"
+  },
+  "step-2": {
+   "alt": "Illustration of a tumour exposed in the posterior fossa"
+  },
+  "step-3": {
+   "alt": "Illustration of instruments removing a tumour beside cranial nerves"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed protective membrane and bone plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull opened at the back of the head."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Lesion exposed."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed, nerves protected."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Membrane closed, bone reconstructed."
+  }
+ ],
+ "erase": {
+  "before": [
+   [
+    0.08,
+    0.09,
+    0.195,
+    0.175
+   ],
+   [
+    0.775,
+    0.09,
+    0.905,
+    0.175
+   ]
+  ]
+ },
+ "crop": {
+  "hero": [
+   0.2195,
+   0.0,
+   0.7798,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "source": "Neuro_176_Regenerative_Peripheral_Nerve_Interface_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 176",
+ "title": "Regenerative Peripheral Nerve Interface (RPNI) Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of regenerative peripheral nerve interface surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "After amputation, burning pain, electric shocks or sensitivity can prevent comfortable prosthesis use. Pain perceived in the missing limb may require different treatment."
+    },
+    {
+     "t": "p",
+     "x": "Regenerative Peripheral Nerve Interface (RPNI) surgery is a reconstructive procedure that gives a divided peripheral nerve a biological destination using a small graft of the patient's own skeletal muscle. The graft acquires a blood supply and can become reinnervated by the nerve. RPNI may be performed during a medically necessary amputation to reduce subsequent nerve-related pain or later to treat an established symptomatic neuroma. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "The technique was also developed for prosthetic control research. Pain-focused reconstruction does not require electronic implants, and it does not regenerate a missing limb. We facilitate specialist assessment of suitability and rehabilitation goals."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "RPNI surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Reduce symptomatic neuroma formation or nerve-related residual limb pain"
+      ],
+      [
+       "Surgical approach",
+       "Reconstructive nerve surgery using autologous free muscle grafts"
+      ],
+      [
+       "Timing",
+       "During amputation or delayed reconstruction"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general or selected regional anaesthesia; individually determined"
+      ],
+      [
+       "Operating time",
+       "Variable with number of nerves, scarring and additional procedures"
+      ],
+      [
+       "Hospitalisation",
+       "Individualised; longer if combined with major amputation or wound reconstruction"
+      ],
+      [
+       "Initial recovery",
+       "Several weeks for wound healing; nerve reinnervation develops over months"
+      ],
+      [
+       "Prosthesis use",
+       "Resume when wound healing, pressure tolerance and socket assessment permit"
+      ],
+      [
+       "Planning stay in India",
+       "Based on surgical extent, wound review, mobility and travel clearance"
+      ],
+      [
+       "Treating specialist",
+       "Peripheral nerve or reconstructive microsurgeon with amputee care team"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Combined amputation, vascular disease or complex revision can extend recovery."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the relevant anatomy and pain mechanisms",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Peripheral nerves carry sensory information from the skin and motor commands to muscles. Following transection, surviving nerve fibres attempt to grow. If the original destination is absent, nerve fibres and supporting tissue can accumulate into a neuroma. Some neuromas remain painless; others trigger intense discomfort when the skin or underlying tissues are touched."
+    },
+    {
+     "t": "p",
+     "x": "Residual limb pain occurs within the remaining limb. It may arise from nerve injury, poor socket fit, a bone prominence, infection, impaired circulation or abnormal bone formation within soft tissue. Phantom limb pain is perceived in the absent limb and reflects a complex interaction between peripheral signals and processing in the spinal cord and brain. Non-painful phantom sensations are distinct."
+    },
+    {
+     "t": "p",
+     "x": "RPNI aims to provide regenerating fibres with a muscle target rather than leaving them without an appropriate destination. This biological interface can reduce painful nerve activity and, in motor applications, amplify signals from intended movements. Longstanding central pain mechanisms may persist even when local neuroma pain improves. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with RPNI surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical context",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Planned major limb amputation",
+       "Reduce the risk of symptomatic nerve-end neuromas"
+      ],
+      [
+       "Painful terminal neuroma after amputation",
+       "Address a localised source of neuropathic pain"
+      ],
+      [
+       "Multiple symptomatic residual nerves",
+       "Treat identified pain generators using separate interfaces"
+      ],
+      [
+       "Selected digital or hand neuromas",
+       "Provide a nerve destination when meaningful direct repair is not feasible"
+      ],
+      [
+       "Selected phantom limb pain with peripheral contribution",
+       "Reduce peripheral input that may sustain pain"
+      ],
+      [
+       "Upper limb loss with advanced prosthetic goals",
+       "Create biological signal sources for specialised neuroprosthetic research"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A divided nerve must plausibly account for symptoms. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for RPNI?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates for delayed reconstruction may have reproducible focal nerve pain, sensitivity that prevents socket use, or persistent symptoms despite appropriate non-operative care. Examination may identify a tender nerve ending and reproduce pain radiating into the nerve's former territory. Imaging and diagnostic local anaesthetic blocks may support the diagnosis when indicated."
+    },
+    {
+     "t": "p",
+     "x": "For primary RPNI, the amputation itself must have an independent medical indication. Preventive nerve management can be discussed before planned surgery but must not compromise infection control, cancer margins, limb preservation or adequate soft-tissue coverage."
+    },
+    {
+     "t": "p",
+     "x": "Poor circulation, active infection, fragile skin, insufficient donor muscle and medical frailty may limit suitability or necessitate staged treatment. Patients with predominantly central phantom pain or diffuse pain without an identifiable peripheral generator require broader pain assessment. RPNI should not sacrifice a functioning nerve when useful sensation or movement can reasonably be preserved by repair."
+    },
+    {
+     "t": "p",
+     "x": "New fever, spreading redness, a cold or discoloured residual limb, rapidly escalating pain or suspected sepsis warrants urgent local medical evaluation. Do not postpone essential amputation or emergency care to arrange overseas reconstruction."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to RPNI",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment should target the cause rather than simply the pain intensity. Rehabilitation, socket modification, prescribed neuropathic pain medication and psychological support may help manage different components of post-amputation pain. Mirror therapy or graded motor imagery may be considered as part of an individual rehabilitation plan."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Prosthetic adjustment and pressure relief",
+       "Pain caused by socket loading or skin breakdown"
+      ],
+      [
+       "Medication and multidisciplinary pain care",
+       "Neuropathic pain, sleep disturbance or mixed pain mechanisms"
+      ],
+      [
+       "Image-guided local anaesthetic block",
+       "Diagnostic clarification or selected temporary symptom relief"
+      ],
+      [
+       "Direct nerve repair or grafting",
+       "A useful distal nerve destination remains available"
+      ],
+      [
+       "Conventional neuroma excision and relocation",
+       "Selected cases where active reinnervation is unsuitable"
+      ],
+      [
+       "Targeted muscle reinnervation (TMR)",
+       "Transfer to an available expendable motor nerve branch"
+      ],
+      [
+       "Peripheral nerve stimulation",
+       "Selected refractory pain after specialist review; separate device-related considerations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "TMR and RPNI both provide an active nerve destination, but use different tissue arrangements. Neither is universally preferable. Choice depends on anatomy, previous procedures, tissue quality and clinical goals. [4,5]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed pain history",
+       "Separates local neuroma symptoms, phantom pain and mechanical pain"
+      ],
+      [
+       "Residual limb examination",
+       "Assesses tenderness, scar, skin, circulation and pressure points"
+      ],
+      [
+       "High-resolution ultrasound",
+       "May locate neuromas and assess adjacent soft tissues"
+      ],
+      [
+       "MRI when indicated",
+       "Evaluates deeper lesions, complex scarring or alternative pathology"
+      ],
+      [
+       "Diagnostic nerve block",
+       "Temporary relief may support a peripheral pain source; not definitive proof"
+      ],
+      [
+       "X-rays where indicated",
+       "Detect bone prominence or heterotopic ossification"
+      ],
+      [
+       "Vascular assessment",
+       "Determines whether tissues can support healing"
+      ],
+      [
+       "Prosthetic and functional evaluation",
+       "Documents socket fit, mobility and realistic rehabilitation targets"
+      ],
+      [
+       "Blood tests and anaesthesia review",
+       "Assesses infection, glucose control, nutrition and operative risk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous operative notes identify nerves already treated. A pain diary, sleep assessment and functional measures establish a baseline for follow-up."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is RPNI surgery performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The surgeon first plans which nerve endings require treatment and identifies a suitable muscle donor site. During primary amputation, this planning is integrated with the necessary amputation and wound closure. In delayed surgery, the target may be an established painful neuroma."
+    },
+    {
+     "t": "p",
+     "x": "Under appropriate anaesthesia, the surgeon exposes the relevant nerve and, when indicated, removes symptomatic neuroma tissue while preserving nearby functional structures. A small free graft of skeletal muscle is obtained from suitable tissue. The nerve ending is secured within the graft to provide a target for regenerating fibres. Larger nerves may require individualised division into smaller components and separate interfaces."
+    },
+    {
+     "t": "p",
+     "x": "The reconstruction is positioned within protected, viable soft tissue. The surgical team closes the wound and monitors circulation, pain and healing. Over time, the graft can develop vascular connections and nerve ingrowth. No external stimulation or permanent electrical implant is required for a standard pain-focused procedure. [1,6]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of RPNI and relevant reconstructive techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Main purpose and limitation"
+     ],
+     "rows": [
+      [
+       "Primary or prophylactic RPNI",
+       "Performed during amputation; aims to reduce future neuroma-related symptoms"
+      ],
+      [
+       "Secondary or therapeutic RPNI",
+       "Treats established symptomatic nerve endings; scarred tissues may complicate reconstruction"
+      ],
+      [
+       "Multiple RPNIs",
+       "Addresses several nerve endings or selected components of a larger divided nerve"
+      ],
+      [
+       "Combined TMR and RPNI",
+       "May accommodate different nerves or anatomical constraints; superiority is not established"
+      ],
+      [
+       "Research RPNI with implanted electrodes",
+       "Records motor signals or explores sensory feedback; separate device and research considerations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Unlike a nerve graft bridging a defect, RPNI creates a new target. Muscle selection considers graft viability and preservation of remaining function. [1,6]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "RPNIs can act as signal amplifiers because reinnervated muscle produces measurable electrical activity when a person intends to move the missing limb. Research teams have studied implanted electromyography (EMG) electrodes to obtain more selective signals than conventional surface electrodes in some upper limb amputees."
+    },
+    {
+     "t": "p",
+     "x": "Human feasibility research published in 2020 and 2023 demonstrated artificial hand control using RPNIs, including stable performance over extended observation in a small number of participants. These studies establish technical potential, not routine clinical access or guaranteed everyday independence. Sensory feedback through electrical stimulation is another early research direction. [7,8,9]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review highlights unresolved questions about optimal graft configuration, nerve subdivision and standardisation of postoperative reporting. [6] A standard RPNI uses autologous tissue; device-specific regulatory clearance is a separate matter. Implanted-electrode systems and bidirectional interfaces should be discussed as research or specialist technology unless their precise indication, authorisation and availability are confirmed. They are not included automatically in an RPNI treatment quotation in India."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrent neuromas and revision surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Repeated neuroma excisions may leave short nerves and scarred tissue. Revision can require a separate muscle donor site or additional coverage."
+    },
+    {
+     "t": "p",
+     "x": "When RPNI or TMR has already been performed, recurrent pain may arise from a different untreated nerve, graft problems, scar tethering, mechanical loading or persistent central sensitisation. Repeat surgery should not be offered automatically without reassessment."
+    },
+    {
+     "t": "p",
+     "x": "Patients with vascular amputations may need optimisation of circulation and metabolic health before further reconstruction. In oncology cases, reconstructive decisions must remain consistent with tumour surveillance, clearance and any planned radiotherapy. Prosthetic planning should preserve useful residual limb length and avoid placing sensitive tissue where repeated socket pressure is likely."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evidence should be interpreted separately for prevention, treatment and prosthetic control. The studies use different endpoints and populations; a single universal success percentage is inappropriate."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2026 preventive RPNI meta-analysis [10]",
+       "Five comparative cohorts, 238 patients; pooled symptomatic neuroma data showed 0/97 versus 20/99 with standard management. Phantom pain risk ratio 0.52 (95% CI 0.40-0.69). Evidence certainty low to very low."
+      ],
+      [
+       "2025 prospective therapeutic study [3]",
+       "22 major lower limb amputees with chronic pain; residual limb pain improved through follow-up at 4 and 12 months. Phantom pain decreased modestly; prosthesis use rose slightly. No concurrent control group."
+      ],
+      [
+       "2026 comparative safety review [5]",
+       "18 studies of TMR or RPNI; complication reporting varied substantially and direct comparative evidence remained limited."
+      ],
+      [
+       "2023 neuroprosthetic feasibility study [8]",
+       "One participant maintained over 94% real-time control accuracy for 604 days without recalibration in the study setting. Small experimental cohort, not an everyday functional success rate."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Preventive results cannot be extrapolated to longstanding phantom pain. Without controls, the therapeutic study cannot separate surgical benefit from concurrent care. [3,10]"
+    },
+    {
+     "t": "p",
+     "x": "Monitor socket comfort, sleep, medication needs, healing and function alongside pain scores."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of RPNI surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful handling of nerves and selection of viable muscle tissue help manage surgical risks. Temporary swelling, bruising, wound soreness or altered sensation can occur during healing. The donor muscle site may also be uncomfortable, and the team should assess any implications for residual strength or mobility."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include wound infection, bleeding, fluid collection, delayed healing, graft failure or inadequate reinnervation. Persistent or recurrent neuroma pain and painful sensitivity may require further treatment. Injury to adjacent nerves can cause lasting sensory or motor changes. General surgical risks include blood clots and anaesthesia-related complications; serious events can occur, particularly in medically complex patients."
+    },
+    {
+     "t": "p",
+     "x": "Pain relief is not assured, especially when central sensitisation is established. Further operations or changes to the prosthesis may be needed. For research systems involving implanted electrodes, additional device-specific risks require separate consent. [3,5,6]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Main rehabilitation priorities"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Wound observation, analgesia, safe transfers and protection of reconstruction"
+      ],
+      [
+       "First several weeks",
+       "Wound review, swelling control, positioning and graded movement as prescribed"
+      ],
+      [
+       "After adequate healing",
+       "Desensitisation, progressive strengthening and assessment of socket pressure"
+      ],
+      [
+       "Following months",
+       "Monitor nerve-related symptoms, resume or adapt prosthesis use, functional training"
+      ],
+      [
+       "Long-term",
+       "Review residual limb health, pain, mobility and prosthetic fit as needs evolve"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The rehabilitation team may include physiotherapists, occupational therapists, rehabilitation physicians and prosthetists. Lower limb amputees may need gait retraining and fall prevention. Upper limb users may focus on self-care, task adaptation and prosthetic practice. [11]"
+    },
+    {
+     "t": "p",
+     "x": "Avoid loading the operative area until cleared by your team. Do not discontinue pain medicines abruptly without clinical guidance. Seek urgent local assessment for fever, spreading wound redness, discharge, new severe swelling, sudden neurological changes or a cold residual limb. Chest pain, breathlessness or collapse requires emergency care. Fitness to fly depends on healing, mobility, clot risk and the overall medical condition."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for RPNI surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Specialist reconstructive assessment"
+    },
+    {
+     "t": "p",
+     "x": "India has tertiary surgical services where patients can seek opinions from teams working in peripheral nerve reconstruction, plastic microsurgery, orthopaedics and rehabilitation. RPNI remains a specialised technique, so the relevant question is whether the proposed surgeon actually performs it for your particular nerve and amputation level. General experience in amputation surgery alone is not sufficient evidence of RPNI expertise."
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated amputee care"
+    },
+    {
+     "t": "p",
+     "x": "For patients with a difficult residual limb, an appropriate centre may bring together nerve assessment, pain medicine, wound reconstruction and prosthetic advice. This is valuable when neuroma pain coexists with pressure-related skin problems or impaired circulation. Where required, high-resolution nerve imaging and vascular assessment should be available. The team should be able to discuss alternative reconstruction, including TMR, and identify when non-surgical management is more appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Practical considerations for international patients"
+    },
+    {
+     "t": "p",
+     "x": "A written estimate from a suitable Indian centre may help families assess affordability in comparison with options at home. Compare the clinical scope, hospital stay, wound care and rehabilitation rather than the operation charge alone. Check current hospital accreditation independently and request a realistic follow-up plan."
+    },
+    {
+     "t": "p",
+     "x": "A staged approach may be more practical when a patient needs wound optimisation before elective reconstruction. International travel is appropriate only when medically safe; patients should not delay urgent local treatment for infection, tissue ischaemia or severe acute complications. Access to investigational neuroprosthetic systems in India is not assumed. If advanced device control is the principal objective, confirm the programme, eligibility and ongoing technical support before committing to travel."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of RPNI surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on primary versus delayed surgery, number of interfaces, donor site, previous operations, anaesthesia and additional reconstruction."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Request an itemised estimate for",
+      "Clarify possible exclusions"
+     ],
+     "rows": [
+      [
+       "Consultation, imaging and preoperative tests",
+       "Additional vascular or pain investigations"
+      ],
+      [
+       "Surgery, anaesthesia and hospital stay",
+       "Extra procedures or extended inpatient care"
+      ],
+      [
+       "Dressings, prescribed medicines and wound reviews",
+       "Unexpected complications or repeat operations"
+      ],
+      [
+       "Initial rehabilitation",
+       "Long-term therapy and prosthetic socket changes"
+      ],
+      [
+       "Any separately indicated device or prosthesis",
+       "Technical maintenance, programming, replacement and travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Include accessible accommodation, an attendant, transport and the cost of local follow-up after returning home. We assist with obtaining a personalised written estimate rather than quoting a standard package for every patient."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a clinician with experience in peripheral nerve microsurgery and amputee reconstruction who can explain the specific rationale for RPNI, the proposed donor tissue and alternative treatments. Ask how the team identifies a symptomatic neuroma, manages multiple nerve endings and monitors persistent pain."
+    },
+    {
+     "t": "p",
+     "x": "The hospital should have appropriate anaesthetic, wound-care and emergency support, with access to relevant vascular, pain and rehabilitation specialists. Confirm how prosthetic fitting is coordinated. Ask whether the treating team can provide a clear operative record and follow-up plan suitable for your clinicians at home. If electronic interfaces are proposed, request written details of the device, authorisation, training and support. Do not choose a centre solely because it advertises a new technology."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your RPNI treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share amputation records, previous nerve surgery notes, imaging, medication lists and a description of the pain pattern. Include current prosthetic photographs or socket information if relevant and comfortable to share. Obtain a preliminary specialist opinion and check whether your condition permits travel."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, examination may change the proposed treatment. Plan accessible transport, accommodation and transfer assistance."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, obtain wound instructions, medication guidance, a summary of the nerves reconstructed and rehabilitation restrictions. Arrange a local wound-care and prosthetic follow-up appointment. The treating team should determine when travel is safe; there is no universal flight date after RPNI."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning RPNI in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dealing with neuroma pain and prosthesis limitations after amputation affects daily life, and you should not have to plan surgery abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your amputation level, past neuroma procedures and prosthesis challenges for specialist review across suitable centres, clarifying whether RPNI, TMR, socket modification or another approach suits best. Personalised written estimates detail inclusions, exclusions and expected stay, whether a short surgical admission or longer rehabilitation, with medical visa assistance for you and your attendant subject to authorities' decisions."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate airport transfers, accessible accommodation, hospital appointments, interpretation when needed, admission and discharge. A dedicated contact supports team communication and arranges wound reviews, pain-management visits and rehabilitation so your family can focus calmly on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we facilitate final clinical reviews, medical records and fitness-to-travel discussions. Your treating team determines clinical suitability, and we share key rehabilitation or prosthetic details with your local clinicians so ongoing care continues smoothly afterwards. Have a question or records ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does RPNI regrow an amputated limb?"
+    },
+    {
+     "t": "p",
+     "x": "No. It creates a new muscle target for a divided nerve, not a replacement limb."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is RPNI the same as TMR?"
+    },
+    {
+     "t": "p",
+     "x": "No. RPNI uses a free muscle graft; TMR redirects a nerve to a motor nerve branch supplying a muscle."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can it be performed during amputation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when suitable and safe. Preventive nerve management does not change the independent indication for amputation."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can RPNI treat an old painful neuroma?"
+    },
+    {
+     "t": "p",
+     "x": "Selected patients may benefit from delayed reconstruction after identifying the pain source and assessing available tissue."
+    },
+    {
+     "t": "h3",
+     "x": "5. Does it eliminate phantom limb pain?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Phantom pain has central as well as peripheral mechanisms, and relief may be incomplete."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is an electrical implant required?"
+    },
+    {
+     "t": "p",
+     "x": "No. Standard pain-focused RPNI does not require implanted electrodes or a battery."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can I use a conventional prosthesis afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "Potentially, once healing and socket fit allow. A prosthetist should reassess pressure distribution and comfort."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can RPNI treat multiple painful nerves?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, when clinically indicated. Each target and donor tissue requirement needs assessment."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is RPNI appropriate for diabetes-related amputations?"
+    },
+    {
+     "t": "p",
+     "x": "Some patients may qualify, but circulation, infection, glucose control and healing are especially important."
+    },
+    {
+     "t": "h3",
+     "x": "10. Will I need a second operation for prosthetic control?"
+    },
+    {
+     "t": "p",
+     "x": "Not for routine pain treatment. Specialised electrode-based interfaces may require separate procedures and are not standard care."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I travel home?"
+    },
+    {
+     "t": "p",
+     "x": "After your treating team confirms satisfactory recovery, mobility and medical fitness for the proposed journey."
+    },
+    {
+     "t": "h3",
+     "x": "12. How can I obtain an individual cost estimate?"
+    },
+    {
+     "t": "p",
+     "x": "Share your medical records and treatment goals so we can facilitate a specialist review and preliminary written quotation."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for RPNI surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contact us through dheerajbojwani.com with your amputation history, pain description, previous operations and rehabilitation requirements. We facilitate an appropriate specialist opinion and personalised treatment estimate, subject to clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This guide is general information, not personal medical advice. Seek immediate local care for emergencies. Independent clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "RPNI Surgery in India | Regenerative Peripheral Nerve Interface",
+  "H1": "Regenerative Peripheral Nerve Interface (RPNI) Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/regenerative-peripheral-nerve-interface-surgery-india/",
+  "Primary keyword": "Regenerative peripheral nerve interface surgery in India",
+  "Secondary keywords": "RPNI surgery India; RPNI surgery cost in India; post-amputation neuroma treatment; phantom limb pain surgery",
+  "Search intent": "Eligibility, pain outcomes, RPNI versus TMR, rehabilitation and personalised cost.",
+  "Meta description": "Explore RPNI surgery in India for selected post-amputation neuromas, including evidence, treatment alternatives, recovery and personalised costs.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "RPNI surgery: anatomic and technical guide (2023).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351954/"
+  },
+  {
+   "n": 2,
+   "text": "Kubiak et al. Prophylactic RPNIs to prevent postamputation pain (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31461024/"
+  },
+  {
+   "n": 3,
+   "text": "Lee et al. Prospective study of chronic postamputation pain (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40134500/"
+  },
+  {
+   "n": 4,
+   "text": "TMR and RPNI for pain prophylaxis and treatment: systematic review (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36965013/"
+  },
+  {
+   "n": 5,
+   "text": "Hsieh et al. TMR versus RPNI: complications and operative time (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42842831/"
+  },
+  {
+   "n": 6,
+   "text": "RPNI surgical standardisation and complication prevention review (2026).",
+   "url": "https://doi.org/10.1186/s13064-026-00356-4"
+  },
+  {
+   "n": 7,
+   "text": "Vu et al. Real-time artificial hand control using RPNI (2020).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32132217/"
+  },
+  {
+   "n": 8,
+   "text": "Vu et al. Long-term upper-extremity prosthetic control (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37023743/"
+  },
+  {
+   "n": 9,
+   "text": "Vu et al. Proprioceptive and cutaneous sensation using RPNIs (2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35404335/"
+  },
+  {
+   "n": 10,
+   "text": "Gabriyanchik et al. Prophylactic RPNI: comparative meta-analysis (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42590062/"
+  },
+  {
+   "n": 11,
+   "text": "VA/DoD. Rehabilitation of lower limb amputation guideline (2025).",
+   "url": "https://www.healthquality.va.gov/guidelines/rehab/amp/index.asp"
+  }
+ ]
+}

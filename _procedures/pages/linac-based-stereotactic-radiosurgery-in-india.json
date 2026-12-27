@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "LINAC-Based Stereotactic Radiosurgery",
+ "fact_pills": [
+  "Focused X-ray beams",
+  "Selected brain targets",
+  "Usually no cut",
+  "Mask or frame",
+  "Usually none",
+  "One or a few sessions",
+  "Often under an hour",
+  "Usually outpatient",
+  "Often days",
+  "Days to two weeks",
+  "Radiosurgery team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a patient under a linear accelerator"
+  },
+  "surgical": {
+   "alt": "Illustrated side view of the head with a shaped beam at a brain lesion",
+   "caption": "Treatment view: the shaped beam closely fits the lesion."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a lesion on one side",
+   "caption": "Before treatment: a lesion lies in the outer part of the brain."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a smaller lesion",
+   "caption": "After treatment: the lesion can shrink slowly over time."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with a fitted mask"
+  },
+  "step-2": {
+   "alt": "Illustration of planned beam arcs around the head"
+  },
+  "step-3": {
+   "alt": "Illustration of the machine giving radiation"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient sitting after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Fitted mask made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Beam arcs planned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Position checked, dose given."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Patient checked afterwards."
+  }
+ ]
+}

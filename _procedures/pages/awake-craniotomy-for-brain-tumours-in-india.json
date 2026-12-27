@@ -1,0 +1,85 @@
+{
+ "publish": false,
+ "short_name": "Awake Craniotomy",
+ "fact_pills": [
+  "Removal while testing",
+  "Near speech or motor",
+  "Open with mapping",
+  "Local + sedation",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "By tumour diagnosis",
+  "Several weeks",
+  "Brain mapping team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an awake patient during a craniotomy with a gloved hand holding a stimulation probe"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of the brain surface with marked functional areas and a stimulation probe",
+   "caption": "Surgical view: a probe tests brain function near the tumour."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with a tumour near the language and motor areas",
+   "caption": "Before surgery: a tumour close to the language and motor areas."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a space where tissue was removed beside the functional areas",
+   "caption": "After surgery: the space left beside the preserved functional areas."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient positioned with the brain exposed"
+  },
+  "step-2": {
+   "alt": "Illustration of a hand holding a probe on the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of gloved hands removing a tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull flap fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull opened to reach the tumour."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Function tested on the brain surface."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed with monitoring."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Skull flap replaced."
+  }
+ ],
+ "erase": {
+  "before": [
+   [
+    0.015,
+    0.03,
+    0.1,
+    0.11
+   ]
+  ]
+ },
+ "crop": {
+  "hero": [
+   0.1257,
+   0.0,
+   0.8608,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "source": "Neuro_191_Neuronavigation_Guided_Brain_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 191",
+ "title": "Neuronavigation-Guided Brain Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of neuronavigation-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A brain lesion may cause persistent headaches, seizures, weakness, changes in vision or difficulties with language and memory."
+    },
+    {
+     "t": "p",
+     "x": "Neuronavigation-guided brain surgery uses a computerised model of the patient's anatomy, usually derived from MRI or CT, to relate surgical instruments to locations within the brain. It is sometimes described as a GPS-like system, although the brain is not a fixed landscape and its position can change during surgery. Navigation supports planning and orientation; the neurosurgeon performs the operation and makes all clinical decisions."
+    },
+    {
+     "t": "p",
+     "x": "It does not itself destroy a tumour, treat epilepsy or restore neurological function. We facilitate specialist opinions on diagnosis, surgery and guidance options before travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Neuronavigation-guided surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Primary purpose",
+       "Image-guided localisation, orientation and surgical planning"
+      ],
+      [
+       "Common applications",
+       "Selected brain tumours, biopsies and other focal cranial lesions"
+      ],
+      [
+       "Imaging basis",
+       "MRI, CT or co-registered imaging datasets"
+      ],
+      [
+       "Tracking methods",
+       "Optical or electromagnetic, depending on the platform"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general for craniotomy; selected awake mapping procedures use tailored anaesthesia"
+      ],
+      [
+       "Operating time",
+       "Biopsy may be shorter; tumour resection often takes several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Depends on operation; several days may be required after craniotomy"
+      ],
+      [
+       "Functional recovery",
+       "Weeks to months after major surgery; shorter in some limited procedures"
+      ],
+      [
+       "Stay in India",
+       "Allow several weeks for craniotomy and follow-up; possibly longer for further cancer care"
+      ],
+      [
+       "Treating specialist",
+       "Neurosurgeon with relevant subspecialty and image-guidance expertise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and image-guided localisation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebral cortex contains regions involved in movement, sensation, language, vision and cognition. Networks of nerve fibres connect these areas. Tumours may displace, infiltrate or distort these networks, making normal anatomical relationships difficult to recognise. Deep structures may be concealed beneath apparently normal brain tissue."
+    },
+    {
+     "t": "p",
+     "x": "MRI helps distinguish the lesion from surrounding structures, while CT can provide useful information about bone, blood and calcification. Specialised imaging can also suggest the course of white matter pathways or areas associated with particular functions."
+    },
+    {
+     "t": "p",
+     "x": "Registration links patient anatomy to scans and displays tracked instruments in relation to the images. Unlike a live video of the brain, the display typically represents anatomy at the time of scanning. Changes in swelling, cerebrospinal fluid volume and the shape of the resection cavity can invalidate that relationship. This phenomenon is called brain shift [1,6]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated using neuronavigation guidance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential contribution of guidance"
+     ],
+     "rows": [
+      [
+       "Diffuse glioma",
+       "Localise the lesion and relate planned resection to important structures"
+      ],
+      [
+       "Brain metastasis",
+       "Identify selected deep or small surgically accessible deposits"
+      ],
+      [
+       "Meningioma",
+       "Plan access around dural attachment, bone and adjacent structures"
+      ],
+      [
+       "Intraventricular lesion",
+       "Support orientation towards a target within the fluid spaces"
+      ],
+      [
+       "Brain abscess",
+       "Assist localisation for indicated aspiration or biopsy"
+      ],
+      [
+       "Selected focal epilepsy lesion",
+       "Relate imaging abnormalities to the planned surgical approach"
+      ],
+      [
+       "Uncertain intracranial mass",
+       "Support targeted tissue sampling for a diagnosis"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For example, an abscess also needs antimicrobial management, and epilepsy surgery requires specialised seizure localisation rather than imaging alone."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Navigation may be particularly helpful when a lesion is small, deep, difficult to distinguish from nearby tissue, or close to structures important for movement, speech or vision. The specialist assesses the likely benefit of biopsy, decompression or resection."
+    },
+    {
+     "t": "p",
+     "x": "For diffuse glioma, the balance between tissue removal and preserving function is especially important. A surgeon may recommend biopsy rather than attempted extensive removal when the lesion is diffusely infiltrative, located in a high-risk region or unsuitable for safe resection. Frailty, other illnesses and the patient's preferences also affect the decision [1,2]."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, a new prolonged seizure, worsening consciousness, acute severe headache or repeated vomiting with drowsiness requires urgent local assessment. Do not postpone emergency treatment while organising international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The alternative to navigation is not necessarily the alternative to surgery. First establish whether an operation is needed; then decide how it should be guided."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Clinical and imaging surveillance",
+       "Selected stable lesions where immediate intervention is unnecessary"
+      ],
+      [
+       "Radiotherapy or radiosurgery",
+       "Certain tumours for which radiation provides an appropriate treatment option"
+      ],
+      [
+       "Systemic disease-directed treatment",
+       "Tumours responsive to medication, according to pathology and oncology review"
+      ],
+      [
+       "Conventional microsurgery",
+       "Cases with reliable anatomical landmarks and a suitable surgical approach"
+      ],
+      [
+       "Frame-based stereotactic biopsy",
+       "Selected lesions requiring tissue diagnosis with stereotactic targeting"
+      ],
+      [
+       "Ultrasound or MRI-assisted surgery",
+       "When updated anatomy or assessment of residual disease is valuable"
+      ],
+      [
+       "Functional mapping",
+       "When identifying critical functional tissue is important for safe resection"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Neurological assessment",
+       "Establishes baseline speech, vision, strength, cognition and coordination"
+      ],
+      [
+       "Contrast MRI when indicated",
+       "Defines lesion location, enhancement, oedema and relevant anatomy"
+      ],
+      [
+       "CT brain",
+       "Shows bone involvement, calcification or bleeding where relevant"
+      ],
+      [
+       "Functional MRI",
+       "Estimates activation associated with selected tasks for surgical planning"
+      ],
+      [
+       "Diffusion MRI and tractography",
+       "Estimates white matter pathways; does not prove that a tract is functional"
+      ],
+      [
+       "Vascular imaging",
+       "Clarifies vessel relationships in selected cases"
+      ],
+      [
+       "EEG or epilepsy monitoring",
+       "Supports seizure localisation when epilepsy is the indication"
+      ],
+      [
+       "Blood tests and medical assessment",
+       "Assess bleeding risk, infection, organ function and anaesthetic suitability"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous surgery, radiotherapy and interval disease progression may alter the anatomy. Recent, technically compatible scans may be necessary even if you already have an MRI report. Bring original DICOM image files rather than screenshots alone. Contrast administration, functional testing and additional scans should be chosen according to clinical need."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is neuronavigation-guided brain surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and preparation"
+    },
+    {
+     "t": "p",
+     "x": "The surgical team reviews imaging and establishes the intended goal, approach and structures that should be protected."
+    },
+    {
+     "t": "h3",
+     "x": "Anaesthesia and registration"
+    },
+    {
+     "t": "p",
+     "x": "After appropriate anaesthesia and positioning, the team links the patient's anatomy to the imaging system. Accuracy is assessed using independent anatomical checks. The surgeon may change the method of guidance if the match is unsatisfactory."
+    },
+    {
+     "t": "h3",
+     "x": "Image-guided operation"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon uses the tracked display as an aid to orientation during the planned biopsy, removal or other procedure. Microscopic or endoscopic visualisation provides direct anatomical information. Functional testing and monitoring may also be used depending on the lesion."
+    },
+    {
+     "t": "h3",
+     "x": "Reassessment during surgery"
+    },
+    {
+     "t": "p",
+     "x": "Where anatomy has shifted, the team reassesses the reliability of the original imaging relationship. Intraoperative ultrasound or MRI can provide updated images when appropriate and available."
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "The team monitors neurological status and reviews imaging and tissue results as indicated. If a biopsy has been taken, histological and molecular analysis guides further treatment."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of neuronavigation systems and techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Guidance technique",
+      "What distinguishes it"
+     ],
+     "rows": [
+      [
+       "Optical tracking",
+       "Uses cameras and tracked markers; requires a clear view of relevant markers"
+      ],
+      [
+       "Electromagnetic tracking",
+       "Uses an electromagnetic field; nearby equipment may affect accuracy"
+      ],
+      [
+       "Frameless stereotactic guidance",
+       "Uses registered images and tracked instruments for selected targeting procedures"
+      ],
+      [
+       "Functional neuronavigation",
+       "Overlays functional or tractographic imaging on structural anatomy"
+      ],
+      [
+       "Ultrasound-integrated navigation",
+       "Adds intraoperative images to reassess anatomy and the resection cavity"
+      ],
+      [
+       "MRI-integrated guidance",
+       "Uses updated intraoperative MRI to reassess selected targets and residual disease"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Functional overlays do not replace direct stimulation mapping. Navigation equipment is not usually a permanent implant. The best platform depends on the clinical task, imaging quality, compatibility, staff training and available verification methods."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Intraoperative ultrasound offers repeatable imaging during selected operations. Its usefulness depends on image interpretation, probe access and artefacts around the surgical cavity. Intraoperative MRI can provide updated anatomical information but requires specialised facilities and workflow. Both can support reassessment after brain shift [4,6]."
+    },
+    {
+     "t": "p",
+     "x": "A 2025 study from an Indian neuro-oncology service examined navigated ultrasound for brain-shift correction and its influence on glioma surgery decisions [7]. Such work is relevant to local expertise but does not demonstrate that every centre offers this capability or that all patients benefit from it."
+    },
+    {
+     "t": "p",
+     "x": "Other developments include augmented reality displays, more sophisticated image fusion and computational methods to compensate for tissue deformation. Their performance depends on the particular implementation and clinical validation. A visually impressive overlay is not proof of accuracy. Automated correction remains an active area of research, and individual software functions may have different regulatory and clinical-use status. Confirm the specific system and intended application rather than assuming international authorisation implies Indian availability."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex and revision neuronavigation-guided surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Lesions near functional networks"
+    },
+    {
+     "t": "p",
+     "x": "For a tumour bordering language or motor pathways, functional mapping may establish a safer boundary than imaging alone. The team may modify the extent of removal in response to functional findings."
+    },
+    {
+     "t": "h3",
+     "x": "Recurrent brain tumours"
+    },
+    {
+     "t": "p",
+     "x": "Previous resection, scarring and radiation can distort anatomy and complicate interpretation of MRI. Updated images and comparison with prior scans are important. A repeat operation may be proposed for diagnosis, symptom relief or disease control, but treatment-related changes can resemble recurrence."
+    },
+    {
+     "t": "h3",
+     "x": "Deep and multiple lesions"
+    },
+    {
+     "t": "p",
+     "x": "The team balances diagnostic or therapeutic benefit against access risks. Navigation may support orientation, but the location and number of targets influence feasibility."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no universal success rate for neuronavigation. The relevant endpoint may be diagnostic tissue yield, residual tumour volume, neurological preservation, seizure control or independence. These outcomes depend principally on the underlying condition and operation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Willems et al., randomised trial, 2006 [3]",
+       "45 selected patients with solitary enhancing lesions; residual tumour averaged 28.9% with standard surgery and 13.8% with navigation. The study did not establish a clear routine benefit in this selected population."
+      ],
+      [
+       "Senft et al., randomised trial, 2011 [4]",
+       "Among 49 eligible glioma patients, complete resection on postoperative imaging occurred in 23/24 (96%) with intraoperative MRI and 17/25 (68%) in controls. This tested MRI guidance, not navigation alone."
+      ],
+      [
+       "Cochrane review, 2018 [5]",
+       "Randomised evidence for navigation alone was insufficient to establish its effect on extent of glioma resection; reporting of adverse events was limited."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The older trials predate contemporary molecular classification and many current adjuncts. Their early imaging endpoints cannot predict long-term survival, cognition or quality of life. Removal of visible tumour does not necessarily eliminate microscopic glioma. Discuss disease-specific outcomes and acceptable neurological risk with your specialist [1]."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of neuronavigation-guided brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, appropriate imaging, careful operative planning and neurological observation are central to patient safety. The expected risks depend on the intended procedure rather than the use of navigation alone. Temporary fatigue, headache, scalp swelling or changes in function can occur after cranial surgery."
+    },
+    {
+     "t": "p",
+     "x": "Navigation has limitations, including inaccurate registration, tracking interruption, image artefacts and displacement of brain tissue. A misleading display may contribute to injury if not recognised. Independent anatomical assessment and, where appropriate, updated imaging or functional mapping help the team manage this uncertainty."
+    },
+    {
+     "t": "p",
+     "x": "Potential surgical complications include bleeding, infection, swelling, seizures, cerebrospinal fluid leakage, stroke, neurological deficits, blood clots and anaesthetic complications. Some may cause permanent disability or death. A biopsy also carries meaningful risk despite its smaller access. The treating team should explain the material risks relevant to your lesion, including possible effects on speech, movement, vision and cognition."
+    },
+    {
+     "t": "p",
+     "x": "New neurological deterioration or reduced consciousness requires immediate medical assessment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Indicative objectives after craniotomy"
+     ],
+     "rows": [
+      [
+       "First day or two",
+       "Neurological observation, symptom management and imaging as required"
+      ],
+      [
+       "First week",
+       "Safe mobilisation, wound care, discharge readiness and medication review"
+      ],
+      [
+       "Weeks 2–6",
+       "Gradual return to everyday tasks, pathology consultation and rehabilitation"
+      ],
+      [
+       "Following months",
+       "Functional recovery, surveillance and further disease-directed treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Following major surgery, fatigue and concentration problems can continue even when the wound appears healed. Speech therapy, physiotherapy or occupational therapy may be necessary. Discuss work, driving, lifting, seizures and medication changes with the clinical team. Cancer treatment may begin while recovery continues; coordinate both schedules [8]."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency care for new weakness, speech difficulty, prolonged or repeated seizures, sudden severe headache, confusion, reduced alertness or acute breathlessness. Fever, wound discharge, fluid leakage or worsening pain requires prompt clinical review. Obtain written local emergency instructions before discharge."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for neuronavigation-guided brain surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to subspecialist assessment"
+    },
+    {
+     "t": "p",
+     "x": "International patients may seek a second opinion from teams experienced in neuro-oncology, skull base disorders, functional neurosurgery or complex cranial biopsy."
+    },
+    {
+     "t": "h3",
+     "x": "Complementary surgical technologies"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian neuroscience services use image-guided approaches. Published Indian research on ultrasound-assisted navigation demonstrates experience with this technique in a specialist setting [7]. Ask the proposed centre whether it can provide the imaging, functional mapping, neurophysiological monitoring or updated intraoperative scans that your specific lesion requires."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary decisions"
+    },
+    {
+     "t": "p",
+     "x": "A well-coordinated service brings together neuroradiology, neurosurgery, neuropathology, anaesthesia, oncology and rehabilitation. For suspected glioma, access to molecular testing and a post-surgical oncology plan matters as much as the operating equipment."
+    },
+    {
+     "t": "h3",
+     "x": "Transparent comparison and quality assessment"
+    },
+    {
+     "t": "p",
+     "x": "Treatment expenditure may be comparatively affordable for some patients. Evaluate the entire pathway, including follow-up scans, pathology, therapy and accommodation. The NABH directory can assist with checking accreditation, but accreditation is not a guarantee of an individual clinical outcome [9]."
+    },
+    {
+     "t": "h3",
+     "x": "International patient arrangements"
+    },
+    {
+     "t": "p",
+     "x": "Planned appointments, accessible lodging, interpretation and attendant support can reduce practical difficulties. Patients with unstable neurological symptoms should first receive local emergency care."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of neuronavigation-guided brain surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A quotation should specify the actual surgery. Costs vary with the lesion, biopsy versus resection, complexity of access, navigation imaging, operating time, monitoring, intensive care, pathology and rehabilitation. A quoted navigation fee alone does not represent the total treatment expenditure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgeon and anaesthesia fees",
+       "Additional specialists or unplanned operations"
+      ],
+      [
+       "Operating theatre and navigation use",
+       "Functional mapping, monitoring and intraoperative imaging charges"
+      ],
+      [
+       "Specified inpatient accommodation",
+       "Extra hospital days or critical care"
+      ],
+      [
+       "Routine imaging and medication",
+       "Special MRI sequences, molecular testing and additional scans"
+      ],
+      [
+       "Initial postoperative consultation",
+       "Radiotherapy, systemic therapy and longer-term rehabilitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask for a written estimate with inclusion and exclusion details, payment terms and the circumstances that could change it. Include travel, insurance, attendants and local accommodation in your budget. We assist with obtaining and comparing personalised quotations rather than offering a guaranteed package price."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask about the team's experience with your specific pathology and anatomical region, not simply its experience with navigation. Establish whether updated imaging, functional mapping, emergency theatre access, intensive care and qualified neuropathology are available when clinically needed. Request an explanation of the proposed surgical goal and the circumstances under which the surgeon would stop removal."
+    },
+    {
+     "t": "p",
+     "x": "Avoid selecting a centre solely because it advertises a newer navigation platform."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your neuronavigation-guided treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI or CT datasets, reports, symptom history, seizure history, medicines, prior operations and pathology results. Obtain a preliminary opinion and clarify whether a new scan is required. Do not discontinue blood thinners, steroids or antiseizure medicines without medical advice. Discuss travel fitness with a clinician who knows your condition."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "Allow time for examination, imaging registration requirements, consent and anaesthesia review. Ask an attendant to assist if memory, mobility or language is affected. Retain flexibility for pathology results, postoperative observation and possible changes in treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain explicit clearance before flying, especially after craniotomy. Residual intracranial air, swelling, seizure control, mobility and clot risk may affect the timing. Long-distance travel following surgery can increase thromboembolic risk [10]. Carry your discharge summary, operative report, original imaging, pathology and medication plan. Arrange local specialist appointments and ensure onward cancer treatment is not unnecessarily delayed."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning neuronavigation-guided brain surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Choosing a brain operation brings deep concern about neurological function, diagnosis and future care, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your original scans and reports for specialist review and second opinions on the proposed biopsy or tumour resection, including whether conventional guidance, advanced neuronavigation, functional mapping or another approach suits best. We help identify appropriate hospitals subject to treating-team confirmation, and obtain personalised written estimates clarifying imaging, pathology charges, expected admission and stay needs so you can prepare with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for you and your attendant, airport transfers, suitable accommodation, appointment scheduling, interpretation where required, admission and discharge arrangements, and rehabilitation services if recommended. A dedicated coordination contact stays beside you to facilitate communication with the clinical team so your family can focus calmly on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate postoperative appointments, complete medical records and safe return planning. Clinical decisions and travel clearance always rest with your treating doctors, and we endeavour to keep you connected with your specialists in India and local clinicians afterwards for an organised follow-up plan. Have questions or scans ready? Send us your query today, and let us guide every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about neuronavigation-guided brain surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is neuronavigation a separate operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is a guidance technology used during an indicated operation, such as a tumour resection or biopsy."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does it use a robot to operate on the brain?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Most navigation systems provide tracking and visual guidance; the surgeon controls the instruments."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can the surgeon see a live image of my brain?"
+    },
+    {
+     "t": "p",
+     "x": "Standard navigation usually displays preoperative scans. Ultrasound or intraoperative MRI may update anatomical information during surgery."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does navigation prevent all neurological injury?"
+    },
+    {
+     "t": "p",
+     "x": "No. It can support orientation, but risks depend on the lesion, surgical procedure and reliability of imaging. Mapping may be needed to protect important functions."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is neuronavigation useful for a small deep tumour?"
+    },
+    {
+     "t": "p",
+     "x": "It may assist localisation, but a specialist must decide whether biopsy, removal or non-surgical management is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is an awake craniotomy required?"
+    },
+    {
+     "t": "p",
+     "x": "No. Awake mapping is selected for specific functional assessments, such as language testing; many guided operations use general anaesthesia."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I need a new MRI in India?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly. Scan timing, image quality, tumour progression and system compatibility determine whether repeat imaging is needed."
+    },
+    {
+     "t": "h3",
+     "x": "8. Does the technology stay inside my head?"
+    },
+    {
+     "t": "p",
+     "x": "Navigation equipment is removed. Separate devices or fixation materials may remain only if required by the actual operation."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does complete removal mean my glioma is cured?"
+    },
+    {
+     "t": "p",
+     "x": "No. Diffuse glioma may extend beyond visible abnormalities, and further oncology treatment or surveillance is often required."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can navigation help after previous brain surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected cases. Updated scans and previous records help assess altered anatomy and treatment-related changes."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I travel after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Only when the treating team confirms fitness. The extent of surgery, intracranial air, neurological status and further treatment affect timing."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I request an opinion and estimate before booking flights?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Send your full imaging and clinical records for preliminary review; the final recommendation follows clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for neuronavigation-guided brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If you have been advised to undergo brain tumour surgery, biopsy or another image-guided cranial procedure, share your original imaging, medical history and relevant pathology reports with us. We facilitate specialist opinions, suitable hospital options, personalised estimates and practical travel planning."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational, not a substitute for a qualified neurosurgical assessment. It requires specialist clinical review before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Neuronavigation-Guided Brain Surgery in India | Cost & Recovery",
+  "H1": "Neuronavigation-Guided Brain Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/neuronavigation-guided-brain-surgery-in-india/",
+  "Primary keyword": "Neuronavigation-guided brain surgery in India",
+  "Secondary keywords": "Image-guided brain surgery India; frameless neuronavigation; navigation-assisted brain tumour surgery",
+  "Search intent": "Procedure research, technology comparison and international patient enquiries",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList (accurate visible content only)",
+  "Meta description": "Explore neuronavigation-guided brain surgery in India, image guidance, safety, recovery, cost factors and personalised specialist opinions."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANO. Guidelines on diagnosis and treatment of diffuse gliomas of adulthood (2021).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904519/"
+  },
+  {
+   "n": 2,
+   "text": "NICE NG99. Brain tumours and brain metastases in over 16s: recommendations (2018; updated 2021).",
+   "url": "https://www.nice.org.uk/guidance/NG99/chapter/recommendations"
+  },
+  {
+   "n": 3,
+   "text": "Willems et al. Effectiveness of neuronavigation in resecting solitary intracerebral contrast-enhancing tumors: a randomized controlled trial (2006).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16572647/"
+  },
+  {
+   "n": 4,
+   "text": "Senft et al. Intraoperative MRI guidance and extent of resection in glioma surgery: a randomised, controlled trial (2011).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21868284/"
+  },
+  {
+   "n": 5,
+   "text": "Cochrane. Intraoperative imaging technology to maximise extent of resection for glioma (2018).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29355914/"
+  },
+  {
+   "n": 6,
+   "text": "Gerard et al. Brain shift in neuronavigation of brain tumors: an updated review of intra-operative ultrasound applications (2021).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7897668/"
+  },
+  {
+   "n": 7,
+   "text": "Brainshift correction using navigated intraoperative ultrasound informs intraoperative decision-making during glioma surgery (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40299214/"
+  },
+  {
+   "n": 8,
+   "text": "UCLH. Having a craniotomy or biopsy for a suspected brain tumour.",
+   "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/having-craniotomy-or-biopsy-suspected-brain-tumour"
+  },
+  {
+   "n": 9,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 10,
+   "text": "CDC Yellow Book 2026. Medical tourism (2025).",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Complex and Giant Brain Aneurysm Surgery",
+ "fact_pills": [
+  "25 mm or greater",
+  "Close off, keep flow",
+  "Clip, rebuild, bypass",
+  "Flow diverter or coils",
+  "Usually general",
+  "Several hours+",
+  "Several days+",
+  "Weeks to months",
+  "Several weeks",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an open skull with a large aneurysm and clips on its artery"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view of several clips rebuilding an artery beside a collapsed giant aneurysm",
+   "caption": "Surgical view: several clips rebuild the artery beside the collapsed sac."
+  },
+  "before": {
+   "alt": "Illustrated view from above of a giant aneurysm with a wide neck pressing on nearby structures",
+   "caption": "Before surgery: a giant aneurysm with a wide neck."
+  },
+  "after": {
+   "alt": "Illustrated view from above of clips on the artery and a closed bone flap",
+   "caption": "After surgery: clips in place and blood flow through the artery restored."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned skull opening on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a large aneurysm exposed with its artery"
+  },
+  "step-3": {
+   "alt": "Illustration of clips being placed beside a giant aneurysm"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery planned from imaging."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Aneurysm and its vessels reached."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Clips rebuild the parent artery."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Closure before monitored recovery."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Implantable Brain-Computer Interface",
+ "fact_pills": [
+  "Brain-computer link",
+  "Digital control",
+  "Severe paralysis",
+  "Depends on the device",
+  "Depends on the implant",
+  "Depends on the device",
+  "Set by the study",
+  "Weeks or months",
+  "Set by the programme",
+  "Brain + tech team",
+  "Depends on the product"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a brain implant sending signals to a tablet"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a small sensor array on the movement area of the brain",
+   "caption": "Surgical view: a small sensor reads brain signals."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head and neck with a blocked spinal signal",
+   "caption": "Before surgery: signals cannot pass the injured spinal cord."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with a sensor sending signals to a tablet",
+   "caption": "After surgery: brain signals can help control a device."
+  },
+  "step-1": {
+   "alt": "Illustration of brain areas planned for the implant"
+  },
+  "step-2": {
+   "alt": "Illustration of the brain surface seen in surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of a sensor array being placed on the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Movement area of brain planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Brain surface reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Sensor placed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed and checked."
+  }
+ ]
+}

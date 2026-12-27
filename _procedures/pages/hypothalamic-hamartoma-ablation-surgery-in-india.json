@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Hypothalamic Hamartoma Ablation",
+ "fact_pills": [
+  "HH with epilepsy",
+  "Break seizure link",
+  "RFTC or LITT",
+  "Usually general",
+  "Often several hours",
+  "Often a few days",
+  "Days to weeks",
+  "Time for checks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a thermal probe reaching a deep hamartoma"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a probe treating the attachment of a hypothalamic hamartoma",
+   "caption": "Surgical view: the probe treats the link of the hamartoma."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a hypothalamic hamartoma and seizure waves",
+   "caption": "Before surgery: a small deep growth starts the seizures."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the hamartoma attachment treated",
+   "caption": "After surgery: the link between the growth and the brain is treated."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used to plan the route"
+  },
+  "step-2": {
+   "alt": "Illustration of an instrument at a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of a thermal probe reaching the hamartoma"
+  },
+  "step-4": {
+   "alt": "Illustration of the small closed opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Route planned with a frame."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Heat applied to the link."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Small opening closed."
+  }
+ ]
+}

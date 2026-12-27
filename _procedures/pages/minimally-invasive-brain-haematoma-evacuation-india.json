@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Minimally Invasive Brain Haematoma Evacuation",
+ "fact_pills": [
+  "Remove brain blood",
+  "Selected ICH patients",
+  "Tube or endoscope",
+  "Generally general",
+  "Often several hours",
+  "Days to weeks+",
+  "Step by step",
+  "Individualised",
+  "Brain + stroke team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a thin instrument removing a clot from the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view through a clear tube while a clot is removed by suction",
+   "caption": "Surgical view: the clot is removed through a narrow clear tube."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a deep blood clot",
+   "caption": "Before surgery: a deep clot presses on nearby brain pathways."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the clot removed through a small path",
+   "caption": "After surgery: the clot is out and only a small path remains."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point being planned on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of an instrument at a small opening"
+  },
+  "step-3": {
+   "alt": "Illustration of the clot being removed through a tube"
+  },
+  "step-4": {
+   "alt": "Illustration of a small bone disc being fixed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scan studied, entry point planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Clot removed by suction."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small opening closed."
+  }
+ ]
+}

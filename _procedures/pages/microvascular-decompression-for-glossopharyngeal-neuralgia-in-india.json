@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Microvascular Decompression for Glossopharyngeal Neuralgia",
+ "fact_pills": [
+  "Free throat nerve",
+  "Resistant pain",
+  "Behind the ear",
+  "General",
+  "Often several hours",
+  "Several days",
+  "Often early",
+  "Several weeks",
+  "Allow several weeks",
+  "Skull nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of surgery behind the ear near the glossopharyngeal nerve"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a cushion between an artery loop and the glossopharyngeal nerve",
+   "caption": "Surgical view: a cushion separates the artery from the nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of the skull base with an artery pressing the glossopharyngeal nerve",
+   "caption": "Before surgery: an artery loop presses the nerve and causes pain."
+  },
+  "after": {
+   "alt": "Illustrated view of the skull base with the artery lifted and a cushion in place",
+   "caption": "After surgery: the artery is lifted and the nerve is calmer."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut behind the ear"
+  },
+  "step-2": {
+   "alt": "Illustration of the nerve and artery seen in surgery"
+  },
+  "step-3": {
+   "alt": "Illustration of a cushion being placed beside the nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed skull opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient prepared for surgery."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Nerve and artery identified."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Protective cushion placed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Surgical opening closed."
+  }
+ ]
+}

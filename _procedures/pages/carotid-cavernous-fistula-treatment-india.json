@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Carotid Cavernous Fistula Treatment",
+ "fact_pills": [
+  "Close the connection",
+  "Arteries, veins, both",
+  "Direct or indirect",
+  "General or sedation",
+  "Often several hours",
+  "Often a short stay",
+  "Coils or liquid agents",
+  "Brain + eye checks",
+  "Weeks if needed",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the skull base with coils in the cavernous sinus beside the carotid artery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of coils packed in the cavernous sinus beside the carotid artery",
+   "caption": "Treatment view: coils close the fistula beside the carotid artery."
+  },
+  "before": {
+   "alt": "Illustrated view of a carotid artery tear with a swollen sinus and eye vein",
+   "caption": "Before treatment: artery blood enters the sinus and strains the eye."
+  },
+  "after": {
+   "alt": "Illustrated view of coils in the sinus with the carotid artery open",
+   "caption": "After treatment: coils seal the fistula and the artery stays open."
+  },
+  "step-1": {
+   "alt": "Illustration of the vessels from the heart to the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a catheter at the abnormal connection"
+  },
+  "step-3": {
+   "alt": "Illustration of coils being placed in the cavernous sinus"
+  },
+  "step-4": {
+   "alt": "Illustration of the sealed fistula beside the open artery"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Vessels reviewed on images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Catheter reaches the fistula."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Coils placed in the sinus."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Closure and artery flow checked."
+  }
+ ]
+}

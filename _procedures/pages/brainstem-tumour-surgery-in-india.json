@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Brainstem Tumour Surgery",
+ "fact_pills": [
+  "Diagnosis or relief",
+  "Selected cases",
+  "Biopsy, removal or CSF",
+  "General for removal",
+  "Biopsy is shorter",
+  "Several days+",
+  "Breathing + swallowing",
+  "Weeks to months",
+  "Several weeks+",
+  "Brainstem team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of brainstem tumour surgery seen from behind, showing the brainstem between the two sides of the cerebellum"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view from behind showing a tumour at the brainstem surface with nearby cranial nerves",
+   "caption": "Surgical view from behind: a tumour at the brainstem surface near cranial nerves."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a brainstem tumour pressing on the pons and blocking fluid flow",
+   "caption": "Before surgery: the tumour presses on the brainstem and blocks fluid flow."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the resection site, relieved brainstem and replaced bone flap",
+   "caption": "After surgery: pressure on the brainstem is reduced and fluid flow restored."
+  },
+  "step-1": {
+   "alt": "Illustration of a planned midline incision at the back of the head and neck"
+  },
+  "step-2": {
+   "alt": "Illustration of a guided needle taking a tissue sample from the brainstem region"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour being separated from the brainstem with fine instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of bone at the back of the skull fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Planned incision at the back of the head."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Guided biopsy obtains a tissue sample."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Accessible tumour separated and removed."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Bone at the back of the skull closed."
+  }
+ ]
+}

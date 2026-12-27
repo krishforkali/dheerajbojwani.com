@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Adaptive Closed-Loop DBS",
+ "fact_pills": [
+  "Selected Parkinson’s",
+  "STN or GPi",
+  "Sensing leads",
+  "Brain signals",
+  "Awake or asleep",
+  "Several hours",
+  "Often several days",
+  "Weeks or months",
+  "Allow several weeks",
+  "DBS team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a sensing brain lead joined to a chest generator with signals in both directions"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a sensing electrode recording brain waves and sending pulses",
+   "caption": "Surgical view: the electrode records brain signals and sends pulses."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with changing movement signals",
+   "caption": "Before surgery: movement signals rise and fall."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a sensing lead and adjusted pulses",
+   "caption": "After surgery: pulses adjust to the recorded brain signals."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used to plan the target"
+  },
+  "step-2": {
+   "alt": "Illustration of a lead being guided into the brain"
+  },
+  "step-3": {
+   "alt": "Illustration of a brain lead joined to a signal monitor"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator placed under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned with a frame."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lead placed with guidance."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lead position and signals checked."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

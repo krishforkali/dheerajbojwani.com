@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Peripheral Nerve Grafting",
+ "fact_pills": [
+  "Nerve gap",
+  "Path for regrowth",
+  "Own or donor nerve",
+  "Regional or general",
+  "Often several hours",
+  "Day surgery or short",
+  "Protect the repair",
+  "Months to over a year",
+  "Individualised",
+  "Nerve surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of nerve grafts placed in the arm"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of donor nerve strands bridging a nerve gap",
+   "caption": "Surgical view: donor nerve strands bridge the gap."
+  },
+  "before": {
+   "alt": "Illustrated view of the arm with a wide gap in the nerve",
+   "caption": "Before surgery: a wide gap stops the nerve signals."
+  },
+  "after": {
+   "alt": "Illustrated view of the arm with nerve grafts leading to the muscle",
+   "caption": "After surgery: the grafts guide the nerve towards the muscle."
+  },
+  "step-1": {
+   "alt": "Illustration of planned cuts on the arm and lower leg"
+  },
+  "step-2": {
+   "alt": "Illustration of the damaged nerve being explored"
+  },
+  "step-3": {
+   "alt": "Illustration of graft strands being stitched"
+  },
+  "step-4": {
+   "alt": "Illustration of the finished nerve graft in the arm"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Injury and donor site planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Damaged nerve ends prepared."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Graft strands stitched in place."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Finished bridge checked."
+  }
+ ]
+}

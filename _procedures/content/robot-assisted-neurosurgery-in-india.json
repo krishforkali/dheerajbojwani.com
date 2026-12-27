@@ -1,0 +1,781 @@
+{
+ "source": "Neuro_192_Robot_Assisted_Neurosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 192",
+ "title": "Robot-Assisted Neurosurgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of robot-assisted neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Robot-assisted neurosurgery uses computer-controlled mechanical guidance to support selected operations within the skull."
+    },
+    {
+     "t": "p",
+     "x": "The robotic platform helps the neurosurgeon align instruments with a planned path. The surgeon remains responsible for the operation, including interpretation of imaging, selection of the target, handling of instruments and decisions about safety. It is not an autonomous surgeon or a treatment for every neurological disorder. A biopsy obtains tissue for diagnosis; deep brain stimulation (DBS) modifies activity in selected neural circuits; stereoelectroencephalography (SEEG) records seizure activity. The robot assists these distinct procedures."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Robot-assisted neurosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Reproducible instrument alignment during selected cranial procedures"
+      ],
+      [
+       "Common applications",
+       "Brain biopsy, SEEG, DBS and selected catheter or endoscope placement"
+      ],
+      [
+       "Approach",
+       "Usually stereotactic access; extent depends on the underlying operation"
+      ],
+      [
+       "Imaging",
+       "High-resolution MRI and/or CT; vascular imaging when indicated"
+      ],
+      [
+       "Anaesthesia",
+       "Often general; selected DBS or biopsy protocols use tailored local anaesthesia and sedation"
+      ],
+      [
+       "Operating time",
+       "From a relatively short biopsy to several hours for multiple electrodes or complex interventions"
+      ],
+      [
+       "Hospitalisation",
+       "Often brief after uncomplicated biopsy; SEEG monitoring may require a week or longer"
+      ],
+      [
+       "Recovery",
+       "Days to weeks after limited access; potentially months following complex treatment"
+      ],
+      [
+       "Planning stay in India",
+       "Allow time for investigations, monitoring, results and further treatment; timelines vary"
+      ],
+      [
+       "Specialist",
+       "Neurosurgeon with stereotactic, functional, epilepsy or neuro-oncology expertise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and stereotactic targeting",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A small structure deep within the brain may be surrounded by important nerve pathways and blood vessels."
+    },
+    {
+     "t": "p",
+     "x": "Stereotaxy relates the patient's anatomy to a three-dimensional coordinate system. Registration establishes the relationship between imaging and the patient's actual position. A robotic arm can align a guide with the surgeon's planned direction. Unlike conventional navigation alone, which displays positional information, a robotic guide may also physically maintain alignment. However, even accurate mechanical positioning cannot correct an incorrectly selected target, inaccurate registration, tissue movement or unexpected anatomical change. Brain shift after opening the skull or draining fluid can affect imaging correspondence. Surgeons may need updated imaging or an alternative technique when the anatomy changes."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated or evaluated with robotic assistance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical indication",
+      "Purpose of the underlying intervention"
+     ],
+     "rows": [
+      [
+       "Deep or difficult-to-access brain lesion",
+       "Obtain representative tissue through stereotactic biopsy"
+      ],
+      [
+       "Drug-resistant focal epilepsy",
+       "Place SEEG electrodes to investigate the seizure network"
+      ],
+      [
+       "Selected Parkinson's disease",
+       "Position DBS electrodes to modulate motor circuits"
+      ],
+      [
+       "Selected essential tremor or dystonia",
+       "Place stimulation leads when DBS is clinically appropriate"
+      ],
+      [
+       "Selected intracranial lesions requiring ablation",
+       "Guide an approved or otherwise appropriately authorised treatment probe"
+      ],
+      [
+       "Selected cystic lesions or CSF disorders",
+       "Assist positioning of a catheter or endoscopic instrument when suitable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The diagnosis determines the operation. Guidance technology does not broaden the clinical indication by itself."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Patients may be considered when a stereotactic intervention is clinically justified, the target is identifiable on appropriate imaging and the team can establish a suitable route. The assessment considers lesion location, neurological function, overall health, bleeding risk, anaesthetic fitness and the expected benefit of obtaining tissue or placing an implant. Children require age-specific assessment, including whether the available hardware and head support are appropriate."
+    },
+    {
+     "t": "p",
+     "x": "In epilepsy, the International League Against Epilepsy recommends timely referral for surgical evaluation once drug resistance is established in suitable patients [2]. Referral is not an automatic recommendation for invasive monitoring. SEEG is considered when non-invasive findings provide a plausible seizure-network hypothesis but additional information is required. For DBS, medication response, symptoms, cognition and psychiatric assessment help establish candidacy. A robotic platform is selected only after the treatment itself has been justified."
+    },
+    {
+     "t": "p",
+     "x": "An inaccessible target, uncontrolled bleeding tendency, active infection, inability to tolerate the necessary procedure or a lack of meaningful clinical benefit may lead to postponement or another approach. Sudden weakness, a prolonged seizure, reduced consciousness or acute severe headache requires emergency care locally. Do not delay treatment to travel internationally."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to robotic guidance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Medical treatment and observation",
+       "Stable lesions or disorders where intervention is not justified"
+      ],
+      [
+       "Frame-based stereotaxy",
+       "Established coordinate-based targeting for biopsy or electrode placement"
+      ],
+      [
+       "Frameless navigation",
+       "Image-guided procedures using conventional instrument tracking"
+      ],
+      [
+       "Open microsurgical resection",
+       "Selected lesions where removal or wider exposure is required"
+      ],
+      [
+       "Non-invasive epilepsy evaluation",
+       "When seizure origin can be assessed without implanted electrodes"
+      ],
+      [
+       "Focused ultrasound or other functional intervention",
+       "Selected movement disorders after specific eligibility review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A conventional stereotactic frame provides a well-established means of locating deep targets. A frameless method may be suitable when external registration and tracking provide adequate confidence. Compare the approaches for the same operation."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological history and examination",
+       "Establishes baseline deficits and realistic treatment objectives"
+      ],
+      [
+       "High-resolution brain MRI",
+       "Defines lesion, target anatomy and relevant surrounding structures"
+      ],
+      [
+       "CT and image co-registration",
+       "Supports skull-related landmarks and selected targeting workflows"
+      ],
+      [
+       "Vascular imaging",
+       "Helps assess blood vessels in relation to the intended intervention"
+      ],
+      [
+       "Video-EEG, PET or neuropsychology",
+       "Supports selection and hypothesis development in epilepsy when indicated"
+      ],
+      [
+       "Movement disorder assessment",
+       "Documents symptom response and suitability for DBS"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Evaluates bleeding, infection, medical conditions and perioperative risk"
+      ],
+      [
+       "Prior pathology and operative records",
+       "Clarifies previous diagnoses, treatment and anatomical changes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous implants require MRI safety assessment and may affect image quality. A patient taking antiplatelet or anticoagulant medicines should seek a coordinated medication plan, not stop them independently."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is robot-assisted neurosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and consent"
+    },
+    {
+     "t": "p",
+     "x": "Imaging is reviewed and the planned access is evaluated in relation to neurological and vascular anatomy. Consent covers both the operation and the limits of guidance technology."
+    },
+    {
+     "t": "h3",
+     "x": "Positioning and verification"
+    },
+    {
+     "t": "p",
+     "x": "In the operating theatre, appropriate anaesthesia and positioning are arranged. The team connects the image-based plan with the patient's anatomy through registration and independently checks that the system is aligned correctly. If these checks are unsatisfactory, the operation may be revised or postponed."
+    },
+    {
+     "t": "h3",
+     "x": "Surgeon-controlled intervention"
+    },
+    {
+     "t": "p",
+     "x": "The robotic guide is positioned under the surgeon's supervision. The biopsy, electrode implantation or other planned intervention is performed using compatible instruments. The surgeon controls tissue handling and monitors for unexpected findings. Additional imaging or physiological assessment may be used where appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative observation"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses neurological function and reviews relevant imaging to evaluate placement and identify complications. Biopsy material is sent for laboratory examination. SEEG patients proceed to supervised recording, while DBS patients require subsequent programming. Each pathway has its own discharge criteria."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of robotic neurosurgery and relevant technologies",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology or application",
+      "Distinctive clinical role"
+     ],
+     "rows": [
+      [
+       "Robotic stereotactic biopsy",
+       "Supports tissue sampling from a defined imaging target"
+      ],
+      [
+       "Robotic SEEG",
+       "Assists placement of several recording electrodes across a seizure network"
+      ],
+      [
+       "Robotic DBS",
+       "Supports targeting and alignment during implantation of stimulation leads"
+      ],
+      [
+       "Robotic catheter or endoscope guidance",
+       "May assist selected access procedures using compatible equipment"
+      ],
+      [
+       "Motorised robotic microscope",
+       "Supports positioning of the viewing system; not equivalent to a stereotactic robot"
+      ],
+      [
+       "Robot-guided treatment probes",
+       "May assist selected ablation procedures; separate treatment-device requirements apply"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "ROSA Brain is an example of a computer-assisted stereotactic platform [1]. Device compatibility, maintenance and the team's clinical experience are more important than a brand name alone. DBS electrodes and stimulation generators are separate implanted devices; a robotic guidance system does not remain in the patient's body."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern stereotactic platforms integrate imaging, digital planning and mechanical assistance. Intraoperative CT or MRI may help check instrument placement when available. A system used primarily for instrument alignment should not be confused with a teleoperated robot intended to manipulate tissue."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA cleared ROSA BRAIN version 3.0.0.5 through the 510(k) pathway in March 2018 for guidance of standard instruments in appropriate stereotactic neurosurgery [1]. This is specific US clearance, not proof of superior clinical outcomes or Indian regulatory authorisation. The exact model, software, intended application and current local authorisation must be confirmed."
+    },
+    {
+     "t": "p",
+     "x": "An October 2026 comparative review identified potential technical benefits in selected biopsy cohorts but found heterogeneous, largely biased evidence insufficient to establish broad clinical superiority [6]. Autonomous neurosurgery should not be represented as routine care. Experimental systems and unvalidated AI-generated recommendations require separate scrutiny and appropriate research oversight."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multitrajectory and revision neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In patients undergoing SEEG, the aim is to obtain interpretable information rather than simply maximise electrode numbers. The epilepsy team must balance diagnostic coverage with the risks of each insertion and plan appropriate monitoring."
+    },
+    {
+     "t": "p",
+     "x": "Previous tumour treatment, radiation or brain surgery can alter landmarks and tissue characteristics. Repeat biopsy may be necessary when earlier results are inconclusive or new imaging suggests a different disease process. In DBS revision, clinicians evaluate lead position, electrical function, infection and whether symptoms reflect disease progression rather than hardware failure. Repositioning is not always beneficial."
+    },
+    {
+     "t": "p",
+     "x": "A change in anatomy or an equipment problem may require a different guidance method. Experienced centres should have a contingency plan, including the option of stopping if safe continuation is uncertain."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcome measures are procedure-specific. Diagnostic yield describes how often a biopsy provides a diagnosis; targeting accuracy describes positional error. Neither is equivalent to tumour control, seizure freedom or durable movement improvement."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Brain biopsy meta-analysis, 2025 [3]",
+       "92 studies: 97% pooled diagnostic yield in robotic cohorts (2,665 patients), compared with 95% frame-based and 94% frameless. Observational differences limit causal conclusions."
+      ],
+      [
+       "SEEG systematic review, 2024 [4]",
+       "15 reports covering 11,257 electrode placements; robotic assistance reduced mean overall operating time by about 63 minutes. Seizure and perioperative outcomes did not differ significantly."
+      ],
+      [
+       "DBS comparative meta-analysis, 2025 [5]",
+       "Seven trials, 341 participants; robotic guidance reduced mean targeting error, with no statistically significant difference in bleeding or overall complications. Clinical superiority remains uncertain."
+      ],
+      [
+       "Cranial stereotaxy review, 2026 [6]",
+       "21 comparative studies; technical benefits were sensitive to analytic assumptions and did not consistently translate into better clinical outcomes."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These studies primarily describe technical or early perioperative endpoints; follow-up intervals and clinical indications differ. They do not provide a single reliable long-term success percentage for robotic neurosurgery. In biopsy, a diagnostic result may still need molecular testing or repeat sampling. In DBS and epilepsy treatment, symptom control depends on diagnosis, therapy selection, subsequent management and long-term follow-up."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of robot-assisted neurosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, reliable imaging, registration checks and careful postoperative observation help manage risks. Temporary headache, scalp tenderness, fatigue or discomfort at access sites may occur."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding within the brain, infection, seizures, swelling, neurological injury, anaesthetic complications and blood clots. Some neurological effects may be permanent, and severe complications can be fatal. Inaccurate registration, instrument deviation or equipment failure can compromise targeting and may require a change in approach or another intervention. Biopsy samples may be insufficient for diagnosis. Implanted stimulation systems have additional hardware and stimulation-related risks. SEEG recording may be inconclusive and does not itself cure epilepsy."
+    },
+    {
+     "t": "p",
+     "x": "Your team should discuss the specific risks of your intervention, any necessary medication adjustments and the contingency plan if robotic guidance cannot be used."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First hours to days",
+       "Neurological observation, symptom control and appropriate postoperative imaging"
+      ],
+      [
+       "First week or longer",
+       "Wound review; inpatient seizure monitoring when SEEG is performed"
+      ],
+      [
+       "Following weeks",
+       "Pathology discussion, DBS programming or further treatment planning as applicable"
+      ],
+      [
+       "Subsequent months",
+       "Functional rehabilitation, device follow-up and disease-specific outcome assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery varies with the intervention and pre-existing disability. Driving restrictions depend on seizures, neurological function and local law. Follow your team's instructions on activity, medicines and wound care. Do not adjust antiseizure drugs or DBS settings without specialist guidance."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local emergency care for sudden weakness, confusion, severe or rapidly worsening headache, prolonged or repeated seizures without recovery, loss of consciousness, chest pain or breathlessness. Fever, wound redness, drainage or persistent worsening symptoms require prompt clinical assessment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for robot-assisted neurosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Procedure-specific specialist expertise"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary hospitals offer cranial stereotactic services, including robot-guided biopsy, SEEG and DBS. Published hospital technology information confirms examples of such infrastructure [7,8]. This is evidence of advertised availability, not an independent measure of performance. The relevant question is whether the team regularly undertakes the proposed procedure and has the supporting specialists to complete the entire treatment pathway."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated diagnostic and treatment resources"
+    },
+    {
+     "t": "p",
+     "x": "A patient with epilepsy needs more than a robotic operating theatre: video-EEG monitoring, experienced epileptologists and a multidisciplinary conference are essential to interpretation and planning. For a deep brain lesion, access to neuropathology and molecular diagnostics can influence the next treatment decision. Movement disorder programmes should have reliable DBS programming and troubleshooting resources."
+    },
+    {
+     "t": "h3",
+     "x": "Technology choice and financial transparency"
+    },
+    {
+     "t": "p",
+     "x": "Specialist consultation can compare robotic, frame-based and conventional navigation approaches, avoiding unnecessary technology charges when a simpler technique is sufficient. Costs may be competitive for some international patients, but the total pathway matters, especially if a second operation or ongoing device maintenance is required."
+    },
+    {
+     "t": "h3",
+     "x": "Quality, access and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Verify current accreditation through the NABH directory [9], the exact equipment, local regulatory status and clinical support. Advance review can help organise elective consultations and estimate the duration of admission. International assistance may support communication, documentation and accommodation. Patients must be medically stable to travel; urgent neurological symptoms require care locally. Planning follow-up before departure is particularly valuable for anyone who may need ongoing programming, seizure management or cancer treatment near home."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of robot-assisted neurosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the clinical intervention, number and type of electrodes, imaging, robotic utilisation, anaesthesia, hospitalisation and additional treatment. The guidance system may be charged separately or included in theatre fees."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgeon, anaesthesia and theatre charges",
+       "Robotic platform use and specialised consumables"
+      ],
+      [
+       "Standard admission and routine tests",
+       "Extended monitoring, ICU or additional imaging"
+      ],
+      [
+       "Specified biopsy or electrode equipment",
+       "Permanent DBS leads, generator and replacement costs"
+      ],
+      [
+       "Routine postoperative review",
+       "Molecular pathology, rehabilitation and further treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For epilepsy evaluation, request a quotation distinguishing electrode implantation, inpatient monitoring, electrode removal and subsequent surgery. For DBS, confirm the generator model and programming arrangements. For biopsy, ask about laboratory testing and whether a repeat procedure is included. Compare total anticipated expenditure, travel, accommodation and local follow-up, not only the initial intervention fee."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a team with experience in the exact indication, including conventional stereotactic alternatives. Ask how the team verifies targeting, responds to equipment problems and handles complications. Confirm relevant clinical credentials, critical care, imaging, device servicing and appropriate specialist support. In SEEG, ask who interprets the recordings and makes subsequent treatment recommendations. For DBS, enquire about programming after returning home. Confirm that the intended operation is routinely available."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your robot-assisted neurosurgery journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI/CT files, reports, prior surgery and pathology details, medicines, seizure history or movement-disorder assessments as applicable. Obtain a preliminary specialist opinion, expected treatment stages, itemised estimate and an assessment of travel fitness."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment"
+    },
+    {
+     "t": "p",
+     "x": "The plan is confirmed after clinical review and any additional investigations. Arrange a companion if appropriate and flexible accommodation for monitoring or pathology results."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain medical clearance before flying. Recent surgery and extended immobility can increase clot risk [10]; intracranial surgery may introduce additional travel restrictions. Carry operative records, imaging, pathology, device identification and settings where relevant, medication instructions and emergency contact information. Establish local specialist follow-up and avoid rigid return bookings."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning robot-assisted neurosurgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Unfamiliar robotic technology can make an already stressful neurosurgical decision feel even harder, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your imaging, clinical history and prior records for specialist review and second opinions on the proposed target, procedural purpose, conventional alternatives and possible subsequent interventions. Where robotic guidance is recommended, we identify hospitals with experienced teams and appropriate equipment, and obtain personalised written estimates clarifying diagnostic testing, electrode equipment, monitoring, pathology and postoperative consultations so families can prepare realistically for longer stays or extra care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointment scheduling, interpretation when required, and admission, discharge and rehabilitation arrangements. A dedicated point of contact supports communication with your treating team throughout your hospital stay, taking practical pressure off your shoulders so your family can focus calmly on comfort and recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help organise follow-up appointments, complete medical records and safe return arrangements for ongoing care. Treatment decisions, device selection, clinical outcomes and fitness-to-travel clearance always remain the responsibility of your qualified doctors, and we stay connected afterwards to support ongoing communication with your specialists. Have questions or reports ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about robot-assisted neurosurgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does the robot operate independently?"
+    },
+    {
+     "t": "p",
+     "x": "No. The neurosurgeon controls the intervention and uses robotic guidance for selected positioning tasks."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is robotic brain surgery always minimally invasive?"
+    },
+    {
+     "t": "p",
+     "x": "No. The access required depends on the procedure. A small opening does not eliminate the risk of injury within the brain."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can a robot remove every brain tumour?"
+    },
+    {
+     "t": "p",
+     "x": "No. Stereotactic guidance is particularly useful for selected tissue sampling or instrument placement. Tumour removal requires its own surgical strategy."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is robotic biopsy more accurate?"
+    },
+    {
+     "t": "p",
+     "x": "Studies suggest potential accuracy and diagnostic-yield advantages in selected settings, but conventional methods remain effective and evidence varies."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will SEEG stop my seizures?"
+    },
+    {
+     "t": "p",
+     "x": "SEEG records seizure activity to guide decisions. Further treatment may be recommended depending on the findings."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does DBS require a robot?"
+    },
+    {
+     "t": "p",
+     "x": "No. Frame-based and other stereotactic methods can also be used successfully. The team selects the appropriate approach."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will the robot remain inside my head?"
+    },
+    {
+     "t": "p",
+     "x": "No. The robotic system is external. Only the intended device, such as a DBS electrode, may remain implanted."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can children undergo robotic procedures?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children may be eligible, with appropriate paediatric expertise and equipment compatibility."
+    },
+    {
+     "t": "h3",
+     "x": "9. What happens if registration fails?"
+    },
+    {
+     "t": "p",
+     "x": "The team reassesses accuracy and may use an alternative approach or postpone the procedure rather than continue unsafely."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I have MRI after DBS implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Only under the specific implant's MRI conditions and specialist instructions. Keep your implant documentation."
+    },
+    {
+     "t": "h3",
+     "x": "11. When can I fly home?"
+    },
+    {
+     "t": "p",
+     "x": "Your treating team must confirm fitness after considering the procedure, imaging, neurological status and follow-up needs."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain a second opinion remotely?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original imaging and clinical records can support preliminary review, but final planning requires appropriate specialist assessment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for robot-assisted neurosurgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If you have been advised to undergo stereotactic biopsy, SEEG, DBS or another robot-guided intervention, share your original brain imaging, medical reports and proposed treatment details with us. We facilitate a specialist opinion, suitable hospital options, individualised estimates and international coordination so you can understand whether robotic assistance is appropriate before travelling."
+    },
+    {
+     "t": "p",
+     "x": "This material is educational and does not replace a qualified clinician's individual assessment. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Robot-Assisted Neurosurgery in India – Cost & Outcomes",
+  "H1": "Robot-Assisted Neurosurgery in India for International Patients",
+  "URL slug": "/neurosurgery/robot-assisted-neurosurgery-in-india/",
+  "Primary keyword": "Robot-assisted neurosurgery in India",
+  "Secondary keywords": "Robotic brain surgery in India; robotic stereotactic biopsy; robotic SEEG; robot-assisted DBS",
+  "Search intent": "International patient treatment research and specialist enquiries",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; describe individual procedures separately",
+  "Meta description": "Explore robot-assisted neurosurgery in India, including biopsy, SEEG, DBS, safety, costs and personalised international patient assistance."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "US FDA. ROSA BRAIN (v3.0.0.5), 510(k) K172444, 2018. Indications for use.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K172444.pdf"
+  },
+  {
+   "n": 2,
+   "text": "Jehi et al. Timing of referral to evaluate for epilepsy surgery: ILAE expert consensus. Epilepsia, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35842919/"
+  },
+  {
+   "n": 3,
+   "text": "Gecici et al. Comparative analysis of frame-based, frameless and robot-assisted stereotactic brain biopsies. Oper Neurosurg, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40062857/"
+  },
+  {
+   "n": 4,
+   "text": "Kaewborisutsakul et al. ROSA for SEEG electrode implantation: systematic review and meta-analysis. Neurol Med Chir, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38220166/"
+  },
+  {
+   "n": 5,
+   "text": "Wan et al. Robotic-assisted versus non-robotic-assisted DBS: accuracy, efficiency and safety. Int J Surg, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40405775/"
+  },
+  {
+   "n": 6,
+   "text": "Dong et al. Robot-assisted versus conventional cranial stereotactic neurosurgery: systematic review and meta-analysis. J Robot Surg, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42946877/"
+  },
+  {
+   "n": 7,
+   "text": "Yashoda Hospitals. ROSA ONE Brain robotic neurosurgery: technology information.",
+   "url": "https://www.yashodahospitals.com/technologies/rosa-one-brain/"
+  },
+  {
+   "n": 8,
+   "text": "KIMS Hospitals. Neurosurgery technology: Stealth Autoguide cranial robotic guidance.",
+   "url": "https://www.kimshospitals.com/secunderabad/speciality/neurosurgery/technology/"
+  },
+  {
+   "n": 9,
+   "text": "NABH. Find an accredited healthcare organisation: official directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 10,
+   "text": "CDC Yellow Book 2026. Medical tourism: international travel and postoperative considerations.",
+   "url": "https://www.cdc.gov/Yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

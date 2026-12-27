@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "SEEG",
+ "fact_pills": [
+  "SEEG",
+  "Unclear seizure start",
+  "Find seizure origin",
+  "Depth electrodes",
+  "Usually general",
+  "Often several hours",
+  "Often about one week",
+  "Placing to removal",
+  "Often days",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with thin depth electrodes in the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of depth electrodes held by anchor bolts in the skull",
+   "caption": "Surgical view: thin electrodes reach deep areas through the skull."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with an unclear seizure origin",
+   "caption": "Before SEEG: the starting point of the seizures is not clear."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with electrodes around the found seizure origin",
+   "caption": "After SEEG: the recordings show where the seizures start."
+  },
+  "step-1": {
+   "alt": "Illustration of planned electrode routes on the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening being made for an electrode"
+  },
+  "step-3": {
+   "alt": "Illustration of several electrodes being fixed in place"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient resting while brain activity is recorded"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Electrode routes planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull openings made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Electrodes placed and secured."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Seizures recorded in hospital."
+  }
+ ]
+}

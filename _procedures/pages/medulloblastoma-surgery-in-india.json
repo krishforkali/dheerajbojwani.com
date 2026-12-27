@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Medulloblastoma Surgery",
+ "fact_pills": [
+  "Malignant tumour",
+  "Safe tumour removal",
+  "Back of the head",
+  "General",
+  "Often several hours",
+  "Several days+",
+  "Days to weeks+",
+  "Chemo + radiotherapy",
+  "Several weeks+",
+  "Child brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the back of a child's head during medulloblastoma surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the cleared tumour bed at the fourth ventricle",
+   "caption": "Surgical view: the tumour bed is cleared at the fourth ventricle."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a medulloblastoma pressing on the brainstem",
+   "caption": "Before surgery: the tumour presses on the brainstem."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the tumour removed and fourth ventricle open",
+   "caption": "After surgery: pressure is relieved and the fluid path is open."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the back of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the tumour below the cerebellum"
+  },
+  "step-3": {
+   "alt": "Illustration of the tumour being removed with instruments"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed bone at the back of the head"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Position and opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour separated and removed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Opening closed."
+  }
+ ]
+}

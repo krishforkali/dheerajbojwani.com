@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "AKUUGO Cell Therapy",
+ "fact_pills": [
+  "AKUUGO",
+  "Donor marrow cells",
+  "Better movement",
+  "Image-guided implant",
+  "Set by the team",
+  "Individualised",
+  "Long rehabilitation",
+  "Conditional approval",
+  "Not verified in India",
+  "No standard package",
+  "Brain + rehab team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head frame guiding cells near an old brain injury"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a fine tube placing cells around an old injury",
+   "caption": "Surgical view: cells are placed near the injured tissue."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with an old injury cavity",
+   "caption": "Before treatment: the old injury affects movement pathways."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with cells around the old injury",
+   "caption": "After treatment: the cells are meant to support movement."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used for planning"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of cells being placed near the injury"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed opening on the scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Safe target planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Cells placed near the injury."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wound closed and checked."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Decompressive Hemicraniectomy",
+ "fact_pills": [
+  "Large swollen stroke",
+  "Protect life",
+  "One-sided surgery",
+  "General",
+  "Within 48 hours",
+  "Several hours",
+  "May take weeks+",
+  "Months or longer",
+  "Later cranioplasty",
+  "Individualised",
+  "Stroke + brain team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with one side of the skull opened over the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of the brain with a loose patch and the bone kept out",
+   "caption": "Surgical view: a loose patch gives the swollen brain more room."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a large swollen stroke area",
+   "caption": "Before surgery: a large stroke swells and shifts the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with one side of the skull removed",
+   "caption": "After surgery: the swelling has space and pressure is relieved."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a large bone flap being lifted away"
+  },
+  "step-3": {
+   "alt": "Illustration of a patch being placed over the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed scalp wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scans checked, opening planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Large bone flap removed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Covering opened and enlarged."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Scalp closed without the bone."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Selective Amygdalohippocampectomy",
+ "fact_pills": [
+  "Mesial epilepsy",
+  "Microsurgery",
+  "Amygdala, hippocampus",
+  "Seizure control",
+  "Usually general",
+  "Often several hours",
+  "Often several days",
+  "Several weeks",
+  "Allow several weeks",
+  "Epilepsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a narrow opening at the side of the head during surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a narrow corridor to the cleared hippocampus area",
+   "caption": "Surgical view: a narrow corridor leads to the cleared deep area."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a scarred hippocampus and seizure waves",
+   "caption": "Before surgery: seizures start from a scarred hippocampus."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the hippocampus area removed on one side",
+   "caption": "After surgery: the deep area is removed and outer brain is kept."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned opening marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a narrow corridor through the brain surface"
+  },
+  "step-3": {
+   "alt": "Illustration of the hippocampus area being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed and closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Surgery route planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Deep temporal area reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Target tissue removed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone flap put back."
+  }
+ ]
+}

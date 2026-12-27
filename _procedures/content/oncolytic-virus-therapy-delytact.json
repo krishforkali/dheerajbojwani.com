@@ -1,0 +1,811 @@
+{
+ "source": "Neuro_209_Oncolytic_Virus_Therapy_for_Malignant_Glioma_DELYTACT.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 209",
+ "title": "Oncolytic Virus Therapy for Malignant Glioma (DELYTACT): International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of oncolytic virus therapy for malignant glioma",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A malignant glioma that persists or returns after surgery, radiotherapy and chemotherapy can present difficult decisions for patients and their families. New headaches, seizures, changes in speech or declining independence may reflect tumour progression, swelling or treatment-related injury. The cause requires specialist assessment before another treatment is selected."
+    },
+    {
+     "t": "p",
+     "x": "DELYTACT (teserpaturev, also known as G47-delta) is a therapeutic oncolytic virus derived from herpes simplex virus type 1 (HSV-1). It is intended to damage tumour cells and stimulate antitumour immune responses. Japan granted conditional, time-limited approval for malignant glioma on 11 June 2021. Evidence remains limited, and we could not independently establish Indian marketing authorisation or routine access as of 21 December 2026. This guide is for education and informed specialist discussions, not an offer of DELYTACT treatment in India. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "DELYTACT therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Product",
+       "DELYTACT injection (teserpaturev)"
+      ],
+      [
+       "Therapeutic class",
+       "Oncolytic viral immunotherapy; gene expression therapy product in Japan"
+      ],
+      [
+       "Main evidence population",
+       "Adults with residual or recurrent supratentorial glioblastoma after radiotherapy and temozolomide"
+      ],
+      [
+       "Clinical objective",
+       "Investigate local tumour control and immune-mediated anticancer effects"
+      ],
+      [
+       "Administration",
+       "Neurosurgical delivery directly into tumour tissue"
+      ],
+      [
+       "Anaesthesia and duration",
+       "Determined by surgical approach, clinical condition and local practice"
+      ],
+      [
+       "Number of procedures",
+       "Repeated procedures may be required; Japanese label permits up to six"
+      ],
+      [
+       "Hospitalisation",
+       "Individualised, including observation for fever and neurological changes"
+      ],
+      [
+       "International stay",
+       "Potentially prolonged; depends on eligibility, repeated visits and clinical stability"
+      ],
+      [
+       "Specialist team",
+       "Neurosurgery, neuro-oncology, neuroradiology, pharmacy and critical care"
+      ],
+      [
+       "Regulatory status",
+       "Conditional seven-year Japanese approval; Indian authorisation unverified"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding malignant glioma and the oncolytic mechanism",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gliomas originate from cells within the central nervous system. Glioblastoma is a particularly aggressive adult diffuse glioma. Tumour cells can infiltrate normal brain beyond the abnormalities visible on MRI, making complete biological removal difficult even when imaging shows no obvious residual enhancing mass."
+    },
+    {
+     "t": "p",
+     "x": "The blood-brain barrier, heterogeneous tumour cell populations and local immune suppression complicate treatment. Oncolytic virotherapy explores a different approach: using a medically engineered virus designed to act preferentially within tumour tissue. Cell destruction may release tumour-associated material that helps the immune system recognise cancer."
+    },
+    {
+     "t": "p",
+     "x": "However, immune activation is not synonymous with durable tumour control. The virus may not reach every region, and tumour defences can limit the response. Inflammation can also cause clinically important pressure within the skull. These considerations explain why neurological safety and meaningful functional outcomes matter alongside laboratory evidence of immune activity."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions relevant to DELYTACT and related research",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical setting",
+      "Evidence and clinical considerations"
+     ],
+     "rows": [
+      [
+       "Residual glioblastoma after standard therapy",
+       "Included in the pivotal Japanese trial"
+      ],
+      [
+       "Recurrent supratentorial glioblastoma",
+       "Main setting for published G47-delta clinical research"
+      ],
+      [
+       "Other malignant diffuse gliomas",
+       "Japanese indication is broader than the main study population; benefit cannot be assumed across diagnoses"
+      ],
+      [
+       "Multifocal or deeply situated disease",
+       "Assess whether local delivery is practical and whether risks outweigh potential benefits"
+      ],
+      [
+       "Newly diagnosed untreated glioblastoma",
+       "Established initial treatment remains the priority"
+      ],
+      [
+       "Brainstem glioma or childhood brain tumour",
+       "Evidence and safety differ; Japanese product information advises avoiding brainstem administration"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The integrated molecular diagnosis is important. Glioblastoma, IDH-wildtype, and astrocytoma, IDH-mutant, grade 4, are distinct entities under modern classification. Older studies may include patients classified differently from those in current practice. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who may be an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The relevant specialist must review earlier radiotherapy and temozolomide exposure, tumour location, functional status, neurological examination and feasibility of repeated intracranial procedures. Japanese product information requires previous treatment with both radiation and temozolomide. It also contraindicates administration in patients with a known hypersensitivity to product components. [2]"
+    },
+    {
+     "t": "p",
+     "x": "Eligibility cannot be established simply from a diagnosis or an MRI report. A patient with unstable raised intracranial pressure, uncontrolled infection, substantial bleeding risk or severe medical frailty may need stabilisation or a different therapeutic strategy. Pregnancy, immune status and the ability to attend repeated assessments require individual review."
+    },
+    {
+     "t": "p",
+     "x": "Do not reduce essential corticosteroids or other prescribed medication independently to qualify for therapy. New seizures, sudden weakness, rapidly declining alertness or severe headache with vomiting require urgent local emergency assessment, not a flight abroad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Established treatment and alternatives to oncolytic therapy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment pathway",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Maximal safe resection or biopsy",
+       "Initial diagnosis and reduction of accessible tumour burden"
+      ],
+      [
+       "Radiotherapy with temozolomide",
+       "Established pathway for suitable newly diagnosed adults"
+      ],
+      [
+       "Tumour treating fields",
+       "Additional option for eligible patients where authorised and accessible"
+      ],
+      [
+       "Repeat resection",
+       "Selected recurrence where symptoms, location and surgical risk justify intervention"
+      ],
+      [
+       "Reirradiation",
+       "Selected cases following assessment of earlier radiation exposure"
+      ],
+      [
+       "Systemic salvage therapy",
+       "Individualised treatment according to diagnosis, prior medicines and local approvals"
+      ],
+      [
+       "Regulated clinical trials",
+       "Evaluation of a specified investigational product or combination"
+      ],
+      [
+       "Supportive and palliative care",
+       "Seizure control, symptom relief, rehabilitation and support at any disease stage"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "There is no single universally effective salvage treatment for recurrent glioblastoma. The updated SNO-EANO consensus review emphasises individual assessment and the evolving evidence base. [3] An experimental approach should not postpone necessary established treatment or symptom management."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Assessment",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Integrated pathology and molecular reports",
+       "Clarify the current diagnosis and prognostic features, including IDH and MGMT where relevant"
+      ],
+      [
+       "Recent contrast-enhanced brain MRI",
+       "Define tumour distribution, swelling, mass effect and possible access"
+      ],
+      [
+       "Earlier scans and radiation plans",
+       "Help distinguish progression from treatment-related changes and identify prior exposure"
+      ],
+      [
+       "Neurological and functional assessment",
+       "Document speech, strength, cognition, seizures and daily independence"
+      ],
+      [
+       "Blood counts and organ function",
+       "Assess treatment tolerance and identify abnormalities that need correction"
+      ],
+      [
+       "Medication and infection review",
+       "Evaluate steroid use, anticoagulants, antiviral treatment and infection risks"
+      ],
+      [
+       "Anaesthetic assessment",
+       "Determine whether the patient can tolerate repeated procedures"
+      ],
+      [
+       "Multidisciplinary case review",
+       "Compare reasonable alternatives and identify uncertainties"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "When recurrence is uncertain, further imaging or tissue evaluation may be recommended. An enhancing lesion is not always active tumour: radiation injury and immune-related inflammation can resemble progression. Treatment decisions should incorporate the patient's symptoms and serial imaging rather than one isolated measurement."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is DELYTACT therapy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Clinical selection and consent"
+    },
+    {
+     "t": "p",
+     "x": "The specialist team confirms the medical indication, product access under local law, the suitability of the tumour for intracranial delivery and the patient's ability to undergo follow-up. The consent discussion addresses the limited effectiveness data, potential adverse effects and possibility of multiple operations."
+    },
+    {
+     "t": "h3",
+     "x": "Neurosurgical treatment and observation"
+    },
+    {
+     "t": "p",
+     "x": "In the Japanese clinical programme the product was administered directly within the tumour using specialist image-guided neurosurgical techniques. This is not a standard intravenous infusion, and a conventional tumour removal operation is not the same intervention. The procedure must be performed by appropriately trained clinicians in a facility equipped to manage acute neurological deterioration."
+    },
+    {
+     "t": "h3",
+     "x": "Assessment before further treatment"
+    },
+    {
+     "t": "p",
+     "x": "After each procedure the team evaluates neurological status, laboratory findings and imaging as indicated. Further administrations are conditional on the clinical assessment, not automatic. Treatment may stop if the disease progresses, complications develop or the anticipated balance of benefit and harm changes. [1,2,4]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of oncolytic virus therapy and delivery approaches",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "Distinguishing feature"
+     ],
+     "rows": [
+      [
+       "DELYTACT (G47-delta)",
+       "Specific HSV-derived product with conditional Japanese authorisation"
+      ],
+      [
+       "Other HSV-based candidates",
+       "Different investigational products with distinct clinical evidence, such as CAN-3110"
+      ],
+      [
+       "Non-HSV oncolytic candidates",
+       "Other viral platforms under investigation, including adenovirus-based approaches"
+      ],
+      [
+       "Combination research",
+       "Protocol-specific evaluation alongside other cancer treatments"
+      ],
+      [
+       "Conventional intracranial chemotherapy",
+       "Different mechanism; not interchangeable with virotherapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Each product has its own manufacturing controls, eligibility requirements and safety profile. Evidence supporting one agent or route does not establish another agent's benefit. The approval of an oncolytic virus for a different cancer also does not authorise intracranial use. [3,5]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Research focuses on how cancer cells respond to treatment and how local immune activity relates to clinical outcomes. Biomarker studies may eventually help identify which patients benefit, but a plausible biological explanation cannot replace controlled trials."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 systematic review of oncolytic HSV research included 22 studies, predominantly preclinical, and identified limited human evidence. It highlights the gap between immune changes observed in experimental systems and established benefit for patients. [6] A separate July 2026 clinical-trial systematic review described substantial differences between studies and insufficient randomised evidence to draw definitive comparative conclusions. [7]"
+    },
+    {
+     "t": "p",
+     "x": "The Japanese post-marketing comparison survey, registered as jRCT2033210469, is intended to collect further clinical information under the conditional approval framework. Registry inclusion does not mean an international patient can enrol or that results have confirmed effectiveness."
+    },
+    {
+     "t": "p",
+     "x": "[8] The revised Japanese prescribing information dated September 2026 continues to describe conditional authorisation and specific precautions. [2]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and revision treatment situations",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Progression after multiple cancer treatments"
+    },
+    {
+     "t": "p",
+     "x": "Prior operations, radiation and medicines can alter brain anatomy, wound healing, blood counts and functional reserve. The team must determine whether another intracranial intervention is reasonable rather than assume that recurrence alone justifies virotherapy."
+    },
+    {
+     "t": "h3",
+     "x": "Changes on MRI during treatment"
+    },
+    {
+     "t": "p",
+     "x": "Inflammatory change may make the treated region appear larger or more conspicuous. Conversely, decreased enhancement does not necessarily mean every malignant cell has disappeared. If new neurological symptoms accompany imaging deterioration, emergency evaluation and management take precedence over interpretations of possible immune response."
+    },
+    {
+     "t": "h3",
+     "x": "Difficult anatomy and declining function"
+    },
+    {
+     "t": "p",
+     "x": "Deep or widespread disease may limit the value of targeting a single lesion. Patients with limited independence may face substantial practical burdens from repeated procedures. A multidisciplinary discussion should consider the likelihood of achieving the patient's goals, the risk of further deficits and the availability of supportive care."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and international evidence",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "G47-delta phase I/II, 2022 [9]",
+       "Single-arm study in progressive glioblastoma; median overall survival 7.3 months after last administration, with 38.5% surviving one year from that time point"
+      ],
+      [
+       "Pivotal G47-delta phase II, 2022 [4]",
+       "19 adults with residual or recurrent supratentorial glioblastoma; one-year survival from first treatment was 84.2% (95% CI 60.4–96.6%); median survival 20.2 months from initiation"
+      ],
+      [
+       "CAN-3110 phase I, 2023 [5]",
+       "41 patients with recurrent high-grade glioma; immune-related findings associated with survival. Different agent and early-phase design"
+      ],
+      [
+       "PMDA regulatory assessment, 2023 [10]",
+       "Historical comparison and study-design limitations prevented firm confirmation of efficacy; further comparative assessment required"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The pivotal trial stopped early after meeting its predefined survival endpoint. It did not randomly allocate patients to alternative care. Sixteen participants were alive at one year, and the wide confidence interval reflects the small sample. Patient selection, tumour biology and subsequent care can affect survival. Different starting points for survival measurement also prevent straightforward comparison of the two G47-delta studies. [4,9,10]"
+    },
+    {
+     "t": "p",
+     "x": "These findings justify further investigation, not a universal success percentage. There is insufficient evidence to promise longer life, durable remission or preserved independence to an individual patient."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of oncolytic virus therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, trained specialist teams and careful monitoring are essential. Fever, nausea, vomiting and reduced blood cell counts have been observed with DELYTACT. Blood tests and neurological reviews help identify problems that require intervention. [2,4]"
+    },
+    {
+     "t": "p",
+     "x": "Brain swelling, seizures and intracranial bleeding may occur. In addition to drug-related effects, repeated intracranial procedures carry risks of infection, anaesthetic complications and injury to neurological structures, potentially resulting in permanent disability or death. Inflammatory deterioration may be difficult to distinguish from tumour progression. The possibility of virus-associated infection and exposure requires appropriate specialist precautions."
+    },
+    {
+     "t": "p",
+     "x": "The team should explain written product-specific safety instructions, including contact precautions where applicable and the management of unexpected illness. A serious complication can require admission or discontinuation. Conditional approval reflects remaining evidence uncertainties, not an absence of risk. Sudden neurological decline requires emergency care."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery stage",
+      "Individualised objectives"
+     ],
+     "rows": [
+      [
+       "Immediate observation",
+       "Monitor alertness, neurological function, temperature and symptoms"
+      ],
+      [
+       "Before discharge",
+       "Review wound, blood tests, medicines and the caregiver's ability to assist"
+      ],
+      [
+       "Between planned administrations",
+       "Reassess functional status, imaging and suitability for continued therapy"
+      ],
+      [
+       "Longer-term follow-up",
+       "Monitor tumour status, cognition, mobility, symptoms and care needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation may include physiotherapy, speech and language therapy, occupational therapy and nutritional assistance. Patients should discuss safe mobility and seizure-related restrictions, including driving, with their clinicians. A written plan is particularly important for families living far from the treating centre."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, speech disturbance, a first or prolonged seizure, reduced consciousness or rapidly worsening headache requires immediate emergency care. Fever, persistent vomiting or wound discharge after treatment warrants prompt clinical assessment according to the treating team's instructions."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why consider India for a malignant glioma specialist opinion?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Clarify the diagnosis and existing options"
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary neuro-oncology review in India may help patients understand whether their disease has truly progressed and whether surgery, further radiation, systemic therapy or a supportive approach is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Evaluate facilities and access responsibly"
+    },
+    {
+     "t": "p",
+     "x": "Selected tertiary centres have neurosurgical, radiation oncology and critical care capabilities. Assess whether the specific team can review complex recurrent disease, manage seizures and provide rehabilitation. Accreditation can support a quality assessment but does not demonstrate expertise with a particular investigational biological product."
+    },
+    {
+     "t": "p",
+     "x": "We could not verify DELYTACT marketing authorisation or routine supply in India. Japan's authorisation does not transfer to India. Any claim of access should be checked through the relevant regulatory and institutional channels with written evidence for the exact product and indication. [11]"
+    },
+    {
+     "t": "h3",
+     "x": "Consider timing and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Obtaining a remote specialist opinion before travel can reduce unnecessary disruption to ongoing therapy. If an experimental option is unavailable or inappropriate, established care may be more practical near home. Compare the total financial and personal burden, including treatment interruptions, caregiver support and follow-up. Do not travel while neurological symptoms are unstable. India is discussed here as a possible destination for qualified glioma assessment, not a confirmed destination for this product."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost considerations for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified Indian DELYTACT treatment package or numerical estimate in this guide. Costs for established recurrent glioma care depend on the diagnosis, extent of surgery, imaging, medication, radiation planning, critical care and rehabilitation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential estimate components",
+      "Clarify separately"
+     ],
+     "rows": [
+      [
+       "Consultations and pathology review",
+       "Additional molecular tests and external tissue review"
+      ],
+      [
+       "Neurosurgical and anaesthesia services",
+       "Repeat procedures, unplanned surgery or critical care"
+      ],
+      [
+       "Hospital accommodation and medicines",
+       "Extended stays and treatment-related complications"
+      ],
+      [
+       "Radiation or systemic treatment",
+       "Exact regimen and follow-up requirements"
+      ],
+      [
+       "Research participation, if eligible",
+       "Sponsor-covered services, routine care and patient expenses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask for a written itemised estimate for confirmed services only. Travel, visas, caregiver accommodation and local follow-up may add substantial expense. For research, request the consent document and clarify responsibility for trial-related injury and treatment costs before agreeing to participation."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing a suitable neuro-oncology surgeon and hospital",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for experience in recurrent malignant glioma, image-guided surgery, modern neuropathological diagnosis and emergency management of brain swelling. Ask who will assess suitability for further surgery, interpret post-treatment imaging and coordinate oncology decisions. Confirm that rehabilitation and palliative care can be accessed when necessary."
+    },
+    {
+     "t": "p",
+     "x": "If a centre proposes DELYTACT, request the product's exact identity, applicable regulatory permission, clinician training and written explanation of the evidence and uncertainties. Trial access requires the investigators' independent eligibility decision and appropriate ethics oversight. Do not rely on testimonials, guaranteed survival claims or a generic promise of gene therapy."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning an international treatment journey",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Provide original MRI images, pathology reports, molecular results, operation notes, radiation summaries, chemotherapy history and current prescriptions. Ask your home oncologist about the safety of travel and whether a proposed assessment would interrupt needed treatment."
+    },
+    {
+     "t": "h3",
+     "x": "During assessment abroad"
+    },
+    {
+     "t": "p",
+     "x": "Confirm the medical plan after examination and any necessary investigations. Arrange appropriate language support and a caregiver if cognition or mobility is impaired. If considering research participation, verify the investigator contact, eligibility process and follow-up obligations directly."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain explicit medical clearance before flying. Ask for a discharge summary, imaging, medication plan, emergency contact instructions and the next scheduled review. International travel can increase clinical risks and complicate follow-up after intracranial surgery. Arrange a local oncologist and emergency care pathway before leaving. [12]"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning a specialist opinion with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Searching internationally for options when earlier glioma treatment has fallen short is deeply stressful, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your reports and original scans for independent specialist review of your molecular diagnosis, recurrence pattern and established treatment options. While we facilitate questions about emerging research and regulatory status for therapies like DELYTACT, we never determine trial eligibility, supply the product or promise access, and we provide hospital comparisons and personalised written estimates for confirmed Indian assessments or established care."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist with medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation where needed, admission, discharge and clinically recommended rehabilitation. A dedicated contact coordinates closely with your medical team so your family can focus calmly on care."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help gather medical records, arrange follow-up reviews and plan your safe return. Medical decisions and travel recommendations always rest with qualified doctors, and we endeavour to maintain specialist communication afterwards so you can plan ongoing care confidently. Have scans ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about DELYTACT",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is DELYTACT a conventional chemotherapy drug?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is an oncolytic viral therapy intended to act locally within tumour tissue and stimulate an immune response."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is DELYTACT approved in Japan?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, conditionally for malignant glioma since June 2021 for a seven-year period, with further evidence and safety requirements."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is DELYTACT available in India?"
+    },
+    {
+     "t": "p",
+     "x": "Indian marketing authorisation and routine supply could not be independently confirmed. A Japanese approval does not establish Indian access."
+    },
+    {
+     "t": "h3",
+     "x": "4. Does DELYTACT cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No proven cure can be claimed. Early survival results are encouraging but lack a randomised comparison."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is it suitable for newly diagnosed patients?"
+    },
+    {
+     "t": "p",
+     "x": "The Japanese label requires previous radiation and temozolomide treatment. Initial established care should not be delayed."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is a major tumour resection required each time?"
+    },
+    {
+     "t": "p",
+     "x": "Delivery requires specialist intracranial procedures, which differ from conventional tumour removal. The surgical approach is individually assessed."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will every patient receive six treatments?"
+    },
+    {
+     "t": "p",
+     "x": "No. The authorised maximum is not a requirement; clinical changes or complications may lead to stopping earlier."
+    },
+    {
+     "t": "h3",
+     "x": "8. Why might an MRI look worse after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Inflammation can mimic progression. New symptoms or worsening scans require specialist review, not an assumption that the therapy is working."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can other oncolytic viruses replace DELYTACT?"
+    },
+    {
+     "t": "p",
+     "x": "They are different products with different evidence and regulatory status; they are not interchangeable."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I stop steroids or antiviral medicines before treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Never alter necessary medicines independently. The authorised team reviews interactions, immune status and neurological safety."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can international patients join the Japanese survey?"
+    },
+    {
+     "t": "p",
+     "x": "Eligibility, access and participation conditions must be confirmed with the authorised institution. A registry entry is not an invitation or guarantee."
+    },
+    {
+     "t": "h3",
+     "x": "12. What if I am unsuitable for virotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Discuss established salvage options, other relevant trials and symptom-focused care with a neuro-oncology team."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your imaging, molecular pathology and previous treatment records with us to facilitate a qualified malignant glioma specialist opinion. We can help clarify realistic clinical options and questions about authorised research. This guide is educational and does not replace individual medical advice or offer experimental treatment. Specialist clinical and regulatory review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "DELYTACT Oncolytic Virus Therapy: Glioma Evidence and Approval",
+  "H1": "Oncolytic Virus Therapy for Malignant Glioma (DELYTACT): International Patient Guide",
+  "URL slug": "/neurosurgery/oncolytic-virus-therapy-delytact/",
+  "Primary keyword": "Oncolytic virus therapy for malignant glioma",
+  "Secondary keywords": "DELYTACT glioblastoma; teserpaturev clinical evidence; G47-delta therapy; malignant glioma specialist opinion in India",
+  "Search intent": "Evidence education, regulatory status and specialist assessment",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no commercial offer markup",
+  "Meta description": "Understand DELYTACT oncolytic virus therapy, Japanese conditional approval, glioblastoma research, risks and specialist assessment for international patients."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "PMDA. Delytact injection deliberation and review report, 2021.",
+   "url": "https://www.pmda.go.jp/files/000242808.pdf"
+  },
+  {
+   "n": 2,
+   "text": "PMDA. DELYTACT Japanese prescribing information, September 2026 revision.",
+   "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/430574_4900407X1023_A_01_06"
+  },
+  {
+   "n": 3,
+   "text": "SNO-EANO. Glioblastoma in adults: consensus review, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40827022/"
+  },
+  {
+   "n": 4,
+   "text": "Todo et al. Intratumoral G47-delta phase II trial. Nature Medicine, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35864254/"
+  },
+  {
+   "n": 5,
+   "text": "Ling et al. Oncolytic immunoactivation in glioblastoma. Nature, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37853118/"
+  },
+  {
+   "n": 6,
+   "text": "Reprogramming the immunosuppressive microenvironment through oncolytic HSV: systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42193877/"
+  },
+  {
+   "n": 7,
+   "text": "Advances and future expectations in oncolytic virus therapy: clinical-trial systematic review, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42416515/"
+  },
+  {
+   "n": 8,
+   "text": "Japan Registry of Clinical Trials. DELYTACT use-results comparison survey, jRCT2033210469.",
+   "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2033210469"
+  },
+  {
+   "n": 9,
+   "text": "Todo et al. G47-delta phase I/II study. Nature Communications, 2022.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35864115/"
+  },
+  {
+   "n": 10,
+   "text": "PMDA regulatory review of teserpaturev. The Oncologist, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36917020/"
+  },
+  {
+   "n": 11,
+   "text": "CDSCO. Approved new drugs information.",
+   "url": "https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book. Medical tourism.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

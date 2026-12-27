@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Dural Arteriovenous Fistula Embolisation",
+ "fact_pills": [
+  "Closing a DAVF",
+  "Stop abnormal flow",
+  "Artery, vein or both",
+  "Often general",
+  "Often several hours",
+  "One or more sessions",
+  "Often a few days",
+  "Days to weeks+",
+  "Angiography (DSA)",
+  "Individualised",
+  "Brain vessel team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a catheter reaching a dural fistula"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of blocking material closing a fistula beside a venous sinus",
+   "caption": "Treatment view: blocking material seals the fistula at the sinus."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a dural fistula and swollen brain veins",
+   "caption": "Before treatment: artery blood enters the veins and swells them."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the fistula sealed and normal veins",
+   "caption": "After treatment: the fistula is sealed and the sinus stays open."
+  },
+  "step-1": {
+   "alt": "Illustration of the brain veins and the fistula area"
+  },
+  "step-2": {
+   "alt": "Illustration of a microcatheter in a feeding artery"
+  },
+  "step-3": {
+   "alt": "Illustration of blocking material closing the fistula"
+  },
+  "step-4": {
+   "alt": "Illustration of the brain with the fistula closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Fistula mapped on images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fine catheter reaches the fistula."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fistula sealed from inside."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Final images check the flow."
+  }
+ ]
+}

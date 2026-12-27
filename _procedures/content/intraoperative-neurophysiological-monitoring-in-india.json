@@ -1,0 +1,855 @@
+{
+ "source": "Neuro_199_Intraoperative_Neurophysiological_Monitoring_in_Brain_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 199",
+ "title": "Intraoperative Neurophysiological Monitoring in Brain Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intraoperative neurophysiological monitoring in brain surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When a tumour, aneurysm or other lesion lies near brain structures responsible for movement, sensation, hearing or facial expression, removing or treating it may threaten important neurological functions."
+    },
+    {
+     "t": "p",
+     "x": "Intraoperative neurophysiological monitoring (IONM) uses electrical recordings and, where appropriate, controlled stimulation to evaluate selected nervous system functions during surgery. Changes in these recordings can alert the team to possible injury while there may still be an opportunity to modify the operation. IONM is an adjunct to neurosurgery, not an independent treatment for the underlying disease [1]."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist assessment to clarify which functions are at risk, what monitoring is appropriate and how neurological preservation affects the planned treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Intraoperative neurophysiological monitoring: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Main objective",
+       "Recognise changes in selected neural pathways during an operation"
+      ],
+      [
+       "Common applications",
+       "Selected brain tumour, skull base, vascular and epilepsy procedures"
+      ],
+      [
+       "Monitoring approach",
+       "Electrical stimulation and recording, tailored to structures at risk"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia; selected operations involve awake functional testing"
+      ],
+      [
+       "Operating time",
+       "Depends on the primary operation; monitoring setup and checks add time"
+      ],
+      [
+       "Hospitalisation",
+       "Determined by the brain operation and neurological condition, often several days for elective craniotomy"
+      ],
+      [
+       "Initial recovery",
+       "Frequently several weeks after major surgery; varies considerably"
+      ],
+      [
+       "India stay",
+       "Allow time for assessment, surgery and follow-up; travel only after clearance"
+      ],
+      [
+       "Specialist team",
+       "Cranial neurosurgeon, neuroanaesthetist and qualified neurophysiology personnel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients with haemorrhage or serious neurological disability may need extended care."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and the monitoring principle",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebral motor cortex communicates with muscles through descending pathways, including the corticospinal tract. Sensory pathways carry information in the opposite direction towards the brain. Cranial nerves connect the brain and brainstem to structures controlling facial expression, swallowing, hearing and eye movement."
+    },
+    {
+     "t": "p",
+     "x": "Lesions can displace or infiltrate functioning tissue. Reduced blood supply, compression or traction can affect electrical transmission."
+    },
+    {
+     "t": "p",
+     "x": "Evoked potentials are responses recorded following a controlled stimulus. Other methods record spontaneous electrical activity. By comparing recordings during surgery with baseline responses, the team assesses changes in the particular pathways being tested. Normal readings cannot establish that every brain function is intact. Language, judgement, memory and complex movement initiation may need different assessments [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions where IONM may support brain surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Monitoring objective"
+     ],
+     "rows": [
+      [
+       "Glioma near motor pathways",
+       "Track motor responses while the tumour is removed"
+      ],
+      [
+       "Meningioma near eloquent cortex",
+       "Assess selected pathways during dissection"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Support preservation of facial movement and hearing where feasible"
+      ],
+      [
+       "Other skull base tumours",
+       "Identify and assess vulnerable cranial nerves"
+      ],
+      [
+       "Brainstem or posterior fossa lesions",
+       "Evaluate relevant motor, sensory, auditory or cranial nerve functions"
+      ],
+      [
+       "Intracranial aneurysm or selected vascular malformation",
+       "Detect changes suggesting compromised neural blood supply"
+      ],
+      [
+       "Selected epilepsy procedures",
+       "Record cortical activity and protect important functional areas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "IONM may be particularly valuable when the planned operation approaches motor pathways, cranial nerves, the brainstem or vessels supplying functionally important tissue."
+    },
+    {
+     "t": "p",
+     "x": "Severe pre-existing weakness, hearing loss or neuropathy may make baseline signals difficult to record. Implanted electronic devices, epilepsy history and other medical conditions require individual assessment before electrical stimulation. These factors may lead to modified monitoring or a different strategy rather than automatic exclusion."
+    },
+    {
+     "t": "p",
+     "x": "For a small lesion suitable for observation, monitoring availability does not justify surgery. If the expected neurological or disease-control benefit of an operation is insufficient, a non-operative pathway may be preferable."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, severe abrupt headache, loss of consciousness or a prolonged seizure requires immediate local emergency assessment. Do not postpone emergency care to organise treatment overseas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to monitored surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "IONM does not replace treatment alternatives. The decision first concerns the underlying disease, then how best to perform any indicated operation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Observation and serial imaging",
+       "Selected stable, incidental or low-risk lesions"
+      ],
+      [
+       "Medical treatment",
+       "Symptom control or disease-directed medication where indicated"
+      ],
+      [
+       "Radiotherapy or radiosurgery",
+       "Selected tumours or vascular lesions; suitability depends on pathology and anatomy"
+      ],
+      [
+       "Endovascular treatment",
+       "Alternative to open surgery for suitable vascular disorders"
+      ],
+      [
+       "Conventional microsurgery",
+       "May be reasonable without particular monitoring modalities if pathways are not at substantial risk"
+      ],
+      [
+       "Awake functional mapping",
+       "Tests language and other selected functions that routine evoked potentials cannot measure"
+      ],
+      [
+       "Neuronavigation and intraoperative imaging",
+       "Provide structural guidance; complement but do not replace functional measurements"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A second opinion can clarify trade-offs between disease control and function."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and functional examination",
+       "Establishes baseline movement, sensation, speech and independence"
+      ],
+      [
+       "Brain MRI with appropriate sequences",
+       "Defines lesion anatomy and relationship to important pathways"
+      ],
+      [
+       "Diffusion tractography or functional MRI",
+       "Assists planning in selected cases; does not prove exact functional boundaries"
+      ],
+      [
+       "CT or vascular imaging",
+       "Clarifies skull base anatomy, aneurysms and blood vessels as appropriate"
+      ],
+      [
+       "Audiometry and cranial nerve assessment",
+       "Documents hearing and other functions for skull base operations"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Establishes language and cognitive performance where relevant"
+      ],
+      [
+       "EEG or other electrophysiology",
+       "Selected epilepsy investigations or clarification of baseline function"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Reviews seizure history, implanted devices, medicines and general surgical fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Previous monitoring reports may clarify baseline limitations. Inform clinicians of dental problems, implanted stimulators and all prescribed medicines. Do not independently change anticonvulsants, anticoagulants or other medication."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intraoperative neurophysiological monitoring performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning the monitoring strategy"
+    },
+    {
+     "t": "p",
+     "x": "The neurosurgeon and neurophysiology team identify the pathways at risk and agree on suitable recording methods and how significant changes will be communicated. The anaesthetist plans medication and physiological management compatible with reliable recordings."
+    },
+    {
+     "t": "h3",
+     "x": "Establishing baseline responses"
+    },
+    {
+     "t": "p",
+     "x": "After appropriate preparation, electrodes are positioned to deliver stimuli or record signals from selected nerves, muscles, scalp or exposed neural structures. Baseline responses are obtained when feasible before the relevant surgical manoeuvres. Poor signals may require reassessment of the monitoring strategy."
+    },
+    {
+     "t": "h3",
+     "x": "Tracking function during the operation"
+    },
+    {
+     "t": "p",
+     "x": "Recordings are repeated or observed continuously, depending on the modality. The neurophysiology team considers waveform quality, changes from baseline and potential artefacts."
+    },
+    {
+     "t": "h3",
+     "x": "Responding to a warning"
+    },
+    {
+     "t": "p",
+     "x": "When a concerning change occurs, the team communicates promptly, assesses technical and physiological explanations and reviews recent surgical events. Depending on the cause, the surgeon may modify or pause dissection, reassess blood flow or limit further removal. The anaesthetic team evaluates circulation and other reversible influences."
+    },
+    {
+     "t": "h3",
+     "x": "Final recordings and postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "The monitoring report documents relevant changes, responses and remaining limitations. After surgery, neurological examination and appropriate imaging assess actual function. Stable final responses are encouraging but cannot replace clinical assessment [1]."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of intraoperative monitoring and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Modality",
+      "What it evaluates and important limitations"
+     ],
+     "rows": [
+      [
+       "Motor evoked potentials (MEPs)",
+       "Motor pathway transmission; affected by anaesthesia and muscle relaxation"
+      ],
+      [
+       "Somatosensory evoked potentials (SSEPs)",
+       "Selected sensory pathways; may miss isolated motor injury"
+      ],
+      [
+       "Brainstem auditory evoked potentials (BAEPs)",
+       "Auditory pathway conduction; useful during selected posterior fossa and hearing-preservation procedures"
+      ],
+      [
+       "Free-running electromyography (EMG)",
+       "Spontaneous muscle activity associated with cranial nerve irritation; silence does not prove safety"
+      ],
+      [
+       "Triggered EMG and direct nerve stimulation",
+       "Helps identify particular motor nerves and assess responses"
+      ],
+      [
+       "Facial motor evoked potentials (FMEPs)",
+       "Evaluates facial motor pathway function in selected skull base surgery"
+      ],
+      [
+       "EEG and electrocorticography (ECoG)",
+       "Records electrical brain activity, including selected seizure-related activity"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Multimodal monitoring combines complementary information when more than one pathway is threatened. Direct cortical or subcortical stimulation can additionally help locate functional tissue. These mapping methods answer a different question from ongoing monitoring of pathway integrity [2,3]."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern systems integrate multiple recording channels; corticobulbar recordings assess selected cranial nerve pathways."
+    },
+    {
+     "t": "p",
+     "x": "The 2024 American Society of Neurophysiological Monitoring position statement updates sensory monitoring methods and stresses acquisition quality and qualified interpretation [3]. The 2025 Congress of Neurological Surgeons guidance supports eighth cranial nerve monitoring when hearing preservation is attempted during vestibular schwannoma surgery [4]. The 2026 EANS-EANO glioma guidelines place functional preservation within decisions about tumour resection [5]."
+    },
+    {
+     "t": "p",
+     "x": "Newer work examines the pattern, duration and reversibility of signal changes, rather than relying exclusively on a fixed threshold [9]. Research on automated waveform analysis does not remove the need for expert interpretation. Regulatory authorisation depends on the specific device and jurisdiction; Indian authorisation and hospital availability should be confirmed individually."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex and revision brain surgery with IONM",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumours involving motor pathways"
+    },
+    {
+     "t": "p",
+     "x": "An infiltrating tumour can contain functioning neural tissue. Mapping may identify a boundary beyond which further removal threatens independence. The surgeon may intentionally leave tumour and coordinate additional oncological care."
+    },
+    {
+     "t": "h3",
+     "x": "Revision skull base and posterior fossa surgery"
+    },
+    {
+     "t": "p",
+     "x": "Scar tissue and altered anatomy can make cranial nerves difficult to identify. Earlier hearing or facial deficits may limit useful recordings. Review of previous operative findings helps determine realistic goals, including whether partial removal or another treatment is preferable."
+    },
+    {
+     "t": "h3",
+     "x": "Vascular operations"
+    },
+    {
+     "t": "p",
+     "x": "Signals may deteriorate when circulation to a vulnerable region is compromised. Monitoring should be interpreted with vascular assessment and direct surgical findings; it cannot detect every small infarct or delayed ischaemic event."
+    },
+    {
+     "t": "h3",
+     "x": "Difficult baseline recordings"
+    },
+    {
+     "t": "p",
+     "x": "When meaningful signals cannot be established, the team must acknowledge the resulting uncertainty. An alternative modality, modification of the planned procedure or different treatment may be appropriate. Absence of a recordable response is not evidence that the pathway is safe to sacrifice."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "IONM success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The meaningful outcomes are preservation of neurological function, appropriate recognition of threats and the ability to complete the primary treatment safely. Diagnostic sensitivity describes detection of patients who develop a deficit; specificity describes correct identification of those without the deficit. These are not surgical success percentages."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Supratentorial MEP scoping review, 2021 [6]",
+       "Across 68 studies, persistent signal deterioration was more strongly associated with motor impairment than reversible changes. Sensitivity and warning definitions varied."
+      ],
+      [
+       "Aneurysm clipping meta-analysis, 2019 [7]",
+       "Across 35 studies (4,011 patients), pooled sensitivity/specificity for postoperative deficits were 59%/86% for SSEP, 81%/90% for MEP and 92%/88% for combined monitoring. Study quality and heterogeneity limit certainty."
+      ],
+      [
+       "Facial MEP meta-analysis, 2024 [8]",
+       "In 17 studies of cerebellopontine angle tumours (1,206 participants), sensitivity and specificity for facial outcomes at follow-up were 82% and 93%. Methods and follow-up varied."
+      ],
+      [
+       "Unruptured aneurysm clipping review, December 2026 [9]",
+       "Included 17 studies and 3,222 patients. In individual data from 129 cases, neurological deficits at discharge were less frequent after promptly reversed changes than after persistent signal loss. Observational associations do not prove a universal causal effect."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A warning followed by preserved function may represent successful rescue, not necessarily an erroneous alarm. Conversely, deficits can arise despite stable recordings. Evidence from one lesion type should not be extrapolated to every brain operation. Discuss the likely functional outcomes of your particular treatment, including the possibility of planned residual disease."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intraoperative neurophysiological monitoring",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Careful assessment, appropriate electrode placement, coordinated anaesthesia and trained interpretation help manage monitoring-related risks. Temporary skin irritation or soreness at recording sites may occur. Needle electrodes can cause minor bleeding or infection. Electrical motor stimulation can cause involuntary movement and mouth or tongue injury; the team uses appropriate precautions."
+    },
+    {
+     "t": "p",
+     "x": "Seizures and stimulation-related injury are possible. Patients with implanted electrical devices or relevant neurological conditions require individual precautions. Monitoring signals can change because of medication, blood pressure, temperature or technical interference, as well as actual neural injury. Missed warnings and unnecessary alerts remain possible."
+    },
+    {
+     "t": "p",
+     "x": "The underlying brain operation carries its own risks, including bleeding, infection, stroke, seizures, fluid leakage, lasting motor or cognitive impairment and death. IONM cannot eliminate these risks. Your specialists should explain what can be monitored reliably, the limitations for your condition and how findings may influence the extent of treatment."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives after the underlying operation"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological checks, pain control and imaging when indicated"
+      ],
+      [
+       "First week",
+       "Wound review, mobility assessment and assistance with daily tasks"
+      ],
+      [
+       "Weeks 2–6",
+       "Gradual activity, fatigue management and tailored rehabilitation"
+      ],
+      [
+       "Following months",
+       "Review of neurological recovery, disease control and return to work"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Motor weakness may require physiotherapy and occupational therapy. Facial weakness may need eye protection and specialist rehabilitation; hearing change warrants audiological review. Speech or swallowing difficulties require appropriate assessment. Even if monitoring was reassuring, attend scheduled reviews and follow the prescribed medication plan."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, new speech difficulty, severe or rapidly worsening headache, repeated seizures, reduced consciousness, chest pain or breathlessness require emergency care. Fever, wound discharge or fluid leakage requires prompt medical assessment. Do not fly with unresolved neurological deterioration or other complications."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brain surgery with intraoperative neurophysiological monitoring?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to multidisciplinary expertise"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian neuroscience centres offer specialised tumour, vascular and skull base surgery with neuroanaesthesia and neurophysiology support. CMC Vellore's neuroanaesthesia department describes motor and sensory recordings, cranial nerve monitoring and functional mapping among its services [10]. This example does not establish nationwide availability."
+    },
+    {
+     "t": "h3",
+     "x": "Appropriate technology selection"
+    },
+    {
+     "t": "p",
+     "x": "A hospital that can provide both motor and sensory monitoring may be suitable for operations threatening multiple pathways. Hearing-preservation surgery requires a different configuration, while awake language testing calls for appropriate personnel and patient preparation. Ask whether the proposed modalities are available on the actual operative date."
+    },
+    {
+     "t": "h3",
+     "x": "Integrated treatment alternatives"
+    },
+    {
+     "t": "p",
+     "x": "Multidisciplinary opinions can compare observation, surgery, radiosurgery and endovascular treatment for suitable lesions."
+    },
+    {
+     "t": "h3",
+     "x": "Cost and quality considerations"
+    },
+    {
+     "t": "p",
+     "x": "International patients may find competitively priced treatment, but quotations should account for monitoring personnel, disposable electrodes, specialised anaesthesia and possible intensive care. Compare the entire treatment pathway, including rehabilitation and travel. NABH provides a directory for checking relevant accreditation status [11]; accreditation is not a guarantee of results."
+    },
+    {
+     "t": "h3",
+     "x": "Recovery and international support"
+    },
+    {
+     "t": "p",
+     "x": "Consider centres with neurological rehabilitation, neurocritical care, audiology and access to oncology when indicated. Scheduling must remain compatible with the urgency of your diagnosis; emergency neurological conditions need treatment locally."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of intraoperative neurophysiological monitoring in brain surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The total quotation depends principally on the brain operation, lesion complexity, anaesthesia, duration, monitoring modalities, staff, consumables, inpatient stay and rehabilitation. Monitoring may be included in the surgical quotation or charged separately."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential inclusions",
+      "Confirm separately"
+     ],
+     "rows": [
+      [
+       "Primary surgery and anaesthesia",
+       "Additional or staged procedures"
+      ],
+      [
+       "Specified monitoring modalities and staff",
+       "Additional channels, disposables or specialised mapping"
+      ],
+      [
+       "Routine inpatient care and tests",
+       "Extended intensive care, advanced imaging and unexpected treatment"
+      ],
+      [
+       "Standard postoperative review",
+       "Rehabilitation, oncology treatment and follow-up abroad"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request a personalised written estimate identifying the planned modalities and whether changes to the monitoring strategy affect fees. Budget for the attendant, accommodation, travel and possible extended recovery. A lower monitoring charge is not proof of equivalent expertise."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evaluate experience with your specific condition, not simply the number of monitoring channels offered. Ask who interprets recordings, how the team handles alerts and whether qualified personnel will be available throughout the relevant operation. Confirm neuroanaesthesia experience, equipment support, emergency imaging, intensive care and rehabilitation."
+    },
+    {
+     "t": "p",
+     "x": "For tumour surgery, ask what degree of removal is intended and whether functional findings may change that goal. For vestibular schwannoma, establish whether hearing preservation is realistic. For vascular surgery, ask how electrical findings complement blood-flow assessment. Request a monitoring summary and postoperative functional evaluation for your records."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your monitored brain surgery journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travel"
+    },
+    {
+     "t": "p",
+     "x": "Share original MRI, CT or angiographic images, reports, medication lists, previous operative and monitoring records, and details of existing functional limitations. Confirm medical fitness for travel."
+    },
+    {
+     "t": "h3",
+     "x": "During your stay"
+    },
+    {
+     "t": "p",
+     "x": "The team reassesses your condition and confirms the operative plan. Arrange an attendant who understands your communication, mobility or hearing needs. Keep accommodation and return bookings flexible in case recovery takes longer."
+    },
+    {
+     "t": "h3",
+     "x": "Preparing to return home"
+    },
+    {
+     "t": "p",
+     "x": "Obtain clinical clearance for flying, considering neurological stability, intracranial air where relevant, seizure control and clot risk during prolonged travel [12]. Carry the discharge summary, imaging, pathology if applicable, operative and monitoring reports, medication instructions and rehabilitation plan. Arrange follow-up with a local neurosurgeon and other relevant specialists."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning monitored brain surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Protecting movement, hearing and independence during brain surgery is deeply personal, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your scans, medical reports and prior operative records for specialist review and second opinions. We compare treatment alternatives, identify teams with strong intraoperative monitoring expertise and postoperative support, and obtain personalised written quotations clarifying monitoring charges, admission, rehabilitation and potential additional costs."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we arrange medical visa documentation for patient and attendant, airport transfers, suitable accommodation, appointments, interpretation where required, and admission and discharge logistics. A dedicated contact eases communication with your treating team so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up consultations, operative and neurophysiology reports, and safe return planning. Medical decisions and fitness-to-travel assessments always remain with your doctors, and we support specialist communication afterwards. Have reports ready? Send us your query today to begin."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about IONM in brain surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is IONM a separate brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is an assessment technique used during selected operations to help guide decisions about vulnerable neural pathways."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does monitoring prevent every neurological complication?"
+    },
+    {
+     "t": "p",
+     "x": "No. It may alert clinicians to certain threats, but it cannot monitor all functions or guarantee that injury will be avoided."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will I need to be awake?"
+    },
+    {
+     "t": "p",
+     "x": "Many motor and sensory recordings are performed under general anaesthesia. Awake testing may be necessary for selected language or cognitive mapping."
+    },
+    {
+     "t": "h3",
+     "x": "4. What happens if a signal disappears?"
+    },
+    {
+     "t": "p",
+     "x": "The team evaluates technical, anaesthetic, circulatory and surgical causes. They may alter or interrupt the operation, depending on the findings."
+    },
+    {
+     "t": "h3",
+     "x": "5. Are electrodes implanted permanently?"
+    },
+    {
+     "t": "p",
+     "x": "Routine monitoring electrodes are temporary and removed after use. They are distinct from therapeutic implanted devices such as deep brain stimulators."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can hearing be monitored during acoustic neuroma surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Selected auditory recordings can support hearing preservation. The likelihood of retaining useful hearing depends on tumour anatomy and baseline hearing."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can IONM monitor speech during general anaesthesia?"
+    },
+    {
+     "t": "p",
+     "x": "Routine MEPs and SSEPs cannot establish normal language function. Appropriate awake language tasks may be needed for tumours near language networks."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can monitoring be used if I already have paralysis?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Severe weakness may prevent reliable motor responses. The team will assess alternatives and explain the limitations before surgery."
+    },
+    {
+     "t": "h3",
+     "x": "9. Does stable monitoring mean the tumour was completely removed?"
+    },
+    {
+     "t": "p",
+     "x": "No. Monitoring evaluates selected functions, not tumour extent. Imaging and the operative findings address removal."
+    },
+    {
+     "t": "h3",
+     "x": "10. Is monitoring included in the surgery cost?"
+    },
+    {
+     "t": "p",
+     "x": "This varies. Ask for an itemised quotation describing the modalities, staff and consumables included."
+    },
+    {
+     "t": "h3",
+     "x": "11. Will monitoring shorten my hospital stay?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Recovery depends on the underlying disease, operation, neurological findings and postoperative complications."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can my local doctor obtain the monitoring results?"
+    },
+    {
+     "t": "p",
+     "x": "Request the final neurophysiology report with the operative and discharge records so your local team can interpret findings in clinical context."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain surgery with IONM in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your medical reports, original imaging and functional concerns with Dr Dheeraj Bojwani Consultants. We facilitate specialist opinions, suitable hospital options, personalised estimates and international coordination. The treating team determines whether monitoring is indicated and which modalities are appropriate."
+    },
+    {
+     "t": "p",
+     "x": "This guide is for patient education, not individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intraoperative Neuromonitoring in Brain Surgery in India",
+  "H1": "Intraoperative Neurophysiological Monitoring in Brain Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/intraoperative-neurophysiological-monitoring-in-in dia/",
+  "Primary keyword": "Intraoperative neurophysiological monitoring in India",
+  "Secondary keywords": "IONM in brain surgery; intraoperative neuromonitoring India; monitored brain surgery cost",
+  "Search intent": "Clinical education and international treatment planning",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList",
+  "Meta description": "Understand intraoperative neurophysiological monitoring in brain surgery in India, clinical evidence, safety, cost factors and international patient coordination."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Intraoperative neuromonitoring in intracranial surgery. BJA Education, 2024.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11026914/"
+  },
+  {
+   "n": 2,
+   "text": "ASNM position statement: intraoperative motor evoked potential monitoring, 2013.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24055297/"
+  },
+  {
+   "n": 3,
+   "text": "ASNM updated position statement: intraoperative somatosensory evoked potential monitoring, 2024.",
+   "url": "https://doi.org/10.1007/s10877-024-01201-x"
+  },
+  {
+   "n": 4,
+   "text": "CNS updated guidelines: cranial nerve monitoring in vestibular schwannoma surgery, 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40470951/"
+  },
+  {
+   "n": 5,
+   "text": "EANS-EANO guidelines on extent of resection in gliomas, 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noaf217"
+  },
+  {
+   "n": 6,
+   "text": "Motor evoked potential warning criteria in supratentorial surgery: scoping review, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34199853/"
+  },
+  {
+   "n": 7,
+   "text": "Evoked potential monitoring during adult aneurysm clipping: diagnostic accuracy meta-analysis, 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30760514/"
+  },
+  {
+   "n": 8,
+   "text": "Predictive value of facial motor evoked potentials in cerebellopontine angle tumour surgery, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39178552/"
+  },
+  {
+   "n": 9,
+   "text": "Comparative outcomes of IONM modalities in unruptured intracranial aneurysm clipping: meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41537663/"
+  },
+  {
+   "n": 10,
+   "text": "CMC Vellore. Neuroanaesthesia and neurophysiology services.",
+   "url": "https://www.cmch-vellore.edu/neuro-anaesthesia/"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Accredited healthcare organisation directory.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book. Medical tourism, 2026 edition.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

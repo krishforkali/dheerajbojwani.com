@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Decompressive Craniectomy",
+ "fact_pills": [
+  "Relieve pressure",
+  "One or both sides",
+  "General",
+  "Often several hours",
+  "Days to weeks+",
+  "Later cranioplasty",
+  "Weeks to months+",
+  "After clearance",
+  "Brain + ICU team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the brain with a protective patch after bone removal"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a loose patch over the brain with the bone kept out",
+   "caption": "Surgical view: a loose patch covers the brain, the bone stays out."
+  },
+  "before": {
+   "alt": "Illustrated front view of a swollen brain inside a closed skull",
+   "caption": "Before surgery: the swollen brain has no space in the skull."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with the bone removed and a dural patch",
+   "caption": "After surgery: the brain has room to swell safely."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of the bone flap being lifted away"
+  },
+  "step-3": {
+   "alt": "Illustration of a patch being placed over the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed scalp wound"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Opening planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Bone flap removed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Covering enlarged with a patch."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scalp closed without the bone."
+  }
+ ]
+}

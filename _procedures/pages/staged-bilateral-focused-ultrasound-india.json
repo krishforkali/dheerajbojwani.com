@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Staged Bilateral Focused Ultrasound",
+ "fact_pills": [
+  "Tremor or Parkinson’s",
+  "Two sessions",
+  "VIM thalamus",
+  "Pallidothalamic tract",
+  "Months apart",
+  "Usually awake",
+  "Several hours each",
+  "Day care or overnight",
+  "Days to weeks+",
+  "Separate travel plans",
+  "Movement + MRI team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an ultrasound helmet treating both sides of the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated front view of the brain with a first treated spot and beams at the second side",
+   "caption": "Treatment view: beams reach the second side after the first has healed."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with one treated side and one active side",
+   "caption": "Before the second session: one side is treated, one is still active."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a treated spot on each side",
+   "caption": "After the second session: both sides have a small treated spot."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient in a scanner taking part in a hand test"
+  },
+  "step-2": {
+   "alt": "Illustration of an ultrasound beam reaching the second side"
+  },
+  "step-3": {
+   "alt": "Illustration of ultrasound focused on the second target"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient sitting up with a cup and a pen"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "First side treated and reviewed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Second target identified."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Second side treated."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Patient checked before discharge."
+  }
+ ]
+}

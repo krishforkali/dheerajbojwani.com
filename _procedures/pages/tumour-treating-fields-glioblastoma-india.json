@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Tumour Treating Fields for Glioblastoma",
+ "fact_pills": [
+  "Added tumour control",
+  "Scalp arrays",
+  "Mainly at home",
+  "Usually not needed",
+  "Most of the day",
+  "Daily for months",
+  "Scalp irritation",
+  "Brain tumour team",
+  "Access unconfirmed",
+  "Individualised"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a person wearing scalp arrays joined to a portable device"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of electric fields passing from scalp arrays into the brain",
+   "caption": "Treatment view: electric fields pass through the skull to the tumour."
+  },
+  "before": {
+   "alt": "Illustrated side view of the brain with dividing tumour cells",
+   "caption": "Before treatment: tumour cells keep dividing."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with electric fields from scalp arrays",
+   "caption": "After treatment starts: the fields aim to slow cell division."
+  },
+  "step-1": {
+   "alt": "Illustration of array positions marked on the scalp"
+  },
+  "step-2": {
+   "alt": "Illustration of arrays being placed on the scalp"
+  },
+  "step-3": {
+   "alt": "Illustration of a portable field generator in a bag"
+  },
+  "step-4": {
+   "alt": "Illustration of a person walking with the device"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Array positions planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Arrays fitted on the scalp."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Portable device connected."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Device worn in daily life."
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "source": "Neuro_186_Gamma_Knife_Treatment_for_Vestibular_Schwannoma_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 186",
+ "title": "Gamma Knife Treatment for Vestibular Schwannoma in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of Gamma Knife treatment for vestibular schwannoma",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Unilateral hearing loss, tinnitus or imbalance may reveal a vestibular schwannoma (acoustic neuroma). Usually benign and slow-growing, it can affect important cranial nerves and the brainstem."
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife radiosurgery uses precisely focused external radiation to inhibit tumour growth without an open cranial operation. It does not remove the tumour immediately, and the primary goal is sustained control rather than restoration of hearing already lost. Some tumours remain unchanged in size after successful treatment."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist opinions for international patients to establish whether observation, radiosurgery, fractionated radiotherapy or surgical removal offers the most appropriate balance of tumour control and functional preservation. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Gamma Knife treatment: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Diagnosis",
+       "Vestibular schwannoma (acoustic neuroma)"
+      ],
+      [
+       "Treatment objective",
+       "Long-term tumour growth control with preservation of neurological function where possible"
+      ],
+      [
+       "Approach",
+       "Focused cobalt-60 gamma radiation; no tumour incision"
+      ],
+      [
+       "Typical candidates",
+       "Selected small or medium tumours without significant brainstem compression"
+      ],
+      [
+       "Anaesthesia",
+       "Local anaesthesia for frame fixation if used; sedation when appropriate"
+      ],
+      [
+       "Treatment duration",
+       "Often one day, with several hours for imaging, planning and radiation delivery"
+      ],
+      [
+       "Hospitalisation",
+       "Often outpatient or short observation; admission depends on symptoms and medical needs"
+      ],
+      [
+       "Initial recovery",
+       "Usually days; balance symptoms may need longer rehabilitation"
+      ],
+      [
+       "International stay",
+       "Several days or longer for evaluation, treatment and clearance"
+      ],
+      [
+       "Specialists",
+       "Skull base neurosurgeon, radiation oncologist, neuro-otologist, audiologist and medical physicist"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates apply to stable elective patients; individual requirements vary."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding vestibular schwannoma anatomy and symptoms",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vestibular schwannomas arise from Schwann cells surrounding the vestibular portion of the eighth cranial nerve. This nerve carries balance information; its neighbouring cochlear division carries hearing signals. Growth commonly starts in the internal auditory canal and may extend into the cerebellopontine angle, an area beside the brainstem."
+    },
+    {
+     "t": "p",
+     "x": "Hearing can decline even when a tumour shows little measurable growth. Speech discrimination may deteriorate disproportionately to the ability to detect tones. Tinnitus and imbalance can persist independently of tumour size."
+    },
+    {
+     "t": "p",
+     "x": "The nearby facial nerve controls facial movement, while the trigeminal nerve carries facial sensation. Larger tumours can compress these nerves or impede cerebrospinal fluid circulation, causing hydrocephalus. The Koos grading system describes anatomical extent, from lesions confined to the auditory canal to tumours displacing the brainstem. Size and grade inform treatment but do not replace a clinical assessment. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Situations where Gamma Knife treatment may be considered",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Growing intracanalicular tumour",
+       "Control further enlargement in a selected patient"
+      ],
+      [
+       "Small or medium cerebellopontine angle tumour",
+       "Limit growth without open resection"
+      ],
+      [
+       "Residual tumour after planned subtotal removal",
+       "Control the remaining defined target"
+      ],
+      [
+       "Recurrent tumour after surgery",
+       "Avoid repeat dissection when radiation is appropriate"
+      ],
+      [
+       "Medical conditions increasing surgical risk",
+       "Offer a non-incisional option if anatomy permits"
+      ],
+      [
+       "Selected bilateral or NF2-related tumours",
+       "Individualised control within a specialist hearing-preservation strategy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Not every schwannoma requires treatment. Radiosurgery cannot rapidly relieve dangerous brainstem compression."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for Gamma Knife?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The team considers serial tumour growth, size and shape, brainstem contact, current hearing, age, other illnesses and the patient's personal priorities. Many suitable lesions are under approximately 3 cm in maximum diameter, but there is no universal size threshold."
+    },
+    {
+     "t": "p",
+     "x": "For a newly diagnosed, small lesion with manageable symptoms, scheduled imaging and hearing surveillance may be reasonable. A growing tumour, or a lesion likely to become more difficult to treat as it enlarges, may justify intervention. Patients with only one useful hearing ear deserve particular care when discussing potential hearing decline."
+    },
+    {
+     "t": "p",
+     "x": "Significant hydrocephalus, severe brainstem compression or progressive neurological impairment usually changes the priorities. Severe headache with vomiting, reduced alertness, sudden inability to walk or new weakness requires urgent assessment locally. Sudden hearing loss also warrants prompt local otological assessment; it should not be attributed automatically to a known tumour. Do not delay time-sensitive care to arrange international travel. [1,3]"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Management option",
+      "When it may be appropriate"
+     ],
+     "rows": [
+      [
+       "Active surveillance",
+       "Small, stable or incidentally discovered tumours with manageable symptoms"
+      ],
+      [
+       "Hearing rehabilitation",
+       "Hearing aids, routing devices or selected implantable hearing systems; does not control growth"
+      ],
+      [
+       "Vestibular rehabilitation",
+       "Persistent balance problems, with or without tumour treatment"
+      ],
+      [
+       "Microsurgical resection",
+       "Significant mass effect, selected growing lesions or preference for removal"
+      ],
+      [
+       "LINAC or robotic radiosurgery",
+       "Alternative stereotactic radiation platforms with suitable expertise"
+      ],
+      [
+       "Fractionated stereotactic radiotherapy",
+       "Selected anatomy where dividing radiation into sessions is appropriate"
+      ],
+      [
+       "Subtotal resection followed by surveillance or SRS",
+       "Selected larger tumours where nerve preservation is a priority"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The V-REX randomised study found greater reduction in tumour volume after upfront radiosurgery compared with initial monitoring over four years. Clinical outcomes did not show clear superiority of immediate treatment. Many patients assigned to monitoring avoided intervention during the study period."
+    },
+    {
+     "t": "p",
+     "x": "[4]"
+    },
+    {
+     "t": "p",
+     "x": "Medicines may help particular symptoms but do not routinely eliminate a sporadic vestibular schwannoma. In NF2-related schwannomatosis, specialist teams may consider systemic treatment such as bevacizumab for selected progressive lesions. It is not routine treatment for sporadic disease. [1]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain and internal auditory canal MRI",
+       "Defines lesion anatomy, extent and relationship to the brainstem"
+      ],
+      [
+       "Previous MRI examinations",
+       "Establishes growth trajectory and distinguishes stable from progressive disease"
+      ],
+      [
+       "Pure-tone audiometry",
+       "Measures hearing thresholds across frequencies"
+      ],
+      [
+       "Speech discrimination testing",
+       "Documents ability to understand words and establishes baseline useful hearing"
+      ],
+      [
+       "Cranial nerve and balance assessment",
+       "Records facial movement, sensation, gait and vestibular symptoms"
+      ],
+      [
+       "High-resolution planning MRI and CT as appropriate",
+       "Supports precise anatomical target definition and stereotactic localisation"
+      ],
+      [
+       "Medical assessment",
+       "Reviews MRI compatibility, medications, contrast considerations and procedural tolerance"
+      ],
+      [
+       "Genetic assessment when indicated",
+       "Evaluates possible NF2-related schwannomatosis in bilateral, familial or unusually young presentations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Typical imaging may establish the working diagnosis without a biopsy. Atypical lesions require further specialist review because meningioma and other skull base conditions may mimic a schwannoma. Bring original DICOM images, not only reports."
+    },
+    {
+     "t": "p",
+     "x": "Hearing is assessed in both ears. The Gardner-Robertson and AAO-HNS classifications combine hearing thresholds and speech understanding to categorise functional hearing; different classifications may yield different published estimates."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is Gamma Knife treatment performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Clinical review and preparation"
+    },
+    {
+     "t": "p",
+     "x": "The treating team confirms the diagnosis, indication and expected benefits, documents neurological and hearing status, and explains alternatives and consent."
+    },
+    {
+     "t": "h3",
+     "x": "Immobilisation and imaging"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the equipment and treatment protocol, a stereotactic head frame or a fitted mask provides precise positioning. Frame placement generally uses local anaesthesia. Additional imaging identifies the tumour and adjacent cochlea, brainstem and other sensitive structures."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised planning"
+    },
+    {
+     "t": "p",
+     "x": "The multidisciplinary team outlines the target and structures requiring protection. Medical physicists help calculate and verify the radiation distribution. The team verifies clinical and safety requirements before approval."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation delivery"
+    },
+    {
+     "t": "p",
+     "x": "Multiple beams converge within the selected target. Treatment is not felt as heat or cutting. Staff monitor the patient and communicate throughout the session. The duration depends on target size and planning requirements."
+    },
+    {
+     "t": "h3",
+     "x": "Observation and discharge"
+    },
+    {
+     "t": "p",
+     "x": "After treatment, the frame is removed if used, symptoms are assessed and the patient receives discharge instructions. No radiation source remains in the body."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of radiosurgery and relevant treatment techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Role and limitations"
+     ],
+     "rows": [
+      [
+       "Single-session Gamma Knife",
+       "Established approach for many appropriately sized lesions"
+      ],
+      [
+       "Frame-based stereotaxy",
+       "Rigid positioning with local anaesthesia; suitability depends on individual circumstances"
+      ],
+      [
+       "Mask-based Gamma Knife",
+       "Available on compatible systems; may enable selected multi-session schedules"
+      ],
+      [
+       "Hypofractionated stereotactic radiation",
+       "Divides treatment across a few sessions; possible option near sensitive structures"
+      ],
+      [
+       "Conventionally fractionated stereotactic radiotherapy",
+       "More sessions; selected patients may benefit from this different planning strategy"
+      ],
+      [
+       "Postoperative radiosurgery",
+       "Treats residual or recurrent tumour after assessment of surgical findings"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Contemporary radiosurgery aims to limit unnecessary exposure to the cochlea and neighbouring cranial nerves while achieving tumour control. Dose selection is a specialist decision. The 2025 CNS guideline update supports considering cochlear dose constraints for hearing preservation. [3] No platform has established universal superiority."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Current planning incorporates detailed MRI, three-dimensional dose calculations and equipment-specific accuracy checks. Compatible mask-based systems may use motion monitoring to interrupt treatment if positioning is outside accepted limits. A well-designed plan accounts for proximity to the cochlea rather than assuming that all nearby tissue can be spared entirely."
+    },
+    {
+     "t": "p",
+     "x": "A June 2026 retrospective series of 286 Gamma Knife patients reported an association between higher cochlear radiation exposure and later hearing loss. [5] This reinforces careful planning but cannot establish a universally safe cochlear dose. Tumour geometry and baseline hearing also affect the result."
+    },
+    {
+     "t": "p",
+     "x": "A November 2026 study explored MRI radiomics and automated segmentation to predict longer-term response. [6] Such prediction models remain research tools requiring independent validation before routine patient selection. They cannot guarantee a particular tumour response or hearing outcome."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, residual tumours and repeat treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Large or cystic lesions may produce pressure symptoms or change volume unpredictably. A skull base team may recommend decompression with intentional preservation of a thin residual portion near critical nerves. Later surveillance or targeted radiation can be considered according to residual growth and neurological status."
+    },
+    {
+     "t": "p",
+     "x": "Temporary enlargement after radiosurgery, sometimes termed pseudoprogression, may reflect treatment-related changes rather than genuine failure. Serial scans, the timing of enlargement and clinical findings help determine whether observation is safe. New hydrocephalus or symptomatic compression requires prompt evaluation regardless of the suspected cause."
+    },
+    {
+     "t": "p",
+     "x": "Persistent growth after radiation may warrant salvage microsurgery or repeat radiosurgery. Prior radiation plans must be reviewed to estimate cumulative exposure; later surgery may be more technically difficult. [3,7] Bilateral tumours, NF2-related disease and previously irradiated lesions require individual strategies with particular attention to remaining hearing and lifelong surveillance."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tumour control usually means stable or reduced lesion size, or freedom from further intervention, depending on the study. It is not synonymous with hearing preservation, elimination of tinnitus or a cure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence and population",
+      "Reported outcome"
+     ],
+     "rows": [
+      [
+       "2017 ISRS guideline, published single-fraction SRS series",
+       "Five-year tumour control ranged from 90% to 99% in contemporary dose series [2]"
+      ],
+      [
+       "2026 long-term Gamma Knife cohort of 749 adults with sporadic tumours",
+       "Estimated freedom from salvage treatment was 96% at five years, 92% at ten and 91% at fifteen years [8]"
+      ],
+      [
+       "2025 CNS hearing guideline update, patients with serviceable hearing before radiosurgery",
+       "Estimated retention of useful hearing: 71% at two years, 59% at five and 38% at ten [9]"
+      ],
+      [
+       "2025 CNS update, initial observation with useful hearing",
+       "Estimated retention: 78% at two years, 59% at five and 47% at ten [9]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The long-term Gamma Knife cohort was observational, with a median seven-year follow-up among patients not requiring salvage treatment. Only 125 patients remained at risk at the fifteen-year estimate. Hearing figures in the guideline pool different study populations and radiation approaches; they are not a randomised comparison proving observation is better for every patient. Baseline hearing, age, tumour volume, selection criteria and follow-up completeness affect estimates."
+    },
+    {
+     "t": "p",
+     "x": "The July 2026 evidence review similarly notes that radiographic control does not guarantee clinical improvement. [10] Ask for separate estimates of tumour control, useful hearing, facial function and need for additional treatment."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of Gamma Knife treatment",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised assessment, precise planning and treatment verification help manage radiation-related risks. Temporary headache, fatigue, nausea, local discomfort at frame sites or a short-lived increase in dizziness may occur."
+    },
+    {
+     "t": "p",
+     "x": "Hearing may deteriorate gradually even with satisfactory tumour control, and the change can be permanent. Less commonly, facial numbness, facial weakness, worsening balance, swelling around the tumour or hydrocephalus may require additional assessment and treatment. Radiation injury to nearby structures and the need for later surgery are important considerations. Serious neurological injury is possible, particularly when anatomy or prior treatments limit safe planning."
+    },
+    {
+     "t": "p",
+     "x": "A very small long-term risk of radiation-associated malignancy or malignant transformation has been reported; individual counselling is especially important in younger patients and those with genetic predisposition. Severe new neurological symptoms require urgent local medical evaluation rather than waiting for a routine follow-up scan. [1,2,3]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Period",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Observation, symptom review and safe transport with an attendant when advised"
+      ],
+      [
+       "First few days",
+       "Rest as needed, gradual return to routine and frame-site care if applicable"
+      ],
+      [
+       "Following weeks",
+       "Progressive activity, balance rehabilitation and hearing support as appropriate"
+      ],
+      [
+       "First follow-up months",
+       "Clinical review, audiometry and MRI at intervals prescribed by the treating team"
+      ],
+      [
+       "Long-term follow-up",
+       "Continued imaging and hearing surveillance, even when tumour size is stable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avoid driving while dizzy or sedated and follow the treating team's advice about work and exercise. Do not discontinue prescribed medicines without guidance. Rehabilitation may improve balance compensation, but it cannot guarantee hearing restoration."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assistance for severe headache with repeated vomiting, marked drowsiness, new facial or limb weakness or sudden major gait deterioration. New hearing loss, worsening facial sensation or persistent vertigo should be assessed promptly. Late effects can occur after patients have returned home."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for Gamma Knife treatment?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary assessment"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian tertiary centres offer dedicated stereotactic radiosurgery and skull base care. An appropriate programme brings together neurosurgery, radiation oncology, otology, neuroradiology and medical physics."
+    },
+    {
+     "t": "h3",
+     "x": "Appropriate treatment options"
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife may be considered alongside LINAC-based treatment, fractionated radiation and microsurgical approaches. An independent review of imaging and audiometry can clarify whether observation remains reasonable. Larger tumours require access to decompression and hydrocephalus management."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation safety and infrastructure"
+    },
+    {
+     "t": "p",
+     "x": "India regulates radiotherapy facilities through the Atomic Energy Regulatory Board (AERB). [11] Confirm the centre's current regulatory consent, equipment and quality assurance programme. Official Indian institutional information identifies Gamma Knife services for vestibular schwannoma at selected centres. [12] Individual availability and appointments must still be confirmed. Check accreditation and specialist credentials without assuming guaranteed outcomes."
+    },
+    {
+     "t": "h3",
+     "x": "Practical planning"
+    },
+    {
+     "t": "p",
+     "x": "For patients who are medically stable, a single-session pathway may reduce the time needed away from home compared with an open operation or a longer radiation course. Potential affordability should be judged using comparable written estimates, not advertised discounts. A plan for local MRI and hearing tests after return is essential because the effects of radiation unfold over years."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of Gamma Knife treatment in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the diagnostic workup, treatment complexity, radiation schedule, hospital setting and whether previous surgery or radiation requires additional review. Ask for a personalised written estimate that specifies whether planning MRI, audiometry, frame or mask preparation, treatment planning, medical physics checks, specialist fees and observation are included."
+    },
+    {
+     "t": "p",
+     "x": "Confirm separately the costs of additional consultations, sedation, medication, unexpected admission, rehabilitation and any subsequent procedures. Follow-up MRI and audiograms may be billed independently. Travel, accommodation, interpretation and an attendant's expenses are part of the overall budget."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a team with experience treating vestibular schwannomas and access to both surgical and non-surgical opinions. Ask how the team assesses tumour growth, baseline hearing and brainstem compression, and how treatment plans are reviewed by medical physicists. Request a clear explanation of the intended endpoint and how the cochlea and adjacent nerves will be protected."
+    },
+    {
+     "t": "p",
+     "x": "Confirm access to audiology, vestibular rehabilitation, emergency neurological assessment and referral for salvage surgery if necessary. The centre should provide a written treatment summary, imaging schedule and contact pathway for complications. For a patient with one hearing ear, previous radiation or bilateral tumours, experience managing these specific complexities matters more than general claims about the equipment."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your Gamma Knife treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "What to organise"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Share dated MRI studies, audiograms, clinical history and previous radiation or operative reports"
+      ],
+      [
+       "Specialist consultation",
+       "Confirm diagnosis, suitability, alternatives and expected hearing outcomes"
+      ],
+      [
+       "Travel preparation",
+       "Arrange visa documentation, medical clearance and an attendant if advised"
+      ],
+      [
+       "In India",
+       "Complete required assessment, planning imaging, treatment and observation"
+      ],
+      [
+       "Before returning home",
+       "Obtain treatment summary, medication instructions and fitness-to-travel assessment"
+      ],
+      [
+       "After return",
+       "Arrange local MRI, hearing assessments, rehabilitation and specialist review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not book non-refundable travel before the preliminary clinical review. The review may recommend local observation or another treatment instead. Flight clearance depends on symptoms and the treating team's assessment."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning Gamma Knife treatment with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A vestibular schwannoma diagnosis raises delicate questions about hearing and balance, yet you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send your original MRI images and hearing tests for specialist review and second opinions. We explain recommended management options clearly and arrange personalised written estimates specifying which diagnostic tests, planning procedures and follow-up visits are included, without guaranteeing hearing preservation, tumour control, a visa or specific treatment dates."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we help with medical visa documentation for patient and attendant, airport transfers, comfortable accommodation, appointments, interpretation, hospital admission, discharge and rehabilitation coordination. A dedicated contact eases hospital communication so your family can focus on comfort and recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we assist with final reviews, medical records and follow-up imaging and audiometry guidance. Treatment decisions and travel clearance always rest with your doctors, and we encourage local clinical follow-up while staying connected afterwards. Have questions or reports ready? Send us your query today to begin."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is Gamma Knife an operation?"
+    },
+    {
+     "t": "p",
+     "x": "It is a focused external radiation procedure, not an open operation. It does not involve cutting out the tumour."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does an acoustic neuroma disappear afterwards?"
+    },
+    {
+     "t": "p",
+     "x": "It may shrink or remain stable. Successful growth control does not require complete disappearance on MRI."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will my hearing return?"
+    },
+    {
+     "t": "p",
+     "x": "Established hearing loss often persists. Preserving useful hearing is a possible objective, but hearing can deteriorate after treatment."
+    },
+    {
+     "t": "h3",
+     "x": "4. Should every small tumour be treated immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. Active surveillance is reasonable for many small, stable lesions. Growth and symptoms guide reconsideration."
+    },
+    {
+     "t": "h3",
+     "x": "5. Can a large schwannoma be treated with Gamma Knife?"
+    },
+    {
+     "t": "p",
+     "x": "Selected larger lesions may qualify, but significant compression or hydrocephalus often requires surgery. Assessment is essential."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does radiation hurt?"
+    },
+    {
+     "t": "p",
+     "x": "Radiation itself is not felt. Frame fixation, positioning or anxiety may cause discomfort; discuss comfort measures beforehand."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is Gamma Knife better than CyberKnife or LINAC?"
+    },
+    {
+     "t": "p",
+     "x": "No platform has established universal superiority. Target anatomy, planning quality and team experience matter."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can the tumour temporarily enlarge?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Treatment-related enlargement can occur. The team evaluates serial imaging and symptoms to distinguish it from progression."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will I become radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. Gamma Knife delivers external radiation and leaves no radioactive source inside the patient."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I fly home immediately?"
+    },
+    {
+     "t": "p",
+     "x": "Travel should follow clinical review. Dizziness, medical illness or complications may require additional observation."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can radiosurgery be repeated?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Prior dose, current tumour growth and nearby structures must be reviewed; surgery may be preferable."
+    },
+    {
+     "t": "h3",
+     "x": "12. How long do I need follow-up?"
+    },
+    {
+     "t": "p",
+     "x": "Long-term MRI and hearing surveillance are important because late progression and hearing decline can occur years after treatment."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for Gamma Knife treatment in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your MRI images, audiograms and treatment history through dheerajbojwani.com. We can facilitate a specialist opinion, treatment comparison and personalised estimate. This article is educational, not individual medical advice. Urgent symptoms require local assessment. Qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Gamma Knife for Vestibular Schwannoma in India",
+  "H1": "Gamma Knife Treatment for Vestibular Schwannoma in India for International Patients",
+  "URL slug": "gamma-knife-vestibular-schwannoma-india",
+  "Primary keyword": "Gamma Knife treatment for vestibular schwannoma in India",
+  "Secondary keywords": "Acoustic neuroma radiosurgery India; Gamma Knife cost in India; vestibular schwannoma treatment India",
+  "Search intent": "Treatment education, comparison and international patient planning",
+  "Meta description": "Explore Gamma Knife for vestibular schwannoma in India, tumour control, hearing preservation, risks, cost factors and follow-up.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "EANO. Guideline on diagnosis and treatment of vestibular schwannoma (2019/2020).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6954440/"
+  },
+  {
+   "n": 2,
+   "text": "ISRS. Stereotactic radiosurgery for vestibular schwannoma: practice guideline (2017).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5675503/"
+  },
+  {
+   "n": 3,
+   "text": "CNS. Radiosurgery and radiation therapy guideline update (2025/2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40470956/"
+  },
+  {
+   "n": 4,
+   "text": "V-REX investigators. Upfront radiosurgery versus wait-and-scan: randomised trial (2023).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10394573/"
+  },
+  {
+   "n": 5,
+   "text": "Reyes et al. Beyond tumor control: symptom trajectories and hearing outcomes after Gamma Knife (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42334723/"
+  },
+  {
+   "n": 6,
+   "text": "Predicting long-term tumor response to Gamma Knife: segmentation, radiomics and dosimetry (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43068404/"
+  },
+  {
+   "n": 7,
+   "text": "CNS. Surgical resection for vestibular schwannoma: guideline update (2025/2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40470965/"
+  },
+  {
+   "n": 8,
+   "text": "Marinelli et al. Long-term tumor control after Gamma Knife for sporadic vestibular schwannoma (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41569741/"
+  },
+  {
+   "n": 9,
+   "text": "CNS. Hearing preservation outcomes in sporadic vestibular schwannoma: update (2025/2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40470934/"
+  },
+  {
+   "n": 10,
+   "text": "Clinical management of vestibular schwannoma: what's the evidence? (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42435085/"
+  },
+  {
+   "n": 11,
+   "text": "AERB. Radiotherapy facility regulatory requirements.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  },
+  {
+   "n": 12,
+   "text": "AIIMS. Neurosurgery services including Gamma Knife for vestibular schwannoma.",
+   "url": "https://aiims.edu/index.php/hi/introdution-irchpo/194-neuro_surgery"
+  }
+ ]
+}

@@ -1,0 +1,811 @@
+{
+ "source": "Neuro_178_Stereotactic_Radiosurgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 178",
+ "title": "Stereotactic Radiosurgery (SRS) in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of stereotactic radiosurgery (SRS)",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Stereotactic radiosurgery (SRS) offers a different approach for selected intracranial conditions. It uses precisely directed external radiation to treat a defined target without surgically opening the skull."
+    },
+    {
+     "t": "p",
+     "x": "Despite its name, radiosurgery does not cut out a lesion. Radiation causes biological changes that may prevent tumour growth, gradually close abnormal blood vessels or modify pain transmission in a selected cranial nerve. The intended effect depends on the diagnosis. Some lesions remain visible on scans even after successful treatment."
+    },
+    {
+     "t": "p",
+     "x": "This guide covers intracranial SRS across its principal indications rather than promoting a particular machine. We facilitate multidisciplinary opinions to clarify whether focused radiation, observation, surgery or another treatment is appropriate before you plan a visit to India. [1]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Stereotactic radiosurgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Approach",
+       "Image-guided external beam radiation; no skull incision"
+      ],
+      [
+       "Treatment objective",
+       "Local tumour control, vascular obliteration or selected pain relief"
+      ],
+      [
+       "Main platforms",
+       "Gamma Knife, stereotactic LINAC and robotic LINAC"
+      ],
+      [
+       "Sessions",
+       "Single session or commonly three to five fractions when indicated"
+      ],
+      [
+       "Anaesthesia",
+       "Usually awake; local anaesthesia for frame placement; sedation selectively"
+      ],
+      [
+       "Treatment duration",
+       "Variable; planning and preparation may take several hours"
+      ],
+      [
+       "Hospitalisation",
+       "Often outpatient; admission if symptoms or medical condition require it"
+      ],
+      [
+       "Recovery",
+       "Often brief after uncomplicated treatment; biological response takes longer"
+      ],
+      [
+       "Stay in India",
+       "Allow time for consultation, imaging, planning, sessions and review"
+      ],
+      [
+       "Treating team",
+       "Radiation oncologist, neurosurgeon, medical physicist and relevant specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Patients requiring surgery, systemic cancer therapy or treatment of neurological complications may need a substantially longer stay."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the brain and biological effects of SRS",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The brain contains regions responsible for movement, language, memory and coordination. Cranial nerves carry signals for vision, hearing, facial sensation and swallowing. Treatment close to these structures requires careful assessment of both the target and the surrounding tissue."
+    },
+    {
+     "t": "p",
+     "x": "SRS concentrates radiation within a small three-dimensional volume. Although normal tissue receives some radiation, planning aims to restrict unnecessary exposure. Radiation damages cellular DNA and can prevent tumour cells from continuing to divide. In an arteriovenous malformation (AVM), delayed changes in vessel walls may gradually eliminate abnormal blood flow. For trigeminal neuralgia, the target is part of the pain-transmitting nerve rather than a tumour. [1,6,7]"
+    },
+    {
+     "t": "p",
+     "x": "Lesion size, shape, location and prior radiation influence whether the intended effect can be achieved safely."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Brain metastases",
+       "Control individual deposits from cancer elsewhere"
+      ],
+      [
+       "Resected brain metastasis cavity",
+       "Reduce recurrence at the surgical site"
+      ],
+      [
+       "Selected meningiomas",
+       "Limit growth when observation or resection is unsuitable"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Control growth while seeking to preserve neurological function"
+      ],
+      [
+       "Selected pituitary adenomas",
+       "Control residual tumour or hormone secretion with specialist oversight"
+      ],
+      [
+       "Selected brain AVMs",
+       "Achieve delayed obliteration of abnormal vessels"
+      ],
+      [
+       "Refractory trigeminal neuralgia",
+       "Reduce characteristic facial pain"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The indication must be assessed individually. Diffuse infiltrative gliomas, extensive leptomeningeal cancer and large symptomatic masses are not automatically suitable for focal radiation. For hormone-secreting pituitary tumours, endocrine monitoring and medical therapy may remain necessary long after treatment."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Candidates generally have a clearly identified target, a feasible radiation plan and a clinical objective that justifies the potential risks. For cancer, the team considers neurological symptoms, overall functional status, systemic disease, expected prognosis and available drug treatments. ASTRO guidance supports SRS for appropriately selected patients with one to four brain metastases and conditionally supports treatment of five to ten in patients with adequate performance status. Total disease volume and location also matter. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "A small incidental benign lesion may not require intervention. For larger tumours causing pressure, surgical removal can provide immediate decompression and tissue diagnosis. When a lesion lies close to the optic pathways or brainstem, dividing treatment into several fractions or using conventional radiotherapy may be more appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Previous radiation, pregnancy, inability to tolerate positioning or serious medical illness may change the plan. Patients with sudden weakness, a first seizure, altered consciousness or a severe abrupt headache should seek urgent local emergency assessment rather than arranging international travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to SRS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Imaging surveillance",
+       "Stable, small benign lesions without concerning symptoms"
+      ],
+      [
+       "Microsurgical resection",
+       "Large masses, compression, tissue diagnosis or accessible selected AVMs"
+      ],
+      [
+       "Systemic cancer therapy",
+       "Tumours sensitive to drugs with intracranial activity; selected cases under close review"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Diffuse or extensive metastatic disease unsuitable for focal therapy"
+      ],
+      [
+       "Conventional fractionated radiotherapy",
+       "Larger or infiltrative targets or lesions near sensitive structures"
+      ],
+      [
+       "Endovascular treatment",
+       "Selected vascular malformations as part of a specialist plan"
+      ],
+      [
+       "Medicines or cranial nerve procedures",
+       "Trigeminal neuralgia and other diagnosis-specific alternatives"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For symptomatic brain metastases, local treatment is generally considered regardless of the systemic therapy being used. In selected asymptomatic cases, deferral may be reasonable after multidisciplinary discussion. Whole-brain treatment with hippocampal avoidance and memantine may help mitigate cognitive effects in eligible patients. [2,3]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before SRS",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines target extent, surrounding swelling and other lesions"
+      ],
+      [
+       "Planning CT",
+       "Provides geometric and tissue-density information where needed"
+      ],
+      [
+       "Neurological examination",
+       "Establishes baseline symptoms and functional status"
+      ],
+      [
+       "Pathology and molecular testing",
+       "Clarifies tumour type and relevant systemic treatment options"
+      ],
+      [
+       "Systemic cancer staging",
+       "Establishes extracranial disease burden and treatment priorities"
+      ],
+      [
+       "Cerebral angiography",
+       "Defines AVM anatomy and supports obliteration assessment"
+      ],
+      [
+       "Audiometry or visual assessment",
+       "Documents function at risk in selected skull base lesions"
+      ],
+      [
+       "Endocrine testing",
+       "Assesses pituitary hormone production and replacement needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Prior radiation records, including original dose distributions when available, are important for repeat treatment. Contrast allergies, kidney disease, implanted devices and claustrophobia should be discussed. The treating team decides which investigations can be performed safely."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is stereotactic radiosurgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Consultation and preparation"
+    },
+    {
+     "t": "p",
+     "x": "The multidisciplinary team confirms the indication, reviews alternative treatments and explains the likely response. A head frame or individually fitted immobilisation mask may be used depending on the equipment and treatment plan. A frame involves attachment to the skull under local anaesthesia, while a mask generally does not require pins."
+    },
+    {
+     "t": "h3",
+     "x": "Imaging and treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "The team obtains suitable imaging, identifies the target and outlines sensitive structures. A medical physicist and radiation oncologist develop and check a plan to balance target coverage with normal-tissue exposure. The decision to use a single treatment or several fractions depends on clinical and dosimetric factors."
+    },
+    {
+     "t": "h3",
+     "x": "Radiation delivery and observation"
+    },
+    {
+     "t": "p",
+     "x": "The patient lies on the treatment couch while the radiation is delivered under staff supervision. The team monitors positioning and can communicate with the patient. Radiation itself is not felt. When treatment is complete, the frame is removed if used, symptoms are reviewed and discharge instructions are provided."
+    },
+    {
+     "t": "p",
+     "x": "[1]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of SRS and relevant treatment techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Practical distinction"
+     ],
+     "rows": [
+      [
+       "Gamma Knife",
+       "Multiple cobalt-source gamma-ray beams directed towards intracranial targets"
+      ],
+      [
+       "Conventional stereotactic LINAC",
+       "High-energy X-rays delivered with a rotating accelerator and image guidance"
+      ],
+      [
+       "Robotic LINAC (CyberKnife)",
+       "Compact accelerator on a robotic arm; image-guided beam delivery"
+      ],
+      [
+       "Single-fraction SRS",
+       "Entire planned treatment given in one session"
+      ],
+      [
+       "Fractionated stereotactic radiation",
+       "Dose divided across several visits to manage tissue tolerance"
+      ],
+      [
+       "Postoperative cavity SRS",
+       "Targets the resection bed rather than an intact tumour"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A platform is not a diagnosis or treatment indication. Different systems can achieve clinically appropriate plans in experienced hands. The number of sessions is a separate decision from the equipment brand. For larger treatment volumes, fractionation may permit more appropriate normal-tissue protection. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern planning may incorporate high-resolution MRI, image registration, automated planning assistance, surface guidance and repeated positioning checks. These tools support consistency but require commissioning, quality assurance and professional review. The Alliance A071801 phase III trial presented in September 2026 provides randomised evidence supporting three or five fractions after resection of larger brain metastases. Results were available as conference reporting at the time of preparation. [10]"
+    },
+    {
+     "t": "p",
+     "x": "Research also examines radiation before tumour resection, treatment of increasing numbers of metastases and integration with immunotherapy. These strategies require careful indication-specific evaluation; they are not universal standards. In India, radiotherapy facilities must obtain applicable regulatory consent from the Atomic Energy Regulatory Board (AERB). [11] Confirm the selected facility's authorisation and treatment capability rather than assuming that an overseas device clearance applies locally."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, multiple and repeat radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Multiple metastases may be treated with SRS when the cumulative target volume, expected benefit and ability to monitor the brain are favourable. New deposits can appear elsewhere because focal treatment does not sterilise the entire brain. Some patients require additional SRS, whole-brain treatment or systemic therapy."
+    },
+    {
+     "t": "p",
+     "x": "Repeat radiation is challenging when an earlier high-dose region overlaps a new target. The team should reconstruct prior exposure and evaluate the cumulative risk to the brain, optic nerves and brainstem. Enlarging enhancement after radiation can reflect recurrent tumour, treatment-related inflammation or radiation necrosis. Advanced imaging, serial assessment and occasionally tissue sampling help clarify the cause."
+    },
+    {
+     "t": "p",
+     "x": "Large AVMs may require staged or combined management; bleeding risk persists until obliteration is confirmed. Residual benign tumours close to cranial nerves may warrant surveillance rather than immediate retreatment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no meaningful overall SRS success percentage. Local control, cognitive function, pain relief, vascular closure and survival are different endpoints."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Study and population",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "N107C/CEC.3, 2017: 194 adults with a resected metastasis",
+       "Among evaluable patients at six months, cognitive decline occurred in 52% after cavity SRS versus 85% after whole-brain radiotherapy. This does not mean SRS prevents all cognitive decline. [8]"
+      ],
+      [
+       "V-REX, 2023: 100 patients with small or medium vestibular schwannomas",
+       "At four years, geometric mean tumour volume relative to baseline was 0.87 with upfront radiosurgery and 1.51 with initial observation. Tumour volume is not equivalent to hearing preservation. [5]"
+      ],
+      [
+       "JAMA, February 2026: 196 patients with 5–20 brain metastases",
+       "Through six months, average symptom and interference score changed by -0.32 with stereotactic radiation versus +0.74 with hippocampal-avoidance whole-brain radiation; lower scores were better. [9]"
+      ],
+      [
+       "Alliance A071801, September 2026 conference report: 242 enrolled",
+       "At one year, surgical-site recurrence-free proportions were 87% with fractionation and 81% with single-session SRS. These data concern larger resected metastases, not all lesions. [10]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For meningiomas, tumour stability may be a satisfactory result; suitability depends on grade, size and location. [4] AVM outcomes require documented closure, usually after a substantial latency period. Trigeminal neuralgia outcomes concern pain relief, medication use and recurrence. [6,7]"
+    },
+    {
+     "t": "p",
+     "x": "For metastatic cancer, survival also depends on systemic disease and other therapies. Trial populations are selected, follow-up varies and observational comparisons can be biased."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of stereotactic radiosurgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful targeting and normal-tissue dose review help manage radiation-related risks. Temporary headache, fatigue, nausea or discomfort at frame attachment sites may occur. Some patients experience swelling around the treated area and require prescribed medication or observation."
+    },
+    {
+     "t": "p",
+     "x": "Delayed radiation injury, including radiation necrosis, can produce symptoms resembling disease progression. Depending on the target, potential effects include seizures, neurological weakness, cognitive changes, hearing deterioration, facial sensory changes, visual impairment or hormone deficiency. Some deficits may be permanent. Severe swelling or neurological injury can be life-threatening. Repeat radiation and larger targets require particular caution."
+    },
+    {
+     "t": "p",
+     "x": "For AVMs, bleeding may still occur before complete closure. SRS does not guarantee tumour control or pain relief. A very small long-term risk of radiation-induced tumour is relevant when discussing benign disease in younger patients. New neurological symptoms warrant prompt assessment rather than being assumed to be a normal treatment response."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Treatment day",
+       "Observation; assess headache, nausea and neurological status"
+      ],
+      [
+       "First days",
+       "Gradual resumption of routine activities as tolerated and medically advised"
+      ],
+      [
+       "Subsequent weeks",
+       "Review symptoms and prescribed steroid or seizure medication plans"
+      ],
+      [
+       "Following months",
+       "Diagnosis-specific imaging and clinical assessment"
+      ],
+      [
+       "Longer term",
+       "Monitor tumour control, delayed effects, hearing, hormones or AVM closure as relevant"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Many stable patients can resume light activities soon after outpatient treatment. Those with existing weakness or balance difficulty may need rehabilitation and support. Do not drive until your clinician confirms safety and local licensing requirements are met. Never independently change steroid or antiseizure medicines."
+    },
+    {
+     "t": "p",
+     "x": "Brain metastases often require MRI surveillance every few months initially; benign lesions and AVMs need different schedules. Apparent temporary enlargement of some benign tumours does not always mean treatment failure."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency local care for a new seizure, severe or worsening headache, repeated vomiting, confusion, sudden visual change, weakness or loss of consciousness. Do not wait for a remote consultation in an emergency."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for stereotactic radiosurgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Access to multidisciplinary care"
+    },
+    {
+     "t": "p",
+     "x": "Selected Indian cancer and neuroscience centres offer intracranial stereotactic radiation services. For example, Christian Medical College Vellore publicly describes SRS within its radiation oncology programme and multidisciplinary clinical services. [12] This is evidence of service availability, not a ranking or endorsement. Patients with brain metastases may benefit from coordination between radiation oncology, neurosurgery and medical oncology, while those with an AVM require vascular expertise."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment planning and practical considerations"
+    },
+    {
+     "t": "p",
+     "x": "Indian centres may offer different stereotactic platforms and schedules, making it possible to obtain opinions on single-session versus fractionated treatment. Availability must be confirmed for the actual facility and diagnosis. A well-equipped centre should demonstrate radiation planning and verification processes and appropriate access to urgent neurological care."
+    },
+    {
+     "t": "p",
+     "x": "International patients may find a personalised treatment estimate and coordinated consultation useful when considering financial and logistical requirements. Short outpatient schedules can reduce accommodation needs for selected stable patients, although imaging, additional therapies and complications may extend the visit. A lower quotation is not evidence of better quality. Ask whether an in-person examination or additional planning scan is required before the first treatment date can be confirmed. Compare the entire proposed pathway, including access to follow-up imaging after returning home."
+    },
+    {
+     "t": "p",
+     "x": "For a patient with active cancer, continuity of systemic therapy may be more important than travelling for a particular machine. If an equivalent safe treatment is available locally without delay, that may be preferable."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of stereotactic radiosurgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Costs depend on the diagnosis, number and volume of targets, planning complexity, immobilisation method, treatment platform and number of fractions. Prior radiation review, specialised imaging and coordination with surgery or oncology can add requirements."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Specialist consultations",
+       "Which disciplines and follow-up visits are included"
+      ],
+      [
+       "Imaging and simulation",
+       "Planning MRI, CT, angiography or other investigations"
+      ],
+      [
+       "Radiation course",
+       "Planning, physics verification and all agreed fractions"
+      ],
+      [
+       "Medicines and observation",
+       "Sedation, steroids, monitoring and admission if required"
+      ],
+      [
+       "Additional therapies",
+       "Surgery, systemic therapy, rehabilitation or treatment of complications"
+      ],
+      [
+       "Travel and follow-up",
+       "Accommodation, attendant expenses and later scans"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written quotation after imaging review. Confirm whether treating additional targets, replanning or managing radiation-related complications would incur separate charges. The final estimate may change following clinical examination and updated scans."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a team experienced in your specific condition, not merely a facility offering radiosurgery. Ask how the indication is reviewed, who approves the dose plan, how positioning is verified and what arrangements exist for urgent complications. Confirm applicable AERB authorisation and independently verify any claimed accreditation. [11]"
+    },
+    {
+     "t": "p",
+     "x": "For cancer, ask whether a tumour board will coordinate radiation with systemic treatment. For AVMs, confirm access to vascular neurosurgery and angiographic follow-up. For skull base lesions, enquire about neuro-ophthalmology, hearing assessment or endocrinology as appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Request a clear explanation of why a particular fractionation schedule is preferred, the intended clinical outcome and the plan if the lesion progresses."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your SRS treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share original DICOM imaging files, reports, pathology, current medication details and prior radiation plans. Patients receiving cancer therapy should provide their treatment schedule and recent systemic staging. Arrange local review if symptoms are worsening."
+    },
+    {
+     "t": "p",
+     "x": "In India, updated imaging may be required before confirming suitability. Allow time for treatment planning and quality checks. Before departure, obtain a treatment summary, dose and fractionation details, medication instructions and a surveillance schedule."
+    },
+    {
+     "t": "p",
+     "x": "Flight fitness depends on neurological stability, swelling, recent surgery, seizure control and general medical condition. Do not assume outpatient discharge means immediate clearance to fly. Identify a clinician at home who can arrange the required imaging and respond to new symptoms."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning SRS in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Evaluating stereotactic radiosurgery for a complex diagnosis takes clarity and trust, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your diagnosis, imaging and prior treatment for specialist review with suitable radiation oncology and neurosurgical teams, focusing on whether focused radiation fits your overall care plan and clarifying alternative treatments, not just which machine is available. Personalised written estimates review stated inclusions, exclusions and your consultation and treatment schedule so you can plan confidently."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist you and your attendant with medical visa documentation, airport transfers, appropriate accommodation, appointments, interpretation when required, admission and discharge coordination. A dedicated contact supports team communication and arranges additional oncology, rehabilitation or specialist assessments so your family can focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up reviews, radiation course records for future clinicians and the treating team's fitness-to-travel assessment. Medical recommendations and clinical decisions remain with your doctors, and we facilitate ongoing follow-up communication across borders afterwards. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is stereotactic radiosurgery an operation?"
+    },
+    {
+     "t": "p",
+     "x": "It is focused radiation, not open surgery. A head frame may involve pin placement, but the skull is not opened for radiation delivery."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does SRS remove a tumour immediately?"
+    },
+    {
+     "t": "p",
+     "x": "No. Tumour control or shrinkage develops over time. A stable residual lesion may represent successful treatment."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is Gamma Knife the same as SRS?"
+    },
+    {
+     "t": "p",
+     "x": "Gamma Knife is one platform for delivering SRS. Other systems use linear accelerators."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can several brain metastases be treated together?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected patients. Number, total volume, location, prognosis and normal-tissue exposure guide the decision."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will I need general anaesthesia?"
+    },
+    {
+     "t": "p",
+     "x": "Most adults do not. Local anaesthesia, sedation or general anaesthesia may be needed in particular circumstances."
+    },
+    {
+     "t": "h3",
+     "x": "6. Does radiation make me radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "External beam SRS does not leave a radioactive source inside your body."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can SRS replace an urgent brain operation?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. A large mass or acute bleeding may need immediate surgical or other emergency treatment."
+    },
+    {
+     "t": "h3",
+     "x": "8. When will an AVM close?"
+    },
+    {
+     "t": "p",
+     "x": "Closure may take several years and requires confirmation. Bleeding risk persists during the latency period."
+    },
+    {
+     "t": "h3",
+     "x": "9. Will hearing improve after vestibular schwannoma SRS?"
+    },
+    {
+     "t": "p",
+     "x": "Hearing preservation is an objective in selected patients, but improvement is not assured and hearing may deteriorate."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I receive SRS after previous radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Prior dose records and cumulative tissue tolerance must be assessed before recommending retreatment."
+    },
+    {
+     "t": "h3",
+     "x": "11. How soon can I return home?"
+    },
+    {
+     "t": "p",
+     "x": "This depends on your symptoms, treatment schedule and fitness to travel as determined by the treating team."
+    },
+    {
+     "t": "h3",
+     "x": "12. How can I obtain a personalised cost estimate?"
+    },
+    {
+     "t": "p",
+     "x": "Send your imaging, diagnosis and treatment history for specialist review and a written quotation covering the proposed course."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for SRS in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contact us through dheerajbojwani.com with your recent MRI, clinical reports, pathology and previous radiation records. We facilitate an individualised specialist opinion, estimated treatment schedule and cost proposal, subject to clinical assessment."
+    },
+    {
+     "t": "p",
+     "x": "Educational disclaimer: This article is not individual medical advice. Seek emergency care locally for acute neurological symptoms. Qualified clinical review is recommended before publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Stereotactic Radiosurgery (SRS) in India | Treatment and Cost",
+  "H1": "Stereotactic Radiosurgery (SRS) in India for International Patients",
+  "URL slug": "/neurosurgery/stereotactic-radiosurgery-india/",
+  "Primary keyword": "Stereotactic radiosurgery in India",
+  "Secondary keywords": "SRS treatment cost in India; brain tumour radiosurgery India; stereotactic radiation for brain metastases",
+  "Search intent": "Indications, techniques, outcomes, recovery and personalised treatment cost.",
+  "Meta description": "Explore stereotactic radiosurgery in India, including brain tumour treatment, SRS techniques, clinical outcomes, recovery and personalised cost guidance.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; verified properties only."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ACR/RSNA. Stereotactic radiosurgery and stereotactic body radiotherapy. RadiologyInfo.",
+   "url": "https://www.radiologyinfo.org/en/info/stereotactic"
+  },
+  {
+   "n": 2,
+   "text": "ASTRO. Radiation therapy for brain metastases guideline, 2022.",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/rt-for-brain-metastases"
+  },
+  {
+   "n": 3,
+   "text": "ASCO-SNO-ASTRO. Treatment for brain metastases guideline, 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917399/"
+  },
+  {
+   "n": 4,
+   "text": "EANO. Diagnosis and management of meningiomas guideline, 2021.",
+   "url": "https://academic.oup.com/neuro-oncology/article/23/11/1821/6310843"
+  },
+  {
+   "n": 5,
+   "text": "V-REX randomised trial. JAMA, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37526718/"
+  },
+  {
+   "n": 6,
+   "text": "ISRS. SRS for grade I and II AVMs guideline, 2020.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426190/"
+  },
+  {
+   "n": 7,
+   "text": "ISRS. SRS for trigeminal neuralgia systematic review, 2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29701555/"
+  },
+  {
+   "n": 8,
+   "text": "Brown et al. Postoperative SRS versus WBRT, N107C/CEC.3, 2017.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568757/"
+  },
+  {
+   "n": 9,
+   "text": "Stereotactic radiation versus hippocampal-avoidance WBRT. JAMA, February 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12921566/"
+  },
+  {
+   "n": 10,
+   "text": "ASTRO. Alliance A071801 phase III conference report, September 28, 2026.",
+   "url": "https://www.astro.org/news-and-publications/news-and-media-center/news-releases/2026/fractionated-radiosurgery-reduces-cancer-recurrence-after-surgery-for-large-brain-metastases"
+  },
+  {
+   "n": 11,
+   "text": "Atomic Energy Regulatory Board, India. Radiotherapy regulatory requirements.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  },
+  {
+   "n": 12,
+   "text": "Christian Medical College Vellore. Radiation oncology services.",
+   "url": "https://www.cmcv.ac.in/radiation-oncology/"
+  }
+ ]
+}

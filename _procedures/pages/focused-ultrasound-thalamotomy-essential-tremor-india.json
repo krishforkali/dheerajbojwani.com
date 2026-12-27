@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Focused Ultrasound Thalamotomy",
+ "fact_pills": [
+  "Disabling tremor",
+  "VIM thalamus",
+  "Ultrasound with MRI",
+  "Usually awake",
+  "Often several hours",
+  "Day care or overnight",
+  "None",
+  "Days to weeks+",
+  "Time for checks",
+  "Movement + MRI team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of ultrasound beams from a helmet meeting deep in the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of ultrasound beams passing the skull to the VIM thalamus",
+   "caption": "Treatment view: sound beams meet at a small spot in the VIM thalamus."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with tremor signals from the thalamus",
+   "caption": "Before treatment: tremor signals travel through the movement circuit."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a small treated spot in the thalamus",
+   "caption": "After treatment: a small treated spot helps to calm the tremor circuit."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient in a scanner taking part in a hand test"
+  },
+  "step-2": {
+   "alt": "Illustration of an ultrasound beam reaching the thalamus"
+  },
+  "step-3": {
+   "alt": "Illustration of ultrasound beams meeting at the treated spot"
+  },
+  "step-4": {
+   "alt": "Illustration of a patient holding out a hand after treatment"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Patient prepared in the scanner."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Target tested on images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Ultrasound focused on the target."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tremor checked afterwards."
+  }
+ ]
+}

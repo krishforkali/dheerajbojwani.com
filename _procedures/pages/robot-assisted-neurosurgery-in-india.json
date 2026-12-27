@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Robot-Assisted Neurosurgery",
+ "fact_pills": [
+  "Steady alignment",
+  "Biopsy, SEEG and DBS",
+  "Usually small openings",
+  "MRI and/or CT",
+  "Often general",
+  "Short to several hours",
+  "Often brief",
+  "Days to weeks",
+  "Time for results",
+  "Brain surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a robotic arm guiding an instrument to the head"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a guided instrument reaching a deep brain target",
+   "caption": "Surgical view: the robot arm holds the planned path."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a deep target near vessels",
+   "caption": "Before surgery: the target lies deep, near blood vessels."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a treated target and small capped opening",
+   "caption": "After surgery: the target is reached through a small opening."
+  },
+  "step-1": {
+   "alt": "Illustration of the head being registered with a pointer"
+  },
+  "step-2": {
+   "alt": "Illustration of the robotic arm over the head"
+  },
+  "step-3": {
+   "alt": "Illustration of an instrument entering the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a small closed wound on the scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Head position matched to scans."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Robotic guide positioned."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Instrument follows the path."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Small wound closed, checked."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Transsphenoidal Pituitary Tumour Surgery",
+ "fact_pills": [
+  "Through the nose",
+  "Hormones or pressure",
+  "General",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks",
+  "Pituitary team",
+  "Hormones + MRI"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to the pituitary gland"
+  },
+  "surgical": {
+   "alt": "Illustrated view through the opened sphenoid sinus with an instrument removing a pituitary tumour below the optic chiasm",
+   "caption": "Surgical view: tumour removed below the optic chiasm."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a pituitary tumour lifting the optic chiasm",
+   "caption": "Before surgery: the tumour lifts the optic chiasm above it."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the preserved pituitary gland and the sealed floor",
+   "caption": "After surgery: pressure relieved, gland preserved and floor sealed."
+  },
+  "step-1": {
+   "alt": "Illustration of an instrument passed through the nose towards the pituitary gland"
+  },
+  "step-2": {
+   "alt": "Illustration of an instrument opening the bone in front of the pituitary"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a pituitary tumour"
+  },
+  "step-4": {
+   "alt": "Illustration of a graft placed over the pituitary floor"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Pituitary reached through the nose."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Bone opened to expose the lesion."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour selectively removed."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Pituitary floor repaired."
+  }
+ ]
+}

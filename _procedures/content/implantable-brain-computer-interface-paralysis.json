@@ -1,0 +1,843 @@
+{
+ "source": "Neuro_210_Implantable_Brain_Computer_Interface_Surgery_for_Paralysis.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 210",
+ "title": "Implantable Brain-Computer Interface Surgery for Paralysis: International Patient Guide",
+ "subtitle": "Emerging therapy evidence guide | Updated 21 December 2026 | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of implantable brain-computer interface surgery for paralysis",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Severe paralysis can restrict communication, computer access and independence. A neuroprosthesis may translate preserved brain signals associated with attempted movement or speech into useful actions."
+    },
+    {
+     "t": "p",
+     "x": "An implantable brain-computer interface (iBCI) records neural activity through surgically implanted sensors. Computer algorithms interpret selected patterns and convert them into commands for a cursor, speech synthesiser or other assistive system. Certain experimental platforms also stimulate muscles or the spinal cord. This bypasses impaired pathways rather than necessarily repairing them."
+    },
+    {
+     "t": "p",
+     "x": "As of 21 December 2026, regulatory status varies by device and country. China has authorised one specific hand-function compensation system; many other platforms remain under investigation. We could not independently confirm marketing authorisation or routine availability in India. This guide explains the evidence and specialist assessment process, not an offer of experimental surgery. [1,2,3]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Implantable BCI surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Implantable brain-computer interface (iBCI)"
+      ],
+      [
+       "Main objective",
+       "Enable specific communication, digital control or assisted motor tasks"
+      ],
+      [
+       "Potential research populations",
+       "Selected people with severe motor impairment from spinal cord injury, ALS or brainstem stroke"
+      ],
+      [
+       "Approach",
+       "Intracortical, cortical surface or other device-specific implantation"
+      ],
+      [
+       "Anaesthesia",
+       "Depends on the implant, surgical method and medical fitness"
+      ],
+      [
+       "Operating time",
+       "Device-specific; no reliable universal estimate"
+      ],
+      [
+       "Hospitalisation",
+       "Protocol-dependent; monitoring may extend beyond initial recovery"
+      ],
+      [
+       "Training and calibration",
+       "Repeated sessions, potentially over weeks or months"
+      ],
+      [
+       "International stay",
+       "Determined by authorised programme, medical stability and long-term support"
+      ],
+      [
+       "Clinical team",
+       "Functional neurosurgery, neurology, rehabilitation, engineering and assistive communication specialists"
+      ],
+      [
+       "Regulatory status",
+       "Product-specific; trial authorisation is not marketing approval"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the brain, motor pathways and neural interfaces",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cerebral cortex helps plan and initiate movement. Signals normally travel through descending pathways in the brainstem and spinal cord before reaching peripheral nerves and muscles. A cervical spinal cord injury can interrupt these connections while leaving some cortical activity available for recording. In amyotrophic lateral sclerosis (ALS), degeneration of motor neurons progressively impairs movement and speech."
+    },
+    {
+     "t": "p",
+     "x": "An interface uses electrodes to sample activity associated with tasks. A decoder learns statistical relationships between recorded signals and intended actions. Its output can be transmitted to a computer without relying on the person's usual muscle movements. A language model may assist text prediction, but the output can contain errors and must not be assumed to represent an exact record of private thoughts."
+    },
+    {
+     "t": "p",
+     "x": "Sensory feedback is a separate challenge. A person may control a robotic hand without sensing its grip. Experimental bidirectional interfaces investigate whether stimulation can provide useful feedback or augment motor rehabilitation. The suitability of each approach depends on the neurological lesion and the integrity of remaining pathways. [1,4]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions investigated with implantable BCI technology",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential research objective"
+     ],
+     "rows": [
+      [
+       "Chronic cervical spinal cord injury",
+       "Digital access, assisted grasp or other selected motor tasks"
+      ],
+      [
+       "ALS with severe limb impairment",
+       "Computer access and independent communication"
+      ],
+      [
+       "ALS with severe speech impairment",
+       "Decode attempted speech into text or synthetic voice"
+      ],
+      [
+       "Brainstem stroke with severe paralysis",
+       "Alternative communication and external device control"
+      ],
+      [
+       "Selected other motor disorders",
+       "Explore task-specific assistive functions under defined protocols"
+      ],
+      [
+       "Severe spinal cord injury with impaired walking",
+       "Research linking brain signals to spinal stimulation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are research populations, not a list of universally approved indications. Cognitive function, respiratory status, ability to communicate consent and the exact neurological diagnosis can affect eligibility."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A specialist establishes whether implantation addresses an unmet need. Reliable eye tracking may be preferable to surgery. Digital access and assisted grasp are different goals."
+    },
+    {
+     "t": "p",
+     "x": "Investigators may require a stable neurological condition, specified severity and duration of disability, sufficient ability to follow training instructions, suitable brain anatomy and acceptable surgical risk. Progressive ALS requires special attention to respiratory support, nutrition and the anticipated course of illness. Active infection, unstable medical conditions, uncontrolled seizures or unsuitable anatomy may exclude participation depending on the protocol."
+    },
+    {
+     "t": "p",
+     "x": "Consent should be accessible, voluntary and ongoing. A patient's inability to speak does not establish impaired decision-making. Arrange communication assistance and independent clinical advice where appropriate. Sudden paralysis, acute breathing difficulty or new speech loss requires emergency local care, not overseas travel for a BCI."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Established rehabilitation and assistive technologies remain essential whether or not a person considers implantation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "Potential role and limitations"
+     ],
+     "rows": [
+      [
+       "Eye-gaze communication",
+       "Enables text and device access when eye movement and vision permit"
+      ],
+      [
+       "Switch access or head tracking",
+       "Uses retained movements; may require individual adaptation"
+      ],
+      [
+       "Speech-generating communication devices",
+       "Provide personalised voices, symbols or text without brain surgery"
+      ],
+      [
+       "Surface EEG interfaces",
+       "Non-invasive signal recording; performance and setup vary"
+      ],
+      [
+       "Functional electrical stimulation",
+       "Supports selected muscle activation when peripheral pathways are suitable"
+      ],
+      [
+       "Rehabilitation, orthoses and powered aids",
+       "Improve participation, positioning and task performance"
+      ],
+      [
+       "Disease-specific medical care",
+       "Addresses underlying illness and associated complications; not replaced by BCI"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For spinal cord injury, rehabilitation also addresses bladder and bowel function, pressure injuries, spasticity and autonomic complications. In ALS, multidisciplinary respiratory, nutritional and communication care should continue. A device that operates a screen does not replace either care pathway."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before implantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Assessment establishes functional goals and baseline abilities."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Neurological and functional assessment",
+       "Defines motor impairment, preserved sensation and task-specific goals"
+      ],
+      [
+       "Brain MRI or CT",
+       "Assesses anatomy, prior injury and surgical suitability; protocol dependent"
+      ],
+      [
+       "Spinal imaging and injury classification",
+       "Characterises spinal cord pathology when relevant"
+      ],
+      [
+       "Respiratory and swallowing assessment",
+       "Clarifies anaesthetic risk and support requirements, particularly in ALS"
+      ],
+      [
+       "Speech-language and assistive technology evaluation",
+       "Establishes communication baseline and feasible alternatives"
+      ],
+      [
+       "Neuropsychological assessment where indicated",
+       "Supports consent, task design and training planning"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Evaluates infection, bleeding and general medical risks"
+      ],
+      [
+       "Home and caregiver assessment",
+       "Identifies accessibility, technical support and emergency communication needs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The study team may request additional screening or baseline sessions. Existing implants, anticoagulants and allergies require review. Never change medicines without clinician guidance."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is implantable BCI surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Planning and consent"
+    },
+    {
+     "t": "p",
+     "x": "Consent covers the proposed platform, external equipment, participation requirements and post-trial arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "Implant placement"
+    },
+    {
+     "t": "p",
+     "x": "Depending on the design, sensors are positioned within or near the relevant cortical region through a neurosurgical procedure. Some investigational platforms use specialised robotic assistance; others use different access routes. The treating team determines the surgical approach, anaesthesia and protective measures."
+    },
+    {
+     "t": "h3",
+     "x": "Postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "The team monitors neurological function, wound healing and device integrity. Imaging and system checks may be required. Implant placement alone does not establish successful communication or movement."
+    },
+    {
+     "t": "h3",
+     "x": "Calibration and functional training"
+    },
+    {
+     "t": "p",
+     "x": "Once clinically appropriate, recording sessions collect signals while the participant attempts agreed tasks. Software is adjusted to recognise intended actions, and the person practises using the interface. Repeated calibration may be necessary as signals and goals change."
+    },
+    {
+     "t": "h3",
+     "x": "Long-term support"
+    },
+    {
+     "t": "p",
+     "x": "Programming, charging, equipment maintenance, software security and specialist follow-up are integral to the overall intervention. An alternative communication method should remain available in case of failure. [1]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of implantable brain-computer interfaces",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technology",
+      "Distinction and important limitations"
+     ],
+     "rows": [
+      [
+       "Intracortical microelectrode arrays",
+       "Record within cortical tissue; can provide detailed signals but require implantation into the brain"
+      ],
+      [
+       "Flexible intracortical threads",
+       "Aim to record from multiple sites; long-term stability and device-specific risks require evaluation"
+      ],
+      [
+       "Subdural cortical surface arrays",
+       "Record activity from the cortical surface beneath the dura; different signal and surgical characteristics"
+      ],
+      [
+       "Epidural cortical interfaces",
+       "Record above the dura; NEO is one specific system for assisted hand function in China"
+      ],
+      [
+       "Endovascular interfaces",
+       "Record from within a blood vessel near relevant cortex; separate vascular and antithrombotic considerations"
+      ],
+      [
+       "Brain-muscle or brain-spine systems",
+       "Combine decoding with stimulation to facilitate specific movements; investigational applications"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recording-only interfaces and stimulation-capable systems have different safety profiles. They cannot be treated as interchangeable products even when the intended task appears similar. The endovascular approach is addressed separately in the next topic of this series."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Regulatory and clinical milestones"
+    },
+    {
+     "t": "p",
+     "x": "China's National Medical Products Administration approved registration of the NEO hand motor function compensation system in March 2026. The system is intended for selected people with cervical spinal cord injury-related tetraplegia and uses a pneumatic glove to assist grasp. This is not approval for every form of paralysis, speech restoration or independent walking. [2,3]"
+    },
+    {
+     "t": "p",
+     "x": "In the United States, Neuralink announced on 25 November 2026 that the FDA had authorised initiation of its LINK pivotal study for severe ALS-related paralysis. The announcement concerns clinical research, not commercial marketing clearance. Earlier PRIME programmes investigate implant safety and external device control. [5,6]"
+    },
+    {
+     "t": "p",
+     "x": "Other research includes real-time voice synthesis and combined brain and spinal stimulation. [4,7]"
+    },
+    {
+     "t": "p",
+     "x": "A September 2026 BCI Society workshop paper highlights the need to assess meaningful activities in everyday environments rather than relying only on laboratory performance. [9]"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, revision and long-term device challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Progressive disease may change the user's communication needs or capacity for respiratory support. A decoder trained on an earlier pattern of activity may require adjustment. Signal quality can fluctuate, and hardware damage, charging problems or software incompatibility may disrupt access."
+    },
+    {
+     "t": "p",
+     "x": "When performance changes, distinguish technical failure from medical causes such as seizures or neurological deterioration. Revision or removal may involve further surgery, and implanted components can become adherent to surrounding tissue. The feasibility of safe removal varies by design. [10]"
+    },
+    {
+     "t": "p",
+     "x": "Before consent, discuss whether the sponsor will provide replacements, upgrades, emergency technical support and continued access after trial completion. Consider discontinued software or company closure. Keep a backup communication pathway."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Clinical outcomes and evidence for implantable BCI surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Published evidence",
+      "Findings and limitations"
+     ],
+     "rows": [
+      [
+       "BrainGate safety study, 2023 [10]",
+       "Fourteen participants enrolled between 2004 and 2021; over 12,000 participant-days of observations. Small uncontrolled cohort; findings cannot establish safety across all designs."
+      ],
+      [
+       "Speech neuroprosthesis, 2024 [11]",
+       "One person with ALS achieved 97.5% word accuracy over 8.4 months and approximately 32 words per minute in conversation. Single participant; not a population success rate."
+      ],
+      [
+       "Brain-spine interface, 2023 [4]",
+       "One participant with spinal cord injury demonstrated standing and walking with an implanted recording and stimulation system. Not evidence of universal recovery or walking without assistance."
+      ],
+      [
+       "Voice synthesis, 2025 [7]",
+       "A participant with ALS demonstrated real-time synthesised speech and modulation of vocal expression; feasibility rather than comparative effectiveness."
+      ],
+      [
+       "Double neural bypass, 2026 [12]",
+       "First-in-human study in one person with complete tetraplegia, followed over more than three years, explored hand movement and sensation through combined stimulation and decoding. Requires replication."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A successful laboratory task is not equivalent to reliable independence at home. Useful outcomes include communication accuracy in everyday settings, assistance required, time spent setting up equipment, durability, quality of life and device-related adverse events. There is no justified universal percentage for restoration of movement or speech. [9]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of implantable BCI surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual medical assessment, device-specific surgical planning and postoperative observation are essential. Temporary headache, fatigue or wound discomfort may occur. Training can be demanding, particularly when illness affects energy levels or communication."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding within the skull, infection, seizures, brain or blood vessel injury, neurological deterioration and anaesthetic complications. Serious harm may be permanent or fatal. Hardware failure, migration, tissue response, skin problems or loss of reliable recordings may require further surgery, including possible removal. Stimulation systems introduce additional device-specific risks."
+    },
+    {
+     "t": "p",
+     "x": "MRI compatibility, electromagnetic interference, charging safety and restrictions must be explained using the exact device instructions. Neural data and communication records also raise privacy and cybersecurity concerns. Ask who can access them, whether cloud services are required, and how consent can be withdrawn. Small early studies cannot exclude uncommon or delayed adverse effects. [1,10]"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to daily activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "General objectives"
+     ],
+     "rows": [
+      [
+       "Immediate postoperative period",
+       "Neurological observation, wound care and management of existing disability"
+      ],
+      [
+       "Early healing",
+       "Review incision, symptoms and medical stability; use existing assistive tools"
+      ],
+      [
+       "Initial calibration",
+       "Begin protocol-defined sessions after clearance; establish reliable commands"
+      ],
+      [
+       "Subsequent weeks and months",
+       "Practise meaningful tasks and evaluate accuracy, fatigue and caregiver assistance"
+      ],
+      [
+       "Long-term follow-up",
+       "Check device integrity, software support, health changes and functional goals"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These phases do not prescribe a fixed timetable. A person with tetraplegia may need help with transfers, skin protection and charging. Rehabilitation should remain coordinated with their usual team. Do not use an experimental system for unsupervised wheelchair operation or other safety-critical activities unless specifically authorised and assessed."
+    },
+    {
+     "t": "p",
+     "x": "After implantation, sudden severe headache, new weakness, seizures, loss of consciousness or breathing difficulty requires emergency assessment. Fever, wound discharge or new confusion also requires prompt medical attention. Maintain a backup means of contacting emergency services if the interface stops functioning."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Considering India for neurological assessment and rehabilitation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For international patients, a consultation in India may provide independent assessment of paralysis and established assistive options rather than experimental implantation. Specialists can clarify whether conventional intervention remains appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "Multidisciplinary functional assessment"
+    },
+    {
+     "t": "p",
+     "x": "Rehabilitation can target telephone access, communication, grasp and transfers. Speech-language therapists and occupational therapists assess less invasive options. In ALS, respiratory and nutritional support may take priority."
+    },
+    {
+     "t": "h3",
+     "x": "Research and authorisation checks"
+    },
+    {
+     "t": "p",
+     "x": "The Indian Central Drugs Standard Control Organisation (CDSCO) regulates medical devices under the Medical Devices Rules, 2017. Verify permission for the exact device and indication; overseas approval and trial registration are insufficient. [8] No verified routine Indian implantation pathway is established in this guide."
+    },
+    {
+     "t": "p",
+     "x": "Ask for the trial identifier, ethics and regulatory permissions, recruitment criteria, consent documents and responsible institution. Confirm international eligibility and post-return support. Do not travel for unverified implantation offers."
+    },
+    {
+     "t": "h3",
+     "x": "Long-term rehabilitation and affordability"
+    },
+    {
+     "t": "p",
+     "x": "Compare established rehabilitation estimates, accessibility, attendant support and follow-up. Confirm respiratory and mobility care and home-country coordination. Lower cost does not justify an invasive intervention."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of implantable BCI surgery and related care",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no verified standard Indian BCI surgery package for paralysis. Research participation and commercial treatment in a jurisdiction with device authorisation are different financial arrangements. A legitimate research team should disclose study-funded procedures and participant responsibilities in the consent process."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential expenditure",
+      "Questions for the provider or trial sponsor"
+     ],
+     "rows": [
+      [
+       "Specialist consultation and screening",
+       "Which assessments are covered and who pays if eligibility is not established?"
+      ],
+      [
+       "Implant, surgery and hospital care",
+       "Is there lawful access, and who funds each component?"
+      ],
+      [
+       "Calibration and rehabilitation",
+       "How many supervised visits and what equipment are required?"
+      ],
+      [
+       "Long-term technical support",
+       "Are software, replacement components and maintenance covered?"
+      ],
+      [
+       "Complications, revision or removal",
+       "What research injury arrangements, insurance and follow-up apply?"
+      ],
+      [
+       "Travel and attendant costs",
+       "Is accessible accommodation and transport needed for repeated visits?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Obtain written clarification before making commitments. Never assume that participation in a trial is free of all personal expenses or that payment guarantees enrolment."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialists and institution",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A suitable team must understand the underlying neurological condition, functional neurosurgery and the actual device platform. For an investigational implant, verify an authorised research protocol and the institutional ability to manage neurosurgical emergencies, respiratory complications, device faults and secure data storage. Ask who provides engineering assistance outside research sessions."
+    },
+    {
+     "t": "p",
+     "x": "For established care, assess rehabilitation expertise, accessibility and continuity. Accreditation alone cannot establish BCI authorisation or proficiency. Seek independent advice about unrealistic promises."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your international medical journey",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Send recent neurological reports, relevant original imaging, medication details, respiratory assessments and information about current communication aids. Establish whether the proposed visit is for conventional medical assessment, an authorised treatment in another jurisdiction or research screening. Do not purchase tickets based on informal assurances of eligibility."
+    },
+    {
+     "t": "h3",
+     "x": "During your stay"
+    },
+    {
+     "t": "p",
+     "x": "Plan wheelchair-accessible transport, appropriate accommodation and an attendant if needed. Medical evaluation should clarify immediate goals and risks. If accepted into a study, follow its required visit schedule and ensure that emergency care and technical backup are available."
+    },
+    {
+     "t": "h3",
+     "x": "Returning home"
+    },
+    {
+     "t": "p",
+     "x": "Travel clearance depends on neurological and respiratory stability, surgical healing and the specific device. Agree on support responsibilities across borders, including software access, future imaging, urgent technical problems and potential revision. Carry operative records, implant identification and emergency instructions. Continue local rehabilitation and disease-specific care."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning neurological care with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seeking communication and independence after paralysis takes courage, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your reports and imaging for independent specialist opinions distinguishing experimental brain-computer interface platforms, narrowly authorised devices and established care. We help prepare enquiries for authorised research teams, who alone decide eligibility and acceptance, while arranging personalised written estimates for clinically appropriate Indian treatment."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, accessible accommodation, appointments, interpretation, admission, discharge and rehabilitation. A dedicated contact eases clinical communication so your family can focus on comfort."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we organise follow-up consultations, records and safe return planning. We never promise BCI implantation, trial admission, device supply or neurological recovery, and clinical decisions plus travel clearance rest with your doctors. Have reports ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about implantable BCI surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Can a brain-computer interface cure paralysis?"
+    },
+    {
+     "t": "p",
+     "x": "No. An interface may enable specific assisted functions by bypassing impaired pathways. This is not proof of repair of the original injury or disease."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can someone with ALS communicate through an implant?"
+    },
+    {
+     "t": "p",
+     "x": "Individual research participants have demonstrated text and speech generation. Performance and eligibility vary, and most speech implants remain investigational."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can I walk independently after implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Brain-spine research has shown task-specific walking in a selected participant. Independent walking cannot be promised and depends on many factors."
+    },
+    {
+     "t": "h3",
+     "x": "4. Is Neuralink commercially approved in India?"
+    },
+    {
+     "t": "p",
+     "x": "We could not verify Indian marketing authorisation for this indication. Authorisation of a US clinical trial is not permission to market the device."
+    },
+    {
+     "t": "h3",
+     "x": "5. What has China approved?"
+    },
+    {
+     "t": "p",
+     "x": "A specific NEO system for assisting hand grasp in selected cervical spinal cord injury patients, not a general treatment for all paralysis."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will the implant read all my thoughts?"
+    },
+    {
+     "t": "p",
+     "x": "No. Current systems are trained to decode particular patterns associated with intended tasks. Outputs may be inaccurate; privacy safeguards remain important."
+    },
+    {
+     "t": "h3",
+     "x": "7. Is surgery always needed for a BCI?"
+    },
+    {
+     "t": "p",
+     "x": "No. Surface EEG interfaces do not require implantation. Non-invasive communication aids may also meet a person's needs."
+    },
+    {
+     "t": "h3",
+     "x": "8. Can I have an MRI after implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Only according to the exact implant's safety conditions and the imaging team's assessment. Not every device is compatible with MRI."
+    },
+    {
+     "t": "h3",
+     "x": "9. How long does a brain implant last?"
+    },
+    {
+     "t": "p",
+     "x": "Durability varies by design, recordings, hardware and support. Long-term performance remains an important research question."
+    },
+    {
+     "t": "h3",
+     "x": "10. What if the device stops working?"
+    },
+    {
+     "t": "p",
+     "x": "Contact the responsible medical or technical team. Maintain backup communication; some failures may require revision or removal."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can an international patient join a clinical trial?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, subject to official recruitment, eligibility, consent and travel requirements. The study team must confirm acceptance."
+    },
+    {
+     "t": "h3",
+     "x": "12. Should I stop my current rehabilitation before considering a BCI?"
+    },
+    {
+     "t": "p",
+     "x": "No. Continue established medical care, assistive technology and rehabilitation unless your treating clinicians recommend changes."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your neurological diagnosis, imaging, functional limitations and current care plan to facilitate an independent specialist opinion. We can help you explore established options and understand questions about legitimate research pathways. This guide is educational and does not offer investigational implantation or replace individual clinical advice. Specialist clinical and regulatory review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Implantable Brain-Computer Interface for Paralysis: Evidence and Access",
+  "H1": "Implantable Brain-Computer Interface Surgery for Paralysis: International Patient Guide",
+  "URL slug": "/neurosurgery/implantable-brain-computer-interface-paralysis/",
+  "Primary keyword": "Implantable brain-computer interface surgery for paralysis",
+  "Secondary keywords": "BCI implant for paralysis; brain computer interface in India; BCI for spinal cord injury; ALS speech neuroprosthesis",
+  "Search intent": "Evidence, regulatory status, research eligibility and specialist consultation",
+  "Schema": "MedicalWebPage, MedicalCondition, BreadcrumbList; no commercial offer markup",
+  "Meta description": "Explore implantable BCI surgery for paralysis, evidence, risks, regulatory status and specialist assessment for international patients considering India."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "FDA. Implanted BCI devices for patients with paralysis or amputation: guidance, 2021.",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing"
+  },
+  {
+   "n": 2,
+   "text": "Nature Biotechnology. China approves brain chip to overcome paralysis, 2026.",
+   "url": "https://www.nature.com/articles/s41587-026-03101-8"
+  },
+  {
+   "n": 3,
+   "text": "State Council Information Office, China. BCI sector progress and NEO indication, July 2026.",
+   "url": "https://english.scio.gov.cn/chinavoices/2026-07/17/content_118604344.html"
+  },
+  {
+   "n": 4,
+   "text": "Lorach et al. Walking naturally after spinal cord injury using a brain-spine interface. Nature, 2023.",
+   "url": "https://www.nature.com/articles/s41586-023-06094-5"
+  },
+  {
+   "n": 5,
+   "text": "Neuralink. LINK pivotal study authorisation announcement, 25 November 2026.",
+   "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+  },
+  {
+   "n": 6,
+   "text": "ClinicalTrials.gov. UAE-PRIME feasibility study, NCT06992596.",
+   "url": "https://clinicaltrials.gov/study/NCT06992596"
+  },
+  {
+   "n": 7,
+   "text": "Wairagkar et al. An instantaneous voice-synthesis neuroprosthesis. Nature, 2025.",
+   "url": "https://www.nature.com/articles/s41586-025-09127-3"
+  },
+  {
+   "n": 8,
+   "text": "CDSCO. Medical device and diagnostics: Indian regulatory framework.",
+   "url": "https://www.cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/"
+  },
+  {
+   "n": 9,
+   "text": "Sawyer et al. BCI trial design and clinical outcome assessments. J Neural Eng, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42648341/"
+  },
+  {
+   "n": 10,
+   "text": "Rubin et al. Interim safety profile of BrainGate. Neurology, 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36639237/"
+  },
+  {
+   "n": 11,
+   "text": "Card et al. An accurate and rapidly calibrating speech neuroprosthesis. NEJM, 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39141853/"
+  },
+  {
+   "n": 12,
+   "text": "A neuroprosthesis for restoring hand movement and sensation in complete tetraplegia. Nature Medicine, 2026.",
+   "url": "https://www.nature.com/articles/s41591-026-04498-0"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "ETV with CPC",
+ "fact_pills": [
+  "ETV with CPC",
+  "Selected infants",
+  "Endoscope in brain",
+  "Better fluid balance",
+  "Usually none",
+  "General",
+  "Variable",
+  "Usually several days",
+  "Days to weeks",
+  "Allow several weeks",
+  "Child brain surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an endoscope entering the fluid spaces of an infant's brain"
+  },
+  "surgical": {
+   "alt": "Illustrated endoscope view of a probe treating the choroid plexus beside the new opening",
+   "caption": "Surgical view: a probe treats the tissue that makes brain fluid."
+  },
+  "before": {
+   "alt": "Illustrated side view of an infant's head with swollen ventricles",
+   "caption": "Before surgery: trapped fluid swells the ventricles."
+  },
+  "after": {
+   "alt": "Illustrated side view of the brain with a new opening and treated choroid plexus",
+   "caption": "After surgery: a new path is open and less fluid is made."
+  },
+  "step-1": {
+   "alt": "Illustration of the entry point being marked on an infant's head"
+  },
+  "step-2": {
+   "alt": "Illustration of the new opening seen through the endoscope"
+  },
+  "step-3": {
+   "alt": "Illustration of a probe treating the choroid plexus"
+  },
+  "step-4": {
+   "alt": "Illustration of the small wound being closed"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Entry point marked."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "New fluid opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Choroid plexus treated."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Small wound closed."
+  }
+ ]
+}

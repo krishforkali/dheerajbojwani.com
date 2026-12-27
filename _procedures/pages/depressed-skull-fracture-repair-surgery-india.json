@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Depressed Skull Fracture Repair",
+ "fact_pills": [
+  "Repair pressed bone",
+  "Open or deep fracture",
+  "Planned exposure",
+  "Usually general",
+  "Often several hours",
+  "Several days+",
+  "Bone or cranioplasty",
+  "Weeks to months+",
+  "Individualised",
+  "Trauma team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a repaired skull fracture with small plates"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of lifted bone, titanium plates and repaired covering",
+   "caption": "Surgical view: the bone is lifted and the covering repaired."
+  },
+  "before": {
+   "alt": "Illustrated front view of the head with bone pieces pressed into the brain",
+   "caption": "Before surgery: broken bone presses on the brain."
+  },
+  "after": {
+   "alt": "Illustrated front view of the head with the bone lifted and fixed",
+   "caption": "After surgery: the bone is back in place and fixed."
+  },
+  "step-1": {
+   "alt": "Illustration of the fracture area marked on the head"
+  },
+  "step-2": {
+   "alt": "Illustration of pressed bone pieces being lifted"
+  },
+  "step-3": {
+   "alt": "Illustration of the brain covering being stitched"
+  },
+  "step-4": {
+   "alt": "Illustration of skull bone fixed with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Fracture site planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone pieces lifted."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Torn covering repaired."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Bone fixed with small plates."
+  }
+ ]
+}

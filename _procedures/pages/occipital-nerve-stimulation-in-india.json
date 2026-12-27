@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Occipital Nerve Stimulation",
+ "fact_pills": [
+  "Occipital neuralgia",
+  "Outside the skull",
+  "Less pain",
+  "Local or general",
+  "Varies by system",
+  "Day care or short",
+  "May come first",
+  "Weeks to months",
+  "Individualised",
+  "Pain + nerve team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of leads at the back of the head joined to a generator"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a lead under the skin near the occipital nerves",
+   "caption": "Surgical view: the lead lies under the skin near the nerves."
+  },
+  "before": {
+   "alt": "Illustrated back view of the head with pain along the occipital nerves",
+   "caption": "Before treatment: pain spreads along the occipital nerves."
+  },
+  "after": {
+   "alt": "Illustrated back view of the head with leads sending soft pulses",
+   "caption": "After treatment: soft pulses help to reduce the pain."
+  },
+  "step-1": {
+   "alt": "Illustration of the target being marked on the back of the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of a lead being placed near the nerve"
+  },
+  "step-3": {
+   "alt": "Illustration of leads placed across the back of the head"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator being placed under the skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned and marked."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Lead guided under the skin."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Lead position checked."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Generator placed under the skin."
+  }
+ ]
+}

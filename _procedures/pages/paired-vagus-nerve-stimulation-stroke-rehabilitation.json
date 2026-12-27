@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Paired Vagus Nerve Stimulation",
+ "fact_pills": [
+  "Vivistim system",
+  "Better arm, hand use",
+  "After an older stroke",
+  "Neck and chest",
+  "General",
+  "Varies",
+  "Individual care varies",
+  "Six weeks + home",
+  "Depends on follow-up",
+  "Stroke + rehab team",
+  "Not confirmed"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a vagus nerve stimulator used with hand exercise"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a coiled lead around the left vagus nerve",
+   "caption": "Surgical view: a soft lead wraps the left vagus nerve."
+  },
+  "before": {
+   "alt": "Illustrated view of a person with an old stroke area and a weak hand",
+   "caption": "Before treatment: the stroke has left the hand weak."
+  },
+  "after": {
+   "alt": "Illustrated view of a person with a stimulator and stronger pathways",
+   "caption": "After treatment: pulses with exercise may improve hand use."
+  },
+  "step-1": {
+   "alt": "Illustration of planned cuts on the neck and chest"
+  },
+  "step-2": {
+   "alt": "Illustration of the lead being placed around the nerve"
+  },
+  "step-3": {
+   "alt": "Illustration of the device being placed in the chest"
+  },
+  "step-4": {
+   "alt": "Illustration of hand exercises during stimulation"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Neck and chest cuts planned."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Lead placed on the vagus nerve."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Chest device connected."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Pulses paired with exercises."
+  }
+ ]
+}

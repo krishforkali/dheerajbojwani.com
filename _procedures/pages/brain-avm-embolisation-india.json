@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "Brain AVM Embolisation",
+ "fact_pills": [
+  "Closing AVM vessels",
+  "Selected or whole AVM",
+  "Usually wrist or groin",
+  "Often general",
+  "Often several hours",
+  "One or more",
+  "Often a few days",
+  "Days to weeks+",
+  "Angiography",
+  "By stage + fitness",
+  "AVM team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the head with a catheter reaching an arteriovenous malformation"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a microcatheter filling abnormal vessels with blocking material",
+   "caption": "Treatment view: blocking material fills the abnormal vessels."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a tangle of abnormal vessels on the brain",
+   "caption": "Before treatment: a tangle of abnormal vessels with fast blood flow."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head with the abnormal vessels closed",
+   "caption": "After treatment: the treated part of the AVM is closed from inside."
+  },
+  "step-1": {
+   "alt": "Illustration of an arteriovenous malformation on the brain"
+  },
+  "step-2": {
+   "alt": "Illustration of a microcatheter reaching the abnormal vessels"
+  },
+  "step-3": {
+   "alt": "Illustration of blocking material filling the abnormal vessels"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed abnormal vessels"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "AVM vessels reviewed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Fine catheter reaches the AVM."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Blocking material delivered."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Result checked on images."
+  }
+ ]
+}

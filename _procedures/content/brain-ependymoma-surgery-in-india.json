@@ -1,0 +1,839 @@
+{
+ "source": "Neuro_013_Brain_Ependymoma_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 013",
+ "title": "Brain Ependymoma Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of brain ependymoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Headaches with vomiting, unsteady walking, double vision or seizures may accompany intracranial ependymoma. Young children may show irritability, abnormal eye movements or developmental regression. These symptoms require assessment."
+    },
+    {
+     "t": "p",
+     "x": "Ependymomas are uncommon central nervous system tumours associated with cells lining the ventricles and spinal cord. Surgery aims to establish diagnosis, relieve pressure and maximise safe removal. Cerebrospinal fluid (CSF) diversion may also be necessary."
+    },
+    {
+     "t": "p",
+     "x": "Surgery is usually the foundation of treatment for a resectable intracranial ependymoma, but radiotherapy and prolonged surveillance frequently remain necessary. We facilitate specialist assessment of the proposed operation, tumour biology and subsequent oncology requirements before international travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Brain ependymoma surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Maximum safe resection, tissue diagnosis and pressure relief"
+      ],
+      [
+       "Common locations",
+       "Fourth ventricle and posterior fossa; supratentorial brain"
+      ],
+      [
+       "Approach",
+       "Microsurgical craniotomy; selected alternative routes"
+      ],
+      [
+       "Anaesthesia",
+       "General anaesthesia in most cases"
+      ],
+      [
+       "Operating time",
+       "Usually several hours; depends on tumour attachment and complexity"
+      ],
+      [
+       "Hospitalisation",
+       "Several days to more than a week; longer with neurological or CSF problems"
+      ],
+      [
+       "Early recovery",
+       "Days to weeks; rehabilitation may continue for months"
+      ],
+      [
+       "Additional treatment",
+       "Often focal radiotherapy; selected patients undergo surveillance"
+      ],
+      [
+       "Planning stay in India",
+       "Allow several weeks for surgery and review; substantially longer if radiotherapy is planned"
+      ],
+      [
+       "Treating specialists",
+       "Neurosurgeon, neuropathologist, neuro-oncologist and radiation oncologist; paediatric expertise for children"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates vary with age, swallowing function, hydrocephalus and further treatment."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain anatomy and ependymoma biology",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The fourth ventricle lies between the cerebellum and brainstem. Tumours in this region can block CSF circulation and extend through ventricular outlets towards cranial nerves and blood vessels. Compression of the cerebellum affects coordination; involvement of the brainstem can interfere with eye movement, facial function and swallowing. Supratentorial ependymomas arise above the tentorium and may grow within the cerebral hemispheres rather than directly within a ventricle. Seizures, language difficulties or limb weakness may occur."
+    },
+    {
+     "t": "p",
+     "x": "WHO classification combines location, histology and molecular findings [1]. Ependymomas may disseminate through CSF to the brain or spine, making staging essential. Their treatment differs from glioblastoma and medulloblastoma."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with brain ependymoma surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tumour type or presentation",
+      "Clinical considerations"
+     ],
+     "rows": [
+      [
+       "Posterior fossa group A (PFA)",
+       "Often affects young children; generally higher recurrence risk"
+      ],
+      [
+       "Posterior fossa group B (PFB)",
+       "More frequent in older children and adults; generally more favourable biology"
+      ],
+      [
+       "Supratentorial ZFTA fusion-positive",
+       "Molecularly defined subtype with variable clinical behaviour"
+      ],
+      [
+       "Supratentorial YAP1 fusion-positive",
+       "Uncommon subtype, often in young children; generally more favourable outcomes"
+      ],
+      [
+       "Intracranial ependymoma NOS/NEC",
+       "Used in appropriate cases with unavailable, incomplete or non-classifying molecular findings"
+      ],
+      [
+       "Residual or recurrent ependymoma",
+       "Reassess resectability and previous treatment exposure"
+      ],
+      [
+       "Tumour-associated hydrocephalus",
+       "May require additional CSF diversion"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A subependymoma is a distinct, typically slow-growing ependymal tumour and may not require immediate removal. Spinal ependymomas have different anatomical and molecular considerations and are outside this brain-specific guide. Grade alone does not determine the treatment pathway [1,2]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for ependymoma surgery?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Surgery is considered when tumour access allows a reasonable balance between disease control and neurological preservation. Progressive symptoms, brainstem compression, seizures and CSF obstruction may strengthen indications."
+    },
+    {
+     "t": "p",
+     "x": "Assessment considers anatomy, functional status, fitness and dissemination. Residual tumour attached to the brainstem or a critical vessel may be safer than complete removal. Biopsy or staged surgery may be preferable in high-risk cases."
+    },
+    {
+     "t": "p",
+     "x": "Urgent local assessment is necessary for rapidly worsening headache with vomiting, reduced consciousness, a prolonged seizure, sudden weakness or breathing difficulty. Do not delay emergency treatment for travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to resection",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "MRI surveillance",
+       "Selected completely resected low-risk lesions or incidental subependymoma"
+      ],
+      [
+       "Focal radiotherapy",
+       "Following resection in many patients; selected unresectable disease"
+      ],
+      [
+       "Proton beam radiotherapy",
+       "When comparative planning shows meaningful normal-tissue sparing"
+      ],
+      [
+       "Chemotherapy",
+       "Selected infant protocols, residual disease or relapse; not a routine substitute for surgery"
+      ],
+      [
+       "CSF diversion",
+       "Pressure relief for obstructive hydrocephalus, not tumour eradication"
+      ],
+      [
+       "Clinical trials",
+       "Eligible patients, particularly with recurrent or high-risk disease"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The appropriate postoperative strategy differs by age, residual tumour and pathology. Older EANO guidance supports radiotherapy for adult grade 3 disease and incompletely resected grade 2 disease [3]. Selected fully resected supratentorial grade 2 tumours in children may be observed under specialist protocols [5,6]. Very young children require individual decisions regarding the timing and technique of irradiation. Corticosteroids can help selected patients with oedema, while antiseizure medication addresses seizures rather than the tumour itself."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Brain MRI with contrast",
+       "Defines tumour location, enhancement, brainstem relationships and CSF obstruction"
+      ],
+      [
+       "Spinal MRI with contrast",
+       "Assesses possible dissemination along the neuraxis"
+      ],
+      [
+       "CT where indicated",
+       "Clarifies calcification, bleeding or urgent ventricular enlargement"
+      ],
+      [
+       "Neurological examination",
+       "Documents strength, coordination, cranial nerve and cognitive function"
+      ],
+      [
+       "Swallowing and hearing assessment",
+       "Establishes a baseline when relevant to tumour location or planned radiotherapy"
+      ],
+      [
+       "Blood tests and anaesthesia evaluation",
+       "Assesses fitness, bleeding risk and medical conditions"
+      ],
+      [
+       "Neuropathology and molecular testing",
+       "Confirms tumour identity and informs risk assessment"
+      ],
+      [
+       "CSF cytology when safe",
+       "Looks for disseminated tumour cells following appropriate staging timing"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A lumbar puncture can be dangerous with obstructive hydrocephalus or raised intracranial pressure. Staging cytology is performed only after specialist clearance; EANO advises waiting at least two to three weeks after surgery [3]. Previous scans, pathology slides and radiotherapy plans are valuable when reviewing a recurrent lesion."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is brain ependymoma surgery performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Step 1 – Individual planning and pressure management"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses imaging, neurological function and tumour attachment. Severe hydrocephalus may require urgent CSF diversion."
+    },
+    {
+     "t": "h3",
+     "x": "Step 2 – Anaesthesia and surgical access"
+    },
+    {
+     "t": "p",
+     "x": "Craniotomy, positioning and monitoring are tailored to the posterior fossa or supratentorial location."
+    },
+    {
+     "t": "h3",
+     "x": "Step 3 – Microsurgical tumour removal"
+    },
+    {
+     "t": "p",
+     "x": "Under magnification, accessible tumour is separated from adjacent neural structures and sampled for pathology. Safety determines resection limits."
+    },
+    {
+     "t": "h3",
+     "x": "Step 4 – Preserving neurological function"
+    },
+    {
+     "t": "p",
+     "x": "Neurophysiological monitoring can assist selected operations. If tumour is inseparable from the ventricular floor, cranial nerves or vessels, the surgeon may intentionally leave a residual portion."
+    },
+    {
+     "t": "h3",
+     "x": "Step 5 – Closure and postoperative assessment"
+    },
+    {
+     "t": "p",
+     "x": "After closure, monitoring covers consciousness, breathing, swallowing, movement and CSF flow. Early MRI documents residual tumour. Molecular results may take longer than initial histology."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of ependymoma surgery and relevant techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Potential role"
+     ],
+     "rows": [
+      [
+       "Posterior fossa microsurgery",
+       "Access to fourth-ventricle and adjacent ependymomas"
+      ],
+      [
+       "Telovelar approach",
+       "Access through natural cerebellomedullary spaces in suitable fourth-ventricle tumours"
+      ],
+      [
+       "Supratentorial craniotomy",
+       "Removal of hemispheric or ventricular lesions using a tailored corridor"
+      ],
+      [
+       "Second-look resection",
+       "Removal of accessible residual disease after imaging review"
+      ],
+      [
+       "Stereotactic or open biopsy",
+       "Diagnostic sampling when safe resection is not feasible"
+      ],
+      [
+       "Endoscopic third ventriculostomy or shunt",
+       "Selected cases of persistent CSF obstruction"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gross total resection means no visible residual tumour on appropriate imaging; microscopic cells may remain. Near-total or subtotal resection describes varying amounts of visible residual disease. Endoscopic assistance may aid visualisation, but a small access route is not automatically appropriate for a solid tumour adherent to the brainstem."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Neuronavigation assists orientation using preoperative imaging. Intraoperative ultrasound or MRI may reveal residual tumour and account for changes in anatomy during surgery. Neurophysiological techniques help monitor relevant motor pathways and cranial nerve function, although they cannot eliminate the risk of injury."
+    },
+    {
+     "t": "p",
+     "x": "DNA methylation profiling, fusion analysis and immunohistochemistry can refine classification. Loss of H3K27me3 is an important feature of PFA ependymoma; chromosome 1q gain and 6q loss may identify particularly adverse biology in this group [2]. Such findings inform discussions about recurrence risk and clinical trials, rather than independently dictating a more aggressive operation."
+    },
+    {
+     "t": "p",
+     "x": "Precision photon radiotherapy and pencil beam proton therapy are established radiation techniques for suitable patients. Their benefit depends on treatment planning, age and critical structure doses. Molecularly targeted treatments and experimental immune approaches remain areas of investigation; they are not established replacements for resection and indicated irradiation. Device availability and specialist expertise should be confirmed for the proposed Indian centre."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, residual and recurrent ependymoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Tumour attached to the brainstem"
+    },
+    {
+     "t": "p",
+     "x": "Fourth-ventricle ependymomas may adhere to structures essential for swallowing, breathing or facial movement. Safe residual disease management is preferable to preventable major neurological injury."
+    },
+    {
+     "t": "h3",
+     "x": "Second-look surgery"
+    },
+    {
+     "t": "p",
+     "x": "Accessible residual tumour may warrant another operation before radiotherapy if anticipated benefits outweigh functional risks. Not every remnant requires reoperation."
+    },
+    {
+     "t": "h3",
+     "x": "Recurrence after previous radiotherapy"
+    },
+    {
+     "t": "p",
+     "x": "Repeat resection, reirradiation or trials depend on disease distribution, previous doses and recovery. Serial imaging and sometimes biopsy distinguish recurrence from radiation-related changes."
+    },
+    {
+     "t": "p",
+     "x": "Dissemination may alter the role of surgery and radiation fields. Late relapses can occur even after apparently complete resection; long-term follow-up is essential [2,4]."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Meaningful outcomes include safe tumour removal, preservation of neurological function, local disease control, event-free survival (EFS), progression-free survival (PFS) and overall survival (OS). These measures describe different aspects of care."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International research",
+      "Findings and context"
+     ],
+     "rows": [
+      [
+       "Molecular multicohort analysis, 2016 [7]",
+       "In 820 posterior fossa cases, molecular subgroup and resection extent were important prognostic factors; observational evidence supports safe complete removal where feasible."
+      ],
+      [
+       "COG ACNS0121, 2019 [5]",
+       "Five-year EFS was 68.5% and OS 86.2% in the near-total/complete resection groups receiving immediate conformal radiotherapy."
+      ],
+      [
+       "COG ACNS0831, 2026 [6]",
+       "Among 325 randomised patients aged 1–21 years, five-year EFS was 63.7% with radiotherapy alone and 69.2% with added maintenance chemotherapy; the difference was not statistically significant."
+      ],
+      [
+       "Adult cohort, June 2026 [8]",
+       "In 58 adults with grade 2–3 disease, five-year PFS and OS were 80% and 92%; 88% received postoperative local radiotherapy. Median follow-up was 51 months."
+      ],
+      [
+       "PROPEL meta-analysis, 2026 [9]",
+       "Eight retrospective proton therapy cohorts involving 1,100 children yielded pooled five-year OS of 83.1% and PFS of 74.1%; incomplete resection was linked to poorer control."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These estimates reflect selected populations and combined treatment, not surgery alone. Retrospective comparisons are vulnerable to selection bias, and molecular risk groups differ. The randomised chemotherapy study did not establish a routine maintenance chemotherapy benefit. No percentage can predict an individual's neurological recovery or guarantee cure."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of brain ependymoma surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, appropriate surgical preparation and specialised postoperative monitoring help the treating team manage risk. Headache, fatigue, nausea and temporary balance problems may occur during recovery, particularly after posterior fossa operations. Some patients require additional help with eating, walking or communication."
+    },
+    {
+     "t": "p",
+     "x": "The relationship between the tumour and brainstem is especially important. Potential neurological effects include difficulty swallowing, aspiration, altered voice, double vision, facial weakness, impaired coordination or limb weakness. Children may develop postoperative cerebellar mutism syndrome, with reduced speech and emotional or motor changes. Recovery can be prolonged and some deficits may be permanent."
+    },
+    {
+     "t": "p",
+     "x": "Other material risks include bleeding, infection, seizures, CSF leakage, persistent hydrocephalus, blood clots and anaesthesia-related complications. Severe injury or death is possible. The specialist should explain individual risks, including those of leaving residual disease or proceeding with further surgery. Immediate assessment is required if breathing or consciousness deteriorates."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Typical objectives"
+     ],
+     "rows": [
+      [
+       "First 24–48 hours",
+       "Neurological observation, airway and swallowing review; assess postoperative imaging"
+      ],
+      [
+       "Following inpatient days",
+       "Mobilisation, wound care, nutrition and hydrocephalus monitoring"
+      ],
+      [
+       "First several weeks",
+       "Gradual daily activity, pathology review, radiation planning and rehabilitation"
+      ],
+      [
+       "Following months",
+       "Speech, swallowing, balance and cognitive rehabilitation; return to school or work as appropriate"
+      ],
+      [
+       "Long-term",
+       "MRI surveillance, hearing, endocrine and developmental assessments when indicated"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Physiotherapy may address ataxia and balance. Speech and language therapy can support communication and safe swallowing; occupational therapy helps restore daily independence. Children may need educational adjustments and neuropsychological follow-up after surgery and irradiation. Rehabilitation does not replace tumour surveillance."
+    },
+    {
+     "t": "p",
+     "x": "New weakness, a seizure lasting five minutes or longer, marked drowsiness, choking with breathing difficulty or severe escalating headache with vomiting warrants emergency evaluation. Fever, wound discharge or clear fluid leakage requires prompt medical attention. Driving and air travel require individual clearance."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for brain ependymoma surgery?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Multidisciplinary brain tumour expertise"
+    },
+    {
+     "t": "p",
+     "x": "For this uncommon disease, coordinating neurosurgery, molecular neuropathology and radiation planning is particularly valuable. Selected Indian tertiary centres offer paediatric and adult neuro-oncology services, allowing families to obtain opinions about tumour attachment, resection feasibility and management of hydrocephalus."
+    },
+    {
+     "t": "h3",
+     "x": "Access to appropriate surgical and radiation technology"
+    },
+    {
+     "t": "p",
+     "x": "A suitable team may use microsurgical visualisation, navigation and neuromonitoring according to the complexity of the lesion. Advanced photon treatment and proton beam therapy are available at selected centres. Indian service information confirms multidisciplinary paediatric brain tumour care and comparative proton planning options [10]. Request confirmation of the proposed technique, age-specific anaesthesia services and molecular testing arrangements."
+    },
+    {
+     "t": "h3",
+     "x": "Financial planning and timely access"
+    },
+    {
+     "t": "p",
+     "x": "Treatment may be more affordable than in some other destinations, but the complete pathway includes pathology, surgery, rehabilitation, possible repeat surgery and radiotherapy. Obtain written estimates and review realistic waiting times without postponing urgent local care. A lower quotation does not necessarily mean a more suitable treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Family-centred care and continuity"
+    },
+    {
+     "t": "p",
+     "x": "Children undergoing treatment need appropriate intensive care, nutritional support, speech and swallowing rehabilitation and family accommodation. Consider whether repeated outpatient radiation visits can be managed safely. Adults with balance or neurological impairments may also need an attendant. Check current hospital accreditation through the official directory [11] and confirm the actual disease-specific capabilities separately. Coordinated records and a follow-up plan can help maintain treatment continuity across countries."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of brain ependymoma surgery in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Expenses depend on tumour location, primary or repeat surgery, neurophysiological monitoring, intensive care needs, hydrocephalus procedures, molecular pathology and inpatient recovery. The radiation pathway may be a substantial separate expense."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Potential package inclusions",
+      "Items to confirm separately"
+     ],
+     "rows": [
+      [
+       "Surgeon, anaesthetist and theatre fees",
+       "Second-look surgery or unexpected procedures"
+      ],
+      [
+       "Standard inpatient accommodation",
+       "Extended ICU stay or rehabilitation"
+      ],
+      [
+       "Routine investigations and medicines",
+       "Specialised molecular tests and external pathology review"
+      ],
+      [
+       "Specified surgical materials",
+       "Shunt or additional CSF diversion"
+      ],
+      [
+       "Routine postoperative review",
+       "Photon/proton radiotherapy, surveillance imaging, travel and accommodation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the quotation covers only the operation or the full planned oncology pathway. We assist in obtaining personalised written estimates after specialist review of your records."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right neurosurgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek experience with the same tumour location and age group. Ask about resection limits, swallowing and respiratory care and second-look surgery. Confirm paediatric intensive care where required, neuropathology facilities, radiation oncology, emergency CSF diversion and structured rehabilitation. A multidisciplinary review should explain the expected management if tumour remains. Accreditation is a quality framework, not a guarantee of individual outcomes. Independent opinions are useful when recommendations differ substantially."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your ependymoma treatment journey to India",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Before travelling"
+    },
+    {
+     "t": "p",
+     "x": "Share original brain and spine MRI studies, symptom history, medicines, previous surgical records, pathology and molecular reports. For previously irradiated patients, provide the original radiation treatment plan and dose summaries. Confirm whether further tests or tissue review are needed and discuss travel safety with the local clinician."
+    },
+    {
+     "t": "h3",
+     "x": "During treatment in India"
+    },
+    {
+     "t": "p",
+     "x": "After assessment, confirm the operation, monitoring, consent and estimate. Arrange an attendant and nearby accommodation. Clarify pathology and radiation planning timelines before booking return travel."
+    },
+    {
+     "t": "h3",
+     "x": "Returning to your home country"
+    },
+    {
+     "t": "p",
+     "x": "Recent surgery and lengthy flights may increase clot risk [12]. Fitness to fly depends on intracranial air, hydrocephalus, seizure control, neurological status and overall recovery. Carry MRI images, operative notes, pathology reports, medication instructions and radiotherapy documentation. Arrange a local neuro-oncology team and confirm the surveillance schedule."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning ependymoma surgery in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An ependymoma diagnosis brings considerable uncertainty for patients and parents, and you should not have to plan the care pathway abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us brain and spinal imaging, previous pathology and molecular results for specialist second opinions on removal feasibility, management of residual disease and postoperative irradiation, including suitable paediatric neuro-oncology centres for children. We coordinate the entire pathway rather than treating surgery as an isolated event, obtaining personalised written estimates comparing inclusions and expected inpatient and outpatient treatment periods so your family can plan with confidence."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we arrange medical visa documentation for patient and accompanying family members, airport transfers, accessible accommodation, appointment scheduling, language interpretation where required, hospital admission, discharge and clinically advised rehabilitation. A dedicated contact supports family-team communication and coordinates updated appointments or estimates if pathology findings alter the treatment plan."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, we coordinate follow-up reviews and complete medical documentation. Clinical recommendations and fitness-to-travel assessments always rest with your treating doctors. Once home, we endeavour to connect your Indian specialists with local clinicians for smooth continuing care. Have a question or an MRI ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about brain ependymoma surgery",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is ependymoma a type of brain cancer?"
+    },
+    {
+     "t": "p",
+     "x": "It is a central nervous system tumour with differing biological behaviours. Even relatively slow-growing forms may recur and need specialist follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "2. Can surgery completely remove an ependymoma?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Tumour attachment to important neural structures may limit safe removal. An apparently complete MRI resection does not exclude microscopic disease."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is ependymoma the same as medulloblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No. They have different molecular characteristics, disease behaviour and oncology treatment protocols."
+    },
+    {
+     "t": "h3",
+     "x": "4. Will my child need radiotherapy after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Many children benefit from focal radiation. Age, tumour location, molecular diagnosis and extent of resection guide the recommendation."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is chemotherapy necessary after radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Not routinely for all patients. ACNS0831 did not demonstrate a significant benefit from maintenance chemotherapy; individual protocols may differ."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can a second operation remove residual tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Selected accessible remnants may be resected after specialist review. The benefit must outweigh additional neurological risk."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can hydrocephalus resolve after surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, but some patients require temporary drainage or permanent CSF diversion if fluid circulation does not recover."
+    },
+    {
+     "t": "h3",
+     "x": "8. What does PFA or PFB mean in my report?"
+    },
+    {
+     "t": "p",
+     "x": "These describe molecularly distinct posterior fossa ependymomas with differing risk profiles, not simply different surgical locations."
+    },
+    {
+     "t": "h3",
+     "x": "9. Is proton therapy always better than photon radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "No. Comparative treatment planning evaluates normal-tissue exposure and tumour coverage. Availability, clinical suitability and cost also matter."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can ependymoma return years after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Late recurrence is possible; the treating team establishes a long-term MRI surveillance schedule."
+    },
+    {
+     "t": "h3",
+     "x": "11. How long should we remain in India?"
+    },
+    {
+     "t": "p",
+     "x": "The duration depends on recovery, further treatment and travel clearance. A full course of radiotherapy extends the stay significantly."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can we obtain an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Original scans, pathology and prior treatment records help specialists assess options, subject to examination and additional investigations."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for brain ependymoma surgery in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For suspected, confirmed or recurrent ependymoma, share MRI images, pathology and treatment history. We facilitate specialist opinions, hospital options, quotations and travel coordination. Final decisions require clinical evaluation."
+    },
+    {
+     "t": "p",
+     "x": "This guide is for patient education and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Brain Ependymoma Surgery in India – Treatment, Cost & Recovery",
+  "H1": "Brain Ependymoma Surgery in India for International Patients",
+  "URL slug": "/neurosurgery/brain-ependymoma-surgery-in-india/",
+  "Primary keyword": "Brain ependymoma surgery in India",
+  "Secondary keywords": "Ependymoma treatment in India; paediatric ependymoma surgery; fourth-ventricle ependymoma removal; ependymoma surgery cost in India",
+  "Search intent": "International treatment evaluation, clinical education and personalised quotation",
+  "Meta description": "Explore brain ependymoma surgery in India, molecular diagnosis, safe resection, radiotherapy, recovery, cost factors and international patient support.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Louis et al. 2021 WHO Classification of CNS Tumors: a summary. Neuro-Oncology, 2021.",
+   "url": "https://doi.org/10.1093/neuonc/noab106"
+  },
+  {
+   "n": 2,
+   "text": "Koutsouras et al. Posterior fossa ependymoma: molecular classification, management and outcomes. J Neurooncol, September 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42773286/"
+  },
+  {
+   "n": 3,
+   "text": "Rudà et al. EANO guidelines for diagnosis and treatment of ependymal tumors. Neuro-Oncology, 2018.",
+   "url": "https://academic.oup.com/neuro-oncology/article/20/4/445/4673200"
+  },
+  {
+   "n": 4,
+   "text": "NCI. Childhood Ependymoma Treatment (PDQ), health professional version.",
+   "url": "https://www.cancer.gov/types/brain/hp/child-ependymoma-treatment-pdq"
+  },
+  {
+   "n": 5,
+   "text": "Merchant et al. COG ACNS0121, conformal radiation and extent of resection. J Clin Oncol, 2019.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7186586/"
+  },
+  {
+   "n": 6,
+   "text": "COG ACNS0831. Phase 3 trial of postirradiation chemotherapy. Neuro-Oncology, May 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noaf285"
+  },
+  {
+   "n": 7,
+   "text": "Ramaswamy et al. Cytoreductive surgery and irradiation of posterior fossa ependymoma in the molecular era. J Clin Oncol, 2016.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4962737/"
+  },
+  {
+   "n": 8,
+   "text": "van de Langerijt et al. Adult intracranial ependymoma outcomes and late effects. J Neurooncol, June 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42348066/"
+  },
+  {
+   "n": 9,
+   "text": "PROPEL. Proton radiotherapy outcomes in pediatric ependymoma: meta-analysis, 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41734861/"
+  },
+  {
+   "n": 10,
+   "text": "Apollo Cancer Centres. Paediatric brain tumour services (availability only).",
+   "url": "https://www.apollohospitals.com/cancer-centres/cancer/paediatric-cancer/pediatric-brain-tumours"
+  },
+  {
+   "n": 11,
+   "text": "NABH. Find an accredited healthcare organisation.",
+   "url": "https://nabh.co/find-a-healthcare-organisation/"
+  },
+  {
+   "n": 12,
+   "text": "CDC Yellow Book 2026. Medical tourism.",
+   "url": "https://www.cdc.gov/Yellow-book/hcp/health-care-abroad/medical-tourism.html"
+  }
+ ]
+}

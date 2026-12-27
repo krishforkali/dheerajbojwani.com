@@ -1,0 +1,75 @@
+{
+ "publish": false,
+ "short_name": "Stereotactic Brain Biopsy",
+ "fact_pills": [
+  "Tissue for diagnosis",
+  "Uncertain lesion",
+  "Needle, small opening",
+  "General or local",
+  "One to two hours",
+  "Often overnight",
+  "Days to few weeks",
+  "Can take weeks",
+  "Individualised",
+  "Biopsy team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a stereotactic frame fixed around a skull for a brain biopsy"
+  },
+  "surgical": {
+   "alt": "Illustrated view of a biopsy needle guided through a small hole towards a deep lesion",
+   "caption": "Surgical view: a guided needle aimed at a deep lesion."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a small deep lesion of uncertain type",
+   "caption": "Before biopsy: a small, deep lesion of uncertain type."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain showing the needle path and the sampled lesion",
+   "caption": "After biopsy: the needle path and the sampled lesion."
+  },
+  "step-1": {
+   "alt": "Illustration of a stereotactic frame around the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a small hole in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of a needle taking a sample from a lesion"
+  },
+  "step-4": {
+   "alt": "Illustration of a small cover over the skull opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Frame relates the scan to the head."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tissue sample taken with a needle."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Small opening closed."
+  }
+ ],
+ "crop": {
+  "hero": [
+   0.245,
+   0.0404,
+   0.7635,
+   0.9909
+  ]
+ }
+}

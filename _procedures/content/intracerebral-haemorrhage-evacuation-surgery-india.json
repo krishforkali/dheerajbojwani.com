@@ -1,0 +1,748 @@
+{
+ "source": "Neuro_145_Intracerebral_Haemorrhage_Evacuation_Surgery_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 145",
+ "title": "Intracerebral Haemorrhage Evacuation Surgery in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of intracerebral haemorrhage evacuation surgery",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sudden weakness on one side, difficulty speaking, severe headache, vomiting or declining consciousness may indicate bleeding within the brain. Intracerebral haemorrhage (ICH) is a form of haemorrhagic stroke in which blood escapes into brain tissue. The expanding collection, known as a haematoma, can injure surrounding structures and raise pressure inside the skull."
+    },
+    {
+     "t": "p",
+     "x": "Intracerebral haemorrhage evacuation surgery aims to remove enough blood to relieve harmful compression, control bleeding when feasible and protect remaining neurological function. Not every patient benefits from evacuation. The location, size, stability of the bleeding and the person's neurological condition determine whether medical treatment, an operation or a combined approach is appropriate."
+    },
+    {
+     "t": "p",
+     "x": "An acute haemorrhage is a medical emergency. Call local emergency services immediately if stroke symptoms occur. We facilitate planned specialist opinions and rehabilitation coordination in India for medically stable patients; international travel must never delay emergency treatment."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "ICH evacuation surgery: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Principal objective",
+       "Relieve compression caused by blood within brain tissue"
+      ],
+      [
+       "Main indications",
+       "Selected lobar haemorrhages, threatening mass effect and certain cerebellar haemorrhages"
+      ],
+      [
+       "Approaches",
+       "Open craniotomy, image-guided minimally invasive evacuation, selected catheter techniques"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia; individualised for selected techniques"
+      ],
+      [
+       "Operating time",
+       "Often several hours; varies with location, bleeding and technique"
+      ],
+      [
+       "Hospitalisation",
+       "Several days to weeks or longer, often involving intensive care"
+      ],
+      [
+       "Recovery",
+       "Weeks to months or longer; residual disability may persist"
+      ],
+      [
+       "International stay",
+       "Only after medical clearance; dependent on rehabilitation and follow-up"
+      ],
+      [
+       "Treating specialists",
+       "Neurosurgeon, stroke neurologist, neurointensivist and rehabilitation team"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding intracerebral bleeding and brain injury",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Blood collecting within the brain disrupts functioning nerve cells and pathways. The surrounding tissue may swell in the hours and days following haemorrhage. Increasing pressure can shift brain structures and compromise circulation. Blood may enter the ventricles, obstructing cerebrospinal fluid circulation and causing hydrocephalus."
+    },
+    {
+     "t": "p",
+     "x": "Lobar haemorrhages occur within the cerebral hemispheres, closer to the surface in some cases. Deep haemorrhages involve regions such as the basal ganglia or thalamus, where important movement and sensory pathways are concentrated. Cerebellar haemorrhage occurs below the main cerebral hemispheres in a restricted compartment near the brainstem, so relatively limited bleeding can cause dangerous compression."
+    },
+    {
+     "t": "p",
+     "x": "Chronic hypertension and cerebral amyloid angiopathy are important causes of spontaneous ICH. Anticoagulants can contribute to bleeding or expansion. Other possible causes include vascular malformations, tumours and venous thrombosis. These require different investigations and disease-specific management. Traumatic brain contusions, subdural and epidural haematomas are distinct conditions, with separate surgical considerations. [1–3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with intracerebral haematoma evacuation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential treatment objective"
+     ],
+     "rows": [
+      [
+       "Selected spontaneous lobar ICH",
+       "Reduce clot burden while limiting additional tissue injury"
+      ],
+      [
+       "Cerebellar ICH with dangerous compression",
+       "Relieve posterior fossa pressure and protect the brainstem"
+      ],
+      [
+       "Large supratentorial ICH with neurological deterioration",
+       "Consider emergency surgery as a lifesaving intervention"
+      ],
+      [
+       "ICH with intraventricular extension",
+       "Manage obstructed fluid circulation; selected ventricular clot treatment"
+      ],
+      [
+       "Recurrent or expanding haemorrhage",
+       "Reassess haemostasis, underlying cause and need for further intervention"
+      ],
+      [
+       "Haemorrhage associated with a vascular lesion",
+       "Coordinate evacuation with definitive lesion-specific treatment where indicated"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The decision depends on serial neurological findings, CT appearance, haematoma volume, time since onset, location, pre-stroke function and coexisting illnesses. A person whose consciousness is deteriorating from compression may require a lifesaving operation even when improvement in independence cannot be predicted."
+    },
+    {
+     "t": "p",
+     "x": "For selected lobar ICH, recent evidence supports early image-guided evacuation alongside medical management. The 2026 AHA/ASA guideline highlights functional benefits for certain lobar cases treated using minimally invasive or stereotactically guided surgery within 24–48 hours, not a general benefit for deep bleeding. [1,4,5]"
+    },
+    {
+     "t": "p",
+     "x": "Cerebellar bleeding with neurological decline, brainstem compression, obstructive hydrocephalus or a volume of at least 15 mL has an established indication for urgent surgical assessment and evacuation to reduce mortality under the 2022 guideline. [2]"
+    },
+    {
+     "t": "p",
+     "x": "Small stable haemorrhages, inaccessible deep lesions, uncorrectable bleeding problems or severe medical instability may make evacuation unsuitable or require another strategy. Baseline severity scores support communication but should not alone determine whether life-sustaining treatment is withheld."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to evacuation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Medical treatment is essential whether or not surgery is performed. Stroke protocols coordinate prompt imaging, blood pressure management, anticoagulant reversal when indicated and neurosurgical assessment. The aim is to limit ongoing injury while maintaining adequate brain perfusion. [1]"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment option",
+      "Clinical role"
+     ],
+     "rows": [
+      [
+       "Specialist medical management",
+       "Appropriate for many stable or surgically unsuitable haemorrhages"
+      ],
+      [
+       "Anticoagulant reversal",
+       "Address relevant drug-related bleeding using clinician-selected agents"
+      ],
+      [
+       "Neurocritical care and pressure management",
+       "Monitor neurological status, respiration, swelling and systemic complications"
+      ],
+      [
+       "External ventricular drainage (EVD)",
+       "Relieve hydrocephalus when ventricular obstruction is clinically important"
+      ],
+      [
+       "Decompressive craniectomy",
+       "Create space for a swollen brain in carefully selected severe cases; may not remove the clot"
+      ],
+      [
+       "Vascular or tumour treatment",
+       "Address the underlying cause if identified; may involve staged treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "EVD drains cerebrospinal fluid and sometimes ventricular blood; it does not automatically evacuate a parenchymal haematoma. In a compressive cerebellar haemorrhage, ventricular drainage alone may be inadequate. [2] Do not attempt to manage suspected stroke at home or independently adjust blood pressure or blood-thinning medicines."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before surgery",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical significance"
+     ],
+     "rows": [
+      [
+       "Urgent non-contrast head CT",
+       "Confirms bleeding, location, volume, shift and hydrocephalus"
+      ],
+      [
+       "Repeat CT",
+       "Evaluates expansion, swelling or changes after treatment"
+      ],
+      [
+       "CT angiography (CTA)",
+       "Investigates vascular lesions and imaging signs of potential expansion"
+      ],
+      [
+       "MRI with susceptibility sequences",
+       "Helps identify underlying small-vessel disease, tumour or other causes when appropriate"
+      ],
+      [
+       "Catheter cerebral angiography",
+       "Clarifies selected suspected vascular abnormalities"
+      ],
+      [
+       "Neurological examination",
+       "Documents consciousness, pupils, strength, speech and evolving deficits"
+      ],
+      [
+       "Blood count and coagulation tests",
+       "Identify anaemia, platelet abnormalities and relevant coagulation problems"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Reviews airway, cardiac function, renal function and associated conditions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Emergency surgery should not be unnecessarily postponed for investigations that will not change immediate management. Later MRI or vascular imaging may still be required when acute blood initially obscures an underlying abnormality."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is intracerebral haemorrhage evacuation performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The surgical team reviews scans and selects an approach that balances access to the collection against potential harm to healthy brain."
+    },
+    {
+     "t": "p",
+     "x": "In open craniotomy, a temporary skull opening permits access to the affected region. The surgeon removes accessible clot and addresses active bleeding where possible. The bone flap is ordinarily replaced if swelling permits. In selected emergencies, decompression without immediate bone replacement may be necessary, requiring later skull reconstruction."
+    },
+    {
+     "t": "p",
+     "x": "For minimally invasive evacuation, imaging helps the team reach the haematoma through a more limited opening. A tubular access system, endoscope or other image-guided instrument may assist clot removal. The intent is to reduce disruption of surrounding brain, not to guarantee that no tissue injury will occur."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, neurocritical care includes repeated neurological assessment, imaging as indicated and monitoring of blood pressure, fluid balance and respiratory function. A ventricular drain may be used when hydrocephalus is present. Rehabilitation planning starts once medically appropriate."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of evacuation techniques and devices",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Potential role and limitations"
+     ],
+     "rows": [
+      [
+       "Open craniotomy",
+       "Direct access and bleeding control; more extensive exposure and tissue manipulation"
+      ],
+      [
+       "Tubular image-guided evacuation",
+       "Selected accessible lobar collections; evidence depends on patient and technique selection"
+      ],
+      [
+       "Endoscopic aspiration",
+       "Visualisation and evacuation through a limited access route; functional benefit not established for all locations"
+      ],
+      [
+       "Stereotactic catheter evacuation",
+       "Selected stable collections; gradual removal under specialist imaging and monitoring protocols"
+      ],
+      [
+       "EVD with selected intraventricular clot therapy",
+       "Treats ventricular obstruction or blood; distinct from direct parenchymal evacuation"
+      ],
+      [
+       "Posterior fossa evacuation",
+       "Urgent decompression for selected cerebellar ICH threatening the brainstem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The 2024 ENRICH trial evaluated early tubular evacuation and found a functional benefit mainly in lobar ICH. The 2025 MIND trial, using a different minimally invasive device and a population with predominantly deep haemorrhages, did not demonstrate a comparable improvement in disability at six months. [4,5] These differences caution against treating all minimally invasive methods as interchangeable."
+    },
+    {
+     "t": "p",
+     "x": "The August 2026 AHA science advisory and the December 2026 guideline update reflect this evolving evidence and support carefully selected surgical pathways. [1,6] They are not endorsements of every commercial device. Device approval, intended indication, training and access in India must be checked for the proposed hospital and system."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex haemorrhages, repeat surgery and treatment challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A large clot may coexist with intraventricular blood, severe swelling or hydrocephalus. Some patients require both evacuation and ventricular drainage."
+    },
+    {
+     "t": "p",
+     "x": "A second procedure may be necessary if bleeding recurs, pressure remains uncontrolled or a drain becomes obstructed. If a bone flap has been left out, cranioplasty is considered separately after swelling resolves and medical conditions permit. Underlying vascular lesions may need additional endovascular or surgical treatment."
+    },
+    {
+     "t": "p",
+     "x": "Previous anticoagulant use, kidney disease, frailty or cardiac disease complicates perioperative planning. Restarting antithrombotic treatment requires a balance between future clotting and bleeding risks; there is no universal restart date."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Successful treatment may mean survival, pressure relief or better function. The modified Rankin Scale (mRS) describes disability on a scale from 0 (no symptoms) to 6 (death). These trial endpoints are not interchangeable with the percentage of clot removed."
+    },
+    {
+     "t": "table",
+     "head": [
+      "International evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "ENRICH, 2024 [4]",
+       "300 participants with lobar or anterior basal ganglia ICH, 30–80 mL. At 180 days mean utility-weighted mRS was 0.458 with early surgery and 0.374 with medical care; benefit mainly in lobar cases."
+      ],
+      [
+       "MIND, 2025 [5]",
+       "236 participants; mostly deep bleeds. No significant improvement in 180-day disability or 30-day mortality; early termination limited statistical power."
+      ],
+      [
+       "MISTIE III, 2019 [7]",
+       "At one year, adjusted estimates for mRS 0–3 were 45% with catheter evacuation and 41% with medical care, a non-significant difference."
+      ],
+      [
+       "STICH II, 2013 [8]",
+       "In selected superficial lobar ICH without ventricular bleeding, unfavourable six-month outcomes occurred in 59% with early surgery versus 62% with initial conservative care; difference not significant."
+      ],
+      [
+       "SWITCH, 2024 [9]",
+       "Severe deep ICH: death or profound dependence at 180 days in 44% with decompressive surgery plus medical treatment versus 58% with medical treatment; uncertainty remained. This studied decompression, not routine clot evacuation."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The evidence supports a location-specific approach rather than a single success percentage. Trial populations are selected and may differ from older, medically complex or very severely affected patients."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of intracerebral haemorrhage evacuation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, attention to coagulation and blood pressure, careful imaging review and specialist postoperative monitoring are central to surgical safety. Temporary fatigue, discomfort around the wound and fluctuating alertness can occur, while weakness or speech difficulties may reflect the original stroke rather than the surgery alone."
+    },
+    {
+     "t": "p",
+     "x": "Important risks include recurrent bleeding, brain swelling, injury to healthy brain or vessels, infection, seizures, hydrocephalus and anaesthesia-related problems. Severe stroke and its treatment may be associated with permanent disability, prolonged ventilation, swallowing difficulties or death. Additional procedures may be necessary even after an apparently satisfactory evacuation. [1–3]"
+    },
+    {
+     "t": "p",
+     "x": "The clinical team should explain the likelihood of meaningful recovery, the option of medical management and the patient's previously expressed preferences. New neurological deterioration requires immediate medical attention."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recovery phase",
+      "Main priorities"
+     ],
+     "rows": [
+      [
+       "Early intensive care",
+       "Stabilise breathing, circulation and neurological condition; detect complications"
+      ],
+      [
+       "Once medically stable",
+       "Swallowing assessment, supported mobility and prevention of immobility-related complications"
+      ],
+      [
+       "Subsequent inpatient or outpatient rehabilitation",
+       "Physiotherapy, occupational therapy, speech therapy and cognitive assessment"
+      ],
+      [
+       "Longer-term recovery",
+       "Home adaptations, caregiver training, secondary prevention and specialist review"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery is rarely linear. Attention, language, mood and fatigue may change independently of muscle strength. The latest guideline emphasises coordinated rehabilitation and early initiation when appropriate. [1]"
+    },
+    {
+     "t": "p",
+     "x": "Blood pressure follow-up and assessment of the bleeding cause are important for prevention. Decisions about driving, work, medication and flying are individualised. Sudden weakness, speech disturbance, severe headache, repeated vomiting, seizure or reduced consciousness requires emergency care. Fever or wound drainage also warrants prompt assessment."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for intracerebral haemorrhage treatment?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For someone currently experiencing a brain haemorrhage, the best destination is the nearest appropriate emergency service with access to specialist stroke care and an efficient transfer pathway. India is not an alternative to this time-critical local response. Once the patient has stabilised, however, families may explore a planned second opinion, investigation of the underlying cause, reconstructive surgery or a longer rehabilitation programme."
+    },
+    {
+     "t": "p",
+     "x": "A multidisciplinary centre is particularly important for haemorrhagic stroke because treatment can extend beyond an operation. In India, selected tertiary hospitals may provide stroke neurology, vascular neurosurgery, neurocritical care, catheter angiography and specialist rehabilitation in a coordinated setting. Ask the proposed facility to confirm the availability of the precise procedure, image-guidance equipment, appropriate staffing and intensive care capacity rather than assuming that every hospital offers the same services."
+    },
+    {
+     "t": "p",
+     "x": "A patient whose initial evacuation was performed abroad may need review of residual hydrocephalus, a skull defect or continuing neurological limitations. Access to more than one specialty can help families understand whether another operation is likely to offer value or whether structured rehabilitation is more appropriate. Medical stability and the feasibility of follow-up at home should guide these decisions."
+    },
+    {
+     "t": "p",
+     "x": "Affordability is also relevant, particularly when recovery involves prolonged therapy and caregiver support. Compare written estimates covering the actual care requirements rather than an advertised surgical package. Accreditation, appropriately trained specialists and reliable continuity arrangements matter alongside cost. For patients needing assistance with language, transfers or accommodation, practical coordination can make planned care easier, provided the medical team confirms that travel is safe."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of intracerebral haemorrhage evacuation in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on haemorrhage location, proposed technique, anaesthesia, medical complexity and the duration of critical care. Emergency reoperation, ventilatory support, infection treatment or hydrocephalus management can substantially change expenditure. A later cranioplasty or rehabilitation programme may need separate budgeting."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation component",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Surgical and anaesthetic fees",
+       "Proposed operation and whether alternative procedures are included"
+      ],
+      [
+       "Equipment and consumables",
+       "Navigation, aspiration devices, drains and other case-specific materials"
+      ],
+      [
+       "Hospital and intensive care",
+       "Room category, expected monitoring and charges for extended admission"
+      ],
+      [
+       "Diagnostics and medicines",
+       "Repeat scans, laboratory tests, blood products and specialist medication"
+      ],
+      [
+       "Rehabilitation and follow-up",
+       "Therapy frequency, outpatient review and equipment requirements"
+      ],
+      [
+       "Additional expenses",
+       "Unplanned procedures, attendant accommodation, accessible transport and return travel"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A personalised written estimate is more useful than a fixed price for ICH because clinical needs can evolve rapidly. Request the assumptions, exclusions and financial process if treatment changes. We can assist stable patients in obtaining and comparing estimates based on available reports; the treating hospital confirms the actual charges."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a team experienced in spontaneous brain haemorrhage and the particular anatomy involved. A surgeon experienced in superficial lobar evacuation may not routinely manage complex posterior fossa or vascular lesions. Relevant questions include whether the team performs the proposed approach, how it handles unexpected bleeding and what support is available if neurological status deteriorates."
+    },
+    {
+     "t": "p",
+     "x": "A suitable hospital should have access to round-the-clock emergency assessment, CT imaging, neurocritical care, blood products, experienced anaesthesia and multidisciplinary stroke management. Confirm specialist rehabilitation, swallowing assessment and access to vascular imaging when needed. Check current accreditation directly with the appropriate accrediting organisation if it is part of your selection criteria."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, share the original CT and MRI image files, angiography when available, discharge summaries, medication list and any previous operative records. Include current mobility, swallowing ability, oxygen needs and recent medical observations."
+    },
+    {
+     "t": "p",
+     "x": "Once both treating and receiving teams consider travel appropriate, discuss the flight duration, positioning, mobility assistance, medication access and need for medical escort or specialised transport. Some patients will not be fit for commercial air travel."
+    },
+    {
+     "t": "p",
+     "x": "Before discharge or return, obtain a rehabilitation plan, imaging copies, a medication summary and clear instructions for local emergency care. Identify a home-country clinician who can follow neurological progress and manage long-term risk factors."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning ICH treatment in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recovering after a haemorrhagic stroke is overwhelming for any family, and you should not have to plan further care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, simply share your medical reports and original brain images so medically stable patients can receive specialist opinions across suitable hospitals. We help clarify whether further evacuation, hydrocephalus management, vascular investigation, cranioplasty or rehabilitation should be considered. You will receive personalised written estimates distinguishing surgical charges, intensive care, investigations and rehabilitation, helping you plan confidently without delaying essential local care."
+    },
+    {
+     "t": "p",
+     "x": "Once your treating team approves travel, we assist with medical visa documentation for you and your attendant, accessible accommodation, appointments and interpretation where needed. We coordinate admission, discharge and ordinary airport transfers, while clinicians and transport providers determine any need for an escort or medical transport, leaving your family free to focus on recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, your dedicated contact supports communication with doctors, follow-up visits, medical documents and the treating team's fitness-to-travel assessment. Clinical and surgical decisions rest solely with qualified clinicians, and we do not provide emergency care. We stay connected for local follow-up coordination. Have a question or brain scans ready? Send us your query today, and let us guide you."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is intracerebral haemorrhage the same as an ischaemic stroke?"
+    },
+    {
+     "t": "p",
+     "x": "No. ICH involves bleeding into brain tissue, whereas ischaemic stroke involves interrupted blood supply. Urgent imaging distinguishes them and guides treatment."
+    },
+    {
+     "t": "h3",
+     "x": "2. Does every brain haemorrhage need evacuation?"
+    },
+    {
+     "t": "p",
+     "x": "No. Many patients receive medical management. The location, volume, neurological condition and progression determine whether surgery is appropriate."
+    },
+    {
+     "t": "h3",
+     "x": "3. Can minimally invasive surgery treat every deep haemorrhage?"
+    },
+    {
+     "t": "p",
+     "x": "No. Current randomised evidence does not establish a general functional benefit for deep ICH. Access to important pathways may increase risk. [1,5]"
+    },
+    {
+     "t": "h3",
+     "x": "4. Why is cerebellar haemorrhage particularly concerning?"
+    },
+    {
+     "t": "p",
+     "x": "The space near the brainstem is restricted. Compression or fluid obstruction may cause rapid deterioration and require emergency evacuation."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will removing the clot reverse paralysis?"
+    },
+    {
+     "t": "p",
+     "x": "It may relieve compression, but brain tissue already injured by the bleeding may not recover fully. Rehabilitation helps maximise remaining function."
+    },
+    {
+     "t": "h3",
+     "x": "6. Is a ventricular drain the same as clot evacuation?"
+    },
+    {
+     "t": "p",
+     "x": "No. A ventricular drain primarily treats abnormal cerebrospinal fluid pressure or obstruction. Selected cases also require separate parenchymal clot treatment."
+    },
+    {
+     "t": "h3",
+     "x": "7. Can bleeding recur after the operation?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Rebleeding and future haemorrhage are possible. Monitoring and treatment of the underlying cause are important."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will a skull implant be needed?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not when the bone flap is replaced. If decompressive craniectomy leaves a skull defect, later cranioplasty may be considered."
+    },
+    {
+     "t": "h3",
+     "x": "9. When can blood thinners be restarted?"
+    },
+    {
+     "t": "p",
+     "x": "Only following individual assessment of bleeding risk and the reason for anticoagulation or antiplatelet treatment. Do not restart independently."
+    },
+    {
+     "t": "h3",
+     "x": "10. How long does rehabilitation take?"
+    },
+    {
+     "t": "p",
+     "x": "Recovery may continue for months or longer. The programme depends on movement, speech, swallowing, cognition and personal goals."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can a patient fly to India immediately after a haemorrhage?"
+    },
+    {
+     "t": "p",
+     "x": "No routine commercial travel should be planned during an acute or unstable stroke. Medical clearance and appropriate transport are essential after stabilisation."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I arrange a second opinion using scans from my country?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, for stable patients. Original imaging, clinical records and current neurological status support an informed preliminary opinion."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for ICH treatment in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For a medically stable patient, share your brain imaging, discharge documents and current clinical status with Dr Dheeraj Bojwani Consultants through dheerajbojwani.com. We can facilitate a specialist opinion, appropriate treatment options, a personalised estimate and coordination of planned care. Suspected acute or recurrent stroke requires immediate local emergency assessment."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified independent clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Intracerebral Haemorrhage Evacuation Surgery in India",
+  "H1": "Intracerebral Haemorrhage Evacuation Surgery in India for International Patients",
+  "URL slug": "intracerebral-haemorrhage-evacuation-surgery-india",
+  "Primary keyword": "Intracerebral haemorrhage evacuation surgery in India",
+  "Secondary keywords": "brain haemorrhage surgery India; ICH evacuation cost in India; haemorrhagic stroke rehabilitation",
+  "Search intent": "Procedure education and second opinions for medically stable international patients",
+  "Meta description": "Learn about intracerebral haemorrhage evacuation, surgical options, outcomes, recovery and personalised treatment planning in India.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; use verified properties."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Ziai et al. 2026 AHA/ASA guideline for the management of spontaneous intracerebral hemorrhage. Stroke, 17 December 2026.",
+   "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know"
+  },
+  {
+   "n": 2,
+   "text": "Greenberg et al. 2022 AHA/ASA guideline for spontaneous intracerebral hemorrhage. Stroke (2022).",
+   "url": "https://doi.org/10.1161/STR.0000000000000407"
+  },
+  {
+   "n": 3,
+   "text": "ESO/EANS guideline on stroke due to spontaneous intracerebral haemorrhage. European Stroke Journal (2025).",
+   "url": "https://doi.org/10.1177/23969873251340815"
+  },
+  {
+   "n": 4,
+   "text": "Pradilla et al. Trial of Early Minimally Invasive Removal of Intracerebral Hemorrhage (ENRICH). NEJM (2024).",
+   "url": "https://doi.org/10.1056/NEJMoa2308440"
+  },
+  {
+   "n": 5,
+   "text": "Minimally Invasive Surgery vs Medical Management Alone for Intracerebral Hemorrhage: MIND randomized clinical trial. JAMA Neurology (2025).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40892424/"
+  },
+  {
+   "n": 6,
+   "text": "AHA. Evidence Update for Minimally Invasive Surgical Evacuation of Supratentorial Spontaneous Intracerebral Hemorrhage. 24 August 2026.",
+   "url": "https://professional.heart.org/en/science-news/evidence-update-for-minimally-invasive-surgical-evacuation-of-supratentorial-spontaneous-intracerebr/top-things-to-know"
+  },
+  {
+   "n": 7,
+   "text": "Hanley et al. Efficacy and safety of minimally invasive surgery with thrombolysis in ICH evacuation: MISTIE III. Lancet (2019).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30739747/"
+  },
+  {
+   "n": 8,
+   "text": "Mendelow et al. Early surgery versus initial conservative treatment in spontaneous supratentorial lobar intracerebral haematomas: STICH II. Lancet (2013).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23726393/"
+  },
+  {
+   "n": 9,
+   "text": "SWITCH investigators. Decompressive craniectomy plus best medical treatment versus best medical treatment alone for severe deep ICH. Lancet (2024).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38761811/"
+  }
+ ]
+}

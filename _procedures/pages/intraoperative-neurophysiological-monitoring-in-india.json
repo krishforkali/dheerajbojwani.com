@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Intraoperative Neurophysiological Monitoring",
+ "fact_pills": [
+  "Watch nerve signals",
+  "Selected brain surgery",
+  "Stimulate and record",
+  "Usually general",
+  "Depends on surgery",
+  "Often several days",
+  "Often several weeks",
+  "Time for follow-up",
+  "Nerve monitoring team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of electrodes recording signals during brain surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a recording strip on the brain near a tumour cavity",
+   "caption": "Surgical view: a recording strip tracks nerve signals live."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with a tumour near movement fibres",
+   "caption": "Before surgery: the tumour lies close to movement fibres."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain after tumour removal",
+   "caption": "After surgery: the aim is to protect the nerve pathways."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient with recording electrodes"
+  },
+  "step-2": {
+   "alt": "Illustration of tumour surgery with signal recording"
+  },
+  "step-3": {
+   "alt": "Illustration of tumour tissue being removed"
+  },
+  "step-4": {
+   "alt": "Illustration of the skull bone fixed in place"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Electrodes placed, signals checked."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Signals followed during surgery."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Tumour treated with monitoring."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Final signals recorded, closed."
+  }
+ ]
+}

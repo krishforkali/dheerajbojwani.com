@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Endoscopic Skull Base Surgery",
+ "fact_pills": [
+  "Removal or biopsy",
+  "Through the nose",
+  "Selected other routes",
+  "Usually general",
+  "Often several hours",
+  "Several days",
+  "Several weeks",
+  "Several weeks",
+  "Neuro + ENT team",
+  "Scans + checks"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustrated side view of the head with an endoscope passed through the nose to the skull base"
+  },
+  "surgical": {
+   "alt": "Illustrated view inside the sphenoid sinus with an endoscope at a skull base tumour near the optic nerve and carotid artery",
+   "caption": "Surgical view: a skull base tumour near the optic nerve and carotid artery."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with a skull base tumour behind the sphenoid sinus",
+   "caption": "Before surgery: the tumour sits behind the sphenoid sinus."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cleared area and the repaired skull base",
+   "caption": "After surgery: tumour area cleared and skull base repaired."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned route through the nose to the skull base"
+  },
+  "step-2": {
+   "alt": "Illustration of an endoscope and instrument opening the way through the nasal sinuses"
+  },
+  "step-3": {
+   "alt": "Illustration of fine instruments removing a tumour below the optic nerve"
+  },
+  "step-4": {
+   "alt": "Illustration of a tissue layer covering the skull base opening"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Planned route through the nose."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Access through the nasal corridor."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tumour removed as far as is safe."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Skull base repaired with tissue layers."
+  }
+ ]
+}

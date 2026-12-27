@@ -1,0 +1,778 @@
+{
+ "source": "Neuro_182_Fractionated_Stereotactic_Radiotherapy_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 182",
+ "title": "Fractionated Stereotactic Radiotherapy in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of fractionated stereotactic radiotherapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For patients with a brain tumour near the optic nerves or brainstem, or a larger brain metastasis, the amount of radiation that can be delivered safely at one sitting may be limited. Fractionated stereotactic radiotherapy (FSRT) addresses this challenge by dividing precisely targeted radiation into separate treatment sessions, called fractions."
+    },
+    {
+     "t": "p",
+     "x": "Unlike open neurosurgery, FSRT does not remove tissue or immediately relieve pressure inside the skull. Its aim is to control disease while respecting the tolerance of nearby healthy structures. It may be used as a primary treatment for selected lesions, after tumour removal or for carefully assessed recurrent disease."
+    },
+    {
+     "t": "p",
+     "x": "This guide explains both short-course fractionated radiosurgery and conventionally fractionated stereotactic radiotherapy. We help international patients obtain specialist advice on the appropriate schedule, alternatives and practical requirements before travelling to India."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Fractionated stereotactic radiotherapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Technique",
+       "Precision external-beam radiation divided into multiple sessions"
+      ],
+      [
+       "Main objective",
+       "Control the target while limiting injury to surrounding tissue"
+      ],
+      [
+       "Common indications",
+       "Selected brain metastases, postoperative cavities and skull base tumours"
+      ],
+      [
+       "Short-course schedule",
+       "Often three to five fractions for suitable brain metastases"
+      ],
+      [
+       "Longer schedule",
+       "Daily fractions over several weeks for selected benign or skull base lesions"
+      ],
+      [
+       "Immobilisation",
+       "Usually an individually fitted mask; other systems may be used"
+      ],
+      [
+       "Anaesthesia",
+       "Usually unnecessary in cooperative adults; selected children or adults may require sedation or anaesthesia"
+      ],
+      [
+       "Session duration",
+       "Often tens of minutes, including positioning and verification; varies by plan"
+      ],
+      [
+       "Hospitalisation",
+       "Usually outpatient when medically stable"
+      ],
+      [
+       "Recovery",
+       "Variable; fatigue or swelling may persist after the course"
+      ],
+      [
+       "International stay",
+       "Allow time for assessment, planning, all fractions and review; longer schedules may require several weeks"
+      ],
+      [
+       "Specialist team",
+       "Radiation oncologist, medical physicist, radiation therapists and relevant neurological specialists"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These are planning guides, not prescribed schedules. The treating team determines the number and spacing of fractions."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding the anatomy and mechanism of fractionation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Radiation damages the ability of tumour cells to survive and reproduce. The distribution of radiation is shaped around a defined target using three-dimensional imaging. Dividing the total dose gives normal tissues an opportunity to repair some radiation damage between treatments. Tumour biology, dose per fraction and total dose all influence the eventual response."
+    },
+    {
+     "t": "p",
+     "x": "The optic nerves carry visual information from the eyes and converge at the optic chiasm. The brainstem contains pathways important for movement, swallowing and other vital functions. The pituitary regulates several hormones. When a target touches these structures, the safest achievable dose distribution may determine whether a short course is suitable or smaller daily fractions are needed. [1,5,11]"
+    },
+    {
+     "t": "p",
+     "x": "Precision does not mean that all normal tissue receives zero radiation. The target may include a surgical cavity or a margin for microscopic disease, depending on the diagnosis. Infiltrating tumours require different target definitions from a well-demarcated metastasis."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with fractionated stereotactic radiotherapy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical condition",
+      "Potential purpose"
+     ],
+     "rows": [
+      [
+       "Intact brain metastases",
+       "Control selected lesions, particularly when single-session treatment is constrained by size or location"
+      ],
+      [
+       "Resected brain metastases",
+       "Reduce recurrence around the surgical cavity"
+      ],
+      [
+       "Skull base meningioma",
+       "Control residual, growing or unresectable tumour while protecting critical structures"
+      ],
+      [
+       "Optic nerve sheath meningioma",
+       "Preserve remaining vision and arrest growth in selected symptomatic patients"
+      ],
+      [
+       "Pituitary adenoma",
+       "Control progressive residual or recurrent disease; hormonal response may take time"
+      ],
+      [
+       "Vestibular schwannoma",
+       "Selected cases requiring tumour control when observation or surgery is less suitable"
+      ],
+      [
+       "Previously irradiated lesions",
+       "Selected salvage treatment after review of cumulative dose and alternatives"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A high-grade glioma or widespread intracranial cancer is not automatically suitable for a focal short course. Each requires its own oncology plan. [1,6,7,8]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate for FSRT?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Suitability depends on a reliable diagnosis, the target volume, proximity to sensitive structures, previous treatment, symptoms and general health. A patient with a brain metastasis that is too large for a safe single-session plan may be considered for fractionation. After complete resection of a larger metastasis, a course directed at the cavity may reduce the risk of local recurrence."
+    },
+    {
+     "t": "p",
+     "x": "For a benign tumour, the decision may depend on documented growth or declining function rather than size alone. Stable incidental abnormalities can often be monitored. Pituitary tumours require endocrine assessment, and optic nerve lesions need baseline visual testing. A patient who cannot remain still may require an adapted immobilisation or anaesthetic plan."
+    },
+    {
+     "t": "p",
+     "x": "Large lesions causing substantial pressure, obstructive hydrocephalus or rapid neurological decline may require urgent surgery. Pregnancy, previous radiation and severe medical illness require specialist risk assessment. New seizures, rapidly deteriorating vision, sudden weakness, confusion or severe acute headache require urgent local assessment rather than travel."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to FSRT",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be considered"
+     ],
+     "rows": [
+      [
+       "Observation with MRI",
+       "Selected stable benign lesions without threatened function"
+      ],
+      [
+       "Single-fraction SRS",
+       "Small suitable targets that meet normal tissue dose limits"
+      ],
+      [
+       "Neurosurgical removal",
+       "Tissue diagnosis, relief of mass effect or definitive resection when appropriate"
+      ],
+      [
+       "Conventional conformal radiotherapy",
+       "Broader microscopic disease coverage or a longer schedule requiring smaller fractions"
+      ],
+      [
+       "Whole-brain radiotherapy",
+       "Selected extensive metastatic disease; cognitive protection strategies may be appropriate"
+      ],
+      [
+       "Systemic therapy",
+       "Tumour-specific medicines with intracranial activity in selected oncology settings"
+      ],
+      [
+       "Supportive and palliative care",
+       "When burdens of tumour-directed treatment outweigh likely benefits"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For selected asymptomatic brain metastases, decisions about deferring radiation in favour of systemic therapy should be multidisciplinary. Symptomatic metastases generally require prompt local treatment consideration. [1,2]"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines the lesion, cavity, surrounding oedema and sensitive structures"
+      ],
+      [
+       "Planning CT",
+       "Provides spatial and tissue-density information for dose calculation"
+      ],
+      [
+       "Histopathology and molecular results",
+       "Establishes tumour type and guides broader cancer treatment"
+      ],
+      [
+       "Neurological examination",
+       "Documents current function, symptoms and treatment priorities"
+      ],
+      [
+       "Visual acuity and field testing",
+       "Establishes baseline function for lesions near the optic pathways"
+      ],
+      [
+       "Pituitary hormone assessment",
+       "Identifies deficiencies or hormone excess before sellar treatment"
+      ],
+      [
+       "Previous radiation plan and dose records",
+       "Allows assessment of overlapping treatment and cumulative tissue exposure"
+      ],
+      [
+       "Systemic cancer staging",
+       "Clarifies disease burden, prognosis and coordination with medical oncology"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A diagnostic scan obtained weeks earlier may not accurately reflect a changing postoperative cavity. Updated planning imaging can be necessary. Inform your team about implants, contrast reactions, kidney disease and all current medications. Do not independently interrupt steroids, anticonvulsants or anticancer medicines."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is fractionated stereotactic radiotherapy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Assessment and prescription"
+    },
+    {
+     "t": "p",
+     "x": "The radiation oncologist reviews the diagnosis, alternatives and treatment goals. The expected benefit, potential injury to adjacent structures and proposed fractionation are discussed with you."
+    },
+    {
+     "t": "h3",
+     "x": "Simulation and immobilisation"
+    },
+    {
+     "t": "p",
+     "x": "A customised mask helps reproduce head position throughout the course. Planning CT and MRI are acquired or registered together."
+    },
+    {
+     "t": "h3",
+     "x": "Treatment planning"
+    },
+    {
+     "t": "p",
+     "x": "The target and organs at risk are outlined. The medical physics and planning team calculates a dose distribution, evaluates normal tissue exposure and checks that the proposed treatment can be delivered reliably."
+    },
+    {
+     "t": "h3",
+     "x": "Delivery and verification"
+    },
+    {
+     "t": "p",
+     "x": "At each appointment, imaging is used to check position before radiation is delivered. Staff observe and communicate with you during treatment. Radiation is not felt as it enters the body. External-beam therapy does not make you radioactive."
+    },
+    {
+     "t": "h3",
+     "x": "Course completion"
+    },
+    {
+     "t": "p",
+     "x": "The team reviews symptoms and provides written medication, follow-up and emergency instructions. Additional imaging or clinical assessment may be required before discharge or travel."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of fractionated stereotactic treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Schedule or technique",
+      "Clinical role and limitations"
+     ],
+     "rows": [
+      [
+       "Hypofractionated SRS or SRT",
+       "A few higher-dose sessions for selected focal targets, including metastases and surgical cavities"
+      ],
+      [
+       "Conventionally fractionated FSRT",
+       "Smaller daily fractions over several weeks, often considered near sensitive optic pathways"
+      ],
+      [
+       "Gantry-mounted LINAC",
+       "Mask-based image guidance with conformal arcs or shaped beams; stereotactic capability must be verified"
+      ],
+      [
+       "Robotic LINAC",
+       "Multiple beam directions with image tracking; available schedules depend on platform and plan"
+      ],
+      [
+       "Selected multisession Gamma Knife",
+       "Dedicated intracranial treatment on equipment supporting fractionation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fractionation describes the schedule, not a particular machine. IMRT and VMAT describe ways to shape or deliver radiation. A centre may use these techniques for stereotactic treatment when its equipment and quality procedures support the required accuracy."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern image guidance and six-degree positioning correction can improve reproducibility. Advanced planning tools help assess radiation exposure to the optic apparatus, brainstem and normal brain. Independent checks and machine commissioning are essential, particularly when treating small targets or using steep dose gradients. [10,11]"
+    },
+    {
+     "t": "p",
+     "x": "The September 2026 Alliance A071801 phase III trial presentation provides randomised support for fractionated postoperative treatment in selected patients after removal of a brain metastasis. Its findings are discussed below. [3] Preoperative fractionated treatment is also being studied: the 2026 phase II STEP trial investigates an alternative sequence before resection. [9] This approach should not be assumed to be preferable for every patient requiring surgery, particularly where decompression is urgent."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex, recurrent and previously treated cases",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Reirradiation is particularly challenging because previously treated brain tissue may have reduced tolerance. The team needs the earlier dose distribution, dates, fractionation and imaging, not only a treatment summary. Recurrent disease may require biopsy, surgery, systemic therapy or supportive management rather than additional radiation."
+    },
+    {
+     "t": "p",
+     "x": "Postoperative cavities change in shape and size, and targets next to the optic chiasm may require a longer course than an isolated metastasis. For multiple lesions, total target volume and cumulative exposure of healthy brain matter alongside the number of targets. Prior surgery, tumour progression and radiation injury may produce similar symptoms. Multidisciplinary review can help distinguish these possibilities before choosing another intervention."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Outcome measures differ by diagnosis. Local control means that the treated site has not progressed; it does not establish that cancer elsewhere has been eliminated. Stable imaging can be a successful outcome for a benign tumour, even without visible shrinkage."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "Alliance A071801, 2026 phase III conference report [3]",
+       "242 participants with one to four metastases and a resected lesion of at least 2 cm. At one year, surgical-bed recurrence-free rates were 87% with fractionation and 81% with single-session treatment. Median follow-up was four years."
+      ],
+      [
+       "Minniti et al., 2016 [4]",
+       "Retrospective comparative study of 354 patients with metastases larger than 2 cm. Multifraction treatment was associated with improved local control and less radionecrosis; non-randomised design limits causal inference."
+      ],
+      [
+       "Optic nerve sheath meningioma review, 2021 [7]",
+       "Pooled radiotherapy literature assessed vision, tumour control and adverse effects across several techniques. Findings support radiation as a vision-preserving strategy for suitable patients, not a universal short-course prescription."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In the Alliance report, adverse effects did not differ significantly between groups. The reported median survival difference (29 versus 20 months) was unexpected and requires further interpretation; the trial cannot establish a survival advantage for every patient or for other diseases. Results were presented at a scientific meeting and should be interpreted with that publication status in mind. Pituitary tumour control and hormonal normalisation have different time courses; ongoing endocrinology surveillance remains necessary. [8]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of fractionated stereotactic radiotherapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, careful dose planning and position verification help manage radiation-related risks. Temporary fatigue, headache, nausea, localised hair loss or increased swelling may occur. Some patients require prescribed corticosteroids to manage symptomatic oedema. Symptoms associated with the original tumour may persist despite successful treatment."
+    },
+    {
+     "t": "p",
+     "x": "Delayed radiation injury, including radionecrosis, may cause seizures, neurological deficits or imaging changes that resemble tumour progression. Radiation near the optic pathways can cause permanent visual loss; treatment near other cranial nerves may affect hearing or other functions. Pituitary irradiation can lead to hormone deficiencies requiring long-term replacement. Serious neurological injury is possible and can occasionally be life-threatening. [5,8,11]"
+    },
+    {
+     "t": "p",
+     "x": "The team considers previous irradiation and the cumulative dose to sensitive structures. Fractionation may reduce certain risks but does not eliminate them. New or rapidly worsening neurological symptoms warrant prompt assessment rather than waiting for the next scheduled visit."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "During the course",
+       "Attend every scheduled session; inform the team about new symptoms or difficulty tolerating the mask"
+      ],
+      [
+       "First days to weeks",
+       "Fatigue and swelling may fluctuate; resume activity gradually according to medical advice"
+      ],
+      [
+       "Following months",
+       "Imaging and clinical review assess response and possible radiation effects"
+      ],
+      [
+       "Long-term follow-up",
+       "Monitor for recurrence, new lesions, delayed injury or hormonal and visual changes as relevant"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "There is no surgical wound after routine mask-based external-beam treatment. However, patients recovering from craniotomy or managing systemic cancer may need more extensive support. Driving, work and exercise should be discussed in light of seizures, vision, mobility and local legal requirements."
+    },
+    {
+     "t": "p",
+     "x": "Sudden weakness, a seizure, severe worsening headache with vomiting, new visual loss or reduced alertness requires emergency local assessment. If such symptoms occur while travelling, seek emergency care immediately. Medication changes, including steroid tapering, require medical supervision."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for fractionated stereotactic radiotherapy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "International patients considering treatment in India may benefit from access to multidisciplinary cancer centres where neurosurgical, radiation oncology and medical oncology opinions can be obtained within one treatment pathway. This is particularly valuable after removal of a metastasis, when radiation to the cavity must be coordinated with systemic cancer treatment and postoperative recovery."
+    },
+    {
+     "t": "p",
+     "x": "The suitability of a radiotherapy department depends on more than the brand of accelerator. A centre needs appropriate planning imaging, reliable immobilisation and image guidance, trained physicists and therapists, and documented checks of each treatment plan. India's Atomic Energy Regulatory Board (AERB) regulates radiotherapy facilities; requisite regulatory consent should be verified for the equipment being used. [10]"
+    },
+    {
+     "t": "p",
+     "x": "For skull base lesions, an integrated approach with neuro-ophthalmology and endocrinology can support baseline assessment and long-term monitoring. Patients may also require neurology, rehabilitation or palliative care. These services should be matched to the actual diagnosis, not simply bundled into a standard package."
+    },
+    {
+     "t": "p",
+     "x": "A personalised estimate may make the financial implications clearer before travel. Compare the full course and associated care, rather than the price of a single session. A longer course may require substantial accommodation and attendant arrangements. Availability, scheduling and quality vary between hospitals; we seek confirmation for the specific technique and clinical needs. Patients with unstable neurological symptoms need local treatment first."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of FSRT in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the diagnosis, number of targets and fractions, imaging, complexity of planning, treatment platform and need for anaesthesia or inpatient care. Ask for an itemised written estimate based on specialist assessment."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Questions to clarify"
+     ],
+     "rows": [
+      [
+       "Consultation and simulation",
+       "Are specialist review, mask, MRI and planning CT included?"
+      ],
+      [
+       "Planning and radiation delivery",
+       "Does the quotation cover the complete prescribed course and quality checks?"
+      ],
+      [
+       "Additional services",
+       "Are pathology review, medicines, anaesthesia and hospitalisation separate?"
+      ],
+      [
+       "Follow-up",
+       "Are post-treatment review, repeat MRI or complication management included?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Allow for flights, visas, accommodation, local travel and unexpected extension of the stay. If a new plan or additional treatment becomes necessary, request an updated estimate. No price or saving is guaranteed."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a radiation oncologist experienced in intracranial stereotactic treatment, supported by qualified medical physicists and radiation therapists. A neurosurgical opinion is important when tissue diagnosis or decompression is under consideration. Ask how the team selects the number of fractions, checks dose to the optic pathways and brainstem, verifies position each day and handles unexpected symptoms."
+    },
+    {
+     "t": "p",
+     "x": "Confirm facility regulatory consent, equipment capability, multidisciplinary review and access to emergency care. For recurrent disease, ask whether the earlier radiation plan can be imported and reviewed. A written follow-up pathway is particularly important when returning to a country where the same treatment platform is unavailable."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travelling, send MRI images in original DICOM format, reports, histology, systemic treatment records and previous radiation data. Obtain advice about whether travel is safe and whether updated scans are necessary. Confirm the approximate course length, medical visa documents and accommodation near the hospital."
+    },
+    {
+     "t": "p",
+     "x": "In India, attend assessment and simulation before the treatment plan is finalised. Build flexibility into your return booking because additional tests, treatment interruptions or changes to the schedule may be necessary. Before departure, request the radiation summary, doses and fractions, target details, imaging and medication instructions. Arrange a named clinician at home for surveillance. Travel only after the treating team confirms fitness."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning FSRT in India with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Preparing for fractionated stereotactic radiotherapy abroad can bring many practical worries, and you should not have to navigate them alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, send us your scans, pathology and prior radiation records for specialist review. We facilitate unbiased opinions comparing neurosurgery, single-session radiation, longer fractionation or other oncology options so your plan suits your diagnosis, not a preset package, alongside personalised written estimates clarifying simulation, planning, all fractions, follow-up and extended accommodation duration."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we coordinate medical visa documentation for patient and attendant, airport transfers, nearby accommodation for multi-week stays, appointments, interpretation and inpatient or outpatient scheduling. A dedicated contact stays beside you through admission, discharge and supportive care so your family can concentrate on healing."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we help arrange your final review, radiation history records and safe return preparations. Urgent assessment, clinical decisions and travel clearance always rest with qualified doctors, and we remain available to connect your local clinician for follow-up scans. Have questions or scans ready? Send us your query today."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is FSRT an operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is external-beam radiation, normally delivered without an incision. Prior tumour removal may still be part of the overall plan."
+    },
+    {
+     "t": "h3",
+     "x": "2. Why might I need several sessions?"
+    },
+    {
+     "t": "p",
+     "x": "Dividing treatment can help manage exposure of healthy tissue when a single large dose would be unsuitable."
+    },
+    {
+     "t": "h3",
+     "x": "3. Is five sessions always better than one?"
+    },
+    {
+     "t": "p",
+     "x": "No. Small targets may be suitable for one session; larger or sensitive targets may need several or many more fractions."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can FSRT replace surgery for a large tumour?"
+    },
+    {
+     "t": "p",
+     "x": "Not necessarily. Surgery may be needed for diagnosis or urgent relief of pressure."
+    },
+    {
+     "t": "h3",
+     "x": "5. Is a mask painful?"
+    },
+    {
+     "t": "p",
+     "x": "It is intended to hold your head comfortably and reproducibly. Tell staff about claustrophobia or discomfort before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will I become radioactive?"
+    },
+    {
+     "t": "p",
+     "x": "No. External-beam radiation does not leave radioactive material in your body."
+    },
+    {
+     "t": "h3",
+     "x": "7. How soon will the tumour shrink?"
+    },
+    {
+     "t": "p",
+     "x": "Response varies over months or longer. Stable size may indicate successful control of a benign lesion."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will radiation restore lost vision?"
+    },
+    {
+     "t": "p",
+     "x": "It may preserve remaining vision in selected cases, but established damage may not recover and radiation also carries visual risks."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I have treatment after previous radiation?"
+    },
+    {
+     "t": "p",
+     "x": "Possibly, following detailed assessment of cumulative dose, expected benefit and risk."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I continue cancer medicines?"
+    },
+    {
+     "t": "p",
+     "x": "Your oncology team should coordinate timing and decide whether any medicine needs adjustment. Do not stop treatment independently."
+    },
+    {
+     "t": "h3",
+     "x": "11. Do I need follow-up MRI even if I feel well?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, as directed by your team. Imaging can identify recurrence, new lesions or treatment-related changes before symptoms arise."
+    },
+    {
+     "t": "h3",
+     "x": "12. When can I return home?"
+    },
+    {
+     "t": "p",
+     "x": "After completing the prescribed course and receiving individual medical clearance, with a follow-up and emergency plan in place."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for FSRT in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your recent MRI, pathology, previous radiation records and clinical history with Dr Dheeraj Bojwani Consultants. We facilitate specialist assessment, discussion of appropriate fractionation and a personalised estimate. Final treatment decisions require clinical evaluation and an acceptable radiation plan."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and is not a substitute for medical advice. Independent specialist review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Fractionated Stereotactic Radiotherapy in India",
+  "H1": "Fractionated Stereotactic Radiotherapy in India for International Patients",
+  "URL slug": "/fractionated-stereotactic-radiotherapy-in-india/",
+  "Primary keyword": "Fractionated stereotactic radiotherapy in India",
+  "Secondary keywords": "FSRT in India; fractionated radiosurgery for brain metastases; stereotactic radiotherapy cost in India",
+  "Search intent": "Clinical indications, comparison, personalised cost and international patient planning.",
+  "Meta description": "Explore fractionated stereotactic radiotherapy in India, treatment schedules, brain tumour indications, outcomes, risks, costs and patient support.",
+  "Suggested schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ASTRO. Radiation therapy for brain metastases: clinical practice guideline, 2022.",
+   "url": "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/rt-for-brain-metastases"
+  },
+  {
+   "n": 2,
+   "text": "ASCO endorsement of ASTRO brain metastases radiation guideline, 2022.",
+   "url": "https://doi.org/10.1200/JCO.22.00333"
+  },
+  {
+   "n": 3,
+   "text": "ASTRO. Alliance A071801 phase III postoperative fractionation results, September 2026.",
+   "url": "https://www.astro.org/news-and-publications/news-and-media-center/news-releases/2026/fractionated-radiosurgery-reduces-cancer-recurrence-after-surgery-for-large-brain-metastases"
+  },
+  {
+   "n": 4,
+   "text": "Minniti et al. Single versus multifraction radiosurgery for large metastases, 2016.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27209508/"
+  },
+  {
+   "n": 5,
+   "text": "HyTEC. Single-and multifraction SRS dose tolerances of optic pathways, 2021.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0360301618301251"
+  },
+  {
+   "n": 6,
+   "text": "EANO guideline on meningioma diagnosis and management, 2021.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563316/"
+  },
+  {
+   "n": 7,
+   "text": "Radiotherapy for optic nerve sheath meningioma: systematic review, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34688809/"
+  },
+  {
+   "n": 8,
+   "text": "Endotext. Radiotherapy for pituitary tumors, 2023.",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK278955/"
+  },
+  {
+   "n": 9,
+   "text": "Three-fraction preoperative SRT for brain metastases: phase II STEP trial, 2026.",
+   "url": "https://doi.org/10.1093/neuonc/noag267"
+  },
+  {
+   "n": 10,
+   "text": "AERB. Radiotherapy facility regulatory requirements.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  },
+  {
+   "n": 11,
+   "text": "HyTEC. Single-and multifraction SRS dose/volume tolerances of brain, 2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32921513/"
+  }
+ ]
+}

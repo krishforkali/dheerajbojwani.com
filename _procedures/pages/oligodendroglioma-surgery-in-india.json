@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Oligodendroglioma Surgery",
+ "fact_pills": [
+  "Grade 2 or 3",
+  "Tissue + safe removal",
+  "Craniotomy or biopsy",
+  "General or awake",
+  "Often several hours",
+  "Several days",
+  "Within 24–48 hours",
+  "Several weeks+",
+  "Several weeks+",
+  "Brain tumour team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of oligodendroglioma surgery: an opening in the skull shows the brain and the cavity left after tumour removal"
+  },
+  "surgical": {
+   "alt": "Illustrated surgical view through a skull opening showing the cavity left after tumour removal, with retractors, brain surface and nearby vessels",
+   "caption": "Surgical view: the cavity left after tumour removal, with nearby vessels protected."
+  },
+  "before": {
+   "alt": "Illustrated side view of the head with an oligodendroglioma, surrounding swelling and pressure on nearby brain",
+   "caption": "Before surgery: the tumour and swelling press on nearby brain."
+  },
+  "after": {
+   "alt": "Illustrated side view of the head after surgery showing the cavity where tumour was removed and the replaced bone flap",
+   "caption": "After surgery: the cavity where tumour was removed, with the bone flap replaced."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned scalp incision and skull opening marked on the side of the head"
+  },
+  "step-2": {
+   "alt": "Illustration of a stimulation probe on the brain surface beside the tumour"
+  },
+  "step-3": {
+   "alt": "Illustration of microsurgical instruments removing tumour from the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of the bone flap fixed back in place with small plates"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Planned incision and skull opening."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Stimulation helps find essential areas."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Tumour removed within safe limits."
+  },
+  {
+   "first_step": 5,
+   "label": "Step 5",
+   "caption": "Bone flap replaced and wound closed."
+  }
+ ]
+}

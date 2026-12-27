@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "DREZ Lesioning",
+ "fact_pills": [
+  "Pain after nerve tear",
+  "Root entry zones",
+  "Spinal microsurgery",
+  "Calm pain signals",
+  "General",
+  "Often several hours",
+  "Usually several days",
+  "Weeks to months",
+  "Allow several weeks",
+  "Spinal cord surgeon"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the upper back opened to show the spinal cord"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode making small lesions along the spinal cord entry zone",
+   "caption": "Surgical view: small lesions are made where pain nerves enter."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the spinal cord with overactive pain signals",
+   "caption": "Before surgery: damaged roots leave the pain area overactive."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the spinal cord with small treated points",
+   "caption": "After surgery: small treated points calm the pain area."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the neck and back"
+  },
+  "step-2": {
+   "alt": "Illustration of the opened spinal area"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode treating the spinal cord entry zone"
+  },
+  "step-4": {
+   "alt": "Illustration of the stitched covering"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Approach planned from the back."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Spinal cord area reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Pain entry zone treated."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Covering and wound closed."
+  }
+ ]
+}

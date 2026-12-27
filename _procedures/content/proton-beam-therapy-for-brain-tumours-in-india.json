@@ -1,0 +1,799 @@
+{
+ "source": "Neuro_183_Proton_Beam_Therapy_for_Brain_Tumours_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 183",
+ "title": "Proton Beam Therapy for Brain Tumours in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of proton beam therapy for brain tumours",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Radiation may be recommended after surgery, for residual disease, or as the principal treatment when an operation is unsuitable."
+    },
+    {
+     "t": "p",
+     "x": "Proton beam therapy (PBT) is external beam radiotherapy using accelerated positively charged particles rather than X-rays. Its physical properties can reduce radiation exposure outside the intended treatment region. It does not remove a tumour mechanically and is not a substitute for every neurosurgical operation."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review of proton therapy and its alternatives before travel."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Proton therapy: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Treatment type",
+       "Non-invasive external beam particle radiotherapy"
+      ],
+      [
+       "Principal objective",
+       "Adequate tumour irradiation with reduced unnecessary normal tissue dose"
+      ],
+      [
+       "Common applications",
+       "Selected paediatric CNS tumours, skull base tumours and adult gliomas"
+      ],
+      [
+       "Anaesthesia",
+       "Usually none; sedation or anaesthesia may be needed for young children"
+      ],
+      [
+       "Treatment sessions",
+       "Often daily on weekdays over several weeks; protocol dependent"
+      ],
+      [
+       "Session duration",
+       "Beam delivery may be brief; positioning and imaging take additional time"
+      ],
+      [
+       "Hospitalisation",
+       "Generally outpatient; admission for medical needs or complex supportive care"
+      ],
+      [
+       "Planning stay in India",
+       "Allow for consultation, simulation, planning, the entire course and post-treatment review"
+      ],
+      [
+       "Recovery",
+       "Fatigue may persist for weeks; longer-term monitoring is essential"
+      ],
+      [
+       "Treating specialist",
+       "Radiation oncologist with CNS and proton experience, supported by medical physics and neuro-oncology teams"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding brain tumour anatomy and proton radiation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Brain tumours can arise within brain tissue, from the coverings of the brain, or around structures such as the pituitary gland and skull base. Their effects depend on location, growth rate, molecular characteristics and pressure on nearby tissue. Symptoms may include seizures, headaches, visual changes, weakness or endocrine disturbance."
+    },
+    {
+     "t": "p",
+     "x": "Radiotherapy damages cellular DNA and limits tumour cell reproduction. X-ray beams deposit energy along their paths, including beyond the target. Protons release much of their energy near the end of their travel, known as the Bragg peak. By combining energies, clinicians cover a target of varying depth while reducing some unnecessary exposure beyond it. [1,2]"
+    },
+    {
+     "t": "p",
+     "x": "Healthy tissue within or immediately touching the treatment target may still receive a substantial dose. The proton range also depends on the tissues encountered along the beam path, so uncertainty must be incorporated into planning. A lower dose to unaffected brain on a computer-generated plan is valuable but does not alone establish better survival or cognitive function."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Conditions treated with proton beam therapy",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "Potential role of proton therapy"
+     ],
+     "rows": [
+      [
+       "Medulloblastoma",
+       "Craniospinal irradiation and tumour-bed boost within risk-adapted treatment"
+      ],
+      [
+       "Ependymoma",
+       "Focal postoperative radiation in appropriately selected patients"
+      ],
+      [
+       "Craniopharyngioma",
+       "Control of residual or progressive tumour following limited surgery"
+      ],
+      [
+       "Intracranial germ cell tumour",
+       "Protocol-specific ventricular, focal or craniospinal treatment, often with chemotherapy"
+      ],
+      [
+       "Lower-grade glioma",
+       "Selected cases requiring irradiation where long-term normal tissue exposure matters"
+      ],
+      [
+       "Glioblastoma",
+       "Alternative radiation delivery in selected cases; survival superiority not established"
+      ],
+      [
+       "Skull base chordoma or chondrosarcoma",
+       "High-dose conformal treatment when disease lies near sensitive neurological structures"
+      ],
+      [
+       "Selected meningioma",
+       "Residual, recurrent or otherwise appropriate disease requiring radiation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The most compelling reason to consider protons is a clinically meaningful reduction in normal tissue exposure without compromising target coverage. Age, anticipated survival, prior irradiation, tumour volume, proximity to the brainstem or optic apparatus and the required dose are important considerations. Children and younger adults may have decades in which radiation-related effects can develop."
+    },
+    {
+     "t": "p",
+     "x": "A patient may not benefit substantially if a well-designed photon plan already meets the relevant constraints. A poorly defined target, severe medical instability or inability to complete a planned course may require a different approach. The radiation oncologist should discuss whether waiting for access could adversely affect cancer control."
+    },
+    {
+     "t": "p",
+     "x": "New seizures, rapidly deteriorating vision, severe progressive headache with vomiting, reduced consciousness or new weakness require urgent local assessment. Patients with raised intracranial pressure or acute hydrocephalus may need emergency surgery; international travel must not delay it."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical treatment and alternatives to protons",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Alternative",
+      "When it may be more suitable"
+     ],
+     "rows": [
+      [
+       "Observation with serial MRI",
+       "Selected indolent, stable or completely treated lesions"
+      ],
+      [
+       "Neurosurgical resection or biopsy",
+       "Tissue diagnosis, decompression or removal where appropriate"
+      ],
+      [
+       "Photon IMRT or VMAT",
+       "Conformal treatment with accessible, well-established planning and delivery"
+      ],
+      [
+       "Stereotactic radiosurgery or fractionated stereotactic radiotherapy",
+       "Selected small or well-defined targets; suitability depends on size and location"
+      ],
+      [
+       "Chemotherapy or targeted therapy",
+       "Disease-specific treatment, including strategies to defer radiation in certain children"
+      ],
+      [
+       "Supportive and palliative care",
+       "Symptom management when burdens of intensive therapy outweigh likely benefits"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation and investigations before treatment",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Contrast-enhanced brain MRI",
+       "Defines tumour extent, postoperative cavity and nearby critical structures"
+      ],
+      [
+       "Histopathology and molecular testing",
+       "Determines tumour classification and treatment protocol; some diagnoses have non-biopsy pathways"
+      ],
+      [
+       "Planning CT",
+       "Provides anatomical and tissue-density information for range and dose calculations"
+      ],
+      [
+       "Spinal MRI and CSF staging when indicated",
+       "Evaluates dissemination in diseases such as medulloblastoma; lumbar puncture only when safe"
+      ],
+      [
+       "Baseline vision, hearing and endocrine assessment",
+       "Establishes function for subsequent comparison when organs are at risk"
+      ],
+      [
+       "Neuropsychological and developmental assessment",
+       "Documents learning, memory and functional needs, particularly in children"
+      ],
+      [
+       "Previous radiation records",
+       "Allows assessment of cumulative exposure and feasibility of further irradiation"
+      ],
+      [
+       "Medical and anaesthetic assessment",
+       "Reviews medicines, seizures, nutritional status and suitability for repeated sedation if needed"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring original DICOM images, pathology reports and relevant molecular results rather than screenshots alone. Previous radiation dose distributions and treatment structures are particularly important for retreatment. Specialists may recommend pathology review before finalising the diagnosis."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is proton beam therapy performed?",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Consultation and simulation"
+    },
+    {
+     "t": "p",
+     "x": "The oncology team agrees on the treatment objective and arranges a planning CT. A customised immobilisation mask helps maintain reproducible head positioning. MRI is registered with the planning images to identify the target and sensitive structures."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised planning"
+    },
+    {
+     "t": "p",
+     "x": "The radiation oncologist defines the tissue requiring treatment. Medical physicists calculate the beam arrangement and evaluate target coverage and organ exposure under anticipated setup and range variations. The plan undergoes appropriate verification before delivery. [1]"
+    },
+    {
+     "t": "h3",
+     "x": "Treatment delivery"
+    },
+    {
+     "t": "p",
+     "x": "At each appointment, the radiotherapy team positions the patient and uses image guidance to check alignment. The machine directs the beam from planned angles. Patients are monitored during treatment and may communicate with staff; the beam itself is not felt. A child receiving sedation needs a separate safety assessment and recovery period."
+    },
+    {
+     "t": "h3",
+     "x": "Clinical monitoring"
+    },
+    {
+     "t": "p",
+     "x": "The team assesses symptoms, medication requirements and any anatomical changes. Imaging or replanning may be needed if a cyst changes size or the postoperative anatomy evolves. The prescribed course should not be altered without medical review."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Types of proton therapy and treatment techniques",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique",
+      "Practical relevance"
+     ],
+     "rows": [
+      [
+       "Passive scattering",
+       "Broadens and shapes the beam using physical devices; established historical experience"
+      ],
+      [
+       "Pencil beam scanning (PBS)",
+       "Delivers individual spots across the target at different depths"
+      ],
+      [
+       "Intensity-modulated proton therapy (IMPT)",
+       "Optimises spot weights and fields jointly for complex target shapes"
+      ],
+      [
+       "Focal fractionated proton radiation",
+       "Treats a local tumour or postoperative region in multiple sessions"
+      ],
+      [
+       "Proton craniospinal irradiation (CSI)",
+       "Treats brain and spinal CSF pathways when indicated; may spare anterior organs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "PBS and IMPT can create highly conformal distributions, but their suitability depends on planning robustness, anatomy and quality assurance. CSI is a treatment volume rather than a machine type."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Modern optimisation evaluates plans against uncertainties in positioning and proton range. Image guidance, improved dose calculation and adaptive planning can help teams respond to changes during a course. The physical dose is usually reported with an assumed relative biological effectiveness (RBE); biological effects can vary along a beam path. This is particularly relevant near sensitive brainstem tissue. [1]"
+    },
+    {
+     "t": "p",
+     "x": "A 2026 prospective lower-grade glioma study included long-term cognitive and endocrine assessment, expanding the evidence for this patient group. [7]"
+    },
+    {
+     "t": "p",
+     "x": "FLASH radiation and biologically optimised proton planning are research areas, not routine alternatives to standard fractionated proton treatment."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex cases, recurrent tumours and re-irradiation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Patients previously treated with radiotherapy need specialist review of the original dose and the interval since treatment. Recurrence may overlap with highly irradiated tissue, making cumulative exposure a major concern. Reduced exit dose may enable a feasible proton plan in some cases, but cannot undo previous injury."
+    },
+    {
+     "t": "p",
+     "x": "Skull base tumours pose a different challenge: the dose needed for control may be close to the tolerance of the optic pathways, brainstem or cranial nerves. In children with cystic craniopharyngioma, changing cyst volume can alter the target during treatment. Coordinated imaging and neurosurgical access may be required. [2,6]"
+    },
+    {
+     "t": "p",
+     "x": "When an MRI shows a new enhancing area after radiation, specialists must consider recurrence, treatment-related inflammation and radiation necrosis. Additional imaging, multidisciplinary review or tissue sampling may be necessary before deciding on further treatment."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no single proton therapy success rate. The most meaningful measures depend on tumour type and include local control, progression-free survival (PFS), overall survival (OS) and preservation of function."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Outcome and interpretation"
+     ],
+     "rows": [
+      [
+       "Standard-risk medulloblastoma, 88 children (2016) [3]",
+       "Six-year recurrence-free survival was 78.8% with protons and 76.5% with photons; no statistically significant survival difference. Non-randomised comparison."
+      ],
+      [
+       "Paediatric medulloblastoma phase II (2016) [4]",
+       "Long-term survival was comparable to historical photon experience; hearing injury still occurred. Single-arm study."
+      ],
+      [
+       "Craniopharyngioma phase II, 94 patients (2023) [6]",
+       "Five-year PFS 93.6% and OS 100%; no significant survival advantage over historical photon controls."
+      ],
+      [
+       "Adult lower-grade glioma phase II, 63 patients (2026) [7]",
+       "Five-year PFS 79.1% and OS 85.6%; median follow-up seven years. No randomised photon control."
+      ],
+      [
+       "Intracranial germ cell tumours, 36 patients (2026) [8]",
+       "Five-year PFS 94% for germinoma and 90% for non-germinomatous tumours; retrospective series, median follow-up 58 months."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A comparative medulloblastoma cohort also found fewer thyroid and sex hormone deficiencies after proton treatment, although age and other differences complicate interpretation. [5] In a randomised phase II glioblastoma study, protons reduced toxicity and reported fatigue but did not significantly delay cognitive failure compared with IMRT. [9]"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of proton therapy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individualised planning, appropriate dose constraints, image verification and regular clinical review help manage radiation risks. Fatigue, scalp irritation, hair loss in treated areas, nausea or temporary worsening of symptoms from swelling may occur during or after treatment. Some patients need prescribed medication to manage swelling or seizures."
+    },
+    {
+     "t": "p",
+     "x": "Late effects vary with the location and volume irradiated, patient age, previous surgery and accompanying treatment. They may include changes in memory and learning, hormone deficiencies, hearing or visual impairment, vascular injury, radiation necrosis and permanent neurological disability. A second cancer is a possible long-term consequence of radiation. Proton therapy may reduce some exposures but cannot eliminate these risks. Serious swelling, necrosis or vascular complications can be life-threatening. [1,4,6]"
+    },
+    {
+     "t": "p",
+     "x": "Sedation introduces additional risks when needed. The treating team should explain the organ-specific risks shown by the individual plan, including whether dose constraints can be achieved and how long-term monitoring will be arranged."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, rehabilitation and return to normal activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Period",
+      "Expected care and activities"
+     ],
+     "rows": [
+      [
+       "During treatment",
+       "Regular review, symptom control, rest and activity as tolerated; maintain nutrition and hydration"
+      ],
+      [
+       "First weeks after completion",
+       "Fatigue and skin effects may gradually settle; manage medicines with the treating team"
+      ],
+      [
+       "Following months",
+       "MRI assessment, neurological examination and rehabilitation as indicated"
+      ],
+      [
+       "Long-term follow-up",
+       "Disease-specific imaging, endocrine, hearing, visual and cognitive surveillance; childhood survivorship care"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Recovery from tumour surgery or chemotherapy may overlap with radiation-related effects. Children may need school accommodations and developmental support; adults may require occupational therapy, speech therapy or graded return to work."
+    },
+    {
+     "t": "p",
+     "x": "Seek immediate local medical care for a new seizure, sudden severe headache, confusion, repeated vomiting, new weakness or vision loss. Patients should not board a flight with unstable neurological symptoms. Do not stop steroid or seizure medicines independently."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for proton beam therapy?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "India offers specialist cancer treatment programmes combining neurosurgery, radiation oncology, pathology and medical oncology. Proton delivery itself is concentrated in specialised facilities, not available at every hospital that provides radiotherapy. The National Hadron Beam Therapy Facility at ACTREC in Navi Mumbai and the proton programme in Chennai have publicly documented proton services. [10,11]"
+    },
+    {
+     "t": "h3",
+     "x": "Coordinated neuro-oncology assessment"
+    },
+    {
+     "t": "p",
+     "x": "For a child with medulloblastoma or an adult with a skull base tumour, the radiation plan is only one part of treatment. Access to appropriate pathology, molecular testing, paediatric oncology, endocrinology and neurosurgical care can help align the treatment sequence and manage complications. Ask whether the required supporting disciplines are available at the chosen location."
+    },
+    {
+     "t": "h3",
+     "x": "Individualised radiation planning"
+    },
+    {
+     "t": "p",
+     "x": "Where clinically warranted, experienced teams can assess whether proton treatment has a meaningful advantage over photon therapy. This includes considering critical organ doses, the need for anaesthesia and, in craniospinal treatment, the extent of the required fields."
+    },
+    {
+     "t": "h3",
+     "x": "Planning resources and affordability"
+    },
+    {
+     "t": "p",
+     "x": "International patients may find a suitable combination of treatment expertise, accessible appointments and manageable overall expenses. Costs and waiting periods vary by institution, eligibility and treatment complexity. Confirm eligibility, treatment slots, costs and protocol completion before booking flights."
+    },
+    {
+     "t": "p",
+     "x": "India's Atomic Energy Regulatory Board requires relevant regulatory consent for radiotherapy facilities. [12] Check the treating facility's current authorisation and ask about independent plan verification, emergency support and machine downtime arrangements. For rapidly progressive tumours, timely local therapy may be preferable."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of proton beam therapy in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cost depends on the number of fractions, the target size and location, planning complexity, craniospinal versus focal irradiation, prior radiation and the need for paediatric anaesthesia. Proton therapy may be more expensive than photon treatment because of the specialised infrastructure and planning involved."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quotation item",
+      "What to clarify"
+     ],
+     "rows": [
+      [
+       "Consultation and investigations",
+       "Pathology review, MRI, planning CT, laboratory or functional tests"
+      ],
+      [
+       "Radiation package",
+       "Simulation, immobilisation, planning, physics verification and prescribed fractions"
+      ],
+      [
+       "Additional support",
+       "Sedation, anaesthesia recovery, medications and admissions"
+      ],
+      [
+       "Plan changes",
+       "Repeat simulation or adaptive planning if clinically required"
+      ],
+      [
+       "Related cancer care",
+       "Surgery, chemotherapy, targeted therapy and rehabilitation may be separate"
+      ],
+      [
+       "Living and travel costs",
+       "Accommodation for several weeks, caregiver expenses, transfers and follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Request an itemised written estimate based on the actual protocol, with inclusions and exclusions."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right specialist and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Look for a radiation oncologist with experience in your specific tumour, not simply experience with proton machinery. Paediatric patients need a team familiar with childhood cancer protocols, developmental care and sedation when required. Prior radiotherapy requires expertise in cumulative dose assessment."
+    },
+    {
+     "t": "p",
+     "x": "Ask how the team reviews molecular pathology, chooses target margins and evaluates dose robustness. Request an explanation of how the proposed plan compares with a clinically suitable photon plan, if such a comparison is useful. Consider the availability of medical physicists, trained radiotherapy technologists, neuro-oncology support and emergency services. Establish who will manage treatment interruptions and how follow-up findings will reach your home-country specialists."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before travel, send current MRI files, pathology and treatment summaries, a medication list and previous radiotherapy plans if applicable. Obtain a provisional opinion, clarify whether the diagnosis needs review and ask about a realistic treatment start date. Discuss medical fitness for travel with your local team."
+    },
+    {
+     "t": "p",
+     "x": "On arrival, the oncologist confirms the recommendation after assessment. Allow time for simulation, contouring and verification before the first fraction. Arrange accommodation near the facility for repeated visits and consider the needs of an accompanying child or adult caregiver. Do not book a fixed return date that assumes treatment will proceed without interruption."
+    },
+    {
+     "t": "p",
+     "x": "Before departure, request the delivered dose and fractionation summary, relevant imaging, plan records as appropriate, medication instructions, emergency contact guidance and a follow-up calendar. The clinical team determines travel fitness."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning proton therapy with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering proton beam therapy for a brain tumour brings weighty medical and family questions, and you should not have to plan care abroad alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, share your imaging, pathology and treatment history for specialist review. We help you explore the rationale for protons, suitable photon alternatives and expected treatment duration, while identifying appropriate centres subject to confirmed appointment availability and clinical eligibility. You receive personalised written estimates clarifying planned fractions, simulation, supportive care and likely living costs for an extended outpatient stay."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we organise medical visa documentation for patient and attendant, airport transfers, accommodation, consultations, interpretation where needed, inpatient admission or discharge and rehabilitation support. A dedicated coordination contact manages everyday arrangements so your family can focus calmly on treatment and recovery."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we facilitate final reviews, complete treatment records and safe return planning, while clinical decisions and travel clearance always remain with your doctors. We stay connected afterwards, while follow-up MRI and endocrine monitoring continue with local clinicians. Have reports ready? Send us your query today, and let us guide every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions about proton beam therapy",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Is proton therapy an operation?"
+    },
+    {
+     "t": "p",
+     "x": "No. It is external radiation delivered without a surgical incision. Biopsy or resection may still be needed before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is proton therapy better than photon radiation?"
+    },
+    {
+     "t": "p",
+     "x": "It can reduce unnecessary dose to normal tissue in selected cases. Whether that translates into meaningful benefit depends on tumour type, anatomy and individual plan comparison."
+    },
+    {
+     "t": "h3",
+     "x": "3. Does it cure glioblastoma?"
+    },
+    {
+     "t": "p",
+     "x": "No cure is guaranteed. Proton treatment is one way of delivering radiation within a broader glioblastoma treatment strategy; a survival advantage is not established."
+    },
+    {
+     "t": "h3",
+     "x": "4. Why is it considered for children?"
+    },
+    {
+     "t": "p",
+     "x": "The developing brain and other organs can be sensitive to radiation. Reducing unnecessary exposure may help limit some late effects, although follow-up remains essential."
+    },
+    {
+     "t": "h3",
+     "x": "5. Will my child need anaesthesia?"
+    },
+    {
+     "t": "p",
+     "x": "Young children unable to remain still may need sedation or anaesthesia at each fraction. The team evaluates this need individually."
+    },
+    {
+     "t": "h3",
+     "x": "6. Can protons treat the entire brain and spine?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, craniospinal proton irradiation is used for specific diseases when required by the protocol. It is not appropriate for every brain tumour."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will I be radioactive after treatment?"
+    },
+    {
+     "t": "p",
+     "x": "No. External beam proton therapy does not make you radioactive; routine contact with family members is safe from that radiation perspective."
+    },
+    {
+     "t": "h3",
+     "x": "8. Will hair grow back?"
+    },
+    {
+     "t": "p",
+     "x": "Hair loss depends on dose to the scalp. Regrowth is possible, but some treated areas may have permanent hair thinning or loss."
+    },
+    {
+     "t": "h3",
+     "x": "9. Can I receive chemotherapy at the same time?"
+    },
+    {
+     "t": "p",
+     "x": "Some protocols combine radiation and systemic therapy, whereas others separate them. The oncology team determines the correct sequence and monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can I receive protons after previous radiotherapy?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes. Re-irradiation requires detailed review of prior treatment plans, cumulative exposure, recurrence characteristics and alternative options."
+    },
+    {
+     "t": "h3",
+     "x": "11. How soon will the tumour shrink?"
+    },
+    {
+     "t": "p",
+     "x": "Response varies. Some tumours remain stable rather than shrinking, and early MRI changes can reflect treatment effects. Scheduled scans and clinical assessment determine response."
+    },
+    {
+     "t": "h3",
+     "x": "12. Can I obtain an opinion before travelling?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. We can facilitate specialist review of your reports and images. Final eligibility and prescription depend on clinical evaluation and formal planning."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for proton therapy in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your diagnosis, pathology, latest MRI, previous treatment and current neurological symptoms with Dr Dheeraj Bojwani Consultants through dheerajbojwani.com. We can help coordinate an appropriate specialist opinion, discuss treatment alternatives and seek a personalised estimate. The final recommendation must come from the treating oncology team."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace individual medical advice. Qualified clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Proton Beam Therapy for Brain Tumours in India",
+  "H1": "Proton Beam Therapy for Brain Tumours in India for International Patients",
+  "URL slug": "proton-beam-therapy-for-brain-tumours-in-india",
+  "Primary keyword": "Proton beam therapy for brain tumours in India",
+  "Secondary keywords": "Proton therapy cost in India; paediatric brain tumour proton therapy; proton radiation for glioma; proton craniospinal irradiation",
+  "Search intent": "Clinical education and international treatment planning",
+  "Meta description": "Explore proton beam therapy for brain tumours in India, candidacy, treatment options, outcomes, safety, cost factors and personalised care planning.",
+  "Schema": "MedicalWebPage, MedicalProcedure, BreadcrumbList; use verified publisher details"
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "ACR-ARS practice parameter for proton beam therapy (2024).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11437389/"
+  },
+  {
+   "n": 2,
+   "text": "How proton therapy fits into adult intracranial tumour management (2024).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911801/"
+  },
+  {
+   "n": 3,
+   "text": "Eaton et al. Proton versus photon therapy for standard-risk medulloblastoma (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26700707/"
+  },
+  {
+   "n": 4,
+   "text": "Yock et al. Long-term toxicity of proton radiotherapy for paediatric medulloblastoma (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26830377/"
+  },
+  {
+   "n": 5,
+   "text": "Endocrine outcomes with proton and photon radiotherapy for medulloblastoma (2016).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26688075/"
+  },
+  {
+   "n": 6,
+   "text": "Merchant et al. Limited surgery and proton therapy for craniopharyngioma (2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37084748/"
+  },
+  {
+   "n": 7,
+   "text": "Shih et al. Lower-grade gliomas: phase II proton radiation study (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41581137/"
+  },
+  {
+   "n": 8,
+   "text": "Kokubo et al. Proton therapy for intracranial germ cell tumours (2026).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42341491/"
+  },
+  {
+   "n": 9,
+   "text": "Randomised phase II proton versus IMRT trial in glioblastoma (2021).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33647972/"
+  },
+  {
+   "n": 10,
+   "text": "ACTREC. Proton therapy facility and services.",
+   "url": "https://actrec.gov.in/protontherapy"
+  },
+  {
+   "n": 11,
+   "text": "Apollo. Proton therapy programme in Chennai.",
+   "url": "https://www.apollohospitals.com/chennai/procedures/proton-therapy"
+  },
+  {
+   "n": 12,
+   "text": "Atomic Energy Regulatory Board. Radiotherapy regulatory requirements.",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-medicine/radiotherapy"
+  }
+ ]
+}

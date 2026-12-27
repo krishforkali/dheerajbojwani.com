@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Optic Nerve Sheath Fenestration",
+ "fact_pills": [
+  "Vision at risk",
+  "Preserve vision",
+  "Through the orbit",
+  "Often general",
+  "Varies",
+  "Often short",
+  "Days to weeks",
+  "Weeks to months",
+  "Individualised",
+  "Eye + nerve team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of the eye and optic nerve during sheath fenestration"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a window in the optic nerve sheath releasing fluid",
+   "caption": "Surgical view: a small window lets the trapped fluid out."
+  },
+  "before": {
+   "alt": "Illustrated view of the eye with a swollen optic nerve sheath",
+   "caption": "Before surgery: trapped fluid swells the optic nerve sheath."
+  },
+  "after": {
+   "alt": "Illustrated view of the eye with a sheath window and relaxed optic nerve",
+   "caption": "After surgery: the window relieves pressure on the nerve."
+  },
+  "step-1": {
+   "alt": "Illustration of an eye held open for surgery"
+  },
+  "step-2": {
+   "alt": "Illustration of the optic nerve sheath being exposed"
+  },
+  "step-3": {
+   "alt": "Illustration of a small window being made in the sheath"
+  },
+  "step-4": {
+   "alt": "Illustration of fine stitches on the surface of the eye"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Eye prepared for surgery."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Optic nerve sheath reached."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small window made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tissue over the eye closed."
+  }
+ ]
+}

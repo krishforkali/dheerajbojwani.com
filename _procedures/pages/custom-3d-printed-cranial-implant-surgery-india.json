@@ -1,0 +1,69 @@
+{
+ "publish": false,
+ "short_name": "Custom 3D-Printed Cranial Implant Surgery",
+ "fact_pills": [
+  "Patient-made implant",
+  "Complex skull gap",
+  "Thin-section CT",
+  "Custom process",
+  "Titanium or PEEK",
+  "Usually general",
+  "Often several hours",
+  "Often several days",
+  "Variable",
+  "Weeks to months",
+  "Individualised",
+  "Brain + plastic team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a head with a custom implant fitted to the skull"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a 3D-printed implant matching the skull edge",
+   "caption": "Surgical view: the printed implant matches the edge of the skull."
+  },
+  "before": {
+   "alt": "Illustrated view of a skull with a large complex defect",
+   "caption": "Before surgery: a large gap changes the shape of the skull."
+  },
+  "after": {
+   "alt": "Illustrated view of a skull with a custom implant fixed in place",
+   "caption": "After surgery: the custom implant closes the gap."
+  },
+  "step-1": {
+   "alt": "Illustration of a patient beside a custom implant"
+  },
+  "step-2": {
+   "alt": "Illustration of the exposed skull gap"
+  },
+  "step-3": {
+   "alt": "Illustration of the implant being fixed with small plates"
+  },
+  "step-4": {
+   "alt": "Illustration of the scalp wound being stitched"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Implant designed from the CT scan."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Skull gap exposed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Implant fitted and fixed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Scalp closed."
+  }
+ ]
+}

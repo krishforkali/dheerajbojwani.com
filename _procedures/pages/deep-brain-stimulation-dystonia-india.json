@@ -1,0 +1,66 @@
+{
+ "publish": false,
+ "short_name": "Deep Brain Stimulation for Dystonia",
+ "fact_pills": [
+  "Disabling dystonia",
+  "Usually GPi",
+  "Electrodes + generator",
+  "General or awake",
+  "Several hours",
+  "Often several days",
+  "Weeks to months",
+  "Several weeks",
+  "Long-term follow-up"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of brain electrodes joined by a wire to a generator in the chest"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of an electrode in the globus pallidus near the optic tract",
+   "caption": "Surgical view: the electrode tip rests in the globus pallidus."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with abnormal signals from the globus pallidus",
+   "caption": "Before surgery: abnormal signals disturb muscle control."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with an electrode in the globus pallidus on each side",
+   "caption": "After surgery: electrodes on both sides send steady stimulation."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame used to plan the target"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening being made"
+  },
+  "step-3": {
+   "alt": "Illustration of an electrode placed in the globus pallidus"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator placed under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned with a frame."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Small opening made in the skull."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Electrode placed at the target."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}

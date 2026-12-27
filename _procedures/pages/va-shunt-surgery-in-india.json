@@ -1,0 +1,68 @@
+{
+ "publish": false,
+ "short_name": "VA Shunt Surgery",
+ "fact_pills": [
+  "VA shunt",
+  "Drain fluid to a vein",
+  "Abdomen not suitable",
+  "Valve + catheters",
+  "Usually general",
+  "One to several hours",
+  "Several days",
+  "Days to weeks",
+  "Allow several weeks",
+  "Regular checks",
+  "Brain + heart team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a shunt running from the brain to the heart"
+  },
+  "surgical": {
+   "alt": "Illustrated view of a shunt passing through the neck vein to the right atrium",
+   "caption": "Surgical view: the tubing passes through a vein to the heart."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with swollen fluid spaces",
+   "caption": "Before surgery: extra fluid swells the ventricles."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a catheter and valve and normal fluid spaces",
+   "caption": "After surgery: the shunt drains fluid and relieves the brain."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned route marked on the neck"
+  },
+  "step-2": {
+   "alt": "Illustration of a small skull opening with a catheter and valve"
+  },
+  "step-3": {
+   "alt": "Illustration of tubing entering a neck vein"
+  },
+  "step-4": {
+   "alt": "Illustration of closed wounds on the head and neck"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Drainage route confirmed."
+  },
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Catheter placed in the ventricle."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Tubing placed in the neck vein."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Wounds checked after surgery."
+  }
+ ]
+}

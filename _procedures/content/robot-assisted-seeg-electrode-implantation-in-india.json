@@ -1,0 +1,814 @@
+{
+ "source": "Neuro_100_Robot_Assisted_SEEG_Electrode_Implantation_in_India.pdf",
+ "series": "NEUROSURGERY PROCEDURE SERIES / 100",
+ "title": "Robot-Assisted SEEG Electrode Implantation in India for International Patients",
+ "subtitle": "A clinical treatment guide for international patients | dheerajbojwani.com",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Overview of robot-assisted SEEG electrode implantation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When seizures persist despite medication, determining where they originate and spread is essential before surgery. Scalp recordings and magnetic resonance imaging (MRI) may disagree, particularly for deep or interconnected seizure networks. Uncertain localisation may undermine seizure control or neurological function."
+    },
+    {
+     "t": "p",
+     "x": "Robot-assisted stereoelectroencephalography (SEEG) uses a computer-guided stereotactic arm to assist the neurosurgeon in placing temporary recording electrodes within selected brain regions. The electrodes allow the epilepsy team to study electrical activity during habitual seizures over several days. The robotic system assists positioning; it does not independently diagnose epilepsy or operate on the patient."
+    },
+    {
+     "t": "p",
+     "x": "We facilitate specialist review before travel to clarify why implantation is proposed and what treatment might follow."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Robot-assisted SEEG: important facts at a glance",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Treatment parameter",
+      "General information"
+     ],
+     "rows": [
+      [
+       "Full name",
+       "Robot-assisted stereoelectroencephalography electrode implantation"
+      ],
+      [
+       "Main indication",
+       "Selected drug-resistant focal epilepsy with unresolved localisation"
+      ],
+      [
+       "Objective",
+       "Record activity within a planned three-dimensional brain network"
+      ],
+      [
+       "Approach",
+       "Temporary depth electrodes through small skull openings"
+      ],
+      [
+       "Anaesthesia",
+       "Usually general anaesthesia for implantation"
+      ],
+      [
+       "Implantation duration",
+       "Often a few hours; depends on electrode number and workflow"
+      ],
+      [
+       "Monitoring admission",
+       "Commonly around one week; sometimes longer [3]"
+      ],
+      [
+       "Electrode removal",
+       "After adequate recording or when monitoring is stopped"
+      ],
+      [
+       "International stay",
+       "Allow several weeks for assessment, monitoring and review; longer for subsequent treatment"
+      ],
+      [
+       "Specialist team",
+       "Epileptologist, functional neurosurgeon, neurophysiology and specialist nursing teams"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Timelines vary; a later therapeutic admission may require another visit."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Understanding epilepsy networks and robotic stereotaxy",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seizures arise from abnormal electrical activity. Fear, unusual sensations, staring or speech arrest provide localisation clues, but symptoms may appear only after activity spreads."
+    },
+    {
+     "t": "p",
+     "x": "The seizure onset zone describes the region where recorded seizure activity first appears. The epileptogenic zone is a clinical concept referring to tissue or networks that must be treated to achieve seizure freedom. The two are not necessarily identical. SEEG samples selected regions, rather than recording every part of the brain."
+    },
+    {
+     "t": "p",
+     "x": "Stereotaxy links three-dimensional brain images to the patient's actual anatomy. Registration allows the robotic guide to align instruments with a clinician-approved plan. Accuracy depends on imaging quality, registration, patient stability and the entire operative workflow, not simply on the precision of the robot's motors."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Clinical situations investigated with robotic SEEG",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Clinical situation",
+      "Potential diagnostic objective"
+     ],
+     "rows": [
+      [
+       "MRI-negative focal epilepsy",
+       "Test plausible seizure onset regions despite no obvious structural lesion"
+      ],
+      [
+       "Suspected insular or opercular epilepsy",
+       "Investigate deep networks difficult to assess from scalp recordings"
+      ],
+      [
+       "Bilateral temporal abnormalities",
+       "Distinguish independent bilateral activity from propagation across hemispheres"
+      ],
+      [
+       "Multiple structural lesions",
+       "Identify which abnormality participates in habitual seizures"
+      ],
+      [
+       "Focal cortical dysplasia",
+       "Clarify relationships between abnormal cortex and adjacent functional areas"
+      ],
+      [
+       "Previous unsuccessful epilepsy surgery",
+       "Investigate residual or alternative seizure networks"
+      ],
+      [
+       "Seizures near essential cortex",
+       "Evaluate whether a proposed intervention could preserve important functions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Implantation is diagnostic; some clearly localised lesions do not require invasive recording."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Who is an appropriate candidate?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The International League Against Epilepsy defines drug resistance by failure of two suitably chosen, tolerated and adequately used antiseizure medication regimens to achieve sustained seizure freedom [1]. Its 2022 consensus encourages timely referral for surgical evaluation once drug resistance is established [2]. Referral is not synonymous with a recommendation for SEEG."
+    },
+    {
+     "t": "p",
+     "x": "Candidates need a plausible focal seizure hypothesis that invasive sampling could meaningfully test. Possible findings should meaningfully change treatment; confidently localised cases may proceed directly to surgery. Generalised epilepsy without a credible focal hypothesis is not routinely evaluated using SEEG."
+    },
+    {
+     "t": "p",
+     "x": "Active infection, uncontrolled bleeding disorders or inability to tolerate anaesthesia may preclude implantation until addressed. Teams also assess capacity or appropriate guardian consent, psychological needs and ability to participate safely in monitoring. Children require individual consideration of skull development and paediatric support."
+    },
+    {
+     "t": "p",
+     "x": "A seizure lasting five minutes or longer, repeated seizures without recovery, or serious seizure-related injury requires emergency local care, according to the person's emergency plan. Do not wait for international travel arrangements."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Non-surgical assessment and alternatives",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "When it may be preferred"
+     ],
+     "rows": [
+      [
+       "Medication optimisation",
+       "When diagnosis, drug selection, adherence or tolerability needs reassessment"
+      ],
+      [
+       "Prolonged scalp video-EEG",
+       "When typical events have not been adequately characterised"
+      ],
+      [
+       "Advanced MRI, PET, SPECT or MEG",
+       "When additional non-invasive localisation could resolve uncertainty"
+      ],
+      [
+       "Frame-based SEEG",
+       "When an experienced team can place depth electrodes with conventional stereotaxy"
+      ],
+      [
+       "Navigated manual SEEG",
+       "When suitable image guidance and local expertise support implantation"
+      ],
+      [
+       "Subdural grids or strips",
+       "Selected cases requiring extensive contiguous surface recording or mapping"
+      ],
+      [
+       "Direct lesion-directed surgery",
+       "When sufficient concordant evidence already establishes a safe treatment target"
+      ],
+      [
+       "Neuromodulation or other palliative care",
+       "When curative resection is unsuitable and further localisation would not change management"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Choose according to the diagnostic question and centre expertise, not robot access. Combined surface and depth recording is occasionally appropriate."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Diagnostic evaluation before implantation",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Investigation",
+      "Clinical importance"
+     ],
+     "rows": [
+      [
+       "Detailed seizure history and video review",
+       "Identify habitual patterns, warning symptoms and possible propagation"
+      ],
+      [
+       "Prolonged scalp video-EEG",
+       "Compare electrical changes with clinical events"
+      ],
+      [
+       "Epilepsy-protocol MRI",
+       "Detect subtle developmental abnormalities, scarring and lesions"
+      ],
+      [
+       "PET or ictal SPECT, when indicated",
+       "Provide complementary metabolic or perfusion information"
+      ],
+      [
+       "MEG, when appropriate",
+       "Help localise interictal activity non-invasively"
+      ],
+      [
+       "Neuropsychological assessment",
+       "Document baseline cognition and potential functional vulnerability"
+      ],
+      [
+       "Functional MRI or other language testing",
+       "Assess functional organisation when clinically relevant"
+      ],
+      [
+       "Vascular imaging",
+       "Identify vessels relevant to safe electrode planning"
+      ],
+      [
+       "Blood tests and anaesthetic review",
+       "Assess bleeding, infection and general procedural fitness"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Send original DICOM scans. The multidisciplinary team explains proposed sampling, its limits and whether expected information warrants invasive risks. Medication and anticoagulant plans must be issued by clinicians; do not independently stop treatment."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How is robot-assisted SEEG performed?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before implantation, specialists use structural and vascular imaging to plan safe, informative sampling. The surgeon approves the plan."
+    },
+    {
+     "t": "p",
+     "x": "Under anaesthesia, the head is securely supported and the patient's anatomy is registered to the images. The team verifies alignment before the robotic arm guides instruments for placement of temporary depth electrodes. The surgeon remains responsible for each implantation and may revise or abandon a planned electrode if safety concerns arise."
+    },
+    {
+     "t": "p",
+     "x": "After implantation, imaging typically checks electrode locations and possible complications. The electrodes are connected to recording equipment in a dedicated epilepsy monitoring unit. Video and electrical recordings are reviewed together to identify the onset and spread of habitual seizures. Specialists may adjust medication or undertake stimulation mapping under supervision when appropriate."
+    },
+    {
+     "t": "p",
+     "x": "Once adequate information is collected, or further recording is judged unhelpful, electrodes are removed in a controlled clinical setting. Discharge follows assessment of recovery and seizure safety. A multidisciplinary conference then determines whether resection, ablation, stimulation or continued medical care is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Robotic techniques and electrode characteristics",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Technique or feature",
+      "Clinical relevance"
+     ],
+     "rows": [
+      [
+       "Frame-referenced robotic assistance",
+       "Uses a stereotactic reference system with robotic instrument alignment"
+      ],
+      [
+       "Frameless robotic assistance",
+       "Uses alternative validated registration and stabilisation methods"
+      ],
+      [
+       "Multi-contact depth electrodes",
+       "Record activity at several points along each implanted electrode"
+      ],
+      [
+       "Unilateral or bilateral sampling",
+       "Depends on whether the seizure hypothesis involves one or both hemispheres"
+      ],
+      [
+       "Electrical stimulation mapping",
+       "May clarify functional responses and relationships to habitual symptoms"
+      ],
+      [
+       "Post-implant image fusion",
+       "Helps interpret recordings in their anatomical context"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Platforms differ in registration and instrument compatibility. Electrode number and coverage depend on the diagnostic question, not a goal of maximising electrode count. These temporary diagnostic devices differ from permanently implanted therapeutic stimulation systems."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Advanced technologies and recent developments",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Integrated imaging and computer-assisted planning support clinician assessment. Intraoperative imaging and postoperative localisation provide additional checks where available."
+    },
+    {
+     "t": "p",
+     "x": "The US FDA cleared the ROSA ONE Brain application under 510(k) K231103 in July 2023 as a stereotactic instrument [4]. Its intended role includes instrument guidance by trained neurosurgeons, not autonomous epilepsy diagnosis or guaranteed seizure control. US clearance does not establish Indian marketing authorisation or availability of a particular configuration. Confirm current local regulatory status, compatible electrodes, software version and maintenance with the treating centre."
+    },
+    {
+     "t": "p",
+     "x": "A 2026 review describes robotics as one component of an integrated workflow and highlights the need for prospective evidence linking technical improvements to clinically meaningful endpoints"
+    },
+    {
+     "t": "p",
+     "x": "[5]. Automated interpretation and increasingly sophisticated planning remain adjuncts; they cannot replace expert review of seizure recordings or establish that surgery is appropriate."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Complex implantation and repeat investigation",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bilateral networks and previous surgery require customised planning. Earlier operative notes, pathology, maps and recordings help avoid repeating inconclusive investigations."
+    },
+    {
+     "t": "p",
+     "x": "Children require planning for skull anatomy, development and anaesthesia. Family input helps prepare patients with intellectual disability or behavioural needs and identify habitual seizures."
+    },
+    {
+     "t": "p",
+     "x": "If no typical events occur or electrodes fail to capture onset, the result may remain inconclusive. Additional electrodes or repeat implantation require a fresh discussion of expected benefit and risks. An incomplete recording is not a reason to proceed with irreversible treatment based on speculation."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Success rates and international clinical outcomes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The success of robotic SEEG must be evaluated at three levels: accurate electrode placement, useful diagnostic information, and outcomes of any subsequent treatment. These endpoints must not be confused."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Evidence",
+      "Findings and interpretation"
+     ],
+     "rows": [
+      [
+       "2026 comparative meta-analysis; eight retrospective studies, 758 patients [6]",
+       "Robotic implantation shortened total operating time by a pooled mean of 32.58 minutes (95% CI 17.24–47.92 minutes shorter). Time per electrode was also reduced. No statistically significant differences in entry, target, radial or depth errors, or complication rates, were detected."
+      ],
+      [
+       "2024 ROSA systematic review [7]",
+       "Reported shorter procedure times with ROSA compared with non-robotic alternatives. Comparators and workflows varied; the results do not establish superior long-term seizure control."
+      ],
+      [
+       "2023 robotic SEEG systematic review [8]",
+       "Reported pooled mean target error of 2.13 mm and entry error of 1.48 mm across included robotic series. These are descriptive averages, not tolerances for an individual patient."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Retrospective selection, heterogeneous methods and operator experience limit causal conclusions. No significant difference does not prove identical risks. Accurate placement may still be diagnostically inconclusive; a well-localised onset may involve essential cortex. Long-term seizure outcomes depend on subsequent treatment and follow-up, not implantation alone."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Patient safety and potential risks of robot-assisted SEEG",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Individual assessment, vascular imaging, careful planning and verification of the stereotactic system help reduce avoidable risks. Temporary scalp discomfort, headache and fatigue can occur during recovery. Patients remain under specialist observation while electrodes are in place. Medication changes and seizure recording need a monitored environment with rescue treatment available."
+    },
+    {
+     "t": "p",
+     "x": "Potential complications include bleeding within or around the brain, infection, swelling, electrode displacement or breakage, neurological injury and anaesthetic problems. Inaccurate registration or equipment malfunction can compromise placement. Some complications may require urgent surgery, produce lasting disability or be life-threatening. A systematic review of SEEG-related complications supports the importance of counselling about bleeding and infection [9]; robotic assistance does not eliminate these risks."
+    },
+    {
+     "t": "p",
+     "x": "Seizure clusters, falls and prolonged seizures may occur during monitoring. The team should explain individual risk factors, protective measures and how unexpected findings affect the investigation. Families should understand that inconclusive results are possible despite an uncomplicated implantation."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Recovery, monitoring and return to activities",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Phase",
+      "Typical considerations"
+     ],
+     "rows": [
+      [
+       "Immediately after implantation",
+       "Neurological checks, imaging as appropriate, pain control and recording setup"
+      ],
+      [
+       "Monitoring days",
+       "Supervised mobility, seizure observation, medication decisions and possible mapping"
+      ],
+      [
+       "Electrode removal and discharge",
+       "Wound assessment, seizure medication reconciliation and written precautions"
+      ],
+      [
+       "Following days or weeks",
+       "Healing, gradual activity and specialist review of recorded data"
+      ],
+      [
+       "Later intervention, if advised",
+       "Separate consent, admission and recovery according to the proposed treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Discharge does not establish fitness to fly; clinicians consider seizure stability, complications, wounds and emergency access. Driving and activities such as swimming alone or working at heights remain subject to epilepsy safety advice and local regulations."
+    },
+    {
+     "t": "p",
+     "x": "Seek emergency assessment for new weakness, speech or vision changes, severe or worsening headache, repeated vomiting, confusion, a prolonged seizure or failure to recover normally. Fever, wound redness or discharge also require prompt medical attention. Do not wait for a scheduled overseas consultation."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Why choose India for robot-assisted SEEG?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Selected Indian programmes integrate neurological assessment, specialised imaging, invasive recording and treatment discussion. The complete programme matters more than a particular robot."
+    },
+    {
+     "t": "p",
+     "x": "A 2025 Indian clinical study describes robotic SEEG within an epilepsy thermocoagulation programme [10], documenting experience in the country. Current access, age eligibility, equipment availability and admission capacity still require confirmation. Some centres may recommend frame-based implantation or additional non-invasive tests instead, depending on the clinical findings. These alternatives deserve equal consideration when appropriate."
+    },
+    {
+     "t": "p",
+     "x": "An important practical issue is whether the centre can coordinate a lengthy monitoring admission and later case conference. International patients should ask whether the neurophysiology service can review recordings throughout the admission, provide urgent seizure management and communicate findings in a language understood by the family. For children, access to paediatric anaesthesia, child-friendly inpatient care and developmental expertise is particularly valuable."
+    },
+    {
+     "t": "p",
+     "x": "Individualised estimates may make treatment planning more manageable, but a shorter operation or lower quoted price is not necessarily associated with a better clinical outcome. The anticipated duration of monitoring, availability of specialist intensive care and cost of a possible second procedure all matter. Ask for current accreditation details and procedure-specific experience, rather than relying on a general hospital reputation."
+    },
+    {
+     "t": "p",
+     "x": "Remote scan review may clarify whether implantation is useful before travel. Emergencies require local stabilisation first."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Cost of robot-assisted SEEG in India for international patients",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A reliable quotation depends on the proposed implantation strategy and anticipated inpatient monitoring. The cost of the diagnostic admission is separate from that of subsequent surgery unless expressly included in writing."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Cost component",
+      "Points to clarify in a personalised estimate"
+     ],
+     "rows": [
+      [
+       "Presurgical work-up",
+       "Consultations, repeat imaging, video-EEG and additional functional testing"
+      ],
+      [
+       "Implantation",
+       "Operating theatre, robotic usage, anaesthesia, electrodes and consumables"
+      ],
+      [
+       "Monitoring admission",
+       "Daily room and specialist monitoring charges, medication and recording interpretation"
+      ],
+      [
+       "Removal and follow-up",
+       "Electrode removal, post-removal imaging when needed and case conference"
+      ],
+      [
+       "Unexpected or extended care",
+       "Additional monitoring days, emergency intervention or intensive care"
+      ],
+      [
+       "Later definitive treatment",
+       "Separate resection, ablation or neuromodulation quotation and device costs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Clarify extensions, cancellation charges, travel, accommodation and return visits. We assist with written estimates rather than guaranteed prices."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Choosing the right surgeon and hospital in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek a programme with established multidisciplinary epilepsy surgery pathways, clinicians experienced in invasive recording and an appropriate stereotactic safety process. Ask how electrode accuracy is checked, how recordings are interpreted and how treatment decisions are reached. A hospital should have a dedicated monitoring environment, trained staff, urgent imaging, emergency neurosurgical support and suitable intensive care."
+    },
+    {
+     "t": "p",
+     "x": "Ask whether the team regularly investigates the suspected seizure network and whether it has experience with the patient's age group. Confirm arrangements if the robot is unavailable or the recordings prove inconclusive. The ability to explain alternatives, limitations and follow-up is a meaningful indicator of a patient-centred consultation."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Planning your treatment journey to India",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Stage",
+      "Practical preparation"
+     ],
+     "rows": [
+      [
+       "Before travel",
+       "Send full investigations, medication history, seizure videos and previous operative reports"
+      ],
+      [
+       "Arrival",
+       "Meet epilepsy specialists, complete required testing and confirm the diagnostic strategy"
+      ],
+      [
+       "Admission",
+       "Plan attendant arrangements and discuss monitoring routines and communication needs"
+      ],
+      [
+       "After removal",
+       "Obtain wound and seizure guidance, medication prescriptions and a provisional follow-up plan"
+      ],
+      [
+       "Decision conference",
+       "Review the recording results, further treatment options and their separate risks"
+      ],
+      [
+       "Return home",
+       "Arrange fitness-to-travel assessment, accessible records and local neurological follow-up"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Keep bookings flexible. Carry adequate medication in original packaging, check travel rules and obtain a clinician-directed rescue plan."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Advantages of planning robot-assisted SEEG with Dr Dheeraj Bojwani Consultants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Considering robot-assisted SEEG electrode implantation abroad is a major diagnostic step, and your family should not have to plan this complex journey alone. At Dr Dheeraj Bojwani Consultants, we hold your hand before, during and after your medical journey to India, whether travelling from Africa, the Middle East, Europe, Central Asia, North America, Australia or nearby Asia."
+    },
+    {
+     "t": "p",
+     "x": "Before you travel, we organise neurological reports, medication trials, original imaging and previous scalp recording summaries for specialist second opinions, clarifying whether invasive monitoring adds useful information compared with extra tests, conventional stereotaxy or a different treatment strategy. We obtain personalised written estimates separating electrode implantation, inpatient recording, removal and any later therapeutic admission, explaining likely timing, possible extensions and arrangements if recordings do not establish a clear treatment target."
+    },
+    {
+     "t": "p",
+     "x": "When you arrive, we assist patients and accompanying relatives with medical visa documentation, airport transfers, suitable accommodation, appointments, interpretation where required, admission and discharge. A dedicated contact facilitates communication with your clinical team so your family can focus on comfort and monitoring."
+    },
+    {
+     "t": "p",
+     "x": "Throughout your stay and once home, we coordinate follow-up consultations, imaging and monitoring summaries, next-step discussions, rehabilitation or neurological support, fitness-to-travel assessment and separate-visit options for definitive care, linking your Indian and local teams afterwards. Clinical plans, medication changes, seizure care and clearance rest with hospital doctors. Have a question or scan ready? Send us your query today, and let us guide you through every step."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "1. Does robotic SEEG cure epilepsy?"
+    },
+    {
+     "t": "p",
+     "x": "No. It records brain activity to help determine treatment options. Any resection, ablation or stimulation requires separate clinical evaluation and consent."
+    },
+    {
+     "t": "h3",
+     "x": "2. Is robotic SEEG more accurate than frame-based implantation?"
+    },
+    {
+     "t": "p",
+     "x": "Current comparative studies have not established a statistically significant accuracy advantage. Experience, imaging, registration and safety checks matter alongside the chosen technology [6]."
+    },
+    {
+     "t": "h3",
+     "x": "3. Will the robot implant electrodes independently?"
+    },
+    {
+     "t": "p",
+     "x": "No. A trained neurosurgeon supervises the system, approves the plan and performs the implantation with robotic guidance."
+    },
+    {
+     "t": "h3",
+     "x": "4. Can SEEG help if my MRI is normal?"
+    },
+    {
+     "t": "p",
+     "x": "Yes, in selected focal epilepsy cases with a plausible localisation hypothesis. It cannot comprehensively explore the entire brain."
+    },
+    {
+     "t": "h3",
+     "x": "5. How many electrodes will I need?"
+    },
+    {
+     "t": "p",
+     "x": "The number varies with the clinical hypothesis and safe coverage. It should be explained as part of the personalised plan."
+    },
+    {
+     "t": "h3",
+     "x": "6. Will I feel the electrodes recording?"
+    },
+    {
+     "t": "p",
+     "x": "Passive electrical recording is not usually perceived. Scalp discomfort may occur; stimulation mapping can produce sensations or symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "7. Will my antiseizure medicines be stopped?"
+    },
+    {
+     "t": "p",
+     "x": "Only the epilepsy team decides whether to adjust medication in the monitored unit. Never reduce it yourself to provoke seizures."
+    },
+    {
+     "t": "h3",
+     "x": "8. How long will I remain in hospital?"
+    },
+    {
+     "t": "p",
+     "x": "Monitoring commonly lasts about a week [3], but may be shorter or longer depending on seizure capture and recovery."
+    },
+    {
+     "t": "h3",
+     "x": "9. What if the results are inconclusive?"
+    },
+    {
+     "t": "p",
+     "x": "The team may recommend more tests, reassessment, continued medication or another strategy. Repeat implantation is not automatic."
+    },
+    {
+     "t": "h3",
+     "x": "10. Can children undergo robot-assisted SEEG?"
+    },
+    {
+     "t": "p",
+     "x": "Selected children can be evaluated by experienced paediatric epilepsy teams. Suitability depends on clinical need, development, anatomy and safety."
+    },
+    {
+     "t": "h3",
+     "x": "11. Can definitive surgery occur during the same trip?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes, but scheduling depends on results, recovery and the proposed intervention. Plan for a possible separate admission or return visit."
+    },
+    {
+     "t": "h3",
+     "x": "12. Is it safe to fly after electrode removal?"
+    },
+    {
+     "t": "p",
+     "x": "Travel requires individual clinical clearance, accounting for seizure stability, wound healing and any complications. Do not book an inflexible return date."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Obtain a personalised medical opinion for robot-assisted SEEG in India",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Share your seizure history, current and previously tried medications, MRI images, video-EEG reports and any previous surgery records with us through dheerajbojwani.com. We can facilitate a specialist assessment, discussion of alternatives and an individualised diagnostic estimate. Final recommendations depend on clinical examination and multidisciplinary review."
+    },
+    {
+     "t": "p",
+     "x": "This guide is educational and does not replace personalised medical advice. Seek urgent care locally for emergency symptoms. Specialist clinical review is recommended before website publication."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Medical references and scientific evidence",
+   "blocks": []
+  }
+ ],
+ "seo": {
+  "Meta title": "Robot-Assisted SEEG in India | Electrode Implantation Guide",
+  "H1": "Robot-Assisted SEEG Electrode Implantation in India for International Patients",
+  "URL slug": "/robot-assisted-seeg-electrode-implantation-in-india/",
+  "Primary keyword": "Robot-assisted SEEG in India",
+  "Secondary keywords": "robotic SEEG electrode implantation; robotic epilepsy evaluation India; SEEG cost in India",
+  "Search intent": "Diagnostic evaluation, technique comparison and international consultation",
+  "Meta description": "Explore robot-assisted SEEG in India: electrode placement, monitoring, accuracy, safety, personalised costs and international patient planning.",
+  "Suggested schema": "MedicalWebPage; MedicalProcedure; BreadcrumbList. Use verified provider details."
+ },
+ "refs": [
+  {
+   "n": 1,
+   "text": "Kwan P et al. Definition of drug resistant epilepsy. Epilepsia, 2010.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19889013/"
+  },
+  {
+   "n": 2,
+   "text": "Jehi L et al. Timing of referral to evaluate for epilepsy surgery: ILAE consensus. 2022.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562030/"
+  },
+  {
+   "n": 3,
+   "text": "Cleveland Clinic. Stereoelectroencephalography (SEEG): patient guide.",
+   "url": "https://my.clevelandclinic.org/health/diagnostics/17457-seeg-test"
+  },
+  {
+   "n": 4,
+   "text": "US FDA. ROSA ONE Brain Application, 510(k) K231103, 2023.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231103"
+  },
+  {
+   "n": 5,
+   "text": "Robot-assisted SEEG for drug-resistant epilepsy: workflow optimization, implementation challenges, and future direction. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145165/"
+  },
+  {
+   "n": 6,
+   "text": "Robot-assisted versus frame-based SEEG electrode implantation: meta-analysis of accuracy, efficiency and safety. 2026.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41721878/"
+  },
+  {
+   "n": 7,
+   "text": "Kaewborisutsakul A et al. Usefulness of ROSA for SEEG implantation: systematic review and meta-analysis. 2024.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38220166/"
+  },
+  {
+   "n": 8,
+   "text": "Robotic-assisted SEEG: systematic review and meta-analysis of safety, outcomes and precision. 2023.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10672406/"
+  },
+  {
+   "n": 9,
+   "text": "Mullin JP et al. Is SEEG safe? Systematic review and meta-analysis. Epilepsia, 2016.",
+   "url": "https://doi.org/10.1111/epi.13298"
+  },
+  {
+   "n": 10,
+   "text": "SEEG-guided radiofrequency thermocoagulation of epileptogenic networks: Indian clinical experience. 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40889253/"
+  }
+ ]
+}

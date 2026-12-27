@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Ommaya Reservoir Implantation",
+ "fact_pills": [
+  "Easy access to fluid",
+  "Under the scalp",
+  "Selected cancers",
+  "Usually general",
+  "Often around an hour",
+  "Often overnight",
+  "After position check",
+  "Days to weeks",
+  "Depends on cancer care",
+  "Brain + cancer team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of an Ommaya reservoir under the scalp joined to the brain ventricle"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a reservoir under the scalp with a catheter into the ventricle",
+   "caption": "Surgical view: the reservoir connects to the fluid space."
+  },
+  "before": {
+   "alt": "Illustrated cross-section of the brain with cancer cells near the fluid spaces",
+   "caption": "Before surgery: medicines may not easily reach the fluid spaces."
+  },
+  "after": {
+   "alt": "Illustrated cross-section of the brain with a reservoir and catheter",
+   "caption": "After surgery: medicine can go straight into the fluid."
+  },
+  "step-1": {
+   "alt": "Illustration of the planned cut on the scalp"
+  },
+  "step-2": {
+   "alt": "Illustration of a small opening in the skull"
+  },
+  "step-3": {
+   "alt": "Illustration of the catheter being placed"
+  },
+  "step-4": {
+   "alt": "Illustration of the reservoir under the closed scalp"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Safe entry point planned."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening made."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Reservoir and catheter placed."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Position checked, scalp closed."
+  }
+ ]
+}

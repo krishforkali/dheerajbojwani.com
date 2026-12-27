@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Cranioplasty Surgery",
+ "fact_pills": [
+  "Skull protection",
+  "Skull bone gap",
+  "Bone or implant",
+  "Usually general",
+  "Often several hours",
+  "Days to a week",
+  "Individualised",
+  "Weeks to months",
+  "Individualised",
+  "Brain + plastic team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration of a skull plate fitted over the brain"
+  },
+  "surgical": {
+   "alt": "Illustrated close view of a fitted skull plate held with titanium miniplates",
+   "caption": "Surgical view: the new skull plate is fixed with small plates."
+  },
+  "before": {
+   "alt": "Illustrated front view of the head with missing skull bone and a sunken scalp",
+   "caption": "Before surgery: missing bone leaves the brain unprotected."
+  },
+  "after": {
+   "alt": "Illustrated front view of the head with the skull plate replaced",
+   "caption": "After surgery: the plate restores the shape and protection."
+  },
+  "step-1": {
+   "alt": "Illustration of a head with a sunken skull area"
+  },
+  "step-2": {
+   "alt": "Illustration of the scalp being separated from the brain covering"
+  },
+  "step-3": {
+   "alt": "Illustration of the skull plate being fixed"
+  },
+  "step-4": {
+   "alt": "Illustration of the closed scalp wound with a drain"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Skull gap and material reviewed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scalp separated carefully."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Skull plate fitted and fixed."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Scalp closed."
+  }
+ ]
+}

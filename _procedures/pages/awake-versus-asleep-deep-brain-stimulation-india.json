@@ -1,0 +1,67 @@
+{
+ "publish": false,
+ "short_name": "Awake versus Asleep Deep Brain Stimulation",
+ "fact_pills": [
+  "Improve symptoms",
+  "Local anaesthesia",
+  "General anaesthesia",
+  "STN, GPi or VIM",
+  "Usually several hours",
+  "Often several days",
+  "Over weeks",
+  "Repeated adjustments",
+  "Allow several weeks",
+  "Brain + movement team"
+ ],
+ "images": {
+  "hero": {
+   "alt": "Illustration comparing an awake patient and an asleep patient during deep brain stimulation surgery"
+  },
+  "surgical": {
+   "alt": "Illustrated comparison of an awake microelectrode test and an image-guided lead placement",
+   "caption": "Surgical view: awake testing on the left, image guidance on the right."
+  },
+  "before": {
+   "alt": "Illustrated front view of the brain with a planned path to the deep target",
+   "caption": "Before surgery: a narrow, safe path to the target is planned."
+  },
+  "after": {
+   "alt": "Illustrated front view of the brain with a lead in the deep target",
+   "caption": "After surgery: the lead rests in the planned target."
+  },
+  "step-1": {
+   "alt": "Illustration of a head frame beside a screen with brain images"
+  },
+  "step-2": {
+   "alt": "Illustration of an instrument at a small skull opening"
+  },
+  "step-3": {
+   "alt": "Illustration of a lead placed deep in the brain"
+  },
+  "step-4": {
+   "alt": "Illustration of a generator under the chest skin"
+  }
+ },
+ "step_shots": [
+  {
+   "first_step": 1,
+   "label": "Step 1",
+   "caption": "Target planned on brain images."
+  },
+  {
+   "first_step": 2,
+   "label": "Step 2",
+   "caption": "Small skull opening used for access."
+  },
+  {
+   "first_step": 3,
+   "label": "Step 3",
+   "caption": "Lead placed at the target."
+  },
+  {
+   "first_step": 4,
+   "label": "Step 4",
+   "caption": "Generator placed in the chest."
+  }
+ ]
+}
