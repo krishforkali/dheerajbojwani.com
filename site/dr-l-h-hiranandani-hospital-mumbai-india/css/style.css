@@ -684,7 +684,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .dg-grid .dg-t i{display:none}
   .dg-grid .dg-d{margin-top:8px;font-size:.9rem;font-weight:700;color:var(--ink)}
   .dg-grid .doc-q{margin-top:2px;font-size:.82rem}
-  .dg-grid .doc-prof{grid-column:1/-1;display:flex;justify-content:space-between;margin:0;padding:12px 16px;border-top:1px solid var(--line);background:#fff;transition:background .2s var(--ease)}
+  .dg-grid .doc-prof{grid-column:1/-1;display:flex;justify-content:center;margin:0;padding:12px 16px;border-top:1px solid var(--line);background:#fff;transition:background .2s var(--ease)}
   .dg-grid .doc-prof svg{width:15px;height:15px}
   .dg-grid .doc-prof:hover{background:var(--tint);text-decoration:none}
   .dg-grid .doc-prof:focus-visible{outline-offset:-3px}
@@ -714,11 +714,11 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .dg-nav{grid-column:2}
 }
 .dg-swipe{display:none}
-/* phones: one swipe row of centred cards, the next card peeking in */
+/* phones: one swipe row, the card in view sits in the centre of the screen */
 @container (max-width:519.98px){
-  .dg-grid.doc-feat{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;touch-action:auto;margin:0 -15px;padding:4px 15px 18px;scroll-padding:0 15px}
+  .dg-grid.doc-feat{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;touch-action:auto;--cw:66cqw;margin:0 -15px;padding:4px calc((100cqw - var(--cw))/2 + 15px) 18px}
   .dg-grid::-webkit-scrollbar{display:none}
-  .dg-grid .doc-card{flex:0 0 66%;scroll-snap-align:start;flex-direction:column;align-items:center;gap:12px;padding:18px 12px 10px;text-align:center;background:#fff;box-shadow:0 8px 18px -10px rgba(18,59,93,.28)}
+  .dg-grid .doc-card{flex:0 0 var(--cw);scroll-snap-align:center;flex-direction:column;align-items:center;gap:12px;padding:18px 12px 10px;text-align:center;background:#fff;box-shadow:0 8px 18px -10px rgba(18,59,93,.28)}
   .dg-grid .doc-card img{width:92px;height:92px}
   .dg-grid .doc-card>div{flex:1;width:100%;display:flex;flex-direction:column;align-items:center}
   .dg-grid .dg-body{display:flex;flex-direction:column;align-items:center;flex:1}
@@ -732,4 +732,104 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .dg-grid .doc-q{white-space:nowrap}
   .dg-swipe svg{width:15px;height:15px;flex:none}
 }
-@container (max-width:310px){.dg-grid .doc-card{flex-basis:72%}.dg-swipe{font-size:.76rem;gap:5px}}
+@container (max-width:310px){.dg-grid.doc-feat{--cw:72cqw}.dg-swipe{font-size:.76rem;gap:5px}}
+
+/* ---------- hero on phones and tablets: show the whole building, not a strip of it ---------- */
+.tag-wrap{display:flex;flex-wrap:wrap;gap:5px 0;overflow:hidden}
+.tag-wrap>span{position:relative;left:calc(-.7em - 2px);padding:0 .7em;border-left:2px solid var(--gold);line-height:1.2;white-space:nowrap}
+@media (max-width:1079.98px){
+  .hero-card{height:clamp(300px,56vw,480px);margin-bottom:-34px}
+  .hero-card img{object-position:50% 30%;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 24%);mask-image:linear-gradient(0deg,transparent 0,#000 24%)}
+  .hero-card::after{background:none}
+}
+@media (max-width:719.98px){.hero-card{height:clamp(260px,82vw,440px)}}
+
+/* ---------- phone and tablet hero: text on top, building below, buttons over the photo ---------- */
+@media (max-width:1079.98px){
+  .hero-m .hm-off{display:none}
+  .hero-m{background:linear-gradient(180deg,#123b5d 0,#17486f 48%,#2c6699 100%)}
+  .hero-m::after{display:none}
+  .hero-m .hero-copy{padding:26px 24px 0;position:static;display:flex;flex-direction:column;align-items:flex-start}
+  .hero-m .hero-copy>*{position:relative;z-index:2}
+  .hero-m .hero-top{margin:0 0 14px}
+  .hero-m .lede{margin-top:10px;color:#fff}
+  .hero-m .hero-tag{margin-top:10px;width:100%}
+  .hero-m .tag-wrap{margin-right:-.9em;font-size:1rem}
+  @media (min-width:355px){.hero-m .tag-wrap{flex-wrap:nowrap;font-size:clamp(11px,calc((100vw - 44px)/29.3),1.02rem)}}
+  .hero-m .tag-wrap>span{left:calc(-.45em - 2px);padding:0 .45em}
+  .hero-m .hero-card{order:1;height:clamp(420px,66vw,560px);margin:-34px 0 0}
+  .hero-m .hero-card img{object-position:50% 42%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+  .hero-m .hero-card::after{background:linear-gradient(0deg,rgba(9,36,59,.72) 0,transparent 34%)}
+  .hero-m .hero-copy>.hero-contact{position:absolute;z-index:3;left:24px;right:24px;bottom:20px;margin:0;display:grid;grid-template-columns:2fr 3fr;gap:12px;max-width:480px}
+  .hero-m .hero-contact .chip-btn{display:inline-flex!important;justify-content:center;min-height:50px;padding:0 10px;font-size:.95rem;font-weight:700;white-space:nowrap}
+  .hero-m .hero-contact .chip-btn:not(.chip-gold){background:rgba(18,59,93,.9);border-color:rgba(255,255,255,.4)}
+}
+@media (max-width:719.98px){
+  .hero-m .hero-copy{padding:22px 16px 0}
+  .hero-m h1{font-size:1.85rem;line-height:1.12}
+  .hero-m .hero-card{height:clamp(320px,100vw,480px);margin-top:-30px}
+  .hero-m .hero-copy>.hero-contact{left:16px;right:16px;bottom:16px;gap:10px}
+}
+@media (max-width:354.98px){.hero-m .hero-pill{gap:4px;padding:7px 10px;letter-spacing:.03em;white-space:nowrap}}
+@media (max-width:359.98px){.hero-m .hero-contact .chip-btn{font-size:.84rem;gap:6px;padding:0 6px}}
+
+/* ---------- patient journey: icon in place of the number ---------- */
+.steps-ic li{padding-left:62px;min-height:78px;justify-content:center}
+.steps-ic li::before{content:none}
+.j-ic{position:absolute;left:0;top:50%;width:42px;height:42px;transform:translateY(-50%);fill:none;stroke:var(--navy);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.j-ic .g{stroke:#e0a800}
+.j-ic .gf{fill:var(--gold)}
+.j-ic .w{fill:#fff}
+@media (max-width:719.98px){.steps-ic li{padding-left:54px}.j-ic{width:38px;height:38px}}
+
+/* ---------- case studies: swipe row on phones and tablets ---------- */
+.cs-swipe{display:none}
+@media (max-width:1079.98px){
+  .cases-sw .case-grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:18px -24px 0;padding:4px 24px 14px;scroll-padding:0 24px}
+  .cases-sw .case-grid::-webkit-scrollbar{display:none}
+  .cases-sw .case-grid>li{flex:0 0 44%;scroll-snap-align:start}
+  .cs-swipe{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;font-size:.82rem;color:var(--muted);white-space:nowrap}
+  .cs-swipe b{font-weight:600}
+  .cs-swipe svg{width:15px;height:15px;flex:none}
+}
+@media (max-width:719.98px){.cases-sw .case-grid{gap:12px;margin:18px -16px 0;padding:4px 16px 14px;scroll-padding:0 16px}.cases-sw .case-grid>li{flex-basis:min(80%,320px)}}
+
+/* ---------- section titles on phones and tablets (pages with the hero-m hero) ---------- */
+@media (min-width:1080px){.h-sec .t-acc{color:inherit}.hero-m~.page .doctors{container-type:inline-size}}
+@container (min-width:640px){.hero-m~.page .doctors>.doc-sub{white-space:nowrap;font-size:min(30px,3.42cqw)!important}}
+@media (max-width:1079.98px){.hero-m~.page :is(.h-sec,.gal-h,.doc-sub){text-wrap:pretty;max-width:none}}
+@media (max-width:719.98px){.hero-m~.page :is(.h-sec,.gal-h,.doc-sub,.cta-band h2){font-size:clamp(21px,6.15vw,25px)!important;line-height:1.25!important;letter-spacing:-.02em}}
+
+/* ---------- international patients: country chips and picture label ---------- */
+.cc{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.cc li{display:inline-flex;align-items:center;gap:7px;flex:none;min-height:36px;padding:0 12px 0 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);font-size:.84rem;font-weight:600;white-space:nowrap;box-shadow:0 2px 6px -3px rgba(18,59,93,.3)}
+.cc-f{width:24px;height:16px;flex:none;border-radius:3px;box-shadow:0 0 0 1px rgba(18,59,93,.14)}
+.cc-more{width:15px;height:15px;fill:none;stroke:#c99700;stroke-width:3;stroke-linecap:round}
+.cc-m button{display:none;align-items:center;gap:7px;min-height:44px;margin:-4px 0;padding:0 12px 0 10px;border:0;border-radius:999px;background:none;color:inherit;font:inherit;cursor:pointer}
+.cc-m span{display:inline-flex;align-items:center;gap:7px}
+.cc-x:focus{outline:none}
+.intl-cc .wide{position:relative}
+.intl-cc .cc-cap{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;max-width:calc(100% - 28px);margin:0;padding:8px 13px;border-radius:10px;background:rgba(255,255,255,.94);color:var(--navy);font-size:.88rem;font-weight:600;line-height:1.25}
+.cc-cap svg{width:17px;height:17px;flex:none;fill:none;stroke:#c99700;stroke-width:2;stroke-linejoin:round}
+@media (max-width:1079.98px){
+  .cc:not(.cc-open) .cc-x,.cc-open .cc-m{display:none}
+  .cc .cc-m{padding:0}
+  .cc-m button{display:inline-flex}
+  .cc-m span{display:none}
+}
+@media (max-width:719.98px){
+  .intl-cc{display:flex;flex-direction:column}
+  .intl-cc>*{flex:none;min-width:0}
+  .intl-cc .cc{gap:min(8px,1.8vw);margin-bottom:16px}
+  .cc li,.cc-m button{font-size:clamp(11px,3.4vw,.84rem);gap:.5em}
+  .cc li{padding:0 .8em 0 .7em}
+  .cc-m button{padding:0 .8em 0 .7em}
+  .cc-f{width:1.75em;height:1.17em}
+  .cc-more{width:1.1em;height:1.1em}
+  .intl-cc>p:not(.eyebrow){order:2}
+  .intl-cc>.wide{order:1;margin:0 0 18px}
+  .intl-cc .cc-cap{left:10px;bottom:10px;font-size:min(.82rem,3.75vw);white-space:nowrap}
+}
+
+/* ---------- cost: table first, text below ---------- */
+.cost-text{margin-top:22px}
