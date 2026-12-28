@@ -17,11 +17,6 @@ SPINE = ic('<rect x="8" y="2.500" width="8" height="4" rx="1.500"/><rect x="7" y
 ICONS = {"spine": SPINE, "tool": ic('<path d="m14 4 6 6L9.500 20.500 4 21l-.500-.500L4 15z"/><path d="m11.500 6.500 6 6"/>'),
          "fusion": ic('<rect x="7" y="3" width="10" height="5" rx="1.500"/><rect x="7" y="16" width="10" height="5" rx="1.500"/><path d="M9.500 8v8M14.500 8v8M9.500 12h5"/>'),
          "disc": ic('<rect x="5" y="3" width="11" height="5" rx="1.500"/><rect x="5" y="16" width="11" height="5" rx="1.500"/><path d="M6 12h11.500a2 2 0 0 1 2 2v1"/>')}
-# phone hero only: cup for the record line, one icon per chip
-CUP = ic('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H4V7a3 3 0 0 0 3.200 3M17 5.500h3V7a3 3 0 0 1-3.200 3M12 14v3.500M8.500 20.500h7M9.500 20.500c0-2 1-3 2.500-3s2.500 1 2.500 3"/>')
-CHIP = [ic('<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 1.500M9.500 2.500h5M12 2.500V6"/>'),
-        ic('<path d="M6 3H4.500v5.500a4.500 4.500 0 0 0 9 0V3H12M9 13v2.500a5 5 0 0 0 10 0V13"/><circle cx="19" cy="11" r="2"/>'),
-        ic('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>')]
 TICK = ic('<path d="m5 12.500 4.500 4.500L19 7.500"/>', 2)
 PLUS = ic('<path class="v" d="M12 5v14"/><path d="M5 12h14"/>', 2)
 GO = ic('<path d="m9 5 7 7-7 7"/>', 2.2)
@@ -94,7 +89,6 @@ def build(key):
            "hospitalAffiliation": {"@type": "Hospital", "name": d["hospital_name"], "url": f"{LIVE}/{hs}/"}, "address": d["address"]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]
     ld = "\n".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>" for x in ld)
-    q1, q2 = d["quals"].rsplit(", ", 1); q1 += ","
     page = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -132,14 +126,14 @@ def build(key):
 <div class="dp-hero"><div class="dp-w">
 <div class="dp-pic"><img class="dp-photo" src="images/{pic}" alt="{n}, {E(d["role"])}" width="800" height="800" fetchpriority="high"></div>
 <div class="dp-id">
-<p class="dp-eye">{E(d["eyebrow"]).replace("L H H", "L&nbsp;H&nbsp;H").replace("Dr. ", "Dr.&nbsp;")}</p>
+<p class="dp-eye">{E(d["eyebrow"])}</p>
 <h1>{n}</h1>
 </div>
 <div class="dp-info">
-<p class="dp-role">{E(q1)} <span>{E(q2)}</span></p>
-<p class="dp-loc">{PIN}<span>{E(d["role"])}</span><i>&bull;</i><span>{E(d["area"])}, India</span></p>
-<p class="dp-rec">{CUP}<b>{E(d["record"])}</b></p>
-<ul class="dp-chips">{"".join(f"<li>{i}{E(c)}</li>" for i, c in zip(CHIP, d["chips"], strict=True))}</ul>
+<p class="dp-role">{E(d["quals"])}</p>
+<p class="dp-loc">{PIN}{E(d["role"])} &bull; {E(d["area"])}, India</p>
+<p class="dp-rec">{AWARD}<b>{E(d["record"])}</b></p>
+<ul class="dp-chips">{"".join(f"<li>{E(c)}</li>" for c in d["chips"])}</ul>
 <div class="dp-acts"><a class="btn btn-primary" href="#enquiry" data-open-enquiry><span>Book Appointment<span class="dp-lg"> / Consultation</span></span></a>{wa_a("btn-wa", "<span>WhatsApp<span class=\"dp-lg\"> Specialist</span></span>")}</div>
 </div></div></div>
 
