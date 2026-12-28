@@ -17,7 +17,6 @@ SPINE = ic('<rect x="8" y="2.500" width="8" height="4" rx="1.500"/><rect x="7" y
 ICONS = {"spine": SPINE, "tool": ic('<path d="m14 4 6 6L9.500 20.500 4 21l-.500-.500L4 15z"/><path d="m11.500 6.500 6 6"/>'),
          "fusion": ic('<rect x="7" y="3" width="10" height="5" rx="1.500"/><rect x="7" y="16" width="10" height="5" rx="1.500"/><path d="M9.500 8v8M14.500 8v8M9.500 12h5"/>'),
          "disc": ic('<rect x="5" y="3" width="11" height="5" rx="1.500"/><rect x="5" y="16" width="11" height="5" rx="1.500"/><path d="M6 12h11.500a2 2 0 0 1 2 2v1"/>')}
-CHECK = ic('<path d="M12 3 5 5.500V11c0 4.500 3 8 7 10 4-2 7-5.500 7-10V5.500z"/><path d="m9 11.500 2.200 2.200L15 10"/>')
 TICK = ic('<path d="m5 12.500 4.500 4.500L19 7.500"/>', 2)
 PLUS = ic('<path class="v" d="M12 5v14"/><path d="M5 12h14"/>', 2)
 GO = ic('<path d="m9 5 7 7-7 7"/>', 2.2)
@@ -123,15 +122,17 @@ def build(key):
 </div>
 
 <div class="dp-hero"><div class="dp-w">
-<div class="dp-pic"><img class="dp-photo" src="images/{pic}" alt="{n}, {E(d["role"])}" width="800" height="800" fetchpriority="high"><span>{CHECK}{E(d["badge"])}</span></div>
-<div>
+<div class="dp-pic"><img class="dp-photo" src="images/{pic}" alt="{n}, {E(d["role"])}" width="800" height="800" fetchpriority="high"></div>
+<div class="dp-id">
 <p class="dp-eye">{E(d["eyebrow"])}</p>
 <h1>{n}</h1>
+</div>
+<div class="dp-info">
 <p class="dp-role">{E(d["quals"])}</p>
 <p class="dp-loc">{PIN}{E(d["role"])} &bull; {E(d["area"])}, India</p>
-<p class="dp-rec">{AWARD}<b>{E(d["record"][0])}</b> <span>({E(d["record"][1])})</span></p>
+<p class="dp-rec">{AWARD}<b>{E(d["record"])}</b></p>
 <ul class="dp-chips">{"".join(f"<li>{E(c)}</li>" for c in d["chips"])}</ul>
-<div class="dp-acts"><a class="btn btn-primary" href="#enquiry" data-open-enquiry>Book Appointment / Consultation</a>{wa_a("btn-wa", "WhatsApp Specialist")}</div>
+<div class="dp-acts"><a class="btn btn-primary" href="#enquiry" data-open-enquiry><span>Book Appointment<span class="dp-lg"> / Consultation</span></span></a>{wa_a("btn-wa", "<span>WhatsApp<span class=\"dp-lg\"> Specialist</span></span>")}</div>
 </div></div></div>
 
 <nav class="sf-nav" aria-label="On this page"><div class="sf-nw"><ul>{menu_items}</ul></div></nav>
