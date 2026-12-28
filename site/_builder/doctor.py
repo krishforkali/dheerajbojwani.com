@@ -17,6 +17,8 @@ SPINE = ic('<rect x="8" y="2.500" width="8" height="4" rx="1.500"/><rect x="7" y
 ICONS = {"spine": SPINE, "tool": ic('<path d="m14 4 6 6L9.500 20.500 4 21l-.500-.500L4 15z"/><path d="m11.500 6.500 6 6"/>'),
          "fusion": ic('<rect x="7" y="3" width="10" height="5" rx="1.500"/><rect x="7" y="16" width="10" height="5" rx="1.500"/><path d="M9.500 8v8M14.500 8v8M9.500 12h5"/>'),
          "disc": ic('<rect x="5" y="3" width="11" height="5" rx="1.500"/><rect x="5" y="16" width="11" height="5" rx="1.500"/><path d="M6 12h11.500a2 2 0 0 1 2 2v1"/>')}
+CUP = ic('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H4V7a3 3 0 0 0 3.200 3M17 5.500h3V7a3 3 0 0 1-3.200 3M12 14v3.500M8.500 20.500h7M9.500 20.500c0-2 1-3 2.500-3s2.500 1 2.500 3"/>')
+STAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.500 2.900 6.100 6.700.900-4.900 4.600 1.200 6.600L12 17.500l-5.900 3.200 1.200-6.600L2.400 9.500l6.700-.900z"/></svg>'
 TICK = ic('<path d="m5 12.500 4.500 4.500L19 7.500"/>', 2)
 PLUS = ic('<path class="v" d="M12 5v14"/><path d="M5 12h14"/>', 2)
 GO = ic('<path d="m9 5 7 7-7 7"/>', 2.2)
@@ -89,6 +91,9 @@ def build(key):
            "hospitalAffiliation": {"@type": "Hospital", "name": d["hospital_name"], "url": f"{LIVE}/{hs}/"}, "address": d["address"]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]
     ld = "\n".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>" for x in ld)
+    # optional, real figures only: "rating": {"score": "4.2", "count": "71", "site": "Justdial", "url": "https://..."}
+    g = d.get("rating"); rating = ""
+    if g: rating = f'<span>{STAR}<b>{E(g["score"])}</b> <a href="{E(g["url"])}" target="_blank" rel="noopener nofollow">({E(g["count"])} {E(g["site"])} Reviews)</a></span><i aria-hidden="true"></i>'
     page = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -132,7 +137,7 @@ def build(key):
 <div class="dp-info">
 <p class="dp-role">{E(d["quals"])}</p>
 <p class="dp-loc">{PIN}{E(d["role"])} &bull; {E(d["area"])}, India</p>
-<p class="dp-rec">{AWARD}<b>{E(d["record"])}</b></p>
+<p class="dp-rec">{rating}<span>{CUP}<b>{E(d["record"])}</b></span></p>
 <ul class="dp-chips">{"".join(f"<li>{E(c)}</li>" for c in d["chips"])}</ul>
 <div class="dp-acts"><a class="btn btn-primary" href="#enquiry" data-open-enquiry><span>Book Appointment<span class="dp-lg"> / Consultation</span></span></a>{wa_a("btn-wa", "<span>WhatsApp<span class=\"dp-lg\"> Specialist</span></span>")}</div>
 </div></div></div>
