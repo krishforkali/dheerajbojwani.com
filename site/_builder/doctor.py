@@ -44,6 +44,10 @@ def build(key):
     pic = f"{key}.jpg"; side = d["photo_box"][2] - d["photo_box"][0]; px = 800 if side >= 700 else side  # small photos stay at their own size
     Image.open(HERE / "doctors" / d["photo"]).convert("RGB").crop(d["photo_box"]).resize((px, px), Image.LANCZOS).save(out / "images" / pic, "JPEG", quality=84, optimize=True, progressive=True)
 
+    brand = ""; lf = HERE / "logos" / f'{d["hospital"]}.png'  # hospital logo above the line over the name, when we have one
+    if lf.exists():
+        shutil.copyfile(lf, out / "images" / "hospital-logo.png"); lw, lh = Image.open(lf).size
+        brand = f'<img class="dp-logo" src="images/hospital-logo.png" alt="{E(h["name"])}" width="{lw}" height="{lh}">\n'
     head = cut(hp, '<header class="h-head">', "</header>").replace('<li class="active">', "<li>").replace('<li><a href="/medical-professionals-india.html">Medical Professionals<img', '<li class="active"><a href="/medical-professionals-india.html">Medical Professionals<img', 1)
     foot = cut(hp, "<footer>", "</footer>")
     menu = cut(hp, "<script>\ndocument.querySelectorAll('.h-head nav", "</script>") + "\n" + cut(hp, "<script>\ndocument.querySelectorAll('footer .dir", "</script>")
@@ -126,7 +130,7 @@ def build(key):
 <a class="skip" href="#main">Skip to content</a>
 {head}
 
-<div class="bcx dp">
+<div class="bcx dp{" dp-side" if d.get("phone_photo") == "side" else ""}">
 <div class="crumbs" role="navigation" aria-label="Breadcrumb">
 <a href="/">{crumb_ic}Home</a><span aria-hidden="true">/</span>
 <a href="/medical-professionals-india.html">Specialists</a><span aria-hidden="true">/</span>
@@ -137,7 +141,7 @@ def build(key):
 <div class="dp-hero"><div class="dp-w">
 <div class="dp-pic"><img class="dp-photo" src="images/{pic}" alt="{n}, {E(d["role"])}" width="{px}" height="{px}" fetchpriority="high"></div>
 <div class="dp-id">
-<p class="dp-eye">{E(d["eyebrow"])}</p>
+{brand}<p class="dp-eye">{E(d["eyebrow"])}</p>
 <h1>{n}</h1>
 </div>
 <div class="dp-info">

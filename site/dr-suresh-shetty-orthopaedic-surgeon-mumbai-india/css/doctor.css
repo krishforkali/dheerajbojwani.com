@@ -17,6 +17,8 @@
 .dp-eye{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gtx);line-height:1.4}
 .dp-eye::before{content:"";width:28px;height:2px;background:var(--gold)}
 .dp-hero .dp-eye,.dp-role{color:var(--gold)}
+.dp .dp-logo{box-sizing:content-box;width:auto;height:40px;margin:0 0 16px;padding:10px 14px;background:#fff;border-radius:10px;box-shadow:0 8px 20px rgba(6,24,40,.3)}
+.dp-logo+.dp-eye::before{display:none}
 .dp-hero h1{font-size:clamp(30px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:10px 0 8px;color:#fff;text-wrap:balance}
 .dp-role{font-size:20px;line-height:1.4}
 .dp-loc{display:flex;align-items:center;gap:8px;margin-top:12px;color:#e7f0f7}
@@ -125,6 +127,7 @@
 .dp-pic{margin:0 -16px}
 .dp-photo{border:0;border-radius:0;box-shadow:none;aspect-ratio:1/.88;max-height:430px;object-position:50% 0;-webkit-mask-image:linear-gradient(#000 74%,transparent);mask-image:linear-gradient(#000 74%,transparent)}
 .dp-id{position:relative;margin-top:-14px}
+.dp .dp-logo{height:30px;margin-bottom:12px;padding:7px 10px;border-radius:8px}
 .dp-info{margin-top:8px}
 .dp-hero .dp-eye{font-size:11.5px;letter-spacing:.04em}
 .dp-hero .dp-eye::before{display:none}
@@ -160,4 +163,14 @@
 @media(max-width:374px){
 .dp .dp-acts .btn{font-size:14px;gap:7px}
 .dp .actionbar .ab{gap:5px;font-size:13.5px}}
+/* phones, "phone_photo": "side" in the doctor's JSON: small photo beside the name instead of the full-width one */
+@media(max-width:640px){
+.dp-side .dp-hero .dp-w{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto;gap:16px;padding:20px 0 24px}
+.dp-side .dp-pic{grid-row:1;grid-column:1;margin:0}
+.dp-side .dp-photo{border:2px solid var(--gold);border-radius:12px;box-shadow:0 14px 34px rgba(6,24,40,.35);aspect-ratio:1;max-height:none;object-position:50% 50%;-webkit-mask-image:none;mask-image:none}
+.dp-side .dp-id{grid-row:1;grid-column:2;margin:0}
+.dp-side .dp-info{grid-row:2;grid-column:1/-1;margin:0}
+.dp-side .dp-hero h1{font-size:clamp(23px,7.2vw,32px);margin:6px 0 0}}
+@media(max-width:374px){
+.dp-side .dp-hero .dp-w{grid-template-columns:92px minmax(0,1fr);gap:14px}}
 @media(prefers-reduced-motion:reduce){.dp *{transition:none}}
